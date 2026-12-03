@@ -80,7 +80,7 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Steel Watch Foundry](../../locations/steel-watch-foundry.md): Carried by the Black Gauntlets of Bane [Borri Paver](https://bg3.wiki/wiki/Borri_Paver), [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives), [Ifran](https://bg3.wiki/wiki/Ifran), [Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston), and [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md): Carried by the Black Gauntlets of Bane [Borri Paver](../../creatures/borri-paver.md), [Hahns Rives](../../creatures/hahns-rives.md), [Ifran](../../creatures/ifran.md), [Indora Ralston](../../creatures/indora-ralston.md), and [Tamia Holzt](../../creatures/tamia-holzt.md)
 
 ## Bugs
 

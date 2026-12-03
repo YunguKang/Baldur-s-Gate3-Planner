@@ -89,7 +89,7 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -148 Y: 115: Carried by the [Cursed Kuo-Toa Chief](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief) in the Cursed Kuo-toa ambush North East of the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) entrance
+- [Reithwin Town](../../locations/reithwin-town.md) X: -148 Y: 115: Carried by the [Cursed Kuo-Toa Chief](../../creatures/cursed-kuo-toa-chief.md) in the Cursed Kuo-toa ambush North East of the [Grand Mausoleum](../../locations/grand-mausoleum.md) entrance
 
 ## Notes
 

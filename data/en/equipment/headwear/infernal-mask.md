@@ -31,7 +31,7 @@ Power radiates from this like heat from the sun.
 
 ## Where to find
 
-- Carried by [Orpheus](../../creatures/orpheus.md) if he is freed and joins the party during the assault on the [Upper City](https://bg3.wiki/wiki/Upper_City).
+- Carried by [Orpheus](../../creatures/orpheus.md) if he is freed and joins the party during the assault on the [Upper City](../../locations/upper-city.md).
 
 ## Notes
 

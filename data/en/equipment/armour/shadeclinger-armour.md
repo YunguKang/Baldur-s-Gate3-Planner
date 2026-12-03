@@ -28,7 +28,7 @@ uids:
 
 Shadeclinger Armour is a rare [Light Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) while Obscured.
 
-Glutted with lone wolves and well-meaning scallywags, the [Harpers](https://bg3.wiki/wiki/Harpers) are not averse to shadows - quite the contrary. For many such individuals, being swallowed in the dark throat of the night is the only method they know or care to know.
+Glutted with lone wolves and well-meaning scallywags, the [Harpers](../../lore/harpers.md) are not averse to shadows - quite the contrary. For many such individuals, being swallowed in the dark throat of the night is the only method they know or care to know.
 
 ## Properties
 
@@ -57,8 +57,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Waypoint)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Waypoint)
 
 ## Bugs
 
-- The [Clinging Shadows](https://bg3.wiki/wiki/Clinging_Shadows) condition granted by this armour remains even when it is removed. This bug can be exploited to give this condition to the entire active party by having each character equip and then remove this item, one by one.
+- The [Clinging Shadows](../../conditions/clinging-shadows.md) condition granted by this armour remains even when it is removed. This bug can be exploited to give this condition to the entire active party by having each character equip and then remove this item, one by one.

@@ -38,7 +38,7 @@ Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Where to find
 
-- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Worn by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Worn by [Harper Lassandra](../../creatures/lassandra.md)
 
 # Variant
 
@@ -56,7 +56,7 @@ Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique): Two on a shelf on opposite sides of the room
+- [Facemaker's Boutique](../../locations/facemakers-boutique.md): Two on a shelf on opposite sides of the room
 
 # Variant
 
@@ -74,7 +74,7 @@ Woven of heavy wool, this cloak is solid of make if somewhat stiff to wear.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -162 Y: -29: In the backroom, on a table
+- [Facemaker's Boutique](../../locations/facemakers-boutique.md) X: -162 Y: -29: In the backroom, on a table
 
 ## Notes
 

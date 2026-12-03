@@ -22,13 +22,13 @@ uids:
 
 # Gloves of Baneful Striking
 
-The Gloves of Baneful Striking are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves). They apply a penalty to saving throws against the wearer's spells when previously struck by a weapon attack from the wearer.
+The Gloves of Baneful Striking are an uncommon pair of [Gloves](../other/handwear.md). They apply a penalty to saving throws against the wearer's spells when previously struck by a weapon attack from the wearer.
 
 The slightest movement of leather makes a dark energy seep out of the gloves.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp / 150 gpHHonour
@@ -38,14 +38,14 @@ The slightest movement of leather makes a dark energy seep out of the gloves.
 
 The wearer of this item gains:
 
-- **[Baneful Strike](https://bg3.wiki/wiki/Baneful_Strike)**: Whenever you deal damage with a weapon attack, the target receives a -1d4 penalty to its [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your next spell.*[[See: Bugs](https://bg3.wiki/wiki/Baneful_Strike#Bugs)]*
+- **[Baneful Strike](../../features/passive/baneful-strike.md)**: Whenever you deal damage with a weapon attack, the target receives a -1d4 penalty to its [Saving Throw](../../core-rules/saving-throws.md) against your next spell.*[[See: Bugs](../../features/passive/baneful-strike.md)]*
 
 ## Where to find
 
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](https://bg3.wiki/wiki/Esther), north-east of the Trielta Crags waypoint
+- [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint
 
 ## Bugs
 
-*Bugs included from [Baneful Strike](https://bg3.wiki/wiki/Baneful_Strike):*
+*Bugs included from [Baneful Strike](../../features/passive/baneful-strike.md):*
 
 - Baneful Strike applies a 1d4 penalty to *all* saving throws for its duration, not just the wearer's next spell.

@@ -72,7 +72,7 @@ A summonable sickle granted by a warlock's patron. Its surface crackles with int
 
 ## Where to find
 
-- Summoned by a [Hexblade](../../classes/subclasses/the-hexblade.md) with [Pact of the Blade: Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle)
+- Summoned by a [Hexblade](../../classes/subclasses/the-hexblade.md) with [Pact of the Blade: Sickle](../../features/actions/pact-of-the-blade-sickle.md)
 
 ## Notes
 

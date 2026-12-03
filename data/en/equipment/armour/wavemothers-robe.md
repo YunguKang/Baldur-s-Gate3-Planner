@@ -25,7 +25,7 @@ uids:
 
 Wavemother's Robe is a very rare piece of [Clothing](clothing.md) which heals the wearer while standing in [Water](../../core-rules/surfaces/water-surface.md). It also grants Resistance to Fire and Cold damage, and allows them to cast [Create or Destroy Water](../../spells/level-1/create-or-destroy-water.md).
 
-Tales tell of a most wondrous fish, scales resplendent, an intricate jewel that shone beneath the sea. When it died, the [Wavemother](https://bg3.wiki/wiki/Umberlee) gifted its hide as a robe to her most devoted follower - and demanded she drown the sailors that killed her gem-bright fish.
+Tales tell of a most wondrous fish, scales resplendent, an intricate jewel that shone beneath the sea. When it died, the [Wavemother](../../creatures/umberlee.md) gifted its hide as a robe to her most devoted follower - and demanded she drown the sailors that killed her gem-bright fish.
 
 ## Properties
 
@@ -53,14 +53,14 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) X: -1048 Y: 312: Rewarded by [Allandra Grey](../../creatures/allandra-grey.md) in the basement for completing the quest [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+- [Flymm Cargo](../../locations/flymm-cargo.md) X: -1048 Y: 312: Rewarded by [Allandra Grey](../../creatures/allandra-grey.md) in the basement for completing the quest [Avenge the Drowned](../../quests/avenge-the-drowned.md)
 
 ## Notes
 
 *Notes included from [Watery Rejuvenation](../../features/passive/watery-rejuvenation.md):*
 
 - Watery Rejuvenation only triggers if the wearer is in combat and standing on an *actual [Water](../../core-rules/surfaces/water-surface.md) surface*.
-  - It does not trigger when standing in a permanent body of water, such as can be found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), nor does it trigger on standing in other types of liquid surfaces such as [Blood](https://bg3.wiki/wiki/Blood_(surface)) or [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)).
+  - It does not trigger when standing in a permanent body of water, such as can be found in the [Lower City Sewers](../../locations/lower-city-sewers.md), nor does it trigger on standing in other types of liquid surfaces such as [Blood](../../core-rules/surfaces/blood-surface.md) or [Alcohol](../../core-rules/surfaces/alcohol-surface.md).
 - Hit points can be repeatedly regained outside of combat by entering turn-based mode while standing in a water surface and repeatedly ending the turn until it is the wearer's next turn.
 
 ## Bugs

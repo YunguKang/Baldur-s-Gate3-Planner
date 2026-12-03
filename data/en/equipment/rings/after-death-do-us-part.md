@@ -41,11 +41,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) X: -250 Y: -44: Carried by [Oskar Fevras](../../creatures/oskar-fevras.md)
+- [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) X: -250 Y: -44: Carried by [Oskar Fevras](../../creatures/oskar-fevras.md)
 
 ## Notes
 
-- Dropped during the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) if his affair is exposed to [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) or he is killed by [Kerri](https://bg3.wiki/wiki/Echo_of_a_Lost_Love).
+- Dropped during the quest [Free the Artist](../../quests/free-the-artist.md) if his affair is exposed to [Lady Jannath](../../creatures/fireliia-jannath.md) or he is killed by [Kerri](../../creatures/echo-of-a-lost-love.md).
 - The bugged nature of this item makes it very useful (see below). As such, it may be advisable to fight Kerri, and then tell Jannath the truth, to obtain it.
 - See also: [Till Death Do Us Part](till-death-do-us-part.md)
 

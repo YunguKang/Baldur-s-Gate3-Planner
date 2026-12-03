@@ -47,14 +47,14 @@ The wearer of this item gains:
 
 ## Condition: Cat's Grace (Graceful Cloth)
 
-**[Cat's Grace](https://bg3.wiki/wiki/Cat's_Grace_(Graceful_Cloth))**
+**[Cat's Grace](../../conditions/cats-grace-graceful-cloth.md)**
 
 - Has [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Checks](../../core-rules/abilities.md).
 - Only takes half damage from falling.
 
 ## Where to find
 
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 

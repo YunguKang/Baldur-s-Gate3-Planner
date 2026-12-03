@@ -29,7 +29,7 @@ This necklace allows the wearer to cast Misty Step. Made of blue gems unique to 
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -43,8 +43,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) X: 386 Y: 8: In a Gilded chest next to the bed behind [Polma](https://bg3.wiki/wiki/Polma) in [Gut's](../../creatures/gut.md) private chambers
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 112 Y: -88: Sold by [Omeluum](../../creatures/omeluum.md) after completing [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
+- [Defiled Temple](../../locations/defiled-temple.md) X: 386 Y: 8: In a Gilded chest next to the bed behind [Polma](../../creatures/polma.md) in [Gut's](../../creatures/gut.md) private chambers
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 112 Y: -88: Sold by [Omeluum](../../creatures/omeluum.md) after completing [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 

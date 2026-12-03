@@ -45,8 +45,8 @@ The wearer of this item gains:
 ## Where to find
 
 - [Highberry's Home](../../locations/highberrys-home.md) X: 20 Y: -34: Worn by [Dolor](../../creatures/dolor.md) the assassin
-- [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse) X: -14 Y: 75: In the Shabby Wardobe in the secret room of the attic
+- [Fraygo's Flophouse](../../locations/fraygos-flophouse.md) X: -14 Y: 75: In the Shabby Wardobe in the secret room of the attic
 
 ## Notes
 
-- If Dolor is not killed at Highberry's Home, he can later be found at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique).
+- If Dolor is not killed at Highberry's Home, he can later be found at the [Facemaker's Boutique](../../locations/facemakers-boutique.md).

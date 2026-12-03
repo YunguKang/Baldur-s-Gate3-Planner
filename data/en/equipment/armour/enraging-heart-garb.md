@@ -42,7 +42,7 @@ Created by a designer and an enchanter who were going through a messy divorce at
 - [Clothing](clothing.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -61,7 +61,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](../../creatures/lann-tarv.md) on the main floor
 
 ## Bugs
 

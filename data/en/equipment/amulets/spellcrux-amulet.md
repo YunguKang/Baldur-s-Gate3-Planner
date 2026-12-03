@@ -39,12 +39,12 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 569 Y: -650: Worn by the [Warden](../../creatures/the-warden.md)
+- [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) X: 569 Y: -650: Worn by the [Warden](../../creatures/the-warden.md)
 
 ## Notes
 
 - The amulet cannot create new [spell slots](../../spells/spells.md), only restore used ones. If you do not have a used spell slot of the level you chose, the amulet has no effect.
-- The amulet can recover spell slots that the caster does not innately have from their class, such as ones gained from [Create Spell Slot](../../features/actions/create-spell-slot.md), or ones from gear, such as [Shield of Devotion](https://bg3.wiki/wiki/Shield_of_Devotion).
+- The amulet can recover spell slots that the caster does not innately have from their class, such as ones gained from [Create Spell Slot](../../features/actions/create-spell-slot.md), or ones from gear, such as [Shield of Devotion](../shields/shield-of-devotion.md).
 - It is capable of recovering both Warlock spell slots and regular spell slots. If you have empty spell slots of both types for the chosen level, it restores one slot for each type.
-- Likewise, if the amulet is equipped by [Gale](https://bg3.wiki/wiki/Gale) and he has the [Consumed Shadow Weave](../../features/passive/consumed-shadow-weave.md) feature, selecting third level will restore both a normal third-level spell slot and the third-level "shadow spell slot" granted by this feature.
+- Likewise, if the amulet is equipped by [Gale](../../creatures/gale.md) and he has the [Consumed Shadow Weave](../../features/passive/consumed-shadow-weave.md) feature, selecting third level will restore both a normal third-level spell slot and the third-level "shadow spell slot" granted by this feature.
 - The spell slot is not lost when the amulet is removed, meaning you can put the amulet on, restore a slot, and switch back to another amulet of your choice. The recharge is still tied to the amulet, so this cannot be done with multiple characters at once.

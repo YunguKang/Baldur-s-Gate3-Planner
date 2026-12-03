@@ -37,4 +37,4 @@ Fingering this amulet sends a spike of pleasure sliding through the brain - plea
 
 The wearer of this item gains:
 
-- **[Mind Tax](https://bg3.wiki/wiki/Mind_Tax) (Bonus Action)**: Cleave into a [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) foe's brain tissue and invigorate your body. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Mind Tax](../../features/actions/mind-tax.md) (Bonus Action)**: Cleave into a [Charmed](../../conditions/charmed.md) or [Frightened](../../conditions/frightened.md) foe's brain tissue and invigorate your body. (Recharge: [Short rest](../../core-rules/resting.md).)

@@ -85,9 +85,9 @@ Heavy and grouted in the gore of countless centuries, this prototype for the con
 ## Where to find
 
 - [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Carried by [Kith'rak Voss](../../creatures/voss.md) during his visit to camp in [Act One](../../quests/acts/act-one.md)
-- [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) X: 25 Y: 98: Carried by Voss on the first floor in [Act Three](../../quests/acts/act-three.md)
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -70 Y: 826: Carried by Voss in Act Three
-- [Upper City](https://bg3.wiki/wiki/Upper_City): Looted from Voss, if he is killed at the end of Act Three
+- [Sharess' Caress](../../locations/sharess-caress.md) X: 25 Y: 98: Carried by Voss on the first floor in [Act Three](../../quests/acts/act-three.md)
+- [Lower City Sewers](../../locations/lower-city-sewers.md) X: -70 Y: 826: Carried by Voss in Act Three
+- [Upper City](../../locations/upper-city.md): Looted from Voss, if he is killed at the end of Act Three
 
 ## Notes
 

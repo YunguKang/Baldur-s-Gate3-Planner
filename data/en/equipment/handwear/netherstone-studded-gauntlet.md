@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-Netherstone-Studded Gauntlet is a very rare [Glove](https://bg3.wiki/wiki/Gloves) that grants +1 Spell Save DC and additional Force damage for unarmed attacks. It also grants the [Command](https://bg3.wiki/wiki/Command) spell.
+Netherstone-Studded Gauntlet is a very rare [Glove](../other/handwear.md) that grants +1 Spell Save DC and additional Force damage for unarmed attacks. It also grants the [Command](../../spells/level-1/command.md) spell.
 
 A tyrant's grip must be one of cool, unforgiving, and intricately realised steel. It cannot budge, cannot falter, no matter the pressure, and its fingertips must deeply pierce those who would struggle against it.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp
@@ -38,16 +38,16 @@ A tyrant's grip must be one of cool, unforgiving, and intricately realised steel
 
 The wearer of this item gains:
 
-- **[Command](https://bg3.wiki/wiki/Command) (Action + Level 1 Spell Slot)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Command](../../spells/level-1/command.md) (Action + Level 1 Spell Slot)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Enervating Suffusion](https://bg3.wiki/wiki/Enervating_Suffusion)**: Your unarmed attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[Enervating Suffusion](../../features/passive/enervating-suffusion.md)**: Your unarmed attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage.
 
-- **[High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
 ## Where to find
 
-- Carried by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) during the quest [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash%27s_Netherstone)
+- Carried by [Enver Gortash](../../creatures/enver-gortash.md) during the quest [Get Gortash's Netherstone](../../quests/get-gortashs-netherstone.md)
 
 ## Notes
 
-- When this item is looted it breaks into [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant) and [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash%27s_Netherstone).
+- When this item is looted it breaks into [Gauntlet of the Tyrant](gauntlet-of-the-tyrant.md) and [Gortash's Netherstone](../../items/other/gortashs-netherstone.md).

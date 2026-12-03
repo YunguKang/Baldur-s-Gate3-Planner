@@ -17,7 +17,7 @@ uids:
 
 # Metal Shield
 
-The **Metal Shield** is a common [Shield](https://bg3.wiki/wiki/Shields) emblazoned with the symbol of the Flaming Fist mercenaries.
+The **Metal Shield** is a common [Shield](../other/shields-equipment.md) emblazoned with the symbol of the Flaming Fist mercenaries.
 
 Though the metal is only of moderate quality, a proud, flaming fist decorates the front of this shield.
 
@@ -25,10 +25,10 @@ Though the metal is only of moderate quality, a proud, flaming fist decorates th
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -36,5 +36,5 @@ Though the metal is only of moderate quality, a proud, flaming fist decorates th
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp): Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
-- On the cliff-side North of the Githyanki patrol in the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)
+- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat the Trader](../../creatures/grat.md)
+- On the cliff-side North of the Githyanki patrol in the [Mountain Pass](../../locations/mountain-pass.md)

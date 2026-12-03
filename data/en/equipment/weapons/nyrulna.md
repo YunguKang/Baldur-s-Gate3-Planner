@@ -95,11 +95,11 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Jungle](https://bg3.wiki/wiki/Jungle) X: -1511 Y: -1522: In a locked painted chest, near the portal to exit the area
+- [Jungle](../../locations/jungle.md) X: -1511 Y: -1522: In a locked painted chest, near the portal to exit the area
 
 ## Notes
 
-- [Akabi](https://bg3.wiki/wiki/Akabi), in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md), teleports the character who is talking with him to the Jungle - after they win the jackpot. While in the jungle, just prior to the exit, the chest can be found.
+- [Akabi](../../creatures/akabi.md), in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md), teleports the character who is talking with him to the Jungle - after they win the jackpot. While in the jungle, just prior to the exit, the chest can be found.
 - A DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) is necessary to unlock the chest.
 - This is arguably one of the most powerful [thrown](../../features/actions/throw.md) weapons in the game, especially when used in conjunction with [Tavern Brawler](../../features/passive/tavern-brawler.md) and [Enraged Throw](../../features/actions/enraged-throw.md). In addition to its returning quality as a thrown weapon and its +3 enchantment bonus, [Zephyr Connection](../../features/passive/zephyr-connection.md) is quite potent:
   - The explosion caused by it happens whenever a thrown [attack roll](../../core-rules/attacks.md) is made, even if the attack misses; it does not happen if the weapon is thrown to a location on the ground without targeting something (no attack roll).

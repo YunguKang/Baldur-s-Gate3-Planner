@@ -40,7 +40,7 @@ properties:
 
 Balduran's Giantslayer is a legendary +3 [Greatsword](../other/greatswords.md) that receives doubled damage bonus from [Strength](../../core-rules/abilities/strength.md), grants its wielder the [Giant Form](../../features/actions/giant-form.md) class action and the [Topple the Big Folk](../../features/actions/topple-the-big-folk.md) weapon action, as well as [Advantage](../../core-rules/advantage.md) on [attack rolls](../../core-rules/attacks.md) against Large, Huge, and Gargantuan creatures.
 
-Wielded by [Balduran](https://bg3.wiki/wiki/Balduran), the founder of Baldur's Gate and friend to his guardian dragon, a great glittering wyrm called Ansur. Fellowship can be undone, though, as easily as you or I might unlace the strings of our shoes, and it was in a time of skullduggery and hardship that Balduran killed Ansur, carrying out the deed with this sword.
+Wielded by [Balduran](../../characters/balduran.md), the founder of Baldur's Gate and friend to his guardian dragon, a great glittering wyrm called Ansur. Fellowship can be undone, though, as easily as you or I might unlace the strings of our shoes, and it was in a time of skullduggery and hardship that Balduran killed Ansur, carrying out the deed with this sword.
 
 ## Properties
 
@@ -82,7 +82,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [The Dragon's Sanctum](https://bg3.wiki/wiki/The_Dragon's_Sanctum) X: 633 Y: -989: On the corpse of [Ansur](../../creatures/ansur.md)
+- [The Dragon's Sanctum](../../locations/the-dragons-sanctum.md) X: 633 Y: -989: On the corpse of [Ansur](../../creatures/ansur.md)
 
 ## Notes
 
@@ -93,8 +93,8 @@ This weapon also grants the following:
 *Notes included from [Giantslayer](../../features/passive/giantslayer.md):*
 
 - The damage component of Giantslayer functions on all targets.
-  - It does not, however, apply to [Thrown](../../features/actions/throw.md) attacks, even if given the [appropriate property](../weapon-properties/thrown.md) via [Wild Magic: Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) or [Elemental Cleaver](../../features/actions/elemental-cleaver.md).
+  - It does not, however, apply to [Thrown](../../features/actions/throw.md) attacks, even if given the [appropriate property](../weapon-properties/thrown.md) via [Wild Magic: Weapon Infusion](../../features/actions/wild-magic-weapon-infusion.md) or [Elemental Cleaver](../../features/actions/elemental-cleaver.md).
 
 *Notes included from [Topple the Big Folk](../../features/actions/topple-the-big-folk.md):*
 
-- Perhaps surprisingly, [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) cannot be knocked Prone as they are immune to [Unconscious](../../conditions/technical/unconscious-status-group.md), of which Prone is categorized under.
+- Perhaps surprisingly, [Steel Watchers](../../creatures/steel-watcher-creature.md) cannot be knocked Prone as they are immune to [Unconscious](../../conditions/technical/unconscious-status-group.md), of which Prone is categorized under.

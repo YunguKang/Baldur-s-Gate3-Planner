@@ -62,7 +62,7 @@ The yellowish-green ooze dried to the syringe's long needle gives you the distin
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing): Carried by an undead nurse
+- [House of Healing](../../locations/house-of-healing.md): Carried by an undead nurse
 
 ## Bugs
 

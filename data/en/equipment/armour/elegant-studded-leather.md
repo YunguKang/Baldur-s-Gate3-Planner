@@ -58,7 +58,7 @@ The wearer of this item gains:
 
 ## Notes
 
-- A key for the vault can be obtained by completing [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold).
+- A key for the vault can be obtained by completing [Return Rakath's Gold](../../quests/return-rakaths-gold.md).
 
 ## Bugs
 

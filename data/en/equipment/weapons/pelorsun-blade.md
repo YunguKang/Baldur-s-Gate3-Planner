@@ -77,7 +77,7 @@ After the blade had sliced Kas the Bloody-Handed's throat, it was chosen by [Pel
 
 ## Where to find
 
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) X: -1928 Y: 852: Under a [dirt mound](https://bg3.wiki/wiki/Dirt_Mound), inside a trapped rosewood casket (the casket is only revealed after DC 15 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md))
+- [Cazador's Dungeon](../../locations/cazadors-dungeon.md) X: -1928 Y: 852: Under a [dirt mound](../../core-rules/dirt-mound.md), inside a trapped rosewood casket (the casket is only revealed after DC 15 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md))
 
 ## Notes
 

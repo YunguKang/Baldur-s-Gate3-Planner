@@ -41,4 +41,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Sold by [Mattis](../../creatures/mattis.md)

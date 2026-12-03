@@ -22,15 +22,15 @@ uids:
 
 # Winter's Clutches
 
-> For the passive feature, see [Winter's Clutches (passive feature)](https://bg3.wiki/wiki/Winter%27s_Clutches_(passive_feature)).
+> For the passive feature, see [Winter's Clutches (passive feature)](../../features/passive/winters-clutches-passive-feature.md).
 
-The Winter's Clutches are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that allow the wearer to inflict [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost_(condition)) on enemies whenever they deal Cold damage.
+The Winter's Clutches are an uncommon pair of [Gloves](../other/handwear.md) that allow the wearer to inflict [Encrusted with Frost](../../conditions/encrusted-with-frost.md) on enemies whenever they deal Cold damage.
 
 Likely these originated in [Icewind Dale](https://forgottenrealms.fandom.com/wiki/Icewind_Dale), where tempers run as hot as hearths, and frozen rivers trace the arm of the dale in a network of blue-white tributaries.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp / 170 gpHHonour
@@ -40,14 +40,14 @@ Likely these originated in [Icewind Dale](https://forgottenrealms.fandom.com/wik
 
 The wearer of this item gains:
 
-- **[Winter's Clutches](https://bg3.wiki/wiki/Winter%27s_Clutches_(passive_feature))**: When the wearer deals [Cold](https://bg3.wiki/wiki/Cold) damage, inflict 2 turns of [Encrusted with Frost](https://bg3.wiki/wiki/Encrusted_with_Frost_(condition)) upon the target(s).
+- **[Winter's Clutches](../../features/passive/winters-clutches-passive-feature.md)**: When the wearer deals [Cold](../../core-rules/damage-types/cold.md) damage, inflict 2 turns of [Encrusted with Frost](../../conditions/encrusted-with-frost.md) upon the target(s).
 
 ## Where to find
 
-- [Underdark](https://bg3.wiki/wiki/Underdark): Given by [Glut](https://bg3.wiki/wiki/Glut) for completing [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](https://bg3.wiki/wiki/Esther), north-east of the Trielta Crags waypoint
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) X: -2 Y: -66: On a counter behind a [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature)) and [Water Elemental](https://bg3.wiki/wiki/Water_Elemental) near the entrance
+- [Underdark](../../locations/underdark.md): Given by [Glut](../../creatures/glut.md) for completing [Avenge Glut's Circle](../../quests/avenge-gluts-circle.md)
+- [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -2 Y: -66: On a counter behind a [Lava Elemental (creature)](../../creatures/lava-elemental-creature.md) and [Water Elemental](../../creatures/water-elemental.md) near the entrance
 
 ## Notes
 
-- The gloves given by [Glut](https://bg3.wiki/wiki/Glut) and the ones sold by [Lady Esther](https://bg3.wiki/wiki/Esther) are mutually exclusive: if the party gets one, the other does not appear.
+- The gloves given by [Glut](../../creatures/glut.md) and the ones sold by [Lady Esther](../../creatures/esther.md) are mutually exclusive: if the party gets one, the other does not appear.

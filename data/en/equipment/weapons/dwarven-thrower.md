@@ -77,11 +77,11 @@ The first Dwarven Thrower was created unintentionally. The moment was transcribe
 
 ## Where to find
 
-- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](../../creatures/ferg-drogher.md) near the [Requisitioned Barn](../../locations/requisitioned-barn.md)
 
 ## Notes
 
-- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md). Otherwise Ferg Drogher disappears from the game after the first interaction with him and there is no other opportunity to get the Dwarven Thrower.
+- [Ferg Drogher](../../creatures/ferg-drogher.md) does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md). Otherwise Ferg Drogher disappears from the game after the first interaction with him and there is no other opportunity to get the Dwarven Thrower.
 - As this weapon returns when thrown, it works well with [Tavern Brawler](../../features/passive/tavern-brawler.md) and [Enraged Throw](../../features/actions/enraged-throw.md).
 
 *Notes included from [Dwarven Thrower (passive feature)](../../features/passive/dwarven-thrower-passive-feature.md):*

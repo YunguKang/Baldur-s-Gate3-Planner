@@ -25,13 +25,13 @@ uids:
 
 # Flawed Helldusk Gloves
 
-**Flawed Helldusk Gloves** are a rare pair of [gloves](https://bg3.wiki/wiki/Gloves) that grant +1d4 [Fire](https://bg3.wiki/wiki/Fire) damage to weapon attacks. Unarmed attacks deal +1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and have a chance to inflict [Bleeding](https://bg3.wiki/wiki/Bleeding).
+**Flawed Helldusk Gloves** are a rare pair of [gloves](../other/handwear.md) that grant +1d4 [Fire](../../core-rules/damage-types/fire.md) damage to weapon attacks. Unarmed attacks deal +1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage and have a chance to inflict [Bleeding](../../conditions/bleeding.md).
 
-'Beneath those horrible sounds of... well, let's call it what it was: torment, Beneath the tormented screams I heard this moaning sound like many people in pain, and I heard the ringing of a great hammer. [Carixim's](https://bg3.wiki/wiki/Carixim) forge was close.' - Overheard from the smith [Dammon](https://bg3.wiki/wiki/Dammon)
+'Beneath those horrible sounds of... well, let's call it what it was: torment, Beneath the tormented screams I heard this moaning sound like many people in pain, and I heard the ringing of a great hammer. [Carixim's](../../characters/carixim.md) forge was close.' - Overheard from the smith [Dammon](../../creatures/dammon.md)
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 290 gp
@@ -41,21 +41,21 @@ uids:
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Lesser Infernal Touch](https://bg3.wiki/wiki/Lesser_Infernal_Touch)**: Your weapon attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage. Your unarmed attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, and can possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)).
+- **[Lesser Infernal Touch](../../features/passive/lesser-infernal-touch.md)**: Your weapon attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage. Your unarmed attacks deal an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Crafted by [Dammon](https://bg3.wiki/wiki/Dammon) after giving him a third piece of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Crafted by [Dammon](../../creatures/dammon.md) after giving him a third piece of [Infernal Iron](../../items/other/infernal-iron.md)
 
 ## Notes
 
-- Asking Dammon to create [Flawed Helldusk Armour](https://bg3.wiki/wiki/Flawed_Helldusk_Armour), the [Flawed Helldusk Helmet](https://bg3.wiki/wiki/Flawed_Helldusk_Helmet) or Flawed Helldusk Gloves requires a piece of Infernal Iron for each piece of equipment.
+- Asking Dammon to create [Flawed Helldusk Armour](../armour/flawed-helldusk-armour.md), the [Flawed Helldusk Helmet](../headwear/flawed-helldusk-helmet.md) or Flawed Helldusk Gloves requires a piece of Infernal Iron for each piece of equipment.
 
 ## Bugs
 
-*Bugs included from [Lesser Infernal Touch](https://bg3.wiki/wiki/Lesser_Infernal_Touch):*
+*Bugs included from [Lesser Infernal Touch](../../features/passive/lesser-infernal-touch.md):*
 
-- On Thrown weapon attacks, Lesser Infernal Touch applies both the extra Fire damage meant for weapon attacks and the [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) condition meant for unarmed attacks.
-- The target's [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to resist the Bleeding condition from Lesser Infernal Touch does not appear in the combat log.
+- On Thrown weapon attacks, Lesser Infernal Touch applies both the extra Fire damage meant for weapon attacks and the [Bleeding](../../conditions/bleeding.md) condition meant for unarmed attacks.
+- The target's [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to resist the Bleeding condition from Lesser Infernal Touch does not appear in the combat log.

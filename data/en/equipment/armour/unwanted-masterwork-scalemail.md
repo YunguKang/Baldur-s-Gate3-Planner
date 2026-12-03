@@ -21,7 +21,7 @@ uids:
 
 # Unwanted Masterwork Scalemail
 
-The **Unwanted Masterwork Scalemail** is a rare [Medium Armour](armour.md) which does not limit the wearer's AC's Dexterity bonus. It is part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
+The **Unwanted Masterwork Scalemail** is a rare [Medium Armour](armour.md) which does not limit the wearer's AC's Dexterity bonus. It is part of the [Unwanted set](../sets/unwanted-set.md).
 
 Nothing stings the master blacksmith more than a cancelled commission - not even molten iron. This mail is engraved with the mark of a devillish forgemaster, as well as several curses stamped out in infernal, and hums with diabolic magic.
 
@@ -48,7 +48,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md)
+- [Forge of the Nine](../../locations/forge-of-the-nine.md) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md)
 
 ## Notes
 

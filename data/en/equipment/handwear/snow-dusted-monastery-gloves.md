@@ -25,16 +25,16 @@ properties:
 
 # Snow-Dusted Monastery Gloves
 
-Snow-Dusted Monastery Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Handwear) that add an additional 1d4 Cold damage to the wearer's unarmed atacks. They also grant the ability to cast [Ice Knife](https://bg3.wiki/wiki/Ice_Knife) as a 3rd level spell once per Long Rest.
+Snow-Dusted Monastery Gloves are a rare pair of [Gloves](../other/handwear.md) that add an additional 1d4 Cold damage to the wearer's unarmed atacks. They also grant the ability to cast [Ice Knife](../../spells/level-1/ice-knife.md) as a 3rd level spell once per Long Rest.
 
 Cracking your knuckles in these gloves dislodges puffy drifts of snow from your fingers.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 450 gp
@@ -44,14 +44,14 @@ Cracking your knuckles in these gloves dislodges puffy drifts of snow from your 
 
 The wearer of this item gains:
 
-- **[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Ice Knife](../../spells/level-1/ice-knife.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Chilling Strike](https://bg3.wiki/wiki/Chilling_Strike)**: Your unarmed attacks deal an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage.
+- **[Chilling Strike](../../features/passive/chilling-strike.md)**: Your unarmed attacks deal an additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](../../creatures/entharl-danthelon.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 
-- This is one of five [Monk](https://bg3.wiki/wiki/Monk)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different upcasted 1st-level spell once per long rest. The others are [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle), [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves), [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves), and [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers).
+- This is one of five [Monk](../../classes/monk.md)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different upcasted 1st-level spell once per long rest. The others are [Gloves of Cinder and Sizzle](gloves-of-cinder-and-sizzle.md), [Seraphic Pugilist Gloves](seraphic-pugilist-gloves.md), [Servitor of the Black Hand Gloves](servitor-of-the-black-hand-gloves.md), and [Thunderpalm Strikers](thunderpalm-strikers.md).

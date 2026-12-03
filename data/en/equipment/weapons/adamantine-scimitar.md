@@ -55,7 +55,7 @@ Each cut of this blade shines with the wicked glint of adamantine -- a promise f
   - [Finesse](../weapon-properties/finesse.md)
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 190 gp
@@ -79,7 +79,7 @@ Each cut of this blade shines with the wicked glint of adamantine -- a promise f
 
 ## Where to find
 
-- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged with a [Scimitar Mould](https://bg3.wiki/wiki/Scimitar_Mould) and [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
+- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged with a [Scimitar Mould](../../items/other/scimitar-mould.md) and [Mithral Ore](../../items/consumables/mithral-ore.md)
 
 ## Notes
 

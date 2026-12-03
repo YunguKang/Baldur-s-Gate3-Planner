@@ -53,7 +53,7 @@ The blade of this spear is blackened and melted, leaving a cruel, rugged edge.
   - [Versatile](../weapon-properties/versatile.md)
   - [Thrown](../weapon-properties/thrown.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 330 gp

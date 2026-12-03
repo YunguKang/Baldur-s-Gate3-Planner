@@ -20,13 +20,13 @@ uids:
 
 # Winkling Gloves
 
-**Winkling Gloves** are a Rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that improve the wearer's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) checks.
+**Winkling Gloves** are a Rare pair of [Gloves](../other/handwear.md) that improve the wearer's [Attack Rolls](../../core-rules/attacks.md) and [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) checks.
 
 Good for a winkle in cases of mechanisms, locks, or some bugger who needs killing.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -36,9 +36,9 @@ Good for a winkle in cases of mechanisms, locks, or some bugger who needs killin
 
 The wearer of this item gains:
 
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +1
-- [Attack rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) +1
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +1
+- [Attack rolls](../../core-rules/attacks.md) +1
 
 ## Where to find
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) X: -331 Y: -147: Carried by [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin) in the western-most room on the ground floor or later accompanying the party in the basement during the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -331 Y: -147: Carried by [Zanner Toobin](../../creatures/zanner-toobin.md) in the western-most room on the ground floor or later accompanying the party in the basement during the quest [Save the Gondians](../../quests/save-the-gondians.md)

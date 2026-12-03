@@ -63,7 +63,7 @@ Blood splatters this shield - both inside and out.
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -25 Y: 133: On the ground and against the walls of [Talli's](https://bg3.wiki/wiki/Talli) tent
+- [Last Light Inn](../../locations/last-light-inn.md) X: -25 Y: 133: On the ground and against the walls of [Talli's](../../creatures/talli.md) tent
 
 ## Notes
 

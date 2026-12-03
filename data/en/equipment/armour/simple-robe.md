@@ -59,7 +59,7 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 # Variant
 
-**Simple Robe** is a common piece of [Clothing](clothing.md) unique to [Gale](https://bg3.wiki/wiki/Gale).
+**Simple Robe** is a common piece of [Clothing](clothing.md) unique to [Gale](../../creatures/gale.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 
@@ -77,14 +77,14 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 ## Where to find
 
-- Worn by [Gale](https://bg3.wiki/wiki/Gale)
+- Worn by [Gale](../../creatures/gale.md)
 
 # Variant
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Simple Robe** is a common piece of [Clothing](clothing.md). This variant is found among the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist).
+**Simple Robe** is a common piece of [Clothing](clothing.md). This variant is found among the [Flaming Fists](../../lore/flaming-fist.md).
 
 Crafted with care, this robe will protect you from the elements. It won't do much against a sword's thrust, though.
 

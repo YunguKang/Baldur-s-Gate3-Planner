@@ -22,21 +22,21 @@ properties:
 
 # The Real Sparky Sparkswall
 
-The Real Sparky Sparkswall is an uncommon [Shield](https://bg3.wiki/wiki/Shields) that allows the wearer to create a [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura).
+The Real Sparky Sparkswall is an uncommon [Shield](../other/shields-equipment.md) that allows the wearer to create a [Lightning Aura](../../features/actions/lightning-aura.md).
 
-'Is there anything as beautiful as lightning striking all around you?' [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck said, letting lightning strike all around them.
+'Is there anything as beautiful as lightning striking all around you?' [Yrre](../../creatures/yrre.md) the Sparkstruck said, letting lightning strike all around them.
 
 ## Properties
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 2.7 kg (5.4 lb)
 - Price: 70 gp
@@ -46,8 +46,8 @@ The Real Sparky Sparkswall is an uncommon [Shield](https://bg3.wiki/wiki/Shields
 
 The wearer of this item gains:
 
-- **[Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura) (Action)**: Consume 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) and release a blast of electricity that damages and [Jolts](https://bg3.wiki/wiki/Jolted_(Condition)) nearby enemies. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Lightning Aura](../../features/actions/lightning-aura.md) (Action)**: Consume 3 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) and release a blast of electricity that damages and [Jolts](https://bg3.wiki/wiki/Jolted_(Condition)) nearby enemies. (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -695 Y: 420: In a locked and trapped chest
+- [Grymforge](../../locations/grymforge.md) X: -695 Y: 420: In a locked and trapped chest

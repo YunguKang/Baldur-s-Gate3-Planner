@@ -26,7 +26,7 @@ uids:
 
 Penumbral Armour is a rare Light [Armour](armour.md) that enhances [Stealth](../../core-rules/skills/stealth.md) when the wearer is [Obscured](../../core-rules/obscurity.md).
 
-One of the Relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Kitted out though they were for escape, the older siblings had a horrible time encouraging their younger brothers and sisters, who at the crux were frightened of what their mother would do to them should they be caught.
+One of the Relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. Kitted out though they were for escape, the older siblings had a horrible time encouraging their younger brothers and sisters, who at the crux were frightened of what their mother would do to them should they be caught.
 
 ## Properties
 

@@ -76,11 +76,11 @@ Fashioned from the hard, unforgiving trunk of an oak, this club still retains th
 
 **[Ironwood Harmony](../../conditions/ironwood-harmony.md)**
 
-- Deals an additional 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage while imbued with the druidic magic of [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)).
+- Deals an additional 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage while imbued with the druidic magic of [Shillelagh](../../conditions/shillelagh-condition.md).
 
 ## Where to find
 
-- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 40 Y: 60: Carried by by the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 40 Y: 60: Carried by by the [Shadow-Cursed Shambling Mound](../../creatures/shadow-cursed-shambling-mound.md)
 
 ## Bugs
 

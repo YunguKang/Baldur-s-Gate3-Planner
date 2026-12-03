@@ -38,9 +38,9 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -124 Y: 827: Given by [Sarin](https://bg3.wiki/wiki/Sarin)
+- [Lower City Sewers](../../locations/lower-city-sewers.md) X: -124 Y: 827: Given by [Sarin](../../creatures/sarin.md)
 
 ## Notes
 
-- The party must return [Sarin's Skull](https://bg3.wiki/wiki/Sarin's_Skull) to her body.
+- The party must return [Sarin's Skull](../../items/other/sarins-skull.md) to her body.
 - Prior to Patch 6 this item was called "Magic Amulet".

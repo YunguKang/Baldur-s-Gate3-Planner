@@ -22,14 +22,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Oathbreaker Knight Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear), worn by the Oathbreaker Knight.
+**Oathbreaker Knight Gloves** are a common pair of [Gloves](../other/handwear.md), worn by the Oathbreaker Knight.
 
 Made from steel hammered thin, these gauntlets are a fine investment for any warrior.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 40 gp
@@ -37,4 +37,4 @@ Made from steel hammered thin, these gauntlets are a fine investment for any war
 
 ## Notes
 
-- This pair of gloves is visually similar to the armor worn by [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight), but it is both visually different and does not appear in the Oathbreaker's equipment entry.
+- This pair of gloves is visually similar to the armor worn by [Oathbreaker Knight](../../creatures/oathbreaker-knight.md), but it is both visually different and does not appear in the Oathbreaker's equipment entry.

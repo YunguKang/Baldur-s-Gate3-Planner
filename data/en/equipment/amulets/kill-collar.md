@@ -32,11 +32,11 @@ Smells a bit rusty, but looks stylish nonetheless.
 
 ## Where to find
 
-- Carried by [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin) in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), [Lower City](../../locations/lower-city.md)
+- Carried by [Zanner Toobin](../../creatures/zanner-toobin.md) in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), [Lower City](../../locations/lower-city.md)
 
 ## Notes
 
 - Despite wearing the collars, no other Gondian will drop one.
-- If a character has this collar equipped, is within the Lower Foundry area of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), and a Black Fist's [Motivator](https://bg3.wiki/wiki/Motivator) is allowed to activate then the character wearing the collar will explode and be instantly killed. If a Motivator is allowed to activate under any other circumstances then the collar will instead be replaced with an unequippable [Destroyed Kill Collar](destroyed-kill-collar.md).
+- If a character has this collar equipped, is within the Lower Foundry area of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), and a Black Fist's [Motivator](../../items/other/motivator.md) is allowed to activate then the character wearing the collar will explode and be instantly killed. If a Motivator is allowed to activate under any other circumstances then the collar will instead be replaced with an unequippable [Destroyed Kill Collar](destroyed-kill-collar.md).
 
 - Despite the Gondians having a visible model of a collar this item has no model for the player.

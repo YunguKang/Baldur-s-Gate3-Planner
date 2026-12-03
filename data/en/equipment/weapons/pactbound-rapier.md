@@ -75,7 +75,7 @@ A summonable rapier granted by a warlock's patron. Its surface crackles with int
 
 ## Where to find
 
-- Summoned via Warlock's [Pact of the Blade: Rapier](https://bg3.wiki/wiki/Pact_of_the_Blade:_Rapier)
+- Summoned via Warlock's [Pact of the Blade: Rapier](../../features/actions/pact-of-the-blade-rapier.md)
 
 ## Bugs
 

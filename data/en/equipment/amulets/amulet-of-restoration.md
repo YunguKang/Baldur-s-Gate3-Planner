@@ -42,5 +42,5 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
 - [The Counting House](../../locations/the-counting-house.md) X: -85 Y: -185: In a chest titled 'Private Stash', in the eastern room down the very first flight of stairs

@@ -86,7 +86,7 @@ The Blood of Lathander is a legendary **+ 3** [Mace](../other/maces.md) found th
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1068 Y: -779: On a locked altar in the [Secret Chamber](https://bg3.wiki/wiki/Secret_Chamber)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1068 Y: -779: On a locked altar in the [Secret Chamber](../../locations/secret-chamber.md)
 
 ## Notes
 
@@ -106,9 +106,9 @@ The Blood of Lathander is a legendary **+ 3** [Mace](../other/maces.md) found th
 - Unlike [Light](../../conditions/light-condition.md), the Lathander's Light condition works even when wielding a ranged weapon.
 - The light emitted by Lathander's Light has the following properties:
   - It does not apply to allies, meaning you won't blind your own summoned undead.
-  - It dispels the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)), removing the need to equip a [Torch](torch.md).
+  - It dispels the [Shadow Curse](../../conditions/shadow-curse-condition.md), removing the need to equip a [Torch](torch.md).
   - It enables effects that require the target be illuminated, such as applying the damage from the [Callous Glow Ring](../rings/callous-glow-ring.md).
-  - It *is* considered sunlight for the purpose of triggering [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity_(condition)) but *is not* for [Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity).
+  - It *is* considered sunlight for the purpose of triggering [Sunlight Hypersensitivity](../../conditions/sunlight-hypersensitivity-condition.md) but *is not* for [Sunlight Sensitivity](../../features/passive/sunlight-sensitivity.md).
   - It applies to neutral creatures (including neutral [Undead](../../races/undead.md)), potentially making them hostile.
 
 ## Bugs

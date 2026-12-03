@@ -21,14 +21,14 @@ uids:
 
 # Gauntlets of Surging Accuracy
 
-Gauntlets of Surging Accuracy are a rare pair of [gloves](https://bg3.wiki/wiki/Handwear) that give the wearer a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for the rest of their turn when using [Action Surge](https://bg3.wiki/wiki/Action_Surge).
+Gauntlets of Surging Accuracy are a rare pair of [gloves](../other/handwear.md) that give the wearer a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) for the rest of their turn when using [Action Surge](../../features/actions/action-surge.md).
 
 Made from steel hammered thin, these gauntlets are a fine investment for any warrior.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp / 380 gpHHonour
@@ -38,14 +38,14 @@ Made from steel hammered thin, these gauntlets are a fine investment for any war
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Surge Accuracy](https://bg3.wiki/wiki/Surge_Accuracy)**: When you use [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)), gain a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) for the rest of your turn.
+- **[Surge Accuracy](../../features/passive/surge-accuracy.md)**: When you use [Action Surge](../../conditions/action-surge-condition.md), gain a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) for the rest of your turn.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](../../creatures/lann-tarv.md) on the main floor
 
 ## Notes
 
-- [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell) must be convinced to give additional aid in finding Ketheric's relic.
+- [Disciple Z'rell](../../creatures/zrell.md) must be convinced to give additional aid in finding Ketheric's relic.

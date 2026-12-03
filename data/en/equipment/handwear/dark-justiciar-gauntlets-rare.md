@@ -22,15 +22,15 @@ uids:
 
 # Dark Justiciar Gauntlets (Rare)
 
-> See also: [Dark Justiciar Gauntlets (Uncommon)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))
+> See also: [Dark Justiciar Gauntlets (Uncommon)](dark-justiciar-gauntlets-uncommon.md)
 
-The [Dark Justiciar Gauntlets](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets) are a rare pair of [Gloves](https://bg3.wiki/wiki/Handwear) that cause weapon attacks to deal an additional 1d4 Necrotic damage. They also grant better Strength [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and allow the wearer to cast [Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness) once per turn.
+The [Dark Justiciar Gauntlets](../../disambiguation/dark-justiciar-gauntlets.md) are a rare pair of [Gloves](../other/handwear.md) that cause weapon attacks to deal an additional 1d4 Necrotic damage. They also grant better Strength [Saving Throws](../../core-rules/saving-throws.md) and allow the wearer to cast [Beckoning Darkness](../../spells/level-4/beckoning-darkness.md) once per turn.
 
-The grip of darkness is a fear felt by many. The grip of a [Dark Justiciar's](https://bg3.wiki/wiki/Dark_Justiciar) Gauntlets is a sacred fear reserved for an unfortunate few.
+The grip of darkness is a fear felt by many. The grip of a [Dark Justiciar's](../../races/dark-justiciar.md) Gauntlets is a sacred fear reserved for an unfortunate few.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 290 gp
@@ -40,18 +40,18 @@ The grip of darkness is a fear felt by many. The grip of a [Dark Justiciar's](ht
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness) (Bonus Action)**: Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+- **[Beckoning Darkness](../../spells/level-4/beckoning-darkness.md) (Bonus Action)**: Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
-- **[Umbral Attack](https://bg3.wiki/wiki/Umbral_Attack)**: Your weapon attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- **[Umbral Attack](../../features/passive/umbral-attack.md)**: Your weapon attacks deal an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Rewarded to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) for killing the [Nightsong](https://bg3.wiki/wiki/Aylin)
+- [Shadowfell](../../locations/shadowfell.md) X: -604 Y: -1431: Rewarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
 
 ## Notes
 
-*Notes included from [Umbral Attack](https://bg3.wiki/wiki/Umbral_Attack):*
+*Notes included from [Umbral Attack](../../features/passive/umbral-attack.md):*
 
-- Umbral Attack also works on [Throw](https://bg3.wiki/wiki/Throw) attacks.
+- Umbral Attack also works on [Throw](../../features/actions/throw.md) attacks.

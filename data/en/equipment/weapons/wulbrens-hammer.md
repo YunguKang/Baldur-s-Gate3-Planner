@@ -73,8 +73,8 @@ Wulbren's Hammer is an uncommon +1 [Light Hammer](../other/light-hammers.md) tha
 
 ## Where to find
 
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 575 Y: -647: On a table up the ladder in [the Warden's](../../creatures/the-warden.md) room
+- [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) X: 575 Y: -647: On a table up the ladder in [the Warden's](../../creatures/the-warden.md) room
 
 ## Notes
 
-- This weapon can be given to [Wulbren Bongle](../../creatures/wulbren-bongle.md) as part of [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren), in which case he recognizes it and rejoices at getting it back.
+- This weapon can be given to [Wulbren Bongle](../../creatures/wulbren-bongle.md) as part of [Rescue Wulbren](../../quests/rescue-wulbren.md), in which case he recognizes it and rejoices at getting it back.

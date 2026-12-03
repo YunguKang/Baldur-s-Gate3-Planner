@@ -22,7 +22,7 @@ uids:
 
 Eversight Ring is an uncommon [Ring](../other/rings.md) that imparts immunity to [Blindness](../../conditions/blinded.md) upon the wearer.
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Paranoid by nature, Duerra had erected a vast array of biting, blasting, blinding traps and safeguards to keep her enemies from gaining her sanctum.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. Paranoid by nature, Duerra had erected a vast array of biting, blasting, blinding traps and safeguards to keep her enemies from gaining her sanctum.
 
 Of course, this also meant her children were sealed in with her by those same deadly measures.
 

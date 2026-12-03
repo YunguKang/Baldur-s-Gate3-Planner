@@ -26,7 +26,7 @@ properties:
 
 The Speedy Lightfeet are a pair of rare [Boots](../other/footwear.md) that allow the wearer to gain [Lightning Charges](../../conditions/lightning-charges.md) when [Dashing](../../features/actions/dash.md) in combat.
 
-It is said the Speedy Lightfeet were the first of many lightning inventions made by [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck. The boots' old, frayed edges zap and crackle with even the slightest movement.
+It is said the Speedy Lightfeet were the first of many lightning inventions made by [Yrre](../../creatures/yrre.md) the Sparkstruck. The boots' old, frayed edges zap and crackle with even the slightest movement.
 
 ## Properties
 
@@ -34,7 +34,7 @@ It is said the Speedy Lightfeet were the first of many lightning inventions made
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 2 kg (4 lb)
 - Price: 240 gp
@@ -54,7 +54,7 @@ The wearer of this item gains:
 
 ## Notes
 
-- The Speedy Lightfeet may appear ideal for [rogues](../../classes/rogue.md), [barbarians](../../classes/barbarian.md), and [monks](../../classes/monk.md), but rogues and monks do not gain [medium armour proficiency](../../core-rules/proficiency.md) from their class, and barbarians and monks lose the benefits of their respective [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence) trait if wearing medium armour.
+- The Speedy Lightfeet may appear ideal for [rogues](../../classes/rogue.md), [barbarians](../../classes/barbarian.md), and [monks](../../classes/monk.md), but rogues and monks do not gain [medium armour proficiency](../../core-rules/proficiency.md) from their class, and barbarians and monks lose the benefits of their respective [Unarmoured Defence](../../disambiguation/unarmoured-defence.md) trait if wearing medium armour.
 
 *Notes included from [Speedy Sparks](../../features/passive/speedy-sparks.md):*
 

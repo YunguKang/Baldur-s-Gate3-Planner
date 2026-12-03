@@ -42,4 +42,4 @@ Timid, god-fearing Cat Burroughs was dizzyingly happy when an angel courted her 
 
 The wearer of this item gains:
 
-- **[Bolstering Critical](https://bg3.wiki/wiki/Bolstering_Critical)**: When scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, wearer gains 15 [temporary hit points](../../core-rules/hit-points.md).
+- **[Bolstering Critical](../../features/passive/bolstering-critical.md)**: When scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, wearer gains 15 [temporary hit points](../../core-rules/hit-points.md).

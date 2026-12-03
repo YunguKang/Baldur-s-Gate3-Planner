@@ -38,10 +38,10 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -67 Y: -73: Worn by [Akabi](https://bg3.wiki/wiki/Akabi), the [Djinni](../../creatures/djinni.md)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -67 Y: -73: Worn by [Akabi](../../creatures/akabi.md), the [Djinni](../../creatures/djinni.md)
 
 ## Notes
 
-- Mage Hand from this ring does not have an interaction with the [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers). It cannot be cast as a bonus action.
+- Mage Hand from this ring does not have an interaction with the [Hr'a'cknir Bracers](../handwear/hracknir-bracers.md). It cannot be cast as a bonus action.
 - Mage Hand from this ring does not benefit from [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) [Mage Hand Legerdemain](../../features/passive/mage-hand-legerdemain.md).
 - It is possible to use the ring's variant of Mage Hand as a second summon in addition to the Mage Hand from any class's spell list.

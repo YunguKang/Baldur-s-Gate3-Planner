@@ -29,4 +29,4 @@ Slightly tarnished, and opened with a mere flick of the thumb.
 
 ## Where to find
 
-- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) X: -262 Y: -60: in the ashes of the fireplace on the ground floor
+- [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) X: -262 Y: -60: in the ashes of the fireplace on the ground floor

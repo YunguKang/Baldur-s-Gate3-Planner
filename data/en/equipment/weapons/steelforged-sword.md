@@ -67,4 +67,4 @@ Though the grip's leather is old and crusty, it shows no signs of wear, and not 
 ## Where to find
 
 - [Blighted Village](../../meta/blighted-village.md) X: -435 Y: -371: In Sampson's locked chest in the [Blacksmith's Forge](../../meta/blighted-village.md)
-- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](https://bg3.wiki/wiki/Koll_(kobold))
+- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](../../creatures/koll-kobold.md)

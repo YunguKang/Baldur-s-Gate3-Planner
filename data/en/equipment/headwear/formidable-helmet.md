@@ -40,4 +40,4 @@ The wearer of this item gains:
 ## Where to find
 
 - [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -372 Y: -1671: on top of a rack inside the Armoury
-- [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) X: -68 Y: -33: on the second floor, sitting on a shelf
+- [Central Watch Tower](../../locations/central-watch-tower.md) X: -68 Y: -33: on the second floor, sitting on a shelf

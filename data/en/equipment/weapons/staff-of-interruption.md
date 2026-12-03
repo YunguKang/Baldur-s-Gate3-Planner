@@ -70,8 +70,8 @@ This staff hums with a disruptive arcane energy that drives nearby spellcasters 
 
 ## Where to find
 
-- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) at X: -55 Y: -1470: Rewarded by [Mayrina](https://bg3.wiki/wiki/Mayrina) after finishing the quest [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) at X: -55 Y: -1470: Given by [Adrielle](../../creatures/adrielle.md), if [Mayrina](https://bg3.wiki/wiki/Mayrina) is a captive of the Hag after accepting the quest to kill the Hag
+- [Old Garlow's Place](../../locations/old-garlows-place.md) at X: -55 Y: -1470: Rewarded by [Mayrina](../../creatures/mayrina.md) after finishing the quest [Help the Hag Survivors](../../quests/help-the-hag-survivors.md)
+- [Old Garlow's Place](../../locations/old-garlows-place.md) at X: -55 Y: -1470: Given by [Adrielle](../../creatures/adrielle.md), if [Mayrina](../../creatures/mayrina.md) is a captive of the Hag after accepting the quest to kill the Hag
 
 ## Bugs
 

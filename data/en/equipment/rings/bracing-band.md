@@ -38,11 +38,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Rewarded by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) after returning her boots in the quest [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Rewarded by [Sergeant Thrinn](../../creatures/elenna-thrinn.md) after returning her boots in the quest [Find the Missing Boots](../../quests/find-the-missing-boots.md)
 
 ## Notes
 
-- This is one of two possible rewards for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), the other being [Armour of Uninhibited Kushigo](../armour/armour-of-uninhibited-kushigo.md).
+- This is one of two possible rewards for [Find the Missing Boots](../../quests/find-the-missing-boots.md), the other being [Armour of Uninhibited Kushigo](../armour/armour-of-uninhibited-kushigo.md).
 
 *Notes included from [Personal Space](../../features/passive/personal-space.md):*
 
@@ -52,5 +52,5 @@ The wearer of this item gains:
   - [Mobile Flourish (Ranged)](../../features/actions/mobile-flourish-ranged.md) and [Mobile Flourish (Melee)](../../features/actions/mobile-flourish-melee.md)
   - [Flurry of Blows: Push](../../features/actions/flurry-of-blows-push.md)
   - [Bull Rush](../../features/actions/bull-rush.md)
-  - [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)
+  - [Arrow of Roaring Thunder](../../items/consumables/arrow-of-roaring-thunder.md)
   - And any other action that pushes or pulls

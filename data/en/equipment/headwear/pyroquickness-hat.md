@@ -33,7 +33,7 @@ Merely holding the circlet makes your skin flush, filling you with determination
 - [Helmets](../other/headwear.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp
@@ -53,13 +53,13 @@ The wearer of this item gains:
 
 - [See Invisibility](../../spells/level-2/see-invisibility.md) or [Faerie Fire](../../spells/level-1/faerie-fire.md) can be used to see the invisible chest.
 - The [Helldusk Armour](../armour/helldusk-armour.md) or [Wet](../../conditions/wet.md) condition can negate the self-burning effect on the wearer while still allowing them to receive the extra bonus action.
-- The description and uid reference a circlet, as this item was adapted from the [Circlet of Fire](https://bg3.wiki/wiki/Circlet_of_Fire)
+- The description and uid reference a circlet, as this item was adapted from the [Circlet of Fire](circlet-of-fire.md)
 
 *Notes included from [Fiery Return](../../features/passive/fiery-return.md):*
 
 - The conditions for activating Fiery Return are to deal fire damage with a non-cantrip spell *or* a melee spell attack roll.
   - Attacks with a [Flame Blade](../../spells/level-2/flame-blade.md) conjured by the druid spell count as melee spell attacks, so they trigger Fiery Return. However, this is not true of a Flame Blade summoned by a [mephistopheles tiefling's](https://bg3.wiki/wiki/Mephistopheles_tiefling) racial feature or a permanent Flame Blade acquired through the exploit described [here](../../spells/level-2/flame-blade.md).
-  - The [Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) can turn ranged spell attacks into melee spell attacks, so cantrips like [Fire Bolt](../../spells/level-0/fire-bolt.md) *can* trigger Fiery Return when paired with the gloves.
+  - The [Daredevil Gloves](../handwear/daredevil-gloves.md) can turn ranged spell attacks into melee spell attacks, so cantrips like [Fire Bolt](../../spells/level-0/fire-bolt.md) *can* trigger Fiery Return when paired with the gloves.
 
 ## Bugs
 

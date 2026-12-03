@@ -29,7 +29,7 @@ This ring is forged from a smooth, alien metal, capped with eyes of emerald that
 - [Rings](../other/rings.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 70 gp
@@ -43,10 +43,10 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Offered by [Omeluum](../../creatures/omeluum.md) upon completion of the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 144 Y: 29: Offered by [Omeluum](../../creatures/omeluum.md) upon completion of the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 
 - Although offered by Omeluum, it does not do so for free. The player character must [persuade](../../core-rules/skills/persuasion.md) or [intimidate](../../core-rules/skills/intimidation.md) it, or pay for it; either with gold or by trading a story or information about the [Nautiloid](../../locations/nautiloid.md). It is also possible to pickpocket the ring, once it becomes available.
 - This ring was originally called the *Ring of Psionic Protection* in [Early Access](../../meta/early-access.md). It blocked the use of [Illithid powers](../../features/illithid-powers/illithid-powers.md) for the wearer.
-- This ring is particularly useful in Act One as it grants advantage on the saving throws against the [Luring Song](https://bg3.wiki/wiki/Luring_Song) of the [Harpies](https://bg3.wiki/wiki/Harpy_(creature)).
+- This ring is particularly useful in Act One as it grants advantage on the saving throws against the [Luring Song](../../features/actions/luring-song.md) of the [Harpies](../../creatures/harpy-creature.md).

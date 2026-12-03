@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Jungle](https://bg3.wiki/wiki/Jungle) X: -1566 Y: -1522: In a backpack
+- [Jungle](../../locations/jungle.md) X: -1566 Y: -1522: In a backpack
 
 ## Notes
 
@@ -49,7 +49,7 @@ The wearer of this item gains:
 - A character with Quickening Incantation condition cannot cast illusion or enchantment spells that turn as an action anymore, only as a bonus action.
   - Spells from other schools of magic may still be cast using their regular costs.
 - The Quickening Incantation loses duration at the start of the turn, so an Opportunity Attack does not give a character this condition for their next turn.
-- Illusion Quickening also works for illusion or enchantment spell scrolls, including [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit) which effectively counts as a [Disguise Self](../../spells/level-1/disguise-self.md) scroll.
+- Illusion Quickening also works for illusion or enchantment spell scrolls, including [Disguise Kit](../../items/consumables/disguise-kit.md) which effectively counts as a [Disguise Self](../../spells/level-1/disguise-self.md) scroll.
 
 ## Bugs
 

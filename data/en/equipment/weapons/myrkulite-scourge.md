@@ -75,18 +75,18 @@ A browning piece of brain sticks stubbornly to one of the spikes.
 
 ## Where to find
 
-- [Moonrise Towers](../../locations/moonrise-towers.md) X: -162 Y: -203: Carried by [Radija](https://bg3.wiki/wiki/Radija) on the [first floor](../../locations/moonrise-towers.md)
-- [Moonrise Towers Rooftop](https://bg3.wiki/wiki/Moonrise_Towers_Rooftop) X: -146 Y: -213: Carried by [Susdera](https://bg3.wiki/wiki/Susdera) on the [rooftop](https://bg3.wiki/wiki/Moonrise_Towers_Rooftop)
-- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 727 Y: 41: Carried by [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) in the [barracks](../../locations/mind-flayer-colony.md)
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 597 Y: -655: Carried by [Sarabayle](https://bg3.wiki/wiki/Sarabayle) after [confronting Ketheric Thorm](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers#Confronting_Ketheric)
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 596 Y: -651: Carried by [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee) after [confronting Ketheric Thorm](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers#Confronting_Ketheric)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -162 Y: -203: Carried by [Radija](../../creatures/radija.md) on the [first floor](../../locations/moonrise-towers.md)
+- [Moonrise Towers Rooftop](../../locations/moonrise-towers-rooftop.md) X: -146 Y: -213: Carried by [Susdera](../../creatures/susdera.md) on the [rooftop](../../locations/moonrise-towers-rooftop.md)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 727 Y: 41: Carried by [Kressa Bonedaughter](../../creatures/kressa-bonedaughter.md) in the [barracks](../../locations/mind-flayer-colony.md)
+- [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) X: 597 Y: -655: Carried by [Sarabayle](../../creatures/sarabayle.md) after [confronting Ketheric Thorm](../../quests/infiltrate-moonrise-towers.md)
+- [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) X: 596 Y: -651: Carried by [Willinx Jindlebee](../../creatures/willinx-jindlebee.md) after [confronting Ketheric Thorm](../../quests/infiltrate-moonrise-towers.md)
 
 ## Notes
 
 *Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](../handwear/gloves-of-power.md), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
 ## Bugs
 
@@ -95,4 +95,4 @@ A browning piece of brain sticks stubbornly to one of the spikes.
 
 *Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
-- As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.
+- As [Horde Breaker (Melee)](../../features/actions/horde-breaker-melee.md) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

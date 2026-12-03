@@ -65,4 +65,4 @@ Even the ornamentation at the base of this spear's head is honed to a razor edge
 
 ## Where to find
 
-- Carried by [Dream Guardians](../../creatures/dream-guardian.md) or [Breaker of War](https://bg3.wiki/wiki/Breaker_of_War) in the final fight scenario
+- Carried by [Dream Guardians](../../creatures/dream-guardian.md) or [Breaker of War](../../creatures/breaker-of-war.md) in the final fight scenario

@@ -75,7 +75,7 @@ Shiver me timbers, this be a devilishly nasty blade.
 
 ## Where to find
 
-- [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) X: -2339 Y: -127: Carried by the real [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly) in the basement
+- [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) X: -2339 Y: -127: Carried by the real [Captain Grisly](../../creatures/quenora-grisly.md) in the basement
 
 ## Bugs
 

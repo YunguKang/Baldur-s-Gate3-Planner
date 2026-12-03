@@ -38,4 +38,4 @@ The insides of this hat have clasps, not for gloves or cards, but rather for a p
 
 The wearer of this item gains:
 
-- **[Slippery Slapsticky](https://bg3.wiki/wiki/Slippery_Slapsticky)**: When knocked [Prone](../../conditions/prone.md), a hostile creature with an [Intelligence](../../core-rules/abilities/intelligence.md) of 5 or more within 9 m (30 ft) of user must succeed a Wisdom [Saving Throw](../../core-rules/saving-throws.md) or become stricken with [Laughter](../../conditions/hideous-laughter.md).
+- **[Slippery Slapsticky](../../features/passive/slippery-slapsticky.md)**: When knocked [Prone](../../conditions/prone.md), a hostile creature with an [Intelligence](../../core-rules/abilities/intelligence.md) of 5 or more within 9 m (30 ft) of user must succeed a Wisdom [Saving Throw](../../core-rules/saving-throws.md) or become stricken with [Laughter](../../conditions/hideous-laughter.md).

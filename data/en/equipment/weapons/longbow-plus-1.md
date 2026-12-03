@@ -62,6 +62,6 @@ Carved enchantments span the length of this supple bow.
 
 ## Where to find
 
-- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat the Trader](../../creatures/grat.md)
 - [Shattered Sanctum](../../locations/shattered-sanctum.md): Sold by [Roah Moonglow](../../creatures/roah-moonglow.md)
-- [Zhentarim Hideout](../../locations/zhentarim-basement.md): Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Hideout](../../locations/zhentarim-basement.md): Sold by [Brem](../../creatures/brem.md) after completing [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)

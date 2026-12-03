@@ -63,7 +63,7 @@ Once there was a man who dreamed of unlocking every bit of his potential. It ups
 
 **The holder of this item gains:**
 
-- **[Liberated Spellcasting](https://bg3.wiki/wiki/Liberated_Spellcasting)**: When you kill a creature, you can cast a Level 1 spell without expending a [spell slot](../../spells/spells.md).
+- **[Liberated Spellcasting](../../features/passive/liberated-spellcasting.md)**: When you kill a creature, you can cast a Level 1 spell without expending a [spell slot](../../spells/spells.md).
 
 ### Weapon actions
 
@@ -75,6 +75,6 @@ Once there was a man who dreamed of unlocking every bit of his potential. It ups
 
 ## Notes
 
-*Notes included from [Liberated Spellcasting](https://bg3.wiki/wiki/Liberated_Spellcasting):*
+*Notes included from [Liberated Spellcasting](../../features/passive/liberated-spellcasting.md):*
 
 - Level 1 spells can be upcasted without expending a higher level spell slot, even if the caster has no spell slots remaining for that level.

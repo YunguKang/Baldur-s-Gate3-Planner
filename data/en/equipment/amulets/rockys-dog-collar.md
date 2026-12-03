@@ -31,8 +31,8 @@ Smells a bit rusty, but looks stylish nonetheless
 
 ## Where to find
 
-- [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum) X: 1207 Y: 797: Carried by [Houndmaster Pol](https://bg3.wiki/wiki/Pol)
+- [Durinbold Mausoleum](../../locations/durinbold-mausoleum.md) X: 1207 Y: 797: Carried by [Houndmaster Pol](../../creatures/pol.md)
 
 ## Notes
 
-- Belonged to [Rocky](https://bg3.wiki/wiki/Rocky) when he lived.
+- Belonged to [Rocky](../../creatures/rocky.md) when he lived.

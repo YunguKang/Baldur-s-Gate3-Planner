@@ -45,9 +45,9 @@ The wearer of this item gains:
 ## Where to find
 
 - [The Counting House](../../locations/the-counting-house.md) X: -711 Y: 864: In the [High Security Vault nº1](../../locations/the-counting-house.md)
-- [Rivington](../../locations/rivington.md) X: 44 Y: -97: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 44 Y: -97: Sold by [Ferg Drogher](../../creatures/ferg-drogher.md) near the [Requisitioned Barn](../../locations/requisitioned-barn.md)
 
 ## Notes
 
 - The cloak is part of Ferg Drogher's special stock, which requires a [Persuasion](../../core-rules/skills/persuasion.md) check to be accessed. He does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed [The Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md), in which case no persuasion check is needed.
-- This type of cloak was [also available in Baldur's Gate 1 & 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games). It did not allow for direct control of other characters, but unlike most charms would not result in hostilities after the effect wears off and could be used on many creatures that were otherwise unaffected by charms like undead.
+- This type of cloak was [also available in Baldur's Gate 1 & 2](../../lists/list-of-references-to-previous-baldurs-gate-games.md). It did not allow for direct control of other characters, but unlike most charms would not result in hostilities after the effect wears off and could be used on many creatures that were otherwise unaffected by charms like undead.

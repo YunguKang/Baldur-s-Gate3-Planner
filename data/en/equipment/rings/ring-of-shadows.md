@@ -39,7 +39,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows) X: 76 Y: 37: Rewarded by [Oliver](https://bg3.wiki/wiki/Oliver), for playing both rounds of hide and seek with him (regardless of winning or losing)
+- [House in Deep Shadows](../../locations/house-in-deep-shadows.md) X: 76 Y: 37: Rewarded by [Oliver](../../creatures/oliver.md), for playing both rounds of hide and seek with him (regardless of winning or losing)
 
 ## Notes
 

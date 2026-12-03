@@ -83,8 +83,8 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -13 Y: 202: Carried by [Iron Consul Mian](https://bg3.wiki/wiki/Mian)
-- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -10 Y: 212: Carried by [Iron Consul Nuff](https://bg3.wiki/wiki/Nuff)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -13 Y: 202: Carried by [Iron Consul Mian](../../creatures/mian.md)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -10 Y: 212: Carried by [Iron Consul Nuff](../../creatures/nuff.md)
 
 ## Bugs
 

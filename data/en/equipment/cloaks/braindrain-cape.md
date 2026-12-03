@@ -40,7 +40,7 @@ More and more that life distances itself like some other world. A dream world ma
 
 The wearer of this item gains:
 
-- **[Mental Debilitation](https://bg3.wiki/wiki/Mental_Debilitation)**: When the wearer succeeds a [Saving Throw](../../core-rules/saving-throws.md) against any foe's spells or actions, that foe gains [Mental Fatigue](../../conditions/mental-fatigue.md).
+- **[Mental Debilitation](../../features/passive/mental-debilitation.md)**: When the wearer succeeds a [Saving Throw](../../core-rules/saving-throws.md) against any foe's spells or actions, that foe gains [Mental Fatigue](../../conditions/mental-fatigue.md).
 
 ## Notes
 

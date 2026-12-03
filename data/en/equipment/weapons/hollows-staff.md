@@ -73,7 +73,7 @@ This staff was wielded by Thibault Hollow, a supremely talented necromancer nota
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -82 Y: -33: Carried by [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -82 Y: -33: Carried by [Lucretious](../../creatures/lucretious.md)
 
 ## Notes
 
@@ -86,7 +86,7 @@ This staff was wielded by Thibault Hollow, a supremely talented necromancer nota
   - [Toll the Dead](../../spells/level-0/toll-the-dead.md)
   - [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
   - [Blindness](../../spells/level-2/blindness.md)
-  - [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel's_Ray_of_Sickness)
+  - [Ethel's Ray of Sickness](../../spells/level-2/ethels-ray-of-sickness.md)
   - [Bestow Curse](../../spells/level-3/bestow-curse.md)
   - [Paralyzing Ray](../../spells/level-3/paralyzing-ray.md)
   - [Ray of Fear](../../spells/level-3/ray-of-fear.md)

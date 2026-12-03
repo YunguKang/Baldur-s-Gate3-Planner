@@ -52,11 +52,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Hope](../../locations/house-of-hope.md) X: -6478 Y: 2993: Worn by [Haarlep](https://bg3.wiki/wiki/Haarlep) in the [Boudoir](../../locations/house-of-hope.md)
+- [House of Hope](../../locations/house-of-hope.md) X: -6478 Y: 2993: Worn by [Haarlep](../../creatures/haarlep.md) in the [Boudoir](../../locations/house-of-hope.md)
 
 ## Notes
 
-- Along with the rest of the Helldusk Set, these gloves are said to have been made by [Carixim](https://bg3.wiki/wiki/Carixim).
+- Along with the rest of the Helldusk Set, these gloves are said to have been made by [Carixim](../../characters/carixim.md).
 
 ## Bugs
 

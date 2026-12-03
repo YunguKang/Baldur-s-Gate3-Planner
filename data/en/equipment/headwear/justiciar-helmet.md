@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -840 Y: -813: Beside a skeleton in the room opposite to the [Altar to Shar](https://bg3.wiki/wiki/Altar_to_Shar)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -840 Y: -813: Beside a skeleton in the room opposite to the [Altar to Shar](../../meta/altar-to-shar.md)

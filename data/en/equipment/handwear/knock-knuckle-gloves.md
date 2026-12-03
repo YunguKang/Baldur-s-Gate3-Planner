@@ -24,13 +24,13 @@ uids:
 
 # Knock Knuckle Gloves
 
-Knock Knuckle Gloves are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant the [Knock](https://bg3.wiki/wiki/Knock) spell and increase [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) by 1.
+Knock Knuckle Gloves are an uncommon pair of [Gloves](../other/handwear.md) that grant the [Knock](../../spells/level-2/knock.md) spell and increase [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) by 1.
 
 In the palm of the left glove is a glossy scarlet solution that coats Thieves' Tools, making them more reliable. In the right, arcane symbols wax and wane.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -41,10 +41,10 @@ In the palm of the left glove is a glossy scarlet solution that coats Thieves' T
 
 The wearer of this item gains:
 
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +1
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +1
 
-- **[Knock](https://bg3.wiki/wiki/Knock) (Action + Level 2 Spell Slot)**: Cast as a level 2 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Knock](../../spells/level-2/knock.md) (Action + Level 2 Spell Slot)**: Cast as a level 2 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -719 Y: 871: In the [High Security Vault nº7](https://bg3.wiki/wiki/The_Counting_House#High_security_vaults)
+- [The Counting House](../../locations/the-counting-house.md) X: -719 Y: 871: In the [High Security Vault nº7](../../locations/the-counting-house.md)

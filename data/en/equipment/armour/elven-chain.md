@@ -49,7 +49,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](../../creatures/exxvikyap.md) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 

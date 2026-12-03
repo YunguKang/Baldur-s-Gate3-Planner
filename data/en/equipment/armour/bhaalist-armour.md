@@ -53,11 +53,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1263 Y: 511: Sold by [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1263 Y: 511: Sold by [Echo of Abazigal](../../creatures/echo-of-abazigal.md)
 
 ## Notes
 
-- The player character can only *purchase* the Bhaalist Armour from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md) by completing [Impress the Murder Tribunal](../../quests/impress-the-murder-tribunal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
+- The player character can only *purchase* the Bhaalist Armour from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md) by completing [Impress the Murder Tribunal](../../quests/impress-the-murder-tribunal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](../../creatures/echo-of-abazigal.md) page for details.
 - As of Patch #6, wearing this armour no longer causes characters to flee when approaching.
 
 *Notes included from [Aura of Murder (passive feature)](../../features/passive/aura-of-murder-passive-feature.md):*
@@ -72,4 +72,4 @@ The wearer of this item gains:
 *Bugs included from [Aura of Murder (passive feature)](../../features/passive/aura-of-murder-passive-feature.md):*
 
 - It is possible for the Aura of Murder effect to disappear when travelling between the [Lower City](../../locations/lower-city.md) and [Rivington](../../locations/rivington.md); this can be remedied by toggling the effect off and on in the passives tab of the hotbar.
-- Due to the way [resistances](../../core-rules/resistances.md) and immunities are handled, enemies resistant to Piercing damage only have their resistance removed (instead of being made vulnerable) by Aura of Murder. This effect does not stack with attacks that bypass piercing resistance, like those made while wearing the [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves).
+- Due to the way [resistances](../../core-rules/resistances.md) and immunities are handled, enemies resistant to Piercing damage only have their resistance removed (instead of being made vulnerable) by Aura of Murder. This effect does not stack with attacks that bypass piercing resistance, like those made while wearing the [Bonespike Gloves](../handwear/bonespike-gloves.md).

@@ -31,7 +31,7 @@ The runes encircling this ring appear to have been scratched into the metal with
 
 ## Where to find
 
-- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Received from [Mattis](https://bg3.wiki/wiki/Mattis) at his stall
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Received from [Mattis](../../creatures/mattis.md) at his stall
 
 ## Notes
 

@@ -73,7 +73,7 @@ Because it was designed by a compulsive mumbler, this staff can't distinguish be
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Bugs
 

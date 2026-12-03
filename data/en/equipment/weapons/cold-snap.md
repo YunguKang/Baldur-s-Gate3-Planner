@@ -75,12 +75,12 @@ In the steel, you can see small ice formations like bubbles in a bath, and even 
 
 ## Where to find
 
-- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](../../creatures/ferg-drogher.md) near the [Requisitioned Barn](../../locations/requisitioned-barn.md)
 
 ## Notes
 
 - Cold damage from this weapon is not applied if [Thrown](../weapon-properties/thrown.md).
-- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed the [Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md).
+- [Ferg Drogher](../../creatures/ferg-drogher.md) does not sell any items (including this one) if [Shadowheart](../../creatures/shadowheart.md) is nearby, unless she killed the [Nightsong](../../creatures/aylin.md) earlier in [Act Two](../../quests/acts/act-two.md).
 
 ## Bugs
 

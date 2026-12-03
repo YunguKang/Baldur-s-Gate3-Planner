@@ -34,7 +34,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Doom Axe is an uncommon [Greataxe](../other/greataxes.md) that afflicts targets with [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) condition on each successful hit.
+Doom Axe is an uncommon [Greataxe](../other/greataxes.md) that afflicts targets with [Bone Chilled](../../conditions/bone-chilled.md) condition on each successful hit.
 
 Bringer of that which it is.
 

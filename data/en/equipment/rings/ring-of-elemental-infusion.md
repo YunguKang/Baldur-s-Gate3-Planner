@@ -45,7 +45,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1303 Y: -798: Worn by [Gish Umr'a'ac](https://bg3.wiki/wiki/Umr'a'ac) in the southern section of the Infirmary
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1303 Y: -798: Worn by [Gish Umr'a'ac](../../creatures/umraac.md) in the southern section of the Infirmary
 
 ## Notes
 

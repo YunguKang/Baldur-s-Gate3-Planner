@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Vampiric Gloves are a pair of Very Rare [Gloves](https://bg3.wiki/wiki/Gloves) that grant the wearer the ability to cast a Vampiric Touch.
+Vampiric Gloves are a pair of Very Rare [Gloves](../other/handwear.md) that grant the wearer the ability to cast a Vampiric Touch.
 
 Little leech motifs adorn the pad of each finger. The leeches have rows of suckling, sharp teeth.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp
@@ -38,8 +38,8 @@ Little leech motifs adorn the pad of each finger. The leeches have rows of suckl
 
 The wearer of this item gains:
 
-- **[Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) (Action + Level 3 Spell Slot)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Vampiric Touch](../../spells/level-3/vampiric-touch.md) (Action + Level 3 Spell Slot)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Notes
 
-- This item's presence in `LOW_CazadorsPalace_Crypt_Treasure` suggests it was intended for [Cazador's Palace](https://bg3.wiki/wiki/Cazador%27s_Palace), potentially the unfinished subterranean puzzle area
+- This item's presence in `LOW_CazadorsPalace_Crypt_Treasure` suggests it was intended for [Cazador's Palace](../../locations/szarr-palace.md), potentially the unfinished subterranean puzzle area

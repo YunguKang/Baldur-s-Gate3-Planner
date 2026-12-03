@@ -19,7 +19,7 @@ uids:
 
 # Amulet of Windrider
 
-Amulet of Windrider is a very rare [Amulet](amulets.md) that allows the wearer to cast [Ride the Winds](../../spells/level-3/ride-the-winds.md) and [Gust of Wind](../../spells/level-2/gust-of-wind.md). It is one of the rewards of the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra).
+Amulet of Windrider is a very rare [Amulet](amulets.md) that allows the wearer to cast [Ride the Winds](../../spells/level-3/ride-the-winds.md) and [Gust of Wind](../../spells/level-2/gust-of-wind.md). It is one of the rewards of the quest [Save Vanra](../../quests/save-vanra.md).
 
 Heavily embossed with filigree, this necklace reflects light in all directions.
 
@@ -41,9 +41,9 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Lora's House](https://bg3.wiki/wiki/Lora's_House) X: -65 Y: -89: Reward by [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) for saving her daughter during the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Lora's House](../../locations/loras-house.md) X: -65 Y: -89: Reward by [Lora Bergauz](../../creatures/lora-bergauz.md) for saving her daughter during the quest [Save Vanra](../../quests/save-vanra.md)
 
 ## Notes
 
 - The amulet also can be pickpocketed from Lora, or looted from her corpse if the party sided with [Auntie Ethel](../../creatures/auntie-ethel.md).
-- Lora does *not* reward the party with the Amulet of Windrider if the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) is not picked up prior to freeing Vanra from the [Hag's Lair](../../locations/the-blushing-mermaid.md); she must first be spoken with at the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) to receive this item.
+- Lora does *not* reward the party with the Amulet of Windrider if the quest [Save Vanra](../../quests/save-vanra.md) is not picked up prior to freeing Vanra from the [Hag's Lair](../../locations/the-blushing-mermaid.md); she must first be spoken with at the [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md) to receive this item.

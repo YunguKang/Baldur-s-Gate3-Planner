@@ -46,9 +46,9 @@ Instead of a picture, a folded piece of paper is trapped inside. It reads, 'To B
 
 ## Where to find
 
-- In a chest inside the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) in the [Druid Grove](../../locations/emerald-grove.md)
+- In a chest inside the [Tiefling Hideout](../../locations/tiefling-hideout.md) in the [Druid Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
-- This item can also be looted from the corpse of [Barth](https://bg3.wiki/wiki/Barth) if he dies outside the grove.
-- It features in [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket); after the quest is finished its only nominal value is for [trading](../../core-rules/traders.md).[*verify*]
+- This item can also be looted from the corpse of [Barth](../../creatures/barth.md) if he dies outside the grove.
+- It features in [Return the Locket](../../quests/return-the-locket.md); after the quest is finished its only nominal value is for [trading](../../core-rules/traders.md).[*verify*]

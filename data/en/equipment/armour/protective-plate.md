@@ -44,7 +44,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) X: 44 Y: -942: Worn by the [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour) at the bottom of the pit
+- [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) X: 44 Y: -942: Worn by the [Hollow Armour](../../creatures/hollow-armour.md) at the bottom of the pit
 
 ## Notes
 

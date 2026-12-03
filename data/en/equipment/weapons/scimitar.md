@@ -111,4 +111,4 @@ This human-made scimitar falls far short of replicating the quality of the drow 
 
 ## Notes
 
-- This variant of the scimitar deals less damage and can only be acquired by disarming a Lesser Imp, for example, with [Command: Drop](https://bg3.wiki/wiki/Command:_Drop).
+- This variant of the scimitar deals less damage and can only be acquired by disarming a Lesser Imp, for example, with [Command: Drop](../../spells/level-1/command-drop.md).

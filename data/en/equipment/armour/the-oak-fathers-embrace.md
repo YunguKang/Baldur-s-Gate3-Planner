@@ -26,7 +26,7 @@ uids:
 
 The Oak Father's Embrace is an uncommon [Medium Armour](armour.md) that deals Radiant damage to creatures violating the natural order, including the wearer.
 
-Embroidered with a simple maxim - ['Nature is the True State of the World'](https://bg3.wiki/wiki/Silvanus) - these hides radiate a faint divine power.
+Embroidered with a simple maxim - ['Nature is the True State of the World'](../../creatures/silvanus.md) - these hides radiate a faint divine power.
 
 ## Properties
 
@@ -56,4 +56,4 @@ The wearer of this item gains:
 
 *Notes included from [Order of Nature](../../features/passive/order-of-nature.md):*
 
-- Order of Nature does not trigger on redirected damage, like from [Radiant Retort](https://bg3.wiki/wiki/Radiant_Retort_(condition)).
+- Order of Nature does not trigger on redirected damage, like from [Radiant Retort](../../conditions/radiant-retort-condition.md).

@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -127 Y: -78: Inside a Heavy Chest
+- [Reithwin Town](../../locations/reithwin-town.md) X: -127 Y: -78: Inside a Heavy Chest
 
 ## Notes
 

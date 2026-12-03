@@ -21,7 +21,7 @@ uids:
 
 # Dog Collar
 
-**Dog Collar** is a common [Amulet](amulets.md) which belonged to [Lenore De Hurst's](https://bg3.wiki/wiki/Lenore_De_Hurst) pet dog, Myrna.
+**Dog Collar** is a common [Amulet](amulets.md) which belonged to [Lenore De Hurst's](../../characters/lenore-de-hurst.md) pet dog, Myrna.
 
 An old, leather collar for a large dog. The name 'Myrna' is engraved on the tag, surrounded by a plethora of indecipherable runes.
 
@@ -35,11 +35,11 @@ An old, leather collar for a large dog. The name 'Myrna' is engraved on the tag,
 
 ## Where to find
 
-- In the grave of Myrna on the cliff, overlooking the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower), to the south of the [Underdark - Sussur Tree Waypoint](https://bg3.wiki/wiki/Ancient_Rune_Circle) at X: -41 Y: -209
+- In the grave of Myrna on the cliff, overlooking the [Arcane Tower](../../locations/arcane-tower.md), to the south of the [Underdark - Sussur Tree Waypoint](https://bg3.wiki/wiki/Ancient_Rune_Circle) at X: -41 Y: -209
 
 ## Notes
 
-- There is an interactable button at the northeastern corner of the 3rd floor (bedroom) of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) which appears to do nothing when pressed. Wearing this Dog Collar while interacting with it reveals that the button once served as a food dispenser for Lenore's pet dog Myrna, as a piece of [Raw Steak](https://bg3.wiki/wiki/Raw_Steak) appears.
+- There is an interactable button at the northeastern corner of the 3rd floor (bedroom) of the [Arcane Tower](../../locations/arcane-tower.md) which appears to do nothing when pressed. Wearing this Dog Collar while interacting with it reveals that the button once served as a food dispenser for Lenore's pet dog Myrna, as a piece of [Raw Steak](../../items/consumables/raw-steak.md) appears.
 
 # Variant
 
@@ -57,5 +57,5 @@ Smells a bit rusty, but looks stylish nonetheless.
 
 ## Where to find
 
-- On the bedside table in [Elminster's Library](https://bg3.wiki/wiki/Elminster's_Library) at X: 2 Y: 100
+- On the bedside table in [Elminster's Library](../../locations/elminsters-library.md) at X: 2 Y: 100
 - On a bookshelf in the [Hidden Room](https://bg3.wiki/wiki/Hidden_Room) at X: -746 Y: 584

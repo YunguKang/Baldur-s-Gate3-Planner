@@ -20,7 +20,7 @@ uids:
 
 # Ketheric's Shield
 
-Ketheric's Shield is a rare [Shield](https://bg3.wiki/wiki/Shields). It grants the [Shield Bash](https://bg3.wiki/wiki/Shield_Bash) action, improves the wielder's spellcasting-related rolls, and also gives them [Advantage](https://bg3.wiki/wiki/Advantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Ketheric's Shield is a rare [Shield](../other/shields-equipment.md). It grants the [Shield Bash](../../features/passive/shield-bash.md) action, improves the wielder's spellcasting-related rolls, and also gives them [Advantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 
 In the theatre of dreams, Ketheric killed his wife every night. That wasn't how things happened... but always upon waking, he would glare into the dark, long-faced and solemn, and he would think: 'I keep you alive with my memories, beloved. I kill you with what I've become.'
 
@@ -28,10 +28,10 @@ In the theatre of dreams, Ketheric killed his wife every night. That wasn't how 
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Weight: 2.7 kg (5.4 lb)
 - Price: 300 gp
@@ -41,26 +41,26 @@ In the theatre of dreams, Ketheric killed his wife every night. That wasn't how 
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws)
+- [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md)
 
-- **[Arcane Enchantment](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
+- **[Arcane Enchantment](../../features/passive/arcane-enchantment-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and [Spell Attack](../../core-rules/attacks.md) rolls.
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shield Bash](../../features/passive/shield-bash.md)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 861 Y: -23: Carried by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) when fought atop [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) (see notes)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 861 Y: -23: Carried by [Ketheric Thorm](../../creatures/ketheric-thorm.md) when fought atop [Moonrise Towers](../../locations/moonrise-towers.md) and in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) (see notes)
 
 ## Notes
 
-- This shield can be obtained early – while fighting Ketheric Thorm atop [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers#Moonrise_Towers_Rooftop) – by [disarming](https://bg3.wiki/wiki/Disarming) him, placing any two-handed weapon near him, waiting for him to equip that weapon, then [pickpocketing](https://bg3.wiki/wiki/Pickpocketing) the shield while he is still [invulnerable](https://bg3.wiki/wiki/Invulnerable_(Ketheric_Thorm)_(condition)).
+- This shield can be obtained early – while fighting Ketheric Thorm atop [Moonrise Towers](../../locations/moonrise-towers.md) – by [disarming](../../core-rules/disarming.md) him, placing any two-handed weapon near him, waiting for him to equip that weapon, then [pickpocketing](../../core-rules/stealing.md) the shield while he is still [invulnerable](https://bg3.wiki/wiki/Invulnerable_(Ketheric_Thorm)_(condition)).
 
-*Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Notes included from [Shield Bash](../../features/passive/shield-bash.md):*
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../../features/actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
-*Bugs included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Bugs included from [Shield Bash](../../features/passive/shield-bash.md):*
 
 - The description of this passive incorreclty states it requires a Dexterity saving throw; it instead requires a Strength saving throw.

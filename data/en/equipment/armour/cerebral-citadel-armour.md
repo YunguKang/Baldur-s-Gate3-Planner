@@ -48,7 +48,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) X: -727 Y: 589: in a wardrobe during the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
+- [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) X: -727 Y: 589: in a wardrobe during the quest [Visit the Emperor's Old Hideout](../../quests/visit-the-emperors-old-hideout.md)
 
 ## Notes
 

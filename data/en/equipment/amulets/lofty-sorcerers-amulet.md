@@ -37,4 +37,4 @@ Chiselled into the back of the amulet with great care: "sorcery > wizardry".
 
 The wearer of this item gains:
 
-- **[Lofty Sorcery](https://bg3.wiki/wiki/Lofty_Sorcery)**: Grants an additional sorcery point to the wearer, which is restored on long rest along with your normal sorcery points.
+- **[Lofty Sorcery](../../features/passive/lofty-sorcery.md)**: Grants an additional sorcery point to the wearer, which is restored on long rest along with your normal sorcery points.

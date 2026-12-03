@@ -21,14 +21,14 @@ uids:
 
 # Unwanted Masterwork Gauntlets
 
-Unwanted Masterwork Gauntlets are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that provide a bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). They are part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
+Unwanted Masterwork Gauntlets are a rare pair of [Gloves](../other/handwear.md) that provide a bonus to [Attack Rolls](../../core-rules/attacks.md) and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md). They are part of the [Unwanted set](../sets/unwanted-set.md).
 
 These gauntlets spark with unfinished, yet still potent, devilish magic - indicative of a cancelled blacksmith's commission.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp
@@ -38,9 +38,9 @@ These gauntlets spark with unfinished, yet still potent, devilish magic - indica
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
-- [Attack rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
+- [Attack rolls](../../core-rules/attacks.md) +1
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 393 Y: 763: in a gilded chest in the basement
+- [Forge of the Nine](../../locations/forge-of-the-nine.md) X: 393 Y: 763: in a gilded chest in the basement

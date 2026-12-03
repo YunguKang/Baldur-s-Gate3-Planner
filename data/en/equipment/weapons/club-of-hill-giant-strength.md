@@ -53,7 +53,7 @@ Though this rotting chair leg doesn't look like much, every splinter vibrates wi
   - One-Handed
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp
@@ -73,7 +73,7 @@ Though this rotting chair leg doesn't look like much, every splinter vibrates wi
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -26 Y: -272: Obtained by breaking the [Stool of Hill Giant Strength](https://bg3.wiki/wiki/Stool_of_Hill_Giant_Strength)
+- [Arcane Tower](../../locations/arcane-tower.md) X: -26 Y: -272: Obtained by breaking the [Stool of Hill Giant Strength](../../meta/stool-of-hill-giant-strength.md)
 
 ## Notes
 

@@ -29,7 +29,7 @@ Beneath the layers of dust covering this necklace, its inlaid gems still give of
 - [Amulets](amulets.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -43,7 +43,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -48 Y: -282: In a small gilded chest on the basement floor's mezzanine, right next to the elevator exit
+- [Arcane Tower](../../locations/arcane-tower.md) X: -48 Y: -282: In a small gilded chest on the basement floor's mezzanine, right next to the elevator exit
 
 ## Notes
 

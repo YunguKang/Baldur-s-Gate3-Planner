@@ -71,7 +71,7 @@ Quiet is the air around this sword, and quiet are the steps of the one who wield
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -252 Y: 36: on one of a pair of skeletons along the cliffs west of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- [Reithwin Town](../../locations/reithwin-town.md) X: -252 Y: 36: on one of a pair of skeletons along the cliffs west of the [House of Healing](../../locations/house-of-healing.md)
 
 ## Notes
 

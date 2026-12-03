@@ -43,9 +43,9 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -595 Y: 310: On the skeletal remains of Dark Justiciars, north east of the *Underdark - Ancient Forge* waypoint and south of the heavy splint mold
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -544 Y: -1447: On the ground next to a skeleton in the [Nightsong's Prison](https://bg3.wiki/wiki/Shadowfell)
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -516 Y: -1397: On the ground next to another skeleton in the [Nightsong's Prison](https://bg3.wiki/wiki/Shadowfell)
+- [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -595 Y: 310: On the skeletal remains of Dark Justiciars, north east of the *Underdark - Ancient Forge* waypoint and south of the heavy splint mold
+- [Shadowfell](../../locations/shadowfell.md) X: -544 Y: -1447: On the ground next to a skeleton in the [Nightsong's Prison](../../locations/shadowfell.md)
+- [Shadowfell](../../locations/shadowfell.md) X: -516 Y: -1397: On the ground next to another skeleton in the [Nightsong's Prison](../../locations/shadowfell.md)
 
 ## Bugs
 

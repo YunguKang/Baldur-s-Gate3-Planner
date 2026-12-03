@@ -31,4 +31,4 @@ A finely crafted silver locket, engraved with the words 'For Papa.'
 
 ## Where to find
 
-- Carried by an [Abducted Nobleman](https://bg3.wiki/wiki/Francis) at the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) X: 230 Y: 271
+- Carried by an [Abducted Nobleman](../../creatures/francis.md) at the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) X: 230 Y: 271

@@ -55,7 +55,7 @@ The point of the rapier is capable of splitting into heated barbs should the wie
   - One-Handed
   - [Finesse](../weapon-properties/finesse.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 130 gp
@@ -79,7 +79,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](../../creatures/brem.md) after completing the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)
 
 ## Notes
 

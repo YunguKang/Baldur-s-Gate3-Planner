@@ -60,5 +60,5 @@ The shallow etchings along this mace's head seem to change shape, depending on t
 
 ## Where to find
 
-- In the basement of the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) in the [Lower City](../../locations/lower-city.md), standing inside a weapon rack X: 401 Y: 776
-- Carried by [Black Gauntlet Melia](https://bg3.wiki/wiki/Melia) and [Black Gauntlet Stijin](https://bg3.wiki/wiki/Stijin)
+- In the basement of the [Forge of the Nine](../../locations/forge-of-the-nine.md) in the [Lower City](../../locations/lower-city.md), standing inside a weapon rack X: 401 Y: 776
+- Carried by [Black Gauntlet Melia](../../creatures/melia.md) and [Black Gauntlet Stijin](../../creatures/stijin.md)

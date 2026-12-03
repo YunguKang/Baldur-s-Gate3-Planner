@@ -77,8 +77,8 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
-- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor, only if [Brem's](https://bg3.wiki/wiki/Brem) special stock was not unlocked before by completing [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](../../creatures/brem.md) after completing the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](../../creatures/lann-tarv.md) on the main floor, only if [Brem's](../../creatures/brem.md) special stock was not unlocked before by completing [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)
 
 ## Notes
 
@@ -86,7 +86,7 @@ This weapon also grants the following:
 
 - Titan Weapon adds a minimum of +1 to the damage roll, even if the attacker has a [Strength](../../core-rules/abilities/strength.md) of 11 or lower.
   - The bonus damage is in addition to the normal [Dexterity](../../core-rules/abilities/dexterity.md) bonus for ranged weapons.
-  - The bonus damage can be applied [multiple times](../../core-rules/damage-mechanics.md) to a single ranged weapon attack. For example, special [arrows](../../items/consumables/arrows.md) with additional damage will receive the bonus to its additional damage, e.g. the additional Necrotic damage from [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater) will also receive bonus Necrotic damage equal to your Strength modifier. Another example is a rogue's [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) when used as a reaction.
+  - The bonus damage can be applied [multiple times](../../core-rules/damage-mechanics.md) to a single ranged weapon attack. For example, special [arrows](../../items/consumables/arrows.md) with additional damage will receive the bonus to its additional damage, e.g. the additional Necrotic damage from [Arrow of Ilmater](../../items/consumables/arrow-of-ilmater.md) will also receive bonus Necrotic damage equal to your Strength modifier. Another example is a rogue's [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) when used as a reaction.
     - This is mostly changed in [Honour mode](../../core-rules/difficulty.md), but the bonus damage can still apply to special arrows.
 - The bonus damage applies to most [Arcane Shots](../../features/other/arcane-shots.md). Notably, [Arcane Shot: Seeking Arrow](../../features/actions/arcane-shot-seeking-arrow.md) and [Arcane Shot: Piercing Arrow](../../features/actions/arcane-shot-piercing-arrow.md) do not apply the bonus damage due to the lack of attack rolls for these actions.
 

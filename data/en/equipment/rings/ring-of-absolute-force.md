@@ -45,7 +45,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Carried by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
+- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Carried by [Sergeant Thrinn](../../creatures/elenna-thrinn.md)
 
 ## Notes
 

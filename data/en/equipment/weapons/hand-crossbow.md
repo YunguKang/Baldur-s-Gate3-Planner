@@ -70,4 +70,4 @@ The spring locks back with the tiniest, most satisfying click.
 - Common loot throughout the game
 - Among Act 1 merchants, for example [Dammon](../../creatures/dammon.md)
 - [Grymforge](../../locations/grymforge.md) X: -632 Y: 325: In the boxes inside of the slavers tent
-- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 300 Y: -184: Carried by [Jarg](https://bg3.wiki/wiki/Jarg)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 300 Y: -184: Carried by [Jarg](../../creatures/jarg.md)

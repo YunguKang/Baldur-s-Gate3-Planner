@@ -40,4 +40,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Moonrise Towers Rooftop](https://bg3.wiki/wiki/Moonrise_Towers_Rooftop) X: -153 Y: -170: In a heavy chest at the altar
+- [Moonrise Towers Rooftop](../../locations/moonrise-towers-rooftop.md) X: -153 Y: -170: In a heavy chest at the altar

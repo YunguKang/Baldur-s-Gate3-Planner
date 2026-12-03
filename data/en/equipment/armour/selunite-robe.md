@@ -45,4 +45,4 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 - [Last Light Inn](../../locations/last-light-inn.md) X: -57 Y: 164: In the shabby wardrobe in [Isobel's](../../creatures/isobel.md) room
 - [Moonrise Towers](../../locations/moonrise-towers.md) X: -169 Y: -200: In a bedside cabinet in Isobel's room
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -172 Y: 102: Buried at the gravesite outside of the Sharran Temple
+- [Reithwin Town](../../locations/reithwin-town.md) X: -172 Y: 102: Buried at the gravesite outside of the Sharran Temple

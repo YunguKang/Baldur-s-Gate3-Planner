@@ -22,7 +22,7 @@ properties:
 
 # Glowing Shield
 
-The Glowing Shield is an uncommon [Shield](https://bg3.wiki/wiki/Shields) that grants its user [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest) when they take damage while greatly injured.
+The Glowing Shield is an uncommon [Shield](../other/shields-equipment.md) that grants its user [Temporary Hit Points](../../core-rules/hit-points.md) once per [Short Rest](../../core-rules/resting.md) when they take damage while greatly injured.
 
 Soft, loving whispers emanate from this shield. Though barely audible and spoken in some long-forgotten language, they make you feel safe.
 
@@ -30,13 +30,13 @@ Soft, loving whispers emanate from this shield. Though barely audible and spoken
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 2.7 kg (5.4 lb)
 - Price: 70 gp
@@ -46,8 +46,8 @@ Soft, loving whispers emanate from this shield. Though barely audible and spoken
 
 The wearer of this item gains:
 
-- **[Loving Protection](https://bg3.wiki/wiki/Loving_Protection)**: Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you are below 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) and take damage, you gain 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[Loving Protection](../../features/passive/loving-protection.md)**: Once per [Short Rest](../../core-rules/resting.md), if you are below 50% [Hit Points](../../core-rules/hit-points.md) and take damage, you gain 8 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) X: -53 Y: 461: In a locked chest on a ridge behind the camp
+- [Goblin Camp](../../locations/goblin-camp.md) X: -53 Y: 461: In a locked chest on a ridge behind the camp

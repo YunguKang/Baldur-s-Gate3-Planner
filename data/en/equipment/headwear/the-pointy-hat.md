@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -85 Y: -24: in a chest behind [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -85 Y: -24: in a chest behind [Lucretious](../../creatures/lucretious.md)
 
 ## Notes
 

@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 748 Y: -141: On a skeleton in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 748 Y: -141: On a skeleton in the [Necrotic Laboratory](../../locations/necrotic-laboratory.md)
 
 ## Notes
 

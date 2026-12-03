@@ -53,7 +53,7 @@ Not the most elegant of weapons, the warpick's cumbersome weight certainly allow
   - Enchantment: **+ 1**
   - One-Handed
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 100 gp
@@ -77,4 +77,4 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint
+- [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint

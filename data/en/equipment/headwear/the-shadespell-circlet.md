@@ -23,7 +23,7 @@ uids:
 
 The Shadespell Circlet is an uncommon [Helmet](../other/headwear.md) that grants a bonus to Spell Save DC when the wearer is obscured in shadow.
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Flanked by her court, Duerra shook her head at her children. Had they really believed they could leave her?
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. Flanked by her court, Duerra shook her head at her children. Had they really believed they could leave her?
 
 ## Properties
 
@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 

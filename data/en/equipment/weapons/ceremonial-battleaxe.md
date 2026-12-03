@@ -73,4 +73,4 @@ The intricate engravings on this axe's blade and handle make plain the skill of 
 ## Notes
 
 - Picking up the axe causes the Guardian to become hostile.
-- This is part of the solution to the [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
+- This is part of the solution to the [Dawnmaster's Crest](../../items/other/dawnmasters-crest.md) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).

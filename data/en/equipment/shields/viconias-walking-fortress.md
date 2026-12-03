@@ -23,7 +23,7 @@ uids:
 
 # Viconia's Walking Fortress
 
-Viconia's Walking Fortress is a legendary [shield](https://bg3.wiki/wiki/Shields) that can deal Force damage to the attacker when hit. Gives [Advantage](https://bg3.wiki/wiki/Advantage) on saving throws against spells and [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to spell attacks made against the wearer.
+Viconia's Walking Fortress is a legendary [shield](../other/shields-equipment.md) that can deal Force damage to the attacker when hit. Gives [Advantage](../../core-rules/advantage.md) on saving throws against spells and [Disadvantage](../../core-rules/advantage.md) to spell attacks made against the wearer.
 
 'Walking Fortress' is a defensive technique reliant on a shield of this caliber. It involves upsetting your opponent who just wants to land a single blow.
 
@@ -31,10 +31,10 @@ Viconia's Walking Fortress is a legendary [shield](https://bg3.wiki/wiki/Shields
 
 +3
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Legendary
 - Weight: 2.7 kg (5.4 lb)
 - Price: 760 gp
@@ -44,28 +44,28 @@ Viconia's Walking Fortress is a legendary [shield](https://bg3.wiki/wiki/Shields
 
 The wearer of this item gains:
 
-- **[Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell) (Bonus Action)**: A protective shell envelops you. It reflects any projectiles targeted at you back to their point of origin. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Reflective Shell](../../features/actions/reflective-shell.md) (Bonus Action)**: A protective shell envelops you. It reflects any projectiles targeted at you back to their point of origin. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Warding Bond](https://bg3.wiki/wiki/Warding_Bond) (Action)**: Ward an ally. They gain [resistance](https://bg3.wiki/wiki/Resistances) to all damage, and a +1 bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Warding Bond](../../spells/level-2/warding-bond.md) (Action)**: Ward an ally. They gain [resistance](../../core-rules/resistances.md) to all damage, and a +1 bonus to their [Armour Class](../../core-rules/armour-class.md) and [Saving Throws](../../core-rules/saving-throws.md). (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Rebuke of the Mighty](https://bg3.wiki/wiki/Rebuke_of_the_Mighty)**: When a foe hits you with a melee attack, you can use your reaction, dealing 2d4 [Force](https://bg3.wiki/wiki/Force) damage and knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Rebuke of the Mighty](../../features/passive/rebuke-of-the-mighty.md)**: When a foe hits you with a melee attack, you can use your reaction, dealing 2d4 [Force](../../core-rules/damage-types/force.md) damage and knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
-- **[Spellguard](https://bg3.wiki/wiki/Spellguard)**: You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells. [Spell Attack Rolls](https://bg3.wiki/wiki/Spell_Attack_Roll) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- **[Spellguard](../../features/passive/spellguard.md)**: You gain [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells. [Spell Attack Rolls](../../core-rules/attacks.md) against you have [Disadvantage](../../core-rules/advantage.md).
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) X: -400 Y: -1651: Carried by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) during the quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -400 Y: -1651: Carried by [Viconia DeVir](../../creatures/viconia-devir.md) during the quest [Daughter of Darkness](../../quests/daughter-of-darkness.md)
 
 ## Notes
 
 - This shield sells for more than any other in the game.
 
-*Notes included from [Rebuke of the Mighty](https://bg3.wiki/wiki/Rebuke_of_the_Mighty):*
+*Notes included from [Rebuke of the Mighty](../../features/passive/rebuke-of-the-mighty.md):*
 
-- The reaction Bulwark Rebuke triggers the class action [Bulwark Rebuke](https://bg3.wiki/wiki/Bulwark_Rebuke).
+- The reaction Bulwark Rebuke triggers the class action [Bulwark Rebuke](../../features/actions/bulwark-rebuke.md).
 
 ## Bugs
 
-*Bugs included from [Rebuke of the Mighty](https://bg3.wiki/wiki/Rebuke_of_the_Mighty):*
+*Bugs included from [Rebuke of the Mighty](../../features/passive/rebuke-of-the-mighty.md):*
 
 - The description of this passive states it requires a Dexterity saving throw. This is incorrect, as it requires a Strength saving throw.

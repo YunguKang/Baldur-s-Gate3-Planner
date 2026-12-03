@@ -29,7 +29,7 @@ Though carefully stowed away in a bedside chest, this ring is covered in dust an
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -44,4 +44,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -34 Y: -274: in a chest at the foot of the bed on the third floor
+- [Arcane Tower](../../locations/arcane-tower.md) X: -34 Y: -274: in a chest at the foot of the bed on the third floor

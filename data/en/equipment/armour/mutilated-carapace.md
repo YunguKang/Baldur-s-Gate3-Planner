@@ -48,7 +48,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](../../quests/get-orins-netherstone.md)
 
 ## Notes
 

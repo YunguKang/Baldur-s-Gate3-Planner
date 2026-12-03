@@ -47,8 +47,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player character is level 5 or above
-- Sold by [Grat](https://bg3.wiki/wiki/Grat) in the [Goblin Camp](../../locations/goblin-camp.md) regardless of level
+- Sold by traders using the [levelled magic armour table](../../items/tables/magic-armour-trader-table.md) if the player character is level 5 or above
+- Sold by [Grat](../../creatures/grat.md) in the [Goblin Camp](../../locations/goblin-camp.md) regardless of level
 
 ## Notes
 

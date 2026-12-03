@@ -69,12 +69,12 @@ Though nothing more than a flexible twig and a string, this makeshift bow will d
 
 ## Where to find
 
-- Carried by [Skeleton (Animate Dead)](https://bg3.wiki/wiki/Skeleton_(Animate_Dead))
+- Carried by [Skeleton (Animate Dead)](../../creatures/skeleton-animate-dead.md)
 
 ## Notes
 
 - As of Patch 8/Hotfix 31, this weapon can be obtained using a mouse and keyboard on a PC, based on [this video](https://www.youtube.com/watch?v=c8JDT_DdD0s&t=38), using the following steps:
-  - Summon a [Skeleton](https://bg3.wiki/wiki/Skeleton_(Animate_Dead)) using [Animate Dead](../../spells/level-3/animate-dead.md).
+  - Summon a [Skeleton](../../creatures/skeleton-animate-dead.md) using [Animate Dead](../../spells/level-3/animate-dead.md).
   - Open its inventory.
   - Click the preview icon, located below the character.
   - Click and hold the weapon. (Caution: The weapon slot only appears for a few frames.)

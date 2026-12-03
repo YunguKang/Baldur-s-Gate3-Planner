@@ -67,5 +67,5 @@ A common and effective sword, carried by adventurers, thieves, and watchmen alik
 ## Where to find
 
 - Sold by various traders depending on the party's level
-- In the locked strongbox in the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House)
-- Carried by the [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a rogue is in the party
+- In the locked strongbox in the basement of [Peartree House](../../locations/peartree-house.md)
+- Carried by the [Assassin's Folly](../../creatures/assassins-folly.md) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a rogue is in the party

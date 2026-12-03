@@ -66,4 +66,4 @@ This longsword never dulls, although an observer may notice it quietly drinks th
 
 ## Where to find
 
-- In the basement of the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) in the [Lower City](../../locations/lower-city.md), laying against a wall at X: 399 Y: 767
+- In the basement of the [Forge of the Nine](../../locations/forge-of-the-nine.md) in the [Lower City](../../locations/lower-city.md), laying against a wall at X: 399 Y: 767

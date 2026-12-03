@@ -31,7 +31,7 @@ Supple leather rebounds with every step, as if urging the wearer on.
 - [Boots](../other/footwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp

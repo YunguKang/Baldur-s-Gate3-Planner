@@ -74,4 +74,4 @@ A summonable glaive granted by a warlock's patron. Its surface crackles with int
 
 ## Where to find
 
-- Summoned via Warlock's [Pact of the Blade: Glaive](https://bg3.wiki/wiki/Pact_of_the_Blade:_Glaive)
+- Summoned via Warlock's [Pact of the Blade: Glaive](../../features/actions/pact-of-the-blade-glaive.md)

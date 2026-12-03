@@ -62,4 +62,4 @@ A soothing hum drifts through your head whenever you draw this bow.
 
 ## Where to find
 
-- Carried by [The Darkening Hunt](https://bg3.wiki/wiki/The_Darkening_Hunt) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a ranger is in the party
+- Carried by [The Darkening Hunt](../../creatures/the-darkening-hunt.md) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a ranger is in the party

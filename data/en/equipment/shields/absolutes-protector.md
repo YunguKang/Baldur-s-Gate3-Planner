@@ -23,7 +23,7 @@ uids:
 
 # Absolute's Protector
 
-Absolute's Protector is a rare [Shield](https://bg3.wiki/wiki/Shields) that reduces damage from spells by 1 if the user bears the mark of the Absolute, grants [Shield Bash](https://bg3.wiki/wiki/Shield_Bash), and allows the wielder to cast [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield_(Chill)) once per Long Rest.
+Absolute's Protector is a rare [Shield](../other/shields-equipment.md) that reduces damage from spells by 1 if the user bears the mark of the Absolute, grants [Shield Bash](../../features/passive/shield-bash.md), and allows the wielder to cast [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield_(Chill)) once per Long Rest.
 
 The Absolute's power radiates from this shield, invisible waves of energy beckoning to the Branded.
 
@@ -31,9 +31,9 @@ The Absolute's power radiates from this shield, invisible waves of energy beckon
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Weight: 2.7 kg (5.4 lb)
 - Price: 300 gp
@@ -43,24 +43,24 @@ The Absolute's power radiates from this shield, invisible waves of energy beckon
 
 The wearer of this item gains:
 
-- **[Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Fire Shield: Chill](../../spells/level-4/fire-shield-chill.md) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Absolute's Aegis](https://bg3.wiki/wiki/Absolute%27s_Aegis)**: If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute%27s_Brand), all damage received from spells is reduced by 1.
+- **[Absolute's Aegis](../../features/passive/absolutes-aegis.md)**: If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shield Bash](../../features/passive/shield-bash.md)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -150 Y: -202: Carried by [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -150 Y: -202: Carried by [Z'rell](../../creatures/zrell.md)
 
 ## Notes
 
-*Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Notes included from [Shield Bash](../../features/passive/shield-bash.md):*
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../../features/actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
-*Bugs included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Bugs included from [Shield Bash](../../features/passive/shield-bash.md):*
 
 - The description of this passive incorreclty states it requires a Dexterity saving throw; it instead requires a Strength saving throw.

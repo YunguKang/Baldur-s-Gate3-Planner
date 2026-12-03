@@ -67,9 +67,9 @@ The hilt of this slender sword is wrapped with soft, black silk — the dark col
 
 ## Where to find
 
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar) X: -2343 Y: 811: Lying on a table in the basement of [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar)
+- [Golbraith's Cellar](../../locations/golbraiths-cellar.md) X: -2343 Y: 811: Lying on a table in the basement of [Golbraith's Cellar](../../locations/golbraiths-cellar.md)
 
 ## Notes
 
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar) can be accessed through a hatch.
-- Another Katana can be found on a shelf behind [Akabi](https://bg3.wiki/wiki/Akabi) in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md), but this one is not interactable.
+- [Golbraith's Cellar](../../locations/golbraiths-cellar.md) can be accessed through a hatch.
+- Another Katana can be found on a shelf behind [Akabi](../../creatures/akabi.md) in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md), but this one is not interactable.

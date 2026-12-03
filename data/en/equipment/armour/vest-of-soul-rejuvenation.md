@@ -51,7 +51,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md) if [Rolan](../../creatures/rolan.md) is dead
+- Sold by [Lorroakan's Projection](../../creatures/lorroakans-projection.md) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md) if [Rolan](../../creatures/rolan.md) is dead
 - Sold by [Rolan](../../creatures/rolan.md) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md) if Rolan and Lorroakan are both alive
 - Sold by Rolan via trade option on the bottom left during the dialogue in [Ramazith's Tower](../../locations/ramaziths-tower.md) if Rolan is alive but Lorroakan is dead
 
@@ -68,4 +68,4 @@ The wearer of this item gains:
 
 *Bugs included from [Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md):*
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](../../features/passive/wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](../../features/actions/riposte.md) or [Wrath of the Storm](../../features/passive/wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

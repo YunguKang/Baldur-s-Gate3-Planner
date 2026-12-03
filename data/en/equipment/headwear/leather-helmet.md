@@ -42,5 +42,5 @@ The wearer of this item gains:
 - [Ravaged Beach](../../locations/ravaged-beach.md) X: 195 Y: 252: In a locked wooden trunk
 - [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md)
 - [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md)
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 - Worn by several characters throughout the game

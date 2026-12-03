@@ -34,5 +34,5 @@ This wizardly hat has a little embroidered rabbit inside its lining - the rabbit
 
 ## Where to find
 
-- Can be found on a table behind [Gloomy Fentonson](https://bg3.wiki/wiki/Gloomy_Fentonson) in Baldur's Gate.
+- Can be found on a table behind [Gloomy Fentonson](../../creatures/gloomy-fentonson.md) in Baldur's Gate.
 - [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room.

@@ -37,7 +37,7 @@ Even though the embroidered velvet won't help against a sharp blade, wearing it 
 - Required Proficiency: [Light Armour](armour.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 4.5 kg (9 lb)
 - Price: 160 gp
@@ -51,7 +51,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Reward for rescuing [Volo](../../creatures/volo.md) from the [Goblin Camp](../../locations/goblin-camp.md) during the quest [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)
+- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Reward for rescuing [Volo](../../creatures/volo.md) from the [Goblin Camp](../../locations/goblin-camp.md) during the quest [Rescue Volo](../../quests/rescue-volo.md)
 
 ## Notes
 

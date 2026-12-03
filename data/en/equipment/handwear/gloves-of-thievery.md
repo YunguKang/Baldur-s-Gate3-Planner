@@ -22,16 +22,16 @@ properties:
 
 # Gloves of Thievery
 
-Gloves of Thievery are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Handwear) that give the wearer [Advantage](https://bg3.wiki/wiki/Advantage) on [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) checks.
+Gloves of Thievery are an uncommon pair of [Gloves](../other/handwear.md) that give the wearer [Advantage](../../core-rules/advantage.md) on [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) checks.
 
 Useful for bank vaults, locked chests, and bolted barns.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 60 gp
@@ -41,8 +41,8 @@ Useful for bank vaults, locked chests, and bolted barns.
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) Checks.
+- [Advantage](../../core-rules/advantage.md) on [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) Checks.
 
 ## Where to find
 
-- [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](../../creatures/brem.md) after completing the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)

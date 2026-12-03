@@ -22,18 +22,18 @@ uids:
 
 # Swires' Sledboard
 
-Swires' Sledboard is a very rare shield that grants the wearer [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) at the start of combat. It also grants [Shield Bash](https://bg3.wiki/wiki/Shield_Bash).
+Swires' Sledboard is a very rare shield that grants the wearer [Force Conduit](../../conditions/force-conduit.md) at the start of combat. It also grants [Shield Bash](../../features/passive/shield-bash.md).
 
-A [gnomish adventurer](https://bg3.wiki/wiki/Lupperdiddle_Swires) once used this to outpace his enemies down a slope.
+A [gnomish adventurer](../../characters/lupperdiddle-swires.md) once used this to outpace his enemies down a slope.
 
 ## Properties
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Very rare
 - Weight: 2.7 kg (5.4 lb)
 - Price: 360 gp
@@ -43,33 +43,33 @@ A [gnomish adventurer](https://bg3.wiki/wiki/Lupperdiddle_Swires) once used this
 
 The wearer of this item gains:
 
-- **[Shield Conduit](https://bg3.wiki/wiki/Shield_Conduit)**: The shield shrouds the wearer with [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(condition)) at the start of its turn in combat.
+- **[Shield Conduit](../../features/passive/shield-conduit.md)**: The shield shrouds the wearer with [Force Conduit](../../conditions/force-conduit.md) at the start of its turn in combat.
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shield Bash](../../features/passive/shield-bash.md)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](../../creatures/exxvikyap.md) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
 - The runes inscribed on the interior of the shield translate to *"Clan Duergar"* in the [Dethek](https://forgottenrealms.fandom.com/wiki/Dethek) script. The 3D model was originally created by artist Jane Katsubo as part of the Duergar asset set (see concept art below).
-- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting), [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil) and [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_references) to the [Discworld](https://bg3.wiki/wiki/Cultural_references#Discworld) books.
+- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](../../items/consumables/potion-of-glorious-vaulting.md), [Arsonist's Oil](../../items/consumables/arsonists-oil.md) and [Swiresy Shoes](../footwear/swiresy-shoes.md). "Swires" is a [reference](../../lore/cultural-references.md) to the [Discworld](../../lore/cultural-references.md) books.
 
-*Notes included from [Shield Conduit](https://bg3.wiki/wiki/Shield_Conduit):*
+*Notes included from [Shield Conduit](../../features/passive/shield-conduit.md):*
 
 - Shield Conduit actually applies 2 turns of Force Conduit per turn, not 1 as the tooltip implies. However, as Force Conduit loses duration at the start of each turn, it appears that only 1 turn is applied.
 
-*Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Notes included from [Shield Bash](../../features/passive/shield-bash.md):*
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../../features/actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
-*Bugs included from [Shield Conduit](https://bg3.wiki/wiki/Shield_Conduit):*
+*Bugs included from [Shield Conduit](../../features/passive/shield-conduit.md):*
 
 - Shield Conduit is missing code found in other Force Conduit passives that applies a visual effect on the wielder when receiving turns of Force Conduit.
 
-*Bugs included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Bugs included from [Shield Bash](../../features/passive/shield-bash.md):*
 
 - The description of this passive incorreclty states it requires a Dexterity saving throw; it instead requires a Strength saving throw.

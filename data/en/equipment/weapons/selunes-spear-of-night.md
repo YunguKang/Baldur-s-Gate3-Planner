@@ -88,8 +88,8 @@ Selûne's Spear of Night is a legendary +3 [Spear](../other/spears.md) which all
 ## Notes
 
 - Steps for acquisition:
-  - Shadowheart must be present in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell); she leaves the party upon returning from the Shadowfell if they enter without her and becomes hostile if the party insist on entering the Shadowfell without the [Spear of Night](spear-of-night.md) in the inventory of the active party.
-  - Aylin must survive [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar).
+  - Shadowheart must be present in the [Shadowfell](../../locations/shadowfell.md); she leaves the party upon returning from the Shadowfell if they enter without her and becomes hostile if the party insist on entering the Shadowfell without the [Spear of Night](spear-of-night.md) in the inventory of the active party.
+  - Aylin must survive [The Chosen of Shar](../../quests/the-chosen-of-shar.md).
   - The player character must speak with Aylin in camp after [Ketheric](../../creatures/ketheric-thorm.md) is defeated.
 
 *Notes included from [Darkvision](../../features/passive/darkvision.md):*

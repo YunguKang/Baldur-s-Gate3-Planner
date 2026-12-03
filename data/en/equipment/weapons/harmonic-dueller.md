@@ -72,7 +72,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](../../creatures/entharl-danthelon.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 

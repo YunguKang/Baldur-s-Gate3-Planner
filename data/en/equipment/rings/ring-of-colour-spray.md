@@ -29,7 +29,7 @@ When the light hits it just so, the centre jewel shimmers with every colour of t
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -43,4 +43,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove) X: 326 Y: 495: In the Harpy Nest to the south of the harpy encounter
+- [Secluded Cove](../../locations/secluded-cove.md) X: 326 Y: 495: In the Harpy Nest to the south of the harpy encounter

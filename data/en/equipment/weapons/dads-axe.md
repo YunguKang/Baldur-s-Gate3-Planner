@@ -64,4 +64,4 @@ An old woodcutter's axe, infused with a shadow's bleak curse.
 
 ## Where to find
 
-- [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows): On a corpse near [Oliver](https://bg3.wiki/wiki/Oliver)
+- [House in Deep Shadows](../../locations/house-in-deep-shadows.md): On a corpse near [Oliver](../../creatures/oliver.md)

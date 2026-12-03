@@ -56,8 +56,8 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 ## Where to find
 
 - [Nautiloid](../../locations/nautiloid.md): Starting armour for [Rangers](../../classes/ranger.md)
-- [Emerald Grove](../../locations/emerald-grove.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron)
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md): Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 205 Y: 516: Sold by [Arron](../../creatures/arron.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md): Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 - Worn by several enemies throughout the game
 
 # Variant
@@ -131,7 +131,7 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 # Variant
 
-**Leather Armour** is a common [Light Armour](armour.md) worn by some members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+**Leather Armour** is a common [Light Armour](armour.md) worn by some members of the [Flaming Fist](../../lore/flaming-fist.md)
 
 Dark, messy stains line the armholes of the well-used leather breastplate.
 
@@ -150,9 +150,9 @@ Dark, messy stains line the armholes of the well-used leather breastplate.
 
 ## Where to find
 
-- [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) X: 27 Y: 93: On the edge of the small pool in the Nymph's Grotto
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest): Worn by [Fist Recruit Tristan](https://bg3.wiki/wiki/Tristan)
-- [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) X: -66 Y: -34: on the second floor, sitting on a shelf
+- [Sharess' Caress](../../locations/sharess-caress.md) X: 27 Y: 93: On the edge of the small pool in the Nymph's Grotto
+- [Waukeen's Rest](../../locations/waukeens-rest.md): Worn by [Fist Recruit Tristan](../../creatures/tristan.md)
+- [Central Watch Tower](../../locations/central-watch-tower.md) X: -66 Y: -34: on the second floor, sitting on a shelf
 
 ## Notes
 

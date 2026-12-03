@@ -24,14 +24,14 @@ uids:
 
 # Metallic Gloves
 
-**Metallic Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear).
+**Metallic Gloves** are a common pair of [Gloves](../other/handwear.md).
 
 Made from steel hammered thin, these gauntlets are a fine investment for any warrior.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 40 gp
@@ -41,25 +41,25 @@ Made from steel hammered thin, these gauntlets are a fine investment for any war
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
 - Sold by the following traders:
-  - [Dammon](https://bg3.wiki/wiki/Dammon) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+  - [Dammon](../../creatures/dammon.md) in the [Druid Grove](../../locations/emerald-grove.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 - Worn by several characters throughout the game
 
 # Variant
 
-**Metallic Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear).
+**Metallic Gloves** are a common pair of [Gloves](../other/handwear.md).
 
 A sigil of Bane is etched on the inside of both gauntlets, but any blessing upon them is long gone.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 40 gp
@@ -69,8 +69,8 @@ A sigil of Bane is etched on the inside of both gauntlets, but any blessing upon
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: 62 Y: -1021: In the [underground cave area](https://bg3.wiki/wiki/Under_Temple_Cave_Area).
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: 62 Y: -1021: In the [underground cave area](../../locations/open-hand-temple-underground-area.md).

@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Rivington](../../locations/rivington.md) X: 56 Y: -120: Sold by [Mattis](https://bg3.wiki/wiki/Mattis) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) if he survives to [Act Three](../../quests/acts/act-three.md)
+- [Rivington](../../locations/rivington.md) X: 56 Y: -120: Sold by [Mattis](../../creatures/mattis.md) near the [Requisitioned Barn](../../locations/requisitioned-barn.md) if he survives to [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 

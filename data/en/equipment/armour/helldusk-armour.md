@@ -31,7 +31,7 @@ uids:
 
 Helldusk Armour is a legendary heavy [Armour](armour.md) which can be worn without any proficiency. It grants Fire resistance, reduces damage by 3 from all sources, and grants the [Fly](../../disambiguation/fly.md) spell.
 
-[Carixim](https://bg3.wiki/wiki/Carixim), soul-stuffed forgemaster of hellish [Avernus](https://bg3.wiki/wiki/Avernus), hammers away ceaselessly at new creations. Questions of morality and destiny do not concern him. Conscience is for his betters. He works with cheer, his swollen skin moaning soothingly.
+[Carixim](../../characters/carixim.md), soul-stuffed forgemaster of hellish [Avernus](../../locations/avernus.md), hammers away ceaselessly at new creations. Questions of morality and destiny do not concern him. Conscience is for his betters. He works with cheer, his swollen skin moaning soothingly.
 
 ## Properties
 
@@ -59,7 +59,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Hope](../../locations/house-of-hope.md) X: -6477 Y: 2884: Carried by [Raphael](https://bg3.wiki/wiki/Raphael)
+- [House of Hope](../../locations/house-of-hope.md) X: -6477 Y: 2884: Carried by [Raphael](../../creatures/raphael.md)
 
 ## Notes
 

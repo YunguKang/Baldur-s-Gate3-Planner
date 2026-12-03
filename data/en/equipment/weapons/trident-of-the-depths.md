@@ -85,9 +85,9 @@ This weapon also grants the following:
 
 ## Notes
 
-- This item cannot be obtained without exploits, because Water Myrmidons are [Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed).
+- This item cannot be obtained without exploits, because Water Myrmidons are [Permanently Armed](../../features/passive/permanently-armed.md).
   - A previous exploit involving getting the myrmidon arrested has been patched out.
-- The version carried by NPC myrmidons (as opposed to a [Wild Shape: Water Myrmidon](../../features/actions/wild-shape-water-myrmidon.md) or [Conjure Elemental: Water Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)) is not enchanted and does not deal extra Cold damage.
+- The version carried by NPC myrmidons (as opposed to a [Wild Shape: Water Myrmidon](../../features/actions/wild-shape-water-myrmidon.md) or [Conjure Elemental: Water Myrmidon](../../spells/level-6/conjure-elemental-water-myrmidon.md)) is not enchanted and does not deal extra Cold damage.
 - This item has a hidden `NoDualWield` property, which prevents it from being dual-wielded, even with the [Dual Wielder](../../features/passive/dual-wielder.md) feat.
 
 *Notes included from [Hiemal Strike](../../features/actions/hiemal-strike.md):*

@@ -77,16 +77,16 @@ This flail was created to commemorate victory over the devil [Belhifet](https://
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](../../creatures/jeera.md)
 
 ## Notes
 
-- The Defender Flail is [also found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games) as the [Defender of Easthaven](https://baldursgate.fandom.com/wiki/Defender_of_Easthaven). The description of the item in both games refers to the events of Icewind Dale.
+- The Defender Flail is [also found in Baldur's Gate 2](../../lists/list-of-references-to-previous-baldurs-gate-games.md) as the [Defender of Easthaven](https://baldursgate.fandom.com/wiki/Defender_of_Easthaven). The description of the item in both games refers to the events of Icewind Dale.
 
 *Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](../handwear/gloves-of-power.md), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
 ## Bugs
 
@@ -95,4 +95,4 @@ This flail was created to commemorate victory over the devil [Belhifet](https://
 
 *Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
-- As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.
+- As [Horde Breaker (Melee)](../../features/actions/horde-breaker-melee.md) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

@@ -42,7 +42,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Carried by members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- Carried by members of the [Flaming Fist](../../lore/flaming-fist.md)
 - [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room
 
 # Variant
@@ -68,7 +68,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Carried by members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- Carried by members of the [Flaming Fist](../../lore/flaming-fist.md)
 
 # Variant
 
@@ -93,5 +93,5 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Carried by members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
-- At the Northward entrance to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+- Carried by members of the [Flaming Fist](../../lore/flaming-fist.md)
+- At the Northward entrance to the [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md)

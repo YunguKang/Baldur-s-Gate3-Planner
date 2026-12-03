@@ -1,0 +1,35 @@
+---
+id: poison-set
+title_en: Poison set
+section: equipment/sets
+source_url: https://bg3.wiki/wiki/Poison_set
+source_revision: 374504
+source_lastmod: '2026-11-26T20:32:17Z'
+retrieved: '2026-12-03'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Equipment sets
+---
+
+# Poison set
+
+The **Poison set** is a set of equipment that helps the user do [Poison](../../core-rules/damage-types/poison.md) damage or inflict [Poisoned](../../conditions/poisoned.md). It consists of the following pieces:
+
+| Name | Slot | Effect |
+|---|---|---|
+| <br>[Argument Solver](../weapons/argument-solver.md) | [Main Hand Melee](../weapons/weapons.md) ([Greatclub](../other/greatclubs.md)) | [Poison Mist](../../features/actions/poison-mist.md) (Action) On a hit, deal extra [Poison](../../core-rules/damage-types/poison.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md) and surround the target in a [noxious cloud](../../core-rules/surfaces/poison-cloud.md) that possibly [Poisons](../../conditions/poisoned.md) those within it. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| <br>[Armour of the Sporekeeper](../armour/armour-of-the-sporekeeper.md) | [Armour](../armour/armour.md) ([Light Armour](../armour/armour.md)) | [Malefic Funghi](../../features/passive/malefic-funghi.md)The wearer gains a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and when dealing [Necrotic](../../core-rules/damage-types/necrotic.md) damage, they deal an additional 1 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. [Spore Sacks](../../features/passive/spore-sacks.md)While imbued with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md), you can spread [Bibberbang Spores](../../features/actions/bibberbang-spores.md), [Timmask Spores](../../features/actions/timmask-spores-class-action.md), and [Haste Spores](../../features/actions/haste-spores.md). |
+| <br>[Broodmother's Revenge](../amulets/broodmothers-revenge.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Venomous Revenge](../../features/passive/venomous-revenge.md)Whenever the wearer is healed, their weapon becomes coated in magic and deals an additional 1d6 [Poison](../../core-rules/damage-types/poison.md) damage. |
+| <br>[Cruel Sting](../weapons/cruel-sting.md) | [Main Hand Melee](../weapons/weapons.md) ([Longsword](../other/longswords.md)) | [Sting The Helpless](../../features/passive/sting-the-helpless.md)A [Drow](../../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) against [Restrained](../../conditions/restrained.md) targets. [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md) (Action) Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).) |
+| <br>[Derivation Cloak](../cloaks/derivation-cloak.md) | [Cloak](../cloaks/cloak.md) | [Deadly Derivation](../../features/passive/deadly-derivation.md)When you [Poison](../../conditions/poisoned.md) a foe, heal yourself for 1d4 [Hit Points](../../core-rules/hit-points.md). |
+| <br>[Djinni Scimitar](../weapons/djinni-scimitar.md) | [Main Hand Melee](../weapons/weapons.md) ([Scimitar](../other/scimitars.md)) | • Deal an additional 2d10 [Poison](../../core-rules/damage-types/poison.md) damage.<br>• Exploit only. |
+| <br>[Handmaiden's Mace](../weapons/handmaidens-mace.md) | [Main Hand Melee](../weapons/weapons.md) ([Mace](../other/maces.md)) | • Deal an additional 1d6 [Poison](../../core-rules/damage-types/poison.md) damage.<br>• Set the wearer's [Strength](../../core-rules/abilities/strength.md) score to 18. The enchantment has no effect if their Strength score is higher without it. |
+| <br>[Hellbeard Halberd](../weapons/hellbeard-halberd.md) | [Main Hand Melee](../weapons/weapons.md) ([Halberd](../other/halberds.md)) | • Deal an additional 6 [Poison](../../core-rules/damage-types/poison.md) damage. |
+| <br>[Infernal Mace](../weapons/infernal-mace.md) | [Main Hand Melee](../weapons/weapons.md) ([Mace](../other/maces.md)) | [Infernal Weapon](../../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../../core-rules/damage-types/poison.md) damage and can possibly [Poison](../../conditions/poisoned.md) its target. |
+| <br>[Infernal Spear](../weapons/infernal-spear.md) | [Main Hand Melee](../weapons/weapons.md) ([Spear](../other/spears.md)) | [Infernal Weapon](../../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../../core-rules/damage-types/poison.md) damage and can possibly [Poison](../../conditions/poisoned.md) its target. |
+| <br>[Poisoner's Gloves](../handwear/poisoners-gloves.md) | [Gloves](../other/handwear.md) ([Non-Armour](../other/handwear.md)) | [Envenom](../../features/passive/envenom.md)Whenever you deal [Poison](../../core-rules/damage-types/poison.md) damage, the target needs to succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md). |
+| <br>[Poisoner's Ring](../rings/poisoners-ring.md) | [Ring](../other/rings.md) | [Virulent Venom](../../features/actions/virulent-venom.md) (Action) Point your ringed finger at a target to make it [vulnerable](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage, unless it is immune to [Poison](../../core-rules/damage-types/poison.md) damage. (Recharge: [Long rest](../../core-rules/resting.md).) |
+| <br>[Poisoner's Robe](../armour/poisoners-robe.md) | [Armour](../armour/armour.md) ([Clothing](../armour/clothing.md)) | [Poison Trails](../../features/passive/poison-trails.md)When the wearer casts a spell that deals [Poison](../../core-rules/damage-types/poison.md) damage, it deals an additional 1d4 [Poison](../../core-rules/damage-types/poison.md) damage. |
+| <br>[Staff of Crones](../weapons/staff-of-crones.md) | [Main Hand Melee](../weapons/weapons.md) ([Quarterstaff](../other/quarterstaves.md)) | [Ray of Sickness](../../spells/level-1/ray-of-sickness.md) (Action) Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).) |
+| <br>[Syringe (+1)](../weapons/syringe-plus-1.md) | [Main Hand Melee](../weapons/weapons.md) ([Dagger](../other/daggers.md)) | • Bugged; the weapon action does not appear for the player. [Inject Nostrum](../../features/actions/inject-nostrum.md) (Action) Inject an enemy with the mysterious liquid in your syringe and possibly [Poison](../../conditions/poisoned.md) them. (Recharge: [Short rest](../../core-rules/resting.md).) |
+| <br>[Thorn Blade](../weapons/thorn-blade.md) | [Main Hand Melee](../weapons/weapons.md) ([Scimitar](../other/scimitars.md)) | [Poisonous Synergy](../../features/passive/poisonous-synergy.md)While [concentrating](../../core-rules/concentration.md), your melee weapon attacks deal an additional 1d4 [Poison](../../core-rules/damage-types/poison.md). [Ensnaring Strike (Melee)](../../spells/level-1/ensnaring-strike-melee.md) (Action) Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).) |

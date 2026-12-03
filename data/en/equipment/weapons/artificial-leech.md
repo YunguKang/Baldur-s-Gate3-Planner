@@ -62,7 +62,7 @@ Though blood and age have rusted the mechanism, a good twist can still make the 
 
 ## Where to find
 
-- In the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) in Act Two
+- In the [House of Healing](../../locations/house-of-healing.md) in Act Two
 - In [Araj Oblodra's](../../creatures/araj-oblodra.md) basement at [Crimson Draughts](../../locations/crimson-draughts.md) in Act Three
 
 ## Bugs

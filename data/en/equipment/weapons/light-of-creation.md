@@ -77,11 +77,11 @@ Small lodestones have been inserted along the halberd's shaft, a strange blue cu
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -38 Y: -284: Carried by [Bernard](https://bg3.wiki/wiki/Bernard) at the top floor
+- [Arcane Tower](../../locations/arcane-tower.md) X: -38 Y: -284: Carried by [Bernard](../../creatures/bernard.md) at the top floor
 
 ## Notes
 
-- The only known way to be considered a [Construct](../../creatures/construct.md) is to wear the [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton), purchased in [Act Two](../../quests/acts/act-two.md).
+- The only known way to be considered a [Construct](../../creatures/construct.md) is to wear the [Gloves of the Automaton](../handwear/gloves-of-the-automaton.md), purchased in [Act Two](../../quests/acts/act-two.md).
 - Despite being considered a halberd, its appearance is more akin to a [glaive](glaive.md).
 
 *Notes included from [Overcharge](../../features/passive/overcharge.md):*

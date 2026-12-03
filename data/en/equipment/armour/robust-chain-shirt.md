@@ -39,7 +39,7 @@ A multitude of names is embroidered on the inside collar - the lives of those th
 - Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 9 kg (18 lb)
 - Price: 300 gp
@@ -49,8 +49,8 @@ A multitude of names is embroidered on the inside collar - the lives of those th
 
 The wearer of this item gains:
 
-- **[Piercing Counter](https://bg3.wiki/wiki/Piercing_Counter)**: When the wearer has 50% [hit points](../../core-rules/hit-points.md) or less and is damaged by a melee attack, they deal 1d4 [Piercing](../../core-rules/damage-types/piercing.md) to the attacker.
+- **[Piercing Counter](../../features/passive/piercing-counter.md)**: When the wearer has 50% [hit points](../../core-rules/hit-points.md) or less and is damaged by a melee attack, they deal 1d4 [Piercing](../../core-rules/damage-types/piercing.md) to the attacker.
 
 ## Notes
 
-- Initially a reward given by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), this armour was substituted for [Armour of Uninhibited Kushigo](armour-of-uninhibited-kushigo.md).
+- Initially a reward given by [Sergeant Thrinn](../../creatures/elenna-thrinn.md) for [Find the Missing Boots](../../quests/find-the-missing-boots.md), this armour was substituted for [Armour of Uninhibited Kushigo](armour-of-uninhibited-kushigo.md).

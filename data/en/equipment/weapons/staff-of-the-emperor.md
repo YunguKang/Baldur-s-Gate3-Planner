@@ -71,12 +71,12 @@ Ceremorphosis eradicates great swathes of the conciousness that came before... b
 
 ## Where to find
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: -160 Y: -1165: Carried by the [Emperor](../../creatures/the-emperor.md)
+- [Astral Plane](../../locations/astral-plane.md) X: -160 Y: -1165: Carried by the [Emperor](../../creatures/the-emperor.md)
 
 ## Notes
 
-- This item can be acquired by disarming The Emperor in the Astral Plane during the transition from Act Two to Act Three with any disarming effect that works on allies. These include [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)), [Disarming Attack (Ranged)](https://bg3.wiki/wiki/Disarming_Attack_(Ranged)), [Disarming Strike](../../features/actions/disarming-strike.md), [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws), and [Dirty Trick: Flick o' the Wrist](../../features/actions/dirty-trick-flick-o-the-wrist.md).
-- [Command: Drop](https://bg3.wiki/wiki/Command:_Drop), [Fear](../../spells/level-3/fear.md), and their variants can only be used to disarm the Emperor if the party attacks it during the pre-fight conversation, because these spells only affect hostile creatures.
+- This item can be acquired by disarming The Emperor in the Astral Plane during the transition from Act Two to Act Three with any disarming effect that works on allies. These include [Disarming Attack (Melee)](../../features/actions/disarming-attack-melee.md), [Disarming Attack (Ranged)](../../features/actions/disarming-attack-ranged.md), [Disarming Strike](../../features/actions/disarming-strike.md), [Honeyed Paws](../../features/actions/honeyed-paws.md), and [Dirty Trick: Flick o' the Wrist](../../features/actions/dirty-trick-flick-o-the-wrist.md).
+- [Command: Drop](../../spells/level-1/command-drop.md), [Fear](../../spells/level-3/fear.md), and their variants can only be used to disarm the Emperor if the party attacks it during the pre-fight conversation, because these spells only affect hostile creatures.
 
 *Notes included from [Imperial Retaliation](../../features/passive/imperial-retaliation.md):*
 

@@ -30,4 +30,4 @@ The garnet embedded in this tarnished ring has been lovingly polised - the band 
 
 ## Where to find
 
-- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern): On the floor in [Stelmane's](../../creatures/belynne-stelmane.md) private room
+- [Elfsong Tavern](../../locations/elfsong-tavern.md): On the floor in [Stelmane's](../../creatures/belynne-stelmane.md) private room

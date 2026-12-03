@@ -63,11 +63,11 @@ Though carefully coated in a thick layer of varnish, the edges of the wooden swo
 
 - [Emerald Grove](../../locations/emerald-grove.md): 4x - in [The Hollow](../../locations/the-hollow.md) where [Wyll](../../creatures/wyll.md) is helping train the tiefling children
 - [Crèche Y'llek](../../locations/creche-yllek.md): 1x - in the infirmary in training area
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -175 Y: 9: 2x - in the east wing infirmary near trader
-- [Arfur's Mansion](https://bg3.wiki/wiki/Arfur's_Mansion) X: 37 Y: -65: 1x on the ground floor, past the double doors and hanging on the wall
+- [House of Healing](../../locations/house-of-healing.md) X: -175 Y: 9: 2x - in the east wing infirmary near trader
+- [Arfur's Mansion](../../locations/arfurs-mansion.md) X: 37 Y: -65: 1x on the ground floor, past the double doors and hanging on the wall
 
 ## Notes
 
-- This is the only [finesse](../weapon-properties/finesse.md) weapon that deals [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, thus capable of bludgeoning via [Sneak Attack](../../features/actions/sneak-attack-melee.md). This makes it highly valuable in some situations, enabling a single, high-damage strike against enemies naturally [vulnerable](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), or those under the [Brittle](https://bg3.wiki/wiki/Brittle), [Frozen](../../conditions/frozen.md), or [Superheated](https://bg3.wiki/wiki/Superheated) conditions.
+- This is the only [finesse](../weapon-properties/finesse.md) weapon that deals [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, thus capable of bludgeoning via [Sneak Attack](../../features/actions/sneak-attack-melee.md). This makes it highly valuable in some situations, enabling a single, high-damage strike against enemies naturally [vulnerable](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), or those under the [Brittle](../../conditions/brittle.md), [Frozen](../../conditions/frozen.md), or [Superheated](../../conditions/superheated.md) conditions.
 - **Practice Sword** does not have a "faded image", and the tooltip is simply empty where the image normally is. (See Gallery).
 - Unlike other shortswords, this sword is sheathed on the wielder's hip instead of the back.

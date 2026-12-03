@@ -23,16 +23,16 @@ properties:
 
 # Gloves of Hail of Thorns
 
-Gloves of Hail of Thorns are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grants the wearer the to ability to cast [Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns).
+Gloves of Hail of Thorns are an uncommon pair of [Gloves](../other/handwear.md) that grants the wearer the to ability to cast [Hail of Thorns](../../spells/level-1/hail-of-thorns.md).
 
 Grants wearer ability to cast Hail of Thorns. Whoever previously owned these gloves marked each with a series of thirty superficial scrapes, six per finger. What they indicate is unclear.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -42,13 +42,13 @@ Grants wearer ability to cast Hail of Thorns. Whoever previously owned these glo
 
 The wearer of this item gains:
 
-- **[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Hail of Thorns](../../spells/level-1/hail-of-thorns.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: 55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](../../creatures/brem.md) after completing the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 
 ## Notes
 
-- The version of Hail of Thorns cast using these gloves requires only an [Action](https://bg3.wiki/wiki/Resources#Action), while casting it normally with spell slots costs an [Action](https://bg3.wiki/wiki/Resources#Action) and a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- The version of Hail of Thorns cast using these gloves requires only an [Action](../../core-rules/resources.md), while casting it normally with spell slots costs an [Action](../../core-rules/resources.md) and a [Bonus Action](../../core-rules/resources.md).

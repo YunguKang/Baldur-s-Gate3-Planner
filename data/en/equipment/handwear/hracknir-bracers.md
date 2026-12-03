@@ -21,13 +21,13 @@ uids:
 
 # Hr'a'cknir Bracers
 
-Hr'a'cknir Bracers is a very rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that allows the wearer to cast [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action) and cast [Telekinesis](https://bg3.wiki/wiki/Telekinesis) once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Hr'a'cknir Bracers is a very rare pair of [Gloves](../other/handwear.md) that allows the wearer to cast [Mage Hand](../../spells/level-0/mage-hand.md) as a [Bonus Action](../../core-rules/resources.md) and cast [Telekinesis](../../spells/level-5/telekinesis.md) once per [Short Rest](../../core-rules/resting.md).
 
-The planar silver cladding of these forearm bracers allows the wielder to channel the latent astral energies floating in the [Weave](https://bg3.wiki/wiki/Weave).
+The planar silver cladding of these forearm bracers allows the wielder to channel the latent astral energies floating in the [Weave](../../lore/weave.md).
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 540 gp
@@ -37,18 +37,18 @@ The planar silver cladding of these forearm bracers allows the wielder to channe
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Telekinesis](https://bg3.wiki/wiki/Telekinesis) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Telekinesis](../../spells/level-5/telekinesis.md) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Quickened Mage Hand](https://bg3.wiki/wiki/Quickened_Mage_Hand)**: You can cast [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[Quickened Mage Hand](../../features/passive/quickened-mage-hand.md)**: You can cast [Mage Hand](../../spells/level-0/mage-hand.md) as a [Bonus Action](../../core-rules/resources.md).
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -249 Y: -33: Worn by [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an) near the bridge leading to the To Baldur's Gate waypoint
+- [Reithwin Town](../../locations/reithwin-town.md) X: -249 Y: -33: Worn by [Ch'r'ai Tska'an](../../creatures/tskaan.md) near the bridge leading to the To Baldur's Gate waypoint
 
 ## Notes
 
-*Notes included from [Quickened Mage Hand](https://bg3.wiki/wiki/Quickened_Mage_Hand):*
+*Notes included from [Quickened Mage Hand](../../features/passive/quickened-mage-hand.md):*
 
 - **Quickened Mage Hand** does not grant the Mage Hand spell, but instead unlocks a spell variant - swapping the Action Point cost for a Bonus Action Point.

@@ -45,7 +45,7 @@ The wearer of this item gains:
 ## Where to find
 
 - [Crèche Y'llek](../../locations/creche-yllek.md) X: 1379 Y: -662: inside a display case in the [Inquisitor's Chamber](../../locations/creche-yllek.md)
-- [Wyrm's Crossing](../../locations/wyrms-crossing.md) X: -97 Y: 107: inside a Traveller's Chest on a shipwrecked ship Northwest of [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint)
+- [Wyrm's Crossing](../../locations/wyrms-crossing.md) X: -97 Y: 107: inside a Traveller's Chest on a shipwrecked ship Northwest of [South Span Checkpoint](../../locations/south-span-checkpoint.md)
 
 ## Notes
 
@@ -62,13 +62,13 @@ The wearer of this item gains:
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Acid Splash](../../spells/level-0/acid-splash.md) | C |  | Action | - | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d6 [Acid](../../core-rules/damage-types/acid.md) |
-| [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt) | C |  | Action | - | 30 m (100 ft) | - | 1d12 [Lightning](../../core-rules/damage-types/lightning.md) |
-| [Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) | C |  | Bonus Action | 4 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Activate Witch Bolt](../../spells/level-0/activate-witch-bolt.md) | C |  | Action | - | 30 m (100 ft) | - | 1d12 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Ensnaring Shock](../../spells/level-0/ensnaring-shock.md) | C |  | Bonus Action | 4 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Lightning](../../core-rules/damage-types/lightning.md) |
 | [Fire Bolt](../../spells/level-0/fire-bolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../core-rules/damage-types/fire.md) |
 | [Firebolt?](../../spells/level-0/firebolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../core-rules/damage-types/fire.md) |
 | [Hellflame Cleave](../../spells/level-0/hellflame-cleave.md) | C |  | Action | 1 turn | 3 m (10 ft) Cone | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>2d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Produce Flame](../../spells/level-0/produce-flame.md) | C |  | Action | Until long rest | Self | - | 1d8 [Fire](../../core-rules/damage-types/fire.md) |
-| [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl) | C |  | Action | - | 9 m (30 ft) | - | 1d8 [Fire](../../core-rules/damage-types/fire.md) |
+| [Produce Flame: Hurl](../../spells/level-0/produce-flame-hurl.md) | C |  | Action | - | 9 m (30 ft) | - | 1d8 [Fire](../../core-rules/damage-types/fire.md) |
 | [Ray of Frost](../../spells/level-0/ray-of-frost.md) | C |  | Action | 1 turn | 18 m (60 ft) | - | 1d8 [Cold](../../core-rules/damage-types/cold.md) |
 | [Rays of Fire (Cantrip)](../../spells/level-0/rays-of-fire-cantrip.md) | C |  | Action | - | 18 m (60 ft) | - | 3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Shocking Grasp](../../spells/level-0/shocking-grasp.md) | C |  | Action | 1 turn | 1.5 m (5 ft) | - | 1d8 [Lightning](../../core-rules/damage-types/lightning.md) |

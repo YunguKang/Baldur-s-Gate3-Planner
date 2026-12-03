@@ -72,12 +72,12 @@ This weapon also grants the following:
 
 ## Where to find
 
-- Carried by [Corsair Greymon](https://bg3.wiki/wiki/Greymon) while the party first travel on [Gekh's](../../creatures/gekh-coal.md) raft across the lake to [Grymforge](../../locations/grymforge.md)
+- Carried by [Corsair Greymon](../../creatures/greymon.md) while the party first travel on [Gekh's](../../creatures/gekh-coal.md) raft across the lake to [Grymforge](../../locations/grymforge.md)
 - Sold by Corsair Greymon at Grymforge at X: -120 Y: -95 after the party sail there for the first time
 
 ## Notes
 
-- If he is not shoved off the party's raft, Greymon sells this item at his trader spot in the Duergar encampment. If he drowns *after* turning hostile on the raft, his body washes up on the beach near the southern pier at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), from which this weapon can be looted.
+- If he is not shoved off the party's raft, Greymon sells this item at his trader spot in the Duergar encampment. If he drowns *after* turning hostile on the raft, his body washes up on the beach near the southern pier at the [Decrepit Village](../../locations/decrepit-village.md), from which this weapon can be looted.
 
 *Notes included from [Colossal Onslaught](../../features/actions/colossal-onslaught.md):*
 
@@ -89,4 +89,4 @@ This weapon also grants the following:
 
 *Bugs included from [Colossal Onslaught](../../features/actions/colossal-onslaught.md):*
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

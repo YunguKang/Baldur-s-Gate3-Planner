@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 29 Y: 63: In a locked wooden chest in the tower north of the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) ambush
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 29 Y: 63: In a locked wooden chest in the tower north of the [Shadow-Cursed Shambling Mound](../../creatures/shadow-cursed-shambling-mound.md) ambush
 
 ## Notes
 

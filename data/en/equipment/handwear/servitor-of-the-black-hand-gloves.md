@@ -25,16 +25,16 @@ properties:
 
 # Servitor of the Black Hand Gloves
 
-The Servitor of the Black Hand Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that give additional Force damage to unarmed attacks and allows the wearer to cast [Fear](https://bg3.wiki/wiki/Fear) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Servitor of the Black Hand Gloves are a rare pair of [Gloves](../other/handwear.md) that give additional Force damage to unarmed attacks and allows the wearer to cast [Fear](../../spells/level-3/fear.md) once per [Long Rest](../../core-rules/resting.md).
 
-Covetous of [Mystra's](https://bg3.wiki/wiki/Mystra) command of the [Weave](https://bg3.wiki/wiki/Weave), [Bane](https://bg3.wiki/wiki/Bane_(deity)) the Black Hand extends his grasp, each finger comprised of ten thousand fanatics, adjuncts of his evil will.
+Covetous of [Mystra's](../../creatures/mystra.md) command of the [Weave](../../lore/weave.md), [Bane](../../creatures/bane-deity.md) the Black Hand extends his grasp, each finger comprised of ten thousand fanatics, adjuncts of his evil will.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -44,14 +44,14 @@ Covetous of [Mystra's](https://bg3.wiki/wiki/Mystra) command of the [Weave](http
 
 The wearer of this item gains:
 
-- **[Fear](https://bg3.wiki/wiki/Fear) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Fear](../../spells/level-3/fear.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Enervating Suffusion](https://bg3.wiki/wiki/Enervating_Suffusion)**: Your unarmed attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[Enervating Suffusion](../../features/passive/enervating-suffusion.md)**: Your unarmed attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) X: -32 Y: 198: in an opulent chest on the top floor
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -32 Y: 198: in an opulent chest on the top floor
 
 ## Notes
 
-- This is one of five [Monk](https://bg3.wiki/wiki/Monk)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different spell once per long rest. The others are [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle), [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves), [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves), and [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers).
+- This is one of five [Monk](../../classes/monk.md)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different spell once per long rest. The others are [Gloves of Cinder and Sizzle](gloves-of-cinder-and-sizzle.md), [Seraphic Pugilist Gloves](seraphic-pugilist-gloves.md), [Snow-Dusted Monastery Gloves](snow-dusted-monastery-gloves.md), and [Thunderpalm Strikers](thunderpalm-strikers.md).

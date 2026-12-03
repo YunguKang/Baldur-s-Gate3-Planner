@@ -67,8 +67,8 @@ This human-made scimitar falls far short of replicating the quality of the [drow
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -67 Y: -74: Carried by [Akabi](https://bg3.wiki/wiki/Akabi)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -67 Y: -74: Carried by [Akabi](../../creatures/akabi.md)
 
 ## Notes
 
-- This weapon can be acquired by [disarming](https://bg3.wiki/wiki/Disarm) [Akabi](https://bg3.wiki/wiki/Akabi).
+- This weapon can be acquired by [disarming](https://bg3.wiki/wiki/Disarm) [Akabi](../../creatures/akabi.md).

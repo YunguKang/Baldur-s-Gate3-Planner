@@ -52,7 +52,7 @@ The Dwarven grammar is garbled, but the weapon's name suggests something about t
   - Enchantment: None
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 4.5 kg (9 lb)
   - Price: 65 gp
@@ -78,11 +78,11 @@ The Dwarven grammar is garbled, but the weapon's name suggests something about t
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -85 Y: 631: in a gilded chest in one of the burning rooms on the top floor of the inn
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -85 Y: 631: in a gilded chest in one of the burning rooms on the top floor of the inn
 
 ## Notes
 
-- If the party long rest after saving [Florrick](../../creatures/florrick.md) and [Benryn](https://bg3.wiki/wiki/Benryn), the fire in the building is extinguished and the chest is destroyed, but the weapon inside is still intact and can be picked up.
+- If the party long rest after saving [Florrick](../../creatures/florrick.md) and [Benryn](../../creatures/benryn.md), the fire in the building is extinguished and the chest is destroyed, but the weapon inside is still intact and can be picked up.
 - Because [Shockwave](../../features/passive/shockwave.md) triggers on every [Jump](../../features/actions/jump.md) taken during a turn, wielding this weapon while using [Step of the Wind](../../conditions/step-of-the-wind.md) allows for many triggers of Shockwave in one turn.
 - [Shockwave](../../features/passive/shockwave.md) does not require a jump in order to trigger. It can also trigger when landing from [Fly](../../disambiguation/fly.md) and actions with similar effects but different names.
 - This item pairs well with [Crusher's Ring](../rings/crushers-ring.md) and / or [Eagle Heart](../../features/passive/eagle-heart.md).
@@ -90,10 +90,10 @@ The Dwarven grammar is garbled, but the weapon's name suggests something about t
 *Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](../handwear/gloves-of-power.md), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
 ## Bugs
 
 *Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
-- As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.
+- As [Horde Breaker (Melee)](../../features/actions/horde-breaker-melee.md) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

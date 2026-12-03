@@ -55,7 +55,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 

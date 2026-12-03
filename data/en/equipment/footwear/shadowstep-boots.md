@@ -25,7 +25,7 @@ uids:
 
 Shadowstep Boots are an uncommon pair of [Boots](../other/footwear.md) that allows the wearer to teleport to an obscured, unoccupied spot.
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. A mean-minded parent, Duerra quickly earned her children's enmity. In secret, the children devised a plan to escape their mother forever.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. A mean-minded parent, Duerra quickly earned her children's enmity. In secret, the children devised a plan to escape their mother forever.
 
 ## Properties
 

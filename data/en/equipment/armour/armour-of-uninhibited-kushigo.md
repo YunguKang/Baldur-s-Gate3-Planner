@@ -38,7 +38,7 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 - [Clothing](clothing.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1.8 kg (3.6 lb)
 - Price: 250 gp
@@ -53,11 +53,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Rewarded by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) after returning her boots in the quest [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+- [Grymforge](../../locations/grymforge.md) X: -628 Y: 320: Rewarded by [Sergeant Thrinn](../../creatures/elenna-thrinn.md) after returning her boots in the quest [Find the Missing Boots](../../quests/find-the-missing-boots.md)
 
 ## Notes
 
-- This is one of two possible rewards for [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), the other being [Bracing Band](../rings/bracing-band.md).
+- This is one of two possible rewards for [Find the Missing Boots](../../quests/find-the-missing-boots.md), the other being [Bracing Band](../rings/bracing-band.md).
 
 *Notes included from [Kushigo Counter](../../features/passive/kushigo-counter.md):*
 
@@ -67,4 +67,4 @@ The wearer of this item gains:
 
 *Bugs included from [Kushigo Counter](../../features/passive/kushigo-counter.md):*
 
-- Unlike [Riposte](https://bg3.wiki/wiki/Riposte) or [Wrath of the Storm](../../features/passive/wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.
+- Unlike [Riposte](../../features/actions/riposte.md) or [Wrath of the Storm](../../features/passive/wrath-of-the-storm.md), this does not trigger on any missed attack but rather only on missed melee attacks. This also does not check the range of the missed melee attack, and will trigger on attacks that have ranges well beyond normal Unarmed Strike range.

@@ -21,7 +21,7 @@ uids:
 
 The Hammergrim Mist Amulet is an uncommon [Amulet](amulets.md) that grants the wearer the ability to cast the [Fog Cloud](../../spells/level-1/fog-cloud.md) spell.
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Drugging the Keykeeper of Duerra's vaults, the children crept in under cover of night and plundered their mother's treasure - searching desperately for anything that would aid in their flight.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. Drugging the Keykeeper of Duerra's vaults, the children crept in under cover of night and plundered their mother's treasure - searching desperately for anything that would aid in their flight.
 
 ## Properties
 

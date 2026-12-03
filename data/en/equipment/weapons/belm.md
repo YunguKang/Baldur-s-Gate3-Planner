@@ -74,12 +74,12 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home) X: -210 Y: -50: in an opulent chest in the basement
+- [Elerrathin's Home](../../locations/elerrathins-home.md) X: -210 Y: -50: in an opulent chest in the basement
 
 ## Notes
 
 - The chest containing this weapon is in a room behind a locked (DC 18 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) bookcase.
-- This weapon was [originally found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games), and is considered one of the best weapons in that game, as it allows the wielder to make one more attack with the weapon held in the main-hand per round.
+- This weapon was [originally found in Baldur's Gate 2](../../lists/list-of-references-to-previous-baldurs-gate-games.md), and is considered one of the best weapons in that game, as it allows the wielder to make one more attack with the weapon held in the main-hand per round.
 
 *Notes included from [Perfectly Balanced Strike](../../features/actions/perfectly-balanced-strike.md):*
 

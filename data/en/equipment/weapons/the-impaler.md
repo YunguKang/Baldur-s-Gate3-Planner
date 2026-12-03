@@ -67,9 +67,9 @@ This impaling pole of enchanted steel was commissioned as part of a set by Strah
 
 **The holder of this item gains:**
 
-- **[Break the Unbroken](https://bg3.wiki/wiki/Break_the_Unbroken_(1d10))**: Deals an additional 1d10 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md).
+- **[Break the Unbroken](../../features/passive/break-the-unbroken-1d10.md)**: Deals an additional 1d10 [Piercing](../../core-rules/damage-types/piercing.md) to targets that still have all their [hit points](../../core-rules/hit-points.md).
 
-- **[Death Drinker](https://bg3.wiki/wiki/Death_Drinker)**: Gain 2d10 temporary hit points when landing a killing blow on an enemy with this weapon.
+- **[Death Drinker](../../features/passive/death-drinker.md)**: Gain 2d10 temporary hit points when landing a killing blow on an enemy with this weapon.
 
 ### Weapon actions
 
@@ -89,6 +89,6 @@ This weapon also grants the following:
 
 ## Notes
 
-*Notes included from [Death Drinker](https://bg3.wiki/wiki/Death_Drinker):*
+*Notes included from [Death Drinker](../../features/passive/death-drinker.md):*
 
 - The target must be an enemy and killed by the damage dealt by the weapon for the effect to work.

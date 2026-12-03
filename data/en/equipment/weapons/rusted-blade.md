@@ -65,4 +65,4 @@ Ages of rust have eaten away at this blood-soaked knife.
 
 ## Where to find
 
-- [Whispering Depths](../../locations/whispering-depths.md) X: -490 Y: -364: On the ground next to a skeleton in the room with the [Ettercaps](https://bg3.wiki/wiki/Ettercap_(creature))
+- [Whispering Depths](../../locations/whispering-depths.md) X: -490 Y: -364: On the ground next to a skeleton in the room with the [Ettercaps](../../creatures/ettercap-creature.md)

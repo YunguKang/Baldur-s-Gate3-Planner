@@ -31,7 +31,7 @@ Many a Githyanki hunter has worn this amulet before you. The strange stones set 
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -47,7 +47,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1285 Y: -801: Carried by [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) in the Doctor's Office, west of the Infirmary
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1285 Y: -801: Carried by [Ghustil Stornugoss](../../creatures/stornugoss.md) in the Doctor's Office, west of the Infirmary
 
 ## Notes
 

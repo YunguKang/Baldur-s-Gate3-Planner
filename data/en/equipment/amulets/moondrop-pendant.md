@@ -30,7 +30,7 @@ The back bears an inscription under a delicate crescent moon. 'You're a novice n
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -48,7 +48,7 @@ The wearer of this item gains:
 
 ## Notes
 
-- The party must read the [Selûnite Prayer Sheet](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Sheet) in front of the chest to unlock it. The sheet can be spotted on the ground behind the statue of Selûne by passing a [Perception](../../core-rules/skills/perception.md) check.
+- The party must read the [Selûnite Prayer Sheet](../../items/books/selunite-prayer-sheet.md) in front of the chest to unlock it. The sheet can be spotted on the ground behind the statue of Selûne by passing a [Perception](../../core-rules/skills/perception.md) check.
 
 *Notes included from [Writhing Dance](../../features/passive/writhing-dance.md):*
 

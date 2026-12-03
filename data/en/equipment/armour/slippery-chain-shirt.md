@@ -35,7 +35,7 @@ Scored with slime and blood, it seems this chain mail shirt couldn't save its pr
 - Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 9 kg (18 lb)
 - Price: 130 gp
@@ -56,4 +56,4 @@ The wearer of this item gains:
 *Notes included from [Cautious Healer](../../features/passive/cautious-healer.md):*
 
 - The wearer is the one who [Disengages](../../features/actions/disengage.md), after healing someone (including themselves).
-- Despite giving the wearer the [Disengage condition](https://bg3.wiki/wiki/Disengage_(condition)), it does not trigger [Cunning Brume](../../features/passive/cunning-brume.md) on the [Cloak of Cunning Brume](../cloaks/cloak-of-cunning-brume.md), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.
+- Despite giving the wearer the [Disengage condition](../../conditions/disengage-condition.md), it does not trigger [Cunning Brume](../../features/passive/cunning-brume.md) on the [Cloak of Cunning Brume](../cloaks/cloak-of-cunning-brume.md), because its passive is triggered `OnCast`, when an ability is used, instead of `OnStatusApplied`, when the condition is applied.

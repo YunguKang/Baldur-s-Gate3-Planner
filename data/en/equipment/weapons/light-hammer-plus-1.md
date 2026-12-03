@@ -64,4 +64,4 @@ A skillful smith decorated the wooden handle with a fine golden filigree.
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)

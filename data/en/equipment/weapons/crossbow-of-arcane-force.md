@@ -52,7 +52,7 @@ The soft hum of power emanates from the alien metal.
   - Enchantment: **+ 1**
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Range: 18 m (60 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 130 gp
@@ -74,7 +74,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1396 Y: -839: Carried by [Raider G'r'ath](https://bg3.wiki/wiki/G'r'ath) in the camp area south of the [Crèche Y'llek](../../locations/creche-yllek.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1396 Y: -839: Carried by [Raider G'r'ath](../../creatures/grath.md) in the camp area south of the [Crèche Y'llek](../../locations/creche-yllek.md) [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## See also
 

@@ -47,7 +47,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player character is level 11 or above
+- Sold by traders using the [levelled magic armour table](../../items/tables/magic-armour-trader-table.md) if the player character is level 11 or above
 
 ## Notes
 

@@ -49,7 +49,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) X: -731 Y: 553: Worn by [Ch'r'ai Har'rak](../../creatures/harrak.md)
+- [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) X: -731 Y: 553: Worn by [Ch'r'ai Har'rak](../../creatures/harrak.md)
 
 ## Notes
 
@@ -62,4 +62,4 @@ The wearer of this item gains:
 
 *Bugs included from [Flying Strike](../../features/passive/flying-strike.md):*
 
-- Flying Strike does not activate on [Fly (Illithid Power)](../../features/illithid-powers/fly-illithid-power.md), [Fly (Starry Form)](https://bg3.wiki/wiki/Fly_(Starry_Form)), [Tempestuous Magic](../../features/passive/tempestuous-magic.md), or [Writhing Tide](../../features/actions/writhing-tide.md).
+- Flying Strike does not activate on [Fly (Illithid Power)](../../features/illithid-powers/fly-illithid-power.md), [Fly (Starry Form)](../../features/actions/fly-starry-form.md), [Tempestuous Magic](../../features/passive/tempestuous-magic.md), or [Writhing Tide](../../features/actions/writhing-tide.md).

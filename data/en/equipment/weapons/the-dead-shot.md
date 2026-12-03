@@ -72,7 +72,7 @@ When the archer Frederik Durlusk died, his only request was to be buried with hi
 
 ## Where to find
 
-- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) X: -36 Y: -83: Sold by [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz), near the [Lower City Central Wall](../../locations/lower-city.md) waypoint
+- [Stormshore Armoury](../../locations/stormshore-armoury.md) X: -36 Y: -83: Sold by [Fytz the Firecracker](../../creatures/fytz.md), near the [Lower City Central Wall](../../locations/lower-city.md) waypoint
 
 ## Notes
 

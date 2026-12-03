@@ -51,7 +51,7 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -123 Y: 834: Worn by [Aelis Siryasius](../../creatures/aelis-siryasius.md) in the area filled with greasy surfaces
+- [Lower City Sewers](../../locations/lower-city-sewers.md) X: -123 Y: 834: Worn by [Aelis Siryasius](../../creatures/aelis-siryasius.md) in the area filled with greasy surfaces
 
 ## Bugs
 

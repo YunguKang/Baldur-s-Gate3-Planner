@@ -25,16 +25,16 @@ properties:
 
 # Thunderpalm Strikers
 
-The Thunderpalm Strikers are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that add Thunder damage to unarmed attacks and allow the wearer to cast [Thunderwave](https://bg3.wiki/wiki/Thunderwave) once per [long rest](https://bg3.wiki/wiki/Long_rest).
+The Thunderpalm Strikers are a rare pair of [Gloves](../other/handwear.md) that add Thunder damage to unarmed attacks and allow the wearer to cast [Thunderwave](../../spells/level-1/thunderwave.md) once per [long rest](../../core-rules/resting.md).
 
 Each blow landed while wearing these gloves produces the rumbling boom of a thousand demons' ravenous stomachs.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 450 gp
@@ -44,15 +44,15 @@ Each blow landed while wearing these gloves produces the rumbling boom of a thou
 
 The wearer of this item gains:
 
-- **[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Thunderwave](../../spells/level-1/thunderwave.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Booming Blows](https://bg3.wiki/wiki/Booming_Blows)**: Your unarmed attacks deal an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- **[Booming Blows](../../features/passive/booming-blows.md)**: Your unarmed attacks deal an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Where to find
 
-- [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) X: -241 Y: -1065: Sold by [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel)
+- [Angleiron's Cellar](../../locations/rivington-general.md) X: -241 Y: -1065: Sold by [Bumpnagel](../../creatures/bumpnagel.md)
 
 ## Notes
 
-- The cellar is accessible via a cave entrance at X: 30 Y: 29 or via a trapdoor in [Rivington General](https://bg3.wiki/wiki/Rivington_General).
-- This is one of five pieces of [monk](https://bg3.wiki/wiki/Monk)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different spell at 3rd level once per long rest. The others are the [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle), the [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves), the [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves), and the [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves).
+- The cellar is accessible via a cave entrance at X: 30 Y: 29 or via a trapdoor in [Rivington General](../../locations/rivington-general.md).
+- This is one of five pieces of [monk](../../classes/monk.md)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different spell at 3rd level once per long rest. The others are the [Gloves of Cinder and Sizzle](gloves-of-cinder-and-sizzle.md), the [Seraphic Pugilist Gloves](seraphic-pugilist-gloves.md), the [Servitor of the Black Hand Gloves](servitor-of-the-black-hand-gloves.md), and the [Snow-Dusted Monastery Gloves](snow-dusted-monastery-gloves.md).

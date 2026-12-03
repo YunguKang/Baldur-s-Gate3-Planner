@@ -53,7 +53,7 @@ The wearer of this item gains:
 
 *Notes included from [Sharpened Snare](../../features/passive/sharpened-snare.md):*
 
-- Sharpened Snare only functions as described with [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md), [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md), and [Garrotte](https://bg3.wiki/wiki/Garrotte).
+- Sharpened Snare only functions as described with [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md), [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md), and [Garrotte](../../features/actions/garrotte.md).
 
 ## Bugs
 

@@ -43,7 +43,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Carried by [Sarevok Anchev](../../creatures/sarevok-anchev.md)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1248 Y: 503: Carried by [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Notes
 

@@ -19,13 +19,13 @@ uids:
 
 # Leather Bracers
 
-Leather Bracers are a common pair of [Gloves](https://bg3.wiki/wiki/Gloves). These bracers offer no benefits beyond cosmetic appeal or as an item to sell off.
+Leather Bracers are a common pair of [Gloves](../other/handwear.md). These bracers offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 Large, uneven stitches connect supple leather and coarse fur. Despite their lack of artistry, the bracers are soft and warm.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -33,4 +33,4 @@ Large, uneven stitches connect supple leather and coarse fur. Despite their lack
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 201 Y: 539: On a bench next to the training children at [The Hollow](https://bg3.wiki/wiki/The_Hollow)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 201 Y: 539: On a bench next to the training children at [The Hollow](../../locations/the-hollow.md)

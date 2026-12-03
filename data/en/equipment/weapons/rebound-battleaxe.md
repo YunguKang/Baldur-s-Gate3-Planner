@@ -65,7 +65,7 @@ This axe is so loyal, it will sometimes return to wielders it favours.
 
 - **[Favoured Weapon](../../features/passive/favoured-weapon.md)**: This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).
 
-- **[It's All In The Wrists](https://bg3.wiki/wiki/It's_All_In_The_Wrists)**: This weapon has the [Thrown](../weapon-properties/thrown.md) property and deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage when thrown.
+- **[It's All In The Wrists](../../features/passive/its-all-in-the-wrists.md)**: This weapon has the [Thrown](../weapon-properties/thrown.md) property and deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage when thrown.
 
 ### Weapon actions
 

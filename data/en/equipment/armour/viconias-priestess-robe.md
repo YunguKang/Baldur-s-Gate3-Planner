@@ -48,7 +48,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -400 Y: -1651: Worn by [Viconia DeVir](../../creatures/viconia-devir.md) during the quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -400 Y: -1651: Worn by [Viconia DeVir](../../creatures/viconia-devir.md) during the quest [Daughter of Darkness](../../quests/daughter-of-darkness.md)
 
 ## Bugs
 

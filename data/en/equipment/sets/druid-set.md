@@ -1,0 +1,28 @@
+---
+id: druid-set
+title_en: Druid set
+section: equipment/sets
+source_url: https://bg3.wiki/wiki/Druid_set
+source_revision: 279941
+source_lastmod: '2026-11-30T10:43:23Z'
+retrieved: '2026-12-03'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Equipment sets
+---
+
+# Druid set
+
+The **Druid set** includes items that interact with [Druid](../../classes/druid.md) mechanics or enhance shapeshifting and disguise.
+
+| Name | Slot | Effect |
+|---|---|---|
+| <br>[Armour of Landfall](../armour/armour-of-landfall.md) | [Armour](../armour/armour.md) ([Light Armour](../armour/armour.md)) | • [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md). [Plant Growth](../../spells/level-3/plant-growth.md) (Action + Level 3 Spell Slot) Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).) [High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md). [Green Bed Regeneration](../../features/passive/green-bed-regeneration.md)When starting your turn on [Plant Growth Surface](../../conditions/overgrown-foliage.md) or [Vine Surface](../../conditions/difficult-terrain-vines.md) regain 1d4 [Hit Points](../../core-rules/hit-points.md). |
+| <br>[Armour of Moonbasking](../armour/armour-of-moonbasking.md) | [Armour](../armour/armour.md) ([Light Armour](../armour/armour.md)) | [Lunar Bestial Vitality](../../features/passive/lunar-bestial-vitality.md)You gain 22 [temporary hit points](../../core-rules/hit-points.md) after casting [Wild Shape](../../features/actions/wild-shape.md). While those temporary hit points are active reduce all incoming damage by 1. [Lunar Bestial Fortitude](../../features/passive/lunar-bestial-fortitude.md)You have a +2 bonus to [Armour Class](../../core-rules/armour-class.md). You also have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells. This effect persists while using your druidic [Wild Shape](../../features/actions/wild-shape.md) ability. |
+| <br>[Armour of the Sporekeeper](../armour/armour-of-the-sporekeeper.md) | [Armour](../armour/armour.md) ([Light Armour](../armour/armour.md)) | [Malefic Funghi](../../features/passive/malefic-funghi.md)The wearer gains a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md) and when dealing [Necrotic](../../core-rules/damage-types/necrotic.md) damage, they deal an additional 1 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. [Spore Sacks](../../features/passive/spore-sacks.md)While imbued with [Symbiotic Entity](../../conditions/symbiotic-entity-condition.md), you can spread [Bibberbang Spores](../../features/actions/bibberbang-spores.md), [Timmask Spores](../../features/actions/timmask-spores-class-action.md), and [Haste Spores](../../features/actions/haste-spores.md). |
+| <br>[Ironwood Club](../weapons/ironwood-club.md) | [Main Hand Melee](../weapons/weapons.md) ([Club](../other/clubs.md)) | • When [Shillelagh](../../spells/level-0/shillelagh.md) is cast on this weapon, grants [Ironwood Harmony](../../conditions/ironwood-harmony.md) (+1d4 Bludgeoning damage). |
+| <br>[Ironvine Shield](../shields/ironvine-shield.md) | [Off-Hand Melee](../weapons/weapons.md) ([Shield](../other/shields-equipment.md)) | [Ironvine](../../features/passive/ironvine.md)While the wielder is holding a weapon empowered with [Shillelagh](../../conditions/shillelagh-condition.md), and when they are hit by a melee attack, the attacker takes [Piercing](../../core-rules/damage-types/piercing.md) Damage equal to the wielder's [Wisdom](../../core-rules/abilities/wisdom.md) modifier. |
+| <br>[Mutilated Carapace](../armour/mutilated-carapace.md) | [Armour](../armour/armour.md) ([Clothing](../armour/clothing.md)) | • [Armour Class](../../core-rules/armour-class.md) +1 [Formless Slaughter](../../features/passive/formless-slaughter.md)You gain a +1 to Attack and Damage rolls while shapeshifting or disguised. [Faceless Masquerade](../../features/passive/faceless-masquerade.md)You have [Advantage](../../core-rules/advantage.md) on [Deception](../../core-rules/skills/deception.md) [Checks](../../core-rules/abilities.md) and [Persuasion](../../core-rules/skills/persuasion.md) [Checks](../../core-rules/abilities.md). |
+| <br>[Pale Oak](../weapons/pale-oak.md) | [Main Hand Melee](../weapons/weapons.md) ([Quarterstaff](../other/quarterstaves.md)) | • Only obtainable by a druid player character. [Faithwarden's Stride](../../features/passive/faithwardens-stride.md)Druidic vines cannot [Ensnare](../../conditions/entangled.md) you and do not count as difficult terrain. [Faithwarden's Vines](../../spells/level-1/faithwardens-vines.md) (Action) Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).) |
+| <br>[Shapeshifter Hat](../headwear/shapeshifter-hat.md) | [Headgear](../other/headwear.md) ([Non-Armour](../other/headwear.md)) | • [Nature](../../core-rules/skills/nature.md) +1 [Nature's Embrace](../../features/passive/natures-embrace.md)Increase your [Wild Shape Charge](../../features/other/wild-shape-charge.md) by 1. This additional charge is restored upon taking a [Long Rest](../../core-rules/resting.md). |
+| <br>[Shapeshifter's Boon Ring](../rings/shapeshifters-boon-ring.md) | [Ring](../other/rings.md) | [Shapeshifter's Boon](../../features/passive/shapeshifters-boon.md)While shapeshifting or disguising yourself, gain a +1d4 bonus to all [Ability Checks](../../core-rules/abilities.md). |

@@ -21,7 +21,7 @@ uids:
 
 [Steel Watcher Helmet](https://bg3.wiki/wiki/Steel_Watcher_Helmet) is a rare [Helmet](../other/headwear.md) that grants the wearer [Darkvision](https://bg3.wiki/wiki/Darkvision_(Passive_Feature)) and immunity to [Blindness](../../conditions/blinded.md). It also grants [Advantage](../../core-rules/advantage.md) on Constitution Saving Throws.
 
-'When I found [Carixim](https://bg3.wiki/wiki/Carixim), he turned to me, with all those poor people's souls crammed into him, and he... he grinned at me. He said, "I been expecting you, boy."' - Overheard from the smith [Dammon](../../creatures/dammon.md)
+'When I found [Carixim](../../characters/carixim.md), he turned to me, with all those poor people's souls crammed into him, and he... he grinned at me. He said, "I been expecting you, boy."' - Overheard from the smith [Dammon](../../creatures/dammon.md)
 
 ## Properties
 

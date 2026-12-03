@@ -83,7 +83,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Rewarded by the [Nightsong](../../creatures/aylin.md) for freeing her during the [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) quest
+- [Shadowfell](../../locations/shadowfell.md) X: -604 Y: -1431: Rewarded by the [Nightsong](../../creatures/aylin.md) for freeing her during the [Find the Nightsong](../../quests/find-the-nightsong.md) quest
 
 ## Notes
 

@@ -22,13 +22,13 @@ uids:
 
 # Gauntlets of Hill Giant Strength
 
-Gauntlets of Hill Giant Strength are a very rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that set the wearer's [Strength](https://bg3.wiki/wiki/Strength) [ability score](https://bg3.wiki/wiki/Abilities) to 23.
+Gauntlets of Hill Giant Strength are a very rare pair of [Gloves](../other/handwear.md) that set the wearer's [Strength](../../core-rules/abilities/strength.md) [ability score](../../core-rules/abilities.md) to 23.
 
 Your basic hill giant is just a landslide with a digestive system.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 540 gp
@@ -38,16 +38,16 @@ Your basic hill giant is just a landslide with a digestive system.
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
-- Set the wearer's [Strength](https://bg3.wiki/wiki/Strength) to 23. The enchantment has no effect if their Strength score is higher without it.
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
+- Set the wearer's [Strength](../../core-rules/abilities/strength.md) to 23. The enchantment has no effect if their Strength score is higher without it.
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6549 Y: 2940: on a pedestal in the [Archive](https://bg3.wiki/wiki/House_of_Hope#Archive)
+- [House of Hope](../../locations/house-of-hope.md) X: -6549 Y: 2940: on a pedestal in the [Archive](../../locations/house-of-hope.md)
 
 ## Notes
 
-- These gauntlets can be stolen without a fight, if the trap is disabled first with a DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) and if the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) / [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract) and [Hope](https://bg3.wiki/wiki/Hope) are left untouched.
+- These gauntlets can be stolen without a fight, if the trap is disabled first with a DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) and if the [Orphic Hammer](../weapons/orphic-hammer.md) / [Soul-Sworn Contract](../../world/soul-sworn-contract.md) and [Hope](../../creatures/hope.md) are left untouched.
 - These gauntlets can be stolen in lieu of perception and disarm checks, by placing an item of equal weight on the pedestal, prior to picking up the gauntlets, à la *Raiders of the Lost Ark*.
 - According to D&D rules, this item should be named *Gauntlets of Frost Giant Strength*, because [Frost Giants](https://www.dndbeyond.com/monsters/16867-frost-giant) have STR = 23 while [Hill Giants](https://www.dndbeyond.com/monsters/16923-hill-giant) only have STR = 21. When spawned via a script, these gauntlets are named *Gauntlets of Frost Giant Strength*.
-- These gauntlets can be pickpocketed from [Helsik](https://bg3.wiki/wiki/Helsik) after given to her for the quest [Acquire the Gauntlets for Helsik](https://bg3.wiki/wiki/Acquire_the_Gauntlets_for_Helsik).
+- These gauntlets can be pickpocketed from [Helsik](../../creatures/helsik.md) after given to her for the quest [Acquire the Gauntlets for Helsik](../../quests/acquire-the-gauntlets-for-helsik.md).

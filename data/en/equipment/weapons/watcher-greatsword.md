@@ -38,7 +38,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **cannot be used by party members,** but can be accessed through normal gameplay. |
 |---|---|
 
-**Watcher Greatsword** is a common [greatsword](../other/greatswords.md). It can only be wielded by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+**Watcher Greatsword** is a common [greatsword](../other/greatswords.md). It can only be wielded by [Steel Watchers](../../creatures/steel-watcher-creature.md).
 
 ## Properties
 
@@ -62,9 +62,9 @@ Can only be used by Steel Watchers.
 ## Where to find
 
 - [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -288 Y: -167: Leaning against the southern wall
-- Carried by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature))
+- Carried by [Steel Watchers](../../creatures/steel-watcher-creature.md)
 
 ## Notes
 
-- This sword can be picked up after a successful [disarm](https://bg3.wiki/wiki/Disarming) against a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+- This sword can be picked up after a successful [disarm](../../core-rules/disarming.md) against a [Steel Watcher](../../creatures/steel-watcher-creature.md).
 - With the introduction of Patch #3, all weapons with equip restrictions properly prevent character usage, with the patch notes specifically addressing the Steel Watcher greatsword.

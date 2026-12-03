@@ -38,4 +38,4 @@ While this doesn't prevent wilful rest, it does protect you from being put to sl
 
 The wearer of this item gains:
 
-- **[Wakefulness](https://bg3.wiki/wiki/Wakefulness)**: You can't be unwillingly put to [Sleep](../../conditions/sleeping.md).
+- **[Wakefulness](../../features/passive/wakefulness.md)**: You can't be unwillingly put to [Sleep](../../conditions/sleeping.md).

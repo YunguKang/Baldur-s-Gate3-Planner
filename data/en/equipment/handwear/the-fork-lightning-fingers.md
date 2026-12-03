@@ -21,13 +21,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Fork-Lightning Fingers are a rare pair of [gloves](https://bg3.wiki/wiki/Gloves) that give the wearer lightning damage to their unarmed attacks and the ability to cast [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) as a level 3 spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Fork-Lightning Fingers are a rare pair of [gloves](../other/handwear.md) that give the wearer lightning damage to their unarmed attacks and the ability to cast [Lightning Bolt](../../spells/level-3/lightning-bolt.md) as a level 3 spell once per [Long Rest](../../core-rules/resting.md).
 
 There's a technique specific to the monks who train along the Spine of the World. It doesn't have a name, but it does involve fists, lightning, and some extremely decimated pines.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -37,6 +37,6 @@ There's a technique specific to the monks who train along the Spine of the World
 
 The wearer of this item gains:
 
-- **[Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) (Action + Level 3 Spell Slot)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Lightning Bolt](../../spells/level-3/lightning-bolt.md) (Action + Level 3 Spell Slot)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Lightning Strikes](https://bg3.wiki/wiki/Lightning_Strikes)**: Your unarmed attacks deal an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+- **[Lightning Strikes](../../features/passive/lightning-strikes.md)**: Your unarmed attacks deal an additional 1d4 [Lightning](../../core-rules/damage-types/lightning.md).

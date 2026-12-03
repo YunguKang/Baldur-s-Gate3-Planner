@@ -31,7 +31,7 @@ This ring is missing its gem - or perhaps it's just very invisible.
 
 ## Where to find
 
-- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](../../creatures/mattis.md)
 
 ## Notes
 

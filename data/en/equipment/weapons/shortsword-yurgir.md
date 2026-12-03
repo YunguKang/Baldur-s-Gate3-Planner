@@ -69,7 +69,7 @@ Not usable by humanoids.
 
 ## Where to find
 
-- Carried by [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- Carried by [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 

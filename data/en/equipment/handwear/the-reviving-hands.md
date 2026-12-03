@@ -22,14 +22,14 @@ uids:
 
 # The Reviving Hands
 
-The Reviving Hands are a very rare pair of [Gloves](https://bg3.wiki/wiki/Handwear) that grants the wearer the to ability to cast [Revivify](https://bg3.wiki/wiki/Revivify). They also apply [Blade Ward](https://bg3.wiki/wiki/Blade_Ward_(condition)) and [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) to creatures healed or revived by the wearer respectively.
+The Reviving Hands are a very rare pair of [Gloves](../other/handwear.md) that grants the wearer the to ability to cast [Revivify](../../spells/level-3/revivify.md). They also apply [Blade Ward](../../conditions/blade-ward-condition.md) and [Death Ward](../../conditions/death-ward-condition.md) to creatures healed or revived by the wearer respectively.
 
 Stitched into the lining is the phrase: 'Yes all right, all right, stop moaning and get up.'
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 570 gp
@@ -39,25 +39,25 @@ Stitched into the lining is the phrase: 'Yes all right, all right, stop moaning 
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Revivify](https://bg3.wiki/wiki/Revivify) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Revivify](../../spells/level-3/revivify.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms)**: When you heal a creature, it gains the effect of [Blade Ward](https://bg3.wiki/wiki/Blade_Ward). When you [Revive](https://bg3.wiki/wiki/Revivify) a creature it gains the effect of [Death Ward](https://bg3.wiki/wiki/Death_Ward).
+- **[Aegis Palms](../../features/passive/aegis-palms.md)**: When you heal a creature, it gains the effect of [Blade Ward](../../spells/level-0/blade-ward.md). When you [Revive](../../spells/level-3/revivify.md) a creature it gains the effect of [Death Ward](../../spells/level-4/death-ward.md).
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) X: 107 Y: -22: Sold by [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes)
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) X: 107 Y: -22: Sold by [Vicar Humbletoes](../../creatures/humbletoes.md)
 
 ## Notes
 
-*Notes included from [Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms):*
+*Notes included from [Aegis Palms](../../features/passive/aegis-palms.md):*
 
-- Unlike [Helm's Protection](https://bg3.wiki/wiki/Helm%27s_Protection) on [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride), the Aegis Palms *does* apply [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) if the caster heals themselves.
+- Unlike [Helm's Protection](../../features/passive/helms-protection.md) on [Hellrider's Pride](hellriders-pride.md), the Aegis Palms *does* apply [Blade Ward](../../spells/level-0/blade-ward.md) if the caster heals themselves.
 
 ## Bugs
 
-*Bugs included from [Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms):*
+*Bugs included from [Aegis Palms](../../features/passive/aegis-palms.md):*
 
 - Aegis Palms does not apply Death Ward when Revivify is cast on an already dead ally. Casting it on an ally who is downed, but not yet dead, does apply Death Ward.
-- The version of [Death Ward](https://bg3.wiki/wiki/Death_Ward) granted by Aegis Palms uniquely is not lost upon being triggered. There is no limit to the number of times it can be triggered during its 2 turn duration.
+- The version of [Death Ward](../../spells/level-4/death-ward.md) granted by Aegis Palms uniquely is not lost upon being triggered. There is no limit to the number of times it can be triggered during its 2 turn duration.

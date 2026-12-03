@@ -39,5 +39,5 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 19 Y: -155: on the top floor, sitting on a table
-- [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) X: -66 Y: -34: on the second floor, sitting on a shelf
+- [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 19 Y: -155: on the top floor, sitting on a table
+- [Central Watch Tower](../../locations/central-watch-tower.md) X: -66 Y: -34: on the second floor, sitting on a shelf

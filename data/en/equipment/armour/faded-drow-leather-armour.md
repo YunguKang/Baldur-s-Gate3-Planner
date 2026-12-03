@@ -37,7 +37,7 @@ The sun's harsh light has dulled this armour's dark lustre.
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -71 Y: 592: On the [Dead Drow Raider](https://bg3.wiki/wiki/Sszaryn) in the courtyard
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -71 Y: 592: On the [Dead Drow Raider](../../creatures/sszaryn.md) in the courtyard
 
 ## Notes
 

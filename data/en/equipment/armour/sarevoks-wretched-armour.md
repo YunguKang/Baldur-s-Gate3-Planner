@@ -44,7 +44,7 @@ The wearer of this item gains:
 
 - **[Magical Plate](../../features/passive/magical-plate-2.md)**: All incoming damage is reduced by 2.
 
-- **[Withering Barrier](https://bg3.wiki/wiki/Withering_Barrier)**: When you deal [Necrotic](../../core-rules/damage-types/necrotic.md) damage, you gain 1d6 [temporary hit points](../../core-rules/hit-points.md). If a melee attack hits you while you still have temporary hit points, you deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) to all creatures within 3 m (10 ft).
+- **[Withering Barrier](../../features/passive/withering-barrier.md)**: When you deal [Necrotic](../../core-rules/damage-types/necrotic.md) damage, you gain 1d6 [temporary hit points](../../core-rules/hit-points.md). If a melee attack hits you while you still have temporary hit points, you deal 1d6 [Piercing](../../core-rules/damage-types/piercing.md) to all creatures within 3 m (10 ft).
 
 ## Notes
 

@@ -46,7 +46,7 @@ properties:
 
 Trident of the Waves is a +1 [Trident](../other/tridents.md). It creates a [Water](../../core-rules/surfaces/water-surface.md) surface around the target and also applies the [Wet](../../conditions/wet.md) condition.
 
-[Umberlee](https://bg3.wiki/wiki/Umberlee), the goddess of the sea, is deeply capricious, intelligent, and not nearly as wet around the edges as her domain might suggest. She often demands sacrificial tribute from sailors, such as their ships, their cargo, and, while she's at it, them.
+[Umberlee](../../creatures/umberlee.md), the goddess of the sea, is deeply capricious, intelligent, and not nearly as wet around the edges as her domain might suggest. She often demands sacrificial tribute from sailors, such as their ships, their cargo, and, while she's at it, them.
 
 ## Properties
 

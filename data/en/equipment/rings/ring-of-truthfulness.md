@@ -38,7 +38,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) X: 44 Y: -38: Worn by the newborn [Mind Flayer](../../creatures/mind-flayer-windmill.md) hiding in the basement
+- [Abandoned Windmill](../../locations/abandoned-windmill.md) X: 44 Y: -38: Worn by the newborn [Mind Flayer](../../creatures/mind-flayer-windmill.md) hiding in the basement
 
 ## Notes
 

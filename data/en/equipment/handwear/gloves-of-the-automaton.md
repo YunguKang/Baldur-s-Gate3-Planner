@@ -21,13 +21,13 @@ uids:
 
 # Gloves of the Automaton
 
-The Gloves of the Automaton are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) which, when activated, cause the wearer to be treated as a [Construct](https://bg3.wiki/wiki/Construct#Characteristics) and grant [Advantage](https://bg3.wiki/wiki/Advantage) on weapon attacks for 10 turns.
+The Gloves of the Automaton are a rare pair of [Gloves](../other/handwear.md) which, when activated, cause the wearer to be treated as a [Construct](../../creatures/construct.md) and grant [Advantage](../../core-rules/advantage.md) on weapon attacks for 10 turns.
 
 Llena the Many-Times-Married would use these gloves to blend in with the statues in her courtyard. This would allow her to avoid her plethora of husbands. Anything for a moment's peace.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 290 gp / 400 gpHHonour
@@ -37,16 +37,16 @@ Llena the Many-Times-Married would use these gloves to blend in with the statues
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1.
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1.
 
-- **[Circuitry Interface](https://bg3.wiki/wiki/Circuitry_Interface) (Bonus Action)**: You are considered a [construct](https://bg3.wiki/wiki/Construct). Your weapon [Attack rolls](https://bg3.wiki/wiki/Attack_roll) have [Advantage](https://bg3.wiki/wiki/Advantage), and you have [resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Circuitry Interface](../../features/actions/circuitry-interface.md) (Bonus Action)**: You are considered a [construct](../../creatures/construct.md). Your weapon [Attack rolls](../../core-rules/attacks.md) have [Advantage](../../core-rules/advantage.md), and you have [resistance](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -56 Y: 133: Sold by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at his workshop
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 133: Sold by [Barcus Wroot](../../creatures/barcus-wroot.md) at his workshop
 
 ## Notes
 
-- Being treated as a construct via [Circuitry Interface](https://bg3.wiki/wiki/Circuitry_Interface) prevents the wearer from being targeted by healing spells. However, they can still be healed by drinking healing potions or having allies [Throw](https://bg3.wiki/wiki/Throw) these potions at them.
-- While active, Circuitry Interface prevents [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation) from [Stunning](https://bg3.wiki/wiki/Stunned) its wielder.
+- Being treated as a construct via [Circuitry Interface](../../features/actions/circuitry-interface.md) prevents the wearer from being targeted by healing spells. However, they can still be healed by drinking healing potions or having allies [Throw](../../features/actions/throw.md) these potions at them.
+- While active, Circuitry Interface prevents [Light of Creation](../weapons/light-of-creation.md) from [Stunning](../../conditions/stunned.md) its wielder.
 - If unequipped after activation, the remaining duration of Circuitry Interface still applies to the wearer.

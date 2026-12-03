@@ -45,4 +45,4 @@ The wearer of this item gains:
 - A DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) reveals the burrow.
 - The nearby campsite was used by Ellie May's husband to mourn by her grave.
 - Ellie was buried with the ring, but some small creature has since dug it up and brought it to its burrow. A successful Perception check near the grave will reveal a set of "beast tracks" leading to the cliff.
-- The ring is mentioned in *[Unsent Letter](https://bg3.wiki/wiki/Unsent_Letter_(robber))*. Ellie May's husband asked a robber to retrieve the ring for him, but they died before they could find it.
+- The ring is mentioned in *[Unsent Letter](../../items/books/unsent-letter-robber.md)*. Ellie May's husband asked a robber to retrieve the ring for him, but they died before they could find it.

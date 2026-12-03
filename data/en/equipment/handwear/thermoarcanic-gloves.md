@@ -22,13 +22,13 @@ uids:
 
 # Thermoarcanic Gloves
 
-Thermoarcanic Gloves are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant the wearer 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)) whenever they deal Fire damage.
+Thermoarcanic Gloves are an uncommon pair of [Gloves](../other/handwear.md) that grant the wearer 2 turns of [Heat](../../conditions/heat.md) whenever they deal Fire damage.
 
 Ash dusts the gloves' fingers, darkening their seams.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -38,14 +38,14 @@ Ash dusts the gloves' fingers, darkening their seams.
 
 The wearer of this item gains:
 
-- **[Arcane Ashes](https://bg3.wiki/wiki/Arcane_Ashes)**: Whenever you deal [Fire](https://bg3.wiki/wiki/Fire) damage, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
+- **[Arcane Ashes](../../features/passive/arcane-ashes.md)**: Whenever you deal [Fire](../../core-rules/damage-types/fire.md) damage, you gain 2 turns of [Heat](../../conditions/heat.md).
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 100 Y: -54: Worn by [Kansif](https://bg3.wiki/wiki/Kansif), either at the cultist camp or after the Harper ambush
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 100 Y: -54: Worn by [Kansif](../../creatures/kansif.md), either at the cultist camp or after the Harper ambush
 
 ## Notes
 
-*Notes included from [Arcane Ashes](https://bg3.wiki/wiki/Arcane_Ashes):*
+*Notes included from [Arcane Ashes](../../features/passive/arcane-ashes.md):*
 
-- Arcane Ashes only triggers once per attack, but may be triggered multiple times by casting [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) which counts each ray as a separate attack.
+- Arcane Ashes only triggers once per attack, but may be triggered multiple times by casting [Scorching Ray](../../spells/level-2/scorching-ray.md) which counts each ray as a separate attack.

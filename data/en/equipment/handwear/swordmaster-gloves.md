@@ -21,13 +21,13 @@ uids:
 
 # Swordmaster Gloves
 
-The Swordmaster Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) which grant proficiency with three types of swords and provide a bonus to melee Attack Rolls.
+The Swordmaster Gloves are a rare pair of [Gloves](../other/handwear.md) which grant proficiency with three types of swords and provide a bonus to melee Attack Rolls.
 
-The famous drow with his heart of gold, [Drizzt Do'Urden](https://bg3.wiki/wiki/Drizzt_Do%27Urden), is not the pioneer of the 'twin sword style' of fighting, though he was among the best practitioners.
+The famous drow with his heart of gold, [Drizzt Do'Urden](../../characters/drizzt-dourden.md), is not the pioneer of the 'twin sword style' of fighting, though he was among the best practitioners.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 460 gpHHonour
@@ -37,14 +37,14 @@ The famous drow with his heart of gold, [Drizzt Do'Urden](https://bg3.wiki/wiki/
 
 The wearer of this item gains:
 
-- **[Sword Mastery](https://bg3.wiki/wiki/Sword_Mastery)**: You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) with [shortswords](https://bg3.wiki/wiki/Shortswords), [longswords](https://bg3.wiki/wiki/Longswords), and [greatswords](https://bg3.wiki/wiki/Greatswords). In addition, you gain a +1 bonus to melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).*[[See: Bugs](https://bg3.wiki/wiki/Sword_Mastery#Bugs)]*
+- **[Sword Mastery](../../features/passive/sword-mastery.md)**: You gain [Proficiency](../../core-rules/proficiency.md) with [shortswords](../other/shortswords.md), [longswords](../other/longswords.md), and [greatswords](../other/greatswords.md). In addition, you gain a +1 bonus to melee [Attack Rolls](../../core-rules/attacks.md).*[[See: Bugs](../../features/passive/sword-mastery.md)]*
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -33 Y: 164: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in [Act Two](https://bg3.wiki/wiki/Act_Two)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md)
 
 ## Bugs
 
-*Bugs included from [Sword Mastery](https://bg3.wiki/wiki/Sword_Mastery):*
+*Bugs included from [Sword Mastery](../../features/passive/sword-mastery.md):*
 
 - Despite the description, the +1 attack roll bonus only applies to main hand melee weapon attacks. It does not apply to off-hand melee weapon attacks, nor unarmed melee attacks.

@@ -27,14 +27,14 @@ properties:
 
 The Gloves of Flint and Steel are an uncommon pair of gloves that allow the wearer to set enemies ablaze whenever they deal Fire damage.
 
-[Carixim](https://bg3.wiki/wiki/Carixim), a fiendish smith of hell who gorged himself fat on souls by the thousand, did not consider himself to have enemies, though many hated him dearly.
+[Carixim](../../characters/carixim.md), a fiendish smith of hell who gorged himself fat on souls by the thousand, did not consider himself to have enemies, though many hated him dearly.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -44,13 +44,13 @@ The Gloves of Flint and Steel are an uncommon pair of gloves that allow the wear
 
 The wearer of this item gains:
 
-- **[Hot Little Hands](https://bg3.wiki/wiki/Hot_Little_Hands)**: When the wearer deals [Fire](https://bg3.wiki/wiki/Fire) damage, the target has to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or start [Burning](https://bg3.wiki/wiki/Burning_(condition)).
+- **[Hot Little Hands](../../features/passive/hot-little-hands.md)**: When the wearer deals [Fire](../../core-rules/damage-types/fire.md) damage, the target has to succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or start [Burning](../../conditions/burning.md).
 
 ## Where to find
 
-- Rewarded by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) for completing [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker) ([Early Access](https://bg3.wiki/wiki/Early_Access) only)
+- Rewarded by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) for completing [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md) ([Early Access](../../meta/early-access.md) only)
 
 ## Notes
 
-- This reward was changed to [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo) in the full release of the game.
-- Quest reward was a choice between this item and [Gloves of Fire Resistance](https://bg3.wiki/wiki/Gloves_of_Fire_Resistance).
+- This reward was changed to [Gloves of Uninhibited Kushigo](gloves-of-uninhibited-kushigo.md) in the full release of the game.
+- Quest reward was a choice between this item and [Gloves of Fire Resistance](gloves-of-fire-resistance.md).

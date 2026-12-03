@@ -25,16 +25,16 @@ properties:
 
 # Seraphic Pugilist Gloves
 
-Seraphic Pugilist Gloves are a rare pair of gloves that give additional 1d4 Radiant damage to unarmed attacks and the ability to cast [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt).
+Seraphic Pugilist Gloves are a rare pair of gloves that give additional 1d4 Radiant damage to unarmed attacks and the ability to cast [Guiding Bolt](../../spells/level-1/guiding-bolt.md).
 
 Apparently this is what happens to your handwear when you clock an angel in the chops.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -44,14 +44,14 @@ Apparently this is what happens to your handwear when you clock an angel in the 
 
 The wearer of this item gains:
 
-- **[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Guiding Bolt](../../spells/level-1/guiding-bolt.md) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Angelclocker Knuckles](https://bg3.wiki/wiki/Angelclocker_Knuckles)**: Your unarmed attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- **[Angelclocker Knuckles](../../features/passive/angelclocker-knuckles.md)**: Your unarmed attacks deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -90 Y: -7: In a locked chest at the foot of the beds at the west end of the Open Hand Temple
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -90 Y: -7: In a locked chest at the foot of the beds at the west end of the Open Hand Temple
 
 ## Notes
 
-- This is one of five [Monk](https://bg3.wiki/wiki/Monk)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different upcasted 1st-level spell once per long rest. The others are [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle), [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves), [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves), and [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers).
+- This is one of five [Monk](../../classes/monk.md)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different upcasted 1st-level spell once per long rest. The others are [Gloves of Cinder and Sizzle](gloves-of-cinder-and-sizzle.md), [Servitor of the Black Hand Gloves](servitor-of-the-black-hand-gloves.md), [Snow-Dusted Monastery Gloves](snow-dusted-monastery-gloves.md), and [Thunderpalm Strikers](thunderpalm-strikers.md).

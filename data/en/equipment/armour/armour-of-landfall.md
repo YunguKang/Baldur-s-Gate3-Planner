@@ -59,7 +59,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan](../../creatures/rolan.md) on the ground floor
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](../../creatures/lorroakans-projection.md) or [Rolan](../../creatures/rolan.md) on the ground floor
 
 ## Notes
 
@@ -68,4 +68,4 @@ The wearer of this item gains:
 *Notes included from [Green Bed Regeneration](../../features/passive/green-bed-regeneration.md):*
 
 - Hit points can be repeatedly regained outside of combat by entering turn-based mode while standing in overgrowth or vine surfaces and repeatedly ending the turn until it is the wearer's next turn.
-- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) while keeping the healing aspect of this passive.
+- The description is slightly misleading, as it only requires standing on either a [Twisting Vines](../../core-rules/surfaces/twisting-vines.md) or [Plant Growth](../../core-rules/surfaces/plant-growth-surface.md) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) while keeping the healing aspect of this passive.

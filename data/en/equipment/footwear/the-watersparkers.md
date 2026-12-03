@@ -25,14 +25,14 @@ properties:
 
 The Watersparkers are a pair of rare [Boots](../other/footwear.md) that allow the wearer to electrify water surfaces and gain [Lightning Charges](../../conditions/lightning-charges.md).
 
-An enormous storm was raging the first time [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck left the [Underdark](../../locations/underdark.md). The [deep gnome](https://bg3.wiki/wiki/Deep_gnome)'s interest in lightning became at once an all-consuming obsession, and they would spend the rest of their years striving to recreate that storm's power themselves.
+An enormous storm was raging the first time [Yrre](../../creatures/yrre.md) the Sparkstruck left the [Underdark](../../locations/underdark.md). The [deep gnome](https://bg3.wiki/wiki/Deep_gnome)'s interest in lightning became at once an all-consuming obsession, and they would spend the rest of their years striving to recreate that storm's power themselves.
 
 ## Properties
 
 - [Boots](../other/footwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp

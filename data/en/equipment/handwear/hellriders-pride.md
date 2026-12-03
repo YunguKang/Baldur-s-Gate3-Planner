@@ -24,16 +24,16 @@ properties:
 
 # Hellrider's Pride
 
-Hellrider's Pride are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant creatures healed by the wearer [resistance](https://bg3.wiki/wiki/Resistance) to the physical damage of weapon attacks.*[See: Bugs]*
+Hellrider's Pride are an uncommon pair of [Gloves](../other/handwear.md) that grant creatures healed by the wearer [resistance](../../core-rules/resistances.md) to the physical damage of weapon attacks.*[See: Bugs]*
 
 A waft of sulphur emanates from these proudly-kept gauntlets.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 110 gp
@@ -43,25 +43,25 @@ A waft of sulphur emanates from these proudly-kept gauntlets.
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Helm's Protection](https://bg3.wiki/wiki/Helm%27s_Protection)**: When you heal another creature, it gains [Resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage dealt by weapon attacks *[[See: Bugs](https://bg3.wiki/wiki/Helm%27s_Protection#Bugs)]* for 2 turns.
+- **[Helm's Protection](../../features/passive/helms-protection.md)**: When you heal another creature, it gains [Resistance](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage dealt by weapon attacks *[[See: Bugs](../../features/passive/helms-protection.md)]* for 2 turns.
 
 ## Where to find
 
-- [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) X: -53 Y: 67: Carried by [Zevlor](https://bg3.wiki/wiki/Zevlor) and can be looted from him, stolen, or earned as a reward for [Kill Kagha](https://bg3.wiki/wiki/Kill_Kagha) or [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha)
+- [Secluded Chamber](../../locations/the-hollow.md) X: -53 Y: 67: Carried by [Zevlor](../../creatures/zevlor.md) and can be looted from him, stolen, or earned as a reward for [Kill Kagha](../../quests/kill-kagha.md) or [Investigate Kagha](../../quests/investigate-kagha.md)
 
 ## Notes
 
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) are essentially an upgraded version of these.
-  - Unlike The Reviving Hands, Hellrider's Pride are not classified as [armour](https://bg3.wiki/wiki/Armour), allowing them to be equipped by a character benefiting from the effects of [Mage Armour](https://bg3.wiki/wiki/Mage_Armour), [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian)), [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence_(monk)), or other effects that require a character to be unarmoured.
+- [The Reviving Hands](the-reviving-hands.md) are essentially an upgraded version of these.
+  - Unlike The Reviving Hands, Hellrider's Pride are not classified as [armour](../armour/armour.md), allowing them to be equipped by a character benefiting from the effects of [Mage Armour](../../spells/level-1/mage-armour.md), [Unarmoured Defence](../../features/passive/unarmoured-defence-barbarian.md), [Unarmoured Defence](../../features/passive/unarmoured-defence-monk.md), or other effects that require a character to be unarmoured.
 
-*Notes included from [Helm's Protection](https://bg3.wiki/wiki/Helm%27s_Protection):*
+*Notes included from [Helm's Protection](../../features/passive/helms-protection.md):*
 
-- Helm's Protection applies [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) to anyone the wearer heals (except themselves) for 2 turns. It does not stack with or extend the duration of any pre-existing Blade Ward (including its own effect).
+- Helm's Protection applies [Blade Ward](../../spells/level-0/blade-ward.md) to anyone the wearer heals (except themselves) for 2 turns. It does not stack with or extend the duration of any pre-existing Blade Ward (including its own effect).
 
 ## Bugs
 
-*Bugs included from [Helm's Protection](https://bg3.wiki/wiki/Helm%27s_Protection):*
+*Bugs included from [Helm's Protection](../../features/passive/helms-protection.md):*
 
-- Despite what the in-game description says, the [resistance](https://bg3.wiki/wiki/Resistance) applied by Helm's Protection comes from a normal [Blade Ward](https://bg3.wiki/wiki/Blade_Ward), and applies to any source of [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage, not just damage from weapons.
+- Despite what the in-game description says, the [resistance](../../core-rules/resistances.md) applied by Helm's Protection comes from a normal [Blade Ward](../../spells/level-0/blade-ward.md), and applies to any source of [Bludgeoning](../../core-rules/damage-types/bludgeoning.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Slashing](../../core-rules/damage-types/slashing.md) damage, not just damage from weapons.

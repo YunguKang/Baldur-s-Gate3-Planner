@@ -32,7 +32,7 @@ You get the eerie feeling that the jewelsmith used more than alien metals to for
 - [Helmets](../other/headwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -46,10 +46,10 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1392 Y: -752: Carried by Githyanki Inquisitor [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/W'wargaz) in the Inquisitor's Chamber
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1392 Y: -752: Carried by Githyanki Inquisitor [Ch'r'ai W'wargaz](../../creatures/wwargaz.md) in the Inquisitor's Chamber
 
 ## Notes
 
 *Notes included from [Psionic Revenge](../../features/passive/psionic-revenge.md):*
 
-- When Psionic Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Psionic Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](../handwear/braindrain-gloves.md).

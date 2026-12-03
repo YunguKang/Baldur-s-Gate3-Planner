@@ -117,7 +117,7 @@ A rogue's favourite toy.
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md): Carried by [Justiciar Nightweavers](https://bg3.wiki/wiki/Justiciar_Nightweaver)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md): Carried by [Justiciar Nightweavers](../../creatures/justiciar-nightweaver.md)
 
 ## Notes
 

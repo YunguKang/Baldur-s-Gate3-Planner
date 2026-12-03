@@ -21,7 +21,7 @@ uids:
 
 # Shield of the Undevout
 
-Shield of the Undevout is a very rare [Shield](https://bg3.wiki/wiki/Shields) that applies [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Frightened](https://bg3.wiki/wiki/Frightened) Saving Throws to your foes and grants an additional level 1 spell slot. It also grants [Shield Bash](https://bg3.wiki/wiki/Shield_Bash).
+Shield of the Undevout is a very rare [Shield](../other/shields-equipment.md) that applies [Disadvantage](../../core-rules/advantage.md) on [Frightened](../../conditions/frightened.md) Saving Throws to your foes and grants an additional level 1 spell slot. It also grants [Shield Bash](../../features/passive/shield-bash.md).
 
 Where once this shield would protect the rallying forces of good - now it pushes them back, crushing them against their allies until they pop.
 
@@ -29,10 +29,10 @@ Where once this shield would protect the rallying forces of good - now it pushes
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Very rare
 - Weight: 2.7 kg (5.4 lb)
 - Price: 570 gp
@@ -42,36 +42,36 @@ Where once this shield would protect the rallying forces of good - now it pushes
 
 The wearer of this item gains:
 
-- **[Dreadful Hewer](https://bg3.wiki/wiki/Dreadful_Hewer)**: Your foes have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) to resist your spells or actions that inflict [Fear](https://bg3.wiki/wiki/Frightened).
+- **[Dreadful Hewer](../../features/passive/dreadful-hewer.md)**: Your foes have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) to resist your spells or actions that inflict [Fear](../../conditions/frightened.md).
 
-- **[Additional Spell Slot](https://bg3.wiki/wiki/Additional_Spell_Slot)**: You gain 1 [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
+- **[Additional Spell Slot](../../features/passive/additional-spell-slot.md)**: You gain 1 [Level 1 Spell Slot](../../spells/spells.md).
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shield Bash](../../features/passive/shield-bash.md)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1293 Y: 503: Carried by the death knight [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1293 Y: 503: Carried by the death knight [That Which Guards](../../creatures/that-which-guards.md)
 
 ## Notes
 
-*Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Notes included from [Shield Bash](../../features/passive/shield-bash.md):*
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../../features/actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
-*Bugs included from [Dreadful Hewer](https://bg3.wiki/wiki/Dreadful_Hewer):*
+*Bugs included from [Dreadful Hewer](../../features/passive/dreadful-hewer.md):*
 
-- Despite misleading tooltips, Dreadful Hewer provides [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on target's Saving Throws for many effects applying [Fearful](https://bg3.wiki/wiki/Fearful) or [Frightened](https://bg3.wiki/wiki/Frightened) conditions.
-  - The passive affects [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite), [Fear](https://bg3.wiki/wiki/Fear), [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (and its variants), [Dissonant Whispers](https://bg3.wiki/wiki/Dissonant_Whispers), [Dreadful Aspect](https://bg3.wiki/wiki/Dreadful_Aspect), [Fey Presence: Disturbing](https://bg3.wiki/wiki/Fey_Presence:_Disturbing), and [Ray of Fear](https://bg3.wiki/wiki/Ray_of_Fear).
-  - The passive does not affect [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder), [Intimidating Presence](https://bg3.wiki/wiki/Intimidating_Presence), [Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked), [Blood-Curdling Emission](https://bg3.wiki/wiki/Blood-Curdling_Emission), [Command: Flee](https://bg3.wiki/wiki/Command:_Flee), [Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light), and [Immolating Gaze](https://bg3.wiki/wiki/Immolating_Gaze).
-  - The passive also provides Disadvantage against some non-expected abilities, namely [Fey Presence: Beguiling](https://bg3.wiki/wiki/Fey_Presence:_Beguiling).
+- Despite misleading tooltips, Dreadful Hewer provides [Disadvantage](../../core-rules/advantage.md) on target's Saving Throws for many effects applying [Fearful](../../conditions/fearful.md) or [Frightened](../../conditions/frightened.md) conditions.
+  - The passive affects [Wrathful Smite](../../spells/level-1/wrathful-smite.md), [Fear](../../spells/level-3/fear.md), [Menacing Attack (Melee)](../../features/actions/menacing-attack-melee.md) (and its variants), [Dissonant Whispers](../../spells/level-1/dissonant-whispers.md), [Dreadful Aspect](../../features/actions/dreadful-aspect.md), [Fey Presence: Disturbing](../../features/actions/fey-presence-disturbing.md), and [Ray of Fear](../../spells/level-3/ray-of-fear.md).
+  - The passive does not affect [Mortal Reminder](../../features/passive/mortal-reminder.md), [Intimidating Presence](../../features/actions/intimidating-presence.md), [Eyebite: Panicked](../../spells/level-6/eyebite-panicked.md), [Blood-Curdling Emission](../../features/passive/blood-curdling-emission.md), [Command: Flee](../../spells/level-1/command-flee.md), [Bolt of Celestial Light](../../features/actions/bolt-of-celestial-light.md), and [Immolating Gaze](../../features/actions/immolating-gaze.md).
+  - The passive also provides Disadvantage against some non-expected abilities, namely [Fey Presence: Beguiling](../../features/actions/fey-presence-beguiling.md).
 
-*Bugs included from [Additional Spell Slot](https://bg3.wiki/wiki/Additional_Spell_Slot):*
+*Bugs included from [Additional Spell Slot](../../features/passive/additional-spell-slot.md):*
 
 - Additional Spell Slot can grant an extra spell slot once *per character* per long rest, despite the Spell Slot Depleted condition on the item.
-- Additional Spell Slot can grant an extra spell slot multiple times to the same character if that spell slot is used to create a [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- Additional Spell Slot can grant an extra spell slot multiple times to the same character if that spell slot is used to create a [Sorcery Point](../../core-rules/sorcery-point.md).
 
-*Bugs included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Bugs included from [Shield Bash](../../features/passive/shield-bash.md):*
 
 - The description of this passive incorreclty states it requires a Dexterity saving throw; it instead requires a Strength saving throw.

@@ -43,7 +43,7 @@ properties:
 
 Hellfire Hand Crossbow is a very rare +2 [Hand Crossbow](../other/hand-crossbows.md) that has a chance to set targets burning when attacking while [Hiding](../../conditions/hiding.md) or [Invisible](../../conditions/invisible.md).
 
-Rigged to draw on the skin-peeling hellfire of [Avernus](https://bg3.wiki/wiki/Avernus) by a resourceful devil, this crossbow's size is no indication of its deadly potential.
+Rigged to draw on the skin-peeling hellfire of [Avernus](../../locations/avernus.md) by a resourceful devil, this crossbow's size is no indication of its deadly potential.
 
 ## Properties
 
@@ -78,7 +78,7 @@ Rigged to draw on the skin-peeling hellfire of [Avernus](https://bg3.wiki/wiki/A
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -653 Y: -764: Carried by [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -653 Y: -764: Carried by [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 

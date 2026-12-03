@@ -23,14 +23,14 @@ properties:
 
 The Sparkswall is an uncommon [Ring](../other/rings.md) that shields the wearer from [Lightning](../../core-rules/damage.md).
 
-When the inventor [Yrre](https://bg3.wiki/wiki/Yrre) met the [cleric](../../classes/cleric.md) [Lenore](https://bg3.wiki/wiki/Lenore), sparks flew. Apart, they were in a rut, but together, they inspired each other to push the boundaries of innovation and invention. This ring is just one of their many scientific triumphs.
+When the inventor [Yrre](../../creatures/yrre.md) met the [cleric](../../classes/cleric.md) [Lenore](https://bg3.wiki/wiki/Lenore), sparks flew. Apart, they were in a rut, but together, they inspired each other to push the boundaries of innovation and invention. This ring is just one of their many scientific triumphs.
 
 ## Properties
 
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -46,10 +46,10 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: 163 Y: -432: In a gilded chest on the upper level of the Arcane Tower's basement
+- [Arcane Tower](../../locations/arcane-tower.md) X: 163 Y: -432: In a gilded chest on the upper level of the Arcane Tower's basement
 
 ## Notes
 
 - The ring [Guiding Light](guiding-light.md) is required to access the basement.
-- [Gale](https://bg3.wiki/wiki/Gale) can absorb this item's magic, destroying it.
-- [Bernard](https://bg3.wiki/wiki/Bernard) deals [Lightning](../../core-rules/damage-types/lightning.md) damage with every attack and his aura. The ring can be acquired before fighting him by choosing the right poem lines when speaking to him.
+- [Gale](../../creatures/gale.md) can absorb this item's magic, destroying it.
+- [Bernard](../../creatures/bernard.md) deals [Lightning](../../core-rules/damage-types/lightning.md) damage with every attack and his aura. The ring can be acquired before fighting him by choosing the right poem lines when speaking to him.

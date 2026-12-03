@@ -75,4 +75,4 @@ Etchings course red-hot through the length of this staff, the script of primordi
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the Last Light Inn waypoint

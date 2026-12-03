@@ -34,7 +34,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- In a wooden chest behind [Uktar](https://bg3.wiki/wiki/Uktar) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). X: -31 Y: 756
+- In a wooden chest behind [Uktar](../../creatures/uktar.md) in the [Guildhall](../../locations/guildhall.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md). X: -31 Y: 756
 
 ## Notes
 

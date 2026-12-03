@@ -76,4 +76,4 @@ Mortician Kurwin was known to use his trusty Cauteriser on all sorts of interest
 
 ## Where to find
 
-- [Graveyard (Lower City)](https://bg3.wiki/wiki/Graveyard_(Lower_City)) X: 7 Y: 24: carried by [Bugthimble](https://bg3.wiki/wiki/Bugthimble)
+- [Graveyard (Lower City)](../../locations/graveyard-lower-city.md) X: 7 Y: 24: carried by [Bugthimble](../../creatures/bugthimble.md)

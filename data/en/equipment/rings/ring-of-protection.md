@@ -39,4 +39,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) X: 84 Y: 73: Rewarded by [Mol](https://bg3.wiki/wiki/Mol) for completing the quest [Steal the Sacred Idol](https://bg3.wiki/wiki/Steal_the_Sacred_Idol) in the [Emerald Grove](../../locations/emerald-grove.md)
+- [Tiefling Hideout](../../locations/tiefling-hideout.md) X: 84 Y: 73: Rewarded by [Mol](../../creatures/mol.md) for completing the quest [Steal the Sacred Idol](../../quests/steal-the-sacred-idol.md) in the [Emerald Grove](../../locations/emerald-grove.md)

@@ -40,7 +40,7 @@ After all that was done to them at the illithids' caprice, it is little wonder t
 - Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 12 kg (24 lb)
 - Price: 1450 gp
@@ -56,4 +56,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -249 Y: -33: Worn by [Ch'r'ai Tska'an](../../creatures/tskaan.md) near the bridge leading to the To Baldur's Gate waypoint
+- [Reithwin Town](../../locations/reithwin-town.md) X: -249 Y: -33: Worn by [Ch'r'ai Tska'an](../../creatures/tskaan.md) near the bridge leading to the To Baldur's Gate waypoint

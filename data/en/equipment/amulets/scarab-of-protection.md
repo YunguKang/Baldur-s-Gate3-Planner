@@ -23,7 +23,7 @@ uids:
 
 Scarab of Protection is a legendary [Amulet](https://bg3.wiki/wiki/Amulet).
 
-This beetle-shaped medallion thrums with a power redolent of older civilisations in [Toril](https://bg3.wiki/wiki/Toril) - how old is this relic, all grouted with dust as it is?
+This beetle-shaped medallion thrums with a power redolent of older civilisations in [Toril](../../locations/toril.md) - how old is this relic, all grouted with dust as it is?
 
 ## Properties
 
@@ -37,6 +37,6 @@ This beetle-shaped medallion thrums with a power redolent of older civilisations
 
 The wearer of this item gains:
 
-- **[Spell Protection](https://bg3.wiki/wiki/Spell_Protection)**: You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells.
+- **[Spell Protection](../../features/passive/spell-protection.md)**: You have [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against spells.
 
-- **[Necromantic Evasion](https://bg3.wiki/wiki/Necromantic_Evasion)**: When you fail a [Saving Throw](../../core-rules/saving-throws.md) against necromancy spells or spells cast by undead foes, you can use your reaction to succeed instead.
+- **[Necromantic Evasion](../../features/passive/necromantic-evasion.md)**: When you fail a [Saving Throw](../../core-rules/saving-throws.md) against necromancy spells or spells cast by undead foes, you can use your reaction to succeed instead.

@@ -49,7 +49,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) X: -248 Y: -249: in an opulent chest behind [Allandra Grey's](../../creatures/allandra-grey.md) desk on the upper floor
+- [Water Queen's House](../../locations/water-queens-house.md) X: -248 Y: -249: in an opulent chest behind [Allandra Grey's](../../creatures/allandra-grey.md) desk on the upper floor
 
 ## Notes
 

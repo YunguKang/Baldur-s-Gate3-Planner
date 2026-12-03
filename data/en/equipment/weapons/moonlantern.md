@@ -66,30 +66,30 @@ Each framed facet of the lantern glass is pierced by lances and long tendrils of
 
 ## Condition: Moonshield
 
-**[Moonshield](https://bg3.wiki/wiki/Moonshield)**
+**[Moonshield](../../conditions/moonshield.md)**
 
 Radius: 13 m (43 ft)
 
-- Protected by the light of a Moonlantern or [Shadow Lantern](shadow-lantern.md). The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not affect this entity.
+- Protected by the light of a Moonlantern or [Shadow Lantern](shadow-lantern.md). The [Shadow Curse](../../conditions/shadow-curse-condition.md) does not affect this entity.
 
 ## Where to find
 
-- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 0 Y: -15: Carried by [Kar'niss](https://bg3.wiki/wiki/Kar'niss), either after the Harper ambush or at the top of [Moonrise Towers](../../locations/moonrise-towers.md)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 0 Y: -15: Carried by [Kar'niss](../../creatures/karniss.md), either after the Harper ambush or at the top of [Moonrise Towers](../../locations/moonrise-towers.md)
 - [Last Light Inn](../../locations/last-light-inn.md) X: -63 Y: 172: Given by [Isobel](../../creatures/isobel.md) if letting the Harpers take the Moonlantern
 - [Moonrise Towers](../../locations/moonrise-towers.md): In [Balthazar's](../../creatures/balthazar.md) room in [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Notes
 
-- The Moonlantern carried by [Kar'niss](https://bg3.wiki/wiki/Kar'niss) contains a foul-mouthed pixie [Dolly Dolly Dolly](../../creatures/dolly-dolly-dolly.md) who wants out. If freed using [Inspect Moonlantern](https://bg3.wiki/wiki/Inspect_Moonlantern), she grants the party a [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing). Also, characters with the [Guild Artisan](../../backgrounds/guild-artisan.md) background get the [Trust and a Little Pixie Dust](../../backgrounds/guild-artisan.md) inspiration, but only when the Moonlantern is inspected for the first time in a playthrough.
+- The Moonlantern carried by [Kar'niss](../../creatures/karniss.md) contains a foul-mouthed pixie [Dolly Dolly Dolly](../../creatures/dolly-dolly-dolly.md) who wants out. If freed using [Inspect Moonlantern](../../features/actions/inspect-moonlantern.md), she grants the party a [Pixie Blessing](../../conditions/pixie-blessing.md). Also, characters with the [Guild Artisan](../../backgrounds/guild-artisan.md) background get the [Trust and a Little Pixie Dust](../../backgrounds/guild-artisan.md) inspiration, but only when the Moonlantern is inspected for the first time in a playthrough.
 - If Dolly is freed, her Moonlantern remains in the inventory of the character who freed her, but its inventory icon changes to a broken version and the lantern cannot be equipped anymore.
 - Taking the Moonlantern from Kar'niss (regardless of the way it is obtained) grants the inspiration [Shiny Trinkets and Baubles](../../backgrounds/criminal.md) ([Criminal](../../backgrounds/criminal.md) background).
 - If Kar'niss arrives at Moonrise Towers with the lantern (whether he escorted the party or not), Dolly dies inside it. This earns the inspiration [Fly-Swatter](../../backgrounds/haunted-one.md) ([Haunted One](../../backgrounds/haunted-one.md) background).
-- If Kar'niss is killed at the ambush and the lantern is taken by the Harpers, the party can follow them back to [Last Light Inn](../../locations/last-light-inn.md). There [Isobel](../../creatures/isobel.md) gives the party the same Moonlantern with Dolly Dolly Dolly alive inside; she can be freed and the [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing) may then still be obtained.
-- Switching to ranged weapons while having a Moonlantern equipped retains the Moonshield effect but removes the illumination, allowing darkness-requiring effects such as [Covert Critical](https://bg3.wiki/wiki/Covert_Critical_(condition)) and [Shadow Step](../../features/actions/shadow-step.md) to be safely used within the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md).
+- If Kar'niss is killed at the ambush and the lantern is taken by the Harpers, the party can follow them back to [Last Light Inn](../../locations/last-light-inn.md). There [Isobel](../../creatures/isobel.md) gives the party the same Moonlantern with Dolly Dolly Dolly alive inside; she can be freed and the [Pixie Blessing](../../conditions/pixie-blessing.md) may then still be obtained.
+- Switching to ranged weapons while having a Moonlantern equipped retains the Moonshield effect but removes the illumination, allowing darkness-requiring effects such as [Covert Critical](../../conditions/covert-critical-condition.md) and [Shadow Step](../../features/actions/shadow-step.md) to be safely used within the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md).
 - See also:
-  - [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern)
-  - [Dead Pixie](https://bg3.wiki/wiki/Dead_Pixie)
-  - [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell)
+  - [Broken Moonlantern](../../items/other/broken-moonlantern.md)
+  - [Dead Pixie](../../items/other/dead-pixie.md)
+  - [Filigreed Feywild Bell](../../items/other/filigreed-feywild-bell.md)
   - [Shadow Lantern](shadow-lantern.md)
 
 ## Bugs

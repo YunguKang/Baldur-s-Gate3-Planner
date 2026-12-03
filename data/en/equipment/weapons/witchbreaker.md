@@ -52,7 +52,7 @@ Thou shalt not suffer a witch to... well, keep doing whatever she's doing. It's 
   - Enchantment: **+ 1**
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 100 gp
@@ -82,7 +82,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](../../creatures/jeera.md)
 
 ## Notes
 

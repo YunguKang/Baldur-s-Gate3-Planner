@@ -23,13 +23,13 @@ uids:
 
 # Gloves of Crushing
 
-Gloves of Crushing are a rare pair of [gloves](https://bg3.wiki/wiki/Gloves) that enhance unarmed [attack rolls](https://bg3.wiki/wiki/Dice_rolls#Attack_rolls) and grant bonus Bludgeoning damage to unarmed attacks.
+Gloves of Crushing are a rare pair of [gloves](../other/handwear.md) that enhance unarmed [attack rolls](../../core-rules/dice-rolls.md) and grant bonus Bludgeoning damage to unarmed attacks.
 
 Stitched into the fabric of these gloves are the words: Largest and Largesse, For The Discerning Murderer.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 380 gpHHonour
@@ -39,20 +39,20 @@ Stitched into the fabric of these gloves are the words: Largest and Largesse, Fo
 
 The wearer of this item gains:
 
-- **[Crushing Blows](https://bg3.wiki/wiki/Crushing_Blows)**: The wearer gains a +1 bonus to unarmed [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and their unarmed attacks deal an additional 2 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Crushing Blows](../../features/passive/crushing-blows.md)**: The wearer gains a +1 bonus to unarmed [Attack Rolls](../../core-rules/attacks.md) and their unarmed attacks deal an additional 2 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -174 Y: -179: Sold by [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -174 Y: -179: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md) on the main floor
 
 ## Notes
 
-*Notes included from [Crushing Blows](https://bg3.wiki/wiki/Crushing_Blows):*
+*Notes included from [Crushing Blows](../../features/passive/crushing-blows.md):*
 
-- Crushing Blows affects both melee unarmed strikes and [Throw](https://bg3.wiki/wiki/Throw) attacks, but provides no extra damage on Throws.
+- Crushing Blows affects both melee unarmed strikes and [Throw](../../features/actions/throw.md) attacks, but provides no extra damage on Throws.
 
 ## Bugs
 
-*Bugs included from [Crushing Blows](https://bg3.wiki/wiki/Crushing_Blows):*
+*Bugs included from [Crushing Blows](../../features/passive/crushing-blows.md):*
 
-- Crushing Blows applies its [attack roll](https://bg3.wiki/wiki/Attack_roll) bonus twice.
+- Crushing Blows applies its [attack roll](../../core-rules/attacks.md) bonus twice.

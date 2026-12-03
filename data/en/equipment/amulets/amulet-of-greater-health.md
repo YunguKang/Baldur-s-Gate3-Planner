@@ -46,6 +46,6 @@ The wearer of this item gains:
 ## Notes
 
 - The in-game tooltip has a typo and reads, "Advantage on Constitution Saving Throws Checks".
-- The amulet can be stolen without the fight if the trap is disabled first with a DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) and the [Orphic Hammer](../weapons/orphic-hammer.md), the [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract) and [Hope](../../creatures/hope.md) are left untouched.
+- The amulet can be stolen without the fight if the trap is disabled first with a DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) and the [Orphic Hammer](../weapons/orphic-hammer.md), the [Soul-Sworn Contract](../../world/soul-sworn-contract.md) and [Hope](../../creatures/hope.md) are left untouched.
 - This item can be stolen in lieu of perception and disarm checks, by placing an item of equal weight on the pedestal prior to picking up the amulet in a manner similar to [this](https://www.youtube.com/watch?v=0gU35Tgtlmg) scene in *Raiders of the Lost Ark*.
 - If the wearer's Constitution is lower than 22, the amulet increases their [maximum hit points](../../core-rules/hit-points.md) in accordance with the increase in Constitution, but their current hit points remain the same and do not automatically rise to the new maximum.

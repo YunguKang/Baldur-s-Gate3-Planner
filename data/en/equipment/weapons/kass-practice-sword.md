@@ -59,9 +59,9 @@ A wooden sword coated in a thick layer of varnish. Clumsy and covered in crude p
 
 ## Where to find
 
-- [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 106 Y: -29: In a wooden chest, alongside [Chessa's Practice Sword](chessas-practice-sword.md)
+- [Gur Camp](../../locations/gur-camp.md) X: 106 Y: -29: In a wooden chest, alongside [Chessa's Practice Sword](chessas-practice-sword.md)
 
 ## Notes
 
-- Presumably the property of [Kass](https://bg3.wiki/wiki/Kass)
+- Presumably the property of [Kass](../../creatures/kass.md)
 - Practice swords are the only [Finesse](../weapon-properties/finesse.md) weapons that deals [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, and the only way to deal [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage with [Sneak Attack (Melee)](../../features/actions/sneak-attack-melee.md) (since the [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) dice inherit the damage type of the weapon).

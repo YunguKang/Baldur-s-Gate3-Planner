@@ -73,4 +73,4 @@ In spite of (or perhaps because of) his suspiciously amusing name, the wizard [M
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)

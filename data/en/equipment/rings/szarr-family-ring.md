@@ -18,7 +18,7 @@ uids:
 
 # Szarr Family Ring
 
-Szarr Family Ring is a [story-related](../../items/other/story-items.md) [Ring](../other/rings.md) that opens several doors in the [Szarr Palace](../../locations/szarr-palace.md) and [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon).
+Szarr Family Ring is a [story-related](../../items/other/story-items.md) [Ring](../other/rings.md) that opens several doors in the [Szarr Palace](../../locations/szarr-palace.md) and [Cazador's Dungeon](../../locations/cazadors-dungeon.md).
 
 This ring carries the symbol of the [Szarr family](https://forgottenrealms.fandom.com/wiki/Szarr) and has an inscription in some crusty old language.
 
@@ -32,9 +32,9 @@ This ring carries the symbol of the [Szarr family](https://forgottenrealms.fando
 
 ## Where to find
 
-- Carried by [Godey](https://bg3.wiki/wiki/Godey) on the lowest floor of the [Szarr Palace](../../locations/szarr-palace.md) in the [kennels](../../locations/szarr-palace.md)
+- Carried by [Godey](../../creatures/godey.md) on the lowest floor of the [Szarr Palace](../../locations/szarr-palace.md) in the [kennels](../../locations/szarr-palace.md)
 - Carried by [Cazador Szarr](../../creatures/cazador-szarr.md)
 
 ## Notes
 
-Obtaining this ring from Godey awards 95 exp and advances the [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador's_Palace) quest.
+Obtaining this ring from Godey awards 95 exp and advances the [Investigate Cazador's Palace](../../quests/investigate-cazadors-palace.md) quest.

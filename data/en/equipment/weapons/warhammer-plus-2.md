@@ -66,4 +66,4 @@ The segmented design of this gnome-forged hammer borrows elements of dragonborn 
 
 ## Where to find
 
-- Carried by [Gauntlet Edwynna](https://bg3.wiki/wiki/Edwynna) at [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](../../locations/rivington.md) at X: 0 Y: 30
+- Carried by [Gauntlet Edwynna](../../creatures/edwynna.md) at [South Span Checkpoint](../../locations/south-span-checkpoint.md) in [Rivington](../../locations/rivington.md) at X: 0 Y: 30

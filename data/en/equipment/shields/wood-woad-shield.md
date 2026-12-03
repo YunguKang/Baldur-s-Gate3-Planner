@@ -19,7 +19,7 @@ uids:
 
 # Wood Woad Shield
 
-**Wood Woad Shield** is an uncommon [Shield](https://bg3.wiki/wiki/Shields) found on [Wood Woads](https://bg3.wiki/wiki/Wood_Woad) and grants its wearer the ability to cast [Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad%27s_Ensnaring_Strike).
+**Wood Woad Shield** is an uncommon [Shield](../other/shields-equipment.md) found on [Wood Woads](../../creatures/wood-woad.md) and grants its wearer the ability to cast [Woad's Ensnaring Strike](../../spells/level-1/woads-ensnaring-strike.md).
 
 'And with her arm the dryad linked a man who had once been her lover, and once of flesh and bone. Now his flesh was bark, and his bone heartwood. In his eyes a feverish love still blazed like a thousand fireflies in a spring meadow.'
 
@@ -27,10 +27,10 @@ uids:
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 - Weight: 2.7 kg (5.4 lb)
 - Price: 115 gp
@@ -40,8 +40,8 @@ uids:
 
 The wearer of this item gains:
 
-- **[Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad%27s_Ensnaring_Strike) (Bonus Action)**: Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)_(Condition)) your target. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Woad's Ensnaring Strike](../../spells/level-1/woads-ensnaring-strike.md) (Bonus Action)**: Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)_(Condition)) your target. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) X: 85 Y: 212: Carried by [Wood Woads](https://bg3.wiki/wiki/Wood_Woad) in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands)
+- [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) X: 85 Y: 212: Carried by [Wood Woads](../../creatures/wood-woad.md) in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md)

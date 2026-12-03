@@ -25,7 +25,7 @@ uids:
 
 The Helldusk Boots are a very rare pair of [Boots](../other/footwear.md) that allows the wearer to ignore [Difficult Terrain](../../conditions/difficult-terrain.md), and to use a [Reaction](../../core-rules/resources.md) to succeed on a [Saving Throw](../../core-rules/saving-throws.md). It also grants the [Hellcrawler](../../features/actions/hellcrawler.md) bonus action.
 
-No ore takes better to being forged than the infernal iron of [Avernus](https://bg3.wiki/wiki/Avernus), where the archdevil [Zariel](../../creatures/zariel.md) presides.
+No ore takes better to being forged than the infernal iron of [Avernus](../../locations/avernus.md), where the archdevil [Zariel](../../creatures/zariel.md) presides.
 
 ## Properties
 
@@ -54,7 +54,7 @@ The wearer of this item gains:
 - Taking this item *after* [Gortash's](../../creatures/enver-gortash.md) coronation makes Gortash and all Steel Watchers on this floor permanently hostile.
   - Taking this item *before* the coronation or before Gortash leaves the throne room does not turn them hostile.
   - If Gortash's deal is taken and [Orin](../../creatures/orin.md) is killed, taking this item does not make them hostile.
-- Along with the rest of the Helldusk Set, these boots are said to have been made by [Carixim](https://bg3.wiki/wiki/Carixim).
+- Along with the rest of the Helldusk Set, these boots are said to have been made by [Carixim](../../characters/carixim.md).
 
 *Notes included from [Steadfast](../../features/passive/steadfast.md):*
 
@@ -62,11 +62,11 @@ Steadfast prevents the following conditions from applying:
 
 - All conditions in the [Prone](../../conditions/technical/prone-status-group.md) status group
 - [Difficult Terrain](../../conditions/difficult-terrain.md)
-- [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava_(condition)) from [Lava](https://bg3.wiki/wiki/Lava) surfaces
-- [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud_(condition)) from [Mud](https://bg3.wiki/wiki/Mud) surfaces
-- [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) from [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) surfaces
+- [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava_(condition)) from [Lava](../../core-rules/surfaces/lava.md) surfaces
+- [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud_(condition)) from [Mud](../../core-rules/surfaces/mud.md) surfaces
+- [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) from [Twisting Vines](../../core-rules/surfaces/twisting-vines.md) surfaces
 - [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web_(condition)) from [Web](../../core-rules/surfaces/web-surface.md) surfaces
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) from the [Plant Growth](../../spells/level-3/plant-growth.md) spell
+- [Plant Growth](../../conditions/plant-growth-condition.md) from the [Plant Growth](../../spells/level-3/plant-growth.md) spell
 
 *Notes included from [Infernal Evasion](../../features/passive/infernal-evasion.md):*
 
@@ -76,7 +76,7 @@ Steadfast prevents the following conditions from applying:
 
 *Bugs included from [Steadfast](../../features/passive/steadfast.md):*
 
-- Steadfast doesn't prevent [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water_(condition)) from [Deep Water](https://bg3.wiki/wiki/Deep_Water) surfaces.
+- Steadfast doesn't prevent [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water_(condition)) from [Deep Water](../../core-rules/surfaces/deep-water.md) surfaces.
 - While the description of Steadfast specifies the wearer cannot be moved by a *foe's* spells or actions, this also includes allies.
 
 *Bugs included from [Infernal Evasion](../../features/passive/infernal-evasion.md):*

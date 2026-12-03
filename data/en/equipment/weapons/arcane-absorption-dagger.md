@@ -66,7 +66,7 @@ It's only when you reach the final image that you can see a man's severed head o
 
 **The holder of this item gains:**
 
-- **[Arcane Absorption](https://bg3.wiki/wiki/Arcane_Absorption)**: When you kill an enemy with a melee attack, regain one of your spent 1st Level [spell slots](../../spells/spells.md).
+- **[Arcane Absorption](../../features/passive/arcane-absorption.md)**: When you kill an enemy with a melee attack, regain one of your spent 1st Level [spell slots](../../spells/spells.md).
 
 ### Weapon actions
 

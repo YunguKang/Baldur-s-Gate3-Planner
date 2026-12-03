@@ -80,4 +80,4 @@ A variant of this halberd's design was thrown out in the early stages of develop
 
 ## Where to find
 
-- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](../../creatures/lann-tarv.md) on the main floor

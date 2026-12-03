@@ -50,7 +50,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Rewarded by [Alfira](../../creatures/alfira.md) for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Rewarded by [Alfira](../../creatures/alfira.md) for successfully completing [Rescue the Tieflings](../../quests/rescue-the-tieflings.md)
 
 ## Notes
 

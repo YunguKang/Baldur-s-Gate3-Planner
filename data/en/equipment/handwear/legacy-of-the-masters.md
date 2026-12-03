@@ -21,14 +21,14 @@ uids:
 
 # Legacy of the Masters
 
-The Legacy of the Masters are a very rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant +2 to the wearer's [attack](https://bg3.wiki/wiki/Attack_Rolls) and [damage rolls](https://bg3.wiki/wiki/Damage_Rolls).
+The Legacy of the Masters are a very rare pair of [Gloves](../other/handwear.md) that grant +2 to the wearer's [attack](../../core-rules/attacks.md) and [damage rolls](https://bg3.wiki/wiki/Damage_Rolls).
 
 Formerly the property of the royalty of [Threskel](https://forgottenrealms.fandom.com/wiki/Threskel), these gauntlets impart some of the prince of Threskel's legendary skill with weapons.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 570 gp / 2100 gpHHonour
@@ -38,16 +38,16 @@ Formerly the property of the royalty of [Threskel](https://forgottenrealms.fando
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Arming Enhancement](https://bg3.wiki/wiki/Arming_Enhancement)**: Gain a +2 Bonus to [attack](https://bg3.wiki/wiki/Attack) and [damage](https://bg3.wiki/wiki/Damage) rolls with weapons.
+- **[Arming Enhancement](../../features/passive/arming-enhancement.md)**: Gain a +2 Bonus to [attack](../../core-rules/attacks.md) and [damage](../../core-rules/damage.md) rolls with weapons.
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in [Act Three](https://bg3.wiki/wiki/Act_Three)
+- [Forge of the Nine](../../locations/forge-of-the-nine.md) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md) in [Act Three](../../quests/acts/act-three.md)
 
 ## Bugs
 
-*Bugs included from [Arming Enhancement](https://bg3.wiki/wiki/Arming_Enhancement):*
+*Bugs included from [Arming Enhancement](../../features/passive/arming-enhancement.md):*
 
-- The +2 bonus to attack rolls granted by Arming Enhancement also affects spell attacks, [Unarmed Strikes](https://bg3.wiki/wiki/Unarmed_Strike), and [Throw](https://bg3.wiki/wiki/Throw) attacks; however, those attacks do not receive the +2 damage, except for Throw attacks using weapons with the [Thrown](https://bg3.wiki/wiki/Thrown) property.
+- The +2 bonus to attack rolls granted by Arming Enhancement also affects spell attacks, [Unarmed Strikes](../../features/actions/unarmed-strike.md), and [Throw](../../features/actions/throw.md) attacks; however, those attacks do not receive the +2 damage, except for Throw attacks using weapons with the [Thrown](../weapon-properties/thrown.md) property.

@@ -64,4 +64,4 @@ Forged by dwarven hands, and prized by all warriors who wish to keep their foe a
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)

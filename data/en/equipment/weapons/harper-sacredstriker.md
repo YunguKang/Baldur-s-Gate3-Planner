@@ -39,7 +39,7 @@ properties:
 
 Harper Sacredstriker is a rare +1 [Quarterstaff](../other/quarterstaves.md) that grants the wielder the [Spiritual Weapon](../../spells/level-2/spiritual-weapon.md) spell at level 6.
 
-This quarterstaff is as solid as the bond between each member of the [Harpers](https://bg3.wiki/wiki/Harpers) - even working in anonymity, they do so with a common and righteous cause.
+This quarterstaff is as solid as the bond between each member of the [Harpers](../../lore/harpers.md) - even working in anonymity, they do so with a common and righteous cause.
 
 ## Properties
 
@@ -70,4 +70,4 @@ This quarterstaff is as solid as the bond between each member of the [Harpers](h
 
 ## Where to find
 
-- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan](../../creatures/rolan.md) on the ground floor
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](../../creatures/lorroakans-projection.md) or [Rolan](../../creatures/rolan.md) on the ground floor

@@ -66,4 +66,4 @@ A farming tool with a wicked edge, spilling blood and grain with equal ease.
 
 ## Bugs
 
-- This special variant of the [sickle](sickle.md), dealing 2d4 damage rather than the regular 1d4, is *not* dropped as loot when a redcap is killed, since it's not meant to be available to players. However, it can be obtained by using [Command: Drop](../../spells/level-1/command.md) or a [disarming](https://bg3.wiki/wiki/Disarming) attack of some kind. Having extra damage, being a [simple weapon](weapons.md), and being obtainable early in Act 1, makes this a decent early weapon for [monks](../../classes/monk.md).
+- This special variant of the [sickle](sickle.md), dealing 2d4 damage rather than the regular 1d4, is *not* dropped as loot when a redcap is killed, since it's not meant to be available to players. However, it can be obtained by using [Command: Drop](../../spells/level-1/command.md) or a [disarming](../../core-rules/disarming.md) attack of some kind. Having extra damage, being a [simple weapon](weapons.md), and being obtainable early in Act 1, makes this a decent early weapon for [monks](../../classes/monk.md).

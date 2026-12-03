@@ -49,13 +49,13 @@ Duration: Permanent
 
 ## Where to find
 
-- [Rivington](../../locations/rivington.md) X: 56 Y: -120: Sold by [Mattis](https://bg3.wiki/wiki/Mattis) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 56 Y: -120: Sold by [Mattis](../../creatures/mattis.md) near the [Requisitioned Barn](../../locations/requisitioned-barn.md)
 
 ## Notes
 
 *Notes included from [Boon of the Raven Queen](../../features/passive/boon-of-the-raven-queen.md):*
 
-- Although many conditions from worn equipment are lost upon shapeshifting, Boon of the Raven Queen still triggers its condition when any condition in the [Polymorph Beast Shape](https://bg3.wiki/wiki/Polymorph_Beast_Shape_(status_group)) status group is applied.
+- Although many conditions from worn equipment are lost upon shapeshifting, Boon of the Raven Queen still triggers its condition when any condition in the [Polymorph Beast Shape](../../conditions/technical/polymorph-beast-shape-status-group.md) status group is applied.
 
 ## Bugs
 

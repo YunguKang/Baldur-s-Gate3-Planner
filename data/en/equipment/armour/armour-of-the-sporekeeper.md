@@ -58,7 +58,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Sold by [Mystic Carrion](../../creatures/mystic-carrion.md)
+- [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 14 Y: -160: Sold by [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 

@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: 53 Y: 3238: Worn by [Orpheus](../../creatures/orpheus.md)
+- [Astral Plane](../../locations/astral-plane.md) X: 53 Y: 3238: Worn by [Orpheus](../../creatures/orpheus.md)

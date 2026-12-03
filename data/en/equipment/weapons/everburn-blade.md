@@ -53,7 +53,7 @@ Silent flames surge the length of the blade as soon as it clears the scabbard.
   - Rarity: Uncommon
   - Enchantment: None
   - [Two-Handed](../weapon-properties/two-handed.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 130 gp
@@ -76,9 +76,9 @@ Silent flames surge the length of the blade as soon as it clears the scabbard.
 ## Notes
 
 - This is one of very few non-[Dippable](../../features/actions/dip.md) weapons in the game, as its special property functions largely the same as being dipped in [Fire](../../core-rules/surfaces/fire-surface.md).
-- This weapon is the earliest "magical" weapon which can be obtained, which means its physical damage component ignores the non-magical slashing [resistance](../../core-rules/resistances.md) that, for example, the [Cambions](https://bg3.wiki/wiki/Cambion_(creature)) have in the [Prologue](../../quests/escape-the-nautiloid.md).
+- This weapon is the earliest "magical" weapon which can be obtained, which means its physical damage component ignores the non-magical slashing [resistance](../../core-rules/resistances.md) that, for example, the [Cambions](../../creatures/cambion-creature.md) have in the [Prologue](../../quests/escape-the-nautiloid.md).
 - Although the blade seems to cast light in a small area around the wielder, this does not protect against the [Shadow curse](../../lore/shadow-curse.md).
-- Can be obtained by casting [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) on Commander Zhalk instead of killing him, though his chance of succeeding the [Saving Throw](../../core-rules/saving-throws.md) is high.
+- Can be obtained by casting [Command: Drop](../../spells/level-1/command-drop.md) on Commander Zhalk instead of killing him, though his chance of succeeding the [Saving Throw](../../core-rules/saving-throws.md) is high.
 
 ## Bugs
 

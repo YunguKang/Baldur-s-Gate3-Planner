@@ -75,7 +75,7 @@ A summonable warhammer granted by a warlock's patron. Its surface crackles with 
 
 ## Where to find
 
-- Summoned via Warlock's [Pact of the Blade: Warhammer](https://bg3.wiki/wiki/Pact_of_the_Blade:_Warhammer)
+- Summoned via Warlock's [Pact of the Blade: Warhammer](../../features/actions/pact-of-the-blade-warhammer.md)
 
 ## Bugs
 

@@ -54,7 +54,7 @@ The sharp metal whispers to you. Pleading. Cursing... Echoes of slain foes.
   - Enchantment: **+ 1**
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 380 gp
@@ -86,7 +86,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1408 Y: -763: Carried by [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn) in the [Captain's Quarters](../../locations/creche-yllek.md)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1408 Y: -763: Carried by [Kith'rak Therezzyn](../../creatures/therezzyn.md) in the [Captain's Quarters](../../locations/creche-yllek.md)
 
 ## Notes
 

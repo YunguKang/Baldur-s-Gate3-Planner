@@ -82,11 +82,11 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Blighted Village](../../meta/blighted-village.md) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
+- [Blighted Village](../../meta/blighted-village.md) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md)
 
 ## Notes
 
-- To obtain this item, a [Greatsword](greatsword.md) must be [combined](../../core-rules/combining.md) with the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) in the [Blacksmith's Forge](../../meta/blighted-village.md).
+- To obtain this item, a [Greatsword](greatsword.md) must be [combined](../../core-rules/combining.md) with the [Sussur Tree Bark](../../items/other/sussur-tree-bark.md) in the [Blacksmith's Forge](../../meta/blighted-village.md).
 - The [Silencing](../../conditions/silenced.md) effect only works on melee hits, not when throwing the weapon, even if the weapon gains the [Thrown](../weapon-properties/thrown.md) property through an effect like [Elemental Cleaver](../../features/actions/elemental-cleaver.md).
 - Prior to Hotfix #33, the item description incorrectly omitted the mention of a saving throw.
 

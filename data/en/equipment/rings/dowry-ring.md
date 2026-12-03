@@ -17,7 +17,7 @@ uids:
 
 # Dowry Ring
 
-A **Dowry Ring** is a common type of [Ring](../other/rings.md). It can be sold or bartered with, but it is better used to complete [Rescue the Trapped Man](https://bg3.wiki/wiki/Rescue_the_Trapped_Man) by giving it to [Benryn](https://bg3.wiki/wiki/Benryn).
+A **Dowry Ring** is a common type of [Ring](../other/rings.md). It can be sold or bartered with, but it is better used to complete [Rescue the Trapped Man](../../quests/rescue-the-trapped-man.md) by giving it to [Benryn](../../creatures/benryn.md).
 
 A simple gold ring with a simple inscription: 'From Miri and Benryn'.
 
@@ -31,7 +31,7 @@ A simple gold ring with a simple inscription: 'From Miri and Benryn'.
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -99 Y: 619: In a [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest), in a haystack, inside a barn, in the building to the west
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -99 Y: 619: In a [Gilded Chest](../../items/other/gilded-chest.md), in a haystack, inside a barn, in the building to the west
 
 ## Notes
 
@@ -39,4 +39,4 @@ A simple gold ring with a simple inscription: 'From Miri and Benryn'.
 
 ## Related quests
 
-- [Rescue the Trapped Man](https://bg3.wiki/wiki/Rescue_the_Trapped_Man)
+- [Rescue the Trapped Man](../../quests/rescue-the-trapped-man.md)

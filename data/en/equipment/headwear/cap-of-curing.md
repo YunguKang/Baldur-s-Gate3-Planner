@@ -32,7 +32,7 @@ Putting on this hat is somehow enough to lift your spirits.
 - [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -46,7 +46,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 289 Y: 488: In a locked gilded chest behind a pillar near to where [Alfira](../../creatures/alfira.md) is composing her song in the [Emerald Grove](../../locations/emerald-grove.md)
+- [Sacred Pool](../../locations/sacred-pool.md) X: 289 Y: 488: In a locked gilded chest behind a pillar near to where [Alfira](../../creatures/alfira.md) is composing her song in the [Emerald Grove](../../locations/emerald-grove.md)
 
 ## Notes
 

@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) X: 379 Y: -43: In a chest next to the table with meat
+- [Worg Pens](../../locations/worg-pens.md) X: 379 Y: -43: In a chest next to the table with meat

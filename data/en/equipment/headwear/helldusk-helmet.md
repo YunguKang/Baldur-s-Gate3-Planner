@@ -24,7 +24,7 @@ uids:
 
 Helldusk Helmet is a very rare [Headwear](../other/headwear.md). It grants the wearer the ability to see in magical darkness, and they cannot be blinded. They also gain a +2 bonus to saving throws against spells and can use [Immolating Gaze](../../features/actions/immolating-gaze.md) to frighten enemies.
 
-It is said that [Carixim](https://bg3.wiki/wiki/Carixim), the fiending titan whose flesh squirms with twenty-thousand trapped souls, forged the pieces of this armour set.
+It is said that [Carixim](../../characters/carixim.md), the fiending titan whose flesh squirms with twenty-thousand trapped souls, forged the pieces of this armour set.
 
 ## Properties
 

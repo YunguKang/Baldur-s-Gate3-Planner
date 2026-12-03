@@ -79,12 +79,12 @@ Created by a warmongering [rakshasa](https://forgottenrealms.fandom.com/wiki/Rak
 
 ## Where to find
 
-- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) X: -36 Y: -83: Sold by [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz), near the [Lower City Central Wall](../../locations/lower-city.md) waypoint
+- [Stormshore Armoury](../../locations/stormshore-armoury.md) X: -36 Y: -83: Sold by [Fytz the Firecracker](../../creatures/fytz.md), near the [Lower City Central Wall](../../locations/lower-city.md) waypoint
 
 ## Notes
 
 - Elemental Age's damage bonus can be applied to other weapons if the Flail of Ages is equipped in the off-hand slot when cast. The condition stays on the other weapon even when Flail of Ages is unequipped. It is removed after a long rest.
-- Elements of an Epoch can trigger its effects via [Tenacity](../../features/passive/tenacity.md) when combined with an [Acid Infusion](https://bg3.wiki/wiki/Acid_Infusion), [Cold Infusion](https://bg3.wiki/wiki/Cold_Infusion), or [Fire Infusion](https://bg3.wiki/wiki/Fire_Infusion) from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).[*verify*]
+- Elements of an Epoch can trigger its effects via [Tenacity](../../features/passive/tenacity.md) when combined with an [Acid Infusion](../../conditions/acid-infusion.md), [Cold Infusion](../../conditions/cold-infusion.md), or [Fire Infusion](../../conditions/fire-infusion.md) from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).[*verify*]
 - The Flail of Ages is also found in [Baldur's Gate 2](https://baldursgate.fandom.com/wiki/Baldur%27s_Gate_II:_Shadows_of_Amn). The description of the item in Baldur's Gate 3 refers to the events of the previous storyline.
 
 *Notes included from [Elements of an Epoch](../../features/passive/elements-of-an-epoch.md):*
@@ -95,7 +95,7 @@ Created by a warmongering [rakshasa](https://forgottenrealms.fandom.com/wiki/Rak
 *Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](../handwear/gloves-of-power.md), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
 ## Bugs
 
@@ -104,4 +104,4 @@ Created by a warmongering [rakshasa](https://forgottenrealms.fandom.com/wiki/Rak
 
 *Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
-- As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.
+- As [Horde Breaker (Melee)](../../features/actions/horde-breaker-melee.md) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

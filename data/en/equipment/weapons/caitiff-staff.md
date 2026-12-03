@@ -70,4 +70,4 @@ The texture of magic granted by a warlock's patron is largely dependent upon the
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) once her special stock is unlocked
+- [Devil's Fee](../../locations/devils-fee.md) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) once her special stock is unlocked

@@ -38,7 +38,7 @@ The adamantine scales hug your body like a second skin - a heavy, near-impregnab
 - Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 12 kg (24 lb)
 - Price: 1300 gp
@@ -58,7 +58,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged from a [Scale Mail Mould](https://bg3.wiki/wiki/Scale_Mail_Mould) and [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
+- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged from a [Scale Mail Mould](../../items/other/scale-mail-mould.md) and [Mithral Ore](../../items/consumables/mithral-ore.md)
 
 ## Notes
 

@@ -84,13 +84,13 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Rewarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
+- [Shadowfell](../../locations/shadowfell.md) X: -604 Y: -1431: Rewarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
 
 ## Notes
 
 - Steps for acquisition:
-  - Shadowheart must be present in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell); she leaves the party upon returning from the Shadowfell if entering without her and becomes hostile if insisting on entering the Shadowfell without the [Spear of Night](spear-of-night.md) in the inventory of the active party.
-  - [Aylin](../../creatures/aylin.md) must die during [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar).
+  - Shadowheart must be present in the [Shadowfell](../../locations/shadowfell.md); she leaves the party upon returning from the Shadowfell if entering without her and becomes hostile if insisting on entering the Shadowfell without the [Spear of Night](spear-of-night.md) in the inventory of the active party.
+  - [Aylin](../../creatures/aylin.md) must die during [The Chosen of Shar](../../quests/the-chosen-of-shar.md).
   - [Shar](../../creatures/shar.md) rewards Shadowheart with this spear when leaving the Shadowfell.
 
 *Notes included from [Blind Immunity](../../features/passive/blind-immunity.md):*

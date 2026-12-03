@@ -80,7 +80,7 @@ At 3 stacks of Scarlet Remittance:
 
 ## Where to find
 
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) X: -1925 Y: 944: Carried by [Cazador Szarr](../../creatures/cazador-szarr.md)
+- [Cazador's Dungeon](../../locations/cazadors-dungeon.md) X: -1925 Y: 944: Carried by [Cazador Szarr](../../creatures/cazador-szarr.md)
 
 ## Notes
 

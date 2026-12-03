@@ -83,7 +83,7 @@ This weapon also grants the following:
 
 ## Notes
 
-- This is item cannot be obtained without exploits, because Fire Myrmidons are [Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed).
+- This is item cannot be obtained without exploits, because Fire Myrmidons are [Permanently Armed](../../features/passive/permanently-armed.md).
   - A previous exploit involving getting the myrmidon arrested has been patched out.
 - The version carried by NPC Myrmidons (as opposed to wildshape or player summons) is neither enchanted, nor deals elemental damage.
 

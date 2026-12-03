@@ -39,8 +39,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Rewarded for completion of the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant), if [Thrumbo](https://bg3.wiki/wiki/Thrumbo) survives
+- [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 14 Y: -160: Rewarded for completion of the quest [Find Mystic Carrion's Servant](../../quests/find-mystic-carrions-servant.md), if [Thrumbo](../../creatures/thrumbo.md) survives
 
 ## Notes
 
-- The conjured [Mummy](https://bg3.wiki/wiki/Mummy_(Create_Undead)) disappears if the ring is unequipped.
+- The conjured [Mummy](../../creatures/mummy-create-undead.md) disappears if the ring is unequipped.

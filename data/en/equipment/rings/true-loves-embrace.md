@@ -39,13 +39,13 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -212 Y: 0: On a skeleton laying on a mattress on the ground
+- [House of Healing](../../locations/house-of-healing.md) X: -212 Y: 0: On a skeleton laying on a mattress on the ground
 
 ## Notes
 
 - The matching ring, [True Love's Caress](true-loves-caress.md), is on a skeleton leaning up against a large tree in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) at X: -147 Y: 43.
-- This ring is found on the same corpse as [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary), which describes a newlywed man who is taken to the House of Healing after suffering from a myriad of mysterious injuries. The husband describes how, prior to receiving these injuries, his wife went to battle against an entire troop of Harpers and defeated them without getting a single scratch.
+- This ring is found on the same corpse as [Bonded By Love - Husband's Diary](../../items/books/bonded-by-love-husbands-diary.md), which describes a newlywed man who is taken to the House of Healing after suffering from a myriad of mysterious injuries. The husband describes how, prior to receiving these injuries, his wife went to battle against an entire troop of Harpers and defeated them without getting a single scratch.
 - See also:
-  - [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary)
-  - [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife's_Diary)
+  - [Bonded By Love - Husband's Diary](../../items/books/bonded-by-love-husbands-diary.md)
+  - [Bonded By Love - Wife's Diary](../../items/books/bonded-by-love-wifes-diary.md)
 - After casting [Warding Bond](../../spells/level-2/warding-bond.md), the condition persists even if both party members unequip their rings. It lasts until death or a Long Rest.

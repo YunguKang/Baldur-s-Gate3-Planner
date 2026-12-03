@@ -32,7 +32,7 @@ Coming upon a wise woman, Kushigo got drunk and grew maudlin, and told her about
 - [Helmets](../other/headwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp / 400 gpHHonour
@@ -46,7 +46,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the [Last Light Inn](../../locations/last-light-inn.md) [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 
@@ -57,5 +57,5 @@ The wearer of this item gains:
 - Though seemingly a great choice for the [Elemental Disciplines](../../features/other/elemental-disciplines.md) of [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) monks, the effect only lasts until the beginning of the wearer's next turn, limiting its usefulness to scenarios such as the following:
   - A monk could use [Flurry of Blows](../../features/actions/flurry-of-blows.md) (bonus action) before performing an action on the same turn imposing a spell DC saving throw.
   - One could use their action to perform an unarmed attack, then cast a spell with a bonus action, such as via [Metamagic: Quickened Spell](../../features/passive/metamagic-quickened-spell.md).
-  - One could use some means of gaining additional actions during their turn, such as from being [Hastened](../../conditions/hastened-condition.md) or using an [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust_(condition)).
+  - One could use some means of gaining additional actions during their turn, such as from being [Hastened](../../conditions/hastened-condition.md) or using an [Elixir of Bloodlust](../../conditions/elixir-of-bloodlust-condition.md).
   - One could use an action that imposes saving throws throughout multiple turns, such as [Clench of the North Wind](../../features/actions/clench-of-the-north-wind.md). The effect need not be active when the action is first used; the attacker can perform an unarmed attack on a subsequent turn to impose the harder spell save DC for that turn.

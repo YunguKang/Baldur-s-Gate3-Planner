@@ -68,9 +68,9 @@ Following tradition, this hammer's faces were forged with grooves that sealed in
 
 ## Where to find
 
-- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 80 Y: 44: On the roof, in the [Giant Eagle's](https://bg3.wiki/wiki/Giant_Eagle_(creature)) nest
+- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 80 Y: 44: On the roof, in the [Giant Eagle's](../../creatures/giant-eagle-creature.md) nest
 
 ## Notes
 
 - Picking the weapon up causes the eagles to become hostile, if caught while picking it up.
-- This is part of the solution to the [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
+- This is part of the solution to the [Dawnmaster's Crest](../../items/other/dawnmasters-crest.md) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).

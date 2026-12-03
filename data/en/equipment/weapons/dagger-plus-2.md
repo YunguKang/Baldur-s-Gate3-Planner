@@ -68,4 +68,4 @@ A light, slender blade, magically honed to stay razor-sharp.
 
 - [Highberry's Home](../../locations/highberrys-home.md) X: 20 Y: -34: Carried by [Dolor](../../creatures/dolor.md) at the [Wine Festival](../../locations/highberrys-home.md)
 - Sold by various traders in [Act Three](../../quests/acts/act-three.md)
-- [Upper City](https://bg3.wiki/wiki/Upper_City): Carried by [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly) at the end of Act Three, if a [Rogue](../../classes/rogue.md) is in the party
+- [Upper City](../../locations/upper-city.md): Carried by [Assassin's Folly](../../creatures/assassins-folly.md) at the end of Act Three, if a [Rogue](../../classes/rogue.md) is in the party

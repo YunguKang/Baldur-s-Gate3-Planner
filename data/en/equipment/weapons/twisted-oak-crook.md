@@ -69,7 +69,7 @@ A staff engraved with a leafy motif, maples and oakleaf winding through a forest
 
 ## Condition: Ensnared
 
-**[Ensnared](https://bg3.wiki/wiki/Ensnared)**
+**[Ensnared](../../conditions/ensnared.md)**
 
 Duration: 1 turn
 
@@ -85,6 +85,6 @@ Duration: 1 turn
 ## Notes
 
 - This staff does not deal 1d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) when used as a two-hand weapon, but 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md).
-- This item can be obtained by pointing at any [weapon consumable by Gale](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale#Weapons) lying on the ground while controlling the [Dryad](../../creatures/dryad.md) and executing the 'Consume' action. The staff can then be pickpocketed from the Dryad's inventory.
-- Similar to [Nature's Snare](natures-snare.md) that has a chance to apply [Ensnared](../../conditions/ensnared-ensnaring-strike.md), this weapon has a chance to apply [Ensnared](https://bg3.wiki/wiki/Ensnared).
-  - Dryad's also have a passive [Grasp of the Forest](https://bg3.wiki/wiki/Grasp_of_the_Forest), which additionally has a chance to apply [Entangled](../../conditions/entangled.md) on a hit with this weapon.
+- This item can be obtained by pointing at any [weapon consumable by Gale](../../lists/list-of-items-consumable-by-gale.md) lying on the ground while controlling the [Dryad](../../creatures/dryad.md) and executing the 'Consume' action. The staff can then be pickpocketed from the Dryad's inventory.
+- Similar to [Nature's Snare](natures-snare.md) that has a chance to apply [Ensnared](../../conditions/ensnared-ensnaring-strike.md), this weapon has a chance to apply [Ensnared](../../conditions/ensnared.md).
+  - Dryad's also have a passive [Grasp of the Forest](../../features/passive/grasp-of-the-forest.md), which additionally has a chance to apply [Entangled](../../conditions/entangled.md) on a hit with this weapon.

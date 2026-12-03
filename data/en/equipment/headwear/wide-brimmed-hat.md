@@ -33,6 +33,6 @@ Very wide brimmed, really. Almost a kind of grinning sombrero.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -163 Y: -38: Sold by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
-- [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms) X: 18 Y: 135: Sold by [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
-- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by from [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan's Projection](https://bg3.wiki/wiki/Rolan's_Projection)
+- [Facemaker's Boutique](../../locations/facemakers-boutique.md) X: -163 Y: -38: Sold by [Figaro Pennygood](../../creatures/figaro-pennygood.md)
+- [Carm's Garms](../../locations/carms-garms.md) X: 18 Y: 135: Sold by [Carmen Pennygood](../../creatures/carmen-pennygood.md)
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by from [Lorroakan's Projection](../../creatures/lorroakans-projection.md) or [Rolan's Projection](../../creatures/rolans-projection.md)

@@ -40,7 +40,7 @@ properties:
 
 # Netherstone-Pommelled Bloodthirst
 
-> For the condition used by Gnolls, see [Bloodthirst (condition)](https://bg3.wiki/wiki/Bloodthirst_(condition)).
+> For the condition used by Gnolls, see [Bloodthirst (condition)](../../conditions/bloodthirst-condition.md).
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
@@ -99,11 +99,11 @@ The Lord of Murder wasn't always a lord. He was once just a petty killer. When [
 
 ## Where to find
 
-- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](../../quests/get-orins-netherstone.md)
 
 ## Notes
 
-- When this item is looted it breaks into [Bloodthirst](bloodthirst.md) and [Orin's Netherstone](https://bg3.wiki/wiki/Orin's_Netherstone).
+- When this item is looted it breaks into [Bloodthirst](bloodthirst.md) and [Orin's Netherstone](../../items/other/orins-netherstone.md).
 - In-game this is, in terms of grammar, incorrectly labelled as *"Netherstone-Pomelled Bloodthirst"*.
 
 *Notes included from [Improved Critical](../../features/passive/improved-critical.md):*

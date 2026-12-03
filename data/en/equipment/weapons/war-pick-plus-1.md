@@ -64,5 +64,5 @@ When swung, the arc of this weapon perfectly matches the curve of its beak-like 
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Goblin Camp](../../locations/goblin-camp.md): Always sold by [Grat the Trader](https://bg3.wiki/wiki/Grat) X: -99 Y: 424
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)
+- [Goblin Camp](../../locations/goblin-camp.md): Always sold by [Grat the Trader](../../creatures/grat.md) X: -99 Y: 424

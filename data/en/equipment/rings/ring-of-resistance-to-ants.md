@@ -31,7 +31,7 @@ A glob of tree sap studded with dead ants occupies the space where this ring's s
 
 ## Where to find
 
-- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](../../creatures/mattis.md)
 
 ## Notes
 

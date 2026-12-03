@@ -72,4 +72,4 @@ A complex filigree wraps around the base of this blade - the runes on the side s
 
 ## Notes
 
-- This is part of the solution to the [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
+- This is part of the solution to the [Dawnmaster's Crest](../../items/other/dawnmasters-crest.md) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).

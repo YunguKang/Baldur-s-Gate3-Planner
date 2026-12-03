@@ -66,4 +66,4 @@ The pike's tip is battered and bent, fit for neither soldier nor scoundrel.
 
 ## Where to find
 
-- Impaled into the ground within the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- Impaled into the ground within the [Shadowfell](../../locations/shadowfell.md)

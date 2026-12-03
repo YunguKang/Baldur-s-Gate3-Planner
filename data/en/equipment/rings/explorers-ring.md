@@ -39,7 +39,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) X: -12 Y: -50: On a skeleton on a ledge above the [Bibberbang](https://bg3.wiki/wiki/Bibberbang) in the [Bibberbang Grotto](../../locations/underdark.md) section of [Dread Hollow](../../locations/underdark.md)
+- [Dread Hollow](../../locations/dread-hollow.md) X: -12 Y: -50: On a skeleton on a ledge above the [Bibberbang](../../world/bibberbang.md) in the [Bibberbang Grotto](../../locations/underdark.md) section of [Dread Hollow](../../locations/underdark.md)
 
 ## Notes
 

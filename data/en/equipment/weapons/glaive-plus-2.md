@@ -67,4 +67,4 @@ Tiny specks of blood are fused into the blade, as if the glaive is feeding on th
 
 ## Where to find
 
-- Wielded by the [Champion of Mahkloompah](https://bg3.wiki/wiki/Champion_of_Mahkloompah)
+- Wielded by the [Champion of Mahkloompah](../../creatures/champion-of-mahkloompah.md)

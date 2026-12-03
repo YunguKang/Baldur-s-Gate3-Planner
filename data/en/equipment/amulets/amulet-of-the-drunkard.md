@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) X: 21 Y: 85: Sold by [Hoots Hooligan](https://bg3.wiki/wiki/Hoots_Hooligan)
+- [Sharess' Caress](../../locations/sharess-caress.md) X: 21 Y: 85: Sold by [Hoots Hooligan](../../creatures/hoots-hooligan.md)
 
 ## Notes
 

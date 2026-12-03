@@ -82,4 +82,4 @@ The platinum inlays of this halberd hum an otherworldy harmony in the key of C, 
 ## Notes
 
 - [Harmonium Halberds](https://forgottenrealms.fandom.com/wiki/Harmonium_halberd) are enchanted polearms wielded by the members of the [Harmonium](https://forgottenrealms.fandom.com/wiki/Harmonium) faction in the planar city of [Sigil](https://forgottenrealms.fandom.com/wiki/Sigil).
-  - It also [previously appeared in *Baldur's Gate II: Shadows of Amn*](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games).
+  - It also [previously appeared in *Baldur's Gate II: Shadows of Amn*](../../lists/list-of-references-to-previous-baldurs-gate-games.md).

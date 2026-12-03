@@ -62,4 +62,4 @@ Though this crossbow's stock is hollowed out, its heavy trigger mechanism keeps 
 ## Where to find
 
 - [The Hollow](../../locations/the-hollow.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md)
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)

@@ -68,11 +68,11 @@ This staple of any worthwhile [exorcist](https://forgottenrealms.fandom.com/wiki
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Given by [Mystic Carrion](../../creatures/mystic-carrion.md) as a potential reward for the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion's_Servant), or in the locked chest behind Mystic Carrion
+- [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 14 Y: -160: Given by [Mystic Carrion](../../creatures/mystic-carrion.md) as a potential reward for the quest [Find Mystic Carrion's Servant](../../quests/find-mystic-carrions-servant.md), or in the locked chest behind Mystic Carrion
 
 ## Notes
 
-- This item is needed for the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist).
-  - Using the torch on the [Painting of a Smiling Maiden](https://bg3.wiki/wiki/Painting_of_a_Smiling_Maiden) throughout the quest may grant one or more of the following inspirations: [Flames of Passion](../../backgrounds/guild-artisan.md) ([Guild Artisan](../../backgrounds/guild-artisan.md) background), [True Exorcism](../../backgrounds/acolyte.md) ([Acolyte](../../backgrounds/acolyte.md) background), and [Using the Proper Means](../../backgrounds/sage.md) ([Sage](../../backgrounds/sage.md) background).
+- This item is needed for the quest [Free the Artist](../../quests/free-the-artist.md).
+  - Using the torch on the [Painting of a Smiling Maiden](../../items/other/painting-of-a-smiling-maiden.md) throughout the quest may grant one or more of the following inspirations: [Flames of Passion](../../backgrounds/guild-artisan.md) ([Guild Artisan](../../backgrounds/guild-artisan.md) background), [True Exorcism](../../backgrounds/acolyte.md) ([Acolyte](../../backgrounds/acolyte.md) background), and [Using the Proper Means](../../backgrounds/sage.md) ([Sage](../../backgrounds/sage.md) background).
 - The Torch of Revocation is one of only a few weapons in the game that deals two types of extra damage at once (only true when it is lit).
 - The flame of this torch burns green, rather than orange like standard torches.

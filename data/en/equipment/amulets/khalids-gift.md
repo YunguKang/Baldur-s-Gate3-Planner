@@ -21,7 +21,7 @@ uids:
 
 # Khalid's Gift
 
-Khalid's Gift is a very rare [Amulet](amulets.md) that was gifted to [Jaheira](../../creatures/jaheira.md) by [Khalid](https://bg3.wiki/wiki/Khalid) and stored away in the basement of her home. While wearing it, Jaheira cannot be cursed.
+Khalid's Gift is a very rare [Amulet](amulets.md) that was gifted to [Jaheira](../../creatures/jaheira.md) by [Khalid](../../characters/khalid.md) and stored away in the basement of her home. While wearing it, Jaheira cannot be cursed.
 
 A gift from Khalid for Jaheira.
 
@@ -45,14 +45,14 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home) X: -1572 Y: 976: in a display case in the basement
+- [Elerrathin's Home](../../locations/elerrathins-home.md) X: -1572 Y: 976: in a display case in the basement
 
 ## Notes
 
 - This item is always present, even if Jaheira is not recruited or is killed.
 - The bookcase which holds this amulet can be opened with a DC 18 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md).
 - This item has a hard cap at Wisdom 21. This means it does not grant a +1 bonus to Wisdom if the character would exceed this limit from other ability bonuses.
-- [Khalid](https://bg3.wiki/wiki/Khalid) is Jaheira's deceased husband, and a companion from the original *Baldur's Gate*. Helping him gather the materials for this amulet is the subject of a side quest in *Baldur's Gate: Siege of Dragonspear* after which it becomes an item in the game. See: [The Gift](https://baldursgate.fandom.com/wiki/The_Gift)
+- [Khalid](../../characters/khalid.md) is Jaheira's deceased husband, and a companion from the original *Baldur's Gate*. Helping him gather the materials for this amulet is the subject of a side quest in *Baldur's Gate: Siege of Dragonspear* after which it becomes an item in the game. See: [The Gift](https://baldursgate.fandom.com/wiki/The_Gift)
 
 *Notes included from [Odd Gift](../../features/passive/odd-gift.md):*
 

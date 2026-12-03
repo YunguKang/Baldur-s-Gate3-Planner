@@ -43,13 +43,13 @@ uids:
 
 # Leather Gloves
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -61,13 +61,13 @@ These supple gloves provide both flexibility and protection.
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear) unique to [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md) unique to [Jaheira](../../creatures/jaheira.md).
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -75,15 +75,15 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- Worn by [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- Worn by [Jaheira](../../creatures/jaheira.md)
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -91,17 +91,17 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- Worn by [Karlach](https://bg3.wiki/wiki/Karlach)
+- Worn by [Karlach](../../creatures/karlach.md)
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear) unique to [Minsc](https://bg3.wiki/wiki/Minsc).
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md) unique to [Minsc](../../creatures/minsc.md).
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -109,17 +109,17 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- Worn by [Minsc](https://bg3.wiki/wiki/Minsc)
+- Worn by [Minsc](../../creatures/minsc.md)
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -127,17 +127,17 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- In the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) area of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in a pile of discarded armour and clothing
+- In the [Morgue](../../locations/mind-flayer-colony.md) area of the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in a pile of discarded armour and clothing
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -145,17 +145,17 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- In the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) area of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in a pile of discarded armour and clothing
+- In the [Morgue](../../locations/mind-flayer-colony.md) area of the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in a pile of discarded armour and clothing
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -163,17 +163,17 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 10 Y: -32: On a shelf upstairs
+- [Rivington General](../../locations/rivington-general.md) X: 10 Y: -32: On a shelf upstairs
 
 # Variant
 
-**Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
+**Leather Gloves** are a common pair of [Gloves](../other/handwear.md). While coming in varying appearances, these gloves offer no benefits beyond cosmetic appeal or as an item to sell off.
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -181,4 +181,4 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) X: -177 Y: -25: On a shelf in the entrance room
+- [Facemaker's Boutique](../../locations/facemakers-boutique.md) X: -177 Y: -25: On a shelf in the entrance room

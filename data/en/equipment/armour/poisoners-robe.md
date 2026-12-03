@@ -32,7 +32,7 @@ Found in the Spider Queen's stomach, this robe emanates a sour smell and stings 
 - [Clothing](clothing.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1.8 kg (3.6 lb)
 - Price: 250 gp

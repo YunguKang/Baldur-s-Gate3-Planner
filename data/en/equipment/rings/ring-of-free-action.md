@@ -51,18 +51,18 @@ The wearer of this item gains:
   - All conditions in the [Restrained](../../conditions/technical/restrained-status-group.md) status group
   - Some conditions in the [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md) status group:
     - [Difficult Terrain](../../conditions/difficult-terrain.md)
-    - [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava)
-    - [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)
+    - [Difficult Terrain: Lava](../../conditions/difficult-terrain-lava.md)
+    - [Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md)
     - [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)
-    - [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)
-    - [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))
+    - [Difficult Terrain: Web](../../conditions/difficult-terrain-web.md)
+    - [Plant Growth](../../conditions/plant-growth-condition.md)
   - [Hamstrung](../../conditions/hamstrung.md)
   - [Maimed](../../conditions/maimed.md)
-  - [Pinned Down](https://bg3.wiki/wiki/Pinned_Down_(condition))
+  - [Pinned Down](../../conditions/pinned-down-condition.md)
 - This passive does not prevent the wearer from slipping on [Ice](../../core-rules/surfaces/ice.md) or [Grease](../../core-rules/surfaces/grease-surface.md) surfaces.
 
 ## Bugs
 
 *Bugs included from [Unwavering](../../features/passive/unwavering.md):*
 
-- Unwavering does not prevent [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water).
+- Unwavering does not prevent [Difficult Terrain: Deep Water](../../conditions/difficult-terrain-deep-water.md).

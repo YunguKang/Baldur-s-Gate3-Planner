@@ -50,7 +50,7 @@ The words 'Deliverance. Justice. Vengeance.' are engraved on the base of this sw
   - Enchantment: **+ 1**
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 130 gp
@@ -74,4 +74,4 @@ The words 'Deliverance. Justice. Vengeance.' are engraved on the base of this sw
 
 ## Where to find
 
-- [Risen Road Toll House](../../locations/the-risen-road.md) X: 110 Y: 560: Carried by [Anders](../../creatures/anders.md), can be looted or rewarded by him for killing [Karlach](../../creatures/karlach.md) in [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
+- [Risen Road Toll House](../../locations/the-risen-road.md) X: 110 Y: 560: Carried by [Anders](../../creatures/anders.md), can be looted or rewarded by him for killing [Karlach](../../creatures/karlach.md) in [Hunt the Devil](../../quests/hunt-the-devil.md)

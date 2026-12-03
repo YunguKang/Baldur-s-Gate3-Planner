@@ -44,4 +44,4 @@ The wearer of this item gains:
 
 ## Notes
 
-- If not killed at Highberry's Home, [Dolor](../../creatures/dolor.md) moves to the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique).
+- If not killed at Highberry's Home, [Dolor](../../creatures/dolor.md) moves to the [Facemaker's Boutique](../../locations/facemakers-boutique.md).

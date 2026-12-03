@@ -24,13 +24,13 @@ uids:
 
 # Gauntlet of the Tyrant
 
-Gauntlet of the Tyrant is a very rare [Glove](https://bg3.wiki/wiki/Gloves). It grants +1 Spell Save DC and the ability to cast the [Command](https://bg3.wiki/wiki/Command) spell. It also adds Force damage to the wearer's unarmed attacks.
+Gauntlet of the Tyrant is a very rare [Glove](../other/handwear.md). It grants +1 Spell Save DC and the ability to cast the [Command](../../spells/level-1/command.md) spell. It also adds Force damage to the wearer's unarmed attacks.
 
 A tyrant's grip must be one of cool, unforgiving, and intricately realised steel. It cannot budge, cannot falter, no matter the pressure, and its fingertips must deeply pierce those who would struggle against it.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp
@@ -40,17 +40,17 @@ A tyrant's grip must be one of cool, unforgiving, and intricately realised steel
 
 The wearer of this item gains:
 
-- **[Command](https://bg3.wiki/wiki/Command) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Command](../../spells/level-1/command.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Enervating Suffusion](https://bg3.wiki/wiki/Enervating_Suffusion)**: Your unarmed attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[Enervating Suffusion](../../features/passive/enervating-suffusion.md)**: Your unarmed attacks deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage.
 
-- **[High Spellcasting](https://bg3.wiki/wiki/High_Spellcasting_(%2B1))**: You gain a +1 bonus to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC).
+- **[High Spellcasting](../../features/passive/high-spellcasting-plus-1.md)**: You gain a +1 bonus to [Spell Save DC](../../core-rules/dice-rolls.md).
 
 ## Where to find
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) X: -26 Y: 211: Worn by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: -26 Y: 211: Worn by [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- After looting the [Netherstone-Studded Gauntlet](https://bg3.wiki/wiki/Netherstone-Studded_Gauntlet) from [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) remains, the game automatically separates it into two new items in the interacting party member's inventory: [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash%27s_Netherstone) and *Gauntlet of Tyranny*.
+- After looting the [Netherstone-Studded Gauntlet](netherstone-studded-gauntlet.md) from [Gortash's](../../creatures/enver-gortash.md) remains, the game automatically separates it into two new items in the interacting party member's inventory: [Gortash's Netherstone](../../items/other/gortashs-netherstone.md) and *Gauntlet of Tyranny*.
 - Enver Gortash is in the audience hall during his coronation, and moves to his personal quarters on top of the fortress afterwards.

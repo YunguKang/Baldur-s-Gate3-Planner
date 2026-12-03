@@ -66,4 +66,4 @@ The dagger's leather grip is stamped with a stag's head - the symbol of the Emer
 
 ## Where to find
 
-- [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove) X: 332 Y: 526: East of the [Emerald Grove](../../locations/emerald-grove.md)
+- [Secluded Cove](../../locations/secluded-cove.md) X: 332 Y: 526: East of the [Emerald Grove](../../locations/emerald-grove.md)

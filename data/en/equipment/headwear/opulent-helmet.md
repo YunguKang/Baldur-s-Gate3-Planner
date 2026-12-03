@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- On a shelf in [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique)[*verify*]
+- On a shelf in [Facemaker's Boutique](../../locations/facemakers-boutique.md)[*verify*]

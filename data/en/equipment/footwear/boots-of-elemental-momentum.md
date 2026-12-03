@@ -54,7 +54,7 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint
+- [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the Trielta Crags waypoint
 
 ## Notes
 

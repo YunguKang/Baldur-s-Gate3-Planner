@@ -33,7 +33,7 @@ A burning heat radiates from this ring, warming the wearer from head to toe.
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 270 gp
@@ -43,13 +43,13 @@ A burning heat radiates from this ring, warming the wearer from head to toe.
 
 The wearer of this item gains:
 
-- **[Burning Fury](https://bg3.wiki/wiki/Burning_Fury)**: When dealing [Fire](../../core-rules/damage-types/fire.md) damage, the wearer deals an additional 1 [Fire](../../core-rules/damage-types/fire.md).
+- **[Burning Fury](../../features/passive/burning-fury.md)**: When dealing [Fire](../../core-rules/damage-types/fire.md) damage, the wearer deals an additional 1 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Where to find
 
-- Rewarded by [Sovereign Glut](https://bg3.wiki/wiki/Glut) for completing [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut's_Circle) ([Early Access](../../meta/early-access.md) only)
+- Rewarded by [Sovereign Glut](../../creatures/glut.md) for completing [Avenge Glut's Circle](../../quests/avenge-gluts-circle.md) ([Early Access](../../meta/early-access.md) only)
 
 ## Notes
 
-- This reward was changed to [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches) in the full release of the game.
+- This reward was changed to [Winter's Clutches](../handwear/winters-clutches.md) in the full release of the game.
 - The quest reward was a choice between this item and [Featherlight Boots](../footwear/featherlight-boots.md).

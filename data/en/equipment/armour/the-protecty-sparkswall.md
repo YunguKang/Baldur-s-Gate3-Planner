@@ -23,7 +23,7 @@ properties:
 
 The Protecty Sparkswall is a rare article of [Clothing](clothing.md). It increases the wearer's defences while they have [Lightning Charges](../../conditions/lightning-charges.md) and grants a +1 bonus to their [Spell Save DC](../../core-rules/dice-rolls.md).
 
-[Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was raised in the [Underdark](../../locations/underdark.md), so they weren't surprised that power begets envy, and envy begets violence. They were prepared.
+[Yrre](../../creatures/yrre.md) the Sparkstruck was raised in the [Underdark](../../locations/underdark.md), so they weren't surprised that power begets envy, and envy begets violence. They were prepared.
 
 ## Properties
 
@@ -34,7 +34,7 @@ The Protecty Sparkswall is a rare article of [Clothing](clothing.md). It increas
 - [Clothing](clothing.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1.8 kg (3.6 lb)
 - Price: 260 gp

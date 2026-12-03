@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection) or [Rolan](../../creatures/rolan.md) on the ground floor
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](../../creatures/lorroakans-projection.md) or [Rolan](../../creatures/rolan.md) on the ground floor
 
 ## Notes
 

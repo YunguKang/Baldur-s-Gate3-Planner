@@ -77,14 +77,14 @@ Designed by gnomish innovation, this weapon has a dynamic core that swivels and 
 
 Duration: 2 turns
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](../../features/passive/heat-convergence.md).
 - **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
 ## Where to find
 
 - [Last Light Inn](../../locations/last-light-inn.md) X: -33 Y: 164: Sold by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md)
-- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](https://bg3.wiki/wiki/Koll_(kobold))
+- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](../../creatures/koll-kobold.md)
 
 ## Notes
 

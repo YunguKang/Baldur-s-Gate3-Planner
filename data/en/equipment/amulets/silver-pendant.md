@@ -28,7 +28,7 @@ Grime covers this necklace, but you can vaguely discern delicate engravings of a
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -47,5 +47,5 @@ The wearer of this item gains:
 ## Notes
 
 - To reach this area, the party must jump up two small ridges and climb a wooden ladder.
-- Passing a DC 12 [History](../../core-rules/skills/history.md) [Check](../../core-rules/abilities.md) when picked up, reveals the mark on it being that of the [Harpers](https://bg3.wiki/wiki/Harpers).
+- Passing a DC 12 [History](../../core-rules/skills/history.md) [Check](../../core-rules/abilities.md) when picked up, reveals the mark on it being that of the [Harpers](../../lore/harpers.md).
 - Arguably one of the best amulets early in the game (though certainly useful throughout all three acts), this item can be acquired very early in [Act One](../../quests/acts/act-one.md) and can be used by any character to provide a meaningful boost to skills.

@@ -85,7 +85,7 @@ The gentle tap-tap-tap of a staff on stone sparked terror for all in Cazador's p
 
 ## Where to find
 
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) X: -1925 Y: 944: Reward for defeating [Cazador Szarr](../../creatures/cazador-szarr.md) during the quest [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Cazador's Dungeon](../../locations/cazadors-dungeon.md) X: -1925 Y: 944: Reward for defeating [Cazador Szarr](../../creatures/cazador-szarr.md) during the quest [The Pale Elf](../../quests/the-pale-elf.md)
 
 ## Notes
 

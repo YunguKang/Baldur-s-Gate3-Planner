@@ -79,7 +79,7 @@ The trauma of becoming a [drider](../../races/drider.md) is quickly set aside wi
 
 ## Where to find
 
-- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 0 Y: -15: Carried by [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 0 Y: -15: Carried by [Kar'niss](../../creatures/karniss.md)
 
 ## Notes
 
@@ -87,13 +87,13 @@ The trauma of becoming a [drider](../../races/drider.md) is quickly set aside wi
 
 - Being [disguised](../../spells/level-1/disguise-self.md) as a Drow when equipping a weapon with Sting The Helpless also activates the effect.
 - Sting The Helpless deals extra poison damage to a creature under any condition in the [Restrained](../../conditions/restrained.md) status group, which includes (but is not limited to):
-  - [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)), via [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
+  - [Black Tentacles](../../conditions/black-tentacles-condition.md), via [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
   - [Ensnared](../../conditions/ensnared-ensnaring-strike.md), via [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) and all its variations
-  - [Entangled](https://bg3.wiki/wiki/Entangled_(condition)), via [Entangle](../../spells/level-1/entangle.md) or [Umbral Tangle](https://bg3.wiki/wiki/Umbral_Tangle)
+  - [Entangled](https://bg3.wiki/wiki/Entangled_(condition)), via [Entangle](../../spells/level-1/entangle.md) or [Umbral Tangle](../../features/actions/umbral-tangle.md)
   - [Enwebbed](../../conditions/enwebbed.md), via [Web](../../spells/level-2/web.md) or [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
   - [Hamstrung](https://bg3.wiki/wiki/Hamstrung_(condition)), via [Hamstring Shot](../../features/actions/hamstring-shot.md) weapon action, available for [longbows](../other/longbows.md) and [shortbows](../other/shortbows.md)
 
 ## Bugs
 
-- When this sword is looted from [Kar'niss](https://bg3.wiki/wiki/Kar'niss), it retains [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) until [Long Rest](../../core-rules/resting.md), granting additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage to weapon attacks.
-  - [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) can be retained indefinitely by dropping the weapon on the ground or stashing it in a container prior to each long rest.
+- When this sword is looted from [Kar'niss](../../creatures/karniss.md), it retains [Spindleweb Fanatic](../../conditions/spindleweb-fanatic.md) until [Long Rest](../../core-rules/resting.md), granting additional 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage to weapon attacks.
+  - [Spindleweb Fanatic](../../conditions/spindleweb-fanatic.md) can be retained indefinitely by dropping the weapon on the ground or stashing it in a container prior to each long rest.

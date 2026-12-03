@@ -41,7 +41,7 @@ properties:
 
 The Spellsparkler is a rare [Quarterstaff](../other/quarterstaves.md) that allows the wielder to generate [Lightning Charges](../../conditions/lightning-charges.md) upon dealing damage with spells.
 
-[Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck intended to give the Spellsparkler to [Lenore](https://bg3.wiki/wiki/Lenore), a [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md) and old lover. But when the gnome returned to the cleric's [tower](https://bg3.wiki/wiki/Arcane_Tower), they found it empty - inhabited only by dust and abandoned experiments.
+[Yrre](../../creatures/yrre.md) the Sparkstruck intended to give the Spellsparkler to [Lenore](https://bg3.wiki/wiki/Lenore), a [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md) and old lover. But when the gnome returned to the cleric's [tower](../../locations/arcane-tower.md), they found it empty - inhabited only by dust and abandoned experiments.
 
 ## Properties
 
@@ -53,7 +53,7 @@ The Spellsparkler is a rare [Quarterstaff](../other/quarterstaves.md) that allow
   - Enchantment: None
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -73,7 +73,7 @@ The Spellsparkler is a rare [Quarterstaff](../other/quarterstaves.md) that allow
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](../../quests/rescue-the-grand-duke.md).
 
 ## Notes
 

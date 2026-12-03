@@ -22,14 +22,14 @@ properties:
 
 The Guiding Light is a [story-related](../../items/other/story-items.md) [Ring](../other/rings.md) that allows the wearer to cast the [Light](../../spells/level-0/light.md) cantrip.
 
-Used by the [previous owner](https://bg3.wiki/wiki/Lenore_De_Hurst) to access both the [Underdark's](../../locations/underdark.md) darkest corners and her own basement, this ring seems to reflect light where there should be none.
+Used by the [previous owner](../../characters/lenore-de-hurst.md) to access both the [Underdark's](../../locations/underdark.md) darkest corners and her own basement, this ring seems to reflect light where there should be none.
 
 ## Properties
 
 - [Rings](../other/rings.md)
 - Rarity: Story Item
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp
@@ -43,11 +43,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -26 Y: -283: Carried by [Bernard](https://bg3.wiki/wiki/Bernard) at the top floor
+- [Arcane Tower](../../locations/arcane-tower.md) X: -26 Y: -283: Carried by [Bernard](../../creatures/bernard.md) at the top floor
 
 ## Notes
 
-- This ring can be obtained by telling [Bernard](https://bg3.wiki/wiki/Bernard) the appropriate play line. Alternatively, it can be looted from Bernard after defeating it.
-- While this ring is equipped, it reveals secret elevator buttons on the elevator panels of top and the bottom floors of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower). The buttons get the elevator down to the basement.
+- This ring can be obtained by telling [Bernard](../../creatures/bernard.md) the appropriate play line. Alternatively, it can be looted from Bernard after defeating it.
+- While this ring is equipped, it reveals secret elevator buttons on the elevator panels of top and the bottom floors of the [Arcane Tower](../../locations/arcane-tower.md). The buttons get the elevator down to the basement.
 - Once the [Light](../../spells/level-0/light.md) cantrip is cast on the wearer the ring can be unequipped and the spell effect remains.
   - The spell can be cast by multiple party members this way, for multiple sources of light.

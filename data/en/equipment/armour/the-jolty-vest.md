@@ -29,7 +29,7 @@ properties:
 
 The Jolty Vest is a Rare [Medium Armour](armour.md) that shocks enemies who land attacks on the wearer while they have [Lightning Charges](../../conditions/lightning-charges.md).
 
-[Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck got their nickname for both their obsession with lightning and the inventions they created, which had the habit of electrocuting both Yrre and any poor observers that got too close.
+[Yrre](../../creatures/yrre.md) the Sparkstruck got their nickname for both their obsession with lightning and the inventions they created, which had the habit of electrocuting both Yrre and any poor observers that got too close.
 
 ## Properties
 
@@ -41,7 +41,7 @@ The Jolty Vest is a Rare [Medium Armour](armour.md) that shocks enemies who land
 - Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 9 kg (18 lb)
 - Price: 510 gp
@@ -59,7 +59,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](https://bg3.wiki/wiki/Brem) after completing the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 295 Y: -250: Sold by [Brem](../../creatures/brem.md) after completing the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)
 
 ## Bugs
 

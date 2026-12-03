@@ -65,7 +65,7 @@ A subtle magic runs through both strings of this crossbow, keeping the bows even
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
 - [The Hollow](../../locations/the-hollow.md): Sold by [Dammon](../../creatures/dammon.md)
 - [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 272 Y: -31: Sold by [Roah Moonglow](../../creatures/roah-moonglow.md), to the left beyond the sanctum entrance
-- [Crèche Y'llek](../../locations/creche-yllek.md): Sold by [Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md): Sold by [Jeera](../../creatures/jeera.md)

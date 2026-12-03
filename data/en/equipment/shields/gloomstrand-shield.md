@@ -18,7 +18,7 @@ uids:
 
 # Gloomstrand Shield
 
-Gloomstrand Shield is an uncommon [Shield](https://bg3.wiki/wiki/Shields) that adds +1 to [Stealth](https://bg3.wiki/wiki/Stealth)
+Gloomstrand Shield is an uncommon [Shield](../other/shields-equipment.md) that adds +1 to [Stealth](../../core-rules/skills/stealth.md)
 
 Supposedly fashioned around a lock of hair stolen from the head of the Prince of [Gloomwrought](https://forgottenrealms.fandom.com/wiki/Gloomwrought), shields of this ilk gladly welcome the dark.
 
@@ -26,9 +26,9 @@ Supposedly fashioned around a lock of hair stolen from the head of the Prince of
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 - Weight: 2.7 kg (5.4 lb)
 - Price: 70 gp
@@ -38,11 +38,11 @@ Supposedly fashioned around a lock of hair stolen from the head of the Prince of
 
 The wearer of this item gains:
 
-- [Stealth](https://bg3.wiki/wiki/Stealth) +1
+- [Stealth](../../core-rules/skills/stealth.md) +1
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -60 Y: -114: In a locked traveller's chest on a pier across the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse), next to the half-ruined wooden bridge. The chest can be opened with the [Key (Reithwin Tollhouse)](https://bg3.wiki/wiki/Key_(Reithwin_Tollhouse)).
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -60 Y: -114: In a locked traveller's chest on a pier across the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md), next to the half-ruined wooden bridge. The chest can be opened with the [Key (Reithwin Tollhouse)](../../items/other/key-reithwin-tollhouse.md).
 
 ## Notes
 

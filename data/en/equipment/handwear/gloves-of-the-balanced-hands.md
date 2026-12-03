@@ -21,13 +21,13 @@ uids:
 
 # Gloves of the Balanced Hands
 
-Gloves of the Balanced Hands are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that add the wearer's [Ability Modifier](https://bg3.wiki/wiki/Ability_Modifier) to damage when they make an attack with their off-hand weapon.
+Gloves of the Balanced Hands are a rare pair of [Gloves](../other/handwear.md) that add the wearer's [Ability Modifier](../../core-rules/abilities.md) to damage when they make an attack with their off-hand weapon.
 
 Formerly worn by Doubleway Douglas Fairbanks, who was so ambidextrous his tears ran down the back of his neck.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 460 gpHHonour
@@ -37,21 +37,21 @@ Formerly worn by Doubleway Douglas Fairbanks, who was so ambidextrous his tears 
 
 The wearer of this item gains:
 
-- **[Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting)**: When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- **[Two-Weapon Fighting](../../features/passive/two-weapon-fighting.md)**: When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../../core-rules/abilities.md) to the damage of the attack.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the Last Light Inn [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 
 - The gloves work with both melee and ranged weapons.
-- These gloves do not stack with other sources of [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting).
+- These gloves do not stack with other sources of [Two-Weapon Fighting](../../features/passive/two-weapon-fighting.md).
 - Despite the name, these are actually bracers which cover the wearer's forearms and leave their hands bare.
 
-*Notes included from [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting):*
+*Notes included from [Two-Weapon Fighting](../../features/passive/two-weapon-fighting.md):*
 
 - Multiple sources of Two-Weapon Fighting do not provide additional damage to off-hand attacks.
-- Not to be confused with the [Dual Wielder](https://bg3.wiki/wiki/Dual_Wielder) feat.
+- Not to be confused with the [Dual Wielder](../../features/passive/dual-wielder.md) feat.
 - During level up, the character will always have only one weapon visible at their back, even if two are equipped.
-- Unlike tabletop 5e, the Two-Weapon Fighting Style provides no benefit to [Thrown](https://bg3.wiki/wiki/Thrown) weapons in Baldur's Gate 3. While dual-wielding still allows for an off-hand [throw](https://bg3.wiki/wiki/Throw) attack via [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), BG3's game engine automatically adds the user's [Ability Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to throw damage by default. Therefore, this Fighting Style – which grants the same modifier to off-hand strikes – is redundant for throwing. In tabletop D&D, this style is required to add Ability Modifier damage to an off-hand throw (PHB, p. 195).
+- Unlike tabletop 5e, the Two-Weapon Fighting Style provides no benefit to [Thrown](../weapon-properties/thrown.md) weapons in Baldur's Gate 3. While dual-wielding still allows for an off-hand [throw](../../features/actions/throw.md) attack via [Bonus Action](../../core-rules/resources.md), BG3's game engine automatically adds the user's [Ability Modifier](../../core-rules/abilities.md) to throw damage by default. Therefore, this Fighting Style – which grants the same modifier to off-hand strikes – is redundant for throwing. In tabletop D&D, this style is required to add Ability Modifier damage to an off-hand throw (PHB, p. 195).

@@ -50,7 +50,7 @@ Cast deep in the Underdark by duergar slaves, the head of this mace is engraved 
   - Enchantment: **+ 1**
   - One-Handed
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 330 gp
@@ -70,4 +70,4 @@ Cast deep in the Underdark by duergar slaves, the head of this mace is engraved 
 
 ## Where to find
 
-- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 335 Y: 43: Carried by [Minthara](../../creatures/minthara.md) in [Act One](../../quests/acts/act-one.md) or in the Evidence Chest in the Warden's Office's in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during [Act Two](../../quests/acts/act-two.md) if Minthara is imprisoned in Moonrise Towers.
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 335 Y: 43: Carried by [Minthara](../../creatures/minthara.md) in [Act One](../../quests/acts/act-one.md) or in the Evidence Chest in the Warden's Office's in [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) during [Act Two](../../quests/acts/act-two.md) if Minthara is imprisoned in Moonrise Towers.

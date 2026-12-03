@@ -75,4 +75,4 @@ This long, slender blade fits perfectly between the ribs of any unsuspecting vic
 
 ## Where to find
 
-- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 333 Y: 41: Reward for completing the quest [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza) by escorting [Sazza](https://bg3.wiki/wiki/Sazza) to the [Goblin Camp](../../locations/goblin-camp.md)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 333 Y: 41: Reward for completing the quest [Save the Goblin Sazza](../../quests/save-the-goblin-sazza.md) by escorting [Sazza](../../creatures/sazza.md) to the [Goblin Camp](../../locations/goblin-camp.md)

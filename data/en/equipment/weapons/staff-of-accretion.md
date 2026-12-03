@@ -59,7 +59,7 @@ Simmering in the heartwood of this staff, you sense a latent power pulsating - i
 
 **The holder of this item gains:**
 
-- **[Accretion](https://bg3.wiki/wiki/Accretion)**: The wearer gains [Arcane Charge](../../conditions/arcane-charge.md) when they deal damage with close-quarter-range spells or close-quarter-range [cantrips](../../spells/lists/list-of-cantrips.md).
+- **[Accretion](../../features/passive/accretion.md)**: The wearer gains [Arcane Charge](../../conditions/arcane-charge.md) when they deal damage with close-quarter-range spells or close-quarter-range [cantrips](../../spells/lists/list-of-cantrips.md).
 
 ### Weapon actions
 

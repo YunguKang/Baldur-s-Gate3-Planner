@@ -41,13 +41,13 @@ The wearer of this item gains:
 
 **[Wet](../../conditions/wet.md)**
 
-- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
 - [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 - [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 

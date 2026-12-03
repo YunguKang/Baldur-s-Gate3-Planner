@@ -76,7 +76,7 @@ Though heavily decorated and inlaid with rubies, the blade's sharp edge suggests
 
 ## Where to find
 
-- [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) X: -144 Y: 565: Carried by [Sarth Baretha](../../creatures/baretha.md), leader of the githyanki patrol
+- [Mountain Pass](../../locations/mountain-pass.md) X: -144 Y: 565: Carried by [Sarth Baretha](../../creatures/baretha.md), leader of the githyanki patrol
 
 ## Notes
 

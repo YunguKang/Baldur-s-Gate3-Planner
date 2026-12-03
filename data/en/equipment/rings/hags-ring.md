@@ -32,7 +32,7 @@ Grimy, discoloured, and revoltingly ugly. Auntie Ethel must have made it herself
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight:.05 kg (0.1 lb)
 - UID `HAG_HagsRing` UUID `139a436b-120a-413e-a36e-c0e2c970439c`

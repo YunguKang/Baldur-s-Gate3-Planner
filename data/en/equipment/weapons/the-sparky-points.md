@@ -43,7 +43,7 @@ properties:
 
 The Sparky Points is a rare [Trident](trident.md) that allows the wielder to generate [Lightning Charges](../../conditions/lightning-charges.md) upon dealing melee damage with this weapon.
 
-When [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was asked why they'd created a trident twice their size, they simply replied, 'The question is - why not create another weapon with spikes like lightning bolts?'
+When [Yrre](../../creatures/yrre.md) the Sparkstruck was asked why they'd created a trident twice their size, they simply replied, 'The question is - why not create another weapon with spikes like lightning bolts?'
 
 ## Properties
 
@@ -56,7 +56,7 @@ When [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was asked why they'd cre
   - [Versatile](../weapon-properties/versatile.md)
   - [Thrown](../weapon-properties/thrown.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 390 gp
@@ -80,7 +80,7 @@ When [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was asked why they'd cre
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](../../quests/rescue-the-grand-duke.md)
 
 ## Notes
 
@@ -89,4 +89,4 @@ When [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck was asked why they'd cre
 
 *Notes included from [Electric Blood](../../features/passive/electric-blood.md):*
 
-- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../../features/actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.
+- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../../features/actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](../../items/consumables/arrow-of-many-targets.md) will generate 2 Lightning Charges per target hit.

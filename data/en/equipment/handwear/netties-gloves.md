@@ -17,13 +17,13 @@ uids:
 
 # Nettie's Gloves
 
-**Nettie's Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear) belonging to the [Druid](https://bg3.wiki/wiki/Druid) [Nettie](https://bg3.wiki/wiki/Nettie). These gloves offer no benefits beyond cosmetic appeal or as an item to sell.
+**Nettie's Gloves** are a common pair of [Gloves](../other/handwear.md) belonging to the [Druid](../../classes/druid.md) [Nettie](../../creatures/nettie.md). These gloves offer no benefits beyond cosmetic appeal or as an item to sell.
 
 A small pair of supple gloves, stamped with an alternating pattern of leaves and acorns. Though well-worn and stained with earth, they are in excellent condition.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -31,4 +31,4 @@ A small pair of supple gloves, stamped with an alternating pattern of leaves and
 
 ## Where to find
 
-- In the [Druids' Chambers](https://bg3.wiki/wiki/Druids%27_Chambers) at X: -433 Y: 5
+- In the [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) at X: -433 Y: 5

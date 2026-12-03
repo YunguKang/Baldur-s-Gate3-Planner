@@ -33,7 +33,7 @@ Once home to an inscrutable machine intelligence, Grym's skull now serves as a s
 - Required Proficiency: [Heavy Armour](../armour/armour.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1 kg (2 lb)
 - Price: 570 gp
@@ -50,11 +50,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Carried by [Grym](https://bg3.wiki/wiki/Grym)
+- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Carried by [Grym](../../creatures/grym.md)
 
 ## Notes
 
-- This item cannot be dyed, except by using [Deep Lilac Dye](https://bg3.wiki/wiki/Deep_Lilac_Dye), which changes the entire helmet to a golden tint (not the same as normally seen when using this dye on other items).
+- This item cannot be dyed, except by using [Deep Lilac Dye](../../items/dyes/deep-lilac-dye.md), which changes the entire helmet to a golden tint (not the same as normally seen when using this dye on other items).
 
 ## Bugs
 

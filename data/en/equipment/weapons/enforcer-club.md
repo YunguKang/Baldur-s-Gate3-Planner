@@ -60,7 +60,7 @@ Sometimes the blunt application of fear (and, admittedly, some winging elbows) i
 
 **The holder of this item gains:**
 
-- **[Non-Lethality](https://bg3.wiki/wiki/Non-Lethality)**: This weapon deals only Non-Lethal Damage.
+- **[Non-Lethality](../../features/passive/non-lethality.md)**: This weapon deals only Non-Lethal Damage.
 
 ### Weapon actions
 

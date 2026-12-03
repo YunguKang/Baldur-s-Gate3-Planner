@@ -40,12 +40,12 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Worn by [Sarevok Anchev](../../creatures/sarevok-anchev.md) or rewarded by him for completing [Impress the Murder Tribunal](../../quests/impress-the-murder-tribunal.md)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1248 Y: 503: Worn by [Sarevok Anchev](../../creatures/sarevok-anchev.md) or rewarded by him for completing [Impress the Murder Tribunal](../../quests/impress-the-murder-tribunal.md)
 
 ## Notes
 
-- This amulet allows access to [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) as well as the [Bhaal Temple](../../locations/bhaal-temple.md) inside it.
-- The [Dark Urge](../../creatures/the-dark-urge-origin.md) can enter the [Bhaal Temple](../../locations/bhaal-temple.md) without the Amulet by having [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) open the door for them.
+- This amulet allows access to [Undercity Ruins](../../locations/undercity-ruins.md) as well as the [Bhaal Temple](../../locations/bhaal-temple.md) inside it.
+- The [Dark Urge](../../creatures/the-dark-urge-origin.md) can enter the [Bhaal Temple](../../locations/bhaal-temple.md) without the Amulet by having [Sceleritas Fel](../../creatures/sceleritas-fel.md) open the door for them.
 
 ## Bugs
 

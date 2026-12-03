@@ -23,16 +23,16 @@ properties:
 
 # Fleetfingers
 
-The Fleetfingers are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Handwear) that allow the wearer to Jump after using [Dash](https://bg3.wiki/wiki/Dash) without costing a bonus action.
+The Fleetfingers are an uncommon pair of [Gloves](../other/handwear.md) that allow the wearer to Jump after using [Dash](../../features/actions/dash.md) without costing a bonus action.
 
 Plain leather with a faint but unmistakable buzz - as if eager to put idle hands to work.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -42,22 +42,22 @@ Plain leather with a faint but unmistakable buzz - as if eager to put idle hands
 
 The wearer of this item gains:
 
-- **[Running Jump](https://bg3.wiki/wiki/Running_Jump)**: Once per turn, after the wearer [Dashes](https://bg3.wiki/wiki/Dash) or takes a similar action, they can [Jump](https://bg3.wiki/wiki/Jump_(Running)) without using a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- **[Running Jump](../../features/passive/running-jump.md)**: Once per turn, after the wearer [Dashes](../../features/actions/dash.md) or takes a similar action, they can [Jump](../../features/actions/jump-running.md) without using a [Bonus Action](../../core-rules/resources.md).
 
 ## Where to find
 
-- [Forest](https://bg3.wiki/wiki/Forest) X: 80 Y: 347: In a buried chest after succeeding a DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)
+- [Forest](../../locations/forest.md) X: 80 Y: 347: In a buried chest after succeeding a DC 20 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md)
 
 ## Notes
 
-- Looking at the [War Map](https://bg3.wiki/wiki/War_Map) near [Minthara](https://bg3.wiki/wiki/Minthara) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)X: 335 Y: 45 adds a map marker for the chest, bypassing the Perception check.
+- Looking at the [War Map](../../items/books/war-map.md) near [Minthara](../../creatures/minthara.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)X: 335 Y: 45 adds a map marker for the chest, bypassing the Perception check.
 
-*Notes included from [Running Jump](https://bg3.wiki/wiki/Running_Jump):*
+*Notes included from [Running Jump](../../features/passive/running-jump.md):*
 
 - Running Jump requires the wearer to be in combat to activate.
 
 ## Bugs
 
-*Bugs included from [Running Jump](https://bg3.wiki/wiki/Running_Jump):*
+*Bugs included from [Running Jump](../../features/passive/running-jump.md):*
 
-- Due to a conditional requirement check bug, [Jump (Running)](https://bg3.wiki/wiki/Jump_(Running)) may appear to be usable on the character's hotbar (and is even selectable) on the next turn immediately following a turn on which it was used, but it cannot actually be used again until the character uses a [Dash](https://bg3.wiki/wiki/Dash) action.
+- Due to a conditional requirement check bug, [Jump (Running)](../../features/actions/jump-running.md) may appear to be usable on the character's hotbar (and is even selectable) on the next turn immediately following a turn on which it was used, but it cannot actually be used again until the character uses a [Dash](../../features/actions/dash.md) action.

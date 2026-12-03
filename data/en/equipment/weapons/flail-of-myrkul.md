@@ -74,7 +74,7 @@ A browning piece of brain sticks stubbornly to one of the spikes.
 ## Where to find
 
 - Carried by [Ketheric Thorm](../../creatures/ketheric-thorm.md), if he is disarmed during his initial encounter
-- Carried by [Ironfinger](https://bg3.wiki/wiki/Ironfinger), [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj), and [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry)
+- Carried by [Ironfinger](../../creatures/ironfinger.md), [Maghtew Budj](../../creatures/maghtew-budj.md), and [Hairy Henry](../../creatures/hairy-henry.md)
 
 ## Notes
 
@@ -83,7 +83,7 @@ A browning piece of brain sticks stubbornly to one of the spikes.
 *Notes included from [Tenacity](../../features/passive/tenacity.md):*
 
 - If a [weapon action](https://bg3.wiki/wiki/Weapon_action) misses, using Tenacity does not trigger its effects.
-- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
+- As Tenacity deals weapon damage even if an attack misses, it can trigger many on-hit effects from equipment. For example, from the [Gloves of Power](../handwear/gloves-of-power.md), the [Callous Glow Ring](../rings/callous-glow-ring.md), [weapon coatings](../../items/consumables/coatings.md), or any infusion from the [Ring of Elemental Infusion](../rings/ring-of-elemental-infusion.md).
 
 ## Bugs
 
@@ -92,4 +92,4 @@ A browning piece of brain sticks stubbornly to one of the spikes.
 
 *Bugs included from [Tenacity](../../features/passive/tenacity.md):*
 
-- As [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee)) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.
+- As [Horde Breaker (Melee)](../../features/actions/horde-breaker-melee.md) rolls invisible, zero-damage weapon attacks against all enemies in the Horde Breaker area of effect, Tenacity can be prompted to trigger against them even if the first attack hits. It is therefore possible to score 2 hits in one attack: the full attack against the original Horde Breaker target and a Tenacity hit against another target.

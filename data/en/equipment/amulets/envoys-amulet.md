@@ -29,7 +29,7 @@ A fleshy amulet shaped by Sovereign Spaw's own hand. Wherever the bearer goes, s
 - [Amulets](amulets.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -43,9 +43,9 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 79 Y: -106: Reward for delivering [Nere's Head](https://bg3.wiki/wiki/Nere's_Head) to [Spaw](https://bg3.wiki/wiki/Spaw) during the quest [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 79 Y: -106: Reward for delivering [Nere's Head](../../items/other/neres-head.md) to [Spaw](../../creatures/spaw.md) during the quest [Deliver Nere's Head](../../quests/deliver-neres-head.md)
 
 ## Notes
 
-- The head can be delivered to either [Glut](https://bg3.wiki/wiki/Glut) or [Spaw](https://bg3.wiki/wiki/Spaw), depending on which one of them is installed as Sovereign of the [Myconid Colony](../../unsorted/ebonlake-grotto.md).
+- The head can be delivered to either [Glut](../../creatures/glut.md) or [Spaw](../../creatures/spaw.md), depending on which one of them is installed as Sovereign of the [Myconid Colony](../../locations/ebonlake-grotto.md).
 - The reward for delivering the head to Glut is the [Champion's Chain](champions-chain.md).

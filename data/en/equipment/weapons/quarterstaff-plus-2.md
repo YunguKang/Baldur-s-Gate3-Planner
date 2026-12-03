@@ -66,4 +66,4 @@ Steel bands wrap around a wooden core, giving this staff extra momentum.
 - Carried by [Aelis Siryasius](../../creatures/aelis-siryasius.md)
 - Carried by [Helsik](../../creatures/helsik.md)
 - Carried by [Hope](../../creatures/hope.md)
-- Carried by the [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a [sorcerer](../../classes/sorcerer.md) is in the party
+- Carried by the [Metamage Persecutor](../../creatures/metamage-persecutor.md) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md) if a [sorcerer](../../classes/sorcerer.md) is in the party

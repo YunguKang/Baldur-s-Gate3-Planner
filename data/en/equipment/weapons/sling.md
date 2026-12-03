@@ -67,4 +67,4 @@ This weapon also grants the following:
 
 *Notes included from [Headcrack](../../features/actions/headcrack.md):*
 
-- The damage dealt by this attack is [non-lethal](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks).
+- The damage dealt by this attack is [non-lethal](../../features/passive/toggle-non-lethal-attacks.md).

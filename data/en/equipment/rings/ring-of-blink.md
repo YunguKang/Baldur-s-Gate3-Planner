@@ -38,8 +38,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Open Hand Temple](../../locations/open-hand-temple.md) X: -45 Y: -5: Reward from [Tara](https://bg3.wiki/wiki/Tara), on the roof of the temple
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -45 Y: -5: Reward from [Tara](../../creatures/tara.md), on the roof of the temple
 
 ## Notes
 
-- No skill check is required with Tara if playing as [Gale](https://bg3.wiki/wiki/Gale) or he is in the active party.
+- No skill check is required with Tara if playing as [Gale](../../creatures/gale.md) or he is in the active party.

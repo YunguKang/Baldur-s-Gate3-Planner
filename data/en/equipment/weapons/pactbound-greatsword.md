@@ -72,4 +72,4 @@ A summonable greatsword granted by a warlock's patron. Its surface crackles with
 
 ## Where to find
 
-- Summoned via Warlock's [Pact of the Blade: Greatsword](https://bg3.wiki/wiki/Pact_of_the_Blade:_Greatsword)
+- Summoned via Warlock's [Pact of the Blade: Greatsword](../../features/actions/pact-of-the-blade-greatsword.md)

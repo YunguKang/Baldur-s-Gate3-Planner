@@ -76,7 +76,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -201 Y: 50: Carried by [Sister Geanne](https://bg3.wiki/wiki/Geanne)
+- [House of Healing](../../locations/house-of-healing.md) X: -201 Y: 50: Carried by [Sister Geanne](../../creatures/geanne.md)
 
 ## Notes
 

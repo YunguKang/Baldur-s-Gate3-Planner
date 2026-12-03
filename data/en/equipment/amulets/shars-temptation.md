@@ -37,4 +37,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -193 Y: 9: In a crate with a note on top, next to the wooden ladder on the ground floor
+- [House of Healing](../../locations/house-of-healing.md) X: -193 Y: 9: In a crate with a note on top, next to the wooden ladder on the ground floor

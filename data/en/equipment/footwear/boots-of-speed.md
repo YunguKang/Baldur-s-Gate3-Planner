@@ -41,11 +41,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 82 Y: -97: Worn by [Thulla](https://bg3.wiki/wiki/Thulla)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 82 Y: -97: Worn by [Thulla](../../creatures/thulla.md)
 
 ## Notes
 
-- Thulla gives the boots the party as thanks for curing her of the duergar poison in [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome). If they are given to [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) to complete the quest [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), they can be looted from her to get them back.
+- Thulla gives the boots the party as thanks for curing her of the duergar poison in [Cure the Poisoned Gnome](../../quests/cure-the-poisoned-gnome.md). If they are given to [Sergeant Thrinn](../../creatures/elenna-thrinn.md) to complete the quest [Find the Missing Boots](../../quests/find-the-missing-boots.md), they can be looted from her to get them back.
 - Stealing the boots off of Thulla grants the inspiration [Swiftly Stolen](../../backgrounds/criminal.md) for party members with the [Criminal](../../backgrounds/criminal.md) background.
 
 ## Bugs

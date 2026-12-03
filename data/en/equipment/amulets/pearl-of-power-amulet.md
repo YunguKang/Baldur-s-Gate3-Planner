@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)

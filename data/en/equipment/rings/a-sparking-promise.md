@@ -24,7 +24,7 @@ uids:
 
 A Sparking Promise is a rare [Ring](../other/rings.md). It grants a cantrip which can electrify surfaces the target walks on.
 
-A year into their union, [Lenore](https://bg3.wiki/wiki/Lenore_De_Hurst), [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md), gifted the gnome inventor [Yrre](https://bg3.wiki/wiki/Yrre) an invention of her own devising - a ring that held a spell of sparks. Eventually, the touch of Lenore's hand faded to a glinting memory, but the ring's tingling grip remained resolute.
+A year into their union, [Lenore](../../characters/lenore-de-hurst.md), [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md), gifted the gnome inventor [Yrre](../../creatures/yrre.md) an invention of her own devising - a ring that held a spell of sparks. Eventually, the touch of Lenore's hand faded to a glinting memory, but the ring's tingling grip remained resolute.
 
 ## Properties
 
@@ -38,4 +38,4 @@ A year into their union, [Lenore](https://bg3.wiki/wiki/Lenore_De_Hurst), [cleri
 
 The wearer of this item gains:
 
-- **[Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) (Bonus Action)**: Consume 4 of your [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) to mark a foe. When the target moves create an electrical blast with Range: 2 m (6.5 ft) radius that deals 1d4 [Lightning](../../core-rules/damage-types/lightning.md). (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Ensnaring Shock](../../spells/level-0/ensnaring-shock.md) (Bonus Action)**: Consume 4 of your [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(Condition)) to mark a foe. When the target moves create an electrical blast with Range: 2 m (6.5 ft) radius that deals 1d4 [Lightning](../../core-rules/damage-types/lightning.md). (Recharge: [Short rest](../../core-rules/resting.md).)

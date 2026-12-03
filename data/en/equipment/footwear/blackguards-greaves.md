@@ -50,4 +50,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1292 Y: 505: Worn by the death knight [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1292 Y: 505: Worn by the death knight [That Which Lurks](../../creatures/that-which-lurks.md)

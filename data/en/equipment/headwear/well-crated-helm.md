@@ -39,7 +39,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) X: -68 Y: -33: On the second floor, sitting on a shelf
+- [Central Watch Tower](../../locations/central-watch-tower.md) X: -68 Y: -33: On the second floor, sitting on a shelf
 
 ## Notes
 

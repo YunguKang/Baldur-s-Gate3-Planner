@@ -42,4 +42,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -33 Y: 20: in a locked [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) (DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) in [Helsik's](../../creatures/helsik.md) room upstairs
+- [Devil's Fee](../../locations/devils-fee.md) X: -33 Y: 20: in a locked [Gilded Chest](../../items/other/gilded-chest.md) (DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) in [Helsik's](../../creatures/helsik.md) room upstairs

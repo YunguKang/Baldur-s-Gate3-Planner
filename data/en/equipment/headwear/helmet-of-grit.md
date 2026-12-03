@@ -32,7 +32,7 @@ At the barest touch, you feel a surge of exuberance and stamina - like you could
 - Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 360 gp
@@ -48,7 +48,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Szarr Palace](../../locations/szarr-palace.md) X: -1298 Y: 965: in a locked opulent chest, in the room with the cursed corpse of [Victoria](https://bg3.wiki/wiki/Victoria)
+- [Szarr Palace](../../locations/szarr-palace.md) X: -1298 Y: 965: in a locked opulent chest, in the room with the cursed corpse of [Victoria](../../creatures/victoria.md)
 
 ## Notes
 

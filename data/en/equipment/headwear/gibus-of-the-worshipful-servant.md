@@ -49,16 +49,16 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Bhaal Temple](../../locations/bhaal-temple.md) X: 56 Y: 1006: On [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) if the Dark Urge refuses [Bhaal's](../../creatures/bhaal.md) gift after defeating [Orin](../../creatures/orin.md)
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Given by [Helsik](../../creatures/helsik.md) to [The Dark Urge](../../creatures/the-dark-urge-origin.md) upon first speaking with her (while not [disguised](../../spells/level-1/disguise-self.md))
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) if [The Dark Urge](../../creatures/the-dark-urge-origin.md) is played as [Origin](../../character-creation/origins.md), but has not yet spoken with her (while undisguised)
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -38 Y: 17: Lying on [Helsik's](../../creatures/helsik.md) desk on the ground floor (if [The Dark Urge](../../creatures/the-dark-urge-origin.md) is not played as [Origin](../../character-creation/origins.md)) [*verify*]
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 56 Y: 1006: On [Sceleritas Fel](../../creatures/sceleritas-fel.md) if the Dark Urge refuses [Bhaal's](../../creatures/bhaal.md) gift after defeating [Orin](../../creatures/orin.md)
+- [Devil's Fee](../../locations/devils-fee.md) X: -38 Y: 17: Given by [Helsik](../../creatures/helsik.md) to [The Dark Urge](../../creatures/the-dark-urge-origin.md) upon first speaking with her (while not [disguised](../../spells/level-1/disguise-self.md))
+- [Devil's Fee](../../locations/devils-fee.md) X: -38 Y: 17: Sold by [Helsik](../../creatures/helsik.md) if [The Dark Urge](../../creatures/the-dark-urge-origin.md) is played as [Origin](../../character-creation/origins.md), but has not yet spoken with her (while undisguised)
+- [Devil's Fee](../../locations/devils-fee.md) X: -38 Y: 17: Lying on [Helsik's](../../creatures/helsik.md) desk on the ground floor (if [The Dark Urge](../../creatures/the-dark-urge-origin.md) is not played as [Origin](../../character-creation/origins.md)) [*verify*]
 
 ## Notes
 
-- This hat is not affected by most dyes, though [Deep Lilac Dye](https://bg3.wiki/wiki/Deep_Lilac_Dye) applies a golden tint or wash effect, with the default colour scheme still mostly visible through the tint.
+- This hat is not affected by most dyes, though [Deep Lilac Dye](../../items/dyes/deep-lilac-dye.md) applies a golden tint or wash effect, with the default colour scheme still mostly visible through the tint.
 - A [Gibus](https://en.wikipedia.org/wiki/Opera_hat) is a collapsible top hat worn to the opera or other indoor venues.
-- If [The Dark Urge](../../creatures/the-dark-urge-origin.md) is wearing this hat when entering the [Bhaal Temple](../../locations/bhaal-temple.md), [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) comments on it, saying that he is honored but advising to take it off since it is *"the garb of a lowly servant."*
+- If [The Dark Urge](../../creatures/the-dark-urge-origin.md) is wearing this hat when entering the [Bhaal Temple](../../locations/bhaal-temple.md), [Sceleritas Fel](../../creatures/sceleritas-fel.md) comments on it, saying that he is honored but advising to take it off since it is *"the garb of a lowly servant."*
 
 *Notes included from [Lickspittle's Alertness](../../features/passive/lickspittles-alertness.md):*
 

@@ -40,7 +40,7 @@ properties:
 
 Pale Oak is a rare [Quarterstaff](../other/quarterstaves.md) that grants the [Faithwarden's Vines](../../spells/level-1/faithwardens-vines.md) spell and prevents the wielder from being [Ensnared](https://bg3.wiki/wiki/Ensnared_(condition)) by vines.
 
-Infused with [Silvanus'](https://bg3.wiki/wiki/Silvanus) strength, these staves are gifted to Faithwardens who act in defence of nature.
+Infused with [Silvanus'](../../creatures/silvanus.md) strength, these staves are gifted to Faithwardens who act in defence of nature.
 
 ## Properties
 
@@ -77,13 +77,13 @@ Infused with [Silvanus'](https://bg3.wiki/wiki/Silvanus) strength, these staves 
 
 ## Notes
 
-- This weapon can only be obtained if the party member who talks with Rath or Kagha first after confronting the Shadow Druids is a [druid](../../classes/druid.md). At the conclusion of [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), if [Kagha](../../creatures/kagha.md) is swayed to the party's side, she gives the player character the staff. If she is killed, [Rath](../../creatures/rath.md) gives the player character the staff instead. This must be done before completing [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin).
+- This weapon can only be obtained if the party member who talks with Rath or Kagha first after confronting the Shadow Druids is a [druid](../../classes/druid.md). At the conclusion of [Investigate Kagha](../../quests/investigate-kagha.md), if [Kagha](../../creatures/kagha.md) is swayed to the party's side, she gives the player character the staff. If she is killed, [Rath](../../creatures/rath.md) gives the player character the staff instead. This must be done before completing [Rescue the Druid Halsin](../../quests/rescue-the-druid-halsin.md).
 - Nothing (including having this item equipped) prevents [Jaheira's](../../creatures/jaheira.md) vines from ensnaring the player character during a cutscene at the entrance to the [Last Light Inn](../../locations/last-light-inn.md).[1] However, having received the staff and been named Faithwarden does provide a unique dialogue option with her.
 
 *Notes included from [Faithwarden's Stride](../../features/passive/faithwardens-stride.md):*
 
 - Faithwarden's Stride only blocks the [Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md) condition instead of the usual [Difficult Terrain](../../conditions/difficult-terrain.md) condition.
-- Faithwarden's Stride's in-game tooltip states vines cannot "ensnare" you, however it actually blocks [Entangled](../../conditions/entangled.md) rather than [Ensnared](https://bg3.wiki/wiki/Ensnared)
+- Faithwarden's Stride's in-game tooltip states vines cannot "ensnare" you, however it actually blocks [Entangled](../../conditions/entangled.md) rather than [Ensnared](../../conditions/ensnared.md)
 - Faithwarden's Stride also has no effect on the vines Jaheira casts on the party leader upon first entering Last Light Inn; the character will still be restrained in the cutscene.
 
 ## Notes and references

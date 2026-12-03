@@ -43,11 +43,11 @@ The wearer of this item gains:
 
 - **[Seldom Caught Unawares](../../features/passive/seldom-caught-unawares-plus-1.md)**: You gain a +1 bonus to [Initiative rolls](../../core-rules/initiative.md).
 
-- **[Skullduggery Attack](https://bg3.wiki/wiki/Skullduggery_Attack)**: Your [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) deals an additional 1d4 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
+- **[Skullduggery Attack](../../features/passive/skullduggery-attack.md)**: Your [Sneak Attack](../../disambiguation/sneak-attack-disambiguation.md) deals an additional 1d4 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Where to find
 
-- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
+- [Rivington General](../../locations/rivington-general.md) X: 7 Y: -35: Sold by [Exxvikyap](../../creatures/exxvikyap.md) in [Rivington](../../locations/rivington.md) during [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
@@ -56,7 +56,7 @@ The wearer of this item gains:
 
 ## Bugs
 
-*Bugs included from [Skullduggery Attack](https://bg3.wiki/wiki/Skullduggery_Attack):*
+*Bugs included from [Skullduggery Attack](../../features/passive/skullduggery-attack.md):*
 
-- Skullduggery Attack does not work with [Rakish Sneak Attack](https://bg3.wiki/wiki/Rakish_Sneak_Attack) unless the Sneak Attack is used as a reaction.
+- Skullduggery Attack does not work with [Rakish Sneak Attack](../../disambiguation/rakish-sneak-attack.md) unless the Sneak Attack is used as a reaction.
 - The description incorrectly links to `Target_Sneak_Attack`, which does not exist.

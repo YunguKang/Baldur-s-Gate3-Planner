@@ -38,10 +38,10 @@ Clever enchantments dance between the grooves of this shield, which emanates a m
 
 The wearer of this item gains:
 
-- **[Shield Blow](https://bg3.wiki/wiki/Shield_Blow) (Reaction)**: When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md).
+- **[Shield Blow](../../features/actions/shield-blow.md) (Reaction)**: When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md).
 
 - **[Heightened Awareness](../../features/passive/heightened-awareness.md)**: Gain a +3 bonus to [Initiative](../../core-rules/initiative.md) rolls and [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](../../creatures/lann-tarv.md) on the main floor

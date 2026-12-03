@@ -39,4 +39,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 133: Sold by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at his workshop
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 133: Sold by [Barcus Wroot](../../creatures/barcus-wroot.md) at his workshop

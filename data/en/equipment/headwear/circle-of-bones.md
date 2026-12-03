@@ -43,7 +43,7 @@ The wearer of this item gains:
 ## Where to find
 
 - [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -845 Y: -793: Carried by [Balthazar](../../creatures/balthazar.md), at his altar
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Carried by Balthazar, if he is later confronted near the [Nightsong](../../creatures/aylin.md)
+- [Shadowfell](../../locations/shadowfell.md) X: -604 Y: -1431: Carried by Balthazar, if he is later confronted near the [Nightsong](../../creatures/aylin.md)
 - [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 715 Y: -49: Carried by Balthazar, if he is allowed to abduct the Nightsong
 
 ## Notes
@@ -54,9 +54,9 @@ The wearer of this item gains:
 
 ## Bugs
 
-- Summoning a zombie via this item's version of Animate Dead incorrectly summons a Newborn Zombie, which begins decaying, instead of the normal [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)).
+- Summoning a zombie via this item's version of Animate Dead incorrectly summons a Newborn Zombie, which begins decaying, instead of the normal [Zombie](../../creatures/zombie-animate-dead.md).
 
 *Bugs included from [Undead Ward](../../features/passive/undead-ward.md):*
 
-- Though it is not stated in the tooltip, Undead Ward applies to summoned [fiends](../../races/fiend.md), such as [Shovel](../../creatures/shovel-familiar.md), [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally)), and [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp).
+- Though it is not stated in the tooltip, Undead Ward applies to summoned [fiends](../../races/fiend.md), such as [Shovel](../../creatures/shovel-familiar.md), [Cambion (Planar Ally)](../../creatures/cambion-planar-ally.md), and [Conjured Imp](../../creatures/conjured-imp.md).
 - Though Undead Ward states it has a radius of 6 m (20 ft), it actually has a radius of 9 m (30 ft).

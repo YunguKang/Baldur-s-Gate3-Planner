@@ -62,4 +62,4 @@ This halfling bow requires a full draw for smaller folk, but serves as a quick o
 
 - * Sold by
   - [Dammon](../../creatures/dammon.md) in the [Druid Grove](../../locations/emerald-grove.md)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)

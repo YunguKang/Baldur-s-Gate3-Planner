@@ -38,4 +38,4 @@ The air surrounding this lavishly decorated amulet is thick - like pushing your 
 
 The wearer of this item gains:
 
-- **[Rampart Aura](https://bg3.wiki/wiki/Rampart_Aura)**: Costs [Force Conduit](../../conditions/force-conduit.md) to remain active. All entities with or in this aura have their [movement speed](../../core-rules/resources.md) halved.
+- **[Rampart Aura](../../features/passive/rampart-aura.md)**: Costs [Force Conduit](../../conditions/force-conduit.md) to remain active. All entities with or in this aura have their [movement speed](../../core-rules/resources.md) halved.

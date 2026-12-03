@@ -65,7 +65,7 @@ This weapon was wielded by the lionlike eldritch knight Cypress of the Starfelle
 
 - **[Favoured Weapon](../../features/passive/favoured-weapon.md)**: This weapon has a +1 bonus to damage and [Attack Rolls](../../core-rules/attacks.md).
 
-- **[Synchronicity](https://bg3.wiki/wiki/Synchronicity)**: This weapon deals additional damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
+- **[Synchronicity](../../features/passive/synchronicity.md)**: This weapon deals additional damage equal to your [Proficiency Bonus](../../core-rules/proficiency.md).
 
 ### Weapon actions
 
@@ -79,7 +79,7 @@ This weapon was wielded by the lionlike eldritch knight Cypress of the Starfelle
 
 ## Notes
 
-- This weapon gains the condition [Arcanely Honed](https://bg3.wiki/wiki/Arcanely_Honed) if it is the target of [Weapon Bond](../../features/actions/weapon-bond.md) or [Bind Pact Weapon](../../features/actions/bind-pact-weapon.md).
+- This weapon gains the condition [Arcanely Honed](../../conditions/arcanely-honed.md) if it is the target of [Weapon Bond](../../features/actions/weapon-bond.md) or [Bind Pact Weapon](../../features/actions/bind-pact-weapon.md).
 
 ## Bugs
 

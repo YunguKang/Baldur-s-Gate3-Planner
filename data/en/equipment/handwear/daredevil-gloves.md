@@ -22,13 +22,13 @@ uids:
 
 # Daredevil Gloves
 
-Daredevil Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that enhance [Spell](https://bg3.wiki/wiki/Spell) [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and enable casting spells without [Disadvantage](https://bg3.wiki/wiki/Disadvantage) even when adjacent to an enemy.
+Daredevil Gloves are a rare pair of [Gloves](../other/handwear.md) that enhance [Spell](../../spells/spells.md) [Attack Rolls](../../core-rules/attacks.md) and enable casting spells without [Disadvantage](../../core-rules/advantage.md) even when adjacent to an enemy.
 
 The sting of fear at the encroachment of some hulking brute is lessened by these gloves. In fact, in such moments, they send rivulets of courage coursing through you.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp / 310 gpHHonour
@@ -38,16 +38,16 @@ The sting of fear at the encroachment of some hulking brute is lessened by these
 
 The wearer of this item gains:
 
-- **[Doom Lobber](https://bg3.wiki/wiki/Doom_Lobber)**: The wearer gains a +1 bonus to [Spell Attack Rolls](https://bg3.wiki/wiki/Spell_Attack_Roll).
+- **[Doom Lobber](../../features/passive/doom-lobber.md)**: The wearer gains a +1 bonus to [Spell Attack Rolls](../../core-rules/attacks.md).
 
-- **[Daredevil Proximity](https://bg3.wiki/wiki/Daredevil_Proximity)**: Your [Ranged Spell Attacks](https://bg3.wiki/wiki/Spell_Attack) are made as melee spell attacks when you are adjacent to a hostile creature. This effect can be toggled off.
+- **[Daredevil Proximity](../../features/passive/daredevil-proximity.md)**: Your [Ranged Spell Attacks](../../core-rules/attacks.md) are made as melee spell attacks when you are adjacent to a hostile creature. This effect can be toggled off.
 
 ## Where to find
 
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](../../creatures/jeera.md)
 
 ## Notes
 
-*Notes included from [Daredevil Proximity](https://bg3.wiki/wiki/Daredevil_Proximity):*
+*Notes included from [Daredevil Proximity](../../features/passive/daredevil-proximity.md):*
 
-- Daredevil Proximity is toggleable only while the wearer is [Threatened](https://bg3.wiki/wiki/Threatened_(condition)).
+- Daredevil Proximity is toggleable only while the wearer is [Threatened](../../conditions/threatened.md).

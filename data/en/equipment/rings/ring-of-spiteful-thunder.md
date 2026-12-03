@@ -59,7 +59,7 @@ Duration: 2 turns
 
 *Notes included from [Spiteful Thunder](../../features/passive/spiteful-thunder.md):*
 
-- Spiteful Thunder can be used to inflict Dazed every turn with minimal effort. Dazed makes it more difficult for enemies to save against [certain spells](https://bg3.wiki/wiki/List_of_spell_saving_throws#Wisdom_save) like [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md). This can be very helpful against boss enemies with [Legendary Resistance](https://bg3.wiki/wiki/Legendary_Resistance_(condition)) and [Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance).
+- Spiteful Thunder can be used to inflict Dazed every turn with minimal effort. Dazed makes it more difficult for enemies to save against [certain spells](../../spells/lists/list-of-spell-saving-throws.md) like [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md). This can be very helpful against boss enemies with [Legendary Resistance](https://bg3.wiki/wiki/Legendary_Resistance_(condition)) and [Magic Resistance](../../features/passive/magic-resistance.md).
 - The saving throw is hidden and not shown in the combat log.
 
 ## Bugs

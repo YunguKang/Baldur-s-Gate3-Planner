@@ -26,16 +26,16 @@ properties:
 
 # Reason's Grasp
 
-Reason's Grasp are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Handwear) that give the wearer [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) if they choose to end their [Rage](https://bg3.wiki/wiki/Rage_(condition)).
+Reason's Grasp are an uncommon pair of [Gloves](../other/handwear.md) that give the wearer [Temporary Hit Points](../../core-rules/hit-points.md) if they choose to end their [Rage](../../conditions/rage-condition.md).
 
 The snug fit of these gloves resist a balled fist - as if favouring the open hand of peace.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -45,14 +45,14 @@ The snug fit of these gloves resist a balled fist - as if favouring the open han
 
 The wearer of this item gains:
 
-- **[Ever Vigilant](https://bg3.wiki/wiki/Ever_Vigilant)**: When the wearer chooses to [End their Rage](https://bg3.wiki/wiki/End_Rage), they gain 15 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- **[Ever Vigilant](../../features/passive/ever-vigilant.md)**: When the wearer chooses to [End their Rage](../../features/actions/end-rage.md), they gain 15 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) X: 37 Y: 644: In a locked chest in the cave where survivors of the attacked caravan are fending off a pack of gnolls, behind the survivors, against the cave wall
+- [The Risen Road](../../locations/the-risen-road.md) X: 37 Y: 644: In a locked chest in the cave where survivors of the attacked caravan are fending off a pack of gnolls, behind the survivors, against the cave wall
 
 ## Bugs
 
-*Bugs included from [Ever Vigilant](https://bg3.wiki/wiki/Ever_Vigilant):*
+*Bugs included from [Ever Vigilant](../../features/passive/ever-vigilant.md):*
 
 - Unlike other temporary hit points, the temporary HP granted by **Ever Vigilant** disappears at the end of combat. This limitation is not stated in the description.

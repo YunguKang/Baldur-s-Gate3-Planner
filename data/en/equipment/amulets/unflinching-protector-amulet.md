@@ -19,7 +19,7 @@ uids:
 
 # Unflinching Protector Amulet
 
-Unflinching Protector Amulet is a very rare [Amulet](https://bg3.wiki/wiki/Amulet) that can only be obtained from [Ptaris](https://bg3.wiki/wiki/Ptaris).
+Unflinching Protector Amulet is a very rare [Amulet](https://bg3.wiki/wiki/Amulet) that can only be obtained from [Ptaris](../../creatures/ptaris.md).
 
 Touching this amulet's centrepiece, you are imbued with a vision of woven strands, and the strands coming apart and holding true and firm over your friends, like shields banded in a haze of golden light.
 
@@ -39,7 +39,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [The Lodge - Basement Docks](https://bg3.wiki/wiki/The_Lodge_-_Basement_Docks) X: -1283 Y: 252: Worn by [Ptaris](https://bg3.wiki/wiki/Ptaris)
+- [The Lodge - Basement Docks](https://bg3.wiki/wiki/The_Lodge_-_Basement_Docks) X: -1283 Y: 252: Worn by [Ptaris](../../creatures/ptaris.md)
 
 ## Notes
 

@@ -68,4 +68,4 @@ Part of the spike affixed to the top of this halberd has snapped off, leaving a 
 
 ## Where to find
 
-- Carried by members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- Carried by members of the [Flaming Fist](../../lore/flaming-fist.md)

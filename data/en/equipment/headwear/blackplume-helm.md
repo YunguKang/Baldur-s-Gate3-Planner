@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- In the armoury below [Oskar's](../../creatures/oskar-fevras.md) painting studio in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate)
+- In the armoury below [Oskar's](../../creatures/oskar-fevras.md) painting studio in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md)

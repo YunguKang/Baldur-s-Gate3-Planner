@@ -72,7 +72,7 @@ The curve of this sickle evokes a pitiless crescent moon over turbulent seas.
 
 ## Where to find
 
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) X: -229 Y: -261: Carried by [Allandra Grey](../../creatures/allandra-grey.md)
+- [Water Queen's House](../../locations/water-queens-house.md) X: -229 Y: -261: Carried by [Allandra Grey](../../creatures/allandra-grey.md)
 
 ## Notes
 

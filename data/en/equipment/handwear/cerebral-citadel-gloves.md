@@ -20,13 +20,13 @@ uids:
 
 # Cerebral Citadel Gloves
 
-The Cerebral Citadel Gloves are rare [gloves](https://bg3.wiki/wiki/Handwear) that provide a bonus to Attack Rolls and Saving Throws when the wearer Charms or Frightens a creature.
+The Cerebral Citadel Gloves are rare [gloves](../other/handwear.md) that provide a bonus to Attack Rolls and Saving Throws when the wearer Charms or Frightens a creature.
 
 The taut violet leather is drier than snakeskin, and puckered at each knuckle with shallow mouth-shaped pits.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 290 gp
@@ -36,16 +36,16 @@ The taut violet leather is drier than snakeskin, and puckered at each knuckle wi
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Illithid Euphoria](https://bg3.wiki/wiki/Illithid_Euphoria)**: [Charm](https://bg3.wiki/wiki/Charmed_(condition)) or [Frighten](https://bg3.wiki/wiki/Frightened_(condition)) a creature to gain a **1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Illithid Euphoria](../../features/passive/illithid-euphoria.md)**: [Charm](../../conditions/charmed.md) or [Frighten](../../conditions/frightened.md) a creature to gain a **1d4** bonus to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) X: -727 Y: 589: In a wardrobe during the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor%27s_Old_Hideout)
+- [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) X: -727 Y: 589: In a wardrobe during the quest [Visit the Emperor's Old Hideout](../../quests/visit-the-emperors-old-hideout.md)
 
 ## Notes
 
-*Notes included from [Illithid Euphoria](https://bg3.wiki/wiki/Illithid_Euphoria):*
+*Notes included from [Illithid Euphoria](../../features/passive/illithid-euphoria.md):*
 
-- Illithid Euphoria provides a variation of [Bless](https://bg3.wiki/wiki/Bless_(condition)) that does not stack with it.
+- Illithid Euphoria provides a variation of [Bless](../../conditions/bless-condition.md) that does not stack with it.

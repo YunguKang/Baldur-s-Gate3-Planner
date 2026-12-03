@@ -45,4 +45,4 @@ The wearer of this item gains:
 ## Where to find
 
 - [Emerald Grove](../../locations/emerald-grove.md) X: 177 Y: 560: On crate near [Dammon](../../creatures/dammon.md) in the [The Hollow](../../locations/the-hollow.md)
-- Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player is between levels 6 and 8
+- Sold by traders using the [levelled magic armour table](../../items/tables/magic-armour-trader-table.md) if the player is between levels 6 and 8

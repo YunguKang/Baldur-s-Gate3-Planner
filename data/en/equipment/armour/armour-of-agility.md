@@ -47,7 +47,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) X: -41 Y: -71: Sold by [Gloomy Fentonson](https://bg3.wiki/wiki/Gloomy_Fentonson), near the [Lower City Central Wall](../../locations/lower-city.md) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Stormshore Armoury](../../locations/stormshore-armoury.md) X: -41 Y: -71: Sold by [Gloomy Fentonson](../../creatures/gloomy-fentonson.md), near the [Lower City Central Wall](../../locations/lower-city.md) [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Bugs
 

@@ -82,7 +82,7 @@ This weapon also grants the following:
 
 - Dazzling Ray uses the wielder's [spell save DC](../../core-rules/dice-rolls.md) rather than their [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) and does not involve an attack roll. Consequently, it does not count as an attack for [Extra Attack](../../features/passive/extra-attack.md).
 - Dazzling Ray uses concentration similar to other spells that can be recast like [Sunbeam](../../spells/level-6/sunbeam.md).
-- While concentrating, the wielder gains a separate weapon action called [Recast Dazzling Ray](https://bg3.wiki/wiki/Recast_Dazzling_Ray).
+- While concentrating, the wielder gains a separate weapon action called [Recast Dazzling Ray](../../features/actions/recast-dazzling-ray.md).
   - Recast Dazzling Ray only becomes available when the initial cast of Dazzling Ray strikes a target.
   - When casting Recast Dazzling Ray, the wielder makes a hidden [DC](../../core-rules/dice-rolls.md) 14 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to avoid being [Burned](../../conditions/burning.md) for 2 turns.
   - When the wielder is burned, they immediately take 1d4 [Fire](../../core-rules/damage-types/fire.md) which may break their concentration on Dazzling Ray.

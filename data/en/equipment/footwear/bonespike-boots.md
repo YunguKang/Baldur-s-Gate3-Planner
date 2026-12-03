@@ -46,7 +46,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Western Beach](../../locations/western-beach.md) X: -233 Y: 84: In wooden chest, in a secluded passageway, at the far end of the western trail leading away from the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](../../locations/rivington.md), at X: -1340 Y: -857
+- [Western Beach](../../locations/western-beach.md) X: -233 Y: 84: In wooden chest, in a secluded passageway, at the far end of the western trail leading away from the [South Span Checkpoint](../../locations/south-span-checkpoint.md) in [Rivington](../../locations/rivington.md), at X: -1340 Y: -857
 
 ## Notes
 

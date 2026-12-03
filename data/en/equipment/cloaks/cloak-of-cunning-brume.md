@@ -20,9 +20,9 @@ uids:
 
 # Cloak of Cunning Brume
 
-Cloak of Cunning Brume is an uncommon [Cloak](cloaks.md) which grants the user a [smokescreen cloud](https://bg3.wiki/wiki/Fog) effect when trying to [Disengage](../../features/actions/disengage.md).
+Cloak of Cunning Brume is an uncommon [Cloak](cloaks.md) which grants the user a [smokescreen cloud](../../core-rules/surfaces/fog.md) effect when trying to [Disengage](../../features/actions/disengage.md).
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. The children found nothing of use in the vault and were discouraged. But in the morning the Vault Keykeeper's son, who admired the children, sought them out - and in his arms he brought a wealth of things, forged in shadow.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. The children found nothing of use in the vault and were discouraged. But in the morning the Vault Keykeeper's son, who admired the children, sought them out - and in his arms he brought a wealth of things, forged in shadow.
 
 ## Properties
 
@@ -40,17 +40,17 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -56 Y: 141: Sold by [Mattis](../../creatures/mattis.md)
 
 ## Notes
 
 *Notes included from [Cunning Brume](../../features/passive/cunning-brume.md):*
 
-- The effect produces a miniature [fog cloud](https://bg3.wiki/wiki/Fog), obscuring and [blinding](../../conditions/blinded.md) all creatures within. This makes it very useful for thievery and getting [Advantage](../../core-rules/advantage.md) on enemies threatening the user.
+- The effect produces a miniature [fog cloud](../../core-rules/surfaces/fog.md), obscuring and [blinding](../../conditions/blinded.md) all creatures within. This makes it very useful for thievery and getting [Advantage](../../core-rules/advantage.md) on enemies threatening the user.
 - This effect triggers when using one of the disengage actions:
   - [Cunning Action: Disengage](../../features/actions/cunning-action-disengage.md)
   - [Disengage](../../features/actions/disengage.md)
-  - [Disengage: Bonus Action](https://bg3.wiki/wiki/Disengage:_Bonus_Action)
+  - [Disengage: Bonus Action](../../features/actions/disengage-bonus-action.md)
   - [Step of the Wind: Disengage](../../features/actions/step-of-the-wind-disengage.md)
 - It *does not* trigger when disengaging through [Cautious Healer](../../features/passive/cautious-healer.md)
 - The cloud's area can be expanded each turn if disengaging in a spot which adds any amount of *new* area to the cloud's existing mass, and given some portion of the new cloud overlaps a section of the current cloud's mass. In this way, the whole of the mass's duration is reset with each addition, and may be expanded indefinitely.

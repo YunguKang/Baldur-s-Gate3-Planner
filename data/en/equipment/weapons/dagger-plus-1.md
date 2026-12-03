@@ -67,7 +67,7 @@ This dagger's handle is smooth and light, its jagged blade sharpened into a thin
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)
 - On a small hill overlooking the barn at the [Blighted Village](../../meta/blighted-village.md), stuck into a piece of meat roasting over a campfire
 
 ## Notes

@@ -32,7 +32,7 @@ Tiny bells are sewn into the boots' cuffs. They jingle subtly with every step.
 - [Boots](../other/footwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -46,7 +46,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -632 Y: -723: In a heavy chest in the room just north of [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -632 Y: -723: In a heavy chest in the room just north of [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 

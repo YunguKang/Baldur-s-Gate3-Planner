@@ -77,5 +77,5 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 747 Y: -138: In an area unlocked by the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory) puzzle
-- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](https://bg3.wiki/wiki/Koll_(kobold))
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 747 Y: -138: In an area unlocked by the [Necrotic Laboratory](../../locations/necrotic-laboratory.md) puzzle
+- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](../../creatures/koll-kobold.md)

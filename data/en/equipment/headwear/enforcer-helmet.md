@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 - [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Rejuvenating Takedown](https://bg3.wiki/wiki/Rejuvenating_Takedown)**: Whenever the wearer knocks a creature unconscious, the wearer regains 1d6 [Hit Points](../../core-rules/hit-points.md).
+- **[Rejuvenating Takedown](../../features/passive/rejuvenating-takedown.md)**: Whenever the wearer knocks a creature unconscious, the wearer regains 1d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Notes
 

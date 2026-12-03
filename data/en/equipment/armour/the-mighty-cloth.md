@@ -21,7 +21,7 @@ uids:
 
 # The Mighty Cloth
 
-**The Mighty Cloth** is a rare piece of [Clothing](clothing.md) that gives its wearer +2 [Strength](../../core-rules/abilities/strength.md) (up to 20) and the [Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(condition)) condition. Also grants the wearer the [Bull Rush](../../features/actions/bull-rush.md) class action.
+**The Mighty Cloth** is a rare piece of [Clothing](clothing.md) that gives its wearer +2 [Strength](../../core-rules/abilities/strength.md) (up to 20) and the [Bull's Strength](../../conditions/bulls-strength-condition.md) condition. Also grants the wearer the [Bull Rush](../../features/actions/bull-rush.md) class action.
 
 A garment worn by one of three monks who fought together against [Headless Serpent, Secret Venom](https://forgottenrealms.fandom.com/wiki/Headless_Serpent,_Secret_Venom), a gang in the port city of [Nyanzaru](https://forgottenrealms.fandom.com/wiki/Port_Nyanzaru). This was worn by [Kimigha Poji](https://forgottenrealms.fandom.com/wiki/Kimigha_Poji), whose stances were narrow and swift.
 
@@ -49,14 +49,14 @@ The wearer of this item gains:
 
 ## Condition: Bull's Strength (Mighty Cloth)
 
-**[Bull's Strength](https://bg3.wiki/wiki/Bull's_Strength_(Mighty_Cloth))**
+**[Bull's Strength](../../conditions/bulls-strength-mighty-cloth.md)**
 
 - Has [Advantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md).
 - [Weight Limit](../../core-rules/carrying-capacity.md) doubled.
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the Last Light Inn [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 
@@ -68,12 +68,12 @@ The wearer of this item gains:
 *Notes included from [Unwavering Bull](../../features/passive/unwavering-bull.md):*
 
 - This passive actually grants [Advantage](../../core-rules/advantage.md) on saving throws against the following actions:
-  - [Death Burst (Mud)](https://bg3.wiki/wiki/Death_Burst_(Mud))
+  - [Death Burst (Mud)](../../features/actions/death-burst-mud.md)
   - [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md)
   - [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md)
-  - [Mud Breath](https://bg3.wiki/wiki/Mud_Breath)
+  - [Mud Breath](../../features/actions/mud-breath.md)
 - It also grants [Advantage](../../core-rules/advantage.md) on saving throws to shake off some conditions in the [Restrained](../../conditions/technical/restrained-status-group.md) condition group:
   - [Constricted](https://bg3.wiki/wiki/Constricted_(condition))
   - [Ensnared](../../conditions/ensnared-ensnaring-strike.md)
   - [Entangled](https://bg3.wiki/wiki/Entangled_(condition))
-  - [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))
+  - [Shadow-Cursed Vines](../../conditions/shadow-cursed-vines-condition.md)

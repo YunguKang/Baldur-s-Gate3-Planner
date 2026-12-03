@@ -21,13 +21,13 @@ uids:
 
 # Luminous Gloves
 
-The Luminous Gloves are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Handwear) that causes the wearer's Radiant damage to afflict struck foes with the [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) condition.
+The Luminous Gloves are an uncommon pair of [Gloves](../other/handwear.md) that causes the wearer's Radiant damage to afflict struck foes with the [Radiating Orb](../../conditions/radiating-orb.md) condition.
 
 The pads of each fingertip shine from the fabric with a garish glow.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 110 gp
@@ -37,17 +37,17 @@ The pads of each fingertip shine from the fabric with a garish glow.
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Radiating Orb Gloves](https://bg3.wiki/wiki/Radiating_Orb_Gloves)**: When the wearer deals [Radiant](https://bg3.wiki/wiki/Radiant) damage, the target receives 2 turns of [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb_(condition)).
+- **[Radiating Orb Gloves](../../features/passive/radiating-orb-gloves.md)**: When the wearer deals [Radiant](../../core-rules/damage-types/radiant.md) damage, the target receives 2 turns of [Radiating Orb](../../conditions/radiating-orb.md).
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -52 Y: 11: in the potter's chest
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -52 Y: 11: in the potter's chest
 
 ## Notes
 
-*Notes included from [Radiating Orb Gloves](https://bg3.wiki/wiki/Radiating_Orb_Gloves):*
+*Notes included from [Radiating Orb Gloves](../../features/passive/radiating-orb-gloves.md):*
 
 - In earlier versions, Radiating Orb Gloves applied 1 turn of Radiating Orb instead of 2. This may explain the current typo in the tooltip for this passive feature, which reads "the target receives 2 turn of Radiating Orb", rather than "the target receives 2 turns of Radiating Orb".
-- Radiating Orb Gloves does not work with [Moonbeam](https://bg3.wiki/wiki/Moonbeam).
+- Radiating Orb Gloves does not work with [Moonbeam](../../spells/level-2/moonbeam.md).

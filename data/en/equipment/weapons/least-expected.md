@@ -40,7 +40,7 @@ properties:
 
 Least Expected is a rare **+ 2** [Shortbow](../other/shortbows.md) which grants the [Blinding Shot](../../features/actions/blinding-shot.md) weapon action, and increases [Attack Rolls](../../core-rules/attacks.md) while [Obscured](../../core-rules/obscurity.md).
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. It was to the tremendous surprise of all that Ludmilla, the quiet, the weepy, the daughter most under her mother's thumb, took up this bow and fired.<br>The arrow flashed, and while Duerra and her blinded court wailed impotently, the children escaped into an uncertain, yet sweetly free, future.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. It was to the tremendous surprise of all that Ludmilla, the quiet, the weepy, the daughter most under her mother's thumb, took up this bow and fired.<br>The arrow flashed, and while Duerra and her blinded court wailed impotently, the children escaped into an uncertain, yet sweetly free, future.
 
 ## Properties
 

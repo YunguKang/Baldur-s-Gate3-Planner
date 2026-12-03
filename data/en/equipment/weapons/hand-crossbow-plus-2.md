@@ -65,4 +65,4 @@ Though the crossbow is small and light, a heavy power runs through its bowstring
 
 ## Where to find
 
-- Inside a wall vault in an office on the first floor of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate)
+- Inside a wall vault in an office on the first floor of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md)

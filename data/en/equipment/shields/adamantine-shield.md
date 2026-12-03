@@ -23,7 +23,7 @@ properties:
 
 # Adamantine Shield
 
-> See also: [Adamantine Shield (passive feature)](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature)).
+> See also: [Adamantine Shield (passive feature)](../../features/passive/adamantine-shield-passive-feature.md).
 
 Adamantine Shield is a rare [Shield](../other/shields-equipment.md) that sends enemies [Reeling](../../conditions/reeling.md) when they miss you with a melee attack.
 
@@ -39,7 +39,7 @@ The dull shine of the adamantine promises this shield could take a thousand beat
 - Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 2.7 kg (5.4 lb)
 - Price: 190 gp
@@ -51,26 +51,26 @@ The wearer of this item gains:
 
 - Attackers cannot land [critical hits](../../core-rules/critical-hit.md) on the wearer.
 
-- **[Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature))**: When a melee attack misses you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns.
+- **[Adamantine Shield](../../features/passive/adamantine-shield-passive-feature.md)**: When a melee attack misses you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns.
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
+- **[Shield Bash](../../features/passive/shield-bash.md)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged from a [Shield Mould](https://bg3.wiki/wiki/Shield_Mould) and [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
+- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged from a [Shield Mould](../../items/other/shield-mould.md) and [Mithral Ore](../../items/consumables/mithral-ore.md)
 
 ## Notes
 
-*Notes included from [Adamantine Shield (passive feature)](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature)):*
+*Notes included from [Adamantine Shield (passive feature)](../../features/passive/adamantine-shield-passive-feature.md):*
 
 - The [Reeling](../../conditions/reeling.md) condition clears when the reeling creature makes any attack roll, regardless of target or success.
 
-*Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Notes included from [Shield Bash](../../features/passive/shield-bash.md):*
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../../features/actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
-*Bugs included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Bugs included from [Shield Bash](../../features/passive/shield-bash.md):*
 
 - The description of this passive incorreclty states it requires a Dexterity saving throw; it instead requires a Strength saving throw.

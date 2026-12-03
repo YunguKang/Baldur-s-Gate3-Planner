@@ -21,13 +21,13 @@ uids:
 
 # Poisoner's Gloves
 
-Poisoner's Gloves are a rare set of [Gloves](https://bg3.wiki/wiki/Gloves). They afford their wearer a chance to [poison](https://bg3.wiki/wiki/Poisoned_(condition)) a target (DC 13) every time it receives Poison damage.
+Poisoner's Gloves are a rare set of [Gloves](../other/handwear.md). They afford their wearer a chance to [poison](../../conditions/poisoned.md) a target (DC 13) every time it receives Poison damage.
 
 While the leather is clean and well-maintained, a cold, acrid smell permeates these gloves.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -37,14 +37,14 @@ While the leather is clean and well-maintained, a cold, acrid smell permeates th
 
 The wearer of this item gains:
 
-- **[Envenom](https://bg3.wiki/wiki/Envenom)**: Whenever you deal [Poison](https://bg3.wiki/wiki/Poison) damage, the target needs to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)).
+- **[Envenom](../../features/passive/envenom.md)**: Whenever you deal [Poison](../../core-rules/damage-types/poison.md) damage, the target needs to succeed a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md).
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -199 Y: 78: in a chest at the back of the building
+- [House of Healing](../../locations/house-of-healing.md) X: -199 Y: 78: in a chest at the back of the building
 
 ## Notes
 
-*Notes included from [Envenom](https://bg3.wiki/wiki/Envenom):*
+*Notes included from [Envenom](../../features/passive/envenom.md):*
 
-- [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) successfully applied by Envenom triggers [Deadly Derivation](https://bg3.wiki/wiki/Deadly_Derivation) on the [Derivation Cloak](https://bg3.wiki/wiki/Derivation_Cloak). Because of this, this passive has combat synergy with [Broodmother's Revenge](https://bg3.wiki/wiki/Broodmother%27s_Revenge), especially when used in conjunction with [Bestow Curse: Constitution Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Constitution_Disadvantage) and by those with high attack ratings and / or multiple attacks per round.
+- [Poisoned](../../conditions/poisoned.md) successfully applied by Envenom triggers [Deadly Derivation](../../features/passive/deadly-derivation.md) on the [Derivation Cloak](../cloaks/derivation-cloak.md). Because of this, this passive has combat synergy with [Broodmother's Revenge](../amulets/broodmothers-revenge.md), especially when used in conjunction with [Bestow Curse: Constitution Disadvantage](../../spells/level-3/bestow-curse-constitution-disadvantage.md) and by those with high attack ratings and / or multiple attacks per round.

@@ -31,7 +31,7 @@ Worn by [Shar's](../../creatures/shar.md) most loyal zealots, the mere sight of 
 - [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.3 kg (0.6 lb)
 - Price: 210 gp
@@ -45,5 +45,5 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -606 Y: 282: on a skeleton near the Ancient Forge [Waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -606 Y: 282: on a skeleton near the Ancient Forge [Waypoint](../../core-rules/ancient-sigil-circle.md)
 - [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -35 Y: -88: next to a skeleton, presumably of [Inquisitor Verzen Wranlock](https://bg3.wiki/wiki/Inquisitor_Verzen_Wranlock)

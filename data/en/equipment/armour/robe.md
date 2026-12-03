@@ -59,7 +59,7 @@ Crafted with care, this robe will protect you from the elements. It won't do muc
 
 ## Where to find
 
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -164 Y: -26: On a shelf
+- [Facemaker's Boutique](../../locations/facemakers-boutique.md) X: -164 Y: -26: On a shelf
 
 # Variant
 

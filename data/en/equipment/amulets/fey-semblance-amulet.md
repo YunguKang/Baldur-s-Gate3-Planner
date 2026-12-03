@@ -38,8 +38,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) X: -55 Y: -147: Reward from [Mayrina](https://bg3.wiki/wiki/Mayrina) for completing the quest [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
+- [Old Garlow's Place](../../locations/old-garlows-place.md) X: -55 Y: -147: Reward from [Mayrina](../../creatures/mayrina.md) for completing the quest [Avenge the Hag Survivors](../../quests/avenge-the-hag-survivors.md)
 
 ## Notes
 
-- If Mayrina is dead when [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors) is completed, this amulet is rewarded by [Kled](https://bg3.wiki/wiki/Kled) instead.[*verify*]
+- If Mayrina is dead when [Avenge the Hag Survivors](../../quests/avenge-the-hag-survivors.md) is completed, this amulet is rewarded by [Kled](../../creatures/kled.md) instead.[*verify*]

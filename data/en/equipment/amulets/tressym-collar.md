@@ -38,6 +38,6 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Open Hand Temple](../../locations/open-hand-temple.md) X: -87 Y: -7: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -27 Y: 5: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
-- [Highberry's Home](../../locations/highberrys-home.md) X: 1 Y: -36: Worn by [Tara](https://bg3.wiki/wiki/Tara) on the roof
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -87 Y: -7: Worn by [Tara](../../creatures/tara.md) on the roof
+- [Devil's Fee](../../locations/devils-fee.md) X: -27 Y: 5: Worn by [Tara](../../creatures/tara.md) on the roof
+- [Highberry's Home](../../locations/highberrys-home.md) X: 1 Y: -36: Worn by [Tara](../../creatures/tara.md) on the roof

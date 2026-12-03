@@ -38,4 +38,4 @@ The wind seems to lap encouragingly at the heels of these boots, no matter which
 
 The wearer of this item gains:
 
-- **[Critical Swiftness](https://bg3.wiki/wiki/Critical_Swiftness)**: After scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, [movement speed](../../core-rules/resources.md) is restored to maximum.
+- **[Critical Swiftness](../../features/passive/critical-swiftness.md)**: After scoring a [Critical Hit](../../core-rules/critical-hit.md) or killing a hostile creature, [movement speed](../../core-rules/resources.md) is restored to maximum.

@@ -51,7 +51,7 @@ A shiver of magic flows from this bow into your hand - like a promise.
   - Enchantment: None
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
   - Price: 100 gp
@@ -73,7 +73,7 @@ A shiver of magic flows from this bow into your hand - like a promise.
 
 ## Where to find
 
-- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](../../creatures/arron.md) next to the Silvanus statue
 
 ## Notes
 

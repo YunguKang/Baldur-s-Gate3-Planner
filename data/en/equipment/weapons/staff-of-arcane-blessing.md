@@ -40,7 +40,7 @@ properties:
 
 Staff of Arcane Blessing is an uncommon [Quarterstaff](../other/quarterstaves.md) which grants the wielder the ability to cast [Bless](../../spells/level-1/bless.md). In addition, all [Bless](../../spells/level-1/bless.md) spells cast by the wielder grant an additional +1d4 to spell attack rolls.
 
-Though dust has settled into every nook and cranny of this staff, it still emanates a soothing aura. Its [previous owner](https://bg3.wiki/wiki/Lenore_De_Hurst) cast it aside - forgotten because there was nobody to bless.
+Though dust has settled into every nook and cranny of this staff, it still emanates a soothing aura. Its [previous owner](../../characters/lenore-de-hurst.md) cast it aside - forgotten because there was nobody to bless.
 
 ## Properties
 
@@ -52,7 +52,7 @@ Though dust has settled into every nook and cranny of this staff, it still emana
   - Enchantment: None
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 100 gp
@@ -74,12 +74,12 @@ Though dust has settled into every nook and cranny of this staff, it still emana
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: 164 Y: 432: Leaning against a table in the basement
+- [Arcane Tower](../../locations/arcane-tower.md) X: 164 Y: 432: Leaning against a table in the basement
 
 ## Notes
 
-- To reach the basement, the player must either convince [Bernard](https://bg3.wiki/wiki/Bernard) on the top floor to leave [Guiding Light](../rings/guiding-light.md) on a table, or defeat Bernard and take it. The ring can be used to activate a secret button on the tower's teleporter pad to reach the basement.
-- Another way to reach the basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) is to go up the stairs behind the generator, use [Feather Fall](../../spells/level-1/feather-fall.md), and jump down to the gap between the wall and the wooden staircase.
+- To reach the basement, the player must either convince [Bernard](../../creatures/bernard.md) on the top floor to leave [Guiding Light](../rings/guiding-light.md) on a table, or defeat Bernard and take it. The ring can be used to activate a secret button on the tower's teleporter pad to reach the basement.
+- Another way to reach the basement of the [Arcane Tower](../../locations/arcane-tower.md) is to go up the stairs behind the generator, use [Feather Fall](../../spells/level-1/feather-fall.md), and jump down to the gap between the wall and the wooden staircase.
 - If the party has a character capable of casting [Mage Hand](../../spells/level-0/mage-hand.md), they can also cast it under the stairs through the same gap, and direct it to operate the switch which will open a hidden door in the wall.
 
 ## Bugs

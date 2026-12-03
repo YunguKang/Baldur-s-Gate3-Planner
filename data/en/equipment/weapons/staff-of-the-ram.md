@@ -76,7 +76,7 @@ Fashioned by some unknown archmage - no identifying insignia is forthcoming. The
 
 ## Where to find
 
-- [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home) X: -1572 Y: 976: in an opulent chest in the basement
+- [Elerrathin's Home](../../locations/elerrathins-home.md) X: -1572 Y: 976: in an opulent chest in the basement
 
 ## Notes
 

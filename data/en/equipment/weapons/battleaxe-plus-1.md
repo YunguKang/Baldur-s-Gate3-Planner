@@ -66,4 +66,4 @@ The intricate engravings on this axe's blade and handle make plain the skill of 
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)

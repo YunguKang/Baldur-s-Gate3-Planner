@@ -22,7 +22,7 @@ uids:
 
 **Jaheira’s Boots** are a common pair of [Boots](../other/footwear.md) worn by [Jaheira](../../creatures/jaheira.md).
 
-As well travelled as any set of boots on [Toril](https://bg3.wiki/wiki/Toril).
+As well travelled as any set of boots on [Toril](../../locations/toril.md).
 
 ## Properties
 

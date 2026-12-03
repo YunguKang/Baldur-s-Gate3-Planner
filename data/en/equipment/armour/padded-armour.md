@@ -97,4 +97,4 @@ A standard gambeson of quilted cloth. Good for catching blows, but almost unbear
 
 ## Notes
 
-- [The Blade's Padded Armour](https://bg3.wiki/wiki/The_Blade's_Padded_Armour), [Camp Clothing](../other/camp-clothing.md) worn by [Wyll](../../creatures/wyll.md) in certain endings, uses the same icon and a similar model.
+- [The Blade's Padded Armour](../../items/other/the-blades-padded-armour.md), [Camp Clothing](../other/camp-clothing.md) worn by [Wyll](../../creatures/wyll.md) in certain endings, uses the same icon and a similar model.

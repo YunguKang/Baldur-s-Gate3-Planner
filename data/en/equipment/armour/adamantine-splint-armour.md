@@ -38,7 +38,7 @@ The adamantine plates lock and slide together perfectly - offering protection ag
 - Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 19 kg (38 lb)
 - Price: 3800 gp
@@ -58,7 +58,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged from a [Splint Mould](https://bg3.wiki/wiki/Splint_Mould) and [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
+- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged from a [Splint Mould](../../items/other/splint-mould.md) and [Mithral Ore](../../items/consumables/mithral-ore.md)
 
 ## Notes
 

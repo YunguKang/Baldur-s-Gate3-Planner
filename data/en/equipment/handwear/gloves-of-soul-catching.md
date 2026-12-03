@@ -27,13 +27,13 @@ uids:
 
 # Gloves of Soul Catching
 
-The Gloves of Soul Catching are a legendary pair of [Gloves](https://bg3.wiki/wiki/Handwear). They grant additional Force damage to unarmed attacks, +2 [Constitution](https://bg3.wiki/wiki/Constitution), and heal the wearer after an unarmed attack.
+The Gloves of Soul Catching are a legendary pair of [Gloves](../other/handwear.md). They grant additional Force damage to unarmed attacks, +2 [Constitution](../../core-rules/abilities/constitution.md), and heal the wearer after an unarmed attack.
 
 Formerly worn by Autumnal Baskin, a professional meditator turned bare-knuckle champion, who gained enlightenment via two methods. The second was getting a lot of fighting acumen. Advanced cosmic harmony is a nose. Sometimes you've got to break it a few times to get the best of things.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Legendary
 - Weight: 0.5 kg (1 lb)
 - Price: 960 gp
@@ -43,23 +43,23 @@ Formerly worn by Autumnal Baskin, a professional meditator turned bare-knuckle c
 
 The wearer of this item gains:
 
-- [Constitution](https://bg3.wiki/wiki/Constitution) +2, up to 20
+- [Constitution](../../core-rules/abilities/constitution.md) +2, up to 20
 
-- **[Soul Fist](https://bg3.wiki/wiki/Soul_Fist)**: Your unarmed attacks deal an additional 1d10 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[Soul Fist](../../features/passive/soul-fist.md)**: Your unarmed attacks deal an additional 1d10 [Force](../../core-rules/damage-types/force.md) damage.
 
-- **[Soul Catching](https://bg3.wiki/wiki/Soul_Catching)**: Once per turn, on an unarmed hit, you regain 10 [Hit Points](https://bg3.wiki/wiki/Hit_points). Alternatively, you may forego healing to gain a +5 bonus on an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) until the end of your next turn.*[[See: Bugs](https://bg3.wiki/wiki/Soul_Catching#Bugs)]*
+- **[Soul Catching](../../features/passive/soul-catching.md)**: Once per turn, on an unarmed hit, you regain 10 [Hit Points](../../core-rules/hit-points.md). Alternatively, you may forego healing to gain a +5 bonus on an [Attack Roll](../../core-rules/attacks.md) or [Saving Throw](../../core-rules/saving-throws.md) until the end of your next turn.*[[See: Bugs](../../features/passive/soul-catching.md)]*
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6477 Y: 2884: Given by [Hope](https://bg3.wiki/wiki/Hope) for completing her quest [Save Hope](https://bg3.wiki/wiki/Save_Hope)
+- [House of Hope](../../locations/house-of-hope.md) X: -6477 Y: 2884: Given by [Hope](../../creatures/hope.md) for completing her quest [Save Hope](../../quests/save-hope.md)
 
 ## Bugs
 
-*Bugs included from [Soul Catching](https://bg3.wiki/wiki/Soul_Catching):*
+*Bugs included from [Soul Catching](../../features/passive/soul-catching.md):*
 
 - Soul Catching has numerous errors:
   - It states it requires an 'unarmed hit' while the [Grasp Essence](https://bg3.wiki/wiki/Grasp_Essence_(condition)) condition states "hit a creature with an unarmed attack". Functionally, any damaging unarmed attack will trigger the effect, even against world items.
-  - It states the wielder regains 10 [Hit Points](https://bg3.wiki/wiki/Hit_points), but instead it grants an a free action that, when used, provides the healing.
+  - It states the wielder regains 10 [Hit Points](../../core-rules/hit-points.md), but instead it grants an a free action that, when used, provides the healing.
   - It states the wielder may gain Advantage on attack rolls *and* saving throws until the end of their next turn, while the Grasp Essence condition states the wielder may gain Advantage on attack rolls *or* saving throws before the end of their next turn.
   - Advantage is not actually gained, but rather a free reaction is granted that provides the wielder with a choice of either adding a +5 bonus to a single attack roll or to a single saving throw, at which time the Grasp Essence condition is removed.
   - Due to a coding error, Grasp Essence is removed from the wielder if they take damage and do not have any temporary HP.

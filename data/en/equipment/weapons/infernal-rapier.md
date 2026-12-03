@@ -80,12 +80,12 @@ Imagine the soul as a blade. A good one, carefully looked after. A bad one suite
 
 ## Where to find
 
-- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 676 Y: 39: Possibly rewarded by [Mizora](../../creatures/mizora.md) to [Wyll](../../creatures/wyll.md) if freed during his companion quest, [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 676 Y: 39: Possibly rewarded by [Mizora](../../creatures/mizora.md) to [Wyll](../../creatures/wyll.md) if freed during his companion quest, [The Blade of Frontiers](../../quests/the-blade-of-frontiers.md)
 
 ## Notes
 
-- The party must bring Wyll along when entering the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre), free Mizora, then pass a DC 14 [Persuasion](../../core-rules/skills/persuasion.md) [Check](../../core-rules/abilities.md) check to convince her to give a reward.
-- The summoned [Cambion](https://bg3.wiki/wiki/Cambion_(Planar_Ally)) from [Planar Ally: Cambion](../../spells/level-6/planar-ally-cambion.md) is immediately dismissed if the Infernal Rapier is unequipped.
+- The party must bring Wyll along when entering the [Tadpoling Centre](../../locations/tadpoling-centre.md), free Mizora, then pass a DC 14 [Persuasion](../../core-rules/skills/persuasion.md) [Check](../../core-rules/abilities.md) check to convince her to give a reward.
+- The summoned [Cambion](../../creatures/cambion-planar-ally.md) from [Planar Ally: Cambion](../../spells/level-6/planar-ally-cambion.md) is immediately dismissed if the Infernal Rapier is unequipped.
 
 *Notes included from [Melee Caster](../../features/passive/melee-caster.md):*
 

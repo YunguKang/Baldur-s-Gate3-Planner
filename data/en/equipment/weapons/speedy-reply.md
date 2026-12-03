@@ -55,7 +55,7 @@ A heavy haft and wide blade belie the speed of this weapon. It parts the air as 
   - [Finesse](../weapon-properties/finesse.md)
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 65 gp

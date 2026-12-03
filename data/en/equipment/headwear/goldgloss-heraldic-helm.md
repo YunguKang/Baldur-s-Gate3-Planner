@@ -39,4 +39,4 @@ The wearer of this item gains:
 ## Where to find
 
 - [Oubliette](../../locations/oubliette.md) X: 678 Y: -68: On a table/shelf in the [Morgue](../../locations/mind-flayer-colony.md)
-- [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury): On a stand behind [Gloomy Fentonson](https://bg3.wiki/wiki/Gloomy_Fentonson)
+- [Stormshore Armoury](../../locations/stormshore-armoury.md): On a stand behind [Gloomy Fentonson](../../creatures/gloomy-fentonson.md)

@@ -70,4 +70,4 @@ Can only be used by Steel Watchers.
 
 ## Where to find
 
-- Carried by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature))
+- Carried by [Steel Watchers](../../creatures/steel-watcher-creature.md)

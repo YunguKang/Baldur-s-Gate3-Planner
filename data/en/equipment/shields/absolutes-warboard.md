@@ -20,7 +20,7 @@ uids:
 
 # Absolute's Warboard
 
-Absolute's Warboard is an uncommon [Shield](https://bg3.wiki/wiki/Shields) that improves a [branded](https://bg3.wiki/wiki/Brand) wearer's [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and allows them to cast [Heroism](https://bg3.wiki/wiki/Heroism) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Absolute's Warboard is an uncommon [Shield](../other/shields-equipment.md) that improves a [branded](https://bg3.wiki/wiki/Brand) wearer's [Saving Throws](../../core-rules/saving-throws.md) and allows them to cast [Heroism](../../spells/level-1/heroism.md) once per [Long Rest](../../core-rules/resting.md).
 
 Blood is smeared across the shield's face, exalting wielders who bear the Absolute's mark.
 
@@ -28,10 +28,10 @@ Blood is smeared across the shield's face, exalting wielders who bear the Absolu
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 - Weight: 2.7 kg (5.4 lb)
 - Price: 70 gp
@@ -41,10 +41,10 @@ Blood is smeared across the shield's face, exalting wielders who bear the Absolu
 
 The wearer of this item gains:
 
-- **[Heroism](https://bg3.wiki/wiki/Heroism) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Heroism](../../spells/level-1/heroism.md) (Action)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Absolute's Ward](https://bg3.wiki/wiki/Absolute%27s_Ward)**: If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Brand_of_the_Absolute), they gain a +1 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Absolute's Ward](../../features/passive/absolutes-ward.md)**: If the wielder bears the [Absolute's Brand](../../features/passive/brand-of-the-absolute.md), they gain a +1 bonus to [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 298 Y: -16: Carried by [True Soul Gut](https://bg3.wiki/wiki/Gut)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 298 Y: -16: Carried by [True Soul Gut](../../creatures/gut.md)

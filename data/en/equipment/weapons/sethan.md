@@ -75,7 +75,7 @@ When this axe careens through the air towards an unfortunate head - the whistle 
 
 ## Where to find
 
-- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
+- [Rivington](../../locations/rivington.md) X: 43 Y: -101: Sold by [Ferg Drogher](../../creatures/ferg-drogher.md) near the [Requisitioned Barn](../../locations/requisitioned-barn.md)
 
 ## Notes
 

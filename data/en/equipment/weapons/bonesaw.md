@@ -59,7 +59,7 @@ The saw's teeth are blunt and rusted, it's beautiful metalwork barely visible be
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing): Carried by [Sister Julia](https://bg3.wiki/wiki/Julia)
+- [House of Healing](../../locations/house-of-healing.md): Carried by [Sister Julia](../../creatures/julia.md)
 - On the table below a performing couple tapestry near [Sister Lidwin](../../creatures/anna-lidwin.md)
 
 ## Notes

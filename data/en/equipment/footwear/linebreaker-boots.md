@@ -33,7 +33,7 @@ Lightweight fur and leather, designed to speed the wearer's charge into battle.
 - [Boots](../other/footwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 190 gp
@@ -47,7 +47,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) X: 379 Y: -39: Worn by [Beastmaster Zurk](https://bg3.wiki/wiki/Zurk)
+- [Worg Pens](../../locations/worg-pens.md) X: 379 Y: -39: Worn by [Beastmaster Zurk](../../creatures/zurk.md)
 
 ## Bugs
 

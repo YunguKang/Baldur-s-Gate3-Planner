@@ -21,7 +21,7 @@ uids:
 
 # Shield (item)
 
-> For the spell, see [Shield](https://bg3.wiki/wiki/Shield_(spell)). For the equipment type, see [Shields (equipment)](https://bg3.wiki/wiki/Shields_(equipment)).
+> For the spell, see [Shield](../../spells/level-1/shield-spell.md). For the equipment type, see [Shields (equipment)](../other/shields-equipment.md).
 
 A **Shield** is a common piece of defensive equipment wielded in one hand.
 
@@ -31,10 +31,10 @@ Pristine and unmarred, this shield still smells faintly of varnish.
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -42,8 +42,8 @@ Pristine and unmarred, this shield still smells faintly of varnish.
 
 ## Where to find
 
-- [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace): In the armoury
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove): In the tiefling children's hideout
+- [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md): In the armoury
+- [Emerald Grove](../../locations/emerald-grove.md): In the tiefling children's hideout
 
 # Variant
 
@@ -55,10 +55,10 @@ This shield bears the crest of a long-forgotten house.
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -66,7 +66,7 @@ This shield bears the crest of a long-forgotten house.
 
 ## Where to find
 
-- [Peartree House](https://bg3.wiki/wiki/Peartree_House) X: 566 Y: 773: In the basement sitting against a wall
+- [Peartree House](../../locations/peartree-house.md) X: 566 Y: 773: In the basement sitting against a wall
 
 # Variant
 
@@ -76,10 +76,10 @@ A **Shield** is a piece of defensive equipment wielded in one hand.
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Common
 - Weight: 2.7 kg (5.4 lb)
 - Price: 15 gp
@@ -87,4 +87,4 @@ A **Shield** is a piece of defensive equipment wielded in one hand.
 
 ## Where to find
 
-- [Upper City](https://bg3.wiki/wiki/Upper_City): Carried by [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee) in the sewer area of the [Upper City](https://bg3.wiki/wiki/Upper_City)
+- [Upper City](../../locations/upper-city.md): Carried by [Stalker Svignee](../../creatures/stalker-svignee.md) in the sewer area of the [Upper City](../../locations/upper-city.md)

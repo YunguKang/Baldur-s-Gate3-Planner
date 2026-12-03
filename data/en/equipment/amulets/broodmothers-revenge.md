@@ -43,12 +43,12 @@ The wearer of this item gains:
 ## Where to find
 
 - [Inner Sanctum](../../locations/inner-sanctum.md) X: -461 Y: -22: Carried by [Kagha](../../creatures/kagha.md) in the [Emerald Grove](../../locations/emerald-grove.md)
-- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](https://bg3.wiki/wiki/Koll_(kobold))
+- [High Hall](../../locations/high-hall.md) X: 235 Y: 44: On a table of goods, owned by [Koll](../../creatures/koll-kobold.md)
 
 ## Notes
 
-- This item synergizes well with the [Derivation Cloak](../cloaks/derivation-cloak.md) and [Poisoner's Gloves](https://bg3.wiki/wiki/Poisoner's_Gloves), especially when used by characters with high attack modifiers or multiple attacks per round.
-- It is possible to obtain this item while keeping Kagha alive and friendly within the grove. During the confrontation with Kagha for the quest [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), she must be convinced to side with the party. After celebrating with the tieflings in camp after [defeating the goblin leaders](https://bg3.wiki/wiki/Save_the_Refugees), Kagha will be standing alone, along the pathway entering the grove. Attacking her and knocking her out with [Toggle Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) makes her lootable yet keeps her alive. Following a long rest, Kagha will be awake again and upset, but non-hostile. Trading with her via bartering can bring her relationship with the party back into good standing.
+- This item synergizes well with the [Derivation Cloak](../cloaks/derivation-cloak.md) and [Poisoner's Gloves](../handwear/poisoners-gloves.md), especially when used by characters with high attack modifiers or multiple attacks per round.
+- It is possible to obtain this item while keeping Kagha alive and friendly within the grove. During the confrontation with Kagha for the quest [Investigate Kagha](../../quests/investigate-kagha.md), she must be convinced to side with the party. After celebrating with the tieflings in camp after [defeating the goblin leaders](../../quests/save-the-refugees.md), Kagha will be standing alone, along the pathway entering the grove. Attacking her and knocking her out with [Toggle Non-Lethal Attacks](../../features/passive/toggle-non-lethal-attacks.md) makes her lootable yet keeps her alive. Following a long rest, Kagha will be awake again and upset, but non-hostile. Trading with her via bartering can bring her relationship with the party back into good standing.
 
 *Notes included from [Venomous Revenge](../../features/passive/venomous-revenge.md):*
 
@@ -57,7 +57,7 @@ The wearer of this item gains:
 
 - The effect is triggered by:
   - being targeted by any healing spell, like [Healing Word](../../spells/level-1/healing-word.md).
-  - consuming any healing items, like a [Potion of Healing](../../items/consumables/potion-of-healing.md), a [Goodberry](../../items/consumables/goodberry-item.md), or a [Raspberry](https://bg3.wiki/wiki/Raspberry).
+  - consuming any healing items, like a [Potion of Healing](../../items/consumables/potion-of-healing.md), a [Goodberry](../../items/consumables/goodberry-item.md), or a [Raspberry](../../items/consumables/raspberry.md).
   - all equipment with continuous regeneration effects: the [Helm of Balduran](../headwear/helm-of-balduran.md) and [Ring of Regeneration](../rings/ring-of-regeneration.md).
   - healing effects from the [Derivation Cloak](../cloaks/derivation-cloak.md) and [Armour of Landfall](../armour/armour-of-landfall.md).
   - healing from the class action [Lay on Hands](../../features/actions/lay-on-hands.md)
@@ -75,8 +75,8 @@ The wearer of this item gains:
 
 *Bugs included from [Venomous Revenge](../../features/passive/venomous-revenge.md):*
 
-- When triggered, an otherwise hidden technical condition by the same name ([Venomous Revenge](https://bg3.wiki/wiki/Venomous_Revenge_(condition))) is briefly displayed over the head of the affected character at the same time Dipped in Poison is. The technical condition is used to apply the Dipped in Poison condition to the affected character's weapons, and is otherwise not visible to the character.
+- When triggered, an otherwise hidden technical condition by the same name ([Venomous Revenge](../../conditions/venomous-revenge-condition.md)) is briefly displayed over the head of the affected character at the same time Dipped in Poison is. The technical condition is used to apply the Dipped in Poison condition to the affected character's weapons, and is otherwise not visible to the character.
 
 ## Related quest
 
-- [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha)
+- [Investigate Kagha](../../quests/investigate-kagha.md)

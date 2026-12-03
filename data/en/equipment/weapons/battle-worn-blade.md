@@ -66,4 +66,4 @@ A fine but well-used sword. It seemed to have once belonged to a holy order, but
 
 ## Where to find
 
-- [Secluded Chamber](../../locations/the-hollow.md) X: -55 Y: 65: In [Zevlor's](../../creatures/zevlor.md) [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest), which can be opened with [Zevlor's Key](https://bg3.wiki/wiki/Zevlor's_Key) or [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)
+- [Secluded Chamber](../../locations/the-hollow.md) X: -55 Y: 65: In [Zevlor's](../../creatures/zevlor.md) [Wooden Chest](../../items/other/wooden-chest.md), which can be opened with [Zevlor's Key](../../items/other/zevlors-key.md) or [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)

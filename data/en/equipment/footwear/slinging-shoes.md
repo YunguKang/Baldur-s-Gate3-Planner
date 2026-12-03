@@ -46,13 +46,13 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Highberry's Home](../../locations/highberrys-home.md) X: -1 Y: -39: Sold by [Tara](https://bg3.wiki/wiki/Tara) on the roof
+- [Highberry's Home](../../locations/highberrys-home.md) X: -1 Y: -39: Sold by [Tara](../../creatures/tara.md) on the roof
 
 ## Notes
 
-- Tara only accepts [fish](https://bg3.wiki/wiki/Fish) and magical items in exchange for these shoes. This is Tara's second vendor location and second item sold. Tara only appears at this location if the following are done first:
-  1. Speak to her on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) with [Gale](https://bg3.wiki/wiki/Gale) present during the [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters) quest
-  2. Visit her on the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -29 Y: 6 after purchasing the [Hat of the Sharp Caster](../headwear/hat-of-the-sharp-caster.md) from her
+- Tara only accepts [fish](../../items/consumables/fish.md) and magical items in exchange for these shoes. This is Tara's second vendor location and second item sold. Tara only appears at this location if the following are done first:
+  1. Speak to her on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) with [Gale](../../creatures/gale.md) present during the [Find the Missing Letters](../../quests/find-the-missing-letters.md) quest
+  2. Visit her on the roof of the [Devil's Fee](../../locations/devils-fee.md) X: -29 Y: 6 after purchasing the [Hat of the Sharp Caster](../headwear/hat-of-the-sharp-caster.md) from her
   3. Take a [Long Rest](../../core-rules/resting.md) after purchasing her first item
 - As the Slinging Shoes weigh little, they only deal a base of 1 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage when thrown (before applying any modifiers and the 2d4 [Psychic](../../core-rules/damage-types/psychic.md) damage from Shoe Slinger).
 

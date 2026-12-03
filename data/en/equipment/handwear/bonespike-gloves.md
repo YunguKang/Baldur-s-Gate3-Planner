@@ -27,7 +27,7 @@ These gloves were soaked in the marrow of a [Dragon Turtle](https://forgottenrea
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp
@@ -37,16 +37,16 @@ These gloves were soaked in the marrow of a [Dragon Turtle](https://forgottenrea
 
 The wearer of this item gains:
 
-- **[Exoskeletal Reinforcement](https://bg3.wiki/wiki/Exoskeletal_Reinforcement)**: Your attacks ignore [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+- **[Exoskeletal Reinforcement](../../features/passive/exoskeletal-reinforcement.md)**: Your attacks ignore [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md), [Piercing](../../core-rules/damage-types/piercing.md), and [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Where to find
 
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -136 Y: 980: Worn by [Strangler Luke](https://bg3.wiki/wiki/Luke) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone)
+- [Lower City Sewers](../../locations/lower-city-sewers.md) X: -136 Y: 980: Worn by [Strangler Luke](../../creatures/luke.md) during the quest [Get Orin's Netherstone](../../quests/get-orins-netherstone.md)
 
 ## Notes
 
 - [Strangler Luke](https://bg3.wiki/wiki/Strangler_Luke) despawns once the trial is complete; the party must obtain these gloves before it ends.
 
-*Notes included from [Exoskeletal Reinforcement](https://bg3.wiki/wiki/Exoskeletal_Reinforcement):*
+*Notes included from [Exoskeletal Reinforcement](../../features/passive/exoskeletal-reinforcement.md):*
 
 - Exoskeletal Reinforcement affects all weapon attacks (melee, ranged, and thrown), as well as spell attacks.

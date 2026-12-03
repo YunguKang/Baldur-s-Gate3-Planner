@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) X: -859 Y: 531: In the [Basement](https://bg3.wiki/wiki/Elfsong_Tavern#Elfsong_Tavern_Basement), in the middle of the room with the rats.
+- [Elfsong Tavern](../../locations/elfsong-tavern.md) X: -859 Y: 531: In the [Basement](../../locations/elfsong-tavern.md), in the middle of the room with the rats.

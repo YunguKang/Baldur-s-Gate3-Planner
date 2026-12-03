@@ -31,7 +31,7 @@ This is the left boot of the famous magical footwear. Unfortunately, useless wit
 
 ## Where to find
 
-- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 

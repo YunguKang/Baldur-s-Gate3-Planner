@@ -60,7 +60,7 @@ Rotten rags and mud are the only things keeping this mace together.
 
 ## Where to find
 
-- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat](https://bg3.wiki/wiki/Grat) and also found carried by goblins throughout [Act One](../../quests/acts/act-one.md)
+- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat](../../creatures/grat.md) and also found carried by goblins throughout [Act One](../../quests/acts/act-one.md)
 
 ## Notes
 

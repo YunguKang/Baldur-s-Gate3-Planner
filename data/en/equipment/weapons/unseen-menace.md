@@ -73,7 +73,7 @@ Yes, but what exactly is hitting you?
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](../../creatures/jeera.md)
 
 ## Notes
 

@@ -64,8 +64,8 @@ Gnarled, finger-like roots encase the gemstone at the top of this staff.
 
 ## Where to find
 
-- [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith's_Cellar): Lying on a table in the cellar.
+- [Golbraith's Cellar](../../locations/golbraiths-cellar.md): Lying on a table in the cellar.
 
 ## Notes
 
-The cellar can be accessed through a hatch in Golbraith's House X: -152 Y: -55, which is right next to a manhole in the [Lower City](../../locations/lower-city.md), that leads to the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+The cellar can be accessed through a hatch in Golbraith's House X: -152 Y: -55, which is right next to a manhole in the [Lower City](../../locations/lower-city.md), that leads to the [Lower City Sewers](../../locations/lower-city-sewers.md).

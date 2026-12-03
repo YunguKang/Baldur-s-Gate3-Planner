@@ -49,7 +49,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](../../creatures/arron.md) next to the Silvanus statue
 
 ## Notes
 

@@ -74,7 +74,7 @@ There's a graceful swarthiness to this sword. The inscription in the steel reads
 
 ## Where to find
 
-- [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) X: -728 Y: 588: In the hidden room during the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
+- [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) X: -728 Y: 588: In the hidden room during the quest [Visit the Emperor's Old Hideout](../../quests/visit-the-emperors-old-hideout.md)
 
 ## Bugs
 

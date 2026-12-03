@@ -23,14 +23,14 @@ properties:
 
 The Blast Pendant is an uncommon [Amulet](amulets.md) that allows the wearer to focus and discharge their [Lightning Charges](../../conditions/lightning-charges.md) to strengthen their next lightning spell.
 
-Though they only worked together for a short time, it is hard to overstate the influence [Lenore](https://bg3.wiki/wiki/Lenore) the [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md) had on [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck, who often likened harnessing lightning to manipulating the [Weave](https://bg3.wiki/wiki/Weave).
+Though they only worked together for a short time, it is hard to overstate the influence [Lenore](https://bg3.wiki/wiki/Lenore) the [cleric](../../classes/cleric.md) of [Mystra](../../creatures/mystra.md) had on [Yrre](../../creatures/yrre.md) the Sparkstruck, who often likened harnessing lightning to manipulating the [Weave](../../lore/weave.md).
 
 ## Properties
 
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -44,4 +44,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Underdark](../../locations/underdark.md) X: 121 Y: -245: Worn by [Dhourn](https://bg3.wiki/wiki/Dhourn), a petrified drow west of the [Selûnite Outpost](../../locations/selunite-outpost.md)
+- [Underdark](../../locations/underdark.md) X: 121 Y: -245: Worn by [Dhourn](../../creatures/dhourn.md), a petrified drow west of the [Selûnite Outpost](../../locations/selunite-outpost.md)

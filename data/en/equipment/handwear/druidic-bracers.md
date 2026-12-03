@@ -20,13 +20,13 @@ uids:
 
 # Druidic Bracers
 
-**Druidic Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Gloves).
+**Druidic Gloves** are a common pair of [Gloves](../other/handwear.md).
 
 These supple gloves provide both flexibility and protection.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -34,4 +34,4 @@ These supple gloves provide both flexibility and protection.
 
 ## Where to find
 
-- Worn by [Halsin](https://bg3.wiki/wiki/Halsin)
+- Worn by [Halsin](../../creatures/halsin.md)

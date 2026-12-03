@@ -50,7 +50,7 @@ Named after Harold Butterbisk, who opened the Butterbisk Inn in Waterdeep before
   - Enchantment: **+ 1**
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Range: 18 m (60 ft)
   - Weight: 8.1 kg (16.2 lb)
   - Price: 380 gp
@@ -72,9 +72,9 @@ Named after Harold Butterbisk, who opened the Butterbisk Inn in Waterdeep before
 
 ## Where to find
 
-- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 277 Y: -247: Reward for bringing the chest to [Zarys](../../creatures/zarys.md) as part of [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 277 Y: -247: Reward for bringing the chest to [Zarys](../../creatures/zarys.md) as part of [Find the Missing Shipment](../../quests/find-the-missing-shipment.md)
 
 ## Notes
 
-- For Zarys to reward the party with this item, they must either have *not* made a deal with [Rugan](../../creatures/rugan.md) to pretend that the shipment is lost, *or* they must have killed Rugan and [Olly](https://bg3.wiki/wiki/Olly) after doing so and *before* entering the Zhentarim hideout. If Zarys learns of any misdealing the party members are locked out of acquiring this item, since it cannot be looted or bought.
+- For Zarys to reward the party with this item, they must either have *not* made a deal with [Rugan](../../creatures/rugan.md) to pretend that the shipment is lost, *or* they must have killed Rugan and [Olly](../../creatures/olly.md) after doing so and *before* entering the Zhentarim hideout. If Zarys learns of any misdealing the party members are locked out of acquiring this item, since it cannot be looted or bought.
 - Harold is also found in [Baldur's Gate: Siege of Dragonspear](https://baldursgate.fandom.com/wiki/Baldur%27s_Gate:_Siege_of_Dragonspear). However, the description of the item [Harold](https://baldursgate.fandom.com/wiki/Harold) differs slightly from the new one. That weapon had a chance of inflicting [Doom](https://baldursgate.fandom.com/wiki/Doom), as the spell [Bane](../../spells/level-1/bane-spell.md) did not exist in the *Advanced Dungeons & Dragons 2nd Edition* ruleset used by the older games.

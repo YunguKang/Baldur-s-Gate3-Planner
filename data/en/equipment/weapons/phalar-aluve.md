@@ -63,7 +63,7 @@ The Drow inscription on this blade appears to have been recently carved. It tran
   - [Versatile](../weapon-properties/versatile.md)
   - [Finesse](../weapon-properties/finesse.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 250 gp
@@ -99,7 +99,7 @@ The Drow inscription on this blade appears to have been recently carved. It tran
   - Passing a DC 15 [Religion](../../core-rules/skills/religion.md) [Check](../../core-rules/abilities.md) to learn how to release the magic holding it in place. Clerics of [Lolth](../../creatures/lolth.md) have [Advantage](../../core-rules/advantage.md) on this check.
   - Paladins can pass a DC 10 [Religion](../../core-rules/skills/religion.md) [Check](../../core-rules/abilities.md) (with [Advantage](../../core-rules/advantage.md)) to consider what the appropriate ritual for releasing the sword is. If successful, they can perform the ritual, or use their oath to prove their worth (DC 10 [Charisma](../../core-rules/abilities/charisma.md) [Check](../../core-rules/abilities.md)).
   - Clerics of [Eilistraee](../../creatures/eilistraee.md) can release the sword without passing an ability check.
-  - Spilling [Blood](https://bg3.wiki/wiki/Blood_(surface)) on the stone surface beneath the sword outside dialogue makes it light up, so it can be pulled out *without any ability check*. It is possible to make one party member hit another, or inflict the [Bleeding](../../conditions/bleeding.md) condition (f.e., perform a [Blood Sacrifice](../../features/actions/blood-sacrifice.md) with the [Ritual Dagger](ritual-dagger.md), or throw a [Spiked Bulb](https://bg3.wiki/wiki/Spiked_Bulb)). It is also possible to throw a dead body on the sword.
+  - Spilling [Blood](../../core-rules/surfaces/blood-surface.md) on the stone surface beneath the sword outside dialogue makes it light up, so it can be pulled out *without any ability check*. It is possible to make one party member hit another, or inflict the [Bleeding](../../conditions/bleeding.md) condition (f.e., perform a [Blood Sacrifice](../../features/actions/blood-sacrifice.md) with the [Ritual Dagger](ritual-dagger.md), or throw a [Spiked Bulb](../../items/consumables/spiked-bulb.md)). It is also possible to throw a dead body on the sword.
 - Longswords do not normally have the [Finesse](../weapon-properties/finesse.md) property; Phalar Aluve is special in this regard. The only other example is [Larethian's Wrath](larethians-wrath.md).
 - *Phalar Aluve* is Drow language. Phalar means 'battle-marker' or 'grave', and Aluve means 'I/we leave you'.
 - Obtaining the sword by correctly performing the rite grants the inspiration [Last Rites of the Dark Dancer](../../backgrounds/acolyte.md) for party members with the [Acolyte](../../backgrounds/acolyte.md) background. If the sword was freed through a Strength check, or through class-based options of a Paladin, the inspiration is not awarded.

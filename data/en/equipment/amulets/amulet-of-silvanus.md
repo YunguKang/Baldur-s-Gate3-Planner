@@ -29,7 +29,7 @@ This amulet, engraved with a small waterfall, imparts a feeling of calm serenity
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -43,4 +43,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Emerald Grove](../../locations/emerald-grove.md) X: 262 Y: 481: Near [Ormn](https://bg3.wiki/wiki/Ormn) the bear, hidden under a flat rock which must be moved
+- [Emerald Grove](../../locations/emerald-grove.md) X: 262 Y: 481: Near [Ormn](../../creatures/ormn.md) the bear, hidden under a flat rock which must be moved

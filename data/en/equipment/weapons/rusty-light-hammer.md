@@ -63,4 +63,4 @@ Pockmarked in rust like flaking red tears, this light hammer is good as a doorst
 
 ## Where to find
 
-- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: -168 Y: 100: In one of the [Selunite](https://bg3.wiki/wiki/Selunite) graves outside the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: -168 Y: 100: In one of the [Selunite](https://bg3.wiki/wiki/Selunite) graves outside the [Grand Mausoleum](../../locations/grand-mausoleum.md)

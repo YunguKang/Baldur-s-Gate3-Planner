@@ -17,7 +17,7 @@ uids:
 
 # Shield +1
 
-A Shield +1 is a rare [Shield](https://bg3.wiki/wiki/Shields) with an enchantment increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) bonus.
+A Shield +1 is a rare [Shield](../other/shields-equipment.md) with an enchantment increasing its [Armour Class](../../core-rules/armour-class.md) bonus.
 
 Though dented in many places, this shield shines like new.
 
@@ -25,10 +25,10 @@ Though dented in many places, this shield shines like new.
 
 +3
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Enchantment: **+ 1**
 - Weight: 2.7 kg (5.4 lb)
@@ -39,12 +39,12 @@ Though dented in many places, this shield shines like new.
 
 The wearer of this item gains:
 
-- No special properties, beyond the [Armour Class](https://bg3.wiki/wiki/Armour_Class) enchantment.
+- No special properties, beyond the [Armour Class](../../core-rules/armour-class.md) enchantment.
 
 ## Where to find
 
-- [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo): Carried by [Redhammer](https://bg3.wiki/wiki/Redhammer)
-- [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum): In a Sarcophagus
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers): Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) after [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General): On a shelf behind [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap)
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General): On a shelf on the second floor of [Rivington General](https://bg3.wiki/wiki/Rivington_General)
+- [Flymm Cargo](../../locations/flymm-cargo.md): Carried by [Redhammer](../../creatures/redhammer.md)
+- [Hhune Mausoleum](../../locations/hhune-mausoleum.md): In a Sarcophagus
+- [Moonrise Towers](../../locations/moonrise-towers.md): Sold by [Quartermaster Talli](../../creatures/talli.md) after [Ketheric Thorm](../../creatures/ketheric-thorm.md) is defeated
+- [Rivington General](../../locations/rivington-general.md): On a shelf behind [Exxvikyap](../../creatures/exxvikyap.md)
+- [Rivington General](../../locations/rivington-general.md): On a shelf on the second floor of [Rivington General](../../locations/rivington-general.md)

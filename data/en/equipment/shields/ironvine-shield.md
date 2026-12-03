@@ -22,7 +22,7 @@ uids:
 
 # Ironvine Shield
 
-Ironvine Shield is an uncommon [Shield](https://bg3.wiki/wiki/Shield_(equipment)) that damages the attacker if the wielder is using a weapon empowered with [Shillelagh](https://bg3.wiki/wiki/Shillelagh).
+Ironvine Shield is an uncommon [Shield](https://bg3.wiki/wiki/Shield_(equipment)) that damages the attacker if the wielder is using a weapon empowered with [Shillelagh](../../spells/level-0/shillelagh.md).
 
 Each whorl and groove and worm-curled twist of this shield evokes a tangle of bog-stuck trees in rain-swollen vines.
 
@@ -30,10 +30,10 @@ Each whorl and groove and worm-curled twist of this shield evokes a tangle of bo
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 - Enchantment:
 - Weight: 2.7 kg (5.4 lb)
@@ -44,20 +44,20 @@ Each whorl and groove and worm-curled twist of this shield evokes a tangle of bo
 
 The wearer of this item gains:
 
-- **[Ironvine](https://bg3.wiki/wiki/Ironvine)**: While the wielder is holding a weapon empowered with [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)), and when they are hit by a melee attack, the attacker takes [Piercing](https://bg3.wiki/wiki/Piercing) Damage equal to the wielder's [Wisdom](https://bg3.wiki/wiki/Wisdom) modifier.
+- **[Ironvine](../../features/passive/ironvine.md)**: While the wielder is holding a weapon empowered with [Shillelagh](../../conditions/shillelagh-condition.md), and when they are hit by a melee attack, the attacker takes [Piercing](../../core-rules/damage-types/piercing.md) Damage equal to the wielder's [Wisdom](../../core-rules/abilities/wisdom.md) modifier.
 
 ## Where to find
 
-- [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) X: -127 Y: -95: In a chest
+- [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) X: -127 Y: -95: In a chest
 
 ## Notes
 
-*Notes included from [Ironvine](https://bg3.wiki/wiki/Ironvine):*
+*Notes included from [Ironvine](../../features/passive/ironvine.md):*
 
-- **Ironvine** only activates if the wearer takes damage. For example when damage is reduced to 0 by [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward), no damage is done to the attacker.
+- **Ironvine** only activates if the wearer takes damage. For example when damage is reduced to 0 by [Arcane Ward](../../features/passive/arcane-ward.md), no damage is done to the attacker.
 
 ## Bugs
 
-*Bugs included from [Ironvine](https://bg3.wiki/wiki/Ironvine):*
+*Bugs included from [Ironvine](../../features/passive/ironvine.md):*
 
 - **Ironvine** activates on any attack, not just melee attacks.

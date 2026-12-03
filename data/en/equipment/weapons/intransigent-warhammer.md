@@ -52,7 +52,7 @@ The elegant design of this hammer belies its brutal, crushing power. This weapon
   - Enchantment: None
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 2.7 kg (5.4 lb)
   - Price: 100 gp
@@ -76,7 +76,7 @@ The elegant design of this hammer belies its brutal, crushing power. This weapon
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -447 Y: -525: In a [Watertight Chest](https://bg3.wiki/wiki/Watertight_Chest) on a duergar skiff during the first voyage to [Grymforge](../../locations/grymforge.md) from the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village)
+- [Grymforge](../../locations/grymforge.md) X: -447 Y: -525: In a [Watertight Chest](../../items/other/watertight-chest.md) on a duergar skiff during the first voyage to [Grymforge](../../locations/grymforge.md) from the [Decrepit Village](../../locations/decrepit-village.md)
 
 ## Notes
 

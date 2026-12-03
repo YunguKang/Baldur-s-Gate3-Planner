@@ -65,4 +65,4 @@ Streaks of tendon and sinew cling to the animal skull lashed atop of this wooden
 
 ## Where to find
 
-- Carried by by various [Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg) throughout [Act One](../../quests/acts/act-one.md)
+- Carried by by various [Goblin Booyahg](../../creatures/goblin-booyahg.md) throughout [Act One](../../quests/acts/act-one.md)

@@ -55,7 +55,7 @@ A blade of flawless craft. As it parts the air, you fancy you can hear a faint, 
   - One-Handed
   - [Finesse](../weapon-properties/finesse.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 130 gp

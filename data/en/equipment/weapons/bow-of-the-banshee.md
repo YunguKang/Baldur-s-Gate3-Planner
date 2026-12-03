@@ -78,12 +78,12 @@ Duration: 2 turns
 
 ## Where to find
 
-- Carried by [Corsair Greymon](https://bg3.wiki/wiki/Greymon) while the party first travel on [Gekh's](../../creatures/gekh-coal.md) raft across the lake to [Grymforge](../../locations/grymforge.md)
+- Carried by [Corsair Greymon](../../creatures/greymon.md) while the party first travel on [Gekh's](../../creatures/gekh-coal.md) raft across the lake to [Grymforge](../../locations/grymforge.md)
 - Sold by Corsair Greymon at Grymforge at X: -120 Y: -95 after the party sail there for the first time
 
 ## Notes
 
-- If he is not shoved off the party's raft, Greymon sells this item at his trader spot in the Duergar encampment. If he drowns *after* turning hostile on the raft, his body washes up on the beach near the southern pier at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), from which this weapon can be looted.
+- If he is not shoved off the party's raft, Greymon sells this item at his trader spot in the Duergar encampment. If he drowns *after* turning hostile on the raft, his body washes up on the beach near the southern pier at the [Decrepit Village](../../locations/decrepit-village.md), from which this weapon can be looted.
 - The [Bow of the Banshee](https://baldursgate.fandom.com/wiki/Bow_of_the_Banshee) is also found in *[Baldur's Gate: Siege of Dragonspear](https://baldursgate.fandom.com/wiki/Baldur%27s_Gate:_Siege_of_Dragonspear)*. The description of the items are similar; they can both inflict a fear effect and deal extra damage to targets under that effect.
 
 *Notes included from [Blood-Curdling Emission](../../features/passive/blood-curdling-emission.md):*
@@ -101,4 +101,4 @@ Duration: 2 turns
 *Bugs included from [Blood-Curdling Emission](../../features/passive/blood-curdling-emission.md):*
 
 - The combat log erroneously references the [spell save DC](../../core-rules/dice-rolls.md) of the wielder; it still uses the fixed DC of 12.
-- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This ability is not affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](../shields/shield-of-the-undevout.md).

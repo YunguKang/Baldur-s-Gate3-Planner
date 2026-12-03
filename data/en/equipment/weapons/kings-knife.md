@@ -75,7 +75,7 @@ Crudely forged with mismatched components, nearly rusted through, and plenty sha
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -643 Y: 411: Carried by [Stone Guard Orgarth](https://bg3.wiki/wiki/Orgarth)
+- [Grymforge](../../locations/grymforge.md) X: -643 Y: 411: Carried by [Stone Guard Orgarth](../../creatures/orgarth.md)
 
 ## Bugs
 

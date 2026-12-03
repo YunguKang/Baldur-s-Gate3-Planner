@@ -43,7 +43,7 @@ Linked rings crackle with energy, just waiting to be released.
 
 The wearer of this item gains:
 
-- **[Sprint](https://bg3.wiki/wiki/Sprint_(passive_feature))**: Once per turn, the wearer can reduce the duration of their [Momentum](../../conditions/momentum.md) by 1 turn to [Sprint](https://bg3.wiki/wiki/Sprint).
+- **[Sprint](../../features/passive/sprint-passive-feature.md)**: Once per turn, the wearer can reduce the duration of their [Momentum](../../conditions/momentum.md) by 1 turn to [Sprint](../../features/actions/sprint.md).
 
 ## Where to find
 
@@ -53,6 +53,6 @@ The wearer of this item gains:
 
 - Replaced by [Luminous Armour](luminous-armour.md) in the full release of the game.
 
-*Notes included from [Sprint (passive feature)](https://bg3.wiki/wiki/Sprint_(passive_feature)):*
+*Notes included from [Sprint (passive feature)](../../features/passive/sprint-passive-feature.md):*
 
 - Does not provoke opportunity attacks.

@@ -46,7 +46,7 @@ A cheap ring marred by rust and a thin patina of neglect.
 
 # Variant
 
-The Tarnished Ring is a common [Ring](../other/rings.md) belonging to [Doozy the Dunce](https://bg3.wiki/wiki/Doozy_the_Dunce).
+The Tarnished Ring is a common [Ring](../other/rings.md) belonging to [Doozy the Dunce](../../creatures/doozy-the-dunce.md).
 
 A cheap ring marred by rust and a thin patina of neglect.
 
@@ -60,15 +60,15 @@ A cheap ring marred by rust and a thin patina of neglect.
 
 ## Where to find
 
-- In the pit in the [Guildhall](https://bg3.wiki/wiki/Guildhall) at X: -23 Y: 741
+- In the pit in the [Guildhall](../../locations/guildhall.md) at X: -23 Y: 741
 
 ## Notes
 
-- This ring can also be looted from [Dairow Vin](https://bg3.wiki/wiki/Dairow_Vin).
+- This ring can also be looted from [Dairow Vin](../../creatures/dairow-vin.md).
 
 # Variant
 
-The Tarnished Ring is an uncommon [Ring](../other/rings.md) created by combining the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) with the [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem). It can be sold to [Traders](../../core-rules/traders.md) for a bit of gold.
+The Tarnished Ring is an uncommon [Ring](../other/rings.md) created by combining the [Gemless Ring](../../items/other/gemless-ring.md) with the [Ringless Gem](../../items/other/ringless-gem.md). It can be sold to [Traders](../../core-rules/traders.md) for a bit of gold.
 
 A cheap ring marred by rust and a thin patina of neglect.
 
@@ -83,8 +83,8 @@ A cheap ring marred by rust and a thin patina of neglect.
 ## Where to find
 
 - [Rivington](../../locations/rivington.md): Created by [combining](../../core-rules/combining.md):
-  - [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) - looted from the [Refugee Corpse](https://bg3.wiki/wiki/Garrett) on the cliffs of northeastern [Rivington](../../locations/rivington.md) at X: 46 Y: 66
-  - [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem) - sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in the [Rivington](../../locations/rivington.md) refugee camp at X: 45 Y: -98
+  - [Gemless Ring](../../items/other/gemless-ring.md) - looted from the [Refugee Corpse](../../creatures/garrett.md) on the cliffs of northeastern [Rivington](../../locations/rivington.md) at X: 46 Y: 66
+  - [Ringless Gem](../../items/other/ringless-gem.md) - sold by [Ferg Drogher](../../creatures/ferg-drogher.md) in the [Rivington](../../locations/rivington.md) refugee camp at X: 45 Y: -98
 
 ## Notes
 

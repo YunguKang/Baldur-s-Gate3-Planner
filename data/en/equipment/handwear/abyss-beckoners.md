@@ -21,13 +21,13 @@ uids:
 
 # Abyss Beckoners
 
-The Abyss Beckoners are a very rare pair of [gloves](https://bg3.wiki/wiki/Handwear). They improve the [damage resistance](https://bg3.wiki/wiki/Resistance) of the wearer's summons at the risk of driving them [Mad](https://bg3.wiki/wiki/Demonspirit_Madness_(condition)).
+The Abyss Beckoners are a very rare pair of [gloves](../other/handwear.md). They improve the [damage resistance](../../core-rules/resistances.md) of the wearer's summons at the risk of driving them [Mad](../../conditions/demonspirit-madness.md).
 
 Demons will bite their masters, slaves, comrades, and, on occasion, themselves. They bite on principle, and are functionally piranha with extra steps.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 450 gp
@@ -37,34 +37,34 @@ Demons will bite their masters, slaves, comrades, and, on occasion, themselves. 
 
 The wearer of this item gains:
 
-- **[Demonspirit Aura](https://bg3.wiki/wiki/Demonspirit_Aura)**: The wearer's summoned creatures have [resistance](https://bg3.wiki/wiki/Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage. At the start of the summoned creatures turn, it must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be driven [Mad](https://bg3.wiki/wiki/Demonspirit_Madness_(condition)).
+- **[Demonspirit Aura](../../features/passive/demonspirit-aura.md)**: The wearer's summoned creatures have [resistance](../../core-rules/resistances.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage. At the start of the summoned creatures turn, it must succeed a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) or be driven [Mad](../../conditions/demonspirit-madness.md).
 
 ## Where to find
 
-- [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) X: 306 Y: -170: inside a locked chest in a cell
+- [Zhentarim Basement](../../locations/zhentarim-basement.md) X: 306 Y: -170: inside a locked chest in a cell
 
 ## Notes
 
-- The following summons are innately immune to [Demonspirit Madness](https://bg3.wiki/wiki/Demonspirit_Madness)
-  - [Accursed Spectres](https://bg3.wiki/wiki/Accursed_Spectre_(passive_feature)) from the [The Hexblade's](https://bg3.wiki/wiki/The_Hexblade) ability.
-  - [Ghouls](https://bg3.wiki/wiki/Ghoul_(Animate_Dead)) summoned through [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre), [Animate Dead: Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Ghoul), or [Animate Dead: Flying Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul)
-  - [Mummies](https://bg3.wiki/wiki/Mummy_(Create_Undead)) from [Create Undead](https://bg3.wiki/wiki/Create_Undead)
-  - [Dryads](https://bg3.wiki/wiki/Dryad) from [Conjure Woodland Being](https://bg3.wiki/wiki/Conjure_Woodland_Being)
-  - [Wood Woads](https://bg3.wiki/wiki/Wood_Woad) summoned by Dryads through [Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover)
-  - [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere)
-  - [Mage Hand](https://bg3.wiki/wiki/Mage_Hand)
-- The following summons have a sufficiently high Wisdom saving throw bonus to be effectively immune to Demonspirit Madness. It is not possible to critically fail normal saving throws (except [Concentration](https://bg3.wiki/wiki/Concentration) and [Death saving throws](https://bg3.wiki/wiki/Saving_throws#Death_saving_throws)), so a +9 Wisdom saving throw bonus is sufficient to always succeed the saving throw.
-  - [Devas](https://bg3.wiki/wiki/Deva) from [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva) or [Sights of the Seelie: Summon Deva](https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva)
+- The following summons are innately immune to [Demonspirit Madness](../../conditions/demonspirit-madness.md)
+  - [Accursed Spectres](../../features/passive/accursed-spectre-passive-feature.md) from the [The Hexblade's](../../classes/subclasses/the-hexblade.md) ability.
+  - [Ghouls](../../creatures/ghoul-animate-dead.md) summoned through [Danse Macabre](../../spells/level-5/danse-macabre.md), [Animate Dead: Ghoul](../../spells/level-5/animate-dead-ghoul.md), or [Animate Dead: Flying Ghoul](../../spells/level-5/animate-dead-flying-ghoul.md)
+  - [Mummies](../../creatures/mummy-create-undead.md) from [Create Undead](../../spells/level-6/create-undead.md)
+  - [Dryads](../../creatures/dryad.md) from [Conjure Woodland Being](../../spells/level-4/conjure-woodland-being.md)
+  - [Wood Woads](../../creatures/wood-woad.md) summoned by Dryads through [Fallen Lover](../../features/actions/fallen-lover.md)
+  - [Flaming Sphere](../../spells/level-2/flaming-sphere.md)
+  - [Mage Hand](../../spells/level-0/mage-hand.md)
+- The following summons have a sufficiently high Wisdom saving throw bonus to be effectively immune to Demonspirit Madness. It is not possible to critically fail normal saving throws (except [Concentration](../../core-rules/concentration.md) and [Death saving throws](../../core-rules/saving-throws.md)), so a +9 Wisdom saving throw bonus is sufficient to always succeed the saving throw.
+  - [Devas](../../creatures/deva.md) from [Planar Ally: Deva](../../spells/level-6/planar-ally-deva.md) or [Sights of the Seelie: Summon Deva](../../spells/level-6/sights-of-the-seelie-summon-deva.md)
 - The following summons lack the `SUMMON` tag and are entirely unaffected by Demonspirit Aura:
-  - [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith)
-  - [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
-  - [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon)
+  - [Guardian of Faith](../../spells/level-4/guardian-of-faith.md)
+  - [Grasping Vine](../../spells/level-4/grasping-vine.md)
+  - [Spiritual Weapon](../../spells/level-2/spiritual-weapon.md)
 
-*Notes included from [Demonspirit Aura](https://bg3.wiki/wiki/Demonspirit_Aura):*
+*Notes included from [Demonspirit Aura](../../features/passive/demonspirit-aura.md):*
 
 - Though not stated ingame, the aura is visible as a red circle; it emanates from the wearer with a AoE: 9 m (30 ft) Radius.
-- Summoned creatures which are otherwise immune to [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) (such as [Calmed](https://bg3.wiki/wiki/Calmed_(condition)) or [Aura of Devotion](https://bg3.wiki/wiki/Aura_of_Devotion_(condition))) cannot go [mad](https://bg3.wiki/wiki/Demonspirit_Madness_(condition)).
+- Summoned creatures which are otherwise immune to [Charmed](../../conditions/charmed.md) (such as [Calmed](https://bg3.wiki/wiki/Calmed_(condition)) or [Aura of Devotion](../../conditions/aura-of-devotion-condition.md)) cannot go [mad](../../conditions/demonspirit-madness.md).
 
 ## Bugs
 
-- The description of Demonspirit Aura includes a tooltip link to [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness_(condition)), instead of [Demonspirit Madness](https://bg3.wiki/wiki/Demonspirit_Madness).
+- The description of Demonspirit Aura includes a tooltip link to [Crown of Madness](../../conditions/crown-of-madness-condition.md), instead of [Demonspirit Madness](../../conditions/demonspirit-madness.md).

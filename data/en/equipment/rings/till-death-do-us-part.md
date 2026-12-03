@@ -39,11 +39,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) X: -250 Y: -44: Given by [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath)
+- [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) X: -250 Y: -44: Given by [Lady Jannath](../../creatures/fireliia-jannath.md)
 
 ## Notes
 
-- Given as a quest reward in [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist), if the party is honest about [Oskar Fevras](../../creatures/oskar-fevras.md).
+- Given as a quest reward in [Free the Artist](../../quests/free-the-artist.md), if the party is honest about [Oskar Fevras](../../creatures/oskar-fevras.md).
 - The ring can also be looted or stolen from Lady Jannath whether or not Oskar was saved in [Act One](../../quests/acts/act-one.md).
 - The name of this ring is a quote from *The Form of Solemnization of Matrimony* from the Anglican *[Book of Common Prayer](https://en.wikipedia.org/wiki/Book_of_Common_Prayer)*.
 - See also: [After Death Do Us Part](after-death-do-us-part.md)

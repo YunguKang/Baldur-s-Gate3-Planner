@@ -77,7 +77,7 @@ A 'Crazy Wilbur' is a technique invented by the dwarvish Ticklebeard Clan. It in
 
 ## Where to find
 
-- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](../../creatures/grat.md)
 
 ## Notes
 

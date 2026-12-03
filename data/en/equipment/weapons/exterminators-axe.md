@@ -54,7 +54,7 @@ The intricate engravings on this axe's blade and handle make plain the skill of 
   - Enchantment: None
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 3.15 kg (6.3 lb)
   - Price: 130 gp
@@ -78,7 +78,7 @@ The intricate engravings on this axe's blade and handle make plain the skill of 
 
 ## Where to find
 
-- [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) X: 14 Y: -196: Carried by [Gekh Coal](../../creatures/gekh-coal.md)
+- [Decrepit Village](../../locations/decrepit-village.md) X: 14 Y: -196: Carried by [Gekh Coal](../../creatures/gekh-coal.md)
 
 ## Bugs
 

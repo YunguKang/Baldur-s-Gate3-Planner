@@ -40,12 +40,12 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) X: -29 Y: 6: Sold by [Tara](https://bg3.wiki/wiki/Tara) on the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee)
+- [Devil's Fee](../../locations/devils-fee.md) X: -29 Y: 6: Sold by [Tara](../../creatures/tara.md) on the roof of the [Devil's Fee](../../locations/devils-fee.md)
 
 ## Notes
 
-- Tara only appears at this location after having spoken to her on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) with [Gale](https://bg3.wiki/wiki/Gale) present after having started the [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters) quest.
-- In patch 8, [Tara](https://bg3.wiki/wiki/Tara) does not sell this item, instead it appears on top of the canopy at the entrance to [Sorcerous Sundries](../../locations/sorcerous-sundries.md) at X: -16 Y: -67. The hat can be obtained by casting [Telekinesis](../../spells/level-5/telekinesis.md) on it and moving it to the ground; for easier targeting, switch to tactical view.
+- Tara only appears at this location after having spoken to her on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) with [Gale](../../creatures/gale.md) present after having started the [Find the Missing Letters](../../quests/find-the-missing-letters.md) quest.
+- In patch 8, [Tara](../../creatures/tara.md) does not sell this item, instead it appears on top of the canopy at the entrance to [Sorcerous Sundries](../../locations/sorcerous-sundries.md) at X: -16 Y: -67. The hat can be obtained by casting [Telekinesis](../../spells/level-5/telekinesis.md) on it and moving it to the ground; for easier targeting, switch to tactical view.
   - If Tara is first spoken to without Gale in the party, Tara does not appear at the next location, and this item is *not* present on the canopy.
 
 *Notes included from [Sharp Caster](../../features/passive/sharp-caster.md):*

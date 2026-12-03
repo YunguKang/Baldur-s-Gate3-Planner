@@ -42,7 +42,7 @@ The wearer of this item gains:
 ## Where to find
 
 - [Moonrise Towers](../../locations/moonrise-towers.md) X: -155 Y: -173: In a locked chest in a hidden room behind a bookcase in [Balthazar's Chambers](../../locations/moonrise-towers.md)
-- [Sorcerous Sundries](../../locations/sorcerous-sundries.md): On a table by the [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md): On a table by the [Lava Elemental (creature)](../../creatures/lava-elemental-creature.md)
 
 ## Notes
 

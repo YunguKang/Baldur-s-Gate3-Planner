@@ -43,10 +43,10 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the Last Light Inn waypoint
 
 ## Notes
 
 *Notes included from [Flaming Revenge](../../features/passive/flaming-revenge.md):*
 
-- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves).
+- When Flaming Revenge fires, the wearer is not considered the source of damage. This means it does not break [Sanctuary](../../spells/level-1/sanctuary.md), but also does not trigger features from items, like the [Braindrain Gloves](../handwear/braindrain-gloves.md).

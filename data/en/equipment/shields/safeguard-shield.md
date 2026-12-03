@@ -18,7 +18,7 @@ uids:
 
 # Safeguard Shield
 
-The Safeguard Shield is an uncommon [Shield](https://bg3.wiki/wiki/Shields) that grants you [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) +1
+The Safeguard Shield is an uncommon [Shield](../other/shields-equipment.md) that grants you [Saving Throws](../../core-rules/saving-throws.md) +1
 
 Magic got caught in this heirloom by being exposed to too many wizard family dinners.
 
@@ -26,10 +26,10 @@ Magic got caught in this heirloom by being exposed to too many wizard family din
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 - Weight: 2.7 kg (5.4 lb)
 - Price: 55 gp
@@ -39,8 +39,8 @@ Magic got caught in this heirloom by being exposed to too many wizard family din
 
 The wearer of this item gains:
 
-- [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) +1
+- [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X: 177 Y: 562: Sold by [Dammon](https://bg3.wiki/wiki/Dammon) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- [The Hollow](../../locations/the-hollow.md) X: 177 Y: 562: Sold by [Dammon](../../creatures/dammon.md) in the [Emerald Grove](../../locations/emerald-grove.md)

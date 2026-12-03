@@ -64,4 +64,4 @@ While the handle is well made, the metal point is pitted with rust, and brittle 
 
 ## Where to find
 
-- In the [Astral Prism](https://bg3.wiki/wiki/Astral_Plane)
+- In the [Astral Prism](../../locations/astral-plane.md)

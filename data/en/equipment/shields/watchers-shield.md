@@ -17,7 +17,7 @@ uids:
 
 # Watcher's Shield
 
-Watcher's Shield is an uncommon [Shield](https://bg3.wiki/wiki/Shields) that gives the wielder [Advantage](https://bg3.wiki/wiki/Advantage) on Perception Checks.
+Watcher's Shield is an uncommon [Shield](../other/shields-equipment.md) that gives the wielder [Advantage](../../core-rules/advantage.md) on Perception Checks.
 
 To hold this shield is to be vigilant in duty, wary of danger, and mindful in crisis.
 
@@ -25,10 +25,10 @@ To hold this shield is to be vigilant in duty, wary of danger, and mindful in cr
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Uncommon
 - Weight: 2.7 kg (5.4 lb)
 - Price: 70 gp
@@ -38,8 +38,8 @@ To hold this shield is to be vigilant in duty, wary of danger, and mindful in cr
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) Checks
+- [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) Checks
 
 ## Where to find
 
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) X: -250 Y: 36: On one of a pair of skeletons along the cliffs west of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- [Reithwin Town](../../locations/reithwin-town.md) X: -250 Y: 36: On one of a pair of skeletons along the cliffs west of the [House of Healing](../../locations/house-of-healing.md)

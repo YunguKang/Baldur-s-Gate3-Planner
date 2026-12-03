@@ -33,7 +33,7 @@ The skullcap inside the helm is embroidered with the likeness of a pair of gorge
 - [Helmets](../other/headwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 95 gp

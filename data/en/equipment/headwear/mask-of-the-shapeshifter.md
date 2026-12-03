@@ -45,6 +45,6 @@ The wearer of this item gains:
 ## Notes
 
 - Mask of the Shapeshifter is a [reference](https://bg3.wiki/wiki/Cultural_References) to the mask of the same name from *Divinity: Original Sin II*.
-- This item is exclusive to the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade), alongside other cosmetic items themed around *Divinity: Original Sin II*.
+- This item is exclusive to the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md), alongside other cosmetic items themed around *Divinity: Original Sin II*.
 - The ability to cast [Disguise Self](../../spells/level-1/disguise-self.md) is useful when engaging characters as a different race or avoiding recognition by someone you killed when using [Speak with Dead](../../spells/level-3/speak-with-dead.md).
 - As of Patch 5, Hotfix 17, you can gain racial equipment bonuses for longer than intended by using the mask, taking it off, and long resting without removing the disguise. Upon waking up, the disguise is gone, but the racial bonuses remain on your equipment. Note that this only works for racial equipment bonuses, not racial dialogue options.

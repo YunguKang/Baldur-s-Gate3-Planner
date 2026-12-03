@@ -113,4 +113,4 @@ A straightforward hatchet, dulled slightly from chopping wood - or bones.
 
 ## Notes
 
-- This variant of the handaxe deals less damage and can only be acquired by disarming a Lesser Imp, for example, with [Command: Drop](https://bg3.wiki/wiki/Command:_Drop).
+- This variant of the handaxe deals less damage and can only be acquired by disarming a Lesser Imp, for example, with [Command: Drop](../../spells/level-1/command-drop.md).

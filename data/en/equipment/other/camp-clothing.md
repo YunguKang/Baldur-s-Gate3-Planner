@@ -31,122 +31,122 @@ These articles of clothing are not uniquely connected to any character.
 
 #### Poor
 
-- [Destitute Clothes](https://bg3.wiki/wiki/Destitute_Clothes)
-- [Homely Clothes](https://bg3.wiki/wiki/Homely_Clothes)
-- [Road-Dust Grey Clothes](https://bg3.wiki/wiki/Road-Dust_Grey_Clothes)
-- [Scruffy Vagabond Clothes](https://bg3.wiki/wiki/Scruffy_Vagabond_Clothes)
+- [Destitute Clothes](../../items/other/destitute-clothes.md)
+- [Homely Clothes](../../items/other/homely-clothes.md)
+- [Road-Dust Grey Clothes](../../items/other/road-dust-grey-clothes.md)
+- [Scruffy Vagabond Clothes](../../items/other/scruffy-vagabond-clothes.md)
 
 #### Medium
 
-- [Black Flare Leather Outfit](https://bg3.wiki/wiki/Black_Flare_Leather_Outfit)
-- [Blue Flare Leather Outfit](https://bg3.wiki/wiki/Blue_Flare_Leather_Outfit)
-- [Bright Flare Leather Outfit](https://bg3.wiki/wiki/Bright_Flare_Leather_Outfit)
-- [Comfortable Red Shirt](https://bg3.wiki/wiki/Comfortable_Red_Shirt)
-- [Cosy Blue Shirt](https://bg3.wiki/wiki/Cosy_Blue_Shirt)
-- [Green Flare Leather Outfit](https://bg3.wiki/wiki/Green_Flare_Leather_Outfit)
-- [Leathery Garb](https://bg3.wiki/wiki/Leathery_Garb)
-- [Mellow Black Shirt](https://bg3.wiki/wiki/Mellow_Black_Shirt)
-- [Rustic Dark Outfit](https://bg3.wiki/wiki/Rustic_Dark_Outfit)
-- [Snug Purple Shirt](https://bg3.wiki/wiki/Snug_Purple_Shirt)
-- [Snugglesome Green Shirt](https://bg3.wiki/wiki/Snugglesome_Green_Shirt)
-- [Strapped Choker Leather Ensemble](https://bg3.wiki/wiki/Strapped_Choker_Leather_Ensemble)
-- [Umber Trousers](https://bg3.wiki/wiki/Umber_Trousers)
+- [Black Flare Leather Outfit](../../items/other/black-flare-leather-outfit.md)
+- [Blue Flare Leather Outfit](../../items/other/blue-flare-leather-outfit.md)
+- [Bright Flare Leather Outfit](../../items/other/bright-flare-leather-outfit.md)
+- [Comfortable Red Shirt](../../items/other/comfortable-red-shirt.md)
+- [Cosy Blue Shirt](../../items/other/cosy-blue-shirt.md)
+- [Green Flare Leather Outfit](../../items/other/green-flare-leather-outfit.md)
+- [Leathery Garb](../../items/other/leathery-garb.md)
+- [Mellow Black Shirt](../../items/other/mellow-black-shirt.md)
+- [Rustic Dark Outfit](../../items/other/rustic-dark-outfit.md)
+- [Snug Purple Shirt](../../items/other/snug-purple-shirt.md)
+- [Snugglesome Green Shirt](../../items/other/snugglesome-green-shirt.md)
+- [Strapped Choker Leather Ensemble](../../items/other/strapped-choker-leather-ensemble.md)
+- [Umber Trousers](../../items/other/umber-trousers.md)
 
 #### Citizen
 
-- [Comfortable Ashmeadow Outfit](https://bg3.wiki/wiki/Comfortable_Ashmeadow_Outfit)
-- [Comfortable Autumnal Outfit](https://bg3.wiki/wiki/Comfortable_Autumnal_Outfit)
-- [Comfortable Blue-Red Outfit](https://bg3.wiki/wiki/Comfortable_Blue-Red_Outfit)
-- [Spring Slimfit Outfit](https://bg3.wiki/wiki/Spring_Slimfit_Outfit)
-- [Swarthy Wayfarer in Blue](https://bg3.wiki/wiki/Swarthy_Wayfarer_in_Blue)
-- [Swarthy Wayfarer in Cream](https://bg3.wiki/wiki/Swarthy_Wayfarer_in_Cream)
-- [Swarthy Wayfarer in Green](https://bg3.wiki/wiki/Swarthy_Wayfarer_in_Green)
-- [Swarthy Wayfarer in Red](https://bg3.wiki/wiki/Swarthy_Wayfarer_in_Red)
-- [Teal Slimfit Outfit](https://bg3.wiki/wiki/Teal_Slimfit_Outfit)
+- [Comfortable Ashmeadow Outfit](../../items/other/comfortable-ashmeadow-outfit.md)
+- [Comfortable Autumnal Outfit](../../items/other/comfortable-autumnal-outfit.md)
+- [Comfortable Blue-Red Outfit](../../items/other/comfortable-blue-red-outfit.md)
+- [Spring Slimfit Outfit](../../items/other/spring-slimfit-outfit.md)
+- [Swarthy Wayfarer in Blue](../../items/other/swarthy-wayfarer-in-blue.md)
+- [Swarthy Wayfarer in Cream](../../items/other/swarthy-wayfarer-in-cream.md)
+- [Swarthy Wayfarer in Green](../../items/other/swarthy-wayfarer-in-green.md)
+- [Swarthy Wayfarer in Red](../../items/other/swarthy-wayfarer-in-red.md)
+- [Teal Slimfit Outfit](../../items/other/teal-slimfit-outfit.md)
 
 #### Rich
 
-- [Anarchic Blue Outfit](https://bg3.wiki/wiki/Anarchic_Blue_Outfit)
-- [Anarchic Green Outfit](https://bg3.wiki/wiki/Anarchic_Green_Outfit)
-- [Anarchic Purple Outfit](https://bg3.wiki/wiki/Anarchic_Purple_Outfit)
-- [Anarchic White Outfit](https://bg3.wiki/wiki/Anarchic_White_Outfit)
-- [Backless Extravaganza](https://bg3.wiki/wiki/Backless_Extravaganza)
-- [Chandelier-Style Embroidered Ensemble](https://bg3.wiki/wiki/Chandelier-Style_Embroidered_Ensemble)
-- [Delicately Constructed Outfit](https://bg3.wiki/wiki/Delicately_Constructed_Outfit)
-- [Diamond Blue Doublet](https://bg3.wiki/wiki/Diamond_Blue_Doublet)
-- [Diamond Pattern Garb](https://bg3.wiki/wiki/Diamond_Pattern_Garb)
-- [Fastidiously Perfect Outfit](https://bg3.wiki/wiki/Fastidiously_Perfect_Outfit)
-- [Lionheart Green-Pink Outfit](https://bg3.wiki/wiki/Lionheart_Green-Pink_Outfit)
-- [Lionheart Outfit](https://bg3.wiki/wiki/Lionheart_Outfit)
-- [Lionheart Teal Outfit](https://bg3.wiki/wiki/Lionheart_Teal_Outfit)
-- [Raffish Bronze-Red Outfit](https://bg3.wiki/wiki/Raffish_Bronze-Red_Outfit)
-- [Raffish Chestnut Outfit](https://bg3.wiki/wiki/Raffish_Chestnut_Outfit)
-- [Raffish Garb](https://bg3.wiki/wiki/Raffish_Garb)
-- [Raffish Metallic-Shaded Outfit](https://bg3.wiki/wiki/Raffish_Metallic-Shaded_Outfit)
-- [Raffish Midnight Outfit](https://bg3.wiki/wiki/Raffish_Midnight_Outfit)
-- [Solemnity Outfit](https://bg3.wiki/wiki/Solemnity_Outfit)
-- [Solemnity Outfit in Blue](https://bg3.wiki/wiki/Solemnity_Outfit_in_Blue)
-- [Solemnity Outfit in Gold Medallions](https://bg3.wiki/wiki/Solemnity_Outfit_in_Gold_Medallions)
-- [Solemnity Outfit in Green](https://bg3.wiki/wiki/Solemnity_Outfit_in_Green)
-- [Solemnity Outfit in Purple](https://bg3.wiki/wiki/Solemnity_Outfit_in_Purple)
-- [Splendid Beige Outfit](https://bg3.wiki/wiki/Splendid_Beige_Outfit)
-- [Splendid Blue Outfit](https://bg3.wiki/wiki/Splendid_Blue_Outfit)
-- [Splendid Gold Outfit](https://bg3.wiki/wiki/Splendid_Gold_Outfit)
-- [Splendid Green Outfit](https://bg3.wiki/wiki/Splendid_Green_Outfit)
-- [Splendid Outfit](https://bg3.wiki/wiki/Splendid_Outfit)
-- [Splendid Purple Outfit](https://bg3.wiki/wiki/Splendid_Purple_Outfit)
-- [Splendid Red Outfit](https://bg3.wiki/wiki/Splendid_Red_Outfit)
-- [Splendid Teal Outfit](https://bg3.wiki/wiki/Splendid_Teal_Outfit)
+- [Anarchic Blue Outfit](../../items/other/anarchic-blue-outfit.md)
+- [Anarchic Green Outfit](../../items/other/anarchic-green-outfit.md)
+- [Anarchic Purple Outfit](../../items/other/anarchic-purple-outfit.md)
+- [Anarchic White Outfit](../../items/other/anarchic-white-outfit.md)
+- [Backless Extravaganza](../../items/other/backless-extravaganza.md)
+- [Chandelier-Style Embroidered Ensemble](../../items/other/chandelier-style-embroidered-ensemble.md)
+- [Delicately Constructed Outfit](../../items/other/delicately-constructed-outfit.md)
+- [Diamond Blue Doublet](../../items/other/diamond-blue-doublet.md)
+- [Diamond Pattern Garb](../../items/other/diamond-pattern-garb.md)
+- [Fastidiously Perfect Outfit](../../items/other/fastidiously-perfect-outfit.md)
+- [Lionheart Green-Pink Outfit](../../items/other/lionheart-green-pink-outfit.md)
+- [Lionheart Outfit](../../items/other/lionheart-outfit.md)
+- [Lionheart Teal Outfit](../../items/other/lionheart-teal-outfit.md)
+- [Raffish Bronze-Red Outfit](../../items/other/raffish-bronze-red-outfit.md)
+- [Raffish Chestnut Outfit](../../items/other/raffish-chestnut-outfit.md)
+- [Raffish Garb](../../items/other/raffish-garb.md)
+- [Raffish Metallic-Shaded Outfit](../../items/other/raffish-metallic-shaded-outfit.md)
+- [Raffish Midnight Outfit](../../items/other/raffish-midnight-outfit.md)
+- [Solemnity Outfit](../../items/other/solemnity-outfit.md)
+- [Solemnity Outfit in Blue](../../items/other/solemnity-outfit-in-blue.md)
+- [Solemnity Outfit in Gold Medallions](../../items/other/solemnity-outfit-in-gold-medallions.md)
+- [Solemnity Outfit in Green](../../items/other/solemnity-outfit-in-green.md)
+- [Solemnity Outfit in Purple](../../items/other/solemnity-outfit-in-purple.md)
+- [Splendid Beige Outfit](../../items/other/splendid-beige-outfit.md)
+- [Splendid Blue Outfit](../../items/other/splendid-blue-outfit.md)
+- [Splendid Gold Outfit](../../items/other/splendid-gold-outfit.md)
+- [Splendid Green Outfit](../../items/other/splendid-green-outfit.md)
+- [Splendid Outfit](../../items/other/splendid-outfit.md)
+- [Splendid Purple Outfit](../../items/other/splendid-purple-outfit.md)
+- [Splendid Red Outfit](../../items/other/splendid-red-outfit.md)
+- [Splendid Teal Outfit](../../items/other/splendid-teal-outfit.md)
 
 #### Patriars
 
-- [City of Brass Outfit](https://bg3.wiki/wiki/City_of_Brass_Outfit)
-- [Eminent Emerald Outfit](https://bg3.wiki/wiki/Eminent_Emerald_Outfit)
-- [Eminent Obsidian Outfit](https://bg3.wiki/wiki/Eminent_Obsidian_Outfit)
-- [Magnificently Realised Ensemble](https://bg3.wiki/wiki/Magnificently_Realised_Ensemble)
-- [Opalescent Outfit](https://bg3.wiki/wiki/Opalescent_Outfit)
+- [City of Brass Outfit](../../items/other/city-of-brass-outfit.md)
+- [Eminent Emerald Outfit](../../items/other/eminent-emerald-outfit.md)
+- [Eminent Obsidian Outfit](../../items/other/eminent-obsidian-outfit.md)
+- [Magnificently Realised Ensemble](../../items/other/magnificently-realised-ensemble.md)
+- [Opalescent Outfit](../../items/other/opalescent-outfit.md)
 
 #### Aristocrat
 
-- [Chocolatier Style Doublet](https://bg3.wiki/wiki/Chocolatier_Style_Doublet)
-- [Sweetly Tailored Outfit](https://bg3.wiki/wiki/Sweetly_Tailored_Outfit)
-- [Winter Gala Doublet](https://bg3.wiki/wiki/Winter_Gala_Doublet)
+- [Chocolatier Style Doublet](../../items/other/chocolatier-style-doublet.md)
+- [Sweetly Tailored Outfit](../../items/other/sweetly-tailored-outfit.md)
+- [Winter Gala Doublet](../../items/other/winter-gala-doublet.md)
 
 #### Unsorted
 
-- [Absolute Outfit](https://bg3.wiki/wiki/Absolute_Outfit)
-- [Angelic Scion Outfit](https://bg3.wiki/wiki/Angelic_Scion_Outfit)
-- [Circus Ensemble](https://bg3.wiki/wiki/Circus_Ensemble)
-- [Debtor's Attire](https://bg3.wiki/wiki/Debtor's_Attire)
-- [Drow Outfit](https://bg3.wiki/wiki/Drow_Outfit)
-- [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe)
-- [Mesmerising Circus Outfit](https://bg3.wiki/wiki/Mesmerising_Circus_Outfit)
+- [Absolute Outfit](../../items/other/absolute-outfit.md)
+- [Angelic Scion Outfit](../../items/other/angelic-scion-outfit.md)
+- [Circus Ensemble](../../items/other/circus-ensemble.md)
+- [Debtor's Attire](../../items/other/debtors-attire.md)
+- [Drow Outfit](../../items/other/drow-outfit.md)
+- [Elegant Robe](../../items/other/elegant-robe.md)
+- [Mesmerising Circus Outfit](../../items/other/mesmerising-circus-outfit.md)
 
 ### Shoes
 
-- [Breezy Sandals](https://bg3.wiki/wiki/Breezy_Sandals)
-- [Casual Sandals](https://bg3.wiki/wiki/Casual_Sandals)
-- [Celestial Sandals](https://bg3.wiki/wiki/Celestial_Sandals)
-- [Cross-Crest Sandals](https://bg3.wiki/wiki/Cross-Crest_Sandals)
-- [Delicate Shoes](https://bg3.wiki/wiki/Delicate_Shoes)
-- [Diamond-Stitch Sandals](https://bg3.wiki/wiki/Diamond-Stitch_Sandals)
-- [Meshtoe Sandals](https://bg3.wiki/wiki/Meshtoe_Sandals)
-- [Elfin Woodsoles](https://bg3.wiki/wiki/Elfin_Woodsoles)
-- [Firm-Heeled Sandals](https://bg3.wiki/wiki/Firm-Heeled_Sandals)
-- [Gladitorial Sandals](https://bg3.wiki/wiki/Gladitorial_Sandals)
-- [Pointed-Toe Shoes](https://bg3.wiki/wiki/Pointed-Toe_Shoes)
-- [Pristine Meshtoe Sandals](https://bg3.wiki/wiki/Pristine_Meshtoe_Sandals)
-- [Reliably Built Boots](https://bg3.wiki/wiki/Reliably_Built_Boots)
-- [Slashstrip Sandals](https://bg3.wiki/wiki/Slashstrip_Sandals)
-- [Tanner's Delight](https://bg3.wiki/wiki/Tanner's_Delight)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Worn Slashstrip Sandals](https://bg3.wiki/wiki/Worn_Slashstrip_Sandals)
+- [Breezy Sandals](../../items/other/breezy-sandals.md)
+- [Casual Sandals](../../items/other/casual-sandals.md)
+- [Celestial Sandals](../../items/other/celestial-sandals.md)
+- [Cross-Crest Sandals](../../items/other/cross-crest-sandals.md)
+- [Delicate Shoes](../../items/other/delicate-shoes.md)
+- [Diamond-Stitch Sandals](../../items/other/diamond-stitch-sandals.md)
+- [Meshtoe Sandals](../../items/other/meshtoe-sandals.md)
+- [Elfin Woodsoles](../../items/other/elfin-woodsoles.md)
+- [Firm-Heeled Sandals](../../items/other/firm-heeled-sandals.md)
+- [Gladitorial Sandals](../../items/other/gladitorial-sandals.md)
+- [Pointed-Toe Shoes](../../items/other/pointed-toe-shoes.md)
+- [Pristine Meshtoe Sandals](../../items/other/pristine-meshtoe-sandals.md)
+- [Reliably Built Boots](../../items/other/reliably-built-boots.md)
+- [Slashstrip Sandals](../../items/other/slashstrip-sandals.md)
+- [Tanner's Delight](../../items/other/tanners-delight.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
+- [Worn Slashstrip Sandals](../../items/other/worn-slashstrip-sandals.md)
 
 ### Underwear
 
 - [Underwear](../../items/other/underwear.md)
 
-- [Klagga's Pants](https://bg3.wiki/wiki/Klagga's_Pants)
+- [Klagga's Pants](../../items/other/klaggas-pants.md)
 
 ## Character specific
 
@@ -157,149 +157,149 @@ Most items listed below are unique to the characters who start the game wearing 
 #### [Astarion](../../creatures/astarion.md)
 
 - [Astarion's Eccentric Clothing](https://bg3.wiki/wiki/Astarion's_Eccentric_Clothing)
-- [Astarion's Underwear](https://bg3.wiki/wiki/Astarion's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Astarion's Underwear](../../items/other/astarions-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
-#### [Gale](https://bg3.wiki/wiki/Gale)
+#### [Gale](../../creatures/gale.md)
 
-- [Gale's Austere Clothes](https://bg3.wiki/wiki/Gale's_Austere_Clothes)
-- [Netherese Briefs](https://bg3.wiki/wiki/Netherese_Briefs)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Gale's Austere Clothes](../../items/other/gales-austere-clothes.md)
+- [Netherese Briefs](../../items/other/netherese-briefs.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Halsin](../../creatures/halsin.md)
 
-- [Halsin's Grove Garments](https://bg3.wiki/wiki/Halsin's_Grove_Garments)
-- [Halsin's Underwear](https://bg3.wiki/wiki/Halsin's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Halsin's Grove Garments](../../items/other/halsins-grove-garments.md)
+- [Halsin's Underwear](../../items/other/halsins-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Jaheira](../../creatures/jaheira.md)
 
-- [Jaheira's Respectable Clothes](https://bg3.wiki/wiki/Jaheira's_Respectable_Clothes)
-- [Jaheira's Underwear](https://bg3.wiki/wiki/Jaheira's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Jaheira's Respectable Clothes](../../items/other/jaheiras-respectable-clothes.md)
+- [Jaheira's Underwear](../../items/other/jaheiras-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Lae'zel](../../creatures/laezel.md)
 
-- [Lae'zel's Clothes](https://bg3.wiki/wiki/Lae'zel's_Clothes)
-- [Lae'zel's Underwear](https://bg3.wiki/wiki/Lae'zel's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Lae'zel's Clothes](../../items/other/laezels-clothes.md)
+- [Lae'zel's Underwear](../../items/other/laezels-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Minsc](../../creatures/minsc.md)
 
-- [Minsc's Fantastical Relaxation Garb](https://bg3.wiki/wiki/Minsc's_Fantastical_Relaxation_Garb)
-- [Minsc's Underwear](https://bg3.wiki/wiki/Minsc's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Minsc's Fantastical Relaxation Garb](../../items/other/minscs-fantastical-relaxation-garb.md)
+- [Minsc's Underwear](../../items/other/minscs-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Minthara](../../creatures/minthara.md)
 
-- [Minthara's At-Ease Clothes](https://bg3.wiki/wiki/Minthara's_At-Ease_Clothes)
-- [Minthara's Underwear](https://bg3.wiki/wiki/Minthara's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Minthara's At-Ease Clothes](../../items/other/mintharas-at-ease-clothes.md)
+- [Minthara's Underwear](../../items/other/mintharas-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Karlach](../../creatures/karlach.md)
 
-- [Karlach's Infernal Trousers](https://bg3.wiki/wiki/Karlach's_Infernal_Trousers)
-- [Karlach's Underwear](https://bg3.wiki/wiki/Karlach's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Karlach's Infernal Trousers](../../items/other/karlachs-infernal-trousers.md)
+- [Karlach's Underwear](../../items/other/karlachs-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Shadowheart](../../creatures/shadowheart.md)
 
-- [Shadowheart's Clothes](https://bg3.wiki/wiki/Shadowheart's_Clothes)
-- [Shadowheart's Underwear](https://bg3.wiki/wiki/Shadowheart's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Shadowheart's Clothes](../../items/other/shadowhearts-clothes.md)
+- [Shadowheart's Underwear](../../items/other/shadowhearts-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 #### [Wyll](../../creatures/wyll.md)
 
-- [Wyll's Earthy Garb](https://bg3.wiki/wiki/Wyll's_Earthy_Garb)
-- [Wyll's Underwear](https://bg3.wiki/wiki/Wyll's_Underwear)
-- [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
+- [Wyll's Earthy Garb](../../items/other/wylls-earthy-garb.md)
+- [Wyll's Underwear](../../items/other/wylls-underwear.md)
+- [Tasteful Boots](../../items/other/tasteful-boots.md)
 
 ### Epilogue clothing
 
 #### Astarion
 
-- [Dandy's Dream Ensemble](https://bg3.wiki/wiki/Dandy's_Dream_Ensemble)
-- [Decadent Ensemble](https://bg3.wiki/wiki/Decadent_Ensemble)
-- [Decadent Slippers](https://bg3.wiki/wiki/Decadent_Slippers)
-- [Worn Shoes](https://bg3.wiki/wiki/Worn_Shoes)
+- [Dandy's Dream Ensemble](../../items/other/dandys-dream-ensemble.md)
+- [Decadent Ensemble](../../items/other/decadent-ensemble.md)
+- [Decadent Slippers](../../items/other/decadent-slippers.md)
+- [Worn Shoes](../../items/other/worn-shoes.md)
 
 #### Gale
 
-- [Embroidered Ensemble](https://bg3.wiki/wiki/Embroidered_Ensemble)
-- [Weave-Touched Robe](https://bg3.wiki/wiki/Weave-Touched_Robe)
-- [Elegant Slippers](https://bg3.wiki/wiki/Elegant_Slippers)
+- [Embroidered Ensemble](../../items/other/embroidered-ensemble.md)
+- [Weave-Touched Robe](../../items/other/weave-touched-robe.md)
+- [Elegant Slippers](../../items/other/elegant-slippers.md)
 
 #### Halsin
 
-- [Finely Crafted Ensemble](https://bg3.wiki/wiki/Finely_Crafted_Ensemble)
-- [Well-Worn Dress Shoes](https://bg3.wiki/wiki/Well-Worn_Dress_Shoes)
+- [Finely Crafted Ensemble](../../items/other/finely-crafted-ensemble.md)
+- [Well-Worn Dress Shoes](../../items/other/well-worn-dress-shoes.md)
 
 #### Jaheira
 
-- [Harper Finery](https://bg3.wiki/wiki/Harper_Finery)
-- [Lacey Garb](https://bg3.wiki/wiki/Lacey_Garb)
-- [Harper Boots](https://bg3.wiki/wiki/Harper_Boots)
-- [Thick Soled Shoes](https://bg3.wiki/wiki/Thick_Soled_Shoes)
+- [Harper Finery](../../items/other/harper-finery.md)
+- [Lacey Garb](../../items/other/lacey-garb.md)
+- [Harper Boots](../../items/other/harper-boots.md)
+- [Thick Soled Shoes](../../items/other/thick-soled-shoes.md)
 
 #### Karlach
 
-- [Hot Pants](https://bg3.wiki/wiki/Hot_Pants)
-- [The Devil-Crushers](https://bg3.wiki/wiki/The_Devil-Crushers)
+- [Hot Pants](../../items/other/hot-pants.md)
+- [The Devil-Crushers](../../items/other/the-devil-crushers.md)
 
 #### Lae'zel
 
-- [Nomad's Garb](https://bg3.wiki/wiki/Nomad's_Garb)
-- [Senja'si Finery](https://bg3.wiki/wiki/Senja'si_Finery)
-- [Nomad's Sandals](https://bg3.wiki/wiki/Nomad's_Sandals)
-- [Senja'si Boots](https://bg3.wiki/wiki/Senja'si_Boots)
+- [Nomad's Garb](../../items/other/nomads-garb.md)
+- [Senja'si Finery](../../items/other/senjasi-finery.md)
+- [Nomad's Sandals](../../items/other/nomads-sandals.md)
+- [Senja'si Boots](../../items/other/senjasi-boots.md)
 
 #### Minsc
 
-- [Prison Tatters](https://bg3.wiki/wiki/Prison_Tatters)
-- [Very Handsome Shirt](https://bg3.wiki/wiki/Very_Handsome_Shirt)
-- [Boots of Butt-Kicking](https://bg3.wiki/wiki/Boots_of_Butt-Kicking)
+- [Prison Tatters](../../items/other/prison-tatters.md)
+- [Very Handsome Shirt](../../items/other/very-handsome-shirt.md)
+- [Boots of Butt-Kicking](../../items/other/boots-of-butt-kicking.md)
 
 #### Minthara
 
-- [Cut-Throat Leather Ensemble](https://bg3.wiki/wiki/Cut-Throat_Leather_Ensemble)
-- [Moonlit Ensemble](https://bg3.wiki/wiki/Moonlit_Ensemble)
-- [Moonlit Slippers](https://bg3.wiki/wiki/Moonlit_Slippers)
-- [Deadly Dress Shoes](https://bg3.wiki/wiki/Deadly_Dress_Shoes)
+- [Cut-Throat Leather Ensemble](../../items/other/cut-throat-leather-ensemble.md)
+- [Moonlit Ensemble](../../items/other/moonlit-ensemble.md)
+- [Moonlit Slippers](../../items/other/moonlit-slippers.md)
+- [Deadly Dress Shoes](../../items/other/deadly-dress-shoes.md)
 
 #### Shadowheart
 
-- [Dusky Ensemble](https://bg3.wiki/wiki/Dusky_Ensemble)
-- [Robes of the New Moon](https://bg3.wiki/wiki/Robes_of_the_New_Moon)
-- [Metallic Boots (Epilogue)](https://bg3.wiki/wiki/Metallic_Boots_(Epilogue))
-- [Selûnite Slippers](https://bg3.wiki/wiki/Sel%C3%BBnite_Slippers)
+- [Dusky Ensemble](../../items/other/dusky-ensemble.md)
+- [Robes of the New Moon](../../items/other/robes-of-the-new-moon.md)
+- [Metallic Boots (Epilogue)](../../items/other/metallic-boots-epilogue.md)
+- [Selûnite Slippers](../../items/other/selunite-slippers.md)
 
 #### Wyll
 
-- [Duke's Magnificent Raiments](https://bg3.wiki/wiki/Duke's_Magnificent_Raiments)
-- [The Blade's Padded Armour](https://bg3.wiki/wiki/The_Blade's_Padded_Armour)
-- [Duke's Formal Footwear](https://bg3.wiki/wiki/Duke's_Formal_Footwear)
-- [Well-Cobbled Boots](https://bg3.wiki/wiki/Well-Cobbled_Boots)
+- [Duke's Magnificent Raiments](../../items/other/dukes-magnificent-raiments.md)
+- [The Blade's Padded Armour](../../items/other/the-blades-padded-armour.md)
+- [Duke's Formal Footwear](../../items/other/dukes-formal-footwear.md)
+- [Well-Cobbled Boots](../../items/other/well-cobbled-boots.md)
 
 #### The Dark Urge
 
-- [Grubby Ochre Clothes (Dark Urge)](https://bg3.wiki/wiki/Grubby_Ochre_Clothes_(Dark_Urge))
+- [Grubby Ochre Clothes (Dark Urge)](../../items/other/grubby-ochre-clothes-dark-urge.md)
 
 #### Other
 
-- [Brocade Ensemble](https://bg3.wiki/wiki/Brocade_Ensemble)
-- [Frilly Outfit](https://bg3.wiki/wiki/Frilly_Outfit)
-- [Glittering Garb](https://bg3.wiki/wiki/Glittering_Garb)
-- [Grubby Ochre Clothes](https://bg3.wiki/wiki/Grubby_Ochre_Clothes)
-- [Tasteful Suit](https://bg3.wiki/wiki/Tasteful_Suit)
-- [Basket Shoe](https://bg3.wiki/wiki/Basket_Shoe)
-- [Brocade Booties](https://bg3.wiki/wiki/Brocade_Booties)
-- [Glittering Slippers](https://bg3.wiki/wiki/Glittering_Slippers)
-- [Simple Sandals](https://bg3.wiki/wiki/Simple_Sandals)
-- [Tasteful Boots (Epilogue)](https://bg3.wiki/wiki/Tasteful_Boots_(Epilogue))
+- [Brocade Ensemble](../../items/other/brocade-ensemble.md)
+- [Frilly Outfit](../../items/other/frilly-outfit.md)
+- [Glittering Garb](../../items/other/glittering-garb.md)
+- [Grubby Ochre Clothes](../../items/other/grubby-ochre-clothes.md)
+- [Tasteful Suit](../../items/other/tasteful-suit.md)
+- [Basket Shoe](../../items/other/basket-shoe.md)
+- [Brocade Booties](../../items/other/brocade-booties.md)
+- [Glittering Slippers](../../items/other/glittering-slippers.md)
+- [Simple Sandals](../../items/other/simple-sandals.md)
+- [Tasteful Boots (Epilogue)](../../items/other/tasteful-boots-epilogue.md)
 
 ## Digital Deluxe Exclusive / Twitch Drops
 
-- [Channeler's Trunks](https://bg3.wiki/wiki/Channeler's_Trunks)
-- [Chatterbox's Tabard](https://bg3.wiki/wiki/Chatterbox's_Tabard)
-- [Periwinkle Undergarments](https://bg3.wiki/wiki/Periwinkle_Undergarments)
-- [Streamhopper Loafers](https://bg3.wiki/wiki/Streamhopper_Loafers)
+- [Channeler's Trunks](../../items/other/channelers-trunks.md)
+- [Chatterbox's Tabard](../../items/other/chatterboxs-tabard.md)
+- [Periwinkle Undergarments](../../items/other/periwinkle-undergarments.md)
+- [Streamhopper Loafers](../../items/other/streamhopper-loafers.md)

@@ -62,4 +62,4 @@ Every tip and edge on this elaborate sword is sharpened to a deadly perfection.
 
 ## Where to find
 
-- [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass): Carried by [Gish For'reth](https://bg3.wiki/wiki/For'reth), member of the githyanki patrol X: -143 Y: 562
+- [Mountain Pass](../../locations/mountain-pass.md): Carried by [Gish For'reth](../../creatures/forreth.md), member of the githyanki patrol X: -143 Y: 562

@@ -30,7 +30,7 @@ The metal bolted to the helmet's forehead is engraved with a faded script. Thoug
 - Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 70 gp

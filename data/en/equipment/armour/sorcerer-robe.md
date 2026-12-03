@@ -51,7 +51,7 @@ Neat leather bands keep the trailing cloth secure. Singed sleeves are a liabilit
 ## Where to find
 
 - [Nautiloid](../../locations/nautiloid.md): Starting clothing for [Wild Magic](../../classes/subclasses/wild-magic-sorcerer-subclass.md) sorcerers
-- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection)
+- [Sorcerous Sundries](../../locations/sorcerous-sundries.md) X: -14 Y: -72: Sold by [Lorroakan's Projection](../../creatures/lorroakans-projection.md)
 
 # Variant
 

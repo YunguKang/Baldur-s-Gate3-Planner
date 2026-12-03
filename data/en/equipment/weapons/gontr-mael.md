@@ -82,11 +82,11 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -1952 Y: 206: Carried by the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) in the Control Centre
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -1952 Y: 206: Carried by the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md) in the Control Centre
 
 ## Notes
 
-- Does not drop if the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) is killed by the [Atrophied](../../conditions/atrophied.md) condition.
+- Does not drop if the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md) is killed by the [Atrophied](../../conditions/atrophied.md) condition.
 
 *Notes included from [Promised Victory](../../features/passive/promised-victory.md):*
 

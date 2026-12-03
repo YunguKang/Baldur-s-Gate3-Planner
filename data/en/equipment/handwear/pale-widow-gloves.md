@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Pale Widow Gloves are a pair of [Gloves](https://bg3.wiki/wiki/Handwear) that grant the wearer the spells [Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands), [Pulling Web](https://bg3.wiki/wiki/Pulling_Web), and [Web](https://bg3.wiki/wiki/Web).
+Pale Widow Gloves are a pair of [Gloves](../other/handwear.md) that grant the wearer the spells [Ensnaring Strands](../../spells/level-1/ensnaring-strands.md), [Pulling Web](../../spells/level-0/pulling-web.md), and [Web](../../spells/level-2/web.md).
 
-While many [drow](https://bg3.wiki/wiki/Drow) revere arachnids, there is undoubtedly a degree of emulation at work in the case of certain loathsome sects - look no further than the spiderlike coldness of the [Lolthite](https://bg3.wiki/wiki/Lolth) community for proof of this mimicry.
+While many [drow](../../races/drow.md) revere arachnids, there is undoubtedly a degree of emulation at work in the case of certain loathsome sects - look no further than the spiderlike coldness of the [Lolthite](../../creatures/lolth.md) community for proof of this mimicry.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 450 gp
@@ -38,12 +38,12 @@ While many [drow](https://bg3.wiki/wiki/Drow) revere arachnids, there is undoubt
 
 The wearer of this item gains:
 
-- **[Ensnaring Strands](https://bg3.wiki/wiki/Ensnaring_Strands) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ensnaring Strands](../../spells/level-1/ensnaring-strands.md) (Action)**: Cast as a level 1 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Pulling Web](https://bg3.wiki/wiki/Pulling_Web) (Action)**: Cast as a cantrip (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Pulling Web](../../spells/level-0/pulling-web.md) (Action)**: Cast as a cantrip (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Web](https://bg3.wiki/wiki/Web) (Action + Level 2 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Web](../../spells/level-2/web.md) (Action + Level 2 Spell Slot)**: Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Notes
 
-- This item appears in an [unused](https://bg3.wiki/wiki/Cut_and_unimplemented_content) treasure table intended for [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers): `MOO_InfernalTrader_SpecialStock`.
+- This item appears in an [unused](../../meta/cut-and-unimplemented-content.md) treasure table intended for [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md): `MOO_InfernalTrader_SpecialStock`.

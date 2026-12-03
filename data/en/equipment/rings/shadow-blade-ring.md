@@ -24,7 +24,7 @@ uids:
 
 Shadow Blade Ring is an uncommon [Ring](../other/rings.md) that grants its wearer the ability to cast [Shadow Blade](../../spells/level-2/shadow-blade.md). It is a reward for completing the quest [Find Arabella's Parents](../../quests/find-arabellas-parents.md).
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Long ago in a foreboding realm called Hammergrim, Deep Duerra, daughter of the dour god Laduguer, sired a great many heirs to her twisted corundum throne.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. Long ago in a foreboding realm called Hammergrim, Deep Duerra, daughter of the dour god Laduguer, sired a great many heirs to her twisted corundum throne.
 
 ## Properties
 

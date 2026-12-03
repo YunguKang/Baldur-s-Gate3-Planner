@@ -22,7 +22,7 @@ uids:
 
 # Devilfoil Mask
 
-A **Devilfoil Mask** is a common [Helmet](../other/headwear.md) worn by [Merregons](https://bg3.wiki/wiki/Merregon_Legionnaire) that increases the wearer's [Strength](../../core-rules/abilities/strength.md) by 1 and decreases the wearer's [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) by 1 per nearby mask.
+A **Devilfoil Mask** is a common [Helmet](../other/headwear.md) worn by [Merregons](../../creatures/merregon-legionnaire.md) that increases the wearer's [Strength](../../core-rules/abilities/strength.md) by 1 and decreases the wearer's [Intelligence](../../core-rules/abilities/intelligence.md), [Wisdom](../../core-rules/abilities/wisdom.md), and [Charisma](../../core-rules/abilities/charisma.md) by 1 per nearby mask.
 
 Beneath a layer of dust, the mask still gleams. An innocent smile and wide, searching eyes - seeking its own kind.
 
@@ -49,16 +49,16 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -620 Y: 325: On a table near [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn), at the Dig Site
-- [Grymforge](../../locations/grymforge.md) X: -666 Y: 464: On the ground at the foot of a staircase by [Skarjall](https://bg3.wiki/wiki/Skarjall), behind a wall of rubble
-- [Grymforge](../../locations/grymforge.md) X: -574 Y: 380: On an altar guarded by a [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire) and [Hellsboars](https://bg3.wiki/wiki/Hellsboar_(creature))
-- [Grymforge](../../locations/grymforge.md) X: -574 Y: 380: Carried by the [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire)
+- [Grymforge](../../locations/grymforge.md) X: -620 Y: 325: On a table near [Sergeant Thrinn](../../creatures/elenna-thrinn.md), at the Dig Site
+- [Grymforge](../../locations/grymforge.md) X: -666 Y: 464: On the ground at the foot of a staircase by [Skarjall](../../creatures/skarjall.md), behind a wall of rubble
+- [Grymforge](../../locations/grymforge.md) X: -574 Y: 380: On an altar guarded by a [Merregon Legionnaire](../../creatures/merregon-legionnaire.md) and [Hellsboars](../../creatures/hellsboar-creature.md)
+- [Grymforge](../../locations/grymforge.md) X: -574 Y: 380: Carried by the [Merregon Legionnaire](../../creatures/merregon-legionnaire.md)
 
 ## Notes
 
-- When first picked up, the character doing so can pass a DC 10 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md) to identify it as a mask for a [Merregon](https://bg3.wiki/wiki/Merregon_Legionnaire).
+- When first picked up, the character doing so can pass a DC 10 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md) to identify it as a mask for a [Merregon](../../creatures/merregon-legionnaire.md).
 - As four of these masks are available relatively early in the game, they can, if worn by all party members, be used to raise the [Strength](../../core-rules/abilities/strength.md) of those wearing them by 3.
-- Devilfoil Masks can be crafted into [Orthon Explosives](https://bg3.wiki/wiki/Orthon_Explosive) by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md) while at the [Last Light Inn](../../locations/last-light-inn.md).
+- Devilfoil Masks can be crafted into [Orthon Explosives](../../items/consumables/orthon-explosive.md) by [Dammon](../../creatures/dammon.md) in [Act Two](../../quests/acts/act-two.md) while at the [Last Light Inn](../../locations/last-light-inn.md).
 - These masks work well in conjunction with the [Tavern Brawler](../../features/passive/tavern-brawler.md) feat.
 - During the [Self-Same Trial](../../locations/gauntlet-of-shar.md), any party members wearing the Devilfoil Mask will have their clone wearing a mask as well. These masks will stack with the party's masks as well as their own, causing every party member *and* their copy to receive the [Infernal Legion](../../conditions/infernal-legion-condition.md) buff. In this case, the buff can increase Strength by as much as 7, and decrease Intelligence, Wisdom, and Charisma by the same amount.
 

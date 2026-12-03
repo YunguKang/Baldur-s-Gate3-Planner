@@ -48,13 +48,13 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn](../../locations/last-light-inn.md) X: -28 Y: 170: Carried by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) in [Dammon's](../../creatures/dammon.md) blacksmith in [Act Two](../../quests/acts/act-two.md)
-- [Rivington](../../locations/rivington.md) X: 38 Y: -149: Carried by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) on a hill west of the requisitioned barn at the beginning of [Act Three](../../quests/acts/act-three.md)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -28 Y: 170: Carried by the [Strange Ox](../../creatures/strange-ox.md) in [Dammon's](../../creatures/dammon.md) blacksmith in [Act Two](../../quests/acts/act-two.md)
+- [Rivington](../../locations/rivington.md) X: 38 Y: -149: Carried by the [Strange Ox](../../creatures/strange-ox.md) on a hill west of the requisitioned barn at the beginning of [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-- Slaying the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) at the [Druid Grove](../../locations/emerald-grove.md) will only reward the [Shapeshifter's Boon Ring](../rings/shapeshifters-boon-ring.md), because it does not have the Hat of Fire Acuity until reaching the [Last Light Inn](../../locations/last-light-inn.md) at the beginning of [Act Two](../../quests/acts/act-two.md).
-- Killing the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) will prevent summoning them during the [Gather Your Allies](../../quests/gather-your-allies-quest.md) quest in Act 3. However, there is no other way to acquire this hat.
+- Slaying the [Strange Ox](../../creatures/strange-ox.md) at the [Druid Grove](../../locations/emerald-grove.md) will only reward the [Shapeshifter's Boon Ring](../rings/shapeshifters-boon-ring.md), because it does not have the Hat of Fire Acuity until reaching the [Last Light Inn](../../locations/last-light-inn.md) at the beginning of [Act Two](../../quests/acts/act-two.md).
+- Killing the [Strange Ox](../../creatures/strange-ox.md) will prevent summoning them during the [Gather Your Allies](../../quests/gather-your-allies-quest.md) quest in Act 3. However, there is no other way to acquire this hat.
 
 ## Bugs
 

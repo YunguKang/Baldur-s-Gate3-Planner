@@ -39,7 +39,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 80 Y: -96: In gilded chest in the southeast, near an ambush of [Shadow-Cursed Needle Blights](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight) and [Shadow-Cursed Vine Blights](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 80 Y: -96: In gilded chest in the southeast, near an ambush of [Shadow-Cursed Needle Blights](../../creatures/shadow-cursed-needle-blight.md) and [Shadow-Cursed Vine Blights](../../creatures/shadow-cursed-vine-blight.md)
 
 ## Notes
 

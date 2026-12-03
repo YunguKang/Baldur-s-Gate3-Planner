@@ -56,7 +56,7 @@ Though shiny and recently polished, dried blood still fills the deepest crevices
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Thrown](../weapon-properties/thrown.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 280 gp
@@ -83,7 +83,7 @@ Though shiny and recently polished, dried blood still fills the deepest crevices
 *Notes included from [The Scourge Mistress' Bane](../../features/passive/the-scourge-mistress-bane.md):*
 
 - The [Bane](../../conditions/bane-condition.md) condition applied by this weapon is the same as the [Bane](../../spells/level-1/bane-spell.md) spell and does not stack.
-- Because of the bug listed below, the Battle Master Fighter's [Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) applies this debuff to every target within the cone's area of effect, hit or miss.
+- Because of the bug listed below, the Battle Master Fighter's [Sweeping Attack](../../features/actions/sweeping-attack.md) applies this debuff to every target within the cone's area of effect, hit or miss.
 - Many situations increase the self-damage dealt by this passive feature:
   - The [Savage Attacker](../../features/passive/savage-attacker.md) feat results in secondary damage being re-rolled higher.
   - A critical hit with this axe doubles the self-damage.

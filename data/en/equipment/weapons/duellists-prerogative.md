@@ -43,7 +43,7 @@ properties:
 
 Duellist's Prerogative is a legendary +3 [Rapier](../other/rapiers.md) that grants the wielder a greater chance of critical hits, and an extra [reaction](../../core-rules/resources.md) provided their off-hand is empty. The wielder can also use a reaction to grant additional Necrotic damage on a hit.
 
-A blade gifted to [Lora](https://bg3.wiki/wiki/Lora_Bergauz) by her own mother, Lenore the Fleet. When challenged to duels, Lenore's opponents assumed she had received this nickname from some naval exploit. They found out how wrong they were when her blade blurred faster than the eye could follow.
+A blade gifted to [Lora](../../creatures/lora-bergauz.md) by her own mother, Lenore the Fleet. When challenged to duels, Lenore's opponents assumed she had received this nickname from some naval exploit. They found out how wrong they were when her blade blurred faster than the eye could follow.
 
 ## Properties
 
@@ -89,13 +89,13 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Lora's House](https://bg3.wiki/wiki/Lora's_House) X: -65 Y: -89: Reward from [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) for completing the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Lora's House](../../locations/loras-house.md) X: -65 Y: -89: Reward from [Lora Bergauz](../../creatures/lora-bergauz.md) for completing the quest [Save Vanra](../../quests/save-vanra.md)
 
 ## Notes
 
 - Wielding an off-hand weapon *or* a shield disables Elegant Duellist and Dueller's Enthusiasm.
-- Lora does *not* reward the party with the Duelist's Prerogative if the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra) is not picked up prior to freeing Vanra from the [Hag's Lair](../../locations/the-blushing-mermaid.md); she must first be spoken with at the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) to receive this item.
-- Although Challenge to Duel is described as a spell and not as a weapon action, it still receives a bonus from the [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre) passive feature.
+- Lora does *not* reward the party with the Duelist's Prerogative if the quest [Save Vanra](../../quests/save-vanra.md) is not picked up prior to freeing Vanra from the [Hag's Lair](../../locations/the-blushing-mermaid.md); she must first be spoken with at the [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md) to receive this item.
+- Although Challenge to Duel is described as a spell and not as a weapon action, it still receives a bonus from the [Heightened Manoeuvre](../../features/passive/heightened-manoeuvre.md) passive feature.
 
 *Notes included from [Elegant Duellist](../../features/passive/elegant-duellist.md):*
 

@@ -40,7 +40,7 @@ No sooner does blood speck the armour than it's absorbed, as if sustaining somet
 - [Clothing](clothing.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1.8 kg (3.6 lb)
 - Price: 250 gp
@@ -57,7 +57,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Underdark](../../locations/underdark.md): in the [Bulette](https://bg3.wiki/wiki/Bulette_(creature))
+- [Underdark](../../locations/underdark.md): in the [Bulette](../../creatures/bulette-creature.md)
 
 ## Bugs
 

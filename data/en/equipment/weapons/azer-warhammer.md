@@ -85,4 +85,4 @@ This weapon also grants the following:
 
 ## Bugs
 
-- Although intended to be inaccessible to players, this weapon can be obtained by summoning an [Azer](../../races/azer.md) with [Conjure Minor Elemental: Azer](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Azer), getting the Azer arrested, and then taking the confiscated weapon from the equipment chest in jail.
+- Although intended to be inaccessible to players, this weapon can be obtained by summoning an [Azer](../../races/azer.md) with [Conjure Minor Elemental: Azer](../../spells/level-4/conjure-minor-elemental-azer.md), getting the Azer arrested, and then taking the confiscated weapon from the equipment chest in jail.

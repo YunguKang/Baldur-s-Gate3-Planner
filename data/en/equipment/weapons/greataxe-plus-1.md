@@ -65,9 +65,9 @@ A small prayer decorates the hilt of this axe. It resonates in your head when yo
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)
 - [The Risen Road](../../locations/the-risen-road.md): On a rack in the hidden room in the cellar of the [Risen Road Toll House](../../locations/the-risen-road.md)
-- [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse): Carried by [Adventurer Rosanna](https://bg3.wiki/wiki/Rosanna) X: -8 Y: 76
+- [Fraygo's Flophouse](../../locations/fraygos-flophouse.md): Carried by [Adventurer Rosanna](../../creatures/rosanna.md) X: -8 Y: 76
 
 ## Notes
 

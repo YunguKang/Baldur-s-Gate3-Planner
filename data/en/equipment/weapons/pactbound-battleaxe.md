@@ -75,7 +75,7 @@ A summonable battleaxe granted by a warlock's patron. Its surface crackles with 
 
 ## Where to find
 
-- Summoned via Warlock's [Pact of the Blade: Battleaxe](https://bg3.wiki/wiki/Pact_of_the_Blade:_Battleaxe)
+- Summoned via Warlock's [Pact of the Blade: Battleaxe](../../features/actions/pact-of-the-blade-battleaxe.md)
 
 ## Bugs
 

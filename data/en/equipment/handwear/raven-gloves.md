@@ -20,13 +20,13 @@ uids:
 
 # Raven Gloves
 
-Raven Gloves are rare [Gloves](https://bg3.wiki/wiki/Gloves) that allow the wearer to summon a Raven.
+Raven Gloves are rare [Gloves](../other/handwear.md) that allow the wearer to summon a Raven.
 
 Dark and suitably moody, these gloves are perfect for wearing while thinking about poetry.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp
@@ -36,8 +36,8 @@ Dark and suitably moody, these gloves are perfect for wearing while thinking abo
 
 The wearer of this item gains:
 
-- **[Summon Quothe the Raven](https://bg3.wiki/wiki/Summon_Quothe_the_Raven) (Action)**: Summon a raven familiar that can Blind enemies with its beak. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Summon Quothe the Raven](../../spells/level-3/summon-quothe-the-raven.md) (Action)**: Summon a raven familiar that can Blind enemies with its beak. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: 126 Y: 106: Given by [He Who Was](https://bg3.wiki/wiki/He_Who_Was) as a reward for completing the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked)
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: 126 Y: 106: Given by [He Who Was](../../creatures/he-who-was.md) as a reward for completing the quest [Punish the Wicked](../../quests/punish-the-wicked.md)

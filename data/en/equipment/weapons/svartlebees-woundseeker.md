@@ -71,13 +71,13 @@ Wielded by Svartlebee The Custodian, so named because he had the following reput
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -66 Y: 609: Carried by [Gauntlet Yeva](../../creatures/yeva.md)
-- [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre) X: 677 Y: 15: If she is still alive, carried by [Gauntlet Yeva](../../creatures/yeva.md) after being freed from her pod
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -66 Y: 609: Carried by [Gauntlet Yeva](../../creatures/yeva.md)
+- [Tadpoling Centre](../../locations/tadpoling-centre.md) X: 677 Y: 15: If she is still alive, carried by [Gauntlet Yeva](../../creatures/yeva.md) after being freed from her pod
 
 ## Notes
 
-- Upon first approaching [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), Yeva's sword must be acquired before any zone or fast travel (e.g., by [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle) or going to [camp](../../locations/campsite.md)). If the party visit the area again after travelling to a different zone, Yeva will be gone.
-- In the Tadpoling Centre in [Act Two](../../quests/acts/act-two.md). One method to keep her non-hostile is to use a [disarming](https://bg3.wiki/wiki/Disarming) action on her during the fight where she appears. As long as she is not killed, she remains an ally.
+- Upon first approaching [Waukeen's Rest](../../locations/waukeens-rest.md), Yeva's sword must be acquired before any zone or fast travel (e.g., by [waypoint](../../core-rules/ancient-sigil-circle.md) or going to [camp](../../locations/campsite.md)). If the party visit the area again after travelling to a different zone, Yeva will be gone.
+- In the Tadpoling Centre in [Act Two](../../quests/acts/act-two.md). One method to keep her non-hostile is to use a [disarming](../../core-rules/disarming.md) action on her during the fight where she appears. As long as she is not killed, she remains an ally.
 
 *Notes included from [Deepen the Wound](../../features/passive/deepen-the-wound.md):*
 

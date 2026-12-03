@@ -118,4 +118,4 @@ Innumerable whetstones have rendered this sword's blade nearly paper-thin.
 ## Notes
 
 - This greatsword is less common than than the primary variant.
-- Both versions of this greatsword can be used to create the [Sussur Greatsword](sussur-greatsword.md) as part of [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon).
+- Both versions of this greatsword can be used to create the [Sussur Greatsword](sussur-greatsword.md) as part of [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md).

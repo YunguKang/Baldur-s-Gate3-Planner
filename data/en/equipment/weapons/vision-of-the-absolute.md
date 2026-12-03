@@ -73,9 +73,9 @@ The tip of this spear strikes unerringly toward its target's eyes.
 
 ## Where to find
 
-- [Wilderness](https://bg3.wiki/wiki/Wilderness): Created by [combining](../../core-rules/combining.md):
-  - [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear) - carried by [Edowin](../../creatures/edowin.md) in the [Forest](https://bg3.wiki/wiki/Forest) west of the [Druid Grove](../../locations/emerald-grove.md) at X: 136 Y: 446
-  - [Head of a Broken Spear](https://bg3.wiki/wiki/Head_of_a_Broken_Spear) - carried by the [Owlbear mother](../../creatures/owlbear.md) in the [Owlbear Nest](../../locations/owlbear-nest.md)
+- [Wilderness](../../locations/wilderness.md): Created by [combining](../../core-rules/combining.md):
+  - [Shaft of a Broken Spear](../../items/other/shaft-of-a-broken-spear.md) - carried by [Edowin](../../creatures/edowin.md) in the [Forest](../../locations/forest.md) west of the [Druid Grove](../../locations/emerald-grove.md) at X: 136 Y: 446
+  - [Head of a Broken Spear](../../items/other/head-of-a-broken-spear.md) - carried by the [Owlbear mother](../../creatures/owlbear.md) in the [Owlbear Nest](../../locations/owlbear-nest.md)
 
 ## Notes
 

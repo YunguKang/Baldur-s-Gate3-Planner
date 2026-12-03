@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -49 Y: 36: Carried by [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha) in a cursed camp north of the ruined pottery
+- [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -49 Y: 36: Carried by [Shadow Mastiff Alpha](../../creatures/shadow-mastiff-alpha.md) in a cursed camp north of the ruined pottery
 
 ## Notes
 

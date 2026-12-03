@@ -69,4 +69,4 @@ Concussive energy thumps like a mighty heartbeat from this pike.
 
 ## Where to find
 
-- [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) X: -1393 Y: 56: On a coffin in the center of the tomb
+- [Ancient Lair](../../locations/ancient-lair.md) X: -1393 Y: 56: On a coffin in the center of the tomb

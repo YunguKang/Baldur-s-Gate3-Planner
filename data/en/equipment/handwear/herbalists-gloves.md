@@ -29,10 +29,10 @@ The leather smells faintly of herbs, as if washed in a herbal bath.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -42,14 +42,14 @@ The leather smells faintly of herbs, as if washed in a herbal bath.
 
 The wearer of this item gains:
 
-- **[Cleansing Touch](https://bg3.wiki/wiki/Cleansing_Touch)**: If the wearer heals a [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) creature, it is no longer poisoned.
+- **[Cleansing Touch](../../features/passive/cleansing-touch.md)**: If the wearer heals a [Poisoned](../../conditions/technical/poisoned-status-group.md) creature, it is no longer poisoned.
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: -55 Y: -93: Sold by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: -55 Y: -93: Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Underdark](../../locations/underdark.md)
 
 ## Notes
 
-*Notes included from [Cleansing Touch](https://bg3.wiki/wiki/Cleansing_Touch):*
+*Notes included from [Cleansing Touch](../../features/passive/cleansing-touch.md):*
 
-- Cleansing Touch cures all conditions in the [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) status group, not just the [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) condition.
+- Cleansing Touch cures all conditions in the [Poisoned](../../conditions/technical/poisoned-status-group.md) status group, not just the [Poisoned](../../conditions/poisoned.md) condition.

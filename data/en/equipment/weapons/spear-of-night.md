@@ -74,7 +74,7 @@ properties:
 ## Notes
 
 - Acquiring the weapon grants the inspiration [Made of Shadows](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
-- This item is critical to the quest [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar) and [Shadowheart](../../creatures/shadowheart.md) turns hostile if the party attempt to enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) without it.
+- This item is critical to the quest [The Chosen of Shar](../../quests/the-chosen-of-shar.md) and [Shadowheart](../../creatures/shadowheart.md) turns hostile if the party attempt to enter the [Shadowfell](../../locations/shadowfell.md) without it.
   - Depending on the choices made in the quest, this item is replaced by one of the following:
     - [Selûne's Spear of Night](selunes-spear-of-night.md)
     - [Shar's Spear of Evening](shars-spear-of-evening.md)

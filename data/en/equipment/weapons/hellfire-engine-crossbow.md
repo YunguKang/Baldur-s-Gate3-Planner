@@ -42,7 +42,7 @@ properties:
 
 Hellfire Engine Crossbow is a very rare +2 [Heavy Crossbow](../other/heavy-crossbows.md). It grants the [Lightning Arrow](../../spells/level-3/lightning-arrow.md) spell and can pull targets with the [Reposition Malefactor](../../features/actions/reposition-malefactor.md) weapon action.
 
-'Trundling, mashing, mincing, crushing, grinding, blasting, biting! Hear their peeling thunder, their roaring flames, their clicking, whirring, metallic melody, and know that the hellfire engines of [Avernus](https://bg3.wiki/wiki/Avernus) are on the move!' - Edict in [Elturel](https://bg3.wiki/wiki/Elturel)
+'Trundling, mashing, mincing, crushing, grinding, blasting, biting! Hear their peeling thunder, their roaring flames, their clicking, whirring, metallic melody, and know that the hellfire engines of [Avernus](../../locations/avernus.md) are on the move!' - Edict in [Elturel](../../lore/elturel.md)
 
 ## Properties
 
@@ -80,9 +80,9 @@ This weapon also grants the following:
 ## Where to find
 
 - [Steel Watch Foundry](../../locations/steel-watch-foundry.md): Created by [combining](../../core-rules/combining.md) the following components at the workbench located at X: -325 Y: -134, by the stairway on the main floor in the Security Office:
-  - [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint) - on a desk at X: -333 Y: -157 on the main floor of the Steel Watch Foundry
-  - [Targeting Module](https://bg3.wiki/wiki/Targeting_Module) - on a table at X: -307 Y: -157, next to the plaque labeled "Watcher Targeting Module" on the main floor of the Steel Watch Foundry
-  - [Steel Watcher Arm](https://bg3.wiki/wiki/Steel_Watcher_Arm) - on a table at X: -280 Y: -165, next to the plaque labeled "Steel Watcher Arm Unit" on the main floor of the Steel Watch Foundry
+  - [Watcher Crossbow Blueprint](../../items/books/watcher-crossbow-blueprint.md) - on a desk at X: -333 Y: -157 on the main floor of the Steel Watch Foundry
+  - [Targeting Module](../../items/other/targeting-module.md) - on a table at X: -307 Y: -157, next to the plaque labeled "Watcher Targeting Module" on the main floor of the Steel Watch Foundry
+  - [Steel Watcher Arm](../../items/other/steel-watcher-arm.md) - on a table at X: -280 Y: -165, next to the plaque labeled "Steel Watcher Arm Unit" on the main floor of the Steel Watch Foundry
 
 ## Notes
 
@@ -97,7 +97,7 @@ This weapon also grants the following:
 
 - Since this attack does not involve an attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
   - [Arcane Synergy](https://bg3.wiki/wiki/Arcane_Synergy_(Condition))
-  - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+  - [Gloves of Archery](../handwear/gloves-of-archery.md)
   - [Hunter's Mark](../../spells/level-1/hunters-mark.md)
   - [Sharpshooter: All In](../../features/passive/sharpshooter-all-in.md)
   - [Titanstring Bow](titanstring-bow.md)

@@ -61,7 +61,7 @@ Though blood and age have rusted the mechanism, a good twist can still make the 
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing): Carried by [Sister Clara](https://bg3.wiki/wiki/Clara)
+- [House of Healing](../../locations/house-of-healing.md): Carried by [Sister Clara](../../creatures/clara.md)
 
 ## Bugs
 

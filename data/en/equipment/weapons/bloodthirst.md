@@ -46,7 +46,7 @@ properties:
 
 # Bloodthirst
 
-> For the condition used by Gnolls, see [Bloodthirst (condition)](https://bg3.wiki/wiki/Bloodthirst_(condition)).
+> For the condition used by Gnolls, see [Bloodthirst (condition)](../../conditions/bloodthirst-condition.md).
 
 Bloodthirst is a legendary +2 [Dagger](dagger.md) wielded by [Orin](../../creatures/orin.md) which makes critical hits more likely. Also, depending on which hand this weapon is equipped on, it can either make targets vulnerable to Piercing or more likely to be hit.
 
@@ -104,11 +104,11 @@ The Lord of Murder wasn't always a lord. He was once just a petty killer. When [
 
 ## Where to find
 
-- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
+- [Bhaal Temple](../../locations/bhaal-temple.md) X: 61 Y: 1004: Carried by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](../../quests/get-orins-netherstone.md)
 
 ## Notes
 
-- After looting [Netherstone-Pommelled Bloodthirst](netherstone-pommelled-bloodthirst.md) from [Orin's](../../creatures/orin.md) remains, the game automatically separates it into two new items in the interacting party member's inventory: [Orin's Netherstone](https://bg3.wiki/wiki/Orin's_Netherstone) and *Bloodthirst*.
+- After looting [Netherstone-Pommelled Bloodthirst](netherstone-pommelled-bloodthirst.md) from [Orin's](../../creatures/orin.md) remains, the game automatically separates it into two new items in the interacting party member's inventory: [Orin's Netherstone](../../items/other/orins-netherstone.md) and *Bloodthirst*.
 
 *Notes included from [Improved Critical](../../features/passive/improved-critical.md):*
 

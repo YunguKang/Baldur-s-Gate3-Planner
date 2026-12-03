@@ -39,4 +39,4 @@ Though time has tarnished this armour's metal and cracked its leather, the black
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -657 Y: 425: On a pair of skeletons past the [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9)
+- [Grymforge](../../locations/grymforge.md) X: -657 Y: 425: On a pair of skeletons past the [Elder Rothé](../../creatures/elder-rothe.md)

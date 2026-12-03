@@ -34,4 +34,4 @@ This wizardly hat has a little embroidered rabbit inside its lining - the rabbit
 ## Where to find
 
 - Found as random loot throughout the game.
-- This item can be found in a [Backpack](https://bg3.wiki/wiki/Backpack) on the [Ravaged Beach](../../locations/ravaged-beach.md).
+- This item can be found in a [Backpack](../../items/other/backpack.md) on the [Ravaged Beach](../../locations/ravaged-beach.md).

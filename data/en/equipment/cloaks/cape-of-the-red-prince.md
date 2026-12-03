@@ -34,10 +34,10 @@ A noble warrior's cloak, woven in the heart of an ancient empire.
 
 ## Where to find
 
-- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](../../items/other/travellers-chest.md) at the [Campsite](../../locations/campsite.md)
+- In the [Peculiar Clothing Chest](../../items/other/peculiar-clothing-chest.md) in the [Traveller's Chest](../../items/other/travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Notes
 
 - Cape of the Red Prince is a [reference](https://bg3.wiki/wiki/Cultural_References) to *Divinity: Original Sin II*. It matches the iconic garb of the Lizard origin character, The Red Prince.
-- This item is exclusive to the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade), alongside other cosmetic items themed around *Divinity: Original Sin II*.
+- This item is exclusive to the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md), alongside other cosmetic items themed around *Divinity: Original Sin II*.
 - When dyed, the trim at the bottom of the cape may appear to detach from the rest of the cape and become static. This can be rectified by unequipping and re-equipping the cloak.

@@ -39,5 +39,5 @@ Plant your feet firm as an oak, your roots determinate, your balance as precise 
 
 The wearer of this item gains:
 
-- **[Stand Like Stone](https://bg3.wiki/wiki/Stand_Like_Stone):** Spend 1 turn of [Force Conduit](../../conditions/force-conduit.md) to become a strong bulwark that cannot be moved unwillingly (Recharge: [Short rest](../../core-rules/resting.md).
+- **[Stand Like Stone](../../spells/level-0/stand-like-stone.md):** Spend 1 turn of [Force Conduit](../../conditions/force-conduit.md) to become a strong bulwark that cannot be moved unwillingly (Recharge: [Short rest](../../core-rules/resting.md).
 - [Athletics](../../core-rules/skills/athletics.md) +1

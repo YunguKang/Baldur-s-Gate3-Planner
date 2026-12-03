@@ -41,13 +41,13 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 111 Y: -89: Sold by [Blurg](../../creatures/blurg.md)
 
 ## Notes
 
 *Notes included from [Genial Strider](../../features/passive/genial-strider.md):*
 
-- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](../../conditions/difficult-terrain.md), [Lava](https://bg3.wiki/wiki/Lava), [Mud](https://bg3.wiki/wiki/Mud), [Plant Growth](../../spells/level-3/plant-growth.md), [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines), and [Web](../../core-rules/surfaces/web-surface.md).
+- **Genial Strider** prevents movement speed reduction from the following types of areas: [Difficult Terrain](../../conditions/difficult-terrain.md), [Lava](../../core-rules/surfaces/lava.md), [Mud](../../core-rules/surfaces/mud.md), [Plant Growth](../../spells/level-3/plant-growth.md), [Twisting Vines](../../core-rules/surfaces/twisting-vines.md), and [Web](../../core-rules/surfaces/web-surface.md).
 
 ## Bugs
 

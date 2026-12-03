@@ -86,7 +86,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -713 Y: -732: Carried by [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -713 Y: -732: Carried by [Lyrthindor](../../creatures/lyrthindor.md)
 
 ## Notes
 
@@ -109,7 +109,7 @@ This weapon also grants the following:
 
 ## Bugs
 
-- Due to the missing proficiency classification, this weapon cannot be used to activate [Bladesong](../../features/actions/bladesong.md) when equipped in the mainhand weapon slot, although equipping it does not apply [Bladesong Impeded](https://bg3.wiki/wiki/Bladesong_Impeded_(weapon)).
+- Due to the missing proficiency classification, this weapon cannot be used to activate [Bladesong](../../features/actions/bladesong.md) when equipped in the mainhand weapon slot, although equipping it does not apply [Bladesong Impeded](../../conditions/bladesong-impeded-weapon.md).
   - This issue does not occur when equipped in the offhand weapon slot.
 - This weapon has a hidden version of the [Shadow Blade](../../features/passive/shadow-blade-passive-feature.md) applied to it, which grants advantage on all melee weapon attack rolls while active, including weapon attack rolls for another equipped melee weapon while dual-wielding.
 

@@ -23,7 +23,7 @@ uids:
 
 Covert Cowl is an uncommon [Helmet](../other/headwear.md) that makes the wearer's critical hits more likely when they are obscured.
 
-One of the relics of [Deep Duerra's](https://bg3.wiki/wiki/Deep_Duerra) rebellious children. Keeping themselves and one another safe from the nasty surprises of their home, the siblings made good progress.<br><br>At the final hurdle, they were confronted by none other than Duerra herself, and her rage was great, and they felt the candles of hope in their hearts snuff out.
+One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious children. Keeping themselves and one another safe from the nasty surprises of their home, the siblings made good progress.<br><br>At the final hurdle, they were confronted by none other than Duerra herself, and her rage was great, and they felt the candles of hope in their hearts snuff out.
 
 ## Properties
 
@@ -44,4 +44,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Last Light Inn - Cellar](../../locations/last-light-inn.md) X: 33 Y: -697: Carried by a [Meenlock (creature)](https://bg3.wiki/wiki/Meenlock_(creature)) in the cellar of [Last Light Inn](../../locations/last-light-inn.md)
+- [Last Light Inn - Cellar](../../locations/last-light-inn.md) X: 33 Y: -697: Carried by a [Meenlock (creature)](../../creatures/meenlock-creature.md) in the cellar of [Last Light Inn](../../locations/last-light-inn.md)

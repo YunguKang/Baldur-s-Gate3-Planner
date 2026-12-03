@@ -70,7 +70,7 @@ This heavy crossbow is fashioned from a curious, tensile metal that doesn't seem
 
 ## Where to find
 
-- [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass): Carried by [Raider Chost](https://bg3.wiki/wiki/Chost), [Raider Zastri](https://bg3.wiki/wiki/Zastri) and [Kith'rak Voss](../../creatures/voss.md) of the githyanki patrol
+- [Mountain Pass](../../locations/mountain-pass.md): Carried by [Raider Chost](../../creatures/chost.md), [Raider Zastri](../../creatures/zastri.md) and [Kith'rak Voss](../../creatures/voss.md) of the githyanki patrol
 
 ## See also
 

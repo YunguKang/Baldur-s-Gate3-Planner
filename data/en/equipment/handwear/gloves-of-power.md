@@ -24,16 +24,16 @@ properties:
 
 # Gloves of Power
 
-Gloves of Power are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that allow the wearer to inflict [Bane](https://bg3.wiki/wiki/Bane_(condition)) on weapon attacks.
+Gloves of Power are an uncommon pair of [Gloves](../other/handwear.md) that allow the wearer to inflict [Bane](../../conditions/bane-condition.md) on weapon attacks.
 
-Blessed by Priestess [Gut](https://bg3.wiki/wiki/Gut), these gauntlets provide additional aid to any who bear the Absolute's mark upon their flesh.
+Blessed by Priestess [Gut](../../creatures/gut.md), these gauntlets provide additional aid to any who bear the Absolute's mark upon their flesh.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -43,35 +43,35 @@ Blessed by Priestess [Gut](https://bg3.wiki/wiki/Gut), these gauntlets provide a
 
 The wearer of this item gains:
 
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +1
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +1
 
-- **[Absolute's Bane](https://bg3.wiki/wiki/Absolute%27s_Bane)**: On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Absolute's Bane](../../features/passive/absolutes-bane.md)**: On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Condition: Bane
 
-**[Bane](https://bg3.wiki/wiki/Bane_(condition))**
+**[Bane](../../conditions/bane-condition.md)**
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
 
-- Has a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 208 Y: 427: Carried by [Za'krug](https://bg3.wiki/wiki/Za%27krug) in front of the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 208 Y: 427: Carried by [Za'krug](../../creatures/zakrug.md) in front of the [Druid Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
-*Notes included from [Absolute's Bane](https://bg3.wiki/wiki/Absolute%27s_Bane):*
+*Notes included from [Absolute's Bane](../../features/passive/absolutes-bane.md):*
 
-- If the wearer does not have the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute), Absolute's Bane does not activate, even if it shows under *Notable Features* on a character sheet.
+- If the wearer does not have the [Brand of the Absolute](../../features/passive/brand-of-the-absolute.md), Absolute's Bane does not activate, even if it shows under *Notable Features* on a character sheet.
 - The Bane effect applies on a hit from a melee or ranged weapon.
-- Though not stated as such, the passive applies the [Bane](https://bg3.wiki/wiki/Bane_(condition)) condition and thus does not stack with itself or other sources of Bane, such as the [Bane](https://bg3.wiki/wiki/Bane_(spell)) spell.
+- Though not stated as such, the passive applies the [Bane](../../conditions/bane-condition.md) condition and thus does not stack with itself or other sources of Bane, such as the [Bane](../../spells/level-1/bane-spell.md) spell.
 
 ## Bugs
 
-*Bugs included from [Absolute's Bane](https://bg3.wiki/wiki/Absolute%27s_Bane):*
+*Bugs included from [Absolute's Bane](../../features/passive/absolutes-bane.md):*
 
-- The Bane effect does not activate when the wearer is [disguised](https://bg3.wiki/wiki/Disguise_Self), even if it shows under *Notable Features* on a character sheet.
-- The Bane effect's saving throw does not appear in the combat log, nor do reactions like [Portent Die](https://bg3.wiki/wiki/Portent_Die) trigger.
+- The Bane effect does not activate when the wearer is [disguised](../../spells/level-1/disguise-self.md), even if it shows under *Notable Features* on a character sheet.
+- The Bane effect's saving throw does not appear in the combat log, nor do reactions like [Portent Die](../../features/actions/portent-die.md) trigger.

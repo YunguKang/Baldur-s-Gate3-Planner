@@ -70,7 +70,7 @@ Thread-like vines wriggle along this wooden staff.
 
 ## Where to find
 
-- [Underground Passage](../../locations/underground-passage.md) X: -425 Y: -200: In a trapped [Heavy Chest](https://bg3.wiki/wiki/Heavy_Chest)
+- [Underground Passage](../../locations/underground-passage.md) X: -425 Y: -200: In a trapped [Heavy Chest](../../items/other/heavy-chest.md)
 
 ## Notes
 

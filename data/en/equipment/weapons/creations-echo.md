@@ -54,7 +54,7 @@ This staff pulses with energy, swiftly attuning itself to the beat of your heart
   - Enchantment: None
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 310 gp
@@ -74,7 +74,7 @@ This staff pulses with energy, swiftly attuning itself to the beat of your heart
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 144 Y: 29: Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md)
 
 ## Notes
 

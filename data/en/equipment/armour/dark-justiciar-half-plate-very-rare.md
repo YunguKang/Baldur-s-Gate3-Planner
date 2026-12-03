@@ -27,7 +27,7 @@ uids:
 
 > See also: [Dark Justiciar Half-Plate (Rare)](dark-justiciar-half-plate-rare.md)
 
-**[Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate)** is a very rare [Medium Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks while [Obscured](../../core-rules/obscurity.md) in shadow. It also grants [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md), allows its wearer to cast [Shield of Faith](../../spells/level-1/shield-of-faith.md) once per [Long Rest](../../core-rules/resting.md), and reduces damage while [Shield of Faith](../../spells/level-1/shield-of-faith.md) is active on its wearer.
+**[Dark Justiciar Half-Plate](../../disambiguation/dark-justiciar-half-plate.md)** is a very rare [Medium Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks while [Obscured](../../core-rules/obscurity.md) in shadow. It also grants [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md), allows its wearer to cast [Shield of Faith](../../spells/level-1/shield-of-faith.md) once per [Long Rest](../../core-rules/resting.md), and reduces damage while [Shield of Faith](../../spells/level-1/shield-of-faith.md) is active on its wearer.
 
 [Shar's](../../creatures/shar.md) aspect winds its way though the patterns and pauldrons of this half plate, and any light cast nearby seems to almost quiver away from it, afraid. For even the light knows that the clank of this armour is swiftly followed by the [Dark Justiciar's](../../races/dark-justiciar.md) silent blade.
 
@@ -59,7 +59,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Awarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
+- [Shadowfell](../../locations/shadowfell.md) X: -604 Y: -1431: Awarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
 
 ## Bugs
 
@@ -69,5 +69,5 @@ The wearer of this item gains:
 
 *Bugs included from [Shar's Protection](../../features/passive/shars-protection.md):*
 
-- If a a wearer of this item with [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) casts [Warding Bond](../../spells/level-2/warding-bond.md) on an ally, when that ally takes damage, it may trigger an infinite Necrotic damage loop. This loop continues until either the ally or the caster dies; however, if both characters have enough hit points to survive the cycle for an extended period, the game usually freezes or crashes.
-- Even though Shar's Protection is not listed as a passive feature on [Dark Justiciar Half-Plate (Rare)](dark-justiciar-half-plate-rare.md), casting [Shar's Aegis](../../spells/level-1/shars-aegis.md) with that armour equipped still applies [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) to the wearer. However, only the damage reduction effect is functional.
+- If a a wearer of this item with [Sharran Retribution](../../conditions/sharran-retribution-condition.md) casts [Warding Bond](../../spells/level-2/warding-bond.md) on an ally, when that ally takes damage, it may trigger an infinite Necrotic damage loop. This loop continues until either the ally or the caster dies; however, if both characters have enough hit points to survive the cycle for an extended period, the game usually freezes or crashes.
+- Even though Shar's Protection is not listed as a passive feature on [Dark Justiciar Half-Plate (Rare)](dark-justiciar-half-plate-rare.md), casting [Shar's Aegis](../../spells/level-1/shars-aegis.md) with that armour equipped still applies [Sharran Retribution](../../conditions/sharran-retribution-condition.md) to the wearer. However, only the damage reduction effect is functional.

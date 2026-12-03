@@ -67,7 +67,7 @@ A thick, gnarled branch, grown into a club-like shape.
 
 ## Notes
 
-- While a Twisting Branch carried by a Wood Woad summoned via [Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) is enchanted with [Magic Club](https://bg3.wiki/wiki/Magic_Club), that does not apply to the Twisting Branch dropped as normal loot.
-- It is possible to acquire a version of the weapon which benefits from the [Magic Club](https://bg3.wiki/wiki/Magic_Club) passive.
+- While a Twisting Branch carried by a Wood Woad summoned via [Fallen Lover](../../features/actions/fallen-lover.md) is enchanted with [Magic Club](../../features/passive/magic-club.md), that does not apply to the Twisting Branch dropped as normal loot.
+- It is possible to acquire a version of the weapon which benefits from the [Magic Club](../../features/passive/magic-club.md) passive.
   - With a keyboard and mouse, this is done by using the mouse to quickly drag the weapon from the inventory of a summoned Wood Woad to a party member's main hand after clicking the "Preview" button.
   - With a controller, this is done by dropping any other [club](../other/clubs.md) on the ground, having the Wood Woad equip it, and then pickpocketing the Twisting Branch off of them.

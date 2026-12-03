@@ -13,10 +13,10 @@ wiki_categories:
 
 # Threatened set
 
-The **Threatened set** is a set of equipment that applies or interacts with [Threatened](https://bg3.wiki/wiki/Threatened). Synergises with [Arcane Charge](https://bg3.wiki/wiki/Arcane_Charge) The set consists of the following pieces:
+The **Threatened set** is a set of equipment that applies or interacts with [Threatened](../../conditions/threatened.md). Synergises with [Arcane Charge](../../conditions/arcane-charge.md) The set consists of the following pieces:
 
 | Name | Slot | Effect |
 |---|---|---|
-| <br>[Browbeaten Circlet](https://bg3.wiki/wiki/Browbeaten_Circlet) | [Headgear](https://bg3.wiki/wiki/Headgear) ([Non-Armour](https://bg3.wiki/wiki/Headwear#Non-Armour)) | [Browbeaten](https://bg3.wiki/wiki/Browbeaten)The wearer gains a +1 bonus to [spell save DC](https://bg3.wiki/wiki/Spell_Save_DC) while [Threatened](https://bg3.wiki/wiki/Threatened_(condition)). |
-| <br>[Daredevil Gloves](https://bg3.wiki/wiki/Daredevil_Gloves) | [Gloves](https://bg3.wiki/wiki/Gloves) | [Doom Lobber](https://bg3.wiki/wiki/Doom_Lobber)The wearer gains a +1 bonus to [Spell Attack Rolls](https://bg3.wiki/wiki/Spell_Attack_Roll). [Daredevil Proximity](https://bg3.wiki/wiki/Daredevil_Proximity)Your [Ranged Spell Attacks](https://bg3.wiki/wiki/Spell_Attack) are made as melee spell attacks when you are adjacent to a hostile creature. This effect can be toggled off. |
-| <br>[Vivacious Cloak](https://bg3.wiki/wiki/Vivacious_Cloak) | [Cloak](https://bg3.wiki/wiki/Cloak) | [Arcane Vivaciousness](https://bg3.wiki/wiki/Arcane_Vivaciousness)You gain 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) after casting a [spell](https://bg3.wiki/wiki/Spells) while in melee. |
+| <br>[Browbeaten Circlet](../headwear/browbeaten-circlet.md) | [Headgear](../other/headwear.md) ([Non-Armour](../other/headwear.md)) | [Browbeaten](../../features/passive/browbeaten.md)The wearer gains a +1 bonus to [spell save DC](../../core-rules/dice-rolls.md) while [Threatened](../../conditions/threatened.md). |
+| <br>[Daredevil Gloves](../handwear/daredevil-gloves.md) | [Gloves](../other/handwear.md) | [Doom Lobber](../../features/passive/doom-lobber.md)The wearer gains a +1 bonus to [Spell Attack Rolls](../../core-rules/attacks.md). [Daredevil Proximity](../../features/passive/daredevil-proximity.md)Your [Ranged Spell Attacks](../../core-rules/attacks.md) are made as melee spell attacks when you are adjacent to a hostile creature. This effect can be toggled off. |
+| <br>[Vivacious Cloak](../cloaks/vivacious-cloak.md) | [Cloak](../cloaks/cloak.md) | [Arcane Vivaciousness](../../features/passive/arcane-vivaciousness.md)You gain 8 [temporary hit points](../../core-rules/hit-points.md) after casting a [spell](../../spells/spells.md) while in melee. |

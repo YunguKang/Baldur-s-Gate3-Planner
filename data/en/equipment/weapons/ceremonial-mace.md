@@ -62,8 +62,8 @@ The leather handle of this mace smells badly of rotting blood.
 
 ## Where to find
 
-- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 45 Y: 37: Carried by a random [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter) in the Firewine storage room
+- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 45 Y: 37: Carried by a random [Kobold Looter](../../creatures/kobold-looter.md) in the Firewine storage room
 
 ## Notes
 
-- This is part of the solution to the [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
+- This is part of the solution to the [Dawnmaster's Crest](../../items/other/dawnmasters-crest.md) puzzle in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).

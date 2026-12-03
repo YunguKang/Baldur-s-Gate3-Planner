@@ -42,23 +42,23 @@ The wearer of this item gains:
 
 - [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds)**: Whenever you score a [Critical Hit](../../core-rules/critical-hit.md), deal an additional 1d6 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
+- **[Craterous Wounds](../../features/passive/craterous-wounds.md)**: Whenever you score a [Critical Hit](../../core-rules/critical-hit.md), deal an additional 1d6 [Force](../../core-rules/damage-types/force.md)[DRS](../../core-rules/damage-mechanics.md) damage.
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1263 Y: 511: Sold by [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1263 Y: 511: Sold by [Echo of Abazigal](../../creatures/echo-of-abazigal.md)
 
 ## Notes
 
-- The player character can only *purchase* the Craterflesh Gloves from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
+- The player character can only *purchase* the Craterflesh Gloves from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](../../creatures/echo-of-abazigal.md) page for details.
 
-*Notes included from [Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds):*
+*Notes included from [Craterous Wounds](../../features/passive/craterous-wounds.md):*
 
 - Craterous Wounds is one of few [DRS](../../core-rules/damage-mechanics.md) that still works in Honour mode.
 
 ## Bugs
 
-*Bugs included from [Craterous Wounds](https://bg3.wiki/wiki/Craterous_Wounds):*
+*Bugs included from [Craterous Wounds](../../features/passive/craterous-wounds.md):*
 
 - Craterous Wounds actually deals an additional 2d6 [Force](../../core-rules/damage-types/force.md) damage, as the damage is doubled due to being a [critical hit](../../core-rules/critical-hit.md).
   - When damage is added to a spell or unarmed attack, it is not listed as Craterous Wounds in the combat log.

@@ -21,13 +21,13 @@ uids:
 
 # Martial Exertion Gloves
 
-Martial Exertion Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that allow the wearer to gain an additional attack and double their movement speed for one turn at the cost of taking some damage.
+Martial Exertion Gloves are a rare pair of [Gloves](../other/handwear.md) that allow the wearer to gain an additional attack and double their movement speed for one turn at the cost of taking some damage.
 
 'You drop and give me thirty you sumbitch; you think a bugbear's gonna roll over and let you rub his tummy? One two three four - keep going maggot! Stronger, better, tougher!' - Any [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast) Drill Sergeant, Invariably
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare / Very rareHHonour
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 580 gpHHonour
@@ -37,12 +37,12 @@ Martial Exertion Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves
 
 The wearer of this item gains:
 
-- **[Martial Exertion](https://bg3.wiki/wiki/Martial_Exertion)**: Push past your physical limits, taking 6d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage to gain an additional attack per turn and to double your [movement speed](https://bg3.wiki/wiki/Movement_Speed). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Martial Exertion](../../features/actions/martial-exertion.md)**: Push past your physical limits, taking 6d6 [Piercing](../../core-rules/damage-types/piercing.md) damage to gain an additional attack per turn and to double your [movement speed](../../core-rules/resources.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) X: -241 Y: -1065: Sold by [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel)
+- [Angleiron's Cellar](../../locations/rivington-general.md) X: -241 Y: -1065: Sold by [Bumpnagel](../../creatures/bumpnagel.md)
 
 ## Notes
 
-- The cellar is accessible via a cave entrance at X: 30 Y: 29 or via a trapdoor in [Rivington General](https://bg3.wiki/wiki/Rivington_General).
+- The cellar is accessible via a cave entrance at X: 30 Y: 29 or via a trapdoor in [Rivington General](../../locations/rivington-general.md).

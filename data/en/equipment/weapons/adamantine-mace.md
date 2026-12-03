@@ -51,7 +51,7 @@ A nimble mace, heavy with the promise of broken bones.
   - Enchantment: **+ 1**
   - One-Handed
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.9 kg (3.8 lb)
   - Price: 190 gp
@@ -73,7 +73,7 @@ A nimble mace, heavy with the promise of broken bones.
 
 ## Where to find
 
-- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged with a [Mace Mould](https://bg3.wiki/wiki/Mace_Mould) and [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
+- [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge) X: -558 Y: 230: Forged with a [Mace Mould](../../items/other/mace-mould.md) and [Mithral Ore](../../items/consumables/mithral-ore.md)
 
 ## Notes
 

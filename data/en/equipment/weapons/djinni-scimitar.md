@@ -85,8 +85,8 @@ Contrary to popular belief, your standard djinni doesn't grant wishes, unless th
   - Select the Djinni Scimitar from the menu that appears to equip it to the currently selected character
   - This also works on PC but must be done using a controller, as this same glitch no longer works using keyboard & mouse
 - The following also works as of Patch 8/Hotfix 31, and is possible on all platforms:[*verify*]
-  - Summon a [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni).
-  - Place a weapon with the "[Can be consumed by Gale](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale)" tag on the ground.
+  - Summon a [Planar Ally: Djinni](../../spells/level-6/planar-ally-djinni.md).
+  - Place a weapon with the "[Can be consumed by Gale](../../lists/list-of-items-consumable-by-gale.md)" tag on the ground.
   - As the Djinni, select the weapon and select the 'use' option. This will equip the weapon.
   - Pickpocket the Scimitar from the Djinni's inventory.
 - Djinni summoned through [Planar Ally](../../spells/level-6/planar-ally.md) can be bugged into swapping this weapon to a player character's equipment with a mouse and keyboard.

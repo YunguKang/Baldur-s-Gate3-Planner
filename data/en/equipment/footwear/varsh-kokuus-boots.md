@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1288 Y: -759: Acquired from [Varsh Ko'kuu](https://bg3.wiki/wiki/Ko'kuu) in the [Hatchery](../../locations/creche-yllek.md)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1288 Y: -759: Acquired from [Varsh Ko'kuu](../../creatures/kokuu.md) in the [Hatchery](../../locations/creche-yllek.md)
 
 ## Related Quest
 

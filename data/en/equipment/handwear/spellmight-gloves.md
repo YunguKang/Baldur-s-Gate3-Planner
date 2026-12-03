@@ -21,13 +21,13 @@ uids:
 
 # Spellmight Gloves
 
-Spellmight Gloves are a pair of very rare [Gloves](https://bg3.wiki/wiki/Gloves) that allow the wearer to deal additional damage at the cost of accuracy.
+Spellmight Gloves are a pair of very rare [Gloves](../other/handwear.md) that allow the wearer to deal additional damage at the cost of accuracy.
 
 Designed for the jobbing spellcaster, these gloves are well-insulated to prevent digit immolation for the somatically inept.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 300 gp
@@ -37,22 +37,22 @@ Designed for the jobbing spellcaster, these gloves are well-insulated to prevent
 
 The wearer of this item gains:
 
-- **[Spellmight](https://bg3.wiki/wiki/Spellmight)**: When casting a spell that requires an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), you can take a -5 penalty to the roll to deal an additional 1d8 damage.
+- **[Spellmight](../../features/passive/spellmight.md)**: When casting a spell that requires an [Attack Roll](../../core-rules/attacks.md), you can take a -5 penalty to the roll to deal an additional 1d8 damage.
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -82 Y: -33: Rewarded by [Lucretious](https://bg3.wiki/wiki/Lucretious) at the end of the [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown) quest
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -82 Y: -33: Rewarded by [Lucretious](../../creatures/lucretious.md) at the end of the [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md) quest
 
 ## Notes
 
 - These gloves can be also pickpocketed or looted.
 
-*Notes included from [Spellmight](https://bg3.wiki/wiki/Spellmight):*
+*Notes included from [Spellmight](../../features/passive/spellmight.md):*
 
-- This features applies to spells and cantrips with multiple rays, such as [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) and [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast).
+- This features applies to spells and cantrips with multiple rays, such as [Scorching Ray](../../spells/level-2/scorching-ray.md) and [Eldritch Blast](../../spells/level-0/eldritch-blast.md).
 
 ## Bugs
 
-*Bugs included from [Spellmight](https://bg3.wiki/wiki/Spellmight):*
+*Bugs included from [Spellmight](../../features/passive/spellmight.md):*
 
-- The **Spellmight** passive will add its damage bonus to any melee weapon attack that counts as a spell (all [smite](https://bg3.wiki/wiki/Smite) spells except [Divine Smite](https://bg3.wiki/wiki/Divine_Smite)) yet not apply the -5 to hit penalty.
+- The **Spellmight** passive will add its damage bonus to any melee weapon attack that counts as a spell (all [smite](../../spells/other/smite.md) spells except [Divine Smite](../../features/actions/divine-smite.md)) yet not apply the -5 to hit penalty.

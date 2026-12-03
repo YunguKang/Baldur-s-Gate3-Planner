@@ -34,7 +34,7 @@ properties:
 - [Amulets](amulets.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 125 gp
@@ -56,7 +56,7 @@ Wearing this amulet applies the condition:
 
 ## Where to find
 
-- [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -624 Y: 224: In a locked [Adamantine Chest](https://bg3.wiki/wiki/Adamantine_Chest) on the island with the broken structure near the [Lava Elemental](https://bg3.wiki/wiki/Lava_Elemental_(creature)) in [Grymforge](../../locations/grymforge.md)
+- [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -624 Y: 224: In a locked [Adamantine Chest](../../items/other/adamantine-chest.md) on the island with the broken structure near the [Lava Elemental](../../creatures/lava-elemental-creature.md) in [Grymforge](../../locations/grymforge.md)
 
 ## Notes
 

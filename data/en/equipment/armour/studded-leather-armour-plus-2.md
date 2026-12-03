@@ -54,8 +54,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders)
-- Worn by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
+- Sold by traders using the [levelled magic armour table](../../items/tables/magic-armour-trader-table.md)
+- Worn by [Orin](../../creatures/orin.md) during the quest [Get Orin's Netherstone](../../quests/get-orins-netherstone.md)
 
 ## Notes
 

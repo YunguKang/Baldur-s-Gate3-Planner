@@ -25,7 +25,7 @@ uids:
 
 Flawed Helldusk Armour is a rare [Heavy Armour](armour.md) that reduces Piercing damage by 1 and possibly deals 1d4 Fire damage to attackers.
 
-'I learned so much from [Carixim](https://bg3.wiki/wiki/Carixim). All sorts of forgecraft that... S-sorry. Just when I think of him, and the whimpers those people inside him made... I don't know. Anyway, it was worth it. Worth it to be the best.' - Overheard from the smith [Dammon](../../creatures/dammon.md)
+'I learned so much from [Carixim](../../characters/carixim.md). All sorts of forgecraft that... S-sorry. Just when I think of him, and the whimpers those people inside him made... I don't know. Anyway, it was worth it. Worth it to be the best.' - Overheard from the smith [Dammon](../../creatures/dammon.md)
 
 ## Properties
 
@@ -57,13 +57,13 @@ The wearer of this item gains:
 ## Notes
 
 - The party must give [Dammon](../../creatures/dammon.md) one piece of [Infernal Iron](../../items/other/infernal-iron.md). Upon obtaining the first piece, he crafts this item.
-- Asking Dammon to create Flawed Helldusk Armour, the [Flawed Helldusk Helmet](../headwear/flawed-helldusk-helmet.md) or [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves) requires a piece of Infernal Iron for each piece of equipment.
+- Asking Dammon to create Flawed Helldusk Armour, the [Flawed Helldusk Helmet](../headwear/flawed-helldusk-helmet.md) or [Flawed Helldusk Gloves](../handwear/flawed-helldusk-gloves.md) requires a piece of Infernal Iron for each piece of equipment.
 - Obtaining the first part of the set from Dammon grants the [Hellish Armaments](../../backgrounds/guild-artisan.md) inspiration to characters with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
 
 *Notes included from [Lesser Infernal Retribution](../../features/passive/lesser-infernal-retribution.md):*
 
 - **Lesser Infernal Retribution** requires a [DC](../../core-rules/dice-rolls.md) 13 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) in order to deal damage.
-- This does not trigger [Heat](../../conditions/heat.md) while wearing [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves) or having [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska's_Flame_(condition)).
+- This does not trigger [Heat](../../conditions/heat.md) while wearing [Thermoarcanic Gloves](../handwear/thermoarcanic-gloves.md) or having [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska's_Flame_(condition)).
 
 ## Bugs
 

@@ -21,14 +21,14 @@ uids:
 
 # Gauntlets of the Warmaster
 
-Gauntlets of the Warmaster are a very rare pair of [Gauntlets](https://bg3.wiki/wiki/Handwear). They grant their wielder +1 on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and subject the targets of their [Manoeuvres](https://bg3.wiki/wiki/Battle_Master#Manoeuvres) to [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Gauntlets of the Warmaster are a very rare pair of [Gauntlets](../other/handwear.md). They grant their wielder +1 on [Attack Rolls](../../core-rules/attacks.md) and subject the targets of their [Manoeuvres](../../classes/subclasses/battle-master.md) to [Disadvantage](../../core-rules/advantage.md).
 
 Clothing doesn't tend to have much personality. That comes down to how it's worn. Yet these gloves exude a confidence, an intangible aura of expertise.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
 - Price: 1600 gp / 1900 gpHHonour
@@ -38,29 +38,29 @@ Clothing doesn't tend to have much personality. That comes down to how it's worn
 
 The wearer of this item gains:
 
-- [Attack rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) +1
+- [Attack rolls](../../core-rules/attacks.md) +1
 
-- **[Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre)**: Targets have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your [manoeuvre](https://bg3.wiki/wiki/Manoeuvre) and [weapon actions](https://bg3.wiki/wiki/Weapon_actions).
+- **[Heightened Manoeuvre](../../features/passive/heightened-manoeuvre.md)**: Targets have [Disadvantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against your [manoeuvre](../../features/other/manoeuvres.md) and [weapon actions](../../features/actions/weapon-actions.md).
 
 ## Where to find
 
-- [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -10 Y: 143: Sold by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+- [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -10 Y: 143: Sold by [Entharl Danthelon](../../creatures/entharl-danthelon.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 
 ## Notes
 
 - This pair of gloves sells for more than any other in the game.
 
-*Notes included from [Heightened Manoeuvre](https://bg3.wiki/wiki/Heightened_Manoeuvre):*
+*Notes included from [Heightened Manoeuvre](../../features/passive/heightened-manoeuvre.md):*
 
 - Heightened Manoeuvre affects any action that uses the [weapon action DC](https://bg3.wiki/wiki/Weapon_action_DC) for its saving throw. This includes:
-  - Every [Battle Master](https://bg3.wiki/wiki/Battle_Master) [manoeuvre](https://bg3.wiki/wiki/Manoeuvre)
+  - Every [Battle Master](../../classes/subclasses/battle-master.md) [manoeuvre](../../features/other/manoeuvres.md)
   - Almost every [weapon action](https://bg3.wiki/wiki/Weapon_action)
-  - Both [Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)) and [Stunning Strike (Melee)](https://bg3.wiki/wiki/Stunning_Strike_(Melee))
-  - [Water Whip](https://bg3.wiki/wiki/Water_Whip)
+  - Both [Stunning Strike (Unarmed)](../../features/actions/stunning-strike-unarmed.md) and [Stunning Strike (Melee)](../../features/actions/stunning-strike-melee.md)
+  - [Water Whip](../../features/actions/water-whip.md)
 - Heightened Manoeuvre does not affect weapon actions that do not involve the weapon action DC. These actions include:
   - Every [Arcane Shot](https://bg3.wiki/wiki/Arcane_Shot)
-  - [Dazzling Ray](https://bg3.wiki/wiki/Dazzling_Ray)
-  - [Hellflame Cleave](https://bg3.wiki/wiki/Hellflame_Cleave)
-  - [Reposition Malefactor](https://bg3.wiki/wiki/Reposition_Malefactor)
-  - [Zephyr Break](https://bg3.wiki/wiki/Zephyr_Break)
-  - [Zephyr Flash](https://bg3.wiki/wiki/Zephyr_Flash)
+  - [Dazzling Ray](../../features/actions/dazzling-ray.md)
+  - [Hellflame Cleave](../../spells/level-0/hellflame-cleave.md)
+  - [Reposition Malefactor](../../features/actions/reposition-malefactor.md)
+  - [Zephyr Break](../../features/actions/zephyr-break.md)
+  - [Zephyr Flash](../../features/actions/zephyr-flash.md)

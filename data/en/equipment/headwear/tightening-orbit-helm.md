@@ -40,4 +40,4 @@ The wearer of this item gains:
 
 - [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Tightening Orbit](https://bg3.wiki/wiki/Tightening_Orbit) (Action)**: Spend 1 turn of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(Condition)) to pull every enemy in the radius toward you with damaging force. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Tightening Orbit](../../spells/level-3/tightening-orbit.md) (Action)**: Spend 1 turn of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit_(Condition)) to pull every enemy in the radius toward you with damaging force. (Recharge: [Short rest](../../core-rules/resting.md).)

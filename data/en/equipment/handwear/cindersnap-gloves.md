@@ -20,13 +20,13 @@ uids:
 
 # Cindersnap Gloves
 
-Cindersnap Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant the spell [Protection from Missiles](https://bg3.wiki/wiki/Protection_from_Missiles).
+Cindersnap Gloves are a rare pair of [Gloves](../other/handwear.md) that grant the spell [Protection from Missiles](../../spells/level-2/protection-from-missiles.md).
 
-'What moves faster, a loosed crossbow bolt or a windblown cinder? Let's find out.' - Overheard during a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) raid in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+'What moves faster, a loosed crossbow bolt or a windblown cinder? Let's find out.' - Overheard during a [Flaming Fist](../../lore/flaming-fist.md) raid in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -36,8 +36,8 @@ Cindersnap Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that
 
 The wearer of this item gains:
 
-- **[Protection from Missiles](https://bg3.wiki/wiki/Protection_from_Missiles) (Action)**: Amplify your reflexes to better contend with incoming missiles. [Ranged weapon attacks](https://bg3.wiki/wiki/Ranged_Attack) against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage), and their damage is halved. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Protection from Missiles](../../spells/level-2/protection-from-missiles.md) (Action)**: Amplify your reflexes to better contend with incoming missiles. [Ranged weapon attacks](../../features/actions/ranged-attack.md) against you have [Disadvantage](../../core-rules/advantage.md), and their damage is halved. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -31 Y: 130: Sold by [Quartermaster Talli](https://bg3.wiki/wiki/Talli) near the Last Light Inn waypoint
+- [Last Light Inn](../../locations/last-light-inn.md) X: -31 Y: 130: Sold by [Quartermaster Talli](../../creatures/talli.md) near the Last Light Inn waypoint

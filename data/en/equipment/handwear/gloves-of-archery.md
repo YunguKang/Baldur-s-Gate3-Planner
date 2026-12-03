@@ -22,16 +22,16 @@ properties:
 
 # Gloves of Archery
 
-Gloves of Archery are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant the wearer [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longbows](https://bg3.wiki/wiki/Longbows) and [Shortbows](https://bg3.wiki/wiki/Shortbows), as well as +2 damage with ranged weapon attacks.
+Gloves of Archery are an uncommon pair of [Gloves](../other/handwear.md) that grant the wearer [Proficiency](../../core-rules/proficiency.md) with [Longbows](../other/longbows.md) and [Shortbows](../other/shortbows.md), as well as +2 damage with ranged weapon attacks.
 
-Banded in dark iron, these gloves are embossed with the brass likeness of an [elf](https://bg3.wiki/wiki/Elf) against a trio of arrows in flight.
+Banded in dark iron, these gloves are embossed with the brass likeness of an [elf](../../races/elf.md) against a trio of arrows in flight.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 60 gp / 170 gpHHonour
@@ -41,8 +41,8 @@ Banded in dark iron, these gloves are embossed with the brass likeness of an [el
 
 The wearer of this item gains:
 
-- **[Corellon's Guiding Hand](https://bg3.wiki/wiki/Corellon%27s_Guiding_Hand)**: You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) with [Longbows](https://bg3.wiki/wiki/Longbows) and [Shortbows](https://bg3.wiki/wiki/Shortbows). In addition, your ranged weapon attacks deal an additional 2 damage.
+- **[Corellon's Guiding Hand](../../features/passive/corellons-guiding-hand.md)**: You gain [Proficiency](../../core-rules/proficiency.md) with [Longbows](../other/longbows.md) and [Shortbows](../other/shortbows.md). In addition, your ranged weapon attacks deal an additional 2 damage.
 
 ## Where to find
 
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](../../creatures/grat.md)

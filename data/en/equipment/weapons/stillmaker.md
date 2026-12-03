@@ -82,8 +82,8 @@ The dagger's twisting blade is designed to nick the flesh as many times as possi
 ## Notes
 
 - A successful DC 5 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) is needed to spot the dagger. The hole is just at the top of the cragged rock and can be missed easily. There is blood right next to the hole.
-- The dagger is the murder weapon of [the Open Hand Temple murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders) and serves as proof when reporting your findings to [Valeria](https://bg3.wiki/wiki/Valeria).
+- The dagger is the murder weapon of [the Open Hand Temple murders](../../quests/solve-the-open-hand-temple-murders.md) and serves as proof when reporting your findings to [Valeria](../../creatures/valeria.md).
 
 ## Related quests
 
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Solve the Open Hand Temple Murders](../../quests/solve-the-open-hand-temple-murders.md)

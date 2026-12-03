@@ -69,4 +69,4 @@ The extent of cultural idolatry amongst members of the Flaming Fist is anyone's 
 
 This weapon also grants the following:
 
-- **[Flaming Blade](https://bg3.wiki/wiki/Flaming_Blade) (Action)**: Immolate your blade like a phoenix wing and strike a foe with its blazing steel. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Flaming Blade](../../features/actions/flaming-blade.md) (Action)**: Immolate your blade like a phoenix wing and strike a foe with its blazing steel. (Recharge: [Short rest](../../core-rules/resting.md).)

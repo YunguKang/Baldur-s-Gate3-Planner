@@ -54,7 +54,7 @@ Deceptively light, the blade rasps through castle-forged plate as easily as [Cor
   - [Versatile](../weapon-properties/versatile.md)
   - [Finesse](../weapon-properties/finesse.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.35 kg (2.7 lb)
   - Price: 250 gp
@@ -78,7 +78,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](../../creatures/jeera.md)
 
 ## Notes
 
@@ -91,4 +91,4 @@ This weapon also grants the following:
 
 *Bugs included from [Razor Gale](../../features/actions/razor-gale.md):*
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).

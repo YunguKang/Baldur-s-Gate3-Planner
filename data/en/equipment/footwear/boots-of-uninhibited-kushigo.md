@@ -39,4 +39,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) X: -163 Y: -1158: Carried by [Prelate Lir'i'c](../../creatures/liric.md), as entering [Act Three](../../quests/acts/act-three.md)
+- [Astral Plane](../../locations/astral-plane.md) X: -163 Y: -1158: Carried by [Prelate Lir'i'c](../../creatures/liric.md), as entering [Act Three](../../quests/acts/act-three.md)

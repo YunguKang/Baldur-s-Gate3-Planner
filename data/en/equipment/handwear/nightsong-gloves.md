@@ -21,14 +21,14 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Nightsong Gloves** are a pair of [Gloves](https://bg3.wiki/wiki/Handwear) only worn by [Aylin](https://bg3.wiki/wiki/Aylin).
+**Nightsong Gloves** are a pair of [Gloves](../other/handwear.md) only worn by [Aylin](../../creatures/aylin.md).
 
 Made from steel hammered thin, these gauntlets are a fine investment for any warrior.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 40 gp
@@ -38,8 +38,8 @@ Made from steel hammered thin, these gauntlets are a fine investment for any war
 
 The wearer of this item gains:
 
-[Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+[Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- Worn by [Aylin](https://bg3.wiki/wiki/Aylin)
+- Worn by [Aylin](../../creatures/aylin.md)

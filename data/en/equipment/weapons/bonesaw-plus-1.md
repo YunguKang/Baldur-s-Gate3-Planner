@@ -72,7 +72,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -201 Y: 50: Carried by [Sister Hunna](https://bg3.wiki/wiki/Hunna)
+- [House of Healing](../../locations/house-of-healing.md) X: -201 Y: 50: Carried by [Sister Hunna](../../creatures/hunna.md)
 
 ## Notes
 

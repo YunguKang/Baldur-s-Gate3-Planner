@@ -25,7 +25,7 @@ uids:
 
 > See also: [Dark Justiciar Half-Plate (Very Rare)](dark-justiciar-half-plate-very-rare.md)
 
-**[Dark Justiciar Half-Plate](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate)** is a rare [Medium Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks while [Obscured](../../core-rules/obscurity.md) in shadow. It also grants [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) and allows its wearer to cast a version of [Shield of Faith](../../spells/level-1/shield-of-faith.md) once per Long Rest.
+**[Dark Justiciar Half-Plate](../../disambiguation/dark-justiciar-half-plate.md)** is a rare [Medium Armour](armour.md) that grants [Advantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks while [Obscured](../../core-rules/obscurity.md) in shadow. It also grants [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) and allows its wearer to cast a version of [Shield of Faith](../../spells/level-1/shield-of-faith.md) once per Long Rest.
 
 [Shar's](../../creatures/shar.md) aspect winds its way though the patterns and pauldrons of this half plate, and any light cast nearby seems to almost quiver away from it, afraid. For even the light knows that the clank of this armour is swiftly followed by the Dark Justiciar's silent blade.
 
@@ -59,7 +59,7 @@ The wearer of this item gains:
 
 ## Bugs
 
-- Due to a coding error, the damage reduction portion of [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)) is also applied to the wearer of this armour when they cast [Shar's Aegis](../../spells/level-1/shars-aegis.md) on themselves.
+- Due to a coding error, the damage reduction portion of [Sharran Retribution](../../conditions/sharran-retribution-condition.md) is also applied to the wearer of this armour when they cast [Shar's Aegis](../../spells/level-1/shars-aegis.md) on themselves.
 
 *Bugs included from [Shar's Umbrae](../../features/passive/shars-umbrae.md):*
 

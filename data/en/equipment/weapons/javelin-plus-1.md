@@ -63,5 +63,5 @@ The worn leather strap at the end of this javelin loops around the wrist to let 
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by [Lord Jannath's Bodyguard](https://bg3.wiki/wiki/Lord_Jannath's_Bodyguard) - 5x
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by [Lord Jannath's Bodyguard](../../creatures/lord-jannaths-bodyguard.md) - 5x

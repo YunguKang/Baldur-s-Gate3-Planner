@@ -94,10 +94,10 @@ This weapon also grants the following:
 ## Notes
 
 - This hammer is the only way to shatter the infernal crystals that shackle:
-  - [Orpheus](../../creatures/orpheus.md) within the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
+  - [Orpheus](../../creatures/orpheus.md) within the [Astral Plane](../../locations/astral-plane.md)
   - [Hope](../../creatures/hope.md) within the House of Hope
 - While listed here as a story item, it is also a legendary item. See: the `Rarity` data field for `LOW_OrphicHammer`
-- If the player does not have the Orphic Hammer on hand and they choose side with [Orpheus](../../creatures/orpheus.md), [Raphael](https://bg3.wiki/wiki/Raphael), if still alive, comes to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) to either hand it over to the party after signing a deal or return it to the party if the deal was signed. Refusing the deal, attacking him or not having the Orphic Hammer if Raphael is dead causes an instant Game Over.
+- If the player does not have the Orphic Hammer on hand and they choose side with [Orpheus](../../creatures/orpheus.md), [Raphael](../../creatures/raphael.md), if still alive, comes to the [Astral Plane](../../locations/astral-plane.md) to either hand it over to the party after signing a deal or return it to the party if the deal was signed. Refusing the deal, attacking him or not having the Orphic Hammer if Raphael is dead causes an instant Game Over.
 - Attempting to throw the Orphic Hammer into a chasm immediately teleports it back to the nearest safe spot.
 
 *Notes included from [Unshackling Strike](../../features/actions/unshackling-strike.md):*
@@ -105,5 +105,5 @@ This weapon also grants the following:
 - This is the only action in the game able to destroy the Infernal Crystals keeping [Hope](../../creatures/hope.md) imprisoned.
 - Unshackling Strike does not free [Orpheus](../../creatures/orpheus.md), instead, the Infernal Crystals (*not* the Minor Orb of Domination) need to be struck with a regular attack while wielding the Orphic Hammer.
 - Unshackling Strike uses a melee weapon attack roll, meaning that using it against a friendly creature with high [Armor Class](https://bg3.wiki/wiki/Armor_Class) is likely to result in a miss.
-- Despite its name, this action does not remove the [Shackled](https://bg3.wiki/wiki/Shackled) condition, meaning it cannot be used to free [Valeria](https://bg3.wiki/wiki/Valeria) from the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
-- The icon for this action is reminiscent of the [Dispel Magic](https://baldursgate.fandom.com/wiki/Dispel_Magic_(priest)) icons in *Baldur's Gate 1* and *Baldur's Gate 2*, and it is in fact labelled `Spell_Abjuration_DispelMagic` within the game files. For more details about this [cut content](https://bg3.wiki/wiki/Cut_content), see [Dispel Magic](https://bg3.wiki/wiki/Dispel_Magic).
+- Despite its name, this action does not remove the [Shackled](../../conditions/shackled.md) condition, meaning it cannot be used to free [Valeria](../../creatures/valeria.md) from the [Murder Tribunal](../../locations/murder-tribunal.md).
+- The icon for this action is reminiscent of the [Dispel Magic](https://baldursgate.fandom.com/wiki/Dispel_Magic_(priest)) icons in *Baldur's Gate 1* and *Baldur's Gate 2*, and it is in fact labelled `Spell_Abjuration_DispelMagic` within the game files. For more details about this [cut content](https://bg3.wiki/wiki/Cut_content), see [Dispel Magic](../../spells/level-3/dispel-magic.md).

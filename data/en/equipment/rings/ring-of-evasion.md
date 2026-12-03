@@ -30,7 +30,7 @@ Decorated with a hummingbird wrought of jade and sapphire, this ring evokes the 
 - [Rings](../other/rings.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 140 gp
@@ -44,12 +44,12 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Given by [Tara](https://bg3.wiki/wiki/Tara) during the first [Long Rest](../../core-rules/resting.md) following the completion of the [Escape the Nautiloid](../../quests/escape-the-nautiloid.md) quest (only if [Gale](https://bg3.wiki/wiki/Gale) is chosen as [Origin](../../character-creation/origins.md))
+- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Given by [Tara](../../creatures/tara.md) during the first [Long Rest](../../core-rules/resting.md) following the completion of the [Escape the Nautiloid](../../quests/escape-the-nautiloid.md) quest (only if [Gale](../../creatures/gale.md) is chosen as [Origin](../../character-creation/origins.md))
 
 ## Bugs
 
 *Bugs included from [Dextrous Evasion](../../features/passive/dextrous-evasion.md):*
 
 - The description for *Dextrous Evasion* in-game is incorrect. It states "When you make" instead of "When you fail" a Dexterity saving throw.
-- This reaction is not triggered by saving throws originating from surfaces such as [Ice](../../core-rules/surfaces/ice.md) or areas like [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area)).
+- This reaction is not triggered by saving throws originating from surfaces such as [Ice](../../core-rules/surfaces/ice.md) or areas like [Wall of Fire](../../spells/areas/wall-of-fire-area.md).
 - As this reaction simply sets the wearer's saving throw roll to 20, if the save DC is higher than 20, they will still fail the save.

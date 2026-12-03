@@ -53,7 +53,7 @@ A golden blade, exquisitely made and astonishingly sharp.
   - [Finesse](../weapon-properties/finesse.md)
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp
@@ -75,7 +75,7 @@ A golden blade, exquisitely made and astonishingly sharp.
 
 ## Where to find
 
-- [Underdark](../../locations/underdark.md) X: 73 Y: -187: On the corpse of an executed [Deep Gnome](../../races/gnome.md), at the entrance of the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), if approaching from the Myconid Colony
+- [Underdark](../../locations/underdark.md) X: 73 Y: -187: On the corpse of an executed [Deep Gnome](../../races/gnome.md), at the entrance of the [Decrepit Village](../../locations/decrepit-village.md), if approaching from the Myconid Colony
 
 ## Notes
 

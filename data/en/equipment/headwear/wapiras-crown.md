@@ -40,13 +40,13 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Secluded Chamber](../../locations/the-hollow.md) X: -53 Y: 67: Rewarded by [Zevlor](../../creatures/zevlor.md) for helping the tiefling refugees during [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), provided the monetary reward is accepted
+- [Secluded Chamber](../../locations/the-hollow.md) X: -53 Y: 67: Rewarded by [Zevlor](../../creatures/zevlor.md) for helping the tiefling refugees during [Save the Refugees](../../quests/save-the-refugees.md), provided the monetary reward is accepted
 
 ## Notes
 
 - If the reward is declined, the item can be purchased from Zevlor until the next long rest.
 - Zevlor does not give this reward if [Minthara](../../creatures/minthara.md) is lead to attack the Emerald Grove.
-- The helmet is inside the [Patched-Together Sack](https://bg3.wiki/wiki/Patched-Together_Sack).
+- The helmet is inside the [Patched-Together Sack](../../items/other/patched-together-sack.md).
 
 *Notes included from [Crowning Glory](../../features/passive/crowning-glory.md):*
 

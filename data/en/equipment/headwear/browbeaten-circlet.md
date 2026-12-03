@@ -39,4 +39,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) X: 569 Y: -652: in the evidence chest on the top floor of the [Warden's](../../creatures/the-warden.md) tower
+- [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) X: 569 Y: -652: in the evidence chest on the top floor of the [Warden's](../../creatures/the-warden.md) tower

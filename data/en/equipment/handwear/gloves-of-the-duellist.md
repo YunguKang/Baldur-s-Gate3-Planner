@@ -20,13 +20,13 @@ uids:
 
 # Gloves of The Duellist
 
-Gloves of The Duellist are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that enhance melee weapon [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) when the wearer only holds one weapon in their main hand.
+Gloves of The Duellist are a rare pair of [Gloves](../other/handwear.md) that enhance melee weapon [Attack Rolls](../../core-rules/attacks.md) when the wearer only holds one weapon in their main hand.
 
 Ways of beginning a duel have varied over the years. Perhaps the most famous is the Bildumbacher Method, in which the instigator drips paint thinner onto the opponent's socks.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 380 gpHHonour
@@ -36,14 +36,14 @@ Ways of beginning a duel have varied over the years. Perhaps the most famous is 
 
 The wearer of this item gains:
 
-- **[Duelling Gloves](https://bg3.wiki/wiki/Duelling_Gloves)**: While only holding one weapon in your main hand and nothing in your free hand, gain a +2 bonus to melee weapon [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- **[Duelling Gloves](../../features/passive/duelling-gloves.md)**: While only holding one weapon in your main hand and nothing in your free hand, gain a +2 bonus to melee weapon [Attack Rolls](../../core-rules/attacks.md).
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -167: Sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the main floor
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -167: Sold by [Lann Tarv](../../creatures/lann-tarv.md) on the main floor
 
 ## Notes
 
-*Notes included from [Duelling Gloves](https://bg3.wiki/wiki/Duelling_Gloves):*
+*Notes included from [Duelling Gloves](../../features/passive/duelling-gloves.md):*
 
-- The description of effect is misleading. Like the [Duelling](https://bg3.wiki/wiki/Duelling) fighting style, the bonus from Duelling Gloves remains active even if the wearer has a shield in their off-hand, as long as they do not have a *weapon* in their offhand. It also deactivates if the wearer equips a [Versatile](https://bg3.wiki/wiki/Versatile) weapon alone, but remains active if they wield a Versatile weapon alongside a shield.
+- The description of effect is misleading. Like the [Duelling](../../features/passive/duelling.md) fighting style, the bonus from Duelling Gloves remains active even if the wearer has a shield in their off-hand, as long as they do not have a *weapon* in their offhand. It also deactivates if the wearer equips a [Versatile](../weapon-properties/versatile.md) weapon alone, but remains active if they wield a Versatile weapon alongside a shield.

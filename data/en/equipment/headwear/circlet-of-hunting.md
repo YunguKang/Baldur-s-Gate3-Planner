@@ -24,7 +24,7 @@ uids:
 
 The Circlet of Hunting is a very rare [circlet](../other/headwear.md) which grants a +1d4 bonus to [Attack Rolls](../../core-rules/attacks.md) against marked creatures.
 
-Huntresses prowling in the least hospitable woods of [Toril](https://bg3.wiki/wiki/Toril) hold one rule as cardinal: kill quickly. This is not about suffering. It's about sound, and its necessary absence.
+Huntresses prowling in the least hospitable woods of [Toril](../../locations/toril.md) hold one rule as cardinal: kill quickly. This is not about suffering. It's about sound, and its necessary absence.
 
 ## Properties
 

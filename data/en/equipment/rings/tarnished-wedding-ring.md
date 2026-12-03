@@ -27,7 +27,7 @@ An old wedding ring. The inside is engraved with this small devotion: Forever yo
 
 ## Where to find
 
-- [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) X: -1946 Y: 625: In a wall safe in the basement, unlocked using [Tefoco's Basement Chest Key](https://bg3.wiki/wiki/Tefoco's_Basement_Chest_Key)
+- [Beehive General Goods](../../locations/beehive-general-goods.md) X: -1946 Y: 625: In a wall safe in the basement, unlocked using [Tefoco's Basement Chest Key](../../items/other/tefocos-basement-chest-key.md)
 
 ## Notes
 

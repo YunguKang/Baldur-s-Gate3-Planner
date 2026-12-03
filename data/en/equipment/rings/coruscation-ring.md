@@ -44,7 +44,7 @@ The wearer of this item gains:
 
 ## Notes
 
-- The chest is in a secret area, which is reached by going through a set of Double Oak Doors that are blocked by a destructible spiderweb and a pile of crates. The room beyond has a Cracked Wall, which, if broken, grants access to a cavernous area guarded by a pack of [Meenlocks](https://bg3.wiki/wiki/Meenlock_(creature)). In its far corner, behind another door, stands the chest.
+- The chest is in a secret area, which is reached by going through a set of Double Oak Doors that are blocked by a destructible spiderweb and a pile of crates. The room beyond has a Cracked Wall, which, if broken, grants access to a cavernous area guarded by a pack of [Meenlocks](../../creatures/meenlock-creature.md). In its far corner, behind another door, stands the chest.
   - Alternatively, the chest can also be reached by going through the cell next to the Evidence Chest. Its left wall can be broken to gain entry into another room with a door that opens into the area with the chest.
 - The chest can be disarmed with a DC 10 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) and unlocked with a DC 14 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md).
 - This item has great synergy with the [Callous Glow Ring](callous-glow-ring.md). When an enemy receives Radiating Orb from Arcane Radiance, they become illuminated, which causes them to take an additional 2 Radiant damage from the Callous Glow Ring.

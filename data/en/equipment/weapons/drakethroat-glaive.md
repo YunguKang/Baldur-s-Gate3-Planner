@@ -90,4 +90,4 @@ Kereska, the draconic goddess of arcane knowledge, gifted this glaive to a drago
 
 *Notes included from [Vicious Dragon Breath](../../features/passive/vicious-dragon-breath.md):*
 
-- Vicious Dragon Breath only affects a dragonborn's racial [breath weapon](../../unsorted/breath-weapon.md), not a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid's [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath).
+- Vicious Dragon Breath only affects a dragonborn's racial [breath weapon](../../unsorted/breath-weapon.md), not a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid's [Dazzling Breath](../../features/actions/dazzling-breath.md).

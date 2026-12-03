@@ -35,7 +35,7 @@ Darker than a starless night, Night Walkers are made for secrecy in the honour o
 - [Boots](../other/footwear.md)
 - Rarity: Story Item
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 360 gp
@@ -59,7 +59,7 @@ The wearer of this item gains:
 *Notes included from [Night Walker](../../features/passive/night-walker.md):*
 
 - Night Walker only provides immunity to Ensnared received from [Ensnaring Strike](../../spells/level-1/ensnaring-strike.md) cast up to level two and not from levels three or higher.
-  - It also does not provide immunity to [Grasping Arrow: Entangled](https://bg3.wiki/wiki/Grasping_Arrow:_Entangled) or [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)).
+  - It also does not provide immunity to [Grasping Arrow: Entangled](../../conditions/grasping-arrow-entangled.md) or [Black Tentacles](../../conditions/black-tentacles-condition.md).
 
 ## Bugs
 

@@ -33,7 +33,7 @@ A set of runes have been expertly worked into the helmet's filigree. Almost impe
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1 kg (2 lb)
 - Price: 115 gp

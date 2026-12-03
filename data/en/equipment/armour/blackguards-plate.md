@@ -51,7 +51,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1293 Y: 503: Worn by the death knight [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1293 Y: 503: Worn by the death knight [That Which Guards](../../creatures/that-which-guards.md)
 
 ## Bugs
 

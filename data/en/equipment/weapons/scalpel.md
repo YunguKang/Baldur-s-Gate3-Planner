@@ -82,7 +82,7 @@ Scalpel
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -212 Y: 31: South-west of the surgery table on a shelf
+- [House of Healing](../../locations/house-of-healing.md) X: -212 Y: 31: South-west of the surgery table on a shelf
 - [Mortuary](https://bg3.wiki/wiki/Mortuary) X: 1250 Y: 861: Next to a prepared corpse in the cellar
 
 # Variant

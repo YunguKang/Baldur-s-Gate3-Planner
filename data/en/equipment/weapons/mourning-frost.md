@@ -57,7 +57,7 @@ The air around this staff crackles with a cold, frosty wind - a power that has b
   - Enchantment: **+ 1**
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 770 gp
@@ -82,9 +82,9 @@ The air around this staff crackles with a cold, frosty wind - a power that has b
 ## Where to find
 
 - [Underdark](../../locations/underdark.md): Created by [combining](../../core-rules/combining.md) the components carried by the three Drow mages competing to discover the Adamantine Forge:
-  - [Icy Crystal](https://bg3.wiki/wiki/Icy_Crystal) - carried by [Filro the Forgotten](https://bg3.wiki/wiki/Filro_the_Forgotten) near the Sussur Tree
-  - [Icy Helve](https://bg3.wiki/wiki/Icy_Helve) - carried by [Dhourn](https://bg3.wiki/wiki/Dhourn), west of the [Selûnite Outpost](../../locations/selunite-outpost.md)
-  - [Icy Metal](https://bg3.wiki/wiki/Icy_Metal) - looted from [Xargrim](https://bg3.wiki/wiki/Xargrim) the Pale Corpse within the [Myconid Colony](../../unsorted/ebonlake-grotto.md), in the secret area unlocked by completing the quest [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders) at X: 49 Y: -72, by casting [Knock](../../spells/level-2/knock.md), or by using a skill like [Misty Step](../../spells/level-2/misty-step.md) from the right angle
+  - [Icy Crystal](../../items/other/icy-crystal.md) - carried by [Filro the Forgotten](https://bg3.wiki/wiki/Filro_the_Forgotten) near the Sussur Tree
+  - [Icy Helve](../../items/other/icy-helve.md) - carried by [Dhourn](../../creatures/dhourn.md), west of the [Selûnite Outpost](../../locations/selunite-outpost.md)
+  - [Icy Metal](../../items/other/icy-metal.md) - looted from [Xargrim](../../creatures/xargrim.md) the Pale Corpse within the [Myconid Colony](../../locations/ebonlake-grotto.md), in the secret area unlocked by completing the quest [Defeat the Duergar Intruders](../../quests/defeat-the-duergar-intruders.md) at X: 49 Y: -72, by casting [Knock](../../spells/level-2/knock.md), or by using a skill like [Misty Step](../../spells/level-2/misty-step.md) from the right angle
 
 ## Notes
 

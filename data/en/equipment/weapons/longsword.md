@@ -118,4 +118,4 @@ A common sword, passed between hands both fresh and battle-scarred.
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md): Found scattered around skeletons in Gauntlet and the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md): Found scattered around skeletons in Gauntlet and the [Shadowfell](../../locations/shadowfell.md)

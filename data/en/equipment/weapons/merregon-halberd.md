@@ -67,7 +67,7 @@ Sharp teeth grow out of the halberd's dark metal - if it is indeed metal at all.
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -574 Y: 377: Carried by a [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire) in the hallway with the [Hellsboars](https://bg3.wiki/wiki/Hellsboar_(creature))
-- [Grymforge](../../locations/grymforge.md) X: -643 Y: 215: Laying around the [Crumbling Island](https://bg3.wiki/wiki/Abandoned_Refuge#Landmarks)
-- [Grymforge](../../locations/grymforge.md) X: -601 Y: 199: Laying around the [Crumbling Island](https://bg3.wiki/wiki/Abandoned_Refuge#Landmarks)
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -658 Y: 753: Carried by the Merregons accompanying [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Grymforge](../../locations/grymforge.md) X: -574 Y: 377: Carried by a [Merregon Legionnaire](../../creatures/merregon-legionnaire.md) in the hallway with the [Hellsboars](../../creatures/hellsboar-creature.md)
+- [Grymforge](../../locations/grymforge.md) X: -643 Y: 215: Laying around the [Crumbling Island](../../locations/abandoned-refuge.md)
+- [Grymforge](../../locations/grymforge.md) X: -601 Y: 199: Laying around the [Crumbling Island](../../locations/abandoned-refuge.md)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -658 Y: 753: Carried by the Merregons accompanying [Yurgir](../../creatures/yurgir.md)

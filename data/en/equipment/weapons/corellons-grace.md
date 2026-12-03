@@ -53,7 +53,7 @@ This light, flexible staff is of elven make, marked with mithral sigils that cha
   - Enchantment: None
   - [Versatile](../weapon-properties/versatile.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
   - Price: 100 gp
@@ -95,7 +95,7 @@ This light, flexible staff is of elven make, marked with mithral sigils that cha
   - [Intoxicating Strike](../../features/actions/intoxicating-strike.md)
   - [Sobering Realisation](../../features/actions/sobering-realisation.md)
   - [Stunning Strike (Unarmed)](../../features/actions/stunning-strike-unarmed.md)
-  - [Unarmed Strike (Monk)](https://bg3.wiki/wiki/Unarmed_Strike_(Monk))
+  - [Unarmed Strike (Monk)](../../features/actions/unarmed-strike-monk.md)
 - Natural Pugilist grants only the +1 bonus to attack roll for both [Primal Stampede](../../features/actions/primal-stampede.md) and [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon.md).
 
 *Notes included from [Unhampered Resistance](../../features/passive/unhampered-resistance.md):*

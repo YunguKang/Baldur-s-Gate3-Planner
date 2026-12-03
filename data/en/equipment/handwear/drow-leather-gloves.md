@@ -20,13 +20,13 @@ uids:
 
 # Drow Leather Gloves
 
-**Drow Leather Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear) worn by the Drow.
+**Drow Leather Gloves** are a common pair of [Gloves](../other/handwear.md) worn by the Drow.
 
-Fabricated from lizard hides in the depths of the [Underdark](https://bg3.wiki/wiki/Underdark), these gloves were never meant to see the light of day.
+Fabricated from lizard hides in the depths of the [Underdark](../../locations/underdark.md), these gloves were never meant to see the light of day.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 20 gp
@@ -34,4 +34,4 @@ Fabricated from lizard hides in the depths of the [Underdark](https://bg3.wiki/w
 
 ## Where to find
 
-- [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 335 Y: 43: Worn by [Minthara](https://bg3.wiki/wiki/Minthara)
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 335 Y: 43: Worn by [Minthara](../../creatures/minthara.md)

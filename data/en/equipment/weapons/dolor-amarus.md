@@ -79,12 +79,12 @@ Once wielded by a murderer, the weapon's handle retains an eerie, clammy warmth,
 ## Where to find
 
 - [Highberry's Home](../../locations/highberrys-home.md) X: 20 Y: -34: Carried by [Dolor](../../creatures/dolor.md)
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1263 Y: 511: Sold by [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1263 Y: 511: Sold by [Echo of Abazigal](../../creatures/echo-of-abazigal.md)
 
 ## Notes
 
-- If Dolor is not killed at Highberry's Home, he can later be found at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique).
-- The player character can only *purchase* Dolor Amarus from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal#Notes) page for details.
+- If Dolor is not killed at Highberry's Home, he can later be found at the [Facemaker's Boutique](../../locations/facemakers-boutique.md).
+- The player character can only *purchase* Dolor Amarus from the Echo of Abazigal if they accept becoming an [Unholy Assassin](../../creatures/bhaal.md) of [Bhaal](../../creatures/bhaal.md). However, it can also be acquired through an exploit – see notes on the [Echo of Abazigal](../../creatures/echo-of-abazigal.md) page for details.
 
 *Notes included from [Dolor Amarus (passive feature)](../../features/passive/dolor-amarus-passive-feature.md):*
 

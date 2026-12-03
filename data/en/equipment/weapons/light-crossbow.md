@@ -101,4 +101,4 @@ This crossbow’s cast iron latch is mottled with blooms of rust.
 
 ## Notes
 
-- This variant of the light crossbow deals less damage and can only be acquired by disarming a Lesser Imp, for example, with [Command: Drop](https://bg3.wiki/wiki/Command:_Drop).
+- This variant of the light crossbow deals less damage and can only be acquired by disarming a Lesser Imp, for example, with [Command: Drop](../../spells/level-1/command-drop.md).

@@ -40,7 +40,7 @@ properties:
 
 The Joltshooter is a rare [Longbow](../other/longbows.md) that allows the wielder to generate [Lightning Charges](../../conditions/lightning-charges.md) upon dealing damage with this weapon.
 
-Sleek and lightweight, it is said that the Joltshooter was [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck's favourite weapon. They were indifferent towards bows, but the spikes jutting out of it?
+Sleek and lightweight, it is said that the Joltshooter was [Yrre](../../creatures/yrre.md) the Sparkstruck's favourite weapon. They were indifferent towards bows, but the spikes jutting out of it?
 
 ## Properties
 
@@ -51,7 +51,7 @@ Sleek and lightweight, it is said that the Joltshooter was [Yrre](https://bg3.wi
   - Enchantment: None
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
   - Price: 310 gp
@@ -73,7 +73,7 @@ Sleek and lightweight, it is said that the Joltshooter was [Yrre](https://bg3.wi
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -63 Y: 600: Rewarded by [Counsellor Florrick](../../creatures/florrick.md) for rescuing her from the burning inn during the quest [Rescue the Grand Duke](../../quests/rescue-the-grand-duke.md)
 
 ## Notes
 
@@ -81,4 +81,4 @@ Sleek and lightweight, it is said that the Joltshooter was [Yrre](https://bg3.wi
 
 *Notes included from [Electric Blood](../../features/passive/electric-blood.md):*
 
-- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../../features/actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) will generate 2 Lightning Charges per target hit.
+- Electric Blood only generates Lightning Charges once per attack roll, so actions like [Slashing Flourish](../../features/actions/slashing-flourish-ranged.md) and consumables like [Arrow of Many Targets](../../items/consumables/arrow-of-many-targets.md) will generate 2 Lightning Charges per target hit.

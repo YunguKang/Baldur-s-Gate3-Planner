@@ -25,16 +25,16 @@ properties:
 
 # The Sparkle Hands
 
-The Sparkle Hands are a pair of rare [Gloves](https://bg3.wiki/wiki/Gloves) that grant [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) on unarmed attacks and provide [Advantage](https://bg3.wiki/wiki/Advantage) against metal constructs and armoured foes while charged.
+The Sparkle Hands are a pair of rare [Gloves](../other/handwear.md) that grant [Lightning Charges](../../conditions/lightning-charges.md) on unarmed attacks and provide [Advantage](../../core-rules/advantage.md) against metal constructs and armoured foes while charged.
 
-'Sometimes I just want to feel that spark,' [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck said. 'Feel the lightning course through me.'
+'Sometimes I just want to feel that spark,' [Yrre](../../creatures/yrre.md) the Sparkstruck said. 'Feel the lightning course through me.'
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 110 gp
@@ -44,25 +44,25 @@ The Sparkle Hands are a pair of rare [Gloves](https://bg3.wiki/wiki/Gloves) that
 
 The wearer of this item gains:
 
-- **[Conductive Strikes](https://bg3.wiki/wiki/Conductive_Strikes)**: On a hit with an unarmed attack, the wearer gains 2 [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)).
+- **[Conductive Strikes](../../features/passive/conductive-strikes.md)**: On a hit with an unarmed attack, the wearer gains 2 [Lightning Charges](../../conditions/lightning-charges.md).
 
-- **[Effective Transmitter](https://bg3.wiki/wiki/Effective_Transmitter)**: While imbued with [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges_(condition)), attacks against metal [constructs](https://bg3.wiki/wiki/Construct) and foes wearing metal armour gain [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Effective Transmitter](../../features/passive/effective-transmitter.md)**: While imbued with [Lightning Charges](../../conditions/lightning-charges.md), attacks against metal [constructs](../../creatures/construct.md) and foes wearing metal armour gain [Advantage](../../core-rules/advantage.md).
 
 ## Where to find
 
-- [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) X: 95 Y: 210: in a wooden chest at the base of the giant tree stump in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands)
+- [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) X: 95 Y: 210: in a wooden chest at the base of the giant tree stump in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md)
 
 ## Notes
 
-*Notes included from [Conductive Strikes](https://bg3.wiki/wiki/Conductive_Strikes):*
+*Notes included from [Conductive Strikes](../../features/passive/conductive-strikes.md):*
 
-- Conductive Strikes grants Lightning Charges on any unarmed attack, which includes [Throw](https://bg3.wiki/wiki/Throw) attacks.
-- Unlike similar passives, Conductive Strikes lacks a `OncePerAttack` restriction and thus triggers on any source of damage during an attack. For example, a [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) Barbarian:
-  - Throwing [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber) deals damage from the weapon, granting 2 Lightning Charges.
-  - Deals lighting damage from [Throwing: Lightning Damage](https://bg3.wiki/wiki/Throwing:_Lightning_Damage), granting an additional 2 Lightning Charges.
-  - Deals damage from [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver), granting an additional 2 Lightning Charges.
+- Conductive Strikes grants Lightning Charges on any unarmed attack, which includes [Throw](../../features/actions/throw.md) attacks.
+- Unlike similar passives, Conductive Strikes lacks a `OncePerAttack` restriction and thus triggers on any source of damage during an attack. For example, a [Giant](../../classes/subclasses/giant-barbarian-subclass.md) Barbarian:
+  - Throwing [Lightning Jabber](../weapons/lightning-jabber.md) deals damage from the weapon, granting 2 Lightning Charges.
+  - Deals lighting damage from [Throwing: Lightning Damage](../../features/passive/throwing-lightning-damage.md), granting an additional 2 Lightning Charges.
+  - Deals damage from [Elemental Cleaver](../../features/actions/elemental-cleaver.md), granting an additional 2 Lightning Charges.
     - When combined altogether, a total of 6 Lightning Charges have been granted by a single attack.
 
-*Notes included from [Effective Transmitter](https://bg3.wiki/wiki/Effective_Transmitter):*
+*Notes included from [Effective Transmitter](../../features/passive/effective-transmitter.md):*
 
-- Spells/cantrips that use an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), as opposed to a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), also count for the purposes of the **Effective Transmitter** effect.
+- Spells/cantrips that use an [Attack Roll](../../core-rules/attacks.md), as opposed to a [Saving Throw](../../core-rules/saving-throws.md), also count for the purposes of the **Effective Transmitter** effect.

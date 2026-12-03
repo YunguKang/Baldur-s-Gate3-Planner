@@ -33,4 +33,4 @@ These boots are well-maintained and clean, though their soles are thin from wear
 
 ## Where to find
 
-- [Lower City](../../locations/lower-city.md) X: -213 Y: -17: Near a picnic basket on the small ruined dock behind [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home)
+- [Lower City](../../locations/lower-city.md) X: -213 Y: -17: Near a picnic basket on the small ruined dock behind [Elerrathin's Home](../../locations/elerrathins-home.md)

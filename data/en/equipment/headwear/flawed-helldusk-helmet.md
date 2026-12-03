@@ -21,7 +21,7 @@ uids:
 
 Flawed Helldusk Helmet is a rare [Helmet](../other/headwear.md) crafted from [Infernal Iron](../../items/other/infernal-iron.md) that improves the wearer's saving throws against spells by 2.
 
-'When I found [Carixim](https://bg3.wiki/wiki/Carixim), he turned to me, all those poor people's souls crammed into him like too many bees in a rotten hive, and he... He grinned at me. And he said: I been expecting you, boy.' - Overheard from the smith [Dammon](../../creatures/dammon.md)
+'When I found [Carixim](../../characters/carixim.md), he turned to me, all those poor people's souls crammed into him like too many bees in a rotten hive, and he... He grinned at me. And he said: I been expecting you, boy.' - Overheard from the smith [Dammon](../../creatures/dammon.md)
 
 ## Properties
 
@@ -47,4 +47,4 @@ The wearer of this item gains:
 ## Notes
 
 - The party must give [Dammon](../../creatures/dammon.md) two pieces of [Infernal Iron](../../items/other/infernal-iron.md). Upon obtaining the second piece, he crafts this item.
-- Asking Dammon to create [Flawed Helldusk Armour](../armour/flawed-helldusk-armour.md), the Flawed Helldusk Helmet or [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves) requires a piece of Infernal Iron for each piece of equipment.
+- Asking Dammon to create [Flawed Helldusk Armour](../armour/flawed-helldusk-armour.md), the Flawed Helldusk Helmet or [Flawed Helldusk Gloves](../handwear/flawed-helldusk-gloves.md) requires a piece of Infernal Iron for each piece of equipment.

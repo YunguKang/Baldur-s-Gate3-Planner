@@ -63,6 +63,6 @@ Large and crusted with rust, and about as useful as a drink of water to a drowni
 
 ## Where to find
 
-- Carried by the [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour) in the noxious pit in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) at X: 41 Y: -929.
+- Carried by the [Hollow Armour](../../creatures/hollow-armour.md) in the noxious pit in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) at X: 41 Y: -929.
 
 [[Category:Sources of Slashing damage]

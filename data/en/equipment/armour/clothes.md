@@ -36,7 +36,7 @@ uids:
 
 ## Where to find
 
-- [Lower City](../../locations/lower-city.md) X: -213 Y: -20: Near to a picnic basket on the small ruined dock behind [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin's_Home)
+- [Lower City](../../locations/lower-city.md) X: -213 Y: -20: Near to a picnic basket on the small ruined dock behind [Elerrathin's Home](../../locations/elerrathins-home.md)
 
 ## Notes
 

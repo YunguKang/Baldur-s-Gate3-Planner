@@ -58,7 +58,7 @@ The wearer of this item gains:
 
 - [Nautiloid](../../locations/nautiloid.md): Worn by [Lae'zel](../../creatures/laezel.md)
 - [The Risen Road](../../locations/the-risen-road.md): Worn by members of the githyanki patrol
-- [Last Light Inn](../../locations/last-light-inn.md): Worn by [Shadow-Cursed Githyanki Warriors](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior)
+- [Last Light Inn](../../locations/last-light-inn.md): Worn by [Shadow-Cursed Githyanki Warriors](../../creatures/shadow-cursed-githyanki-warrior.md)
 
 # Variant
 

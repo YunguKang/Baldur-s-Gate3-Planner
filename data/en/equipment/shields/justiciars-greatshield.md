@@ -20,7 +20,7 @@ uids:
 
 # Justiciar's Greatshield
 
-Justiciar's Greatshield is a rare [Shield](https://bg3.wiki/wiki/Shields) that allows the wielder to cast [Darkness Cloak](https://bg3.wiki/wiki/Darkness_Cloak) to hide themselves, and gains advantage on [Perception](https://bg3.wiki/wiki/Perception) checks.
+Justiciar's Greatshield is a rare [Shield](../other/shields-equipment.md) that allows the wielder to cast [Darkness Cloak](../../features/actions/darkness-cloak.md) to hide themselves, and gains advantage on [Perception](../../core-rules/skills/perception.md) checks.
 
 It's never the shield that kills you - but hearing your frantic steel thudding uselessly against this reinforced oak in the darkness is a good sign the end is near.
 
@@ -28,9 +28,9 @@ It's never the shield that kills you - but hearing your frantic steel thudding u
 
 +2
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Weight: 2.7 kg (5.4 lb)
 - Price: 300 gp
@@ -40,24 +40,24 @@ It's never the shield that kills you - but hearing your frantic steel thudding u
 
 The wearer of this item gains:
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [Perception](https://bg3.wiki/wiki/Perception) [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- [Advantage](../../core-rules/advantage.md) on [Perception](../../core-rules/skills/perception.md) [Ability Checks](../../core-rules/abilities.md).
 
-- **[Darkness Cloak](https://bg3.wiki/wiki/Darkness_Cloak) (Bonus Action)**: Create a cloud of magical darkness and immediately attempt to [Hide](https://bg3.wiki/wiki/Hiding_(Condition)). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Darkness Cloak](../../features/actions/darkness-cloak.md) (Bonus Action)**: Create a cloud of magical darkness and immediately attempt to [Hide](https://bg3.wiki/wiki/Hiding_(Condition)). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Shield Bash](https://bg3.wiki/wiki/Shield_Bash)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Shield Bash](../../features/passive/shield-bash.md)**: When a foe hits you with a melee attack, you can use your reaction to knock it [Prone](../../conditions/prone.md) unless they succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -713 Y: -732: Carried by [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -713 Y: -732: Carried by [Lyrthindor](../../creatures/lyrthindor.md)
 
 ## Notes
 
-*Notes included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Notes included from [Shield Bash](../../features/passive/shield-bash.md):*
 
-- This reaction triggers the class action [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) against the attacker.
+- This reaction triggers the class action [Shield Blow](../../features/actions/shield-blow.md) against the attacker.
 
 ## Bugs
 
-*Bugs included from [Shield Bash](https://bg3.wiki/wiki/Shield_Bash):*
+*Bugs included from [Shield Bash](../../features/passive/shield-bash.md):*
 
 - The description of this passive incorreclty states it requires a Dexterity saving throw; it instead requires a Strength saving throw.

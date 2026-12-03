@@ -59,7 +59,7 @@ The intricate engravings on this axe's blade and handle make plain the skill of 
 
 **The holder of this item gains:**
 
-- **[Critical Virtuoso](https://bg3.wiki/wiki/Critical_Virtuoso)**: When you score a [Critical Hit](../../core-rules/critical-hit.md) you can spend a [Bonus Action](../../core-rules/resources.md) to make an additional attack.
+- **[Critical Virtuoso](../../features/passive/critical-virtuoso.md)**: When you score a [Critical Hit](../../core-rules/critical-hit.md) you can spend a [Bonus Action](../../core-rules/resources.md) to make an additional attack.
 
 ### Weapon actions
 
@@ -81,4 +81,4 @@ This weapon also grants the following:
 
 *Notes included from [Press the Advantage](../../features/actions/press-the-advantage.md):*
 
-- This weapon action requires and consumes the [Critical Hit!](https://bg3.wiki/wiki/Critical_Hit!) condition which is applied for 1 turn by landing a critical hit with the Combination Axe.
+- This weapon action requires and consumes the [Critical Hit!](../../conditions/critical-hit.md) condition which is applied for 1 turn by landing a critical hit with the Combination Axe.

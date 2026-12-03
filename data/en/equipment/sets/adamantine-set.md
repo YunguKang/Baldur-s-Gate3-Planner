@@ -13,37 +13,37 @@ wiki_categories:
 
 # Adamantine set
 
-The **Adamantine set** is a set of armour and equipment from the [Adamantine Forge (location)](https://bg3.wiki/wiki/Adamantine_Forge_(location)) and related to the [Adamantine Forge (quest)](https://bg3.wiki/wiki/Adamantine_Forge_(quest)).
+The **Adamantine set** is a set of armour and equipment from the [Adamantine Forge (location)](../../locations/adamantine-forge-location.md) and related to the [Adamantine Forge (quest)](../../quests/adamantine-forge-quest.md).
 
 ## Craftable
 
-Can be crafted from [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore)
+Can be crafted from [Mithral Ore](../../items/consumables/mithral-ore.md)
 
 ### Armour
 
 | Name | AC | Slot | Effect | Mould |
 |---|---|---|---|---|
-| <br>[Adamantine Scale Mail](https://bg3.wiki/wiki/Adamantine_Scale_Mail) | 16 | [Armour](https://bg3.wiki/wiki/Armour) ([Medium Armor](https://bg3.wiki/wiki/Medium_Armour)) | • Attackers can't land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer. [Magical Plate](https://bg3.wiki/wiki/Magical_Plate_(-1))All incoming damage is reduced by 1 [Adamantine Backlash](https://bg3.wiki/wiki/Adamantine_Backlash)When a melee attack hits you, the attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 2 turns. | [Scale Mail Mould](https://bg3.wiki/wiki/Scale_Mail_Mould) |
-| <br>[Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour) | 18 | [Armour](https://bg3.wiki/wiki/Armour) ([Heavy Armor](https://bg3.wiki/wiki/Heavy_Armour)) | • Attackers can't land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer. [Magical Plate](https://bg3.wiki/wiki/Magical_Plate_(-2))All incoming damage is reduced by 2. [Intense Adamantine Backlash](https://bg3.wiki/wiki/Intense_Adamantine_Backlash)When a melee attack hits you, the Attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 3 turns. | [Splint Mould](https://bg3.wiki/wiki/Splint_Mould) |
+| <br>[Adamantine Scale Mail](../armour/adamantine-scale-mail.md) | 16 | [Armour](../armour/armour.md) ([Medium Armor](../armour/armour.md)) | • Attackers can't land [Critical Hits](../../core-rules/critical-hit.md) on the wearer. [Magical Plate](../../features/passive/magical-plate-1.md)All incoming damage is reduced by 1 [Adamantine Backlash](../../features/passive/adamantine-backlash.md)When a melee attack hits you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns. | [Scale Mail Mould](../../items/other/scale-mail-mould.md) |
+| <br>[Adamantine Splint Armour](../armour/adamantine-splint-armour.md) | 18 | [Armour](../armour/armour.md) ([Heavy Armor](../armour/armour.md)) | • Attackers can't land [Critical Hits](../../core-rules/critical-hit.md) on the wearer. [Magical Plate](../../features/passive/magical-plate-2.md)All incoming damage is reduced by 2. [Intense Adamantine Backlash](../../features/passive/intense-adamantine-backlash.md)When a melee attack hits you, the Attacker is sent [Reeling](../../conditions/reeling.md) for 3 turns. | [Splint Mould](../../items/other/splint-mould.md) |
 
 ### Shields
 
 | Name | AC | Slot | Effect | Mould |
 |---|---|---|---|---|
-| <br>[Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield) | +2 | [Off-Hand Melee](https://bg3.wiki/wiki/Off-Hand_Melee) ([Shield](https://bg3.wiki/wiki/Shields)) | • Attackers can't land [critical hits](https://bg3.wiki/wiki/Critical_hit) on the wearer. [Shield Blow](https://bg3.wiki/wiki/Shield_Blow) (Reaction) When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or fall [Prone](https://bg3.wiki/wiki/Prone_(Condition)). [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature))When a melee attack misses you, the attacker is sent [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) for 2 turns. | [Shield Mould](https://bg3.wiki/wiki/Shield_Mould) |
+| <br>[Adamantine Shield](../shields/adamantine-shield.md) | +2 | [Off-Hand Melee](../weapons/weapons.md) ([Shield](../other/shields-equipment.md)) | • Attackers can't land [critical hits](../../core-rules/critical-hit.md) on the wearer. [Shield Blow](../../features/actions/shield-blow.md) (Reaction) When struck by a melee attack, your attacker must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or fall [Prone](../../conditions/prone.md). [Adamantine Shield](../../features/passive/adamantine-shield-passive-feature.md)When a melee attack misses you, the attacker is sent [Reeling](../../conditions/reeling.md) for 2 turns. | [Shield Mould](../../items/other/shield-mould.md) |
 
 ### Weapons
 
 | Name | Slot | Effect | Mould |
 |---|---|---|---|
-| <br>[Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Longsword](https://bg3.wiki/wiki/Longswords)) | [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing))This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage. | [Longsword Mould](https://bg3.wiki/wiki/Longsword_Mould) |
-| <br>[Adamantine Mace](https://bg3.wiki/wiki/Adamantine_Mace) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Mace](https://bg3.wiki/wiki/Maces)) | [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Bludgeoning))This weapon ignores [resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. | [Mace Mould](https://bg3.wiki/wiki/Mace_Mould) |
-| <br>[Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Scimitar](https://bg3.wiki/wiki/Scimitars)) | [Diamondsbane](https://bg3.wiki/wiki/Diamondsbane)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](https://bg3.wiki/wiki/Lethal_Weapon_(Slashing))This weapon ignores [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage. | [Scimitar Mould](https://bg3.wiki/wiki/Scimitar_Mould) |
+| <br>[Adamantine Longsword](../weapons/adamantine-longsword.md) | [Main Hand Melee](../weapons/weapons.md) ([Longsword](../other/longswords.md)) | [Diamondsbane](../../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage. | [Longsword Mould](../../items/other/longsword-mould.md) |
+| <br>[Adamantine Mace](../weapons/adamantine-mace.md) | [Main Hand Melee](../weapons/weapons.md) ([Mace](../other/maces.md)) | [Diamondsbane](../../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../../features/passive/lethal-weapon-bludgeoning.md)This weapon ignores [resistance](../../core-rules/resistances.md) to [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage. | [Mace Mould](../../items/other/mace-mould.md) |
+| <br>[Adamantine Scimitar](../weapons/adamantine-scimitar.md) | [Main Hand Melee](../weapons/weapons.md) ([Scimitar](../other/scimitars.md)) | [Diamondsbane](../../features/passive/diamondsbane.md)If an adamantine weapon hits an object, the hit is always critical. [Lethal Weapon](../../features/passive/lethal-weapon-slashing.md)This weapon ignores [Resistance](../../core-rules/resistances.md) to [Slashing](../../core-rules/damage-types/slashing.md) damage. | [Scimitar Mould](../../items/other/scimitar-mould.md) |
 
 ## Non-Craftable
 
-Can be looted from [Grym](https://bg3.wiki/wiki/Grym)
+Can be looted from [Grym](../../creatures/grym.md)
 
 | Name | Slot | Effect |
 |---|---|---|
-| <br>[Grymskull Helm](https://bg3.wiki/wiki/Grymskull_Helm) | [Headgear](https://bg3.wiki/wiki/Headwear) ([Heavy Armour](https://bg3.wiki/wiki/Headwear#Heavy)) | • Attackers can't land [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) on the wearer.<br>• Grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage. [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Action) Cast as a level 1 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).) |
+| <br>[Grymskull Helm](../headwear/grymskull-helm.md) | [Headgear](../other/headwear.md) ([Heavy Armour](../other/headwear.md)) | • Attackers can't land [Critical Hits](../../core-rules/critical-hit.md) on the wearer.<br>• Grants [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage. [Hunter's Mark](../../spells/level-1/hunters-mark.md) (Action) Cast as a level 1 spell (Recharge: [Long rest](../../core-rules/resting.md).) |

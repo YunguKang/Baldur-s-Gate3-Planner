@@ -30,7 +30,7 @@ A soft, soothing voice floats from this ring, reciting a prayer over and over.
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 40 gp / 85 gpHHonour
@@ -44,8 +44,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](https://bg3.wiki/wiki/Grat)
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 260 Y: 510: Sold by [Volo](../../creatures/volo.md)
+- [Goblin Camp](../../locations/goblin-camp.md) X: -99 Y: 424: Sold by [Grat the Trader](../../creatures/grat.md)
+- [Sacred Pool](../../locations/sacred-pool.md) X: 260 Y: 510: Sold by [Volo](../../creatures/volo.md)
 - [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): Sold by [Volo](../../creatures/volo.md)
 - [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Sold by [Volo](../../creatures/volo.md)
 - [Campsite (Act Three)](https://bg3.wiki/wiki/Campsite_(Act_Three)): Sold by [Volo](../../creatures/volo.md)

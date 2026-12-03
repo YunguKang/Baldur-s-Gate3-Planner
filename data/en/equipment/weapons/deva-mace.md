@@ -68,12 +68,12 @@ The golden slopes of the celestial heavens are filled with angels. Theistic scho
 
 ## Where to find
 
-- Equipped by the [Deva](../../creatures/deva.md) summoned from [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva) as well as other instances of Devas in game
+- Equipped by the [Deva](../../creatures/deva.md) summoned from [Planar Ally: Deva](../../spells/level-6/planar-ally-deva.md) as well as other instances of Devas in game
 
 ## Notes
 
 - As of Patch 8/Hotfix 31, this weapon can be obtained using a mouse and keyboard on PC with [the following steps](https://www.youtube.com/watch?v=c8JDT_DdD0s&t=38):
-  - Summon a [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva).
+  - Summon a [Planar Ally: Deva](../../spells/level-6/planar-ally-deva.md).
   - Open its inventory.
   - Click the preview icon, located below the character.
   - Click and hold the weapon. (Caution: The weapon slot only appears for a few frames.)
@@ -84,8 +84,8 @@ The golden slopes of the celestial heavens are filled with angels. Theistic scho
   - Select the filter at the top of the inventory and filter for Common items.
   - The mace will be displayed in the inventory, right-click and select Equip.
 - The following also works as of Patch 8/Hotfix 31, and is possible on all platforms:[*verify*]
-  - Summon a [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva).
-  - Place a weapon with the "[Can be consumed by Gale](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale)" tag on the ground.
+  - Summon a [Planar Ally: Deva](../../spells/level-6/planar-ally-deva.md).
+  - Place a weapon with the "[Can be consumed by Gale](../../lists/list-of-items-consumable-by-gale.md)" tag on the ground.
   - As the Deva, select the weapon and select the 'use' option. This will equip the weapon.
   - Pickpocket the mace from the Deva's inventory.
 - As of Patch 7/Hotfix 29, this weapon was obtainable using a **controller** on PC or console with the following steps:

@@ -85,11 +85,11 @@ Duration: 2 turns
 
 ## Where to find
 
-- [Blighted Village](../../meta/blighted-village.md) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
+- [Blighted Village](../../meta/blighted-village.md) X: -477 Y: -378: Reward for completing the quest [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md)
 
 ## Notes
 
-- To obtain this item, a [Dagger](dagger.md) must be [combined](../../core-rules/combining.md) with the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) in the [Blacksmith's Forge](../../meta/blighted-village.md).
+- To obtain this item, a [Dagger](dagger.md) must be [combined](../../core-rules/combining.md) with the [Sussur Tree Bark](../../items/other/sussur-tree-bark.md) in the [Blacksmith's Forge](../../meta/blighted-village.md).
 - Certain non-standard daggers, (the [Polished Dagger](polished-dagger.md) being a known example) cannot be used to craft this weapon.
 - The [Silencing](../../conditions/silenced.md) effect only works on melee hits; not when throwing the dagger.
 - Prior to Hotfix #33, the item description incorrectly omitted the mention of a saving throw.

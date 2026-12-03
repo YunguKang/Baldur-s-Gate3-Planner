@@ -57,7 +57,7 @@ Skybreaker is an uncommon +1 [Light Hammer](../other/light-hammers.md) that gran
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Thrown](../weapon-properties/thrown.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 65 gp
@@ -77,7 +77,7 @@ Skybreaker is an uncommon +1 [Light Hammer](../other/light-hammers.md) that gran
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: 28 Y: -295: in a locked heavy chest in front of the entrance
+- [Arcane Tower](../../locations/arcane-tower.md) X: 28 Y: -295: in a locked heavy chest in front of the entrance
 
 ## Bugs
 

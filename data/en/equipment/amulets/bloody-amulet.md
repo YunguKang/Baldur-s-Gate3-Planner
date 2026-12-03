@@ -37,7 +37,7 @@ Tiny specks of blood cover this amulet. They have pooled into the engravings on 
 
 ## Where to find
 
-- The **Bloody Amulet** can be obtained from [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot), who can be met in several different locations:
+- The **Bloody Amulet** can be obtained from [Barcus Wroot](../../creatures/barcus-wroot.md), who can be met in several different locations:
   - Tied to the windmill in [Blighted Village](../../meta/blighted-village.md) X: 0 Y: 425
   - In [Grymforge](../../locations/grymforge.md), if been freed from the windmill
   - In [Camp](../../locations/campsite.md), if been encountered in [Grymforge](../../locations/grymforge.md) and asked to join as a [Camp Follower](../../characters/camp-followers.md)

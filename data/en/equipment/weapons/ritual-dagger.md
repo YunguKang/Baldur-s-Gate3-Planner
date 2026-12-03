@@ -60,7 +60,7 @@ The leader handle is smooth with use, and slick with fresh blood.
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Thrown](../weapon-properties/thrown.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
   - Price: 320 gp
@@ -87,7 +87,7 @@ The leader handle is smooth with use, and slick with fresh blood.
 ## Notes
 
 - Depending on when the party members arrive, Abdirak may be carrying it, or it may be on the table or the floor near him.
-- Both effects of this weapon grant the condition [The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition)), which is equivalent to a 1-turn duration [Bless](../../conditions/bless-condition.md) for the wielder. It does not stack with other conditions with the same [stack ID](../../core-rules/conditions.md) as Bless or with itself.
+- Both effects of this weapon grant the condition [The Pain Maiden's Blessing](../../conditions/the-pain-maidens-blessing-condition.md), which is equivalent to a 1-turn duration [Bless](../../conditions/bless-condition.md) for the wielder. It does not stack with other conditions with the same [stack ID](../../core-rules/conditions.md) as Bless or with itself.
 - In comparison to the [Ritual Axe](ritual-axe.md), the self-damage caused by Blood Sacrifice is not magical, so it can be reduced even by non-magical damage reduction effects like [Heavy Armour Master](../../features/passive/heavy-armour-master.md).
 
 ## Bugs

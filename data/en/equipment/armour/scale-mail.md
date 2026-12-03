@@ -53,8 +53,8 @@ The wearer of this item gains:
 
 - [Nautiloid](../../locations/nautiloid.md): Starting armour for a [Fighter](../../classes/fighter.md)
 - [Emerald Grove](../../locations/emerald-grove.md): Sold by from [Dammon](../../creatures/dammon.md)
-- [Nautiloid](../../locations/nautiloid.md) X: -53 Y: -391: Worn by [Commander Zhalk](../../creatures/zhalk.md) and [Cambions](https://bg3.wiki/wiki/Cambion_(creature))
-- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Worn by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Nautiloid](../../locations/nautiloid.md) X: -53 Y: -391: Worn by [Commander Zhalk](../../creatures/zhalk.md) and [Cambions](../../creatures/cambion-creature.md)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Worn by [Harper Lassandra](../../creatures/lassandra.md)
 - Worn by several enemies through out the game
 
 # Variant
@@ -62,7 +62,7 @@ The wearer of this item gains:
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Scale Mail** is a common [Medium Armour](armour.md) worn by some members of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
+**Scale Mail** is a common [Medium Armour](armour.md) worn by some members of the [Flaming Fist](../../lore/flaming-fist.md).
 
 A hefty shirt of scale, offering some protection against the slings and arrows of the world.
 
@@ -87,5 +87,5 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -61 Y: 599: Worn by [Gauntlet Dain](https://bg3.wiki/wiki/Dain)
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) X: -63 Y: 588: Worn by [Fist Recruit Ephren](https://bg3.wiki/wiki/Ephren)
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -61 Y: 599: Worn by [Gauntlet Dain](../../creatures/dain.md)
+- [Waukeen's Rest](../../locations/waukeens-rest.md) X: -63 Y: 588: Worn by [Fist Recruit Ephren](../../creatures/ephren.md)

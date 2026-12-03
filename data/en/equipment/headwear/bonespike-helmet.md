@@ -46,7 +46,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -157 Y: 939: Sold by [Voiceless Penitent Bareki](https://bg3.wiki/wiki/Bareki)
+- [Lower City Sewers](../../locations/lower-city-sewers.md) X: -157 Y: 939: Sold by [Voiceless Penitent Bareki](../../creatures/bareki.md)
 
 ## Notes
 

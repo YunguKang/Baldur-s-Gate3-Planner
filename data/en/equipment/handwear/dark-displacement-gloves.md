@@ -20,13 +20,13 @@ uids:
 
 # Dark Displacement Gloves
 
-Dark Displacement Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Handwear) that grant their wearer +1 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand). They also give a +1 [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) bonus when attacking with thrown weapons and swap positions with these targets if they fail a [Dexterity](https://bg3.wiki/wiki/Dexterity) Saving Throw.
+Dark Displacement Gloves are a rare pair of [Gloves](../other/handwear.md) that grant their wearer +1 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md). They also give a +1 [Attack Roll](../../core-rules/attacks.md) bonus when attacking with thrown weapons and swap positions with these targets if they fail a [Dexterity](../../core-rules/abilities/dexterity.md) Saving Throw.
 
 Rudimentary teleportation sigils mark the palms of these gloves, like coiled snakes in a bath of pitch.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 500 gpHHonour
@@ -36,16 +36,16 @@ Rudimentary teleportation sigils mark the palms of these gloves, like coiled sna
 
 The wearer of this item gains:
 
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +1
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +1
 
-- **[Subtle Swap](https://bg3.wiki/wiki/Subtle_Swap)**: You gain a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) when throwing, and swap positions with the target if they fail a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- **[Subtle Swap](../../features/passive/subtle-swap.md)**: You gain a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) when throwing, and swap positions with the target if they fail a [DC](../../core-rules/dice-rolls.md) 13 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -90 Y: -56: Sold by [Popper](https://bg3.wiki/wiki/Popper)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -90 Y: -56: Sold by [Popper](../../creatures/popper.md)
 
 ## Notes
 
-*Notes included from [Subtle Swap](https://bg3.wiki/wiki/Subtle_Swap):*
+*Notes included from [Subtle Swap](../../features/passive/subtle-swap.md):*
 
 - The swap only occurs with thrown weapons, not thrown potions or poisons in general.

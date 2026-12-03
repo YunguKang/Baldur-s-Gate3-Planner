@@ -79,11 +79,11 @@ The sword of Sarevok, brother of [Gorion's Ward](https://forgottenrealms.fandom.
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1248 Y: 503: Carried by [Sarevok Anchev](../../creatures/sarevok-anchev.md)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1248 Y: 503: Carried by [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 
 ## Notes
 
-- The Sword of Chaos is also found in [Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games). The description of the item in Baldur's Gate 3 refers to the events of the storyline of the previous game.
+- The Sword of Chaos is also found in [Baldur's Gate 2](../../lists/list-of-references-to-previous-baldurs-gate-games.md). The description of the item in Baldur's Gate 3 refers to the events of the storyline of the previous game.
 
 *Notes included from [Chaos](../../features/passive/chaos.md):*
 

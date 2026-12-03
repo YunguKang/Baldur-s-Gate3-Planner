@@ -33,4 +33,4 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers) X: -22 Y: -110: On a shelf in [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers)
+- [Flymm's Cobblers](../../locations/flymms-cobblers.md) X: -22 Y: -110: On a shelf in [Flymm's Cobblers](../../locations/flymms-cobblers.md)

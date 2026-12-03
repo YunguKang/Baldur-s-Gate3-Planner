@@ -36,13 +36,13 @@ Calishite emeralds are embedded in this heavy silver ring.
 
 ## Where to find
 
-- Carried by [Tusgront](https://bg3.wiki/wiki/Tusgront) in the [Lower City](../../locations/lower-city.md) at X: 58 Y: -102
+- Carried by [Tusgront](../../creatures/tusgront.md) in the [Lower City](../../locations/lower-city.md) at X: 58 Y: -102
 - In a locked wooden chest (DC 15 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) in the [Lower City](../../locations/lower-city.md) at X: 58 Y: -102
 - In the basement of the same house, in a trapped chest (DC 15 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)) hidden behind a pressure-plate activated false wall at X: -2325 Y: 1056
 
 ## Notes
 
-- This ring can be inserted into the wall slot at X: 59 Y: -97 to reveal the entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall). Using it this way will transform it into the uncommon variant of this item.
+- This ring can be inserted into the wall slot at X: 59 Y: -97 to reveal the entrance to the [Guildhall](../../locations/guildhall.md). Using it this way will transform it into the uncommon variant of this item.
 
 # Variant
 
@@ -60,4 +60,4 @@ Calishite emeralds are embedded in this heavy silver ring.
 
 ## Notes
 
-- This ring can be inserted into the wall slot at X: 59 Y: -97 to reveal the entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall).
+- This ring can be inserted into the wall slot at X: 59 Y: -97 to reveal the entrance to the [Guildhall](../../locations/guildhall.md).

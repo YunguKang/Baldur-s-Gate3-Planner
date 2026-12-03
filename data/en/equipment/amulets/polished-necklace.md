@@ -43,7 +43,7 @@ It is said that wearing a ruby near the heart will increase a lover's courage.
 
 - [The Counting House](../../locations/the-counting-house.md): In Vault nº6
 - [Western Beach](../../locations/western-beach.md) X: -233 Y: 84: In the passageway
-- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) X: 65 Y: 2: Sold by [Doora Thumbfoot](https://bg3.wiki/wiki/Doora_Thumbfoot)
+- [Elfsong Tavern](../../locations/elfsong-tavern.md) X: 65 Y: 2: Sold by [Doora Thumbfoot](../../creatures/doora-thumbfoot.md)
 
 # Variant
 

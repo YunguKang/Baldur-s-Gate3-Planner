@@ -21,7 +21,7 @@ uids:
 
 # Unwanted Masterwork Greaves
 
-Unwanted Masterwork Greaves are a rare pair of [Boots](../other/footwear.md) that provide a bonus to [Athletics](../../core-rules/skills/athletics.md). It is part of the [Unwanted set](https://bg3.wiki/wiki/Unwanted_set).
+Unwanted Masterwork Greaves are a rare pair of [Boots](../other/footwear.md) that provide a bonus to [Athletics](../../core-rules/skills/athletics.md). It is part of the [Unwanted set](../sets/unwanted-set.md).
 
 These boots are stamped with the marks of a cancelled commission. Despite their discarded fate, they still hum with complex infernal arcana.
 
@@ -42,7 +42,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 393 Y: 763: In a gilded chest in the basement
+- [Forge of the Nine](../../locations/forge-of-the-nine.md) X: 393 Y: 763: In a gilded chest in the basement
 
 ## Notes
 

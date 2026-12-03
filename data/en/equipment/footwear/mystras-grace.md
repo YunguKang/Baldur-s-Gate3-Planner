@@ -31,7 +31,7 @@ Wearing these boots is like walking on cotton clouds.
 - [Boots](../other/footwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.55 kg (1.1 lb)
 - Price: 70 gp
@@ -45,8 +45,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -36 Y: -265: In the [Chest of the Mundane](https://bg3.wiki/wiki/Chest_of_the_Mundane) on the northern balcony of the tower's third floor, the same level as the arcane turrets
+- [Arcane Tower](../../locations/arcane-tower.md) X: -36 Y: -265: In the [Chest of the Mundane](../../items/other/chest-of-the-mundane.md) on the northern balcony of the tower's third floor, the same level as the arcane turrets
 
 ## Notes
 
-- The contents of the chest can be seen for what they are by taking them out or placing the chest within the antimagic field of a [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom).
+- The contents of the chest can be seen for what they are by taking them out or placing the chest within the antimagic field of a [Sussur Bloom](../../items/other/sussur-bloom.md).

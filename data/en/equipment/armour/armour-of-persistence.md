@@ -61,4 +61,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md) in [Act Three](../../quests/acts/act-three.md)
+- [Forge of the Nine](../../locations/forge-of-the-nine.md) X: 5 Y: -7: Sold by [Dammon](../../creatures/dammon.md) in [Act Three](../../quests/acts/act-three.md)

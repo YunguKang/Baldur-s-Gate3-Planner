@@ -73,7 +73,7 @@ The blade is sharp, and the handle firm. Yet death exudes from this dagger as it
 
 ## Where to find
 
-- [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) X: 249 Y: -847: on an altar in a hidden room at the bottom of the sanctuary
+- [Sharran Sanctuary](../../locations/sharran-sanctuary.md) X: 249 Y: -847: on an altar in a hidden room at the bottom of the sanctuary
 
 ## Notes
 

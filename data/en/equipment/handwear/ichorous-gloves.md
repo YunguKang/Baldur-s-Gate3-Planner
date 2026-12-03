@@ -23,13 +23,13 @@ uids:
 
 # Ichorous Gloves
 
-Ichorous Gloves are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that can inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(condition)) on targets that are dealt Acid damage.
+Ichorous Gloves are an uncommon pair of [Gloves](../other/handwear.md) that can inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(condition)) on targets that are dealt Acid damage.
 
 These gloves smell like beef mince left to rot in a privy pail.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -39,21 +39,21 @@ These gloves smell like beef mince left to rot in a privy pail.
 
 The wearer of this item gains:
 
-- **[Ichorous Corrosion](https://bg3.wiki/wiki/Ichorous_Corrosion)**: When the wearer deals [Acid](https://bg3.wiki/wiki/Acid) damage, they also inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition)) on the target(s).
+- **[Ichorous Corrosion](../../features/passive/ichorous-corrosion.md)**: When the wearer deals [Acid](../../core-rules/damage-types/acid.md) damage, they also inflict [Noxious Fumes](../../conditions/noxious-fumes-acid-condition.md) on the target(s).
 
 ## Where to find
 
-- [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) X: -253 Y: -71: In a metal chest in the storeroom behind the bar
+- [The Waning Moon](../../locations/the-waning-moon.md) X: -253 Y: -71: In a metal chest in the storeroom behind the bar
 
 ## Notes
 
-*Notes included from [Ichorous Corrosion](https://bg3.wiki/wiki/Ichorous_Corrosion):*
+*Notes included from [Ichorous Corrosion](../../features/passive/ichorous-corrosion.md):*
 
-- Ichorous Corrosion is not triggered by the [Acid](https://bg3.wiki/wiki/Acid) damage from [Fleshmelter Cloak](https://bg3.wiki/wiki/Fleshmelter_Cloak).
+- Ichorous Corrosion is not triggered by the [Acid](../../core-rules/damage-types/acid.md) damage from [Fleshmelter Cloak](../cloaks/fleshmelter-cloak.md).
 
 ## Bugs
 
-*Bugs included from [Ichorous Corrosion](https://bg3.wiki/wiki/Ichorous_Corrosion):*
+*Bugs included from [Ichorous Corrosion](../../features/passive/ichorous-corrosion.md):*
 
 - Despite the description stating it affects *targets*, Ichorous Corrosion only applies once per turn and thus only affects one target.
   - It also does not mention that it only has a *chance* to apply Noxious Fumes.

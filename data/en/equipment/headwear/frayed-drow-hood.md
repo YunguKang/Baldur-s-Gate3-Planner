@@ -30,7 +30,7 @@ A supple leather cowl. Its spiderweb embroidery is stained, and pieces of leathe
 - Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Common
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 25 gp
@@ -48,4 +48,4 @@ The wearer of this item gains:
 
 ## Bugs
 
-- Despite not having any specific magical effect, [Gale](https://bg3.wiki/wiki/Gale) can absorb this item's magic.
+- Despite not having any specific magical effect, [Gale](../../creatures/gale.md) can absorb this item's magic.

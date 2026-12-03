@@ -13,15 +13,15 @@ wiki_categories:
 
 # Drunk set
 
-The **Drunk set** includes items that interact with [Alcohol](https://bg3.wiki/wiki/Alcohol) mechanics.
+The **Drunk set** includes items that interact with [Alcohol](../../core-rules/alcohol.md) mechanics.
 
 | Name | Slot | Effect |
 |---|---|---|
-| <br>[Amulet of the Drunkard](https://bg3.wiki/wiki/Amulet_of_the_Drunkard) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Booze Remedy](https://bg3.wiki/wiki/Booze_Remedy)While wearing this amulet, regain 2d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn while [Drunk](https://bg3.wiki/wiki/Alcohol_(condition)). Additionally, increase the duration of your inebriation by 5 rounds. |
-| <br>[Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth) | [Armour](https://bg3.wiki/wiki/Armour) ([Clothing](https://bg3.wiki/wiki/Clothing)) | [Snowy Liver](https://bg3.wiki/wiki/Snowy_Liver)While [Drunk](https://bg3.wiki/wiki/Drunk_(condition)) you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and you gain [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) equal to your [Constitution](https://bg3.wiki/wiki/Constitution) Modifier at the start of your turn. |
-| <br>[Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard) | [Main Hand Melee](https://bg3.wiki/wiki/Main_Hand_Melee) ([Greatclub](https://bg3.wiki/wiki/Greatclubs)) | [Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage)While you are [Drunk](https://bg3.wiki/wiki/Drunk_(condition)), you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself. |
+| <br>[Amulet of the Drunkard](../amulets/amulet-of-the-drunkard.md) | [Amulet](https://bg3.wiki/wiki/Amulet) | [Booze Remedy](../../features/passive/booze-remedy.md)While wearing this amulet, regain 2d4 [Hit Points](../../core-rules/hit-points.md) per turn while [Drunk](../../conditions/alcohol-condition.md). Additionally, increase the duration of your inebriation by 5 rounds. |
+| <br>[Drunken Cloth](../armour/drunken-cloth.md) | [Armour](../armour/armour.md) ([Clothing](../armour/clothing.md)) | [Snowy Liver](../../features/passive/snowy-liver.md)While [Drunk](../../conditions/drunk.md) you have [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md), and you gain [Temporary Hit Points](../../core-rules/hit-points.md) equal to your [Constitution](../../core-rules/abilities/constitution.md) Modifier at the start of your turn. |
+| <br>[Punch-Drunk Bastard](../weapons/punch-drunk-bastard.md) | [Main Hand Melee](../weapons/weapons.md) ([Greatclub](../other/greatclubs.md)) | [Tippler's Rage](../../features/passive/tipplers-rage.md)While you are [Drunk](../../conditions/drunk.md), you have [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). You also create a blast with each melee hit landed, dealing 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding yourself. |
 
 ## Notes
 
-- [Wine Goblets](https://bg3.wiki/wiki/Wine_Goblet) can induce the [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) condition in combat without costing a bonus action.
-- This set has good synergy with the [Monk](https://bg3.wiki/wiki/Monk) subclass [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master).
+- [Wine Goblets](../../items/other/wine-goblet.md) can induce the [Alcohol](../../conditions/alcohol-condition.md) condition in combat without costing a bonus action.
+- This set has good synergy with the [Monk](../../classes/monk.md) subclass [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md).

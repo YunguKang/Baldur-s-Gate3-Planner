@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): given to [The Dark Urge](../../creatures/the-dark-urge-origin.md) Origin by [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel)
+- [Campsite (Act One)](https://bg3.wiki/wiki/Campsite_(Act_One)): given to [The Dark Urge](../../creatures/the-dark-urge-origin.md) Origin by [Sceleritas Fel](../../creatures/sceleritas-fel.md)
 
 ## Notes
 

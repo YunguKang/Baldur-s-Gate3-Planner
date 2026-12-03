@@ -31,4 +31,4 @@ The interlocked bronze links of this necklace tinkle softly every time you move.
 
 ## Where to find
 
-- [The Glitter Gala](https://bg3.wiki/wiki/The_Glitter_Gala) X: -174 Y: -62: On a display table
+- [The Glitter Gala](../../locations/the-glitter-gala.md) X: -174 Y: -62: On a display table

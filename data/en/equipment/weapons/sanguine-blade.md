@@ -60,7 +60,7 @@ Blood enthrals and holds great dominion over people. Its wine-dark stain anoints
 
 **The holder of this item gains:**
 
-- **[Scarlet Regeneration](https://bg3.wiki/wiki/Scarlet_Regeneration):** If you have a +3 bonus from [Scarlet Remittance](../../conditions/scarlet-remittance-plus-3.md), consume it to recover 3d10 [Hit Points](../../core-rules/hit-points.md) (Recharge: [Long rest](../../core-rules/resting.md)).
+- **[Scarlet Regeneration](../../features/actions/scarlet-regeneration.md):** If you have a +3 bonus from [Scarlet Remittance](../../conditions/scarlet-remittance-plus-3.md), consume it to recover 3d10 [Hit Points](../../core-rules/hit-points.md) (Recharge: [Long rest](../../core-rules/resting.md)).
 
 - **[Scarlet Remittance](../../features/passive/scarlet-remittance.md)**: Gain a +1 bonus to [Attack Rolls](../../core-rules/attacks.md), damage, and [Spell Save DC](../../core-rules/dice-rolls.md) for every foe you slay, up to a maximum of +3.
 

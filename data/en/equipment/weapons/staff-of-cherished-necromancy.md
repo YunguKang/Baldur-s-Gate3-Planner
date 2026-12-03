@@ -76,7 +76,7 @@ Unlike their father, Thibault, Cherish Hollow was not afraid of zombies. Cherish
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Carried by [Mystic Carrion](../../creatures/mystic-carrion.md)
+- [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 14 Y: -160: Carried by [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 
@@ -87,7 +87,7 @@ Unlike their father, Thibault, Cherish Hollow was not afraid of zombies. Cherish
   - [Toll the Dead](../../spells/level-0/toll-the-dead.md)
   - [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
   - [Blindness](../../spells/level-2/blindness.md)
-  - [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel's_Ray_of_Sickness)
+  - [Ethel's Ray of Sickness](../../spells/level-2/ethels-ray-of-sickness.md)
   - [Bestow Curse](../../spells/level-3/bestow-curse.md)
   - [Paralyzing Ray](../../spells/level-3/paralyzing-ray.md)
   - [Ray of Fear](../../spells/level-3/ray-of-fear.md)

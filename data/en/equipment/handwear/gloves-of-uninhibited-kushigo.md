@@ -23,16 +23,16 @@ properties:
 
 # Gloves of Uninhibited Kushigo
 
-Gloves of Uninhibited Kushigo is a rare pair of gloves that deals additional damage with [Throw](https://bg3.wiki/wiki/Throw) and [Improvised Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon) attacks.
+Gloves of Uninhibited Kushigo is a rare pair of gloves that deals additional damage with [Throw](../../features/actions/throw.md) and [Improvised Weapon](../../features/actions/improvised-melee-weapon.md) attacks.
 
 Forsaking his infamous armour, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) left Irishi's body and wandered naked, without thought or care, into the barren countryside. The land was flat and desolate under the red-gold sun, but compared to his lonely heart, it seemed alive with joy.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -42,12 +42,12 @@ Forsaking his infamous armour, [Kushigo](https://forgottenrealms.fandom.com/wiki
 
 The wearer of this item gains:
 
-- **[Kushigo's Might](https://bg3.wiki/wiki/Kushigo%27s_Might)**: The wearer deals an additional **1d4** damage with [Throw](https://bg3.wiki/wiki/Throw) Attacks and attacks made with [Improvised Weapons](https://bg3.wiki/wiki/Improvised_Melee_Weapon).
+- **[Kushigo's Might](../../features/passive/kushigos-might.md)**: The wearer deals an additional **1d4** damage with [Throw](../../features/actions/throw.md) Attacks and attacks made with [Improvised Weapons](../../features/actions/improvised-melee-weapon.md).
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) X: -55 Y: -93: Reward by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) for saving [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) during [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: -55 Y: -93: Reward by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) for saving [Baelen Bonecloak](../../creatures/baelen-bonecloak.md) during [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md)
 
 ## Notes
 
-- These gloves work well with the [Ring of Flinging](https://bg3.wiki/wiki/Ring_of_Flinging) and [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler) feat.
+- These gloves work well with the [Ring of Flinging](../rings/ring-of-flinging.md) and [Tavern Brawler](../../features/passive/tavern-brawler.md) feat.

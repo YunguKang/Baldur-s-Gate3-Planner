@@ -55,7 +55,7 @@ The weapons listed below possess the Thrown attribute, while other weapons of th
 
 Any weapon can be given the Thrown property in two ways:
 
-- By the [Weapon Infusion](https://bg3.wiki/wiki/Wild_Magic:_Weapon_Infusion) magical effect, which is a possible outcome of the Wild Magic barbarian Wild Magic table.
+- By the [Weapon Infusion](../../features/actions/wild-magic-weapon-infusion.md) magical effect, which is a possible outcome of the Wild Magic barbarian Wild Magic table.
 - By using [Elemental Cleaver](../../features/actions/elemental-cleaver.md) as a [Giant (barbarian subclass)](../../classes/subclasses/giant-barbarian-subclass.md) barbarian.
 
 ## Related items
@@ -66,15 +66,15 @@ Any weapon can be given the Thrown property in two ways:
 
 ### +1d4 to Throw Damage
 
-- [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo)
+- [Gloves of Uninhibited Kushigo](../handwear/gloves-of-uninhibited-kushigo.md)
 - [Ring of Flinging](../rings/ring-of-flinging.md)
 - [Shadow-Cloaked Ring](../rings/shadow-cloaked-ring.md) - against Lightly or Heavily Obscured creatures and creatures made of shadow
 
 ### +1d4 to 'Thrown' Weapon Damage
 
-- [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare)) - [Necrotic](../../core-rules/damage-types/necrotic.md)
-- [Dark Justiciar Gauntlets (Uncommon)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon)) - [Necrotic](../../core-rules/damage-types/necrotic.md)
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves) - [Fire](../../core-rules/damage-types/fire.md)
+- [Dark Justiciar Gauntlets (Rare)](../handwear/dark-justiciar-gauntlets-rare.md) - [Necrotic](../../core-rules/damage-types/necrotic.md)
+- [Dark Justiciar Gauntlets (Uncommon)](../handwear/dark-justiciar-gauntlets-uncommon.md) - [Necrotic](../../core-rules/damage-types/necrotic.md)
+- [Flawed Helldusk Gloves](../handwear/flawed-helldusk-gloves.md) - [Fire](../../core-rules/damage-types/fire.md)
 - [Strange Conduit Ring](../rings/strange-conduit-ring.md) - [Psychic](../../core-rules/damage-types/psychic.md) if the wearer is concentrating
 
 ### +1d6 to 'Thrown' Weapon Damage
@@ -84,7 +84,7 @@ Any weapon can be given the Thrown property in two ways:
 ### +2 to 'Thrown' Weapon Damage
 
 - [Caustic Band](../rings/caustic-band.md) - [Acid](../../core-rules/damage-types/acid.md)
-- [Legacy of the Masters](https://bg3.wiki/wiki/Legacy_of_the_Masters)
+- [Legacy of the Masters](../handwear/legacy-of-the-masters.md)
 - [Horns of the Berserker](../headwear/horns-of-the-berserker.md) - [Necrotic](../../core-rules/damage-types/necrotic.md) if the wearer does not have full health
 
 ## Related character features

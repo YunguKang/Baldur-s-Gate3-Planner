@@ -52,7 +52,7 @@ Though the crossbow's bolts look burning hot, they are pleasantly warm to the to
   - One-Handed
   - [Light](../weapon-properties/light-weapon-property.md)
   - [Dippable](../../features/actions/dip.md)
-  - [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+  - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
   - Price: 100 gp
@@ -74,4 +74,4 @@ Though the crossbow's bolts look burning hot, they are pleasantly warm to the to
 
 ## Where to find
 
-- [Grymforge](../../locations/grymforge.md) X: -574 Y: 382: In an opulent chest in the Dormitory room with the [Hellsboars](https://bg3.wiki/wiki/Hellsboar_(creature))
+- [Grymforge](../../locations/grymforge.md) X: -574 Y: 382: In an opulent chest in the Dormitory room with the [Hellsboars](../../creatures/hellsboar-creature.md)

@@ -33,7 +33,7 @@ Spots of crumbling green patina are slowly eating away at this once-bronze penda
 
 ## Where to find
 
-- [Nortale's Hostel](https://bg3.wiki/wiki/Nortale's_Hostel) X: 96 Y: -62: On top of a rustic chest upstairs
+- [Nortale's Hostel](../../locations/nortales-hostel.md) X: 96 Y: -62: On top of a rustic chest upstairs
 
 # Variant
 

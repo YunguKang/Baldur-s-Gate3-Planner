@@ -64,5 +64,5 @@ The thick leather straps wrapped around the base of the blade creak under a soli
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Goblin Camp](../../locations/goblin-camp.md): Always sold by [Grat](https://bg3.wiki/wiki/Grat) at X: -99 Y: 424
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)
+- [Goblin Camp](../../locations/goblin-camp.md): Always sold by [Grat](../../creatures/grat.md) at X: -99 Y: 424

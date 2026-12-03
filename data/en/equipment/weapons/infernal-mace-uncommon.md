@@ -68,8 +68,8 @@ Precise infernal runes are woven into this weapon's filigree, implying a creator
 
 ## Where to find
 
-- [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks): Carried by Black Gauntlets of Bane [Uva](https://bg3.wiki/wiki/Uva) as well as [Fists of Bane](https://bg3.wiki/wiki/Fist_of_Bane) [Hyrriet](https://bg3.wiki/wiki/Hyrriet), and [Volgu Drak](https://bg3.wiki/wiki/Volgu_Drak)
-- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by Black Gauntlets of Bane [Aischa](https://bg3.wiki/wiki/Aischa), [Greyward](https://bg3.wiki/wiki/Greyward), [Ignur](https://bg3.wiki/wiki/Ignur), and [Mohlen](https://bg3.wiki/wiki/Mohlen)
+- [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md): Carried by Black Gauntlets of Bane [Uva](../../creatures/uva.md) as well as [Fists of Bane](../../creatures/fist-of-bane.md) [Hyrriet](../../creatures/hyrriet.md), and [Volgu Drak](../../creatures/volgu-drak.md)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md): Carried by Black Gauntlets of Bane [Aischa](../../creatures/aischa.md), [Greyward](../../creatures/greyward.md), [Ignur](../../creatures/ignur.md), and [Mohlen](../../creatures/mohlen.md)
 
 ## Notes
 

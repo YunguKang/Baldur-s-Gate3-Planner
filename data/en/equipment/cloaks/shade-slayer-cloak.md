@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Guildhall](https://bg3.wiki/wiki/Guildhall) X: -17 Y: 755: Sold by [Sticky Dondo](https://bg3.wiki/wiki/Sticky_Dondo)
+- [Guildhall](../../locations/guildhall.md) X: -17 Y: 755: Sold by [Sticky Dondo](../../creatures/sticky-dondo.md)
 
 ## Bugs
 

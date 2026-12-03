@@ -65,7 +65,7 @@ This dagger's handle is smooth and light, its jagged blade sharpened into a thin
 
 **The holder of this item gains:**
 
-- **[Grip of Shadows](https://bg3.wiki/wiki/Grip_of_Shadows)**: Deals an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if the target is not standing in sunlight.
+- **[Grip of Shadows](../../features/passive/grip-of-shadows.md)**: Deals an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage if the target is not standing in sunlight.
 
 ### Weapon actions
 

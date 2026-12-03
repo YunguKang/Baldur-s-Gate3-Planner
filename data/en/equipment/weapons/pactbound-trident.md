@@ -75,7 +75,7 @@ A summonable trident granted by a warlock's patron. Its surface crackles with in
 
 ## Where to find
 
-- Summoned via Warlock's [Pact of the Blade: Trident](https://bg3.wiki/wiki/Pact_of_the_Blade:_Trident)
+- Summoned via Warlock's [Pact of the Blade: Trident](../../features/actions/pact-of-the-blade-trident.md)
 
 ## Bugs
 

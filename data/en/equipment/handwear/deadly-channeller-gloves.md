@@ -21,13 +21,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Deadly Channeller Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that temporarily lower the user's critical hit threshold.
+Deadly Channeller Gloves are a rare pair of [Gloves](../other/handwear.md) that temporarily lower the user's critical hit threshold.
 
 A message stitched in gold lettering on the inside of the right-hand glove implies these were a birthday present.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -37,4 +37,4 @@ A message stitched in gold lettering on the inside of the right-hand glove impli
 
 The wearer of this item gains:
 
-- **[Arcane Critical](https://bg3.wiki/wiki/Arcane_Critical) (Bonus Action + Level 1 Spell Slot)**: Cast as a level 1 spell at will.
+- **[Arcane Critical](../../spells/level-1/arcane-critical.md) (Bonus Action + Level 1 Spell Slot)**: Cast as a level 1 spell at will.

@@ -71,7 +71,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Blighted Village](../../meta/blighted-village.md) X: 10 Y: 420: Carried by [Fezzerk](https://bg3.wiki/wiki/Fezzerk) in front of the windmill in [Act One](../../quests/acts/act-one.md)
+- [Blighted Village](../../meta/blighted-village.md) X: 10 Y: 420: Carried by [Fezzerk](../../creatures/fezzerk.md) in front of the windmill in [Act One](../../quests/acts/act-one.md)
 - [Moonrise Towers](../../locations/moonrise-towers.md) X: -152 Y: -191: Carried by Fezzerk on the main floor
 
 ## Notes
@@ -88,5 +88,5 @@ This weapon also grants the following:
 
 *Bugs included from [Gargantuan Cleave](../../features/actions/gargantuan-cleave.md):*
 
-- This action does not trigger [weapon functors](https://bg3.wiki/wiki/List_of_weapons_with_weapon_functors).
+- This action does not trigger [weapon functors](../../lists/list-of-weapons-with-weapon-functors.md).
 - The tooltip shows this action applying full weapon damage when in fact it deals half the weapon damage.

@@ -68,7 +68,7 @@ Though heavily decorated and inlaid with rubies, the blade's sharp edge suggests
 ## Where to find
 
 - Carried by multiple [githyanki](../../races/githyanki.md) in the [Crèche Y'llek](../../locations/creche-yllek.md)
-- Carried by [Shadow-Cursed Githyanki Warriors](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior) at [Last Light Inn](../../locations/last-light-inn.md)
+- Carried by [Shadow-Cursed Githyanki Warriors](../../creatures/shadow-cursed-githyanki-warrior.md) at [Last Light Inn](../../locations/last-light-inn.md)
 
 ## Notes
 

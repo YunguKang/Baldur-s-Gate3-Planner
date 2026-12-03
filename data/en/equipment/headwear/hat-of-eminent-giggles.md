@@ -34,4 +34,4 @@ uids:
 
 - [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) X: -332 Y: -1606: On a shelf in the Infiltration Training room
 - [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -32 Y: -51: Looted from a traveller's chest
-- [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) X: -162 Y: -26: On a shelf
+- [Facemaker's Boutique](../../locations/facemakers-boutique.md) X: -162 Y: -26: On a shelf

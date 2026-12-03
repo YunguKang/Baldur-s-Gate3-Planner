@@ -21,13 +21,13 @@ uids:
 
 # Braindrain Gloves
 
-Braindrain Gloves are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Handwear) that inflicts [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue_(condition)) on a foe whenever the wearer deals [Psychic](https://bg3.wiki/wiki/Psychic) damage to them.
+Braindrain Gloves are an uncommon pair of [Gloves](../other/handwear.md) that inflicts [Mental Fatigue](../../conditions/mental-fatigue.md) on a foe whenever the wearer deals [Psychic](../../core-rules/damage-types/psychic.md) damage to them.
 
 Somewhere deep in the spongy grey matter and little jiggly bits that comprise the brain, the memory of the slimy [tadpole](https://bg3.wiki/wiki/Tadpole) slithering over your eyeball lingers...
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -37,14 +37,14 @@ Somewhere deep in the spongy grey matter and little jiggly bits that comprise th
 
 The wearer of this item gains:
 
-- **[Mental Interference](https://bg3.wiki/wiki/Mental_Interference)**: When you deal [Psychic](https://bg3.wiki/wiki/Psychic) damage, you also inflict [Mental Fatigue](https://bg3.wiki/wiki/Mental_Fatigue) for 2 turns.
+- **[Mental Interference](../../features/passive/mental-interference.md)**: When you deal [Psychic](../../core-rules/damage-types/psychic.md) damage, you also inflict [Mental Fatigue](../../conditions/mental-fatigue.md) for 2 turns.
 
 ## Where to find
 
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 748 Y: -141: On a skeleton in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory), next to the [Blade of Oppressed Souls](https://bg3.wiki/wiki/Blade_of_Oppressed_Souls)
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 748 Y: -141: On a skeleton in the [Necrotic Laboratory](../../locations/necrotic-laboratory.md), next to the [Blade of Oppressed Souls](../weapons/blade-of-oppressed-souls.md)
 
 ## Notes
 
-*Notes included from [Mental Interference](https://bg3.wiki/wiki/Mental_Interference):*
+*Notes included from [Mental Interference](../../features/passive/mental-interference.md):*
 
-- In [Honour mode](https://bg3.wiki/wiki/Honour_mode), the [Psychic](https://bg3.wiki/wiki/Psychic) damage from [Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack) does not trigger Mental Interference. However, the separate psychic damage from [Prey's Scent](https://bg3.wiki/wiki/Prey%27s_Scent_(Swarmkeeper)) against a marked target *does* trigger it. Both damage instances apply Mental Fatigue outside of the Honour mode ruleset.
+- In [Honour mode](../../core-rules/difficulty.md), the [Psychic](../../core-rules/damage-types/psychic.md) damage from [Flurry of Moths: Attack](../../features/actions/flurry-of-moths-attack.md) does not trigger Mental Interference. However, the separate psychic damage from [Prey's Scent](../../features/passive/preys-scent-swarmkeeper.md) against a marked target *does* trigger it. Both damage instances apply Mental Fatigue outside of the Honour mode ruleset.

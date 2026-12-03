@@ -60,4 +60,4 @@ Try firing a bolt from this rust-encrusted stock, see if you keep all your finge
 
 ## Where to find
 
-- Carried by [Reconstituted Marksman](https://bg3.wiki/wiki/Reconstituted_Marksman)
+- Carried by [Reconstituted Marksman](../../creatures/reconstituted-marksman.md)

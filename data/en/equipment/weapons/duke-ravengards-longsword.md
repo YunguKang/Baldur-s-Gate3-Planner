@@ -85,8 +85,8 @@ Cradling his newborn son awkwardly, the Duke's face pulled into a rictus of mise
 
 ## Notes
 
-- The sword can be acquired by casting [Command: Drop](https://bg3.wiki/wiki/Command:_Drop) on Duke Ravengard.
-  - If acquired after Ravengard's rescue from the [Iron Throne](../../locations/iron-throne.md), the spell must be cast by a character who is not considered an ally: Either by a companion that was not part of the original [rescue party](https://bg3.wiki/wiki/The_Grand_Duke#The_Iron_Throne), or by using [Disguise Self](../../spells/level-1/disguise-self.md). [Wyll](../../creatures/wyll.md) permanently leaves the party and turns hostile if the Duke notices his sword being stolen. This can be prevented by immediately leaving the camp after picking up the sword.
+- The sword can be acquired by casting [Command: Drop](../../spells/level-1/command-drop.md) on Duke Ravengard.
+  - If acquired after Ravengard's rescue from the [Iron Throne](../../locations/iron-throne.md), the spell must be cast by a character who is not considered an ally: Either by a companion that was not part of the original [rescue party](../../quests/the-grand-duke.md), or by using [Disguise Self](../../spells/level-1/disguise-self.md). [Wyll](../../creatures/wyll.md) permanently leaves the party and turns hostile if the Duke notices his sword being stolen. This can be prevented by immediately leaving the camp after picking up the sword.
   - If acquired immediately after Gortash's installation as Grand Duke, [Disguise Self](../../spells/level-1/disguise-self.md) is not needed, but it is advisable for both the caster and party member picking up the sword to remain [Invisible](../../conditions/invisible.md).
 - The Charisma bonus from the sword is uncapped, meaning that the bonus [does not stack](../../core-rules/abilities.md) with other capped Charisma bonuses when Charisma is above any of those caps.
 

@@ -31,7 +31,7 @@ A small pebble swings from a length of fishing line tied to this copper ring.
 
 ## Where to find
 
-- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](https://bg3.wiki/wiki/Mattis)
+- [Emerald Grove](../../locations/emerald-grove.md) X: 246 Y: 553: Sold by [Mattis](../../creatures/mattis.md)
 
 ## Notes
 

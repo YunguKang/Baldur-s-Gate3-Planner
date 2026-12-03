@@ -19,7 +19,7 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-[Scale Mail +1](https://bg3.wiki/wiki/Scale_Mail_%2B1) is an uncommon [Medium Armour](https://bg3.wiki/wiki/Armour#Medium_Armour).
+[Scale Mail +1](scale-mail-plus-1.md) is an uncommon [Medium Armour](armour.md).
 
 The work of a skilled craftsman, this scale shirt offers better protection than most.
 
@@ -27,10 +27,10 @@ The work of a skilled craftsman, this scale shirt offers better protection than 
 
 15
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) + [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_Modifier_Chart) *(max +2)*
+[Armour Class](../../core-rules/armour-class.md) + [Dexterity modifier](../../core-rules/abilities/dexterity.md) *(max +2)*
 
-- [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Medium Armour](armour.md)
+- Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Uncommon
 - Enchantment: **+ 1**
 - Weight: 12 kg (24 lb)
@@ -40,10 +40,10 @@ The work of a skilled craftsman, this scale shirt offers better protection than 
 
 The wearer of this item gains:
 
-- **[Superior Material](https://bg3.wiki/wiki/Superior_Material_(-1))**: You take 1 less [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- **[Superior Material](../../features/passive/superior-material-1.md)**: You take 1 less [Slashing](../../core-rules/damage-types/slashing.md) damage.
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
+- [Disadvantage](../../core-rules/advantage.md) on [Stealth](../../core-rules/skills/stealth.md) checks.
 
 ## Notes
 
-- Evidence indicates this item was renamed to [Scale Mail +1](https://bg3.wiki/wiki/Scale_Mail_%2B1) and had its icon slightly changed.[*verify*]
+- Evidence indicates this item was renamed to [Scale Mail +1](scale-mail-plus-1.md) and had its icon slightly changed.[*verify*]

@@ -22,14 +22,14 @@ uids:
 
 # Blackguard's Gauntlets
 
-Blackguard's Gauntlets are a rare pair of [Gauntlets](https://bg3.wiki/wiki/Handwear) that grant their wearer +1 to Attacks and Strength Saving Throws. They also allow their wearer to cast [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) as a 4th level spell once per Long Rest.
+Blackguard's Gauntlets are a rare pair of [Gauntlets](../other/handwear.md) that grant their wearer +1 to Attacks and Strength Saving Throws. They also allow their wearer to cast [Inflict Wounds](../../spells/level-1/inflict-wounds.md) as a 4th level spell once per Long Rest.
 
-For some [paladins](https://bg3.wiki/wiki/Paladin), the iron-clad grip that an oath holds can be too much to bear. When these champions fail and falter, their hands that would guide turn cold, hard, and piercing.
+For some [paladins](../../classes/paladin.md), the iron-clad grip that an oath holds can be too much to bear. When these champions fail and falter, their hands that would guide turn cold, hard, and piercing.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 800 gp
@@ -39,11 +39,11 @@ For some [paladins](https://bg3.wiki/wiki/Paladin), the iron-clad grip that an o
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
-- [Attack rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
+- [Attack rolls](../../core-rules/attacks.md) +1
 
-- **[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Inflict Wounds](../../spells/level-1/inflict-wounds.md) (Action)**: Cast as a level 4 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
 ## Where to find
 
-- [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) X: -1292 Y: 501: Carried by the death knight [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches)
+- [Murder Tribunal](../../locations/murder-tribunal.md) X: -1292 Y: 501: Carried by the death knight [That Which Watches](../../creatures/that-which-watches.md)

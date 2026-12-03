@@ -34,5 +34,5 @@ These boots are well-maintained and clean, though their soles are thin from wear
 
 ## Where to find
 
-- [Guildhall](https://bg3.wiki/wiki/Guildhall) X: -40 Y: 773: In a cupboard in [Nine-Fingers Keene's](../../creatures/nine-fingers-keene.md) Office
+- [Guildhall](../../locations/guildhall.md) X: -40 Y: 773: In a cupboard in [Nine-Fingers Keene's](../../creatures/nine-fingers-keene.md) Office
 - [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -32 Y: -51: In a backpack

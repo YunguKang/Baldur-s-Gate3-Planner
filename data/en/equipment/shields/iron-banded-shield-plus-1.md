@@ -21,7 +21,7 @@ uids:
 
 # Iron-Banded Shield +1
 
-Iron-Banded Shield +1 is a rare [Shield](https://bg3.wiki/wiki/Shields) with an enchantment increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) bonus.
+Iron-Banded Shield +1 is a rare [Shield](../other/shields-equipment.md) with an enchantment increasing its [Armour Class](../../core-rules/armour-class.md) bonus.
 
 This thick oak shield is reinforced with a frame of rough-hammered iron.
 
@@ -29,10 +29,10 @@ This thick oak shield is reinforced with a frame of rough-hammered iron.
 
 +3
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Enchantment: **+ 1**
 - Weight: 2.7 kg (5.4 lb)
@@ -43,16 +43,16 @@ This thick oak shield is reinforced with a frame of rough-hammered iron.
 
 The wearer of this item gains:
 
-- No special properties, beyond the [Armour Class](https://bg3.wiki/wiki/Armour_Class) enchantment.
+- No special properties, beyond the [Armour Class](../../core-rules/armour-class.md) enchantment.
 
 ## Where to find
 
-- [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -164 Y: -163: leaning against a rack next to the bugbear merchant [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv)
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) X: 20 Y: 202: on a table outside the Audience Hall
+- [Moonrise Towers](../../locations/moonrise-towers.md) X: -164 Y: -163: leaning against a rack next to the bugbear merchant [Lann Tarv](../../creatures/lann-tarv.md)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) X: 20 Y: 202: on a table outside the Audience Hall
 
 # Variant
 
-Iron-Banded Shield +1 is a rare [Shield](https://bg3.wiki/wiki/Shields) with an enchantment increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) bonus.
+Iron-Banded Shield +1 is a rare [Shield](../other/shields-equipment.md) with an enchantment increasing its [Armour Class](../../core-rules/armour-class.md) bonus.
 
 Despite numerous small scratches on the shield's surface, not a single blade has been able to make an actual dent in the heavy wood.
 
@@ -60,10 +60,10 @@ Despite numerous small scratches on the shield's surface, not a single blade has
 
 +3
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class)
+[Armour Class](../../core-rules/armour-class.md)
 
-- [Shields](https://bg3.wiki/wiki/Shields)
-- Required Proficiency: [Shields](https://bg3.wiki/wiki/Shields)
+- [Shields](../other/shields-equipment.md)
+- Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Enchantment: **+ 1**
 - Weight: 2.7 kg (5.4 lb)
@@ -74,10 +74,10 @@ Despite numerous small scratches on the shield's surface, not a single blade has
 
 The wearer of this item gains:
 
-- No special properties, beyond the [Armour Class](https://bg3.wiki/wiki/Armour_Class) enchantment.
+- No special properties, beyond the [Armour Class](../../core-rules/armour-class.md) enchantment.
 
 ## Where to find
 
-- [Lavernica's Home](https://bg3.wiki/wiki/Lavernica%27s_Home) X: 794 Y: 979: on the ground next to [Incontinentia Figgin](https://bg3.wiki/wiki/Incontinentia_Figgin), who lies in a cave behind the basement
-- [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 6 Y: -36: hanging on a post
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) X: 117 Y: -20: on the altar of [Helm](https://bg3.wiki/wiki/Helm_(deity))
+- [Lavernica's Home](../../locations/lavernicas-home.md) X: 794 Y: 979: on the ground next to [Incontinentia Figgin](../../creatures/incontinentia-figgin.md), who lies in a cave behind the basement
+- [Rivington General](../../locations/rivington-general.md) X: 6 Y: -36: hanging on a post
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) X: 117 Y: -20: on the altar of [Helm](../../creatures/helm-deity.md)

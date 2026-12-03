@@ -20,13 +20,13 @@ uids:
 
 # Unlucky Thief's Gloves
 
-Unlucky Thief's Gloves are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grants the wearer +2 to [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) checks.
+Unlucky Thief's Gloves are an uncommon pair of [Gloves](../other/handwear.md) that grants the wearer +2 to [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) checks.
 
 Whenever the wearer steals anything, a piece of coal appears in their pocket, like a tiny, dusty condemnation.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -36,15 +36,15 @@ Whenever the wearer steals anything, a piece of coal appears in their pocket, li
 
 The wearer of this item gains:
 
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +2
-- Adds a piece of [Charcoal](https://bg3.wiki/wiki/Charcoal) to the wearer's inventory with each item they steal.
-  - After stealing 20 times, the next theft adds a [Coal Bucket](https://bg3.wiki/wiki/Coal_Bucket) instead, which inflicts the [Burning](https://bg3.wiki/wiki/Burning) condition upon the wearer for Duration: 1 turn.
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +2
+- Adds a piece of [Charcoal](../../items/other/charcoal.md) to the wearer's inventory with each item they steal.
+  - After stealing 20 times, the next theft adds a [Coal Bucket](../../items/other/coal-bucket.md) instead, which inflicts the [Burning](../../conditions/burning.md) condition upon the wearer for Duration: 1 turn.
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -68 Y: -73: Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -68 Y: -73: Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 
 - While the description of this item appears to intend for the charcoal to be a punishment, the player character can sell them for a small profit.
-- The Burning condition that is sometimes triggered while stealing with these gloves can be avoided by being [Wet](https://bg3.wiki/wiki/Wet). The [Reverse Rain Cloak](https://bg3.wiki/wiki/Reverse_Rain_Cloak), which also comes from [Akabi's](https://bg3.wiki/wiki/Akabi) Wheel of Fortune, applies this condition while worn, making it a useful companion item to these gloves.
+- The Burning condition that is sometimes triggered while stealing with these gloves can be avoided by being [Wet](../../conditions/wet.md). The [Reverse Rain Cloak](../cloaks/reverse-rain-cloak.md), which also comes from [Akabi's](../../creatures/akabi.md) Wheel of Fortune, applies this condition while worn, making it a useful companion item to these gloves.

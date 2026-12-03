@@ -24,16 +24,16 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-The Gloves of Fire Resistance are an uncommon pair of gloves that grant the wearer [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to Fire damage while heavily wounded.
+The Gloves of Fire Resistance are an uncommon pair of gloves that grant the wearer [Resistance](../../core-rules/damage.md) to Fire damage while heavily wounded.
 
 These gloves are cool to the touch, chilling the tips of the wearer's fingers.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 90 gp
@@ -43,13 +43,13 @@ These gloves are cool to the touch, chilling the tips of the wearer's fingers.
 
 The wearer of this item gains:
 
-- **[Chilling Grace](https://bg3.wiki/wiki/Chilling_Grace)**: When the wearer has 50% [Hit Points](https://bg3.wiki/wiki/Hit_Points) or less, they have [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Chilling Grace](../../features/passive/chilling-grace.md)**: When the wearer has 50% [Hit Points](../../core-rules/hit-points.md) or less, they have [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Where to find
 
-- Rewarded by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) for completing [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker) ([Early Access](https://bg3.wiki/wiki/Early_Access) only)
+- Rewarded by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) for completing [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md) ([Early Access](../../meta/early-access.md) only)
 
 ## Notes
 
-- This reward was changed to [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo) in the full release of the game.
-- Quest reward was a choice between this item and [Gloves of Flint and Steel](https://bg3.wiki/wiki/Gloves_of_Flint_and_Steel)
+- This reward was changed to [Gloves of Uninhibited Kushigo](gloves-of-uninhibited-kushigo.md) in the full release of the game.
+- Quest reward was a choice between this item and [Gloves of Flint and Steel](gloves-of-flint-and-steel.md)

@@ -72,4 +72,4 @@ properties:
 
 ## Where to find
 
-- [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) X: 386 Y: -17: On a pile of bones in one of the cells
+- [Worg Pens](../../locations/worg-pens.md) X: 386 Y: -17: On a pile of bones in one of the cells

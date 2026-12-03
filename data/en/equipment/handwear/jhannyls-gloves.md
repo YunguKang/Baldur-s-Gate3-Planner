@@ -21,13 +21,13 @@ uids:
 
 # Jhannyl's Gloves
 
-Jhannyl's Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that let the wearer automatically cast [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) on themselves when they become [Blinded](https://bg3.wiki/wiki/Blinded), [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)) or [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)).
+Jhannyl's Gloves are a rare pair of [Gloves](../other/handwear.md) that let the wearer automatically cast [Lesser Restoration](../../spells/level-2/lesser-restoration.md) on themselves when they become [Blinded](../../conditions/blinded.md), [Paralysed](../../conditions/paralysed.md) or [Poisoned](../../conditions/poisoned.md).
 
-Divine runes accentuate the finger pads. While not a religious sect, the [Harpers](https://bg3.wiki/wiki/Harpers) do not demand the occlusion of religion in their members.
+Divine runes accentuate the finger pads. While not a religious sect, the [Harpers](../../lore/harpers.md) do not demand the occlusion of religion in their members.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -37,29 +37,29 @@ Divine runes accentuate the finger pads. While not a religious sect, the [Harper
 
 The wearer of this item gains:
 
-- [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Defy Villainy](https://bg3.wiki/wiki/Defy_Villainy)**: When the wearer becomes [Blinded](https://bg3.wiki/wiki/Blinded_(condition)), [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)) or [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)), they automatically cast [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) on themselves.
+- **[Defy Villainy](../../features/passive/defy-villainy.md)**: When the wearer becomes [Blinded](../../conditions/blinded.md), [Paralysed](../../conditions/paralysed.md) or [Poisoned](../../conditions/poisoned.md), they automatically cast [Lesser Restoration](../../spells/level-2/lesser-restoration.md) on themselves.
 
 ## Where to find
 
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -60 Y: 158: Worn by [Isobel](https://bg3.wiki/wiki/Isobel) if she is killed after dealing with the [Nightsong](https://bg3.wiki/wiki/Aylin) but before completing the assault on Moonrise
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) X: 861 Y: -23: Worn by Isobel if she is kidnapped by [Marcus](https://bg3.wiki/wiki/Marcus_(dead_fisher)) or killed at Last Light Inn before dealing with the Nightsong
-- [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower): Worn by Isobel if the Nightsong is killed or imprisoned by [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Last Light Inn](../../locations/last-light-inn.md) X: -60 Y: 158: Worn by [Isobel](../../creatures/isobel.md) if she is killed after dealing with the [Nightsong](../../creatures/aylin.md) but before completing the assault on Moonrise
+- [Mind Flayer Colony](../../locations/mind-flayer-colony.md) X: 861 Y: -23: Worn by Isobel if she is kidnapped by [Marcus](../../creatures/marcus-dead-fisher.md) or killed at Last Light Inn before dealing with the Nightsong
+- [Ramazith's Tower](../../locations/ramaziths-tower.md): Worn by Isobel if the Nightsong is killed or imprisoned by [Lorroakan](../../creatures/lorroakan.md)
 - [Campsite (Act Two)](https://bg3.wiki/wiki/Campsite_(Act_Two)): Worn by Isobel if she joins the camp
 
 ## Notes
 
-- Likely related to [Jhannyl's wristlet](https://forgottenrealms.fandom.com/wiki/Jhannyl%27s_wristlet), a magic item also used by the [Harpers](https://bg3.wiki/wiki/Harpers).
+- Likely related to [Jhannyl's wristlet](https://forgottenrealms.fandom.com/wiki/Jhannyl%27s_wristlet), a magic item also used by the [Harpers](../../lore/harpers.md).
 
-*Notes included from [Defy Villainy](https://bg3.wiki/wiki/Defy_Villainy):*
+*Notes included from [Defy Villainy](../../features/passive/defy-villainy.md):*
 
-- Despite the description, this passive protects from every condition in [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)), and [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) condition groups, plus [Bloodless](https://bg3.wiki/wiki/Bloodless_(condition)).
+- Despite the description, this passive protects from every condition in [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Paralyzed](../../conditions/technical/paralyzed-status-group.md), and [Blinded](../../conditions/technical/blinded-status-group.md) condition groups, plus [Bloodless](https://bg3.wiki/wiki/Bloodless_(condition)).
 - Prior to Patch 8, this passive had a once-per-long-rest limit, but it was removed and can now trigger an unlimited number of times.
-- Although Jhannyl's Gloves are associated with [Isobel](https://bg3.wiki/wiki/Isobel) (and equipped by her in certain Act Two encounters) the passive from these gloves is hardcoded to function only for player characters, recruited [companions](https://bg3.wiki/wiki/Companions), and [hirelings](https://bg3.wiki/wiki/Hirelings). Therefore Isobel cannot make use of this passive's benefits.
+- Although Jhannyl's Gloves are associated with [Isobel](../../creatures/isobel.md) (and equipped by her in certain Act Two encounters) the passive from these gloves is hardcoded to function only for player characters, recruited [companions](../../characters/companions.md), and [hirelings](../../core-rules/hirelings.md). Therefore Isobel cannot make use of this passive's benefits.
 
 ## Bugs
 
-*Bugs included from [Defy Villainy](https://bg3.wiki/wiki/Defy_Villainy):*
+*Bugs included from [Defy Villainy](../../features/passive/defy-villainy.md):*
 
-- This passive emulates [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) spell effects without actually casting it, which would trigger effects like [Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) or restore [Arcane Ward](https://bg3.wiki/wiki/Arcane_Ward) charges.
+- This passive emulates [Lesser Restoration](../../spells/level-2/lesser-restoration.md) spell effects without actually casting it, which would trigger effects like [Tempestuous Magic: Flight](../../features/actions/tempestuous-magic-flight.md) or restore [Arcane Ward](../../features/passive/arcane-ward.md) charges.

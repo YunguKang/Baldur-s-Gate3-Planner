@@ -64,4 +64,4 @@ While the handle is well made, the metal point is pitted with rust, and brittle 
 
 ## Where to find
 
-- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -725 Y: -847: On weapon rack, in the room immediately preceding the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -725 Y: -847: On weapon rack, in the room immediately preceding the [Shadowfell](../../locations/shadowfell.md)

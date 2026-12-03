@@ -22,13 +22,13 @@ uids:
 
 # Nimblefinger Gloves
 
-Nimblefinger Gloves are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that grant a [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to [Gnomes](https://bg3.wiki/wiki/Gnome), [Halflings](https://bg3.wiki/wiki/Halfling), and [Dwarves](https://bg3.wiki/wiki/Dwarf), as well as a bonus to [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand).
+Nimblefinger Gloves are a rare pair of [Gloves](../other/handwear.md) that grant a [Dexterity](../../core-rules/abilities/dexterity.md) bonus to [Gnomes](../../races/gnome.md), [Halflings](../../races/halfling.md), and [Dwarves](../../races/dwarf.md), as well as a bonus to [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md).
 
 For the right wearer, these supple doeskin gloves offer both comfort and protection - alongside a perfectly attuned sense of where one's fingers are, and what pocket they're picking.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
 - Price: 160 gp / 500 gpHHonour
@@ -38,20 +38,20 @@ For the right wearer, these supple doeskin gloves offer both comfort and protect
 
 The wearer of this item gains:
 
-- [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) +1
+- [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) +1
 
-- **[Nimblefinger](https://bg3.wiki/wiki/Nimblefinger)**: [Gnomes](https://bg3.wiki/wiki/Gnome) are granted +2 to [Dexterity](https://bg3.wiki/wiki/Dexterity). [Halflings](https://bg3.wiki/wiki/Halfling) and [Dwarves](https://bg3.wiki/wiki/Dwarf) gain +1 Dexterity.
+- **[Nimblefinger](../../features/passive/nimblefinger.md)**: [Gnomes](../../races/gnome.md) are granted +2 to [Dexterity](../../core-rules/abilities/dexterity.md). [Halflings](../../races/halfling.md) and [Dwarves](../../races/dwarf.md) gain +1 Dexterity.
 
 ## Where to find
 
-- [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) X: -241 Y: -1065: Sold by [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel)
+- [Angleiron's Cellar](../../locations/rivington-general.md) X: -241 Y: -1065: Sold by [Bumpnagel](../../creatures/bumpnagel.md)
 
 ## Notes
 
-- The cellar is accessible via a cave entrance at X: 30 Y: 29 or via a trapdoor in [Rivington General](https://bg3.wiki/wiki/Rivington_General).
+- The cellar is accessible via a cave entrance at X: 30 Y: 29 or via a trapdoor in [Rivington General](../../locations/rivington-general.md).
 
-*Notes included from [Nimblefinger](https://bg3.wiki/wiki/Nimblefinger):*
+*Notes included from [Nimblefinger](../../features/passive/nimblefinger.md):*
 
-- Being [disguised](https://bg3.wiki/wiki/Disguise_Self) as a Dwarf, Gnome, or Halfling when equipping the item also activates the effect. This effect persists even if dispelled, but doing so does not survive a reload.
-- The Dexterity bonus is uncapped, and can therefore increase [Dexterity](https://bg3.wiki/wiki/Dexterity) to 24 in combination with the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss).
-  - However, the gloves [do not stack](https://bg3.wiki/wiki/Abilities#Priority) with other capped Dexterity bonuses when Dexterity is above any of those caps. Therefore, this does not work if combined with a feat like [Resilient: Dexterity](https://bg3.wiki/wiki/Resilient:_Dexterity), which caps at 20.
+- Being [disguised](../../spells/level-1/disguise-self.md) as a Dwarf, Gnome, or Halfling when equipping the item also activates the effect. This effect persists even if dispelled, but doing so does not survive a reload.
+- The Dexterity bonus is uncapped, and can therefore increase [Dexterity](../../core-rules/abilities/dexterity.md) to 24 in combination with the [Mirror of Loss](../../meta/mirror-of-loss.md).
+  - However, the gloves [do not stack](../../core-rules/abilities.md) with other capped Dexterity bonuses when Dexterity is above any of those caps. Therefore, this does not work if combined with a feat like [Resilient: Dexterity](../../features/passive/resilient-dexterity.md), which caps at 20.

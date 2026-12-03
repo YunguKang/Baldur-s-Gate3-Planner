@@ -30,7 +30,7 @@ You sense the shadows that envelop this drowcraft cowl, eagerly awaiting to enve
 - Required Proficiency: [Light Armour](../armour/armour.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 190 gp
@@ -44,7 +44,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) X: 52 Y: -70: On the ground next to Xargrim the [Pale Corpse](https://bg3.wiki/wiki/Xargrim), in the secret area unlocked by completing the quest [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) X: 52 Y: -70: On the ground next to Xargrim the [Pale Corpse](../../creatures/xargrim.md), in the secret area unlocked by completing the quest [Defeat the Duergar Intruders](../../quests/defeat-the-duergar-intruders.md)
 
 ## Notes
 

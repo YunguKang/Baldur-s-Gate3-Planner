@@ -41,7 +41,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows) X: 76 Y: 40: in a locked chest, just east of the [Waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle) of the [Shadowed Battlefield](../../locations/ruined-battlefield.md)
+- [House in Deep Shadows](../../locations/house-in-deep-shadows.md) X: 76 Y: 40: in a locked chest, just east of the [Waypoint](../../core-rules/ancient-sigil-circle.md) of the [Shadowed Battlefield](../../locations/ruined-battlefield.md)
 
 ## Notes
 

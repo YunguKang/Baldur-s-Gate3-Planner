@@ -38,7 +38,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms) X: 23 Y: 131: Reward by [Naaber](https://bg3.wiki/wiki/Naaber)
+- [Carm's Garms](../../locations/carms-garms.md) X: 23 Y: 131: Reward by [Naaber](../../creatures/naaber.md)
 
 ## Notes
 

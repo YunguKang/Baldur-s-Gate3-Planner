@@ -32,9 +32,9 @@ A battered two-point hat that's seen the wear and tear of rebellion.
 
 ## Where to find
 
-- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](../../items/other/travellers-chest.md) at the [Campsite](../../locations/campsite.md)
+- In the [Peculiar Clothing Chest](../../items/other/peculiar-clothing-chest.md) in the [Traveller's Chest](../../items/other/travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Notes
 
 - Bicorne of the Sea Beast is a [reference](https://bg3.wiki/wiki/Cultural_References) to *Divinity: Original Sin II*. It matches the hat worn by the dwarven pirate Marcus Miles, aka "the Sea Beast".
-- This item is exclusive to the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade), alongside other cosmetic items themed around *Divinity: Original Sin II*.
+- This item is exclusive to the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md), alongside other cosmetic items themed around *Divinity: Original Sin II*.

@@ -38,4 +38,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 338 Y: 14: On a skeleton inside an opened sarcophagus just before the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) area
+- [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 338 Y: 14: On a skeleton inside an opened sarcophagus just before the [Worg Pens](../../locations/worg-pens.md) area

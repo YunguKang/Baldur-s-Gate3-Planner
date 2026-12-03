@@ -64,4 +64,4 @@ Dirt and rust mar the edges of this spear, but it is deadly all the same.
 
 ## Where to find
 
-- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat](https://bg3.wiki/wiki/Grat)
+- [Goblin Camp](../../locations/goblin-camp.md): Sold by [Grat](../../creatures/grat.md)

@@ -38,14 +38,14 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Reithwin Graveyard](https://bg3.wiki/wiki/Reithwin_Graveyard) X: -147 Y: 43: On a skeleton leaning up against a tombstone, on the road between the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild)
+- [Reithwin Graveyard](https://bg3.wiki/wiki/Reithwin_Graveyard) X: -147 Y: 43: On a skeleton leaning up against a tombstone, on the road between the [House of Healing](../../locations/house-of-healing.md) and [Mason's Guild](../../locations/masons-guild.md)
 
 ## Notes
 
-- The matching ring, [True Love's Embrace](true-loves-embrace.md), is on a skeleton lying on a mattress in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -212 Y: 0.
+- The matching ring, [True Love's Embrace](true-loves-embrace.md), is on a skeleton lying on a mattress in the [House of Healing](../../locations/house-of-healing.md) at X: -212 Y: 0.
 - After casting [Warding Bond](../../spells/level-2/warding-bond.md), the condition persists even if both party members unequip their rings. It lasts until death or a Long Rest.
 - See also:
-  - [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary)
-  - [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife's_Diary)
+  - [Bonded By Love - Husband's Diary](../../items/books/bonded-by-love-husbands-diary.md)
+  - [Bonded By Love - Wife's Diary](../../items/books/bonded-by-love-wifes-diary.md)
 - The name "Mac Tire" is also mentioned in the description of the [Shapeshifter Hat](../headwear/shapeshifter-hat.md). However, there is no information in the game about whether the two items refer to the same (or related) person, or not.
 - A hairstyle called "Sorcha Curls" can be picked during [character creation](../../character-creation/character-creation.md) – it is indeed named after the woman from this ring's description.

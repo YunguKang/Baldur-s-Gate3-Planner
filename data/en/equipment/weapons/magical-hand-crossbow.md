@@ -61,7 +61,7 @@ The string of this crossbow, secured tightly against the stock, came from the ly
 
 **The holder of this item gains:**
 
-- **[Cunning Combo](https://bg3.wiki/wiki/Cunning_Combo)**: When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](../../core-rules/resources.md).
+- **[Cunning Combo](../../features/passive/cunning-combo.md)**: When you shoot a target at close range, you can make an additional melee attack against it as a [Reaction](../../core-rules/resources.md).
 
 ### Weapon actions
 

@@ -40,7 +40,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) X: -257 Y: -886: In a locked traveller's chest in the south-east corner
+- [Grand Mausoleum](../../locations/grand-mausoleum.md) X: -257 Y: -886: In a locked traveller's chest in the south-east corner
 
 ## Notes
 

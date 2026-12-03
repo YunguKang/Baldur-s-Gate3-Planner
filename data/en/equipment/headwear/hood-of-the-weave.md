@@ -31,7 +31,7 @@ Worn by the [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) when he was
 - [Helmets](../other/headwear.md)
 - Rarity: Very rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 1450 gp / 1800 gpHHonour
@@ -45,7 +45,7 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) X: 14 Y: -160: Sold by [Mystic Carrion](../../creatures/mystic-carrion.md)
+- [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 14 Y: -160: Sold by [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Bugs
 

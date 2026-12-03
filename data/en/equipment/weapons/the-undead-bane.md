@@ -80,8 +80,8 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 100 Y: -17: Carried by [Ulma](https://bg3.wiki/wiki/Ulma)
-- [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon) X: -1925 Y: 836: Carried by Ulma if she approaches the party after dealing with [Cazador Szarr](../../creatures/cazador-szarr.md)
+- [Gur Camp](../../locations/gur-camp.md) X: 100 Y: -17: Carried by [Ulma](../../creatures/ulma.md)
+- [Cazador's Dungeon](../../locations/cazadors-dungeon.md) X: -1925 Y: 836: Carried by Ulma if she approaches the party after dealing with [Cazador Szarr](../../creatures/cazador-szarr.md)
 
 ## Notes
 
@@ -102,4 +102,4 @@ This weapon also grants the following:
 *Bugs included from [Profane Scourge](../../features/actions/profane-scourge.md):*
 
 - A saving throw roll is still made by non-fiend/non-undead creatures, but otherwise has no effect.
-  - Due to a bug in the reactions processing, [Bane](../../conditions/bane-condition.md) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](../../features/actions/bend-luck.md), [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw), [Cutting Words](../../features/passive/cutting-words.md), or [Portent](../../features/passive/portent.md) reaction.
+  - Due to a bug in the reactions processing, [Bane](../../conditions/bane-condition.md) is applied even if the target is neither fiend or undead when the target fails this saving throw because of a [Bend Luck](../../features/actions/bend-luck.md), [Cosmic Omen of Woe: Saving Throw](../../features/actions/cosmic-omen-of-woe-saving-throw.md), [Cutting Words](../../features/passive/cutting-words.md), or [Portent](../../features/passive/portent.md) reaction.

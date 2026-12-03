@@ -83,7 +83,7 @@ For every drop of blood spilled, a piece of the soul perishes - until nothing re
 
 - The altar is unlocked by solving the [Enclave Library Puzzle](../../locations/inner-sanctum.md) in the [Druid Grove](../../locations/emerald-grove.md).
 - All characters besides the [Dark Urge](../../creatures/the-dark-urge-origin.md) comment when picking this glaive up for the first time.
-- The [Druid Notebook](https://bg3.wiki/wiki/Druid_Notebook) beside [Halsin's](../../creatures/halsin.md) bed implies that Sorrow first belonged to [Ketheric Thorm](../../creatures/ketheric-thorm.md).
+- The [Druid Notebook](../../items/books/druid-notebook.md) beside [Halsin's](../../creatures/halsin.md) bed implies that Sorrow first belonged to [Ketheric Thorm](../../creatures/ketheric-thorm.md).
 - [Sorrowful Lash](../../spells/level-0/sorrowful-lash.md) is a versatile cantrip at the cost of a [Bonus Action](../../core-rules/resources.md), enabling many different tactics for the Sorrow holder:
   - Elimination of enemies with very low Hit Points, without expending a full attack
   - Pulling enemies off ledges, removing their advantageous position and dealing both cantrip and [fall damage](https://bg3.wiki/wiki/Fall_damage), or pulling them into chasms for instant eliminations

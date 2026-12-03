@@ -62,7 +62,7 @@ A deep oily smell wafts from this crude tree branch.
 
 ## Where to find
 
-- [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks) X: 530 Y: 1056: in a chest in the basement
+- [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) X: 530 Y: 1056: in a chest in the basement
 
 ## Notes
 

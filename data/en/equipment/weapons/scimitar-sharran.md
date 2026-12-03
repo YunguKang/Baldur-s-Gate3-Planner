@@ -63,7 +63,7 @@ properties:
 ## Where to find
 
 - Carried by several Sharrans in the [House of Grief](../../locations/house-of-grief.md)
-- Carried by some [Justiciar Avengers](https://bg3.wiki/wiki/Justiciar_Avenger)
+- Carried by some [Justiciar Avengers](../../creatures/justiciar-avenger.md)
 
 ## Notes
 

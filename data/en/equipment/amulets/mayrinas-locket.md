@@ -31,13 +31,13 @@ An aged, blue-stained scrap of paper within this locket reads: 'To Mayrina - Wil
 
 ## Where to find
 
-- [Riverside Teahouse](../../locations/sunlit-wetlands.md) X: -68 Y: 258: Worn by [Mayrina](https://bg3.wiki/wiki/Mayrina)
+- [Riverside Teahouse](../../locations/sunlit-wetlands.md) X: -68 Y: 258: Worn by [Mayrina](../../creatures/mayrina.md)
 
 ## Notes
 
 **Mayrina's Locket** can be obtained via more than one method:
 
-- By killing [Mayrina](https://bg3.wiki/wiki/Mayrina) and looting it from her corpse.
-- By pickpocketing it from [Mayrina](https://bg3.wiki/wiki/Mayrina) prior to fighting [Auntie Ethel](../../creatures/auntie-ethel.md).
-- By casting [Speak with Dead](../../spells/level-3/speak-with-dead.md) on the corpse of [Auntie Ethel](../../creatures/auntie-ethel.md), learning what she planned to do with Mayrina's baby, and passing a [Persuasion](../../core-rules/skills/persuasion.md) check with [Mayrina](https://bg3.wiki/wiki/Mayrina) to help her realize that she has been lied to. She will offer you her locket.
+- By killing [Mayrina](../../creatures/mayrina.md) and looting it from her corpse.
+- By pickpocketing it from [Mayrina](../../creatures/mayrina.md) prior to fighting [Auntie Ethel](../../creatures/auntie-ethel.md).
+- By casting [Speak with Dead](../../spells/level-3/speak-with-dead.md) on the corpse of [Auntie Ethel](../../creatures/auntie-ethel.md), learning what she planned to do with Mayrina's baby, and passing a [Persuasion](../../core-rules/skills/persuasion.md) check with [Mayrina](../../creatures/mayrina.md) to help her realize that she has been lied to. She will offer you her locket.
 - When you first enter the [Riverside Teahouse](../../locations/sunlit-wetlands.md), tell Mayrina that Auntie Ethel killed her brothers, then kill Auntie Ethel or get her to leave Mayrina at the end of the fight. Mayrina will offer to give you the locket.

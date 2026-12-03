@@ -63,7 +63,7 @@ Infused with the inconceivable might of the formidable BOOOAL!
 
 ## Condition: BOOOAL's Blessing
 
-**[BOOOAL's Blessing](https://bg3.wiki/wiki/BOOOAL's_Blessing)**
+**[BOOOAL's Blessing](../../conditions/boooals-blessing.md)**
 
 - The wielder has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against [Bleeding](../../conditions/bleeding.md) creatures, as long as there are [kuo-toa](../../races/kuo-toa.md) to worship [BOOOAL](../../creatures/boooal.md).
 
@@ -74,7 +74,7 @@ Infused with the inconceivable might of the formidable BOOOAL!
 ## Notes
 
 - To get the Sickle from Boooal, the correct dialog options must be chosen to cause his power to falter, and then the player character must agree to be his Chosen.
-- When first acquired, the weapon has the [BOOOAL's Blessing](https://bg3.wiki/wiki/BOOOAL's_Blessing) condition attached, but it disappears after long resting with the weapon in the inventory. This can be avoided by dropping or stashing it in a container prior to each long rest.
+- When first acquired, the weapon has the [BOOOAL's Blessing](../../conditions/boooals-blessing.md) condition attached, but it disappears after long resting with the weapon in the inventory. This can be avoided by dropping or stashing it in a container prior to each long rest.
   - This condition is equivalent to [BOOOAL's Benediction](../../conditions/boooals-benediction.md) that can be acquired permanently from BOOOAL.
 - Choosing other dialog options during the cutscene allows you to kill [BOOOAL](../../creatures/boooal.md) without the [Kuo-toa](../../races/kuo-toa.md) attacking. Once accomplished, you can purchase the weapon from [Pooldripp the Zealous](https://bg3.wiki/wiki/Pooldripp_the_Zealous). This can only be done during the initial conversation with Pooldripp after killing BOOOAL, after this you will not be able to barter with him again.
 - The Sickle of BOOOAL deals 2d4 damage, compared to the 1d4 of a normal [Sickle](sickle.md).

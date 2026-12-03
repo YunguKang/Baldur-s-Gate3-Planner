@@ -59,4 +59,4 @@ A long, deep crack runs through the side of the wood, filled with crusted blood.
 
 ## Where to find
 
-- [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) X: -95 Y: -92: On a skeleton at top of the building
+- [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) X: -95 Y: -92: On a skeleton at top of the building

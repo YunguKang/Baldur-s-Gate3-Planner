@@ -28,7 +28,7 @@ The helm throbs when violence is near, filling the wearer with a compulsion to a
 - [Helmets](../other/headwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -52,7 +52,7 @@ Duration: 3 turns
 
 ## Where to find
 
-- [Blighted Village](../../meta/blighted-village.md) X: 29 Y: 405: Inside the [Moss-Covered Chest](https://bg3.wiki/wiki/Moss-Covered_Chest)
+- [Blighted Village](../../meta/blighted-village.md) X: 29 Y: 405: Inside the [Moss-Covered Chest](../../items/other/moss-covered-chest.md)
 
 ## Notes
 

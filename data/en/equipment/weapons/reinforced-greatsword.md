@@ -68,6 +68,6 @@ This cumberstone blade looks strong enough to survive journey through all nine H
 
 ## Notes
 
-- This greatsword cannot be used as an ingredient for the [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon) quest.
+- This greatsword cannot be used as an ingredient for the [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md) quest.
 - This sword can be found next to the [Reinforced Helmet](../headwear/reinforced-helmet.md).
 - Upon a successful perception roll, if Karlach is in the party, she will say. "Nice sword. Jaunty hat. Karlach like."

@@ -55,8 +55,8 @@ The wearer of this item gains:
 
 ## Where to find
 
-- Sold by traders using the [levelled magic armour table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table#Traders) if the player character is between levels 8 and 10
-- [The Counting House](../../locations/the-counting-house.md) X: -95 Y: -177: Worn by [Cashguard Captain Faril](https://bg3.wiki/wiki/Faril)
+- Sold by traders using the [levelled magic armour table](../../items/tables/magic-armour-trader-table.md) if the player character is between levels 8 and 10
+- [The Counting House](../../locations/the-counting-house.md) X: -95 Y: -177: Worn by [Cashguard Captain Faril](../../creatures/faril.md)
 
 ## Notes
 

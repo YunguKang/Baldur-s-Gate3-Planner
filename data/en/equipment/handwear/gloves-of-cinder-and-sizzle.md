@@ -25,16 +25,16 @@ properties:
 
 # Gloves of Cinder and Sizzle
 
-The Gloves of Cinder and Sizzle are a rare pair of [Gloves](https://bg3.wiki/wiki/Gloves) that add Fire damage to the wearer's unarmed attacks and the ability to cast [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Gloves of Cinder and Sizzle are a rare pair of [Gloves](../other/handwear.md) that add Fire damage to the wearer's unarmed attacks and the ability to cast [Scorching Ray](../../spells/level-2/scorching-ray.md) once per [Long Rest](../../core-rules/resting.md).
 
 It was through scrying and observing blazing elementals that the monks of Plumgully Temple mastered the art of fighting fire with fists, and vice versa.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
 - Price: 240 gp
@@ -44,14 +44,14 @@ It was through scrying and observing blazing elementals that the monks of Plumgu
 
 The wearer of this item gains:
 
-- **[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Scorching Ray](../../spells/level-2/scorching-ray.md) (Action)**: Cast as a level 3 spell (Recharge: [Long rest](../../core-rules/resting.md).)
 
-- **[Dragonfire Fists](https://bg3.wiki/wiki/Dragonfire_Fists)**: Your unarmed attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire).
+- **[Dragonfire Fists](../../features/passive/dragonfire-fists.md)**: Your unarmed attacks deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md).
 
 ## Where to find
 
-- [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -43 Y: -129: Sold by [Lady Esther](https://bg3.wiki/wiki/Esther), north-east of the [Trielta Crags](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+- [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -43 Y: -129: Sold by [Lady Esther](../../creatures/esther.md), north-east of the [Trielta Crags](../../locations/rosymorn-monastery-trail.md) [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 
-- This is one of five [Monk](https://bg3.wiki/wiki/Monk)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different upcasted spell once per long rest. The others are [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves), [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves), [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves), and [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers).
+- This is one of five [Monk](../../classes/monk.md)-oriented handwear items with similar properties. Each grants 1d4 bonus damage of a different type on unarmed attacks and allows casting a different upcasted spell once per long rest. The others are [Seraphic Pugilist Gloves](seraphic-pugilist-gloves.md), [Servitor of the Black Hand Gloves](servitor-of-the-black-hand-gloves.md), [Snow-Dusted Monastery Gloves](snow-dusted-monastery-gloves.md), and [Thunderpalm Strikers](thunderpalm-strikers.md).

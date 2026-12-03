@@ -29,7 +29,7 @@ Worked carefully into the locket's metal back are the words, 'Never dark again.'
 - [Amulets](amulets.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
 - Price: 65 gp
@@ -43,4 +43,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 262 Y: 542: Given to the party by Arabella's parents [Komira](https://bg3.wiki/wiki/Komira) and [Locke](https://bg3.wiki/wiki/Locke), after protecting her from [Kagha](../../creatures/kagha.md) in [Save Arabella](https://bg3.wiki/wiki/Save_Arabella)
+- [Sacred Pool](../../locations/sacred-pool.md) X: 262 Y: 542: Given to the party by Arabella's parents [Komira](../../creatures/komira.md) and [Locke](../../creatures/locke.md), after protecting her from [Kagha](../../creatures/kagha.md) in [Save Arabella](../../quests/save-arabella.md)

@@ -37,11 +37,11 @@ Named after the god of martyrs, this amulet seems to shine in the presence of th
 
 The wearer of this item gains:
 
-- **[Strength in Suffering](https://bg3.wiki/wiki/Strength_in_Suffering)**: Non-[Cantrip](../../spells/lists/list-of-cantrips.md) spells deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage when the wearer drops to half their hit points or lower.
+- **[Strength in Suffering](../../features/passive/strength-in-suffering.md)**: Non-[Cantrip](../../spells/lists/list-of-cantrips.md) spells deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) damage when the wearer drops to half their hit points or lower.
 
 ## Where to find
 
-- In a gilded chest near [Polma](https://bg3.wiki/wiki/Polma) ([Early Access](../../meta/early-access.md) only)
+- In a gilded chest near [Polma](../../creatures/polma.md) ([Early Access](../../meta/early-access.md) only)
 
 ## Notes
 

@@ -75,4 +75,4 @@ This hammer's weight is centred on enchanted obsidian at the base of the head. S
 
 ## Notes
 
-- This weapon can also be obtained by [disarming](https://bg3.wiki/wiki/Disarming) Ketheric Thorm while fighting him atop [Moonrise Towers](../../locations/moonrise-towers.md) or in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md).
+- This weapon can also be obtained by [disarming](../../core-rules/disarming.md) Ketheric Thorm while fighting him atop [Moonrise Towers](../../locations/moonrise-towers.md) or in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md).

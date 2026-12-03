@@ -39,7 +39,7 @@ Long ago, [Kushigo](https://forgottenrealms.fandom.com/wiki/Kushigo) was a warri
 - [Clothing](clothing.md)
 - Rarity: Rare
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 1.8 kg (3.6 lb)
 - Price: 800 gp
@@ -54,13 +54,13 @@ The wearer of this item gains:
 
 ## Condition: Temporary Hit Points (Drunken Cloth)
 
-**[Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points_(Drunken_Cloth))**
+**[Temporary Hit Points](../../conditions/temporary-hit-points-drunken-cloth.md)**
 
 - Kept from death's door by a brief magical boost. Gained Constitution modifier [temporary hit points](../../core-rules/hit-points.md).
 
 ## Where to find
 
-- [Guildhall](https://bg3.wiki/wiki/Guildhall) X: -19 Y: 765: Sold by [Severn](https://bg3.wiki/wiki/Severn)
+- [Guildhall](../../locations/guildhall.md) X: -19 Y: 765: Sold by [Severn](../../creatures/severn.md)
 
 ## Notes
 

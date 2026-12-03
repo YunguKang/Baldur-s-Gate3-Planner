@@ -67,4 +67,4 @@ The thin edge of this sword seems to blur and become nigh imperceptible with eve
 ## Where to find
 
 - Sold by various traders depending on the party's level
-- Carried by [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md), if a warlock is in the party
+- Carried by [Pactsplitter](../../creatures/pactsplitter.md) in the final fight [Atop the Netherbrain](../../quests/confront-the-elder-brain.md), if a warlock is in the party

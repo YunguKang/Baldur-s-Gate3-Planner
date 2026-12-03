@@ -18,14 +18,14 @@ uids:
 
 # Metallic Gloves (Dream Guardian)
 
-**Metallic Gloves** are a common pair of [Gloves](https://bg3.wiki/wiki/Handwear).
+**Metallic Gloves** are a common pair of [Gloves](../other/handwear.md).
 
 Made from steel hammered thin, these gauntlets are a fine investment for any warrior.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
-- Required Proficiency: [Medium Armour](https://bg3.wiki/wiki/Medium_Armour)
+- [Gloves](../other/handwear.md)
+- Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 40 gp
@@ -35,8 +35,8 @@ Made from steel hammered thin, these gauntlets are a fine investment for any war
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
 ## Where to find
 
-- Worn by [Dream Guardians](https://bg3.wiki/wiki/Dream_Guardian) in the final fight scenario
+- Worn by [Dream Guardians](../../creatures/dream-guardian.md) in the final fight scenario

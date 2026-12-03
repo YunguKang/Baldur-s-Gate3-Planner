@@ -74,7 +74,7 @@ This weapon also grants the following:
 
 ## Where to find
 
-- [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -201 Y: 50: Carried by [Sister Anya](https://bg3.wiki/wiki/Anya)
+- [House of Healing](../../locations/house-of-healing.md) X: -201 Y: 50: Carried by [Sister Anya](../../creatures/anya.md)
 
 ## Notes
 

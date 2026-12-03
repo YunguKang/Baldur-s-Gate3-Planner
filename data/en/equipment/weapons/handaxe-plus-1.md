@@ -62,5 +62,5 @@ This axe's hooked blade is crafted to cleave flesh and bone.
 
 ## Where to find
 
-- Sold by any trader using the [magic melee table](https://bg3.wiki/wiki/Magic_Melee_Weapon_Trader_Table#Traders)
-- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Carried by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- Sold by any trader using the [magic melee table](../../items/tables/magic-melee-weapon-trader-table.md)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 57 Y: 134: Carried by [Harper Lassandra](../../creatures/lassandra.md)

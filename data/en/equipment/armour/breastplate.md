@@ -41,4 +41,4 @@ This standard-sized breastplate is lined with thick padding meant to cushion the
 
 ## Where to find
 
-- [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
+- [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) X: 1380 Y: -798: Sold by [A'jak'nir Jeera](../../creatures/jeera.md)

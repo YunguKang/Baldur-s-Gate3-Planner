@@ -20,7 +20,7 @@ uids:
 
 Ring of Flinging is an uncommon [Ring](../other/rings.md) that improves [throwing](../../features/actions/throw.md) damage.
 
-Organisations like the [Harpers](https://bg3.wiki/wiki/Harpers) do not relegate their activities to head-to-head combat - many a moonlit chase with an evildoer has been resolved with a loose roof tile and a decent throwing arm.
+Organisations like the [Harpers](../../lore/harpers.md) do not relegate their activities to head-to-head combat - many a moonlit chase with an evildoer has been resolved with a loose roof tile and a decent throwing arm.
 
 ## Properties
 
@@ -38,10 +38,10 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](https://bg3.wiki/wiki/Arron) next to the Silvanus statue
+- [The Hollow](../../locations/the-hollow.md) X: 205 Y: 516: Sold by [Arron](../../creatures/arron.md) next to the Silvanus statue
 
 ## Notes
 
 *Notes included from [Throwing Boost](../../features/passive/throwing-boost.md):*
 
-- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](https://bg3.wiki/wiki/Kushigo's_Might) from [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo).
+- Despite the difference in description, Throwing Boost functions identically to [Kushigo's Might](../../features/passive/kushigos-might.md) from [Gloves of Uninhibited Kushigo](../handwear/gloves-of-uninhibited-kushigo.md).

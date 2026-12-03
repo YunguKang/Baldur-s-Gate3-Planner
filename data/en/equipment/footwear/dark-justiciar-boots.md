@@ -44,4 +44,4 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Shadowfell](https://bg3.wiki/wiki/Shadowfell) X: -604 Y: -1431: Rewarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)
+- [Shadowfell](../../locations/shadowfell.md) X: -604 Y: -1431: Rewarded to [Shadowheart](../../creatures/shadowheart.md) for killing the [Nightsong](../../creatures/aylin.md)

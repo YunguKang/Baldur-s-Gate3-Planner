@@ -22,15 +22,15 @@ uids:
 
 # Dark Justiciar Gauntlets (Uncommon)
 
-> See also: [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
+> See also: [Dark Justiciar Gauntlets (Rare)](dark-justiciar-gauntlets-rare.md)
 
-The [Dark Justiciar Gauntlets](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets) are an uncommon pair of [Gloves](https://bg3.wiki/wiki/Handwear) that cause weapon attacks to deal an additional 1d4 Necrotic damage.
+The [Dark Justiciar Gauntlets](../../disambiguation/dark-justiciar-gauntlets.md) are an uncommon pair of [Gloves](../other/handwear.md) that cause weapon attacks to deal an additional 1d4 Necrotic damage.
 
-The grip of darkness is a fear felt by many. The grip of a [Dark Justiciar's](https://bg3.wiki/wiki/Dark_Justiciar) Gauntlets is a sacred fear reserved for an unfortunate few.
+The grip of darkness is a fear felt by many. The grip of a [Dark Justiciar's](../../races/dark-justiciar.md) Gauntlets is a sacred fear reserved for an unfortunate few.
 
 ## Properties
 
-- [Gloves](https://bg3.wiki/wiki/Gloves)
+- [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
 - Price: 110 gp
@@ -40,16 +40,16 @@ The grip of darkness is a fear felt by many. The grip of a [Dark Justiciar's](ht
 
 The wearer of this item gains:
 
-- [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) +1
+- [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md) +1
 
-- **[Umbral Attack](https://bg3.wiki/wiki/Umbral_Attack)**: Your weapon attacks deal an additional 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- **[Umbral Attack](../../features/passive/umbral-attack.md)**: Your weapon attacks deal an additional 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Where to find
 
-- [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -660 Y: -760: on a pile of boxes, near [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -660 Y: -760: on a pile of boxes, near [Yurgir](../../creatures/yurgir.md)
 
 ## Notes
 
-*Notes included from [Umbral Attack](https://bg3.wiki/wiki/Umbral_Attack):*
+*Notes included from [Umbral Attack](../../features/passive/umbral-attack.md):*
 
-- Umbral Attack also works on [Throw](https://bg3.wiki/wiki/Throw) attacks.
+- Umbral Attack also works on [Throw](../../features/actions/throw.md) attacks.

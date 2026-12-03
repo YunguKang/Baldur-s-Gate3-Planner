@@ -33,7 +33,7 @@ The metal of these greaves is comfortably warm against your shins, as though hea
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 
-- [Consumable](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale) by [Gale](https://bg3.wiki/wiki/Gale)
+- [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 2 kg (4 lb)
 - Price: 90 gp
@@ -63,8 +63,8 @@ Duration: 1 turn
 
 ## Notes
 
-- The [Unmovable](https://bg3.wiki/wiki/Unmovable) condition is not applied if the player character equips the boots while they are already concentrating on a spell such as [Hunter's Mark](../../spells/level-1/hunters-mark.md) or [Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md).
+- The [Unmovable](../../conditions/unmovable.md) condition is not applied if the player character equips the boots while they are already concentrating on a spell such as [Hunter's Mark](../../spells/level-1/hunters-mark.md) or [Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md).
 
 ## Bugs
 
-- The [Unmovable](https://bg3.wiki/wiki/Unmovable) condition can be indefinitely applied by equipping the boots, casting a concentration spell, unequipping the boots, and then breaking concentration. The check to remove Unmovable is attached to the boots, and thus if they are not equipped when concentration ends, the effect will persist.
+- The [Unmovable](../../conditions/unmovable.md) condition can be indefinitely applied by equipping the boots, casting a concentration spell, unequipping the boots, and then breaking concentration. The check to remove Unmovable is attached to the boots, and thus if they are not equipped when concentration ends, the effect will persist.

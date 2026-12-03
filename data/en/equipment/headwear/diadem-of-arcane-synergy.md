@@ -41,11 +41,11 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1365 Y: -663: Carried by [Ardent Jhe'rezath](https://bg3.wiki/wiki/Jhe'rezath) in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Creche_Y'llek#Inquisitor's_Chamber)
+- [Crèche Y'llek](../../locations/creche-yllek.md) X: 1365 Y: -663: Carried by [Ardent Jhe'rezath](../../creatures/jherezath.md) in the [Inquisitor's Chamber](https://bg3.wiki/wiki/Creche_Y'llek#Inquisitor's_Chamber)
 
 ## Notes
 
-- Most *positive* conditions, such as [Silvanus' Blessing](https://bg3.wiki/wiki/Silvanus'_Blessing) do not trigger [Arcane Synergy](../../conditions/arcane-synergy.md) when applied to an enemy, however [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate_(condition)) triggers Arcane Synergy when applied to enemy undead.
+- Most *positive* conditions, such as [Silvanus' Blessing](../../conditions/silvanus-blessing.md) do not trigger [Arcane Synergy](../../conditions/arcane-synergy.md) when applied to an enemy, however [Aura of Hate](../../conditions/aura-of-hate-condition.md) triggers Arcane Synergy when applied to enemy undead.
 
 ## Bugs
 

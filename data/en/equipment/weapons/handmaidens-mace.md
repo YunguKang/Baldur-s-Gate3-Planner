@@ -87,7 +87,7 @@ Duration: 2 turns
 
 ## Notes
 
-- The Handmaiden's Mace is [also found in Baldur's Gate 2](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games). The description of the item in Baldur's Gate 3 refers to the events of the previous storyline.
+- The Handmaiden's Mace is [also found in Baldur's Gate 2](../../lists/list-of-references-to-previous-baldurs-gate-games.md). The description of the item in Baldur's Gate 3 refers to the events of the previous storyline.
 
 ## Bugs
 

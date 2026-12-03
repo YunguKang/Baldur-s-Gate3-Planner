@@ -68,6 +68,6 @@ Fecund and revolting, the Abyss is not the worst place this has been.
 
 ## Notes
 
-- Possibly a [reference](https://bg3.wiki/wiki/Cultural_references) to an [infamous Reddit post](https://www.reddit.com/r/MuseumOfReddit/comments/ke8skw/the_poop_knife/) about a "family poop knife."
+- Possibly a [reference](../../lore/cultural-references.md) to an [infamous Reddit post](https://www.reddit.com/r/MuseumOfReddit/comments/ke8skw/the_poop_knife/) about a "family poop knife."
 
 - To be "fecund" means that one has lots of children, so it's likely that the word Larian meant was "fetid," which means to be filthy and harboring of disease.

@@ -66,8 +66,8 @@ A common and effective sword, carried by adventurers, thieves, and watchmen alik
 
 ## Where to find
 
-- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 58 Y: 132: Carried by [Harper Yonas](https://bg3.wiki/wiki/Yonas)
+- [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) X: 58 Y: 132: Carried by [Harper Yonas](../../creatures/yonas.md)
 
 ## Notes
 
-- The Harper Blade can be given to [Meygan](https://bg3.wiki/wiki/Meygan) at the [Last Light Inn](../../locations/last-light-inn.md) for [125 Gold](../../items/other/gold.md) reward.
+- The Harper Blade can be given to [Meygan](../../creatures/meygan.md) at the [Last Light Inn](../../locations/last-light-inn.md) for [125 Gold](../../items/other/gold.md) reward.

@@ -63,5 +63,5 @@ A cane designed to inflict a sharp and agonizing pain with every blow.
 ## Where to find
 
 - [Grymforge](../../locations/grymforge.md): In and around the Duergar camp
-- [Grymforge](../../locations/grymforge.md) X: -668 Y: 442: Carried by [Skarjall](https://bg3.wiki/wiki/Skarjall)
+- [Grymforge](../../locations/grymforge.md) X: -668 Y: 442: Carried by [Skarjall](../../creatures/skarjall.md)
 - Carried by some Duergar characters
