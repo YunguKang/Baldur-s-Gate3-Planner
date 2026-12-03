@@ -273,6 +273,7 @@ Animate Dead: Zombie	망자 조종: 좀비	draft	low	spell
 Animate Dead: Zombie Battalion	망자 조종: 좀비 대대	draft	low	spell
 Animated armour	움직이는 갑옷	draft	low	creature
 Animating Spores	소생 포자	draft	low	feature
+Anna Lidwin	안나 리드윈	draft	low	character
 Anointed in Splendour	찬란한 축성	draft	low	feature
 Ansur	안수르	draft	high	character
 Ansur's	안수르의	draft	medium	character
@@ -281,6 +282,7 @@ Antechamber	대기실	draft	low	location
 Antidote	해독제	draft	high	item
 Antimagic Susceptibility	반마법 취약성	draft	low	feature
 Antwun Dufay	앤트원 듀페이	draft	low	character
+Anya	아냐	draft	low	character
 Anything for a Profit	이익을 위해서라면 무엇이든	draft	low	background goal
 AoE	효과 범위	draft	medium	rule
 Apikusis	아피쿠시스	draft	low	character
@@ -955,6 +957,7 @@ Cantrips	소마법	draft	high	spell
 Cantrips Known	습득한 소마법	draft	medium	rule
 Captain Dostrealt	도스트릴트 대장	draft	low	character
 Captain Faril	파릴 대장	draft	low	character
+Captain Foharell	포하렐 대장	draft	medium	character
 Captain Grisly	그리슬리 선장	draft	low	character
 Carafe of Water	물병	draft	low	item
 Caravan Ox	대상 황소	draft	low	character
@@ -2402,6 +2405,7 @@ Flame Blade (weapon)	화염 검 (무기)	draft	medium	item
 Flame Enamelled Armour	화염 칠보 갑옷	draft	low	item
 Flame of Wrath	분노의 불꽃	draft	low	spell
 Flame Strike	화염 강타	draft	medium	spell
+Flames of Avernus	아베르누스의 불길	draft	medium	spell
 Flames of Avernus (spell)	아베르누스의 불길 (주문)	draft	low	spell
 Flames of Passion	열정의 불꽃	draft	low	feature
 Flames of the Phoenix	불사조의 화염	draft	low	spell
@@ -2502,6 +2506,7 @@ Fractured Psyche	균열된 정신	draft	low	condition
 Fractured Psyche (condition)	균열된 정신 (상태)	draft	low	condition
 Frayed Drow Hood	해진 드로우 두건	draft	low	item
 Fred	프레드	draft	low	character
+free action	자유 행동	draft	medium	rule
 Free Advertisement	무료 광고	draft	low	feature
 Free Attack	자유 공격	draft	low	rule
 Free True Soul Nere	참된 영혼 네레 구출하기	draft	low	quest
@@ -2568,6 +2573,7 @@ Gaping Wounds	벌어진 상처	draft	medium	condition
 Garb of the Land and Sky	대지와 하늘의 의복	draft	low	item
 Gargantuan	초대형	draft	medium	rule
 Gargantuan Cleave	거대한 가르기	draft	low	feature
+Gargoyle Boots	가고일 장화	draft	medium	item
 Gargoyle Head	가고일 머리	draft	medium	item
 Gargoyle Statue	가고일 석상	draft	medium	item
 Gargoyle's Countenance	가고일의 용모	draft	low	spell
@@ -2594,6 +2600,7 @@ Gauntlets of Hill Giant Strength	언덕 거인의 힘 건틀릿	draft	low	item
 Gavv	가브	draft	low	character
 Gaze of the Dead	망자의 시선	draft	low	feature
 Gazz	가즈	draft	low	character
+Geanne	진	draft	low	character
 Gekh Coal	게크 콜	draft	low	character
 Gemless Ring	보석 없는 반지	draft	low	item
 Generic	일반	draft	low	other; generic
@@ -3155,6 +3162,7 @@ Hunger of Hadar (aura)	하다르의 굶주림 (오라)	draft	medium	condition
 Hunger of Hadar (condition)	하다르의 굶주림 (상태)	draft	medium	condition
 Hungover	숙취	draft	low	condition
 Hungry Ox	배고픈 황소	draft	low	character
+Hunna	후나	draft	low	character
 Hunt Completed	사냥 완료	draft	low	condition
 Hunted	사냥당함	draft	low	condition
 Hunter	사냥꾼	draft	medium	class; subclass
@@ -3285,6 +3293,7 @@ Infernal Salve	지옥의 연고	draft	low	spell
 Infernal Spear	지옥의 창	draft	low	item
 Infernal Stun	지옥의 기절	draft	low	condition
 Infernal Warhammer	지옥의 전쟁 망치	draft	low	item
+Infernally Stunned	지옥의 기절	draft	low	condition
 Infested	기생충 감염	draft	low	condition
 Infested (Ettercap)	기생충 감염 (에터캡)	draft	low	condition
 Infiltration Expertise	잠입 전문화	draft	low	feature
@@ -4034,6 +4043,7 @@ Mind Flayer Domination	마인드 플레이어 지배	draft	low	feature
 Mind Flayer Form	마인드 플레이어 형상	draft	medium	feature
 Mind Flayer Parasite Specimen	마인드 플레이어 기생충 표본	draft	medium	item
 Mind Flayer Tadpole	마인드 플레이어 올챙이	draft	medium	item
+Mind Master	정신 지배자	draft	medium	character
 Mind Master Dunnol	정신 지배자 더놀	draft	low	character
 Mind Master Fonmara	정신 지배자 폰마라	draft	low	character
 Mind Mastery	정신 지배	draft	low	spell
@@ -5527,6 +5537,7 @@ Sethan: Reduce	세탄: 축소	draft	low	feature
 Sethan: Spiritual Greataxe	세탄: 영체 대형 도끼	draft	low	spell
 Severe Arcane Hunger	심각한 비전의 굶주림	draft	low	condition
 Severed Heads	잘린 머리	draft	low	item
+Severed Soul	끊어진 영혼	draft	low	condition
 Severn	세번	draft	low	character
 Sewage	하수	draft	low	rule
 SG Condition	SG Condition	draft	low	other
@@ -5699,6 +5710,7 @@ Shifting Corpus Ring	변화하는 육체의 반지	draft	low	item
 Shifting Winds	변화하는 바람	draft	low	spell
 Shillelagh	실레일리	draft	low	spell
 Shillelagh (condition)	실레일리 (상태)	draft	medium	condition
+Shillelagh (Strengthened)	실레일리 (강화)	draft	medium	condition
 Shining Staver-of-Skulls	빛나는 두개골 분쇄기	draft	low	item
 Shiny Trinkets and Baubles	반짝이는 장신구와 잡동사니	draft	low	feature
 Shirra	시라	draft	low	character
@@ -5762,6 +5774,7 @@ Simple Toxin (condition)	단순한 독소 (상태)	draft	low	condition
 Simple Weapons	단순 무기	draft	high	item
 Simultaneous turns	동시 턴	draft	low	rule
 Sina'zith	시나지스	draft	low	character
+Sinda	신다	draft	low	character
 Singing	노래	draft	low	feature
 Singing Sword: Shriek	노래하는 검: 비명	draft	low	spell
 Sinister Howl	불길한 울부짖음	draft	low	feature
@@ -6530,6 +6543,7 @@ tiefling refugees	티플링 난민	draft	medium	lore
 Tiger Heart	호랑이의 심장	draft	medium	feature
 Tiger's Bloodlust	호랑이의 피의 갈증	draft	low	feature
 Tightening Orbit	조여드는 궤도	draft	low	spell
+Tightening Orbit Helm	조여드는 궤도 투구	draft	low	item
 Till Death Do Us Part	죽음이 우리를 갈라놓을 때까지	draft	low	item
 Timber	팀버	draft	low	character
 Timmask	팀마스크	draft	low	item
@@ -6804,6 +6818,7 @@ Vampiric Shout	흡혈의 외침	draft	low	action
 Vampiric Swarm	흡혈 무리	draft	low	feature
 Vampiric Touch	흡혈의 손길	draft	medium	spell
 Vampiric Touch (condition)	흡혈의 손길 (상태)	draft	medium	condition
+Vanessa	바네사	draft	medium	character
 Vanja	반야	draft	low	character
 Vanra	반라	draft	medium	character
 Vaprak's Greed	바프락의 탐욕	draft	low	feature
