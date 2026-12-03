@@ -24,13 +24,13 @@ uids:
 
 # Gilded Chest
 
-**Gilded Chest** is a container that can be picked up or thrown by the player. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other loot.
+**Gilded Chest** is a container that can be picked up or thrown by the player. Usually contains [consumables](../consumables/consumables.md), [miscellaneous](miscellaneous.md) items and other loot.
 
 Made of precious stone and covered in gold, this chest is both sturdy and pleasing to the eye.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 25 gp
@@ -39,13 +39,13 @@ Made of precious stone and covered in gold, this chest is both sturdy and pleasi
 
 # Variant
 
-**Gilded Chest** is a container that can be picked up or thrown by the player. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other common loot.
+**Gilded Chest** is a container that can be picked up or thrown by the player. Usually contains [consumables](../consumables/consumables.md), [miscellaneous](miscellaneous.md) items and other common loot.
 
 Made of precious stone and covered in gold, this chest is both sturdy and pleasing to the eye.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -54,7 +54,7 @@ Made of precious stone and covered in gold, this chest is both sturdy and pleasi
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Hold Monster
 
-A Scroll of Hold Monster is a single-use scroll that allows the user to cast [Hold Monster](https://bg3.wiki/wiki/Hold_Monster) as an action.
+A Scroll of Hold Monster is a single-use scroll that allows the user to cast [Hold Monster](../../spells/level-5/hold-monster.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,25 +31,25 @@ A Scroll of Hold Monster is a single-use scroll that allows the user to cast [Ho
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition))
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Inflicts [Hold Monster](../../conditions/hold-monster-condition.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Hold Monster
 
-**[Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition))**
+**[Hold Monster](../../conditions/hold-monster-condition.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Attacks against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Attacks against the entity are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) if the attacker is within 3 m (10 ft).
-- Affected entity automatically fails all [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- At the end of each turn, the affected entity makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a successful save, the condition is removed.
+- Affected entity can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Attacks against the entity have [Advantage](../../core-rules/advantage.md).
+- Attacks against the entity are always [Critical Hits](../../core-rules/critical-hit.md) if the attacker is within 3 m (10 ft).
+- Affected entity automatically fails all [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- At the end of each turn, the affected entity makes a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). On a successful save, the condition is removed.
 
 ## Where to find
 

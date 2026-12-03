@@ -17,14 +17,14 @@ uids:
 
 # Estra's Insights
 
-**Estra's Insights** is a collection of interviews conducted by [Estra Stir](https://bg3.wiki/wiki/Estra_Stir).
+**Estra's Insights** is a collection of interviews conducted by [Estra Stir](../../creatures/estra-stir.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Estra Stir](https://bg3.wiki/wiki/Estra_Stir)
+- [Books](../../lore/books.md)
+- Author: [Estra Stir](../../creatures/estra-stir.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 49 Y: -52
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 49 Y: -52
 
 ## Text
 
-[This Baldur's Mouth publication is a compilation of celebrity reporter Estra Stir's most famous interviews with notable individuals. It leads off with the interview that made Estra's career, a wide-ranging discussion with [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) conducted upon his ascension to the title of Grand Duke, containing the famous quote, 'Baldur's Gate is no [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep), it's a hard-boiled city full of tough customers, and when it hits you, you only gain its respect by hitting it back even harder.']
+[This Baldur's Mouth publication is a compilation of celebrity reporter Estra Stir's most famous interviews with notable individuals. It leads off with the interview that made Estra's career, a wide-ranging discussion with [Ulder Ravengard](../../creatures/ulder-ravengard.md) conducted upon his ascension to the title of Grand Duke, containing the famous quote, 'Baldur's Gate is no [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep), it's a hard-boiled city full of tough customers, and when it hits you, you only gain its respect by hitting it back even harder.']

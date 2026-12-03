@@ -17,14 +17,14 @@ uids:
 
 # Drow's Letter
 
-**Drow's Letter** contains orders from [Minthara](https://bg3.wiki/wiki/Minthara) to Ned'Cirannis.
+**Drow's Letter** contains orders from [Minthara](../../creatures/minthara.md) to Ned'Cirannis.
 
 Orders taken from the body of a drow scout. They're written in an elegant, if angry, hand.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Minthara](https://bg3.wiki/wiki/Minthara)
+- [Notes](../../lore/notes.md)
+- Author: [Minthara](../../creatures/minthara.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ Orders taken from the body of a drow scout. They're written in an elegant, if an
 
 ## Where to find
 
-- Carried by the [Dissected Drow](https://bg3.wiki/wiki/Ned%27Cirannis) in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) X: -444 Y: 15
+- Carried by the [Dissected Drow](../../creatures/nedcirannis.md) in the [Enclave Library](../../locations/inner-sanctum.md) X: -444 Y: 15
 
 ## Text
 
-Track the [druid](https://bg3.wiki/wiki/Halsin), find whatever burrow he runs to, and report back to me.
+Track the [druid](../../creatures/halsin.md), find whatever burrow he runs to, and report back to me.
 
 Remember, you are only a scout. Do not engage. Do not kill *anyone*.
 

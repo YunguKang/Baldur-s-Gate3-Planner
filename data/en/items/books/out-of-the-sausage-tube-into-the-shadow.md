@@ -17,13 +17,13 @@ uids:
 
 # Out of the Sausage Tube Into The Shadow
 
-**Out of the Sausage Tube Into The Shadow** appears to describe how one traveller fell to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) in an attempt to escape their troubled life.
+**Out of the Sausage Tube Into The Shadow** appears to describe how one traveller fell to the [Shadow Curse](../../conditions/shadow-curse-condition.md) in an attempt to escape their troubled life.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by a skeleton on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: 132 Y: 70
+- Carried by a skeleton on the [Ruined Battlefield](../../locations/ruined-battlefield.md) at X: 132 Y: 70
 
 ## Text
 

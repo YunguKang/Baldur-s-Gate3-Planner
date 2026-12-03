@@ -17,16 +17,16 @@ uids:
 
 # Volo's Guide to Baldur's Gate
 
-> Not to be confused with [Volo's Guide to Baldur's Gate (Signed)](https://bg3.wiki/wiki/Volo%27s_Guide_to_Baldur%27s_Gate_(Signed))
+> Not to be confused with [Volo's Guide to Baldur's Gate (Signed)](volos-guide-to-baldurs-gate-signed.md)
 
-**Volo's Guide to Baldur's Gate**, reviewed by [Elminster](https://bg3.wiki/wiki/Elminster), describes the city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with impeccable accuracy.
+**Volo's Guide to Baldur's Gate**, reviewed by [Elminster](../../creatures/elminster.md), describes the city of [Baldur's Gate](../../locations/baldurs-gate.md) with impeccable accuracy.
 
 This very accurate book is packed full of tales of the grimy streets, raucous taverns, and outlandish characters of Baldur's Gate.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Volo](https://bg3.wiki/wiki/Volo)
+- [Books](../../lore/books.md)
+- Author: [Volo](../../creatures/volo.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ This very accurate book is packed full of tales of the grimy streets, raucous ta
 
 ## Where to find
 
-- In the [Forest](https://bg3.wiki/wiki/Forest) at X: -9 Y: 343
+- In the [Forest](../../locations/forest.md) at X: -9 Y: 343
 
 ## Text
 

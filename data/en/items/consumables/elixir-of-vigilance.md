@@ -40,7 +40,7 @@ An acrid, coppery aroma wafts from this liquid, clearing the senses and honing a
 
 ## Condition: Elixir of Vigilance
 
-**[Elixir of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance_(condition))**
+**[Elixir of Vigilance](../../conditions/elixir-of-vigilance-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -49,7 +49,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Sold by a variety of merchants, including (but not limited to) the following:
-  - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
-  - [Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](../../locations/grymforge.md)
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
+  - [Entharl Danthelon](../../creatures/entharl-danthelon.md) in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
+  - [Kith](../../creatures/kith.md) in [Grymforge](../../locations/grymforge.md)
+  - [Popper](../../creatures/popper.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Bloodstained Hook](../other/sublimate-of-bloodstained-hook.md) (procured from [Hook](../other/hook.md)) and any [Ashes](../../core-rules/alchemy.md)

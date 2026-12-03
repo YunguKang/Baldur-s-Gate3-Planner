@@ -20,13 +20,13 @@ wiki_categories:
 
 # Pile of Books
 
-**Pile of Books** is a static clutter container that cannot be picked up or moved. Usually empty or containing various [books](https://bg3.wiki/wiki/Books), [notes](https://bg3.wiki/wiki/Notes), and [scrolls](https://bg3.wiki/wiki/Scrolls).
+**Pile of Books** is a static clutter container that cannot be picked up or moved. Usually empty or containing various [books](../../lore/books.md), [notes](../../lore/notes.md), and [scrolls](../consumables/scrolls.md).
 
 Precariously stacked tomes of varied thickness, each dustier than the one beneath.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 

@@ -17,14 +17,14 @@ uids:
 
 # Boom, Bang, Blast: The joy of fireworks
 
-**Boom, Bang, Blast: The joy of fireworks** contains fireworks recipes written by [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal).
+**Boom, Bang, Blast: The joy of fireworks** contains fireworks recipes written by [Avery Sonshal](../../creatures/avery-sonshal.md).
 
 An illustrated guide to the creation of explosives penned by the proprietor of Felogyr's Fireworks.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal)
+- [Notes](../../lore/notes.md)
+- Author: [Avery Sonshal](../../creatures/avery-sonshal.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ An illustrated guide to the creation of explosives penned by the proprietor of F
 
 ## Where to find
 
-- On the first floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) at X: -1 Y: -127
+- On the first floor of [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) at X: -1 Y: -127
 
 ## Text
 

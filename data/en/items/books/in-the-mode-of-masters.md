@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a counter in the atelier of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -270 Y: -51
+- On a counter in the atelier of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) at X: -270 Y: -51
 
 ## Text
 

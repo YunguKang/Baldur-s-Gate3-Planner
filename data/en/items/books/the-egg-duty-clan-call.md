@@ -14,13 +14,13 @@ wiki_categories:
 
 # The Egg-Duty Clan-Call
 
-**The Egg-Duty Clan-Call** is a book which relates the topic of [dragonborn](https://bg3.wiki/wiki/Dragonborn) mates.
+**The Egg-Duty Clan-Call** is a book which relates the topic of [dragonborn](../../races/dragonborn.md) mates.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 

@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-**Scroll of Shield** is a single-use scroll that allows the user to cast [Shield](https://bg3.wiki/wiki/Shield_(spell)) as an action.
+**Scroll of Shield** is a single-use scroll that allows the user to cast [Shield](../../spells/level-1/shield-spell.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)

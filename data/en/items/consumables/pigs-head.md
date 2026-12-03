@@ -19,14 +19,14 @@ uids:
 
 # Pig's Head
 
-**Pig's Head** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Pig's Head** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 The longer you stare at it, the longer it stares back.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 3 kg (6 lb)
@@ -35,14 +35,14 @@ The longer you stare at it, the longer it stares back.
 
 # Variant
 
-**Pig's Head** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Pig's Head** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Baked in the finest oils and sprinkled with spices, this is an [Amnian](https://forgottenrealms.fandom.com/wiki/Amn) delicacy.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 3 kg (6 lb)
@@ -51,4 +51,4 @@ Baked in the finest oils and sprinkled with spices, this is an [Amnian](https://
 
 ## Where to find
 
-- In various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

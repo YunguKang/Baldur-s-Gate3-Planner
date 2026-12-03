@@ -19,13 +19,13 @@ uids:
 
 # Potion of Vitality
 
-**Potion of Vitality** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Potion of Vitality** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 A coveted restorative for the adventurer on their last legs.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -34,20 +34,20 @@ A coveted restorative for the adventurer on their last legs.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to cure any [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) or [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)) from yourself
+- Consume the potion to cure any [Poisoned](../../conditions/technical/poisoned-status-group.md) or [Diseased](../../conditions/technical/diseased-status-group.md) from yourself
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to cure any Poison or Disease in a small area
+- [Throw](../../features/actions/throw.md) the potion to cure any Poison or Disease in a small area
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
 
 ## Where to find
 
-- In a chest next to three Goblins in the Goblin Camp at X: -115 Y: 338, near the exit to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+- In a chest next to three Goblins in the Goblin Camp at X: -115 Y: 338, near the exit to the [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md)
 
 ## Notes
 
-- This potion cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy)
+- This potion cannot be crafted via [Alchemy](../../core-rules/alchemy.md)

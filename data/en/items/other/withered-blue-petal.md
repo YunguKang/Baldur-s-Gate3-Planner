@@ -16,17 +16,17 @@ wiki_categories:
 
 # Withered Blue Petal
 
-Withered Blue Petal is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found in the basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower). Its purpose is to hint at how to start the generator again. Otherwise it has no known uses.
+Withered Blue Petal is a [Miscellaneous](miscellaneous.md) item found in the basement of the [Arcane Tower](../../locations/arcane-tower.md). Its purpose is to hint at how to start the generator again. Otherwise it has no known uses.
 
 An exotic gossamer petal, faded and blue. It smells faintly of honey.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- 3 can be found scattered around the generator in the basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower).
+- 3 can be found scattered around the generator in the basement of the [Arcane Tower](../../locations/arcane-tower.md).

@@ -22,13 +22,13 @@ uids:
 
 # Swarthy Wayfarer in Green
 
-Swarthy Wayfarer in Green is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+Swarthy Wayfarer in Green is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A most adventuresome and spring-heeled variety of ensemble, perfect for journey-makers and risk-takers.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -39,7 +39,7 @@ A most adventuresome and spring-heeled variety of ensemble, perfect for journey-
 
 ## Where to find
 
-- In the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild)
+- In the [Mason's Guild](../../locations/masons-guild.md)
 - At several locations as as set-dressing and random loot later in the game (rarely)
 
 ## Notes

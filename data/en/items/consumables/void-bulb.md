@@ -20,13 +20,13 @@ uids:
 
 # Void Bulb
 
-**Void Bulb** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) that can be [thrown](https://bg3.wiki/wiki/Throw).
+**Void Bulb** is a [Consumable](consumables.md) ([Grenade](grenades.md)) that can be [thrown](../../features/actions/throw.md).
 
 The numerous suction cups on this ball expand and constrict rhythmically, as if breathing - they latch on to anything they can get hold of.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -35,19 +35,19 @@ The numerous suction cups on this ball expand and constrict rhythmically, as if 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) this alien bulb at a target and possibly pull in nearby objects and creatures.
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) this alien bulb at a target and possibly pull in nearby objects and creatures.
 
-- • Range: 18 m (60 ft)<br>• AoE: 6 m (20 ft) Radius<br>• 1 [Force](https://bg3.wiki/wiki/Force) damage<br>• Pulls creatures caught in the radius toward the point of impact ([DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 18 [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to negate)
+- • Range: 18 m (60 ft)<br>• AoE: 6 m (20 ft) Radius<br>• 1 [Force](../../core-rules/damage-types/force.md) damage<br>• Pulls creatures caught in the radius toward the point of impact ([DC](../../core-rules/dice-rolls.md) 18 [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) to negate)
 
 ## Where to find
 
-- Scattered throughout the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the [Prologue](https://bg3.wiki/wiki/Prologue)
-- Carried by [Gnat](https://bg3.wiki/wiki/Gnat) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 301 Y: 33
-- Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 111 Y: -89
+- Scattered throughout the [Nautiloid](../../locations/nautiloid.md) during the [Prologue](../../quests/escape-the-nautiloid.md)
+- Carried by [Gnat](../../creatures/gnat.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 301 Y: 33
+- Sold by [Omeluum](../../creatures/omeluum.md) in [Ebonlake Grotto](../../locations/ebonlake-grotto.md) at X: 111 Y: -89
 
 ## Notes
 
-- Void Bulbs cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- Void Bulbs cannot be crafted via [Alchemy](../../core-rules/alchemy.md).
 
 ## Bugs
 

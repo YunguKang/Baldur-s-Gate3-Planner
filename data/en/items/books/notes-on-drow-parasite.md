@@ -17,14 +17,14 @@ uids:
 
 # Notes on Drow Parasite
 
-**Notes on Drow Parasite** is written by [Halsin](https://bg3.wiki/wiki/Halsin).
+**Notes on Drow Parasite** is written by [Halsin](../../creatures/halsin.md).
 
 Notes written by Halsin on the dead drow's parasite.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Halsin](https://bg3.wiki/wiki/Halsin)
+- [Notes](../../lore/notes.md)
+- Author: [Halsin](../../creatures/halsin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ Notes written by Halsin on the dead drow's parasite.
 
 ## Where to find
 
-- [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) X: -443 Y: 17
+- [Enclave Library](../../locations/inner-sanctum.md) X: -443 Y: 17
 
 ## Text
 
-[Anatomical sketches of both a [drow](https://bg3.wiki/wiki/Drow) and a [illithid tadpole](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) are accompanied by notes written in an urgent scribble.]
+[Anatomical sketches of both a [drow](../../races/drow.md) and a [illithid tadpole](../consumables/mind-flayer-parasite-specimen.md) are accompanied by notes written in an urgent scribble.]
 
 ... the parasite was nestled deep in the brain matter... illithid, undoubtedly. Yet [the host](https://bg3.wiki/wiki/Dissected_Drow) seemed unaware while alive?
 

@@ -14,21 +14,21 @@ wiki_categories:
 
 # Selûnite Necklace
 
-Selûnite Necklace is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+Selûnite Necklace is a common [Miscellaneous](miscellaneous.md) item.
 
 Chunky and a little dated, but made entirely of hammered silver.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 25 gp
 
 ## Where to find
 
-- On a table in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 36 Y: 430, near the house by the [Scrawny Bugbear](https://bg3.wiki/wiki/Scrawny_Bugbear) who is sleeping next to an unfinished meal of wine and rotten chicken eggs
+- On a table in [Blighted Village](../../meta/blighted-village.md) X: 36 Y: 430, near the house by the [Scrawny Bugbear](../../creatures/scrawny-bugbear.md) who is sleeping next to an unfinished meal of wine and rotten chicken eggs
 
 ## Notes
 
-- This item causes [Shadowheart](https://bg3.wiki/wiki/Shadowheart) to remark, *"Moon witch rubbish. How much time did some dimwitted artisan waste on that?"*
+- This item causes [Shadowheart](../../creatures/shadowheart.md) to remark, *"Moon witch rubbish. How much time did some dimwitted artisan waste on that?"*

@@ -17,13 +17,13 @@ uids:
 
 # Anarchic Green Outfit
 
-Anarchic Green Outfit is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+Anarchic Green Outfit is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 There is something of the green-grinning rebel in this outfit, of the bandit princess or prince stealing plunder and hearts.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp
@@ -31,4 +31,4 @@ There is something of the green-grinning rebel in this outfit, of the bandit pri
 
 ## Where to find
 
-- In the clothing chest in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- In the clothing chest in the [epilogue](../../quests/acts/epilogue.md)

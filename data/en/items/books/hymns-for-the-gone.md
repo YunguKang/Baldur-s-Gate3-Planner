@@ -17,13 +17,13 @@ uids:
 
 # Hymns for the Gone
 
-Hymns for the Gone is a common [Book](https://bg3.wiki/wiki/Books).
+Hymns for the Gone is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the house in deep shadows on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield)
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a bookshelf in the [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum)
+- In the house in deep shadows on the [Ruined Battlefield](../../locations/ruined-battlefield.md)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a bookshelf in the [Gorion Mausoleum](../../locations/gorion-mausoleum.md)
 
 ## Text
 

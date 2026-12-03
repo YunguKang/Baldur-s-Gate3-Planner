@@ -17,14 +17,14 @@ uids:
 
 # Cheese Record
 
-**Cheese Record** lists the cheese preferences of [Ratin Sesescor](https://bg3.wiki/wiki/Ratin_Sesescor).
+**Cheese Record** lists the cheese preferences of [Ratin Sesescor](../../creatures/ratin-sesescor.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Alexander Rainforest](https://bg3.wiki/wiki/Alexander_Rainforest)
+- [Books](../../lore/books.md)
+- Author: [Alexander Rainforest](../../creatures/alexander-rainforest.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table on the second floor of [Rainforest's Home](https://bg3.wiki/wiki/Rainforest%27s_Home) at X: -91 Y: -110
+- On a table on the second floor of [Rainforest's Home](../../locations/rainforests-home.md) at X: -91 Y: -110
 
 ## Text
 

@@ -21,13 +21,13 @@ uids:
 
 # Cosy Blue Shirt
 
-**Cosy Blue Shirt** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Cosy Blue Shirt** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 At camp, under the deep blue sky fading to indigo at the horizon, this shirt fits right in.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -36,5 +36,5 @@ At camp, under the deep blue sky fading to indigo at the horizon, this shirt fit
 
 ## Where to find
 
-- In a wardrobe near the [Helmet of Arcane Acuity](https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity) in the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) at X: 122 Y: -746
+- In a wardrobe near the [Helmet of Arcane Acuity](../../equipment/headwear/helmet-of-arcane-acuity.md) in the [Mason's Guild](../../locations/masons-guild.md) at X: 122 Y: -746
 - At several locations as set-dressing and random loot later in the game

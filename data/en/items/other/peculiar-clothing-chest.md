@@ -17,13 +17,13 @@ uids:
 
 # Peculiar Clothing Chest
 
-**Peculiar Clothing Chest** is a [Container](https://bg3.wiki/wiki/Container) that can be found in the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at [camp](https://bg3.wiki/wiki/Campsite) after installing the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade). This chest and its contents are a [reference](https://bg3.wiki/wiki/Cultural_References) to *Divinity: Original Sin II*.
+**Peculiar Clothing Chest** is a [Container](https://bg3.wiki/wiki/Container) that can be found in the [Traveller's Chest](travellers-chest.md) at [camp](../../locations/campsite.md) after installing the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md). This chest and its contents are a [reference](https://bg3.wiki/wiki/Cultural_References) to *Divinity: Original Sin II*.
 
 This chest bears the faint likeness of six noble figures from a far-off, near-mythical land.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 7.42 kg (14.84 lb)
 - Price: 1 gp
@@ -31,11 +31,11 @@ This chest bears the faint likeness of six noble figures from a far-off, near-my
 
 ## Where to find
 
-- In the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the [Campsite](https://bg3.wiki/wiki/Campsite)
+- In the [Traveller's Chest](travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Contents
 
-- [Bicorne of the Sea Beast](https://bg3.wiki/wiki/Bicorne_of_the_Sea_Beast)
-- [Cape of the Red Prince](https://bg3.wiki/wiki/Cape_of_the_Red_Prince)
-- [Lute of the Merryweather Bard](https://bg3.wiki/wiki/Lute_of_the_Merryweather_Bard)
-- [Needle of the Outlaw Rogue](https://bg3.wiki/wiki/Needle_of_the_Outlaw_Rogue)
+- [Bicorne of the Sea Beast](../../equipment/headwear/bicorne-of-the-sea-beast.md)
+- [Cape of the Red Prince](../../equipment/cloaks/cape-of-the-red-prince.md)
+- [Lute of the Merryweather Bard](lute-of-the-merryweather-bard.md)
+- [Needle of the Outlaw Rogue](../../equipment/weapons/needle-of-the-outlaw-rogue.md)

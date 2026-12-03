@@ -17,15 +17,15 @@ uids:
 
 # Abandoned Journal (Gauntlet of Shar)
 
-> Not to be confused with [Abandoned Journal (Lower City)](https://bg3.wiki/wiki/Abandoned_Journal_(Lower_City))
+> Not to be confused with [Abandoned Journal (Lower City)](abandoned-journal-lower-city.md)
 
-A journal detailing an eyewitness to [Yurgir's](https://bg3.wiki/wiki/Yurgir) initial arrival and massacre of the [Sharrans](https://bg3.wiki/wiki/Shar).
+A journal detailing an eyewitness to [Yurgir's](../../creatures/yurgir.md) initial arrival and massacre of the [Sharrans](../../creatures/shar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -34,13 +34,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Next to a skeleton in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -837 Y: -817
+- Next to a skeleton in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -837 Y: -817
 
 ## Text
 
 [The handwriting is a hasty, lopsided scrawl. About the pages are blots of ink and what may be smudges of dried blood.]
 
-[Lady Shar](https://bg3.wiki/wiki/Shar) continues to preserve me, though escape is impossible. The beast still prowls our halls, though the sounds of battle no longer reach my ears. I fear all my brothers and sisters have fallen in defence of the [Nightsinger's](https://forgottenrealms.fandom.com/wiki/Shar) [Sacred Gauntlet](https://bg3.wiki/wiki/Gauntlet_of_Shar). But I shall wait. The beast will not linger for long, surely.
+[Lady Shar](../../creatures/shar.md) continues to preserve me, though escape is impossible. The beast still prowls our halls, though the sounds of battle no longer reach my ears. I fear all my brothers and sisters have fallen in defence of the [Nightsinger's](https://forgottenrealms.fandom.com/wiki/Shar) [Sacred Gauntlet](../../locations/gauntlet-of-shar.md). But I shall wait. The beast will not linger for long, surely.
 
 [A shorter entry, the handwriting even more skewed and erratic.]
 
@@ -48,4 +48,4 @@ The beast still remains. Why does it not just leave? And why does it sing? The f
 
 [The final entry is barely legible.]
 
-[Mistress](https://bg3.wiki/wiki/Shar), embrace me. Please.
+[Mistress](../../creatures/shar.md), embrace me. Please.

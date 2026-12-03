@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,19 +32,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -798 Y: -753
+- In the [Silent Library](../../locations/gauntlet-of-shar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -798 Y: -753
 
 ## Text
 
-[Lady Shar](https://bg3.wiki/wiki/Shar) knows what you bury, deep inside your spirit. She knows what pains you, and gnaws away at your very being. Be open with her about your failings. Let her place the soothing hands of oblivion upon your wounds. Let her know you utterly, so she can release you from your shackles.
+[Lady Shar](../../creatures/shar.md) knows what you bury, deep inside your spirit. She knows what pains you, and gnaws away at your very being. Be open with her about your failings. Let her place the soothing hands of oblivion upon your wounds. Let her know you utterly, so she can release you from your shackles.
 
 ## Notes
 
 See also:
 
-- [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-- [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-- [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light%27s_Love)
-- [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-- [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
+- [Teachings of Loss: Dark Justiciar](teachings-of-loss-dark-justiciar.md)
+- [Teachings of Loss: Endless Dark](teachings-of-loss-endless-dark.md)
+- [Teachings of Loss: Forgetting and Loss](teachings-of-loss-forgetting-and-loss.md)
+- [Teachings of Loss: Light's Love](teachings-of-loss-lights-love.md)
+- [Teachings of Loss: Oblivion](teachings-of-loss-oblivion.md)
+- [Teachings of Loss: The Nightsinger](teachings-of-loss-the-nightsinger.md)

@@ -14,31 +14,31 @@ wiki_categories:
 
 # Hostel Registry
 
-**Hostel Registry** contains a list of people staying at [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel).
+**Hostel Registry** contains a list of people staying at [Nortale's Hostel](../../locations/nortales-hostel.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel) at X: 94 Y: -65
+- In [Nortale's Hostel](../../locations/nortales-hostel.md) at X: 94 Y: -65
 
 ## Text
 
 Nortale's Hostel, Current Lodgers
 
-- [Goris Ballast](https://bg3.wiki/wiki/Goris_Ballast)
+- [Goris Ballast](../../creatures/goris-ballast.md)
 
-- [Dholber Greene](https://bg3.wiki/wiki/Dholber_Greene) and [Dwindling](https://bg3.wiki/wiki/Dwindling)
+- [Dholber Greene](../../creatures/dholber-greene.md) and [Dwindling](../../creatures/dwindling.md)
 
-- [Bunt Chugley](https://bg3.wiki/wiki/Bunt_Chugley)
+- [Bunt Chugley](../../creatures/bunt-chugley.md)
 
-- [Rags Deelarma](https://bg3.wiki/wiki/Rags_Deelarma)
+- [Rags Deelarma](../../creatures/rags-deelarma.md)
 
-- [Reagan Splint](https://bg3.wiki/wiki/Reagan_Splint) (last tenday due to that incident)
+- [Reagan Splint](../../creatures/reagan-splint.md) (last tenday due to that incident)

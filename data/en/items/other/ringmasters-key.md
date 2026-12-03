@@ -17,7 +17,7 @@ uids:
 
 # Ringmaster's Key
 
-Ringmaster's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Ringmaster's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A flamboyant, weighty key that looks primed to open a precious chest.
 
@@ -31,8 +31,8 @@ A flamboyant, weighty key that looks primed to open a precious chest.
 
 ## Where to find
 
-- Carried by [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- Carried by [Lucretious](../../creatures/lucretious.md)
 
 ## Usage
 
-- Opens opulent chest inside [Lucretious'](https://bg3.wiki/wiki/Lucretious) tent at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+- Opens opulent chest inside [Lucretious'](../../creatures/lucretious.md) tent at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)

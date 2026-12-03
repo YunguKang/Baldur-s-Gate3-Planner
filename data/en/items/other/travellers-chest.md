@@ -45,32 +45,32 @@ At the [Campsite](../../locations/campsite.md)
 
 These items can be found in the Traveller's Chest if being logged in to the Larian Launcher:
 
-- [Drake General Dye](https://bg3.wiki/wiki/Drake_General_Dye) x5
+- [Drake General Dye](../dyes/drake-general-dye.md) x5
 
-These items can be found in the Traveller's Chest if owning the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade) and in case of Multiplayer being the host of the session:
+These items can be found in the Traveller's Chest if owning the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md) and in case of Multiplayer being the host of the session:
 
-- [Bewildering Adventurer's Pack](https://bg3.wiki/wiki/Bewildering_Adventurer's_Pack)
+- [Bewildering Adventurer's Pack](bewildering-adventurers-pack.md)
   - [Elixir of Hill Giant Strength](../consumables/elixir-of-hill-giant-strength.md)
-  - [Frites](https://bg3.wiki/wiki/Frites)
-  - [Haggis](https://bg3.wiki/wiki/Haggis)
-  - [Mixed Coffee](https://bg3.wiki/wiki/Mixed_Coffee)
+  - [Frites](../consumables/frites.md)
+  - [Haggis](../consumables/haggis.md)
+  - [Mixed Coffee](../consumables/mixed-coffee.md)
   - [Potion of Animal Speaking](../consumables/potion-of-animal-speaking.md)
   - [Potion of Flying](../consumables/potion-of-flying.md)
   - [Potion of Mind Reading](../consumables/potion-of-mind-reading.md)
   - [Potion of Feather Fall](../consumables/potion-of-feather-fall.md)
-  - [Poutine](https://bg3.wiki/wiki/Poutine)
-  - [Stout Stew](https://bg3.wiki/wiki/Stout_Stew)
-  - [Sun-Dappled Paella](https://bg3.wiki/wiki/Sun-Dappled_Paella)
+  - [Poutine](../consumables/poutine.md)
+  - [Stout Stew](../consumables/stout-stew.md)
+  - [Sun-Dappled Paella](../consumables/sun-dappled-paella.md)
 - [Mask of the Shapeshifter](../../equipment/headwear/mask-of-the-shapeshifter.md)
-- [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest)
+- [Peculiar Clothing Chest](peculiar-clothing-chest.md)
   - [Bicorne of the Sea Beast](../../equipment/headwear/bicorne-of-the-sea-beast.md)
   - [Cape of the Red Prince](../../equipment/cloaks/cape-of-the-red-prince.md)
-  - [Lute of the Merryweather Bard](https://bg3.wiki/wiki/Lute_of_the_Merryweather_Bard)
+  - [Lute of the Merryweather Bard](lute-of-the-merryweather-bard.md)
   - [Needle of the Outlaw Rogue](../../equipment/weapons/needle-of-the-outlaw-rogue.md)
 
 These items can be found in the Traveller's Chest if having claimed them as Twitch drops:
 
-- [Channeler's Trunks](https://bg3.wiki/wiki/Channeler's_Trunks)
-- [Chatterbox's Tabard](https://bg3.wiki/wiki/Chatterbox's_Tabard)
-- [Periwinkle Undergarments](https://bg3.wiki/wiki/Periwinkle_Undergarments)
-- [Streamhopper Loafers](https://bg3.wiki/wiki/Streamhopper_Loafers)
+- [Channeler's Trunks](channelers-trunks.md)
+- [Chatterbox's Tabard](chatterboxs-tabard.md)
+- [Periwinkle Undergarments](periwinkle-undergarments.md)
+- [Streamhopper Loafers](streamhopper-loafers.md)

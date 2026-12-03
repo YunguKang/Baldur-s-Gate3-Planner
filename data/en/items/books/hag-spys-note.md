@@ -17,14 +17,14 @@ uids:
 
 # Hag Spy's Note
 
-**Note**, renamed **Hag Spy's Note** once read, contains instruction written by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) to [Jatlo](https://bg3.wiki/wiki/Jatlo) if [Mayrina](https://bg3.wiki/wiki/Mayrina) is alive.
+**Note**, renamed **Hag Spy's Note** once read, contains instruction written by [Auntie Ethel](../../creatures/auntie-ethel.md) to [Jatlo](../../creatures/jatlo.md) if [Mayrina](../../creatures/mayrina.md) is alive.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Notes](../../lore/notes.md)
+- Author: [Auntie Ethel](../../creatures/auntie-ethel.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Jatlo](https://bg3.wiki/wiki/Jatlo)
+- Carried by [Jatlo](../../creatures/jatlo.md)
 
 ## Text
 
@@ -44,7 +44,7 @@ Lots of love, Auntie
 
 ## Notes
 
-- Part of the [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- The book Auntie Ethel is looking for is the [The Hag's Bane](https://bg3.wiki/wiki/The_Hag%27s_Bane), which contains its [recipe](https://bg3.wiki/wiki/Hag%27s_Bane)
+- Part of the [Help the Hag Survivors](../../quests/help-the-hag-survivors.md)
+- The book Auntie Ethel is looking for is the [The Hag's Bane](the-hags-bane.md), which contains its [recipe](../consumables/hags-bane.md)
 - See also:
-  - [Hag Spy's Note (Mayrina dead)](https://bg3.wiki/wiki/Hag_Spy%27s_Note_(Mayrina_dead))
+  - [Hag Spy's Note (Mayrina dead)](hag-spys-note-mayrina-dead.md)

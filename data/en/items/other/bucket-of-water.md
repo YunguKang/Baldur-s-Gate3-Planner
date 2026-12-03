@@ -14,13 +14,13 @@ wiki_categories:
 
 # Bucket of Water
 
-**Bucket of Water** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item, primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bucket of Water** is a common [Miscellaneous](miscellaneous.md) item, primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Filled with murky water.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

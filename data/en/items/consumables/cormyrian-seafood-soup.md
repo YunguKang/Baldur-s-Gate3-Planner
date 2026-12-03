@@ -17,14 +17,14 @@ uids:
 
 # Cormyrian Seafood Soup
 
-**Cormyrian Seafood Soup** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Cormyrian Seafood Soup** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 A spicy tomato base filled with clams, mussels, and shrimps, sprinkled with spring onions and a dash of lemon juice.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 7
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 7
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,4 +33,4 @@ A spicy tomato base filled with clams, mussels, and shrimps, sprinkled with spri
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

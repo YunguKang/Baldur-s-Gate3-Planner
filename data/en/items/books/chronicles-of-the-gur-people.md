@@ -17,13 +17,13 @@ uids:
 
 # Chronicles of the Gur People
 
-**Chronicles of the [Gur](https://bg3.wiki/wiki/Gur) People** is a chronicle of deeds and includes an extensive bestiary.
+**Chronicles of the [Gur](../../lore/gur.md) People** is a chronicle of deeds and includes an extensive bestiary.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Found in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 113 Y: -28
+- Found in the [Gur Camp](../../locations/gur-camp.md) X: 113 Y: -28
 
 ## Text
 
-[The book's pages are worn and weather-beaten, but the text remains clear: hundreds, maybe thousands of entries, listing names, dates, and mighty deeds. Written in many different hands, it chronicles the history of a people as they travel across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+[The book's pages are worn and weather-beaten, but the text remains clear: hundreds, maybe thousands of entries, listing names, dates, and mighty deeds. Written in many different hands, it chronicles the history of a people as they travel across [Faerûn](../../locations/faerun.md).
 
 There is also an extensive bestiary, describing all manner of monsters and how to slay them. The descriptions are graphically detailed.]

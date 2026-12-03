@@ -17,13 +17,13 @@ uids:
 
 # Threatening Letter
 
-**Threatening Letter** is written by an injured customer to [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal).
+**Threatening Letter** is written by an injured customer to [Avery Sonshal](../../creatures/avery-sonshal.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) at X: 12 Y: -122
+- In the mailbox of [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) at X: 12 Y: -122
 
 ## Text
 

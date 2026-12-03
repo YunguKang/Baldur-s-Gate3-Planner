@@ -46,7 +46,7 @@ For any power already unlocked by the character that communes or eats this tadpo
 
 ## Where to find
 
-- Given by [The Emperor](../../creatures/the-emperor.md) at the beginning of [Act Three](../../quests/acts/act-three.md), after assisting it in defending itself from members of [Orpheus'](../../creatures/orpheus.md) Honour Guard in the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
+- Given by [The Emperor](../../creatures/the-emperor.md) at the beginning of [Act Three](../../quests/acts/act-three.md), after assisting it in defending itself from members of [Orpheus'](../../creatures/orpheus.md) Honour Guard in the [Astral Plane](../../locations/astral-plane.md)
 
 ## Usage
 

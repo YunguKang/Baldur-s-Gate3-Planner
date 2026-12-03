@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Burning Hands
 
-**Scroll of Burning Hands** is a single-use scroll that allows the user to cast [Burning Hands](https://bg3.wiki/wiki/Burning_Hands) as an action.
+**Scroll of Burning Hands** is a single-use scroll that allows the user to cast [Burning Hands](../../spells/level-1/burning-hands.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3d6 [Fire](https://bg3.wiki/wiki/Fire) ([Dexterity Save](https://bg3.wiki/wiki/Saving_Throw) to halve)
+- Deal 3d6 [Fire](../../core-rules/damage-types/fire.md) ([Dexterity Save](../../core-rules/saving-throws.md) to halve)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
 

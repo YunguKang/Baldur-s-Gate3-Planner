@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (Treasure Hunter)
 
-Key (Treasure Hunter) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (Treasure Hunter) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- Next to a skeleton at X: 28 Y: 53 in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), across the chest
+- Next to a skeleton at X: 28 Y: 53 in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md), across the chest
 
 ## Usage
 
-- Opens the wooden chest at X: 29 Y: 63 on the second floor of a ruined building with the [Ring of Self Immolation](https://bg3.wiki/wiki/Ring_of_Self_Immolation) inside.
+- Opens the wooden chest at X: 29 Y: 63 on the second floor of a ruined building with the [Ring of Self Immolation](../../equipment/rings/ring-of-self-immolation.md) inside.

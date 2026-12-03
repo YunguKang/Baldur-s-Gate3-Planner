@@ -41,15 +41,15 @@ A truly despicable poison devised from an agglutination of corpse roses by the e
 
 ## Condition: Coated in Brewed-Up Bellyglummer
 
-**[Coated in Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Coated_in_Brewed-Up_Bellyglummer)**
+**[Coated in Brewed-Up Bellyglummer](../../conditions/coated-in-brewed-up-bellyglummer.md)**
 
 Duration: 10 turns
 
-- Weapon is coated in Brewed-Up Bellyglummer. Targets must succeed a [DC](../../core-rules/dice-rolls.md) 17 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer).
+- Weapon is coated in Brewed-Up Bellyglummer. Targets must succeed a [DC](../../core-rules/dice-rolls.md) 17 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/brewed-up-bellyglummer.md).
 
 ## Condition: Brewed-up Bellyglummer
 
-**[Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer)**
+**[Brewed-Up Bellyglummer](../../conditions/brewed-up-bellyglummer.md)**
 
 Duration: Until successful [saving throw](../../core-rules/saving-throws.md)
 

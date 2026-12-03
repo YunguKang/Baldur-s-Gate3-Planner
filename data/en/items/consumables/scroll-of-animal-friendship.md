@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Animal Friendship
 
-**Scroll of Animal Friendship** is a single-use scroll that allows the user to cast [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) as an action.
+**Scroll of Animal Friendship** is a single-use scroll that allows the user to cast [Animal Friendship](../../spells/level-1/animal-friendship.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,18 +31,18 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Charmed](https://bg3.wiki/wiki/Charmed) on a beast of 3 [Intelligence](https://bg3.wiki/wiki/Intelligence) or less
+- Inflicts [Charmed](../../conditions/charmed.md) on a beast of 3 [Intelligence](../../core-rules/abilities/intelligence.md) or less
   - Range: 18 m (60 ft)
 
 ## Condition: Charmed
 
-**[Charmed](https://bg3.wiki/wiki/Charmed)**
+**[Charmed](../../conditions/charmed.md)**
 
 Duration: 10 turns
 
-- Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Cannot attack the spellcaster. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
 ## Where to find
 
@@ -50,4 +50,4 @@ Duration: 10 turns
 
 ## Notes
 
-- Since [Animal Friendship](https://bg3.wiki/wiki/Animal_Friendship) is not a [wizard](https://bg3.wiki/wiki/Wizard) spell, this scroll cannot be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a wizard's spellbook.
+- Since [Animal Friendship](../../spells/level-1/animal-friendship.md) is not a [wizard](../../classes/wizard.md) spell, this scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.

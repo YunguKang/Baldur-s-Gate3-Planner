@@ -17,13 +17,13 @@ uids:
 
 # Grubby Ochre Clothes
 
-**Grubby Ochre Clothes (Dark Urge)** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Grubby Ochre Clothes (Dark Urge)** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Perhaps once pretty, now musty and worn.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,4 +31,4 @@ Perhaps once pretty, now musty and worn.
 
 ## Where to find
 
-- Available only in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only in the [epilogue](../../quests/acts/epilogue.md)

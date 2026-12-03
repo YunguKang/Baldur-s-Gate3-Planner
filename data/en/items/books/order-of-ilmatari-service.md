@@ -17,13 +17,13 @@ uids:
 
 # Order of Ilmatari Service
 
-A text used by the followers of [Ilmater](https://bg3.wiki/wiki/Ilmater), also known as The Broken God.
+A text used by the followers of [Ilmater](../../creatures/ilmater.md), also known as The Broken God.
 
 Psalms of Service and Sacrifice
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ Psalms of Service and Sacrifice
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -54 Y: -6
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -54 Y: -6
 
 ## Text
 

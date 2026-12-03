@@ -17,14 +17,14 @@ uids:
 
 # For the Attention of Volothamp Geddarm
 
-**For the Attention of Volothamp Geddarm** is a letter addressed to [Volo](https://bg3.wiki/wiki/Volo).
+**For the Attention of Volothamp Geddarm** is a letter addressed to [Volo](../../creatures/volo.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
+- [Notes](../../lore/notes.md)
+- Author: [Churg Elvek](../../creatures/churg-elvek.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Volo](https://bg3.wiki/wiki/Volo) in Act 3
+- Carried by [Volo](../../creatures/volo.md) in Act 3
 
 ## Text
 
-[Master Volo](https://bg3.wiki/wiki/Volo), I have been a great fan of your work for many years, most notably your theories on the [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn) and '[Slayer](https://bg3.wiki/wiki/Slayer)' form. In fact, I have recently unearthed some information that I believe you will find most fascinating. Let us meet at the docks and confer – one scholar to another. Trust me – you do not want to miss this.
+[Master Volo](../../creatures/volo.md), I have been a great fan of your work for many years, most notably your theories on the [Bhaalspawn](../../unsorted/bhaalspawn.md) and '[Slayer](../../creatures/slayer.md)' form. In fact, I have recently unearthed some information that I believe you will find most fascinating. Let us meet at the docks and confer – one scholar to another. Trust me – you do not want to miss this.
 
 ## Notes
 
-- This note appears to have been written by [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek) in an effort to ultimately frame Volo as an enemy of the people of Baldur's Gate, then kill him for his research into the cultist activities of the [Absolute](https://bg3.wiki/wiki/Absolute) and [Bhaal](https://bg3.wiki/wiki/Bhaal).
+- This note appears to have been written by [Churg Elvek](../../creatures/churg-elvek.md) in an effort to ultimately frame Volo as an enemy of the people of Baldur's Gate, then kill him for his research into the cultist activities of the [Absolute](../../unsorted/absolute.md) and [Bhaal](../../creatures/bhaal.md).

@@ -17,13 +17,13 @@ uids:
 
 # Reflections Upon the Mirror of Loss
 
-A book providing additional information about [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss).
+A book providing additional information about [Mirror of Loss](../../meta/mirror-of-loss.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -645 Y: -722
+- On a table in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -645 Y: -722
 
 ## Text
 
-The original purpose of the sacred mirror has been lost to the ages. Some suppose that it was the result of Telamont Tanthul’s attempts to delve into the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) itself, in the time before the folly of his master, [Karsus](https://bg3.wiki/wiki/Karsus). Others claim it only became an object of devotion after the fall of [Netheril](https://bg3.wiki/wiki/Netheril), when the loss-stricken survivors of the floating cities found comfort in Lady [Shar’s](https://bg3.wiki/wiki/Shar) embrace.
+The original purpose of the sacred mirror has been lost to the ages. Some suppose that it was the result of Telamont Tanthul’s attempts to delve into the [Shadowfell](../../locations/shadowfell.md) itself, in the time before the folly of his master, [Karsus](https://bg3.wiki/wiki/Karsus). Others claim it only became an object of devotion after the fall of [Netheril](../../lore/netheril.md), when the loss-stricken survivors of the floating cities found comfort in Lady [Shar’s](../../creatures/shar.md) embrace.
 
 What is certain is that many of the [Nightsinger's](https://forgottenrealms.fandom.com/wiki/Shar%23Description) faithful claim to feel some echo of her power and majesty when in the presence of the mirror, even though it is shattered. They are often said to feel lesser once they step away from the mirror, hence the name it has become commonly known by.
 
@@ -44,4 +44,4 @@ Our scholars continue to study it, but alas, its true nature may continue to elu
 
 ## Notes
 
-- [Telamont Tanthul](https://forgottenrealms.fandom.com/wiki/Telamont_Tanthul) was a powerful [Netherese](https://bg3.wiki/wiki/Netheril) archmage and the ruler of [Thultanthar](https://bg3.wiki/wiki/Netheril#Thultanthar_and_Shadovar), a Netherese city that was lost in [Shadowfell](https://bg3.wiki/wiki/Shadowfell) for a thousand years. Its residents became known as Shadovar and they accepted the ways of shadow magic.
+- [Telamont Tanthul](https://forgottenrealms.fandom.com/wiki/Telamont_Tanthul) was a powerful [Netherese](../../lore/netheril.md) archmage and the ruler of [Thultanthar](../../lore/netheril.md), a Netherese city that was lost in [Shadowfell](../../locations/shadowfell.md) for a thousand years. Its residents became known as Shadovar and they accepted the ways of shadow magic.

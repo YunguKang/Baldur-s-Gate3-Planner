@@ -17,13 +17,13 @@ uids:
 
 # No Word from Balthazar
 
-**No Word from Balthazar** indicates that [Balthazar](https://bg3.wiki/wiki/Balthazar) is missing.
+**No Word from Balthazar** indicates that [Balthazar](../../creatures/balthazar.md) is missing.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the first floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -139 Y: -195
+- On the first floor of [Moonrise Towers](../../locations/moonrise-towers.md) at X: -139 Y: -195
 
 ## Text
 
-Balthazar has sent neither word nor notice. Wherever he's gone is a mystery. Need someone to investigate his chambers, but no doubt he's rigged the thing to high [Hells](https://forgottenrealms.fandom.com/wiki/Hells). Perhaps [hobgoblins](https://bg3.wiki/wiki/Hobgoblin).
+Balthazar has sent neither word nor notice. Wherever he's gone is a mystery. Need someone to investigate his chambers, but no doubt he's rigged the thing to high [Hells](https://forgottenrealms.fandom.com/wiki/Hells). Perhaps [hobgoblins](../../races/hobgoblin.md).

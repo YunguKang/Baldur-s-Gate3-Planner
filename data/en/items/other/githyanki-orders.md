@@ -17,14 +17,14 @@ uids:
 
 # Githyanki Orders
 
-**Githyanki Orders** decrees the interrogations of [cultists](https://bg3.wiki/wiki/Absolute) and recovery of the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact)
+**Githyanki Orders** decrees the interrogations of [cultists](../../unsorted/absolute.md) and recovery of the [Mysterious Artefact](mysterious-artefact.md)
 
-This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circular runes and pictographs.
+This [stone disc](../../lore/githyanki-slates.md) is carved with circular runes and pictographs.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 ## Where to find
 
-- On a table in the [Captain's Quarters](https://bg3.wiki/wiki/Captain%27s_Quarters), at X: 1388 Y: -764
+- On a table in the [Captain's Quarters](https://bg3.wiki/wiki/Captain's_Quarters), at X: 1388 Y: -764
 
 ## Text
 

@@ -21,7 +21,7 @@ uids:
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -30,19 +30,19 @@ uids:
 
 ## Where to find
 
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 118 Y: -16
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 118 Y: -16
 
 ## Text
 
 [An in-progress draft of a new prayer to cast across the entire pantheon. It bears the heavy marks of repeated revision.]
 
-O, ye gathered [gods](https://bg3.wiki/wiki/Deities)! *(no, too exclamatory)*
+O, ye gathered [gods](../../lore/deities.md)! *(no, too exclamatory)*
 
 Hear my prayer, cast wide, O resplendent pantheon. *(oh yes, much better)*
 
 I offer it among the multitude for a reason: there cannot be true peace without godly accord. This city, this land, is besieged, under threat by a force that stakes a heretical claim to your divinity - each and every one of you.
 
-History may well be marked by the clashes and bickerings of godly folk, but there is one fact upon which you all must agree (yes, even you, [Talos](https://bg3.wiki/wiki/Talos)): divinity is earned, not simply claimed.
+History may well be marked by the clashes and bickerings of godly folk, but there is one fact upon which you all must agree (yes, even you, [Talos](../../lore/deities.md)): divinity is earned, not simply claimed.
 
 While heretics stalk this world and threaten your faithful, please, broker even a mote of peace between yourselves. We need everything we can get.
 

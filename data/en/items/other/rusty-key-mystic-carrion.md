@@ -17,7 +17,7 @@ uids:
 
 # Rusty Key (Mystic Carrion)
 
-Rusty Key (Mystic Carrion) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Rusty Key (Mystic Carrion) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 This key has a necromantic aura and reeks of decay.
 
@@ -31,8 +31,8 @@ This key has a necromantic aura and reeks of decay.
 
 ## Where to find
 
-- Carried by [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion)
+- Carried by [Mystic Carrion](../../creatures/mystic-carrion.md) in [Philgrave's Mansion](../../locations/philgraves-mansion.md)
 
 ## Usage
 
-- Unlocks the door to the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
+- Unlocks the door to the [Ancient Lair](../../locations/ancient-lair.md)

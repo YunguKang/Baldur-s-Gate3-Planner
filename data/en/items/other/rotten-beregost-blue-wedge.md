@@ -23,13 +23,13 @@ uids:
 
 # Rotten Beregost Blue Wedge
 
-A **Rotten Beregost Blue Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+A **Rotten Beregost Blue Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 Though Beregost cheese is known for its tangy taste and veins of mould, this particular piece might have fermented for a little too long.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -39,15 +39,15 @@ Though Beregost cheese is known for its tangy taste and veins of mould, this par
 ### Effect
 
 - When consumed:
-  - Grants the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition when consumed, granting [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+  - Grants the [Poisoned](../../conditions/poisoned.md) condition when consumed, granting [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
@@ -55,13 +55,13 @@ Duration: 10 turns
 
 # Variant
 
-A **Rotten Beregost Blue Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+A **Rotten Beregost Blue Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 Though Beregost cheese is known for its tangy taste and veins of mould, this particular piece might have fermented for a little too long.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -71,15 +71,15 @@ Though Beregost cheese is known for its tangy taste and veins of mould, this par
 ### Effect
 
 - When consumed:
-  - Grants the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition when consumed, granting [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+  - Grants the [Poisoned](../../conditions/poisoned.md) condition when consumed, granting [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 

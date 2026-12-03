@@ -18,13 +18,13 @@ uids:
 
 # Silkroot
 
-**Silkroot** is a single-use [Consumable](https://bg3.wiki/wiki/Consumables) classified as a drug meant to incapacitate the user.
+**Silkroot** is a single-use [Consumable](consumables.md) classified as a drug meant to incapacitate the user.
 
 Euphoria distilled into an extremely illegal, synapse-melting package.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,18 +33,18 @@ Euphoria distilled into an extremely illegal, synapse-melting package.
 
 ### Effect
 
-- When consumed inflicts [Silkroot Euphoria](https://bg3.wiki/wiki/Silkroot_Euphoria) on yourself.
+- When consumed inflicts [Silkroot Euphoria](../../conditions/silkroot-euphoria.md) on yourself.
 
 ## Condition: Silkroot Euphoria
 
-**[Silkroot Euphoria](https://bg3.wiki/wiki/Silkroot_Euphoria)**
+**[Silkroot Euphoria](../../conditions/silkroot-euphoria.md)**
 
 Duration: 3 turns
 
-- The creature suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) [checks](https://bg3.wiki/wiki/Checks).
+- The creature suffers [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) and [Charisma](../../core-rules/abilities/charisma.md) [checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- Sold by [Severn](https://bg3.wiki/wiki/Severn) in the [Guildhall](https://bg3.wiki/wiki/Guildhall)
-- In the wooden crate near [Huido](https://bg3.wiki/wiki/Huido) at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -212 Y: -100
-- Carried by [Phantaizha](https://bg3.wiki/wiki/Phantaizha) in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+- Sold by [Severn](../../creatures/severn.md) in the [Guildhall](../../locations/guildhall.md)
+- In the wooden crate near [Huido](../../creatures/huido.md) at the [Grey Harbour Docks](../../locations/grey-harbour-docks.md) at X: -212 Y: -100
+- Carried by [Phantaizha](../../creatures/phantaizha.md) in the [Elfsong Tavern](../../locations/elfsong-tavern.md)

@@ -27,7 +27,7 @@ uids:
 
 **Potion of Glorious Vaulting** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
-[Lupperdiddle Swires](https://bg3.wiki/wiki/Lupperdiddle_Swires), Gnomish Adventurer, could reportedly jump twenty feet in the air. He was about the size of a bantam hen.
+[Lupperdiddle Swires](../../characters/lupperdiddle-swires.md), Gnomish Adventurer, could reportedly jump twenty feet in the air. He was about the size of a bantam hen.
 
 ## Properties
 
@@ -45,7 +45,7 @@ uids:
 
 ## Condition: Potion of Glorious Vaulting
 
-**[Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting_(condition))**
+**[Potion of Glorious Vaulting](../../conditions/potion-of-glorious-vaulting-condition.md)**
 
 Duration: 10 turns
 
@@ -58,4 +58,4 @@ Duration: 10 turns
 
 ## Notes
 
-- One of several references to Lupperdiddle Swires, the others being [Arsonist's Oil](arsonists-oil.md), the [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md) and [Swires' Sledboard](https://bg3.wiki/wiki/Swires'_Sledboard). His surname is one of many [Discworld references](https://bg3.wiki/wiki/Cultural_References#Discworld).
+- One of several references to Lupperdiddle Swires, the others being [Arsonist's Oil](arsonists-oil.md), the [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md) and [Swires' Sledboard](../../equipment/shields/swires-sledboard.md). His surname is one of many [Discworld references](https://bg3.wiki/wiki/Cultural_References#Discworld).

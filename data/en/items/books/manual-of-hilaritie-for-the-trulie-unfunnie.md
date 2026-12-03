@@ -17,13 +17,13 @@ uids:
 
 # Manual of Hilaritie for the Trulie Unfunnie
 
-Manual of Hilaritie for the Trulie Unfunnie is a common [Book](https://bg3.wiki/wiki/Books).
+Manual of Hilaritie for the Trulie Unfunnie is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) at X: 80 Y: -18
+- On a table in the [Elfsong Tavern](../../locations/elfsong-tavern.md) at X: 80 Y: -18
 
 ## Text
 

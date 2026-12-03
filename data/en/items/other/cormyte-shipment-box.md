@@ -29,7 +29,7 @@ The Purple Dragon seal and slight mildew on this wooden storage box is a tradema
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity:
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -38,7 +38,7 @@ The Purple Dragon seal and slight mildew on this wooden storage box is a tradema
 
 ## Where to find
 
-- On the ground floor of the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse)
+- On the ground floor of the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md)
 
 ## Notes
 

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Protection from Energy
 
-Scroll of Protection from Energy is a single-use scroll that allows the user to cast [Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy) as an action.
+Scroll of Protection from Energy is a single-use scroll that allows the user to cast [Protection from Energy](../../spells/level-3/protection-from-energy.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,14 +31,14 @@ Scroll of Protection from Energy is a single-use scroll that allows the user to 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), or [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Grants [Resistance](../../core-rules/damage.md) to [Acid](../../core-rules/damage-types/acid.md), [Cold](../../core-rules/damage-types/cold.md), [Fire](../../core-rules/damage-types/fire.md), [Lightning](../../core-rules/damage-types/lightning.md), or [Thunder](../../core-rules/damage-types/thunder.md) damage.
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - [Concentration](../../core-rules/concentration.md)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- In the northern part of the atrium in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- In the northern part of the atrium in the [House of Healing](../../locations/house-of-healing.md)

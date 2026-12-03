@@ -17,7 +17,7 @@ uids:
 
 # Sorcerous Sundries Mystery Door Key
 
-Sorcerous Sundries Mystery Door Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Sorcerous Sundries Mystery Door Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 

@@ -17,13 +17,13 @@ uids:
 
 # Teachings of Loss: Dark Justiciar
 
-**Teachings of Loss: Dark Justiciar** explains the mandate that [Sharrans](https://bg3.wiki/wiki/Shar) must kill a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) to become a [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar).
+**Teachings of Loss: Dark Justiciar** explains the mandate that [Sharrans](../../creatures/shar.md) must kill a [Selûnite](../../creatures/selune.md) to become a [Dark Justiciar](../../races/dark-justiciar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,19 +32,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) of the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -759 Y: -749
+- In the [Silent Library](../../locations/gauntlet-of-shar.md) of the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -759 Y: -749
 
 ## Text
 
-None can match the fervour and dedication with which the Dark Justiciars serve [Lady Shar](https://bg3.wiki/wiki/Shar). They are her most loyal, most ruthless warriors - trained in her methods and imbued with her sacred doctrine. Each initiate must take the life of a Selûnite before they can call themselves a Dark Justiciar. That way, it can be said that every member of their ranks has already wetted their blade with the blood of [Lady Shar's](https://bg3.wiki/wiki/Shar) foes.
+None can match the fervour and dedication with which the Dark Justiciars serve [Lady Shar](../../creatures/shar.md). They are her most loyal, most ruthless warriors - trained in her methods and imbued with her sacred doctrine. Each initiate must take the life of a Selûnite before they can call themselves a Dark Justiciar. That way, it can be said that every member of their ranks has already wetted their blade with the blood of [Lady Shar's](../../creatures/shar.md) foes.
 
 ## Notes
 
 See also:
 
-- [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-- [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light%27s_Love)
-- [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-- [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
-- [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
+- [Teachings of Loss: Endless Dark](teachings-of-loss-endless-dark.md)
+- [Teachings of Loss: Forgetting and Loss](teachings-of-loss-forgetting-and-loss.md)
+- [Teachings of Loss: Light's Love](teachings-of-loss-lights-love.md)
+- [Teachings of Loss: Oblivion](teachings-of-loss-oblivion.md)
+- [Teachings of Loss: Own Secret](teachings-of-loss-own-secret.md)
+- [Teachings of Loss: The Nightsinger](teachings-of-loss-the-nightsinger.md)

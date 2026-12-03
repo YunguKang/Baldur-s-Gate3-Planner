@@ -21,14 +21,14 @@ uids:
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - UID `BOOK_UNI_HAV_BlightShadowcurseWarning` UUID `6da76182-ffc5-4397-ac76-171206a97328`
 
 ## Where to find
 
-- Pinned to a board on the path to the [small mansion](https://bg3.wiki/wiki/Ruined_Battlefield#Mansion_across_the_Last_Light) across the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: 8 Y: 149
+- Pinned to a board on the path to the [small mansion](../../locations/ruined-battlefield.md) across the [Last Light Inn](../../locations/last-light-inn.md) in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) at X: 8 Y: 149
 
 ## Text
 
-Up ahead the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) hangs thick, its dark tendrils curling, snuffing out all light and life. Even those with oil-smeared torches are not safe. Turn back now!
+Up ahead the [Shadow Curse](../../lore/shadow-curse.md) hangs thick, its dark tendrils curling, snuffing out all light and life. Even those with oil-smeared torches are not safe. Turn back now!

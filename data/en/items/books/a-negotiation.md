@@ -14,21 +14,21 @@ wiki_categories:
 
 # A Negotiation
 
-**A Negotiation** is a note from [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) to [Antiope](https://bg3.wiki/wiki/Mentioned_characters).
+**A Negotiation** is a note from [Enver Gortash](../../creatures/enver-gortash.md) to [Antiope](../../characters/mentioned-characters.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Notes](../../lore/notes.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- On a skeleton at X: -1067 Y: 332 in a cell in [Flymm Cargo's](https://bg3.wiki/wiki/Flymm_Cargo) basement
+- On a skeleton at X: -1067 Y: 332 in a cell in [Flymm Cargo's](../../locations/flymm-cargo.md) basement
 
 ## Text
 

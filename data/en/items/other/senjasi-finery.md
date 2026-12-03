@@ -19,13 +19,13 @@ uids:
 
 # Senja'si Finery
 
-**Senja'si Finery** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Senja'si Finery** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Formal garments typically worn by githyanki seers, repurposed as ceremonial attire.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -33,7 +33,7 @@ Formal garments typically worn by githyanki seers, repurposed as ceremonial atti
 
 ## Where to find
 
-- Available only to [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she does not stay in Faerûn
+- Available only to [Lae'zel](../../creatures/laezel.md) in the [epilogue](../../quests/acts/epilogue.md) if she does not stay in Faerûn
 
 ## Notes
 

@@ -17,13 +17,13 @@ uids:
 
 # Got the Itch to Wander?
 
-**Got the Itch to Wander?** is an invitation to [Baelen](https://bg3.wiki/wiki/Baelen_Bonecloak) and [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) to get out of the city for a while.
+**Got the Itch to Wander?** is an invitation to [Baelen](../../creatures/baelen-bonecloak.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) to get out of the city for a while.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Dengo Tootlehood
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -22 Y: -47
+- In the mailbox of [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -22 Y: -47
 
 ## Text
 

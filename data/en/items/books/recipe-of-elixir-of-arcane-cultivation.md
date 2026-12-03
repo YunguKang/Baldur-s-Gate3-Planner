@@ -17,14 +17,14 @@ uids:
 
 # Recipe of Elixir of Arcane Cultivation
 
-**Recipe of Elixir of Arcane Cultivation** was likely written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin). Reading this book unlocks the recipe for [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation).
+**Recipe of Elixir of Arcane Cultivation** was likely written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md). Reading this book unlocks the recipe for [Elixir of Arcane Cultivation](../consumables/elixir-of-arcane-cultivation.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) at X: 386 Y: 4
-- [Withers'](https://bg3.wiki/wiki/Withers) room at the [Epilogue Party](https://bg3.wiki/wiki/Epilogue)
+- In the [Defiled Temple](../../locations/defiled-temple.md) at X: 386 Y: 4
+- [Withers'](../../creatures/withers.md) room at the [Epilogue Party](../../quests/acts/epilogue.md)
 
 ## Text
 

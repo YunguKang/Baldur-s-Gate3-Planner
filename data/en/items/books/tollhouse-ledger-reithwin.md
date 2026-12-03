@@ -17,16 +17,16 @@ uids:
 
 # Tollhouse Ledger (Reithwin)
 
-> This article is about the ledger found in the Reithwin Tollhouse. For the ledger found in the Risen Road, see [Tollhouse Ledger (Risen Road)](https://bg3.wiki/wiki/Tollhouse_Ledger_(Risen_Road)).
+> This article is about the ledger found in the Reithwin Tollhouse. For the ledger found in the Risen Road, see [Tollhouse Ledger (Risen Road)](tollhouse-ledger-risen-road.md).
 
-**Tollhouse Ledger** contains a record of people and products moving through [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse).
+**Tollhouse Ledger** contains a record of people and products moving through [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md).
 
 A fastidious record of imports and exports.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Gerringothe Thorm](../../creatures/gerringothe-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ A fastidious record of imports and exports.
 
 ## Where to find
 
-- On a desk in the office of [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) X: -128 Y: -88
+- On a desk in the office of [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) X: -128 Y: -88
 
 ## Text
 
@@ -42,4 +42,4 @@ A fastidious record of imports and exports.
 
 ## Notes
 
-"GT" is [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm), the keeper of the Reithwin Tollhouse.
+"GT" is [Gerringothe Thorm](../../creatures/gerringothe-thorm.md), the keeper of the Reithwin Tollhouse.

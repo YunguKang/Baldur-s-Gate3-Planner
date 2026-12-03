@@ -14,26 +14,26 @@ wiki_categories:
 
 # Ink Pot
 
-**Ink Pot** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ink Pot** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Often used and refilled - the sides are a mess of inky stains.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
 - Price: 10 gp
 
 # Variant
 
-**Ink Pot** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ink Pot** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This container of crystal and polished brass is filled near to the brim with coal-black ink.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
 - Price: 10 gp

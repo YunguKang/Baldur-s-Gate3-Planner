@@ -17,13 +17,13 @@ uids:
 
 # Post House Delivery Complaints
 
-A record of customer complaints on the postal service of [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers).
+A record of customer complaints on the postal service of [Sword Coast Couriers](../../locations/sword-coast-couriers.md).
 
 A record of all the complaints the post-house has received recently.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A record of all the complaints the post-house has received recently.
 
 ## Where to find
 
-- In the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 22 Y: 5
+- In the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 22 Y: 5
 
 ## Text
 
@@ -42,6 +42,6 @@ Arbuckle Nit - broadsheet delivery never arrived - mildly irked
 
 Mungo Frigglebottom - Eltorchul Academy tuition fees notices - would prefer these letters 'stay lost'
 
-[Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) - funeral invitations - 'won't be caught dead using such a second rate service again'
+[Mystic Carrion](../../creatures/mystic-carrion.md) - funeral invitations - 'won't be caught dead using such a second rate service again'
 
-Thurstwell Vanthampur - [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) - 'Do you *know* who my parents are? I swear...' *Note: any letters marked '[Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)' that are found and retrieved UNOPENED will be much appreciated - [Danzo](https://bg3.wiki/wiki/Danzo_Arkwright)*
+Thurstwell Vanthampur - [Iron Flask](../consumables/iron-flask.md) - 'Do you *know* who my parents are? I swear...' *Note: any letters marked '[Postmaster Shipment Enquiry](postmaster-shipment-enquiry.md)' that are found and retrieved UNOPENED will be much appreciated - [Danzo](../../creatures/danzo-arkwright.md)*

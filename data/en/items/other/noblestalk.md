@@ -41,21 +41,21 @@ When broken, this mushroom's typically odourless fronds emit a strongly medicina
 
 ## Where to find
 
-- [Bibberbang Grotto](https://bg3.wiki/wiki/Dread_Hollow#Bibberbang_Grotto) in the north of [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) X: -6 Y: -66
+- [Bibberbang Grotto](../../locations/dread-hollow.md) in the north of [Dread Hollow](../../locations/dread-hollow.md) X: -6 Y: -66
 
 ## Usage
 
 - The Noblestalk found in the Underdark can be given to several different characters with different outcomes:
   - If given to [Baelen](../../creatures/baelen-bonecloak.md), it restores his mental faculties, revealing the person he once was.
-  - If consumed by the [Dark Urge](../../creatures/the-dark-urge-origin.md), it restores a memory which depends on whether or not the player character has encountered [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) yet.
+  - If consumed by the [Dark Urge](../../creatures/the-dark-urge-origin.md), it restores a memory which depends on whether or not the player character has encountered [Sceleritas Fel](../../creatures/sceleritas-fel.md) yet.
   - If given to [Derryth](../../creatures/derryth-bonecloak.md) in the Underdark, she will have three Noblestalk for sale her shop [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) in the [Lower City](../../locations/lower-city.md) that refresh daily, but those can not be used to restore memories.
-  - If given to [Shadowheart](../../creatures/shadowheart.md), she initially refuses to consume the Noblestalk, which unlocks a new dialogue branch where the player character can attempt to convince her to eat it. If successfully persuaded via dialogue into consuming it, this triggers [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face). An origin Shadowheart can simply choose to eat it or not, without any dialogue or persuasion.
-  - If given to [Thulla](https://bg3.wiki/wiki/Thulla) she is cured of the Duergar Poison. - This can be accomplished by **significantly** less rare consumables
+  - If given to [Shadowheart](../../creatures/shadowheart.md), she initially refuses to consume the Noblestalk, which unlocks a new dialogue branch where the player character can attempt to convince her to eat it. If successfully persuaded via dialogue into consuming it, this triggers [A Familiar Face](../../quests/a-familiar-face.md). An origin Shadowheart can simply choose to eat it or not, without any dialogue or persuasion.
+  - If given to [Thulla](../../creatures/thulla.md) she is cured of the Duergar Poison. - This can be accomplished by **significantly** less rare consumables
 - Successfully using a Noblestalk to recover a memory grants the [A Noble Endeavour](../../backgrounds/outlander.md) inspiration to party members with the [Outlander](../../backgrounds/outlander.md) background.
 
 ## Notes
 
-- An alternate version called [Noblestalk Piece](https://bg3.wiki/wiki/Noblestalk_Piece) can be found in Act 3 in the basement of the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique). This version provides the same healing effects, but does not restore memories.
+- An alternate version called [Noblestalk Piece](noblestalk-piece.md) can be found in Act 3 in the basement of the [Facemaker's Boutique](../../locations/facemakers-boutique.md). This version provides the same healing effects, but does not restore memories.
 - If detonating the Bibberbang, the Noblestalk is destroyed. This only happens if the spore clouds are lit on fire. Putting out the torch and then triggering the Bibberbang (including by destroying the mushrooms) does not damage the Noblestalk.
 - If thrown too far with Mage Hand, it takes damage and is destroyed.
 - Drag-and-dropping it around with a Mage Hand is a safe way of moving it away from the Bibberbang.

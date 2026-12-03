@@ -17,13 +17,13 @@ uids:
 
 # Grey Scout's Journal
 
-Grey Scout's Journal is written by a [duergar](https://bg3.wiki/wiki/Duergar) who was sent by [Nere](https://bg3.wiki/wiki/Nere) to investigate the shadow curse. His journal seemingly captures his descent into madness and death in real-time. Its purpose as a story item is unclear.
+Grey Scout's Journal is written by a [duergar](../../races/dwarf.md) who was sent by [Nere](../../creatures/nere.md) to investigate the shadow curse. His journal seemingly captures his descent into madness and death in real-time. Its purpose as a story item is unclear.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by a duergar corpse near the [Shadowed Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) waypoint in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: 19 Y: 17
+- Carried by a duergar corpse near the [Shadowed Battlefield](../../locations/ruined-battlefield.md) waypoint in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) at X: 19 Y: 17
 
 ## Text
 
-Shittin' Nere and his shittin' scouting tasks. 'You, duergar, find another way through the [Shadow-Curse](https://bg3.wiki/wiki/Shadow_Curse)', sure, right, shittin' Nere, whoever laid this curse knew their business a lot better than you do WHAT WAS THAT?
+Shittin' Nere and his shittin' scouting tasks. 'You, duergar, find another way through the [Shadow-Curse](../../lore/shadow-curse.md)', sure, right, shittin' Nere, whoever laid this curse knew their business a lot better than you do WHAT WAS THAT?
 
-gnomes gnomes I killed you in the [Underdark](https://bg3.wiki/wiki/Underdark) you can't be
+gnomes gnomes I killed you in the [Underdark](../../locations/underdark.md) you can't be
 
 has ha ha I found your way through the curse, shittin' Nere, the way through the Shadow-Curse is to let the curse go through YOU hahaha ha ha

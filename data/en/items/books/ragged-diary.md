@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a skeleton on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) near the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) at X: 28 Y: 52
+- On a skeleton on the [Ruined Battlefield](../../locations/ruined-battlefield.md) near the [Shadow-Cursed Shambling Mound](../../creatures/shadow-cursed-shambling-mound.md) at X: 28 Y: 52
 
 ## Text
 
-Fool me to think I'd fare better than the other treasure hunters in this gods-cursed wasteland - but the promise of a cursed beast as a trophy was a temptation I couldn't leave behind. Bloody [Needle Blights](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight) took me by surprise, though I'm not sure how. How could I have expected anything less? It's all so much worse than I imagined. Found a key up here, but unless it unlocks a chest full of water and sunlight, I've no use for it.
+Fool me to think I'd fare better than the other treasure hunters in this gods-cursed wasteland - but the promise of a cursed beast as a trophy was a temptation I couldn't leave behind. Bloody [Needle Blights](../../creatures/shadow-cursed-needle-blight.md) took me by surprise, though I'm not sure how. How could I have expected anything less? It's all so much worse than I imagined. Found a key up here, but unless it unlocks a chest full of water and sunlight, I've no use for it.

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Detect Thoughts
 
-Scroll of Detect Thoughts is a single-use [scroll](https://bg3.wiki/wiki/Scrolls) that allows the user to cast [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) as an action.
+Scroll of Detect Thoughts is a single-use [scroll](scrolls.md) that allows the user to cast [Detect Thoughts](../../spells/level-2/detect-thoughts.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,17 +31,17 @@ Scroll of Detect Thoughts is a single-use [scroll](https://bg3.wiki/wiki/Scrolls
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition))
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Grants [Detect Thoughts](../../conditions/detect-thoughts-condition.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: Self
 
 ## Condition: Detect Thoughts
 
-**[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition))**
+**[Detect Thoughts](../../conditions/detect-thoughts-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - The affected creature can read the thoughts of certain creatures while talking to them.
 

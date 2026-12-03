@@ -41,7 +41,7 @@ Coils of frost sprial against the vial's glass - in hushed environments, you can
 
 ## Condition: Coated in Oil of Freezing
 
-**[Coated in Oil of Freezing](https://bg3.wiki/wiki/Coated_in_Oil_of_Freezing)**
+**[Coated in Oil of Freezing](../../conditions/coated-in-oil-of-freezing.md)**
 
 Duration: 10 turns
 

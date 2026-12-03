@@ -17,14 +17,14 @@ uids:
 
 # Profiling Methods
 
-**Profiling Methods** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) handbook.
+**Profiling Methods** is a [Flaming Fist](../../lore/flaming-fist.md) handbook.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Books](../../lore/books.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at X: -25 Y: 198
+- In [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) at X: -25 Y: 198
 
 ## Text
 

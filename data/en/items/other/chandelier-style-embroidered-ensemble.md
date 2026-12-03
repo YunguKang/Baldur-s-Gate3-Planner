@@ -24,13 +24,13 @@ uids:
 
 # Chandelier-Style Embroidered Ensemble
 
-**Chandelier-Style Embroidered Ensemble** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Chandelier-Style Embroidered Ensemble** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Modelled on the chandeliers in the Waterdavian Sea Ward - aesthetically pleasing and most grand.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

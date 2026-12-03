@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a cursed raven corpse in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: 28 Y: 116
+- On a cursed raven corpse in the [Ruined Battlefield](../../locations/ruined-battlefield.md) at X: 28 Y: 116
 
 ## Text
 
 [This letter is written on a scrap of paper. Blood and age have made it near illegible in parts.]
 
-HELP! A [darkness](https://bg3.wiki/wiki/Shadow_Curse) has rolled into [Reithwin](https://bg3.wiki/wiki/Reithwin), cutting us off on all sides. We've sent people through, but no one can make it more than a few steps before [the words are obscured by drops of blood.] This letter is our last hope. Send help - anyone, from anywhere, I beg of you. I will renounce our [Lady Loss](https://bg3.wiki/wiki/Shar) and kiss the [Moonmaiden's](https://bg3.wiki/wiki/Sel%C3%BBne) feet if that's what it takes. Just don't let the darkness take us.
+HELP! A [darkness](../../lore/shadow-curse.md) has rolled into [Reithwin](https://bg3.wiki/wiki/Reithwin), cutting us off on all sides. We've sent people through, but no one can make it more than a few steps before [the words are obscured by drops of blood.] This letter is our last hope. Send help - anyone, from anywhere, I beg of you. I will renounce our [Lady Loss](../../creatures/shar.md) and kiss the [Moonmaiden's](../../creatures/selune.md) feet if that's what it takes. Just don't let the darkness take us.

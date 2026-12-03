@@ -14,13 +14,13 @@ wiki_categories:
 
 # One-Eye
 
-**One-Eye** is a book mentioning the deity [Gruumsh](https://bg3.wiki/wiki/Gruumsh).
+**One-Eye** is a book mentioning the deity [Gruumsh](../../lore/deities.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Palmer Junisugga
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,11 +28,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
-[The introduction to *[One-Eye](https://forgottenrealms.fandom.com/wiki/Gruumsh)* by Palmer Junisugga reads:] As [Corellon Larethian's](https://bg3.wiki/wiki/Corellon_Larethian) diametric opposite, Gruumsh presents a cyclopic portrait of destruction, loathing, and cruelty. Contentious orcish mythologians have dared (to their credit) to cast Gruumsh in the position of spurned son, prideful and powerful despite foul circumstances, and therefore worthy of absolution, admiration, even faith.
+[The introduction to *[One-Eye](https://forgottenrealms.fandom.com/wiki/Gruumsh)* by Palmer Junisugga reads:] As [Corellon Larethian's](../../creatures/corellon-larethian.md) diametric opposite, Gruumsh presents a cyclopic portrait of destruction, loathing, and cruelty. Contentious orcish mythologians have dared (to their credit) to cast Gruumsh in the position of spurned son, prideful and powerful despite foul circumstances, and therefore worthy of absolution, admiration, even faith.
 
 Unconvincing, as arguments go, when weighed against the dearth of his kindnesses and mercies. In myth, Gruumsh lost his eye to his brother-in-origin, Corellon. He was following his idiotic pride (long had Gruumsh envied [Corellon's](https://forgottenrealms.fandom.com/wiki/Corellon) grasp of magic, his beauty, and his fixed domains) when he charged cornea-first into the fray.
 

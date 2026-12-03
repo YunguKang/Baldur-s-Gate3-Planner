@@ -23,7 +23,7 @@ A letter from 'Amarith' to 'Lenore', expressing the former's concern about the l
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Amarith
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,19 +32,19 @@ A letter from 'Amarith' to 'Lenore', expressing the former's concern about the l
 
 ## Where to find
 
-- Third floor / bedroom of [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) X: -28 Y: -295
+- Third floor / bedroom of [Arcane Tower](../../locations/arcane-tower.md) X: -28 Y: -295
 
 ## Text
 
 Dearest Lenore,
 
-I'm not sure I should say this, but your last letter really worried me. Why in all [Hells](https://bg3.wiki/wiki/Nine_Hells) would you tame a [bulette](https://bg3.wiki/wiki/Bulette)? Just because you found it near Myrna's grave doesn't mean that that's a sign. I'm really worried about you, Lenore. A bulette is not a pet. Using it as a guardian is one thing, but you sound quite taken by it. I know you don't want to come back before you finish your research, but if you are feeling lonely, you know my door is always open.
+I'm not sure I should say this, but your last letter really worried me. Why in all [Hells](../../locations/nine-hells.md) would you tame a [bulette](../../races/bulette.md)? Just because you found it near Myrna's grave doesn't mean that that's a sign. I'm really worried about you, Lenore. A bulette is not a pet. Using it as a guardian is one thing, but you sound quite taken by it. I know you don't want to come back before you finish your research, but if you are feeling lonely, you know my door is always open.
 
 Lots of love and hugs,
 
 Amarith
 
-PS: It really warms my heart to hear that you put the [autumncrocus](https://bg3.wiki/wiki/Autumncrocus) flowers on Myrna's grave. I remember she liked to roll around in them, even though she'd always sneeze after. She was such a soft, loyal dog. I wish there was more I could do.
+PS: It really warms my heart to hear that you put the [autumncrocus](../other/autumncrocus.md) flowers on Myrna's grave. I remember she liked to roll around in them, even though she'd always sneeze after. She was such a soft, loyal dog. I wish there was more I could do.
 
 ## Notes
 

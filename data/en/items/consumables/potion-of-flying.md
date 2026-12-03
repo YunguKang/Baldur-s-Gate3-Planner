@@ -34,11 +34,11 @@ This potion is so light, you feel that if you tossed it high, it might float lik
 
 ### Effect
 
-[Bonus Action](../../core-rules/resources.md) Consume the potion to grant yourself [Flight](https://bg3.wiki/wiki/Flight)
+[Bonus Action](../../core-rules/resources.md) Consume the potion to grant yourself [Flight](../../conditions/flight.md)
 
 ## Condition: Flight
 
-**[Flight](https://bg3.wiki/wiki/Flight)**
+**[Flight](../../conditions/flight.md)**
 
 Duration: 10 turns
 
@@ -49,9 +49,9 @@ Duration: 10 turns
 - Sold by various merchants throughout the game (provided the player character is of high enough level, often 9+)
 - Some examples of merchants selling this item include:
   - [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Druid Grove](../../locations/emerald-grove.md) or the [Riverside Teahouse](../../locations/sunlit-wetlands.md)
-  - [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Brem](../../creatures/brem.md) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)
   - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](../../locations/last-light-inn.md), prior to the assault on [Moonrise Towers](../../locations/moonrise-towers.md)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) on the main floor [Moonrise Towers](../../locations/moonrise-towers.md), after [Ketheric Thorm](../../creatures/ketheric-thorm.md) is defeated
+  - [Quartermaster Talli](../../creatures/talli.md) at the [Last Light Inn](../../locations/last-light-inn.md), prior to the assault on [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Quartermaster Talli](../../creatures/talli.md) on the main floor [Moonrise Towers](../../locations/moonrise-towers.md), after [Ketheric Thorm](../../creatures/ketheric-thorm.md) is defeated
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Eagle Feathers](../other/sublimate-of-eagle-feathers.md) (procured from [Eagle Feather](../other/eagle-feather.md)) and any [Essence](../../core-rules/alchemy.md)

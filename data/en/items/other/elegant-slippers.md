@@ -17,7 +17,7 @@ uids:
 
 # Elegant Slippers
 
-**Elegant Slippers** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Elegant Slippers** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 These bejewelled slippers were made for sipping good wine among even better company.
 
@@ -31,4 +31,4 @@ These bejewelled slippers were made for sipping good wine among even better comp
 
 ## Where to find
 
-- Available only to [Gale](https://bg3.wiki/wiki/Gale) in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only to [Gale](../../creatures/gale.md) in the [epilogue](../../quests/acts/epilogue.md)

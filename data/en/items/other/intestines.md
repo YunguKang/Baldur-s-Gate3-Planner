@@ -14,26 +14,26 @@ wiki_categories:
 
 # Intestines
 
-**Intestines** are a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Intestines** are a common [Miscellaneous](miscellaneous.md) item.
 
 Maggots and flies cover the opened legs, crawling over and under each other in search for a place to feed.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 # Variant
 
-**Intestines** are a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Intestines** are a common [Miscellaneous](miscellaneous.md) item.
 
 These sticky, foul-smelling guts attract a persistent cloud of flies.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

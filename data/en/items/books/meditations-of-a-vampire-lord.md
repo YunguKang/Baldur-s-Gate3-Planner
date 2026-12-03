@@ -17,14 +17,14 @@ uids:
 
 # Meditations of a Vampire Lord
 
-**Meditations of a Vampire Lord** is the personal journal of [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+**Meditations of a Vampire Lord** is the personal journal of [Cazador Szarr](../../creatures/cazador-szarr.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Books](../../lore/books.md)
+- Author: [Cazador Szarr](../../creatures/cazador-szarr.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On Cazador's bed in the sidechamber to the ritual room in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon) at X: -1984 Y: 858
+- On Cazador's bed in the sidechamber to the ritual room in [Cazador's Dungeon](../../locations/cazadors-dungeon.md) at X: -1984 Y: 858
 
 ## Text
 
-[The journal of Cazador Szarr. It records the movements and actions of his spawn, with particular attention paid to [Astarion](https://bg3.wiki/wiki/Astarion). Every order, failure, and punishment is recorded with cold calculation - only the most recent entries seem to betray any emotion.]
+[The journal of Cazador Szarr. It records the movements and actions of his spawn, with particular attention paid to [Astarion](../../creatures/astarion.md). Every order, failure, and punishment is recorded with cold calculation - only the most recent entries seem to betray any emotion.]
 
-Astarion failed to return from his hunt this night. [Godey](https://bg3.wiki/wiki/Godey) informed. He will have the pliers ready when the boy shows himself again.
+Astarion failed to return from his hunt this night. [Godey](../../creatures/godey.md) informed. He will have the pliers ready when the boy shows himself again.
 
 ***
 
@@ -48,7 +48,7 @@ I have dispatched the brood. They will find him and bring him home. And when the
 
 ***
 
-It has been days and he is still missing. No amount of pain has motivated his brothers and sisters to find him. It seems [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) has swallowed him whole.
+It has been days and he is still missing. No amount of pain has motivated his brothers and sisters to find him. It seems [Baldur's Gate](../../locations/baldurs-gate.md) has swallowed him whole.
 
 I am searching further afield, but my reach outside the city is limited. In the meantime, the hunt continues here.
 
@@ -56,11 +56,11 @@ I am searching further afield, but my reach outside the city is limited. In the 
 
 The following lines of text are appended under specific circumstances.
 
-#### If Astarion was handed to the [Gur](https://bg3.wiki/wiki/Gur) in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp)
+#### If Astarion was handed to the [Gur](../../lore/gur.md) in the [Gur Camp](../../locations/gur-camp.md)
 
-- Finally! The [boy](https://bg3.wiki/wiki/Astarion) was spotted, sulking in a Gur camp on the outskirts of the city. How or where they dug him up, I care not. All that matters is he has returned and all is being made ready.
+- Finally! The [boy](../../creatures/astarion.md) was spotted, sulking in a Gur camp on the outskirts of the city. How or where they dug him up, I care not. All that matters is he has returned and all is being made ready.
 
-- The [monster hunters](https://bg3.wiki/wiki/Gur) objected to me reclaiming my property, of course, but they were swiftly dealt with. [Astarion's](https://bg3.wiki/wiki/Astarion) brothers and sisters were especially vicious tonight. It almost makes one proud.
+- The [monster hunters](../../lore/gur.md) objected to me reclaiming my property, of course, but they were swiftly dealt with. [Astarion's](../../creatures/astarion.md) brothers and sisters were especially vicious tonight. It almost makes one proud.
 
 #### If Astarion was not kidnapped by his siblings during the camp event
 
@@ -70,13 +70,13 @@ The following lines of text are appended under specific circumstances.
 
 - At last, Astarion has come home.
 
-- I am told there was some resistance, but it was overcome. The boy is with [Godey](https://bg3.wiki/wiki/Godey) now, making the final preparations for the rite.
+- I am told there was some resistance, but it was overcome. The boy is with [Godey](../../creatures/godey.md) now, making the final preparations for the rite.
 
 - How strange to think that after all these years - these *centuries* - the moment is finally here. I lay this quill down chained by hunger and darkness, but will pick it up a man reborn.
 
-#### If [Dalyria](https://bg3.wiki/wiki/Dalyria) and [Petras](https://bg3.wiki/wiki/Petras) met Astarion in [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
+#### If [Dalyria](../../creatures/dalyria.md) and [Petras](../../creatures/petras.md) met Astarion in [Fraygo's Flophouse](../../locations/fraygos-flophouse.md)
 
-- Dalyria and Petras returned from today's hunt, rushing to report that they had seen him in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing). Their tale was fanciful, but they believe it to be true.
+- Dalyria and Petras returned from today's hunt, rushing to report that they had seen him in [Wyrm's Crossing](../../locations/wyrms-crossing.md). Their tale was fanciful, but they believe it to be true.
 
 - Astarion, standing in the sun's light? Willing *and able* to disobey me? Inconceivable.
 

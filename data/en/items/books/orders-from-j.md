@@ -17,13 +17,13 @@ uids:
 
 # Orders from J
 
-**Letter from J** is a miscellaneous [note](https://bg3.wiki/wiki/Note) found in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Letter from J** is a miscellaneous [note](../../disambiguation/note.md) found in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,12 +34,12 @@ A plain, unadorned note.
 The wearer of this item gains:
 
 - Reading this note awards 150 experiences and advances the following quests:
-  - [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath%27s_Gold)
-  - [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+  - [Return Rakath's Gold](../../quests/return-rakaths-gold.md)
+  - [The High Harper](../../quests/the-high-harper.md)
 
 ## Where to find
 
-- Looted from [Death's Head of Bhaal M'alice](https://bg3.wiki/wiki/M%27alice) in [The Counting House - High Security Vaults](https://bg3.wiki/wiki/The_Counting_House_-_High_Security_Vaults).
+- Looted from [Death's Head of Bhaal M'alice](../../creatures/malice.md) in [The Counting House - High Security Vaults](https://bg3.wiki/wiki/The_Counting_House_-_High_Security_Vaults).
 
 ## Text
 

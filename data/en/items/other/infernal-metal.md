@@ -18,13 +18,13 @@ uids:
 
 # Infernal Metal
 
-**Infernal Metal** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Infernal Metal** is a common [Miscellaneous](miscellaneous.md) item.
 
 Something about this scrap of metal calls out to you, as though it yearns to pierce your mind, your body - perhaps your soul.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 100 gp
@@ -32,11 +32,11 @@ Something about this scrap of metal calls out to you, as though it yearns to pie
 
 ## Where to find
 
-- Carried by [Yurgir](https://bg3.wiki/wiki/Yurgir) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -653 Y: -764
+- Carried by [Yurgir](../../creatures/yurgir.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -653 Y: -764
 
 ## Notes
 
 - See also:
-  - [Infernal Alloy](https://bg3.wiki/wiki/Infernal_Alloy)
-  - [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron)
-  - [Enriched Infernal Iron](https://bg3.wiki/wiki/Enriched_Infernal_Iron)
+  - [Infernal Alloy](infernal-alloy.md)
+  - [Infernal Iron](infernal-iron.md)
+  - [Enriched Infernal Iron](enriched-infernal-iron.md)

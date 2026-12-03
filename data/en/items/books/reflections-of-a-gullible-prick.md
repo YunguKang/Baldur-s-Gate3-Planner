@@ -14,13 +14,13 @@ wiki_categories:
 
 # Reflections of a Gullible Prick
 
-A [book](https://bg3.wiki/wiki/Books) detailing the journey of a refugee to Baldur's Gate.
+A [book](../../lore/books.md) detailing the journey of a refugee to Baldur's Gate.
 
 An agoraphobic and cantankerous refugee's journal.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: A Gullible Prick
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ An agoraphobic and cantankerous refugee's journal.
 
 ## Where to find
 
-- In [Rivington](https://bg3.wiki/wiki/Rivington), up the hill behind the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) building, laying on a bedroll next to a chicken coop at X: 70 Y: 16
+- In [Rivington](../../locations/rivington.md), up the hill behind the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) building, laying on a bedroll next to a chicken coop at X: 70 Y: 16
 
 ## Text
 

@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco)
+- [Books](../../lore/books.md)
+- Author: [Oliver Tefoco](../../creatures/oliver-tefoco.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside a cupboard in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home) at X: -69 Y: -106
+- Inside a cupboard in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home) at X: -69 Y: -106
 
 ## Text
 

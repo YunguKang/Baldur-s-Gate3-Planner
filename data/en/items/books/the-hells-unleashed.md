@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House) at X: 567 Y: 750
-- On the floor of [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -52 Y: 9
+- On a table in the basement of [Peartree House](../../locations/peartree-house.md) at X: 567 Y: 750
+- On the floor of [Devil's Fee](../../locations/devils-fee.md) at X: -52 Y: 9
 
 ## Text
 
 ['Nine Steps To His Infernal Throne': this chapter lists each of the Hells' nine layers, their rulers, and the character of the associated ritual item required to scry but a glimpse of it.]
 
-[Avernus](https://bg3.wiki/wiki/Avernus) - Archduchess [Zariel](https://bg3.wiki/wiki/Zariel) - Heliotrope, encasing shard of bone
+[Avernus](../../locations/avernus.md) - Archduchess [Zariel](../../creatures/zariel.md) - Heliotrope, encasing shard of bone
 
 Dis - Archduke Dispater - Ore of infernal iron
 
@@ -53,6 +53,6 @@ Malbolge - Archduchess Glasya - A coronet, stained with blood of three rightful 
 
 Maladomini - Archduke Baalzebul - Gorian fly, fed fat with the petioner's blood
 
-Cania - Archduke [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) - a singular and precious text, burned
+Cania - Archduke [Mephistopheles](../../creatures/mephistopheles.md) - a singular and precious text, burned
 
 Nessus - Lord Asmodeus - *all known substances result in immediate disappearance of petitioner*

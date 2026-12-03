@@ -17,13 +17,13 @@ uids:
 
 # Patrons of our Hero
 
-**Patrons of our Hero** lists people who helped commission and pay for the [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum).
+**Patrons of our Hero** lists people who helped commission and pay for the [Gorion Mausoleum](../../locations/gorion-mausoleum.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a stone table next to the sarcophagus of Lord Gregorion Gorion in the [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum)
+- On a stone table next to the sarcophagus of Lord Gregorion Gorion in the [Gorion Mausoleum](../../locations/gorion-mausoleum.md)
 
 ## Text
 
@@ -40,4 +40,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Notes
 
-- It's unclear whether Lord Gregorion Gorion is supposed to be [Gorion](https://baldursgate.fandom.com/wiki/Gorion) from the original Baldur's Gate, or perhaps related to him. For further details, see the notes under the article [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum).
+- It's unclear whether Lord Gregorion Gorion is supposed to be [Gorion](https://baldursgate.fandom.com/wiki/Gorion) from the original Baldur's Gate, or perhaps related to him. For further details, see the notes under the article [Gorion Mausoleum](../../locations/gorion-mausoleum.md).

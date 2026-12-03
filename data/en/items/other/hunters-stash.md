@@ -14,15 +14,15 @@ wiki_categories:
 
 # Hunter's Stash
 
-**Hunter's Stash** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout the [Forest](https://bg3.wiki/wiki/Forest) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Hunter's Stash** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout the [Forest](../../locations/forest.md) in [Act One](../../quests/acts/act-one.md).
 
 Usually the stash is empty.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 
 ## Where to find
 
-- Found throughout the [Forest](https://bg3.wiki/wiki/Forest) in [Act One](https://bg3.wiki/wiki/Act_One)
+- Found throughout the [Forest](../../locations/forest.md) in [Act One](../../quests/acts/act-one.md)

@@ -19,11 +19,11 @@ uids:
 
 # Bubbling Cauldron
 
-**Bubbling Cauldron** is a common throwable that on impact, deals [Fire](https://bg3.wiki/wiki/Fire) in an area and creates a [water](https://bg3.wiki/wiki/Water_(area)) surface when destroyed.
+**Bubbling Cauldron** is a common throwable that on impact, deals [Fire](../../core-rules/damage-types/fire.md) in an area and creates a [water](https://bg3.wiki/wiki/Water_(area)) surface when destroyed.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Rarity:
 - Weight: 40 kg (80 lb)
 - Price: 1 gp
@@ -31,26 +31,26 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the cauldron to deal 1d6 [Fire](https://bg3.wiki/wiki/Fire) fire damage.
+- [Throw](../../features/actions/throw.md) the cauldron to deal 1d6 [Fire](../../core-rules/damage-types/fire.md) fire damage.
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
-  - [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 10 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve the damage.
+  - [DC](../../core-rules/dice-rolls.md) 10 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve the damage.
 - When the cauldron is destroyed it creates a [Water](https://bg3.wiki/wiki/Water_(area)) surface.
   - AoE: 3 m (10 ft) Radius
 
 ## Where to find
 
-- On a furnace in the the north-west corner of first house to the left in [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) at X: -90 Y: 600
-- Used by [Okta](https://bg3.wiki/wiki/Okta) to make [Gruel](https://bg3.wiki/wiki/Gruel) in the [Hollow](https://bg3.wiki/wiki/Hollow) at X: 195 Y: 550
+- On a furnace in the the north-west corner of first house to the left in [Waukeen's Rest](../../locations/waukeens-rest.md) at X: -90 Y: 600
+- Used by [Okta](../../creatures/okta.md) to make [Gruel](gruel.md) in the [Hollow](../../locations/the-hollow.md) at X: 195 Y: 550
 
 ## Notes
 
 - The cauldron has 10 health.
-- The fire damage it does is inflicted to itself, and it is [vulnerable](https://bg3.wiki/wiki/Vulnerable) to fire damage. This means it is very likely to be destroyed when throwing it.
+- The fire damage it does is inflicted to itself, and it is [vulnerable](../../core-rules/resistances.md) to fire damage. This means it is very likely to be destroyed when throwing it.
 - It has no in-game tooltip or quote.
 
 ## Bugs
 
-- Its tooltip displays a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) cost, which has no function.
+- Its tooltip displays a [Bonus Action](../../core-rules/resources.md) cost, which has no function.

@@ -31,4 +31,4 @@ This crystal was formed in the twisting, murky waters within the [Underdark](../
 
 ## Where to find
 
-- On the beach at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](../../locations/underdark.md)
+- On the beach at the [Decrepit Village](../../locations/decrepit-village.md) in the [Underdark](../../locations/underdark.md)

@@ -21,14 +21,14 @@ uids:
 
 # Half-Eaten Apple
 
-**Half-Eaten Apple** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Half-Eaten Apple** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Though quite a bit of flesh remains on this apple, it is steadily turning a murky brown.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 1
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 1
 - Single Use
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -38,4 +38,4 @@ Though quite a bit of flesh remains on this apple, it is steadily turning a murk
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

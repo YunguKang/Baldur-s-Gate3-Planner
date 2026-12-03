@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Darkness
 
-Scroll of Darkness is a single-use scroll that allows the user to cast [Darkness](https://bg3.wiki/wiki/Darkness) as an action.
+Scroll of Darkness is a single-use scroll that allows the user to cast [Darkness](../../spells/level-2/darkness.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,12 +31,12 @@ Scroll of Darkness is a single-use scroll that allows the user to cast [Darkness
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Creates Area: Darkness that inflicts [Blinded](https://bg3.wiki/wiki/Blinded_(condition))
+- Creates Area: Darkness that inflicts [Blinded](../../conditions/blinded.md)
   - Range: 18 m (60 ft)
   - Area: Darkness prevents ranged attacks from and into it
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - AoE: 5 m (17 ft) Radius
   - Duration: 10 turns
 

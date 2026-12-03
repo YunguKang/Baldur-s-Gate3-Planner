@@ -17,14 +17,14 @@ uids:
 
 # On Illithids, Volume XXVI
 
-**On Illithids, Volume XXVI** explains the reasons [Illithid](https://bg3.wiki/wiki/Illithid) disdain magic, and is written by [Omeluum](https://bg3.wiki/wiki/Omeluum).
+**On Illithids, Volume XXVI** explains the reasons [Illithid](../../races/mind-flayer.md) disdain magic, and is written by [Omeluum](../../creatures/omeluum.md).
 
 This tome is bound with deep rothé leather with the head of a mind flayer carved deep into the hide.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Omeluum](https://bg3.wiki/wiki/Omeluum)
+- [Books](../../lore/books.md)
+- Author: [Omeluum](../../creatures/omeluum.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,18 +32,18 @@ This tome is bound with deep rothé leather with the head of a mind flayer carve
 
 ## Where to find
 
-- Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) after completing the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite).
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta) in [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile).
+- Sold by [Omeluum](../../creatures/omeluum.md) after completing the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md).
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md) in [The Bibliophile](../../locations/the-bibliophile.md).
 
 ## Usage
 
-- Reading this book provides the [The Forbidden Arcane](https://bg3.wiki/wiki/Sage#The_Forbidden_Arcane) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+- Reading this book provides the [The Forbidden Arcane](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background.
 
 ## Text
 
 Many curious scholars have noted the illithids' disdain for arcane magic, yet do not understand the reasons behind it. In traditional illithid circles, psionics are considered incontrovertible proof of our superior minds, and that which relies on study or bloodline is but a corruption of pure mental power.
 
-Yet were it so inferior, it would not be able to subvert an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain). I have proven that myself, and hope the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) will be able to spread this evidence to the contrary far and wide. My people need not be slaves to the [Grand Design](https://bg3.wiki/wiki/The_Grand_Design) - should they will it
+Yet were it so inferior, it would not be able to subvert an [Elder Brain](../../creatures/elder-brain.md). I have proven that myself, and hope the [Society of Brilliance](../../lore/society-of-brilliance.md) will be able to spread this evidence to the contrary far and wide. My people need not be slaves to the [Grand Design](the-grand-design.md) - should they will it
 
 Divine magic is a more complex matter. Some of our Creeds advance the philosophies of gods like Ilsensine and Maanzecorian, but that should not be taken as mindless worship. If anything, many of my brethren are jealous of these beings, and study their works in order to supplant them in the future.
 

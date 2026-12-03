@@ -17,14 +17,14 @@ uids:
 
 # Okta's Alternative Meal
 
-**Okta's Alternative Meal** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Okta's Alternative Meal** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Chunks of fat and leathery meat float in a watery soup.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 1
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 1
 - Single Use
 - Rarity: Common
 - Weight: 1 kg (2 lb)
@@ -33,10 +33,10 @@ Chunks of fat and leathery meat float in a watery soup.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consuming it inflicts 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+- Consuming it inflicts 1d4 [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Where to find
 
-Speak to [Okta](https://bg3.wiki/wiki/Okta) in the [Hollow](https://bg3.wiki/wiki/Druid_Grove) during the Goblin attack on the grove
+Speak to [Okta](../../creatures/okta.md) in the [Hollow](../../locations/emerald-grove.md) during the Goblin attack on the grove

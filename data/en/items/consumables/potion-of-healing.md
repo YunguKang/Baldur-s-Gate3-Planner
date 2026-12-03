@@ -51,7 +51,7 @@ A draught for curing minor cuts and bruises.
 
 ## Area: Potion of Healing
 
-**[Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 2d4+2 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
+**[Potion of Healing](../../core-rules/surfaces/potion-of-healing-cloud.md)**AoE: 1 m (3 ft) Radius Recover 2d4+2 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 

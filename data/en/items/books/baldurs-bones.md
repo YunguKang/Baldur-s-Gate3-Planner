@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
-[Oddly enough not a novel about necromancy, but rather a dice game that has clattered across thousands of tables in the city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). The rules involve making a pirate (most ape [Balduran](https://bg3.wiki/wiki/Balduran) the sailor, but you can invent your own) and rolling thirty-seven-sided- dice called Unfortunables. These are rolled against a chart of outcomes, the interpretation of which is controlled by one player who has not made a pirate, titled Unfortunate One. These fictional pirates tend to have grisly ends, because the chart is cruel, and the dice, oh, the dice are worse...]
+[Oddly enough not a novel about necromancy, but rather a dice game that has clattered across thousands of tables in the city of [Baldur's Gate](../../locations/baldurs-gate.md). The rules involve making a pirate (most ape [Balduran](../../characters/balduran.md) the sailor, but you can invent your own) and rolling thirty-seven-sided- dice called Unfortunables. These are rolled against a chart of outcomes, the interpretation of which is controlled by one player who has not made a pirate, titled Unfortunate One. These fictional pirates tend to have grisly ends, because the chart is cruel, and the dice, oh, the dice are worse...]

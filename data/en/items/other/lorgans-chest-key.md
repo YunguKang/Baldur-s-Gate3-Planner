@@ -17,7 +17,7 @@ uids:
 
 # Lorgan's Chest Key
 
-Lorgan's Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Lorgan's Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,4 +31,4 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Father Lorgan](https://bg3.wiki/wiki/Lorgan) in [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -58 Y: -21
+- Carried by [Father Lorgan](../../creatures/lorgan.md) in [Open Hand Temple](../../locations/open-hand-temple.md) X: -58 Y: -21

@@ -17,14 +17,14 @@ uids:
 
 # Volo's Guide to Spirits and Spectres
 
-**Volo's Guide to Spirits and Spectres** is a common [Book](https://bg3.wiki/wiki/Books). It's a draft on a study of spirits, and is written by [Volothamp Geddarm](https://bg3.wiki/wiki/Volo).
+**Volo's Guide to Spirits and Spectres** is a common [Book](../../lore/books.md). It's a draft on a study of spirits, and is written by [Volothamp Geddarm](../../creatures/volo.md).
 
 The working draft of a book on... spirits?
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Volo](https://bg3.wiki/wiki/Volo)
+- [Books](../../lore/books.md)
+- Author: [Volo](../../creatures/volo.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,17 +32,17 @@ The working draft of a book on... spirits?
 
 ## Where to find
 
-- Carried by [Volo](https://bg3.wiki/wiki/Volo)
+- Carried by [Volo](../../creatures/volo.md)
 
 ## Text
 
 [This appears to be the barely-legible notes of a work heavily in progress.]
 
-- [Ghost](https://bg3.wiki/wiki/Ghost)
+- [Ghost](../../races/ghost.md)
 
 - Banshee
 
-- [Poltergeist](https://bg3.wiki/wiki/Poltergeist)
+- [Poltergeist](../../creatures/poltergeist.md)
 
 - Spooky? (???)
 

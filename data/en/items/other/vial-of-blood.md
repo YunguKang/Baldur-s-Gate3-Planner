@@ -14,24 +14,24 @@ wiki_categories:
 
 # Vial of Blood
 
-**Vial of Blood** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Vial of Blood** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Blackened drops of blood have coagulated on the outside of the bottle and stained it's stopper.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ### Effect
 
-When destroyed, creates a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface.
+When destroyed, creates a [Blood](../../core-rules/surfaces/blood-surface.md) surface.
 
 ## Area: Blood
 
-**[Blood](https://bg3.wiki/wiki/Blood_(surface))**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Blood](../../core-rules/surfaces/blood-surface.md)**AoE: 1 m (3 ft) Radius Douses unprotected flames. Can be frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 

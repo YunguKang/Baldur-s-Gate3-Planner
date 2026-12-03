@@ -18,13 +18,13 @@ uids:
 
 # Weave-Touched Robe
 
-**Weave-Touched Robe** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Weave-Touched Robe** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A beautiful robe crafted with the Weave itself. It thrums with power.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ A beautiful robe crafted with the Weave itself. It thrums with power.
 
 ## Where to find
 
-- Available only to [Gale](https://bg3.wiki/wiki/Gale) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he becomes the God of Ambitions
+- Available only to [Gale](../../creatures/gale.md) in the [epilogue](../../quests/acts/epilogue.md) if he becomes the God of Ambitions

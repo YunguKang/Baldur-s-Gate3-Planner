@@ -23,7 +23,7 @@ This threadbare bag is patched in multiple places with a diverse array of worn-d
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This threadbare bag is patched in multiple places with a diverse array of worn-d
 
 ## Where to find
 
-- Given by [Zevlor](https://bg3.wiki/wiki/Zevlor) as thanks for helping the tiefling refugees during Save the Refugees, provided you accept the monetary reward. Contains [Wapira's Crown](https://bg3.wiki/wiki/Wapira%27s_Crown) and other miscellaneous items.
+- Given by [Zevlor](../../creatures/zevlor.md) as thanks for helping the tiefling refugees during Save the Refugees, provided you accept the monetary reward. Contains [Wapira's Crown](../../equipment/headwear/wapiras-crown.md) and other miscellaneous items.

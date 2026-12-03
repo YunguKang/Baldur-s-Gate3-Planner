@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (The Waning Moon)
 
-Key (The Waning Moon) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (The Waning Moon) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- Lying on a towel near the outhouse at X: -210 Y: -49 in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
-- Lying on a broken cupboard inside the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon) attic at X: -190 Y: -87 in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+- Lying on a towel near the outhouse at X: -210 Y: -49 in [Reithwin Town](../../locations/reithwin-town.md)
+- Lying on a broken cupboard inside the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon) attic at X: -190 Y: -87 in [Reithwin Town](../../locations/reithwin-town.md)
 
 ## Usage
 

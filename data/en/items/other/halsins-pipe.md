@@ -14,17 +14,17 @@ wiki_categories:
 
 # Halsin's Pipe
 
-**Halsin's Pipe** is a named variant of [Smoking Pipe](https://bg3.wiki/wiki/Smoking_Pipe).
+**Halsin's Pipe** is a named variant of [Smoking Pipe](smoking-pipe.md).
 
 A wooden pipe, worn smooth with age and use. It still smells faintly of some exotic tobacco.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- On a table, next to the dead Drow, in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- On a table, next to the dead Drow, in the [Enclave Library](../../locations/inner-sanctum.md) of the [Emerald Grove](../../locations/emerald-grove.md)

@@ -18,20 +18,20 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-The Blade of Frontiers' Eye is a story item related to the quest [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers).
+The Blade of Frontiers' Eye is a story item related to the quest [The Blade of Frontiers](../../quests/the-blade-of-frontiers.md).
 
 The dislodged eye of a famous adventurer. Worth something to the wrong people.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Carried by [Torturer Spike](https://bg3.wiki/wiki/Torturer_Spike) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 335 Y: -35.
+- Carried by [Torturer Spike](https://bg3.wiki/wiki/Torturer_Spike) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) X: 335 Y: -35.
 
 ## Notes
 

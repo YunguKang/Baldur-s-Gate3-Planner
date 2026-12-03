@@ -31,7 +31,7 @@ Thanks to their mindless appetite for heat, [frost salamanders](https://forgotte
 
 ## Where to find
 
-- Brewer's Alchemist stash - the exact location of which can be found in [The Waning Moon](../../locations/the-waning-moon.md) from [notes](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)); it is dug up from under a [Dirt Mound](https://bg3.wiki/wiki/Dirt_Mound) in a patch underneath a house between [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and road to Baldur's Gate entrance to the south
+- Brewer's Alchemist stash - the exact location of which can be found in [The Waning Moon](../../locations/the-waning-moon.md) from [notes](../books/research-notes-waning-moon.md); it is dug up from under a [Dirt Mound](../../core-rules/dirt-mound.md) in a patch underneath a house between [House of Healing](../../locations/house-of-healing.md) and road to Baldur's Gate entrance to the south
 - Another tongue can be found in the "Offering to Mystra" box in the basement of [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md)
-- Sold by [Helsik](../../creatures/helsik.md) at the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee)
-- Sold by [Thrumbo](https://bg3.wiki/wiki/Thrumbo) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion)
+- Sold by [Helsik](../../creatures/helsik.md) at the [Devil's Fee](../../locations/devils-fee.md)
+- Sold by [Thrumbo](../../creatures/thrumbo.md) at [Philgrave's Mansion](../../locations/philgraves-mansion.md)

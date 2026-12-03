@@ -17,16 +17,16 @@ uids:
 
 # Hastily Written Note (Night Orchid Cave)
 
-> See also: [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note)
+> See also: [Hastily Written Note](../../disambiguation/hastily-written-note.md)
 
-**Hastily Written Note** is a common [note](https://bg3.wiki/wiki/Note) written by a young [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Hastily Written Note** is a common [note](../../disambiguation/note.md) written by a young [Shadowheart](../../creatures/shadowheart.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+- [Notes](../../lore/notes.md)
+- Author: [Shadowheart](../../creatures/shadowheart.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -38,6 +38,6 @@ A plain, unadorned note.
 
 ## Text
 
-[She](https://bg3.wiki/wiki/Viconia_DeVir) is going to make me look in the mirror again. She is going to take my memories. I **do not** want to forget who I am. I like flowers, I like animals, my name is -
+[She](../../creatures/viconia-devir.md) is going to make me look in the mirror again. She is going to take my memories. I **do not** want to forget who I am. I like flowers, I like animals, my name is -
 
 [The writing breaks off with a jagged scrawl, as if interrupted.]

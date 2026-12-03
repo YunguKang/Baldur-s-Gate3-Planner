@@ -14,13 +14,13 @@ wiki_categories:
 
 # Pan
 
-**Pan** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Pan** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A fine implement, well-scoured and polished.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp

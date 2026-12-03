@@ -17,14 +17,14 @@ uids:
 
 # Helsik's Diary
 
-**Helsik's Diary** is a common [Book](https://bg3.wiki/wiki/Books). It contains Helsik's personal musings about her finance.
+**Helsik's Diary** is a common [Book](../../lore/books.md). It contains Helsik's personal musings about her finance.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Helsik](https://bg3.wiki/wiki/Helsik)
+- [Books](../../lore/books.md)
+- Author: [Helsik](../../creatures/helsik.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In Helsik's Room in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -38 Y: 4
+- In Helsik's Room in the [Devil's Fee](../../locations/devils-fee.md) in the [Lower City](../../locations/lower-city.md) at X: -38 Y: 4
 
 ## Text
 

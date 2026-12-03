@@ -19,13 +19,13 @@ uids:
 
 # Incense Bowl
 
-**Incense Bowl** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Incense Bowl** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A heat-fast ceramic bowl. Smudges of ash still linger within.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -33,13 +33,13 @@ A heat-fast ceramic bowl. Smudges of ash still linger within.
 
 # Variant
 
-**Incense Bowl** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Incense Bowl** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A round bowl filled with sand. Perfect for burning incense or other small trinkets.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp

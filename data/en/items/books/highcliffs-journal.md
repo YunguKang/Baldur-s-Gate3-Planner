@@ -23,7 +23,7 @@ The private thoughts of an ambitious apprentice.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Highcliff](https://bg3.wiki/wiki/Highcliff)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,17 +32,17 @@ The private thoughts of an ambitious apprentice.
 
 ## Where to find
 
-- In the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 26 Y: 424
+- In the [Blighted Village](../../meta/blighted-village.md) at X: 26 Y: 424
 
 ## Usage
 
-- Reading the journal initiates the quest [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon).
+- Reading the journal initiates the quest [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md).
 - When closing the book for the first time the reader may say: *"Interesting. I wonder if those blueprints survived."*
 
 ## Text
 
 The pupil surpasses the teacher!
 
-My master weapons are almost complete - there's just one component left. [Sampson](https://bg3.wiki/wiki/Sampson) says the designs are a failure. But what's he know? He can barely see past his own belly.
+My master weapons are almost complete - there's just one component left. [Sampson](../../characters/sampson.md) says the designs are a failure. But what's he know? He can barely see past his own belly.
 
 I stashed the prototypes and blueprints for now. But just you wait, Sampson. Your legend is fading - and a new one will rise in its place.

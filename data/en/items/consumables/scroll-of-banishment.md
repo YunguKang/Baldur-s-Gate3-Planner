@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Banishment
 
-A Scroll of Banishment is a single-use scroll that allows the user to cast [Banishment](https://bg3.wiki/wiki/Banishment) as an action.
+A Scroll of Banishment is a single-use scroll that allows the user to cast [Banishment](../../spells/level-4/banishment.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

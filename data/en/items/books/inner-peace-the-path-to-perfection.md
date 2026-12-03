@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 500 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table outside the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -270 Y: -15
+- On a table outside the [House of Grief](../../locations/house-of-grief.md) at X: -270 Y: -15
 
 ## Text
 

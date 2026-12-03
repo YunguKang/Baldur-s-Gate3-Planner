@@ -29,14 +29,14 @@ uids:
 
 # Fish
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 A thin, slimy layer has formed over its moist scales.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -45,14 +45,14 @@ A thin, slimy layer has formed over its moist scales.
 
 # Variant
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Fresh from the [River Chionthar](https://forgottenrealms.fandom.com/wiki/River_Chionthar) and nearly odourless.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -61,14 +61,14 @@ Fresh from the [River Chionthar](https://forgottenrealms.fandom.com/wiki/River_C
 
 # Variant
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 A thin, slimy layer has formed over its moist scales.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -77,14 +77,14 @@ A thin, slimy layer has formed over its moist scales.
 
 # Variant
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Its bulging eye seems to stare at you with a dark loathing.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -93,14 +93,14 @@ Its bulging eye seems to stare at you with a dark loathing.
 
 # Variant
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Tiny, sharp teeth line the jaw of this dead fish.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -109,14 +109,14 @@ Tiny, sharp teeth line the jaw of this dead fish.
 
 # Variant
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Silver light reflects brightly off of its dead scales.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 4
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 4
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -125,18 +125,18 @@ Silver light reflects brightly off of its dead scales.
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)
 
 # Variant
 
-**Fish** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fish** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Silver light reflects brightly off of its dead scales.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 10
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 10
 - Single Use
 - Rarity: Common
 - Weight: 2 kg (4 lb)
@@ -145,4 +145,4 @@ Silver light reflects brightly off of its dead scales.
 
 ## Where to find
 
-Found as random loot and in [Buckets of Fish](https://bg3.wiki/wiki/Bucket_of_Fish).
+Found as random loot and in [Buckets of Fish](../other/bucket-of-fish.md).

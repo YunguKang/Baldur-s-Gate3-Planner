@@ -23,7 +23,7 @@ A weather-worn and faded school attendance book.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A weather-worn and faded school attendance book.
 
 ## Where to find
 
-- In the bookshelf near the ogres in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 3 Y: 366
+- In the bookshelf near the ogres in the [Blighted Village](../../meta/blighted-village.md) at X: 3 Y: 366
 
 ## Text
 
@@ -40,8 +40,8 @@ A weather-worn and faded school attendance book.
 
 ## Notes
 
-- This is one of several items which can trigger a special cutscene for [Shadowheart](https://bg3.wiki/wiki/Shadowheart) in the Blighted Village; the party must read the book for it to happen.
-  - This does not occur if the cutscene has been triggered before, for example, by approaching the [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) statue at the nearby windmill.
+- This is one of several items which can trigger a special cutscene for [Shadowheart](../../creatures/shadowheart.md) in the Blighted Village; the party must read the book for it to happen.
+  - This does not occur if the cutscene has been triggered before, for example, by approaching the [Selûne](../../creatures/selune.md) statue at the nearby windmill.
   - The design of the book in the cutscene is different from its in-game design.
 - See also:
-  - ['Missing' Poster](https://bg3.wiki/wiki/%27Missing%27_Poster)
+  - ['Missing' Poster](missing-poster.md)

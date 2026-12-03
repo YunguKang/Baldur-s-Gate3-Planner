@@ -17,13 +17,13 @@ uids:
 
 # Teachings of Loss: Light's Love
 
-**Teachings of Loss: Light's Love** leaves no room for love in one's heart in pursuit of the [Nightsinger](https://bg3.wiki/wiki/Aylin).
+**Teachings of Loss: Light's Love** leaves no room for love in one's heart in pursuit of the [Nightsinger](../../creatures/aylin.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,19 +32,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) at X: -776 Y: -767
+- On a bookshelf in the [Silent Library](../../locations/gauntlet-of-shar.md) at X: -776 Y: -767
 
 ## Text
 
-Love is the cruellest of all the lies used by [Lady Shar's](https://bg3.wiki/wiki/Shar) foes. It is a disease - one that can ensnare hearts for a lifetime over something as slight as a passing glimpse. Love is arsony - a destructive flame, offering fleeting light and comfort to the one who feeds it, while insulting Lady Shar's cold, infinite darkness. Extinguish the fires of love - they shall burn you with their heat, choke you with their acrid smoke, and, in the end, leave you with nothing but cold ashes and a hungry heart.
+Love is the cruellest of all the lies used by [Lady Shar's](../../creatures/shar.md) foes. It is a disease - one that can ensnare hearts for a lifetime over something as slight as a passing glimpse. Love is arsony - a destructive flame, offering fleeting light and comfort to the one who feeds it, while insulting Lady Shar's cold, infinite darkness. Extinguish the fires of love - they shall burn you with their heat, choke you with their acrid smoke, and, in the end, leave you with nothing but cold ashes and a hungry heart.
 
 ## Notes
 
 See also:
 
-- [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-- [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-- [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-- [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
-- [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
+- [Teachings of Loss: Dark Justiciar](teachings-of-loss-dark-justiciar.md)
+- [Teachings of Loss: Endless Dark](teachings-of-loss-endless-dark.md)
+- [Teachings of Loss: Forgetting and Loss](teachings-of-loss-forgetting-and-loss.md)
+- [Teachings of Loss: Oblivion](teachings-of-loss-oblivion.md)
+- [Teachings of Loss: Own Secret](teachings-of-loss-own-secret.md)
+- [Teachings of Loss: The Nightsinger](teachings-of-loss-the-nightsinger.md)

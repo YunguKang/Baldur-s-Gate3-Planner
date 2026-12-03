@@ -42,11 +42,11 @@ This [slick oil](https://forgottenrealms.fandom.com/wiki/Oil_of_accuracy) helps 
 
 [Bonus Action](../../core-rules/resources.md)
 
-- Coat your active weapon with [Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy_(condition)).
+- Coat your active weapon with [Oil of Accuracy](../../conditions/oil-of-accuracy-condition.md).
 
 ## Condition: Oil of Accuracy
 
-**[Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy_(condition))**
+**[Oil of Accuracy](../../conditions/oil-of-accuracy-condition.md)**
 
 Duration: 10 turns
 

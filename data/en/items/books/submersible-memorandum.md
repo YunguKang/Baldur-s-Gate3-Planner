@@ -17,14 +17,14 @@ uids:
 
 # Submersible Memorandum
 
-**Submersible Memorandum** is a note requesting supplies be delivered to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) via the [submersible](https://bg3.wiki/wiki/Submersible).
+**Submersible Memorandum** is a note requesting supplies be delivered to the [Iron Throne](../../locations/iron-throne.md) via the [submersible](../../locations/submersible.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
+- [Notes](../../lore/notes.md)
+- Author: [Tamia Holzt](../../creatures/tamia-holzt.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Inside a backpack near the main entrance to the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -263 Y: -144
+- Inside a backpack near the main entrance to the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -263 Y: -144
 
 ## Text
 
-Supplies are to be brought to the Iron Throne by way of the submersible. [Redhammer](https://bg3.wiki/wiki/Redhammer) will facilitate. And tell him to avoid the [Temple Waveservants](https://bg3.wiki/wiki/Water_Queen%27s_House) this time.
+Supplies are to be brought to the Iron Throne by way of the submersible. [Redhammer](../../creatures/redhammer.md) will facilitate. And tell him to avoid the [Temple Waveservants](../../locations/water-queens-house.md) this time.
 
 Black Gauntlet Holzt

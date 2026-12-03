@@ -17,14 +17,14 @@ uids:
 
 # The Lost Tomb of Khaem
 
-**The Lost Tomb of Khaem** records many attempts undertaken by the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) to locate a certain tomb.
+**The Lost Tomb of Khaem** records many attempts undertaken by the [Society of Brilliance](../../lore/society-of-brilliance.md) to locate a certain tomb.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Books](../../lore/books.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp

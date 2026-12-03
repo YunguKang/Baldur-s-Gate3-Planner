@@ -14,23 +14,23 @@ wiki_categories:
 
 # Storage Chest
 
-**Storage Chest** are a common Medium Toughness [Container](https://bg3.wiki/wiki/Miscellaneous#Chests_and_Crates).
+**Storage Chest** are a common Medium Toughness [Container](miscellaneous.md).
 
 Made from fire-hardened wood and iron, this heavy chest protects its contents from both the elements and thieves.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 50 kg (100 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow) X:206 Y:543
+- [The Hollow](../../locations/the-hollow.md) X:206 Y:543
 
 ## Passive features
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.

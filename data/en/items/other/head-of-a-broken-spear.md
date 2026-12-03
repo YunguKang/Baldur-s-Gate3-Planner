@@ -17,13 +17,13 @@ uids:
 
 # Head of a Broken Spear
 
-**Head of a Broken Spear** is one of two pieces of the [Vision of the Absolute](https://bg3.wiki/wiki/Vision_of_the_Absolute) spear.
+**Head of a Broken Spear** is one of two pieces of the [Vision of the Absolute](../../equipment/weapons/vision-of-the-absolute.md) spear.
 
 A gawking yellow eye is pierced on this broken spear head.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -31,8 +31,8 @@ A gawking yellow eye is pierced on this broken spear head.
 
 ## Where to find
 
-- Carried by the [Owlbear mother](https://bg3.wiki/wiki/Owlbear) in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest)
+- Carried by the [Owlbear mother](../../creatures/owlbear.md) in the [Owlbear Nest](../../locations/owlbear-nest.md)
 
 ## Notes
 
-- This item can be [combined](https://bg3.wiki/wiki/Combining) with the [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear) to create [Vision of the Absolute](https://bg3.wiki/wiki/Vision_of_the_Absolute).
+- This item can be [combined](../../core-rules/combining.md) with the [Shaft of a Broken Spear](shaft-of-a-broken-spear.md) to create [Vision of the Absolute](../../equipment/weapons/vision-of-the-absolute.md).

@@ -17,14 +17,14 @@ uids:
 
 # Lower City Pass
 
-**Lower City Pass** can be shown to the guards at [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) South Span to gain access to [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress), then the [Lower City](https://bg3.wiki/wiki/Lower_City) using the North Span.
+**Lower City Pass** can be shown to the guards at [Wyrm's Crossing](../../locations/wyrms-crossing.md) South Span to gain access to [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md), then the [Lower City](../../locations/lower-city.md) using the North Span.
 
 The holder of this pass is permitted entry to the city of Baldur's Gate. The pass bears the waxen seal of Investigator Valeria.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Valeria](https://bg3.wiki/wiki/Valeria)
+- [Notes](../../lore/notes.md)
+- Author: [Valeria](../../creatures/valeria.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ The holder of this pass is permitted entry to the city of Baldur's Gate. The pas
 
 ## Where to find
 
-- Given by [Valeria](https://bg3.wiki/wiki/Valeria) in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) after finishing [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- Given by [Valeria](../../creatures/valeria.md) in [Sharess' Caress](../../locations/sharess-caress.md) after finishing [Solve the Open Hand Temple Murders](../../quests/solve-the-open-hand-temple-murders.md)
 
 ## Text
 

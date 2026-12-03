@@ -17,13 +17,13 @@ uids:
 
 # Evil evil evil
 
-**Evil evil evil** is a note written to [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion).
+**Evil evil evil** is a note written to [Mystic Carrion](../../creatures/mystic-carrion.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Second floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) at X: 12 Y: -163
+- Second floor of [Philgrave's Mansion](../../locations/philgraves-mansion.md) at X: 12 Y: -163
 
 ## Text
 
-'Father' Carrion my arse. You're nothing but a scam artist. They say you're a necessary evil if we want to talk to our loved ones, but I say you're just plain evil. As soon as I have evidence enough to report you, you can expect a visit from the [Fist](https://bg3.wiki/wiki/Flaming_Fist). Better yet, the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher).
+'Father' Carrion my arse. You're nothing but a scam artist. They say you're a necessary evil if we want to talk to our loved ones, but I say you're just plain evil. As soon as I have evidence enough to report you, you can expect a visit from the [Fist](../../lore/flaming-fist.md). Better yet, the [Steel Watch](../../races/steel-watcher.md).

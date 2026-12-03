@@ -17,11 +17,11 @@ uids:
 
 # Dusty Prayerbook
 
-**Dusty Prayerbook** is an old prayerbook for the Church of [Lathander](https://bg3.wiki/wiki/Lathander).
+**Dusty Prayerbook** is an old prayerbook for the Church of [Lathander](../../creatures/lathander.md).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -30,13 +30,13 @@ uids:
 
 ## Where to find
 
-- In a cabinet on the first floor of [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) at X: 10 Y: -45
+- In a cabinet on the first floor of [Highberry's Home](../../locations/highberrys-home.md) at X: 10 Y: -45
 
 ## Text
 
 [A Lathanderian prayerbook - the dust on its cover seems to catch every errant beam of sunlight.]
 
-Lo, [Morninglord](https://bg3.wiki/wiki/Lathander)! Hear us cry! Let us too be wardens of creation - let us bless your world with child. Light our wandering way.
+Lo, [Morninglord](../../creatures/lathander.md)! Hear us cry! Let us too be wardens of creation - let us bless your world with child. Light our wandering way.
 
 Consecrate our union, Morninglord, we pray, bless our bond with the life you would have us bring. Light our wandering way.
 

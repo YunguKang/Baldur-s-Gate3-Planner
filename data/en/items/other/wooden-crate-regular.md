@@ -25,13 +25,13 @@ uids:
 
 # Wooden Crate (regular)
 
-**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Sturdy enough to endure rocky voyages or decades stacked ten-deep in a dusty warehouse.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -40,13 +40,13 @@ Sturdy enough to endure rocky voyages or decades stacked ten-deep in a dusty war
 
 # Variant
 
-**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Sturdy enough to endure rocky voyages or decades stacked ten-deep in a dusty warehouse.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp

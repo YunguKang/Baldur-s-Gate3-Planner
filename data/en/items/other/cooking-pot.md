@@ -14,39 +14,39 @@ wiki_categories:
 
 # Cooking Pot
 
-**Cooking Pot** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Cooking Pot** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A pot large enough to serve a dozen or more.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
 
 # Variant
 
-**Cooking Pot** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Cooking Pot** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Years of simmering soups and sauces have left the inside of this pot with a seasoned sheen.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
 
 # Variant
 
-**Cooking Pot** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Cooking Pot** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A heavy-bottomed pot fit for hearty soups and stews.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp

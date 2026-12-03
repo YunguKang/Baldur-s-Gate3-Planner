@@ -24,10 +24,10 @@ wiki_categories:
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 
 ## Where to find
 
-In [Astarion's](https://bg3.wiki/wiki/Astarion) tent
+In [Astarion's](../../creatures/astarion.md) tent

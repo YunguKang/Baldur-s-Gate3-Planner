@@ -14,13 +14,13 @@ wiki_categories:
 
 # Legal Notice on Import Restrictions
 
-Legal Notice on Import Restrictions is a common [Book](https://bg3.wiki/wiki/Books).
+Legal Notice on Import Restrictions is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a stack of books on a small table in the [High Hall](https://bg3.wiki/wiki/High_Hall) of the [Upper City](https://bg3.wiki/wiki/Upper_City) at X: 364 Y: 73.
+- In a stack of books on a small table in the [High Hall](../../locations/high-hall.md) of the [Upper City](../../locations/upper-city.md) at X: 364 Y: 73.
 
 ## Text
 
@@ -36,4 +36,4 @@ IN THE MATTER OF THE PROHIBITION OF IMPORTING OR BRINGING INTO THE CITY ANY ENTI
 
 To whom it may concern,
 
-Be it known to all parties involved that, pursuant to the pertinent laws and regulations governing [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), it is hereby decreed that no individual, establishment, or entity shall be permitted to import, transport, or bring into the city premises any object or living being whose dimensions surpass those of a male peacock. The aforementioned prohibition arises from the phenomenon by which peacocks are able to exert their substantial measurements both horizontally and vertically, a condition which - if replicated in the form of goods imported - would present significant structural risk to storage and conveyance apparatus within the city. Let it be known that any violation of this decree shall be met with the full force of the law, encompassing punitive measures commensurate with the severity of the offence committed.
+Be it known to all parties involved that, pursuant to the pertinent laws and regulations governing [Baldur's Gate](../../locations/baldurs-gate.md), it is hereby decreed that no individual, establishment, or entity shall be permitted to import, transport, or bring into the city premises any object or living being whose dimensions surpass those of a male peacock. The aforementioned prohibition arises from the phenomenon by which peacocks are able to exert their substantial measurements both horizontally and vertically, a condition which - if replicated in the form of goods imported - would present significant structural risk to storage and conveyance apparatus within the city. Let it be known that any violation of this decree shall be met with the full force of the law, encompassing punitive measures commensurate with the severity of the offence committed.

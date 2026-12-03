@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,14 +32,14 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Rivington General](https://bg3.wiki/wiki/Rivington_General) at X: -2 Y: -45
+- In the [Rivington General](../../locations/rivington-general.md) at X: -2 Y: -45
 
 ## Text
 
 [A note written in blood. The parchment is cheap, and smells faintly of iron and smoke.]
 
-How I soured and salted [the smith](https://bg3.wiki/wiki/Gyldro_Angleiron) for you, and yet you dared not devour him?
+How I soured and salted [the smith](../../creatures/gyldro-angleiron.md) for you, and yet you dared not devour him?
 
-I will not let his bittered meat spoil. Not when [Bhaal](https://bg3.wiki/wiki/Bhaal) could savour it.
+I will not let his bittered meat spoil. Not when [Bhaal](../../creatures/bhaal.md) could savour it.
 
 Orin

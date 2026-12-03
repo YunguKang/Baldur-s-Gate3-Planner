@@ -17,14 +17,14 @@ uids:
 
 # Soot-Stained Letter
 
-**Soot-Stained Letter** is a letter from [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) to [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal).
+**Soot-Stained Letter** is a letter from [Enver Gortash](../../creatures/enver-gortash.md) to [Avery Sonshal](../../creatures/avery-sonshal.md).
 
 An expensive-looking piece of stationery sealed with a stamp from Ducal Palace.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Notes](../../lore/notes.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ An expensive-looking piece of stationery sealed with a stamp from Ducal Palace.
 
 ## Where to find
 
-- Carried by [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) in [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks)
+- Carried by [Avery Sonshal](../../creatures/avery-sonshal.md) in [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md)
 
 ## Text
 

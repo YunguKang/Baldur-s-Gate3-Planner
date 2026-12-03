@@ -23,7 +23,7 @@ A battered pamphlet containing more than a few lewd sketches.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ A battered pamphlet containing more than a few lewd sketches.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) at X: -109 Y: 436
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Goblin Camp](../../locations/goblin-camp.md) at X: -109 Y: 436
 
 ## Text
 
 I
 
-I once met a [wizard](https://bg3.wiki/wiki/Wizard) in [Tammar](https://forgottenrealms.fandom.com/wiki/Tammar)
+I once met a [wizard](../../classes/wizard.md) in [Tammar](https://forgottenrealms.fandom.com/wiki/Tammar)
 
 Who went and corrected me grammar
 
@@ -63,7 +63,7 @@ Y'know how poems make you feel stuff?
 
 Well this one time I was dreamin'
 
-about this [ogre](https://bg3.wiki/wiki/Ogre), right?
+about this [ogre](../../races/ogre.md), right?
 
 And he was huge. Ran straight
 

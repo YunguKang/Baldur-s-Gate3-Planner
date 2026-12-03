@@ -19,11 +19,11 @@ uids:
 
 **The Roads to Darkness** is a tragic play written by an unknown author.
 
-This play tells the epic tragedy of three [elven](https://bg3.wiki/wiki/Elf) friends who kill each other in their quest for power.
+This play tells the epic tragedy of three [elven](../../races/elf.md) friends who kill each other in their quest for power.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This play tells the epic tragedy of three [elven](https://bg3.wiki/wiki/Elf) fri
 
 ## Where to find
 
-- On the third floor / bedroom of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -28 Y: -295
+- On the third floor / bedroom of the [Arcane Tower](../../locations/arcane-tower.md) at X: -28 Y: -295
 
 ## Usage
 
-- Reading this book unlocks a dialog option with [Bernard](https://bg3.wiki/wiki/Bernard) that pacifies him and the rest of the [Animated Armours](https://bg3.wiki/wiki/Animated_Armour_(creature)).
+- Reading this book unlocks a dialog option with [Bernard](../../creatures/bernard.md) that pacifies him and the rest of the [Animated Armours](../../creatures/animated-armour-creature.md).
 
 ## Text
 
@@ -92,11 +92,11 @@ It's pale as death.
 
 SORETH:
 
-Your eyes are black as [Shar](https://bg3.wiki/wiki/Shar).
+Your eyes are black as [Shar](../../creatures/shar.md).
 
 AMPHIUS:
 
-And you? [I saw your teeth, they're sharp as blades](https://bg3.wiki/wiki/Vampire).
+And you? [I saw your teeth, they're sharp as blades](../../races/vampire.md).
 
 And what is with this road, so slick with blood?
 

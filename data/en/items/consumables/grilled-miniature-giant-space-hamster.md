@@ -17,14 +17,14 @@ uids:
 
 # Grilled Miniature Giant Space Hamster
 
-**Grilled Miniature Giant Space Hamster** is a [consumable](https://bg3.wiki/wiki/Consumables) item which can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Grilled Miniature Giant Space Hamster** is a [consumable](consumables.md) item which can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 No matter how small, rare, or cute a critter, it will still fill your stomach.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 10
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 10
 - Single Use
 - Rarity: Common
 - Weight: 0.6 kg (1.2 lb)
@@ -33,4 +33,4 @@ No matter how small, rare, or cute a critter, it will still fill your stomach.
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

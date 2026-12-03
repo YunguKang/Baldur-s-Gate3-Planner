@@ -14,49 +14,49 @@ wiki_categories:
 
 # Potion Bottle
 
-**Potion Bottle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Potion Bottle** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 An empty bottle fashioned from leather, clay, and hair.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found on a table in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). X: -1396 Y: 84
+Found on a table in the [Ancient Lair](../../locations/ancient-lair.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md). X: -1396 Y: 84
 
 # Variant
 
-**Potion Bottle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Potion Bottle** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 An empty bottle fashioned from leather, clay, and hair.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found on a table in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). X: -1395 Y: 85
+Found on a table in the [Ancient Lair](../../locations/ancient-lair.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md). X: -1395 Y: 85
 
 # Variant
 
-**Potion Bottle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Potion Bottle** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-On a shelf behind the bar at the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+On a shelf behind the bar at the [Guildhall](../../locations/guildhall.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md).

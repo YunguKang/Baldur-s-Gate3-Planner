@@ -17,13 +17,13 @@ uids:
 
 # A Sprinter's Guide to Goblins
 
-**A Sprinter's Guide to Goblins** is an excerpt written by Colin Meringue describing [Hobgoblins](https://bg3.wiki/wiki/Hobgoblin) and [Bugbears](https://bg3.wiki/wiki/Bugbear).
+**A Sprinter's Guide to Goblins** is an excerpt written by Colin Meringue describing [Hobgoblins](../../races/hobgoblin.md) and [Bugbears](../../races/bugbear.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Colin Meringue
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 - On the second floor of the [Lodge](https://bg3.wiki/wiki/Lodge) at X: -203 Y: -80
 - In a row of books in the [Sanguine Laboratory](https://bg3.wiki/wiki/Sanguine_Laboratory) at X: -1861 Y: -426
 

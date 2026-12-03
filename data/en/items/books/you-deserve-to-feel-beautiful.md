@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Notes](../../lore/notes.md)
+- Author: [Auntie Ethel](../../creatures/auntie-ethel.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)) in [The Blushing Mermaid Basement](https://bg3.wiki/wiki/The_Blushing_Mermaid#Involvement)
+- Carried by [Mask of Servitude](../../creatures/mask-of-servitude-the-blushing-mermaid.md) in [The Blushing Mermaid Basement](../../locations/the-blushing-mermaid.md)
 
 ## Text
 
 My darling, your letter just about broke this old woman's heart. 'Buck-tooth Berta' they call you? Those *monsters*.
 
-Meet me tonight at the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), and together we'll sort this all out.
+Meet me tonight at the [Blushing Mermaid](../../locations/the-blushing-mermaid.md), and together we'll sort this all out.
 
 You deserve to feel beautiful, petal - and only I can make it happen.
 

@@ -17,14 +17,14 @@ uids:
 
 # No Price Too High
 
-**No Price Too High** is a book presumably kept by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) documenting [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) life.
+**No Price Too High** is a book presumably kept by [Viconia DeVir](../../creatures/viconia-devir.md) documenting [Shadowheart's](../../creatures/shadowheart.md) life.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Books](../../lore/books.md)
+- Author: [Viconia DeVir](../../creatures/viconia-devir.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a bookshelf in the dormitory of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -402 Y: -1593.
+- In a bookshelf in the dormitory of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -402 Y: -1593.
 
 ## Text
 
-Years have passed, and still *she* refuses to be easily moulded into what Lady [Shar](https://bg3.wiki/wiki/Shar) wishes her to be. She questions my teachings, hesitates when she should be pitiless, and longs to venture the world like some guileless animal.
+Years have passed, and still *she* refuses to be easily moulded into what Lady [Shar](../../creatures/shar.md) wishes her to be. She questions my teachings, hesitates when she should be pitiless, and longs to venture the world like some guileless animal.
 
-So often, her behaviour makes a mockery of the name she has adopted - *Shadowheart*. That Lady Shar believes that she shall one day become the perfect embodiment of her will makes my gorge rise. Have *I* not proven myself worthy? Did I not sacrifice everything in order to please the Nightsinger? I had built something great in her honour, in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep). All gone now. Those who followed me have been embraced, and I am left with honing a [child](https://bg3.wiki/wiki/Shadowheart) of the [Moon Bitch's](https://bg3.wiki/wiki/Selune) followers in Lady Shar's right hand.
+So often, her behaviour makes a mockery of the name she has adopted - *Shadowheart*. That Lady Shar believes that she shall one day become the perfect embodiment of her will makes my gorge rise. Have *I* not proven myself worthy? Did I not sacrifice everything in order to please the Nightsinger? I had built something great in her honour, in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep). All gone now. Those who followed me have been embraced, and I am left with honing a [child](../../creatures/shadowheart.md) of the [Moon Bitch's](../../creatures/selune.md) followers in Lady Shar's right hand.
 
 I will not give up. I will remake her, or I will break her. The Nightsinger shall know who is her most loyal servant, one way or another.
 

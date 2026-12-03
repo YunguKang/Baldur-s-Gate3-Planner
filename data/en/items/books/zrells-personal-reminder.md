@@ -17,14 +17,14 @@ uids:
 
 # Z'rell's Personal Reminder
 
-**Z'rell's Personal Reminder** reveals that [Balthazar](https://bg3.wiki/wiki/Balthazar) has gone missing.
+**Z'rell's Personal Reminder** reveals that [Balthazar](../../creatures/balthazar.md) has gone missing.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Notes](../../lore/notes.md)
+- Author: [Z'rell](../../creatures/zrell.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Glourik](https://bg3.wiki/wiki/Glourik) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Carried by [Glourik](../../creatures/glourik.md) in [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Text
 
-Balthazar has sent neither word nor notice. Wherever he's gone is a mystery. Need someone to investigate [his chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room), but no doubt he's rigged the thing to high [Hells](https://bg3.wiki/wiki/Nine_Hells). Perhaps [hobgoblins](https://bg3.wiki/wiki/Hobgoblin).
+Balthazar has sent neither word nor notice. Wherever he's gone is a mystery. Need someone to investigate [his chambers](../../locations/moonrise-towers.md), but no doubt he's rigged the thing to high [Hells](../../locations/nine-hells.md). Perhaps [hobgoblins](../../races/hobgoblin.md).

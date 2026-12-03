@@ -17,14 +17,14 @@ uids:
 
 # Balthazar Personal Notes: 2
 
-**Balthazar Personal Notes: 2** contains a reminder that [Balthazar](https://bg3.wiki/wiki/Balthazar) wrote to himself.
+**Balthazar Personal Notes: 2** contains a reminder that [Balthazar](../../creatures/balthazar.md) wrote to himself.
 
 A collection of notes written by Balthazar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A collection of notes written by Balthazar.
 
 ## Where to find
 
-- In [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -139 Y: -176
+- In [Balthazar's Chambers](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -139 Y: -176
 
 ## Text
 
@@ -45,5 +45,5 @@ Disregard. The smell gives me sweet dreams.
 ## Notes
 
 - See also:
-  - [Balthazar's Notes](https://bg3.wiki/wiki/Balthazar%27s_Notes)
-  - [Balthazar Personal Notes: 3](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_3)
+  - [Balthazar's Notes](balthazars-notes.md)
+  - [Balthazar Personal Notes: 3](balthazar-personal-notes-3.md)

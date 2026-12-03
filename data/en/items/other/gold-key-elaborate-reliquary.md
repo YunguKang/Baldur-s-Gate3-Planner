@@ -14,7 +14,7 @@ wiki_categories:
 
 # Gold Key (Elaborate Reliquary)
 
-Gold Key (Elaborate Reliquary) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) found in the [Prologue](https://bg3.wiki/wiki/Prologue).
+Gold Key (Elaborate Reliquary) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) found in the [Prologue](../../quests/escape-the-nautiloid.md).
 
 An elaborately gilded key.
 
@@ -27,8 +27,8 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by a dead thrall in the [Ceremorphosis Chamber](https://bg3.wiki/wiki/Nautiloid#Ceremorphosis_chambers) east of [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) pod X: 31 Y: -355
+- Carried by a dead thrall in the [Ceremorphosis Chamber](../../locations/nautiloid.md) east of [Shadowheart's](../../creatures/shadowheart.md) pod X: 31 Y: -355
 
 ## Usage
 
-- Opens an [Elaborate Reliquary](https://bg3.wiki/wiki/Elaborate_Reliquary) near Shadowheart's pod X: 7 Y: -361
+- Opens an [Elaborate Reliquary](elaborate-reliquary.md) near Shadowheart's pod X: 7 Y: -361

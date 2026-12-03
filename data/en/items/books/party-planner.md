@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Antwun Dufay](https://bg3.wiki/wiki/Antwun_Dufay)
+- [Books](../../lore/books.md)
+- Author: [Antwun Dufay](../../creatures/antwun-dufay.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In Cazador's office, located past the [Szarr Palace's Ballroom](https://bg3.wiki/wiki/Szarr_Palace#Ballroom) at X: -1300 Y: 964
+- In Cazador's office, located past the [Szarr Palace's Ballroom](../../locations/szarr-palace.md) at X: -1300 Y: 964
 
 ## Text
 
-[This seems to be the working notebook used by a certain Chamberlain Dufay to plan [Cazador's](https://bg3.wiki/wiki/Cazador) gatherings in the Mansion Ballroom. Functions are divided into two categories, those for Invited Guests and those for Involuntary Guests - the entertainment for the latter category being considerably more sinister than the former.
+[This seems to be the working notebook used by a certain Chamberlain Dufay to plan [Cazador's](../../creatures/cazador-szarr.md) gatherings in the Mansion Ballroom. Functions are divided into two categories, those for Invited Guests and those for Involuntary Guests - the entertainment for the latter category being considerably more sinister than the former.
 
 The final handwritten entry is below.]
 

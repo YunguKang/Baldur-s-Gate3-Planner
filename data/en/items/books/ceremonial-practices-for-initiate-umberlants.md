@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Umberlee](https://bg3.wiki/wiki/Church_of_Umberlee)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a ledge beneath the bridge in the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) at X: -230 Y: -251
+- On a ledge beneath the bridge in the [Water Queen's House](../../locations/water-queens-house.md) at X: -230 Y: -251
 
 ## Text
 
 ...Placing the hand of the drowned with which you adorn yourself by nights upon the designated altar of your individual temple, you indicate your presence within the temple and availability for clerical duties throughout the day.
 
-Honoured by [her](https://bg3.wiki/wiki/Umberlee) honest cruelty, her guileless taking and giving and taking again.
+Honoured by [her](../../creatures/umberlee.md) honest cruelty, her guileless taking and giving and taking again.
 
 Supping of her salted gift and gargling day and night with the Sea Queen's brine, you keep the words of your mouth pure, the teeth that gnash healthsome.
 

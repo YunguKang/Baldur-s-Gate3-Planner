@@ -17,13 +17,13 @@ uids:
 
 # Starfish
 
-**Starfish** are common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items.
+**Starfish** are common [Miscellaneous](miscellaneous.md) items.
 
 Striking in colour and shape, this five-pointed creature is commonly found clinging to waterside rocks.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 5 gp
@@ -31,5 +31,5 @@ Striking in colour and shape, this five-pointed creature is commonly found cling
 
 ## Where to find
 
-- Can occasionally be purchased from [Mattis](https://bg3.wiki/wiki/Mattis) in [The Hollow](https://bg3.wiki/wiki/The_Hollow)
-- Looted from the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House)
+- Can occasionally be purchased from [Mattis](../../creatures/mattis.md) in [The Hollow](../../locations/the-hollow.md)
+- Looted from the [Water Queen's House](../../locations/water-queens-house.md)

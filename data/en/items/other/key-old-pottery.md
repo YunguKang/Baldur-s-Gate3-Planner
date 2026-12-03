@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (Old Pottery)
 
-Key (Old Pottery) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (Old Pottery) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- Hidden in a conic vase on a shelf at X: -33 Y: -13 in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- Hidden in a conic vase on a shelf at X: -33 Y: -13 in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md).
 
 ## Usage
 
-- Opens the Traveller's chest under the shelf in the same ruined building, containing the [Ring of Twilight](https://bg3.wiki/wiki/Ring_of_Twilight).
+- Opens the Traveller's chest under the shelf in the same ruined building, containing the [Ring of Twilight](../../equipment/rings/ring-of-twilight.md).

@@ -17,13 +17,13 @@ uids:
 
 # Journey Through The Jungle
 
-Journey Through The Jungle is a common [Book](https://bg3.wiki/wiki/Books).
+Journey Through The Jungle is a common [Book](../../lore/books.md).
 
 The adventures of one Baron von Barron and his goblin guide Jaw as they brave the thick jungles of [Chult](https://bg3.wiki/wiki/Chult).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ The adventures of one Baron von Barron and his goblin guide Jaw as they brave th
 
 ## Where to find
 
-- Anywhere [General Faerun Books](https://bg3.wiki/wiki/General_Faerun_Book_Table) are found
+- Anywhere [General Faerun Books](../tables/general-faerun-book-table.md) are found
 
 ## Text
 

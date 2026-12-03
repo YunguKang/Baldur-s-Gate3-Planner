@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Umberlee](https://bg3.wiki/wiki/Church_of_Umberlee)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table on the first floor of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) at X: -237 Y: -252
+- On a table on the first floor of the [Water Queen's House](../../locations/water-queens-house.md) at X: -237 Y: -252
 
 ## Text
 
 By year's end, we'll have sufficient resources to acquire Nurthammas' shipping yard.
 
-For years now, the duties paid at [docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) across the [city](https://bg3.wiki/wiki/Baldur%27s_Gate) have been far too low - the [temple](https://bg3.wiki/wiki/Water_Queen%27s_House) all but subsidises local trade. This will be rectified once we are able to acquire enough docks to force a rise in tariffs. We may even be able to regild the nave in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep) with the profits
+For years now, the duties paid at [docks](../../locations/grey-harbour-docks.md) across the [city](../../locations/baldurs-gate.md) have been far too low - the [temple](../../locations/water-queens-house.md) all but subsidises local trade. This will be rectified once we are able to acquire enough docks to force a rise in tariffs. We may even be able to regild the nave in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep) with the profits

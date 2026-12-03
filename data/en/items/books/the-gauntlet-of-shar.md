@@ -17,13 +17,13 @@ uids:
 
 # The Gauntlet of Shar
 
-**The Gauntlet of Shar** describes the path to the [Nightsinger](https://bg3.wiki/wiki/Shar).
+**The Gauntlet of Shar** describes the path to the [Nightsinger](../../creatures/shar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a desk in the central hallway of the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -756 Y: -742
+- On a desk in the central hallway of the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -756 Y: -742
 
 ## Text
 
-The Gauntlet of Shar, from where an army of [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) shall rise, and join battle against those who shun her embrace.
+The Gauntlet of Shar, from where an army of [Dark Justiciars](../../races/dark-justiciar.md) shall rise, and join battle against those who shun her embrace.
 
-It is said that the name of this most sacred of sites has two meanings - firstly, it is a series of trials that Lady [Shar's](https://bg3.wiki/wiki/Shar) initiates must surpass if they are to join her most vaunted ranks. Secondly, it represents the most martial facet of the Nightsinger's embrace - the armoured fist that shall crush her foes, but gently cradle those who serve her.
+It is said that the name of this most sacred of sites has two meanings - firstly, it is a series of trials that Lady [Shar's](../../creatures/shar.md) initiates must surpass if they are to join her most vaunted ranks. Secondly, it represents the most martial facet of the Nightsinger's embrace - the armoured fist that shall crush her foes, but gently cradle those who serve her.
 
 Initiates cannot advance to Lady Shar's final test until they have earned the right of passage. Each trial shall yield an umbral gem. Each gem shall bring the victor closer to the Nightsinger.
 
-Once the way is clear, the final sacrifice beckons, and spilled [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) blood shall herald the rise of a new Dark Justiciar.
+Once the way is clear, the final sacrifice beckons, and spilled [Selûnite](../../creatures/selune.md) blood shall herald the rise of a new Dark Justiciar.

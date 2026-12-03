@@ -19,7 +19,7 @@ uids:
 
 # Noxious Spore Grenade
 
-Noxious Spore Grenade is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to create [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes).
+Noxious Spore Grenade is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to create [Noxious Fumes](../../core-rules/surfaces/noxious-fumes.md).
 
 A rank, roiling stench emanates from this alchemical concoction.
 
@@ -42,7 +42,7 @@ A rank, roiling stench emanates from this alchemical concoction.
 
 ## Area: Noxious Fumes
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](../../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../../core-rules/damage-types/poison.md), taking half damage in a success.
+**[Noxious Fumes](../../core-rules/surfaces/noxious-fumes.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Chance to affect creatures with [Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md). Type: [Cloud](../../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md)**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../../core-rules/damage-types/poison.md), taking half damage in a success.
 
 ## Where to find
 

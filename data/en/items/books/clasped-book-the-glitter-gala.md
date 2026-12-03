@@ -24,7 +24,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -41,4 +41,4 @@ This book has all but crumbled to dust, making it impossible to read.
 ## Notes
 
 - See also:
-  - [Leather-Bound Book](https://bg3.wiki/wiki/Leather-Bound_Book)
+  - [Leather-Bound Book](leather-bound-book.md)

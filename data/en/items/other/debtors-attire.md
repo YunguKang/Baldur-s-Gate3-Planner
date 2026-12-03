@@ -21,13 +21,13 @@ uids:
 
 # Debtor's Attire
 
-**Debtor's Attire** is a set of [camp clothing](https://bg3.wiki/wiki/Camp_Clothing) unique to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+**Debtor's Attire** is a set of [camp clothing](../../equipment/other/camp-clothing.md) unique to the [House of Hope](../../locations/house-of-hope.md).
 
 This attire disguises you as a poor soul indebted to Raphael - other debtors in his thrall will not be hostile to you.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -41,22 +41,22 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope): Given to the party by [Hope](https://bg3.wiki/wiki/Hope)
-- In various containers in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- [House of Hope](../../locations/house-of-hope.md): Given to the party by [Hope](../../creatures/hope.md)
+- In various containers in the [House of Hope](../../locations/house-of-hope.md)
 
 ## Notes
 
-- Indebted Disguise is *not active* on characters under the effects of [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
+- Indebted Disguise is *not active* on characters under the effects of [Wild Shape](../../features/actions/wild-shape.md).
 
 # Variant
 
-**Debtor's Attire** is a set of [camp clothing](https://bg3.wiki/wiki/Camp_Clothing) unique to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+**Debtor's Attire** is a set of [camp clothing](../../equipment/other/camp-clothing.md) unique to the [House of Hope](../../locations/house-of-hope.md).
 
 This attire disguises you as a poor soul indebted to Raphael - other debtors in his thrall will not be hostile to you.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -70,9 +70,9 @@ The wearer of this item gains:
 
 ## Where to find
 
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope): Given to the party by [Hope](https://bg3.wiki/wiki/Hope)
-- In various containers in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- [House of Hope](../../locations/house-of-hope.md): Given to the party by [Hope](../../creatures/hope.md)
+- In various containers in the [House of Hope](../../locations/house-of-hope.md)
 
 ## Notes
 
-- Indebted Disguise is *not active* on characters under the effects of [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
+- Indebted Disguise is *not active* on characters under the effects of [Wild Shape](../../features/actions/wild-shape.md).

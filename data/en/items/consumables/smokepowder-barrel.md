@@ -20,13 +20,13 @@ uids:
 
 # Smokepowder Barrel
 
-**Smokepowder Barrel** is a common [Consumable](https://bg3.wiki/wiki/Consumables) that can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) if ignited. It creates a highly flammable surface when broken.
+**Smokepowder Barrel** is a common [Consumable](consumables.md) that can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) if ignited. It creates a highly flammable surface when broken.
 
 Given the volatility of its contents, this barrel ought to be opened carefully.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 26 kg (52 lb)
@@ -35,41 +35,41 @@ Given the volatility of its contents, this barrel ought to be opened carefully.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a barrel
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a barrel
 
-- If broken, Creates area: [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface))
+- If broken, Creates area: [Smokepowder](../../core-rules/surfaces/smokepowder-surface.md)
 
 ## When ignited
 
-[Explosion](https://bg3.wiki/wiki/Explosion_(Smokepowder_Barrel))
+[Explosion](../../features/actions/explosion-smokepowder-barrel.md)
 
 The smokepowder inside explodes when ignited, damaging everything in the vicinity.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - AoE: 6 m (20 ft) Radius
 - Pushes: 6 m (20 ft)
 
 ## Area: Smokepowder
 
-**[Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface))**AoE: 6 m (20 ft) Radius Explosive. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Smokepowder](../../core-rules/surfaces/smokepowder-surface.md)**AoE: 6 m (20 ft) Radius Explosive. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
 - In various locations throughout the game including:
   - **Act One**
-    - Around 11 in the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout)
-    - 1 in the [Blacksmith's house](https://bg3.wiki/wiki/Blighted_Village#Blacksmith's_house) cellar
-    - 7 behind the [Zhentarims](https://bg3.wiki/wiki/Zhentarim) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
-    - 2 behind [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+    - Around 11 in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
+    - 1 in the [Blacksmith's house](../../meta/blighted-village.md) cellar
+    - 7 behind the [Zhentarims](../../lore/zhentarim.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
+    - 2 behind [Dror Ragzlin](../../creatures/dror-ragzlin.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
   - **Act Three**
-    - In [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks)
-    - On the tracks in front of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry)
+    - In [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md)
+    - On the tracks in front of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md)
 
 ## Notes
 
 - The barrel explodes if thrown or placed onto a fire surface. This also creates a smokepowder surface that also explodes, dealing:
-  - 2d6 (2~12) [Fire](https://bg3.wiki/wiki/Fire) damage ([DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to negate)
-  - 2d6 (2~12) [Force](https://bg3.wiki/wiki/Force) damage
+  - 2d6 (2~12) [Fire](../../core-rules/damage-types/fire.md) damage ([DC](../../core-rules/dice-rolls.md) 12 [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to negate)
+  - 2d6 (2~12) [Force](../../core-rules/damage-types/force.md) damage
 - The saving throws against the explosion and smokepowder surface ignition share the same DC, but are independent rolls.
 - Creatures on the outer edge of the blast radius may take no damage from the smokepowder igniting, but are knocked back and take explosion damage.
 - The barrel does not explode if it is thrown well outside a fire surface, but the smokepowder ignites if its area overlaps the fire surface.

@@ -20,13 +20,13 @@ wiki_categories:
 
 # Metal Crate
 
-**Metal Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Metal Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Sturdy enough to endure rocky voyages or decades stacked ten-deep in a dusty warehouse.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 12.5 kg (25 lb)
 - Price: 4 gp

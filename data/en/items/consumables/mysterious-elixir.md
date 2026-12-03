@@ -18,13 +18,13 @@ uids:
 
 # Mysterious Elixir
 
-**Mysterious Elixir** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Mysterious Elixir** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 The anonymous liquid in this draft is not viscous but moves with an unusual lethargy when tilted.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,27 +33,27 @@ The anonymous liquid in this draft is not viscous but moves with an unusual leth
 
 ### Effect
 
-- Consume the potion to cast [Feign Death](https://bg3.wiki/wiki/Feign_Death) on yourself or a nearby ally
+- Consume the potion to cast [Feign Death](../../spells/level-3/feign-death.md) on yourself or a nearby ally
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Feigning Death
 
-**[Feigning Death](https://bg3.wiki/wiki/Feigning_Death)**
+**[Feigning Death](../../conditions/feigning-death.md)**
 
 Duration: 10 turns
 
 - Has sunk into a magical coma deep enough to imitate death
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage, and Disease and Poison no longer have any effect
-- Removed when [Helped](https://bg3.wiki/wiki/Help)
+- [Resistant](../../core-rules/damage.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage, and Disease and Poison no longer have any effect
+- Removed when [Helped](../../features/actions/help.md)
 
 ## Where to find
 
-- In [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) in a desk in the Chamberlains Office at X: -1245 Y: 978
+- In [Szarr Palace](../../locations/szarr-palace.md) in a desk in the Chamberlains Office at X: -1245 Y: 978
 
 ## Notes
 
-- This could be the potion [Antwun Dufay](https://bg3.wiki/wiki/Antwun_Dufay) intended to drink to fake his death, as mentioned in his [diary](https://bg3.wiki/wiki/Dufay%27s_Diary).
+- This could be the potion [Antwun Dufay](../../creatures/antwun-dufay.md) intended to drink to fake his death, as mentioned in his [diary](../books/dufays-diary.md).
 
 ## Bugs
 
-- This item does not behave as a potion, but rather as a [Scroll of Feign Death](https://bg3.wiki/wiki/Scroll_of_Feign_Death) instead.
+- This item does not behave as a potion, but rather as a [Scroll of Feign Death](scroll-of-feign-death.md) instead.

@@ -14,26 +14,26 @@ wiki_categories:
 
 # Severed Head
 
-**Severed Head** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Head** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The severed head of a young woman. The jaw is ripped off, locking her face in an eternal, bloody scream.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
 
 # Variant
 
-**Severed Head** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Head** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Bloody foam leaks out of the head's slack mouth.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp

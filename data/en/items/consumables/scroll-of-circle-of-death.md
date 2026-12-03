@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Circle of Death
 
-Scroll of Circle of Death is a single-use scroll that allows the user to cast [Circle of Death](https://bg3.wiki/wiki/Circle_of_Death) as an action.
+Scroll of Circle of Death is a single-use scroll that allows the user to cast [Circle of Death](../../spells/level-6/circle-of-death.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,16 +31,16 @@ Scroll of Circle of Death is a single-use scroll that allows the user to cast [C
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 8d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- Deal 8d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
 ## Where to find
 
-- Randomly generated in [trader](https://bg3.wiki/wiki/Traders) inventories upon interaction with higher level characters, typically in [Act Three](https://bg3.wiki/wiki/Act_Three)
-- In a buried chest in [Rivington](https://bg3.wiki/wiki/Rivington), inside a barn at X: 37 Y: -149
-- In the [basement of Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion#Basement)
-- In the office room of the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal)
-- In an opulent chest in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -395 Y: -1672
+- Randomly generated in [trader](../../core-rules/traders.md) inventories upon interaction with higher level characters, typically in [Act Three](../../quests/acts/act-three.md)
+- In a buried chest in [Rivington](../../locations/rivington.md), inside a barn at X: 37 Y: -149
+- In the [basement of Philgrave's Mansion](../../locations/philgraves-mansion.md)
+- In the office room of the [Murder Tribunal](../../locations/murder-tribunal.md)
+- In an opulent chest in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -395 Y: -1672

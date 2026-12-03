@@ -19,13 +19,13 @@ uids:
 
 # Fork (item)
 
-**Fork** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that can be sold for gold or bartered to a merchant.
+**Fork** is a common [Miscellaneous](miscellaneous.md) item that can be sold for gold or bartered to a merchant.
 
 The tines of this fork have clearly been bent and reshaped into place many times.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 1 gp
@@ -43,7 +43,7 @@ Even the lightest touch would leave a smudge on this excessively polished fork.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
 - Price: 10 gp

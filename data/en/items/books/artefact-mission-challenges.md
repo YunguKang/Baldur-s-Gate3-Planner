@@ -17,13 +17,13 @@ uids:
 
 # Artefact Mission: Challenges
 
-**Artefact Mission: Challenges** is a mundane, nonmagical [Book](https://bg3.wiki/wiki/Books).
+**Artefact Mission: Challenges** is a mundane, nonmagical [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a desk in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -333 Y: -1595
+- On a desk in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -333 Y: -1595
 
 ## Text
 

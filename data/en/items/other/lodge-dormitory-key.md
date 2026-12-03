@@ -17,7 +17,7 @@ uids:
 
 # Lodge Dormitory Key
 
-Lodge Dormitory Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Lodge Dormitory Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,4 +31,4 @@ A small iron key.
 
 ## Where to find
 
-- On the ground floor of [The Lodge](https://bg3.wiki/wiki/The_Lodge) in [Lower City](https://bg3.wiki/wiki/Lower_City), requires a DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to notice.
+- On the ground floor of [The Lodge](../../locations/the-lodge.md) in [Lower City](../../locations/lower-city.md), requires a DC 15 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) to notice.

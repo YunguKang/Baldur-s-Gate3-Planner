@@ -17,13 +17,13 @@ uids:
 
 # Iridescent Shell
 
-**Iridescent Shell** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Iridescent Shell** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Though mounted on a pair of sturdy, rough feet, this iridescent shell seems to change shape depending on the light.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ Though mounted on a pair of sturdy, rough feet, this iridescent shell seems to c
 
 ## Where to find
 
-Throughout the game as set-dressing and random loot, generally in areas of [Illithid](https://bg3.wiki/wiki/Illithid) origin.
+Throughout the game as set-dressing and random loot, generally in areas of [Illithid](../../races/mind-flayer.md) origin.

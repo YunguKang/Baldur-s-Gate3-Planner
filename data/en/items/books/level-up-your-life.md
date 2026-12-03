@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Rivington General](https://bg3.wiki/wiki/Rivington_General) at X: 1 Y: -56
+- In the [Rivington General](../../locations/rivington-general.md) at X: 1 Y: -56
 
 ## Text
 
-Life going down the latrine? Wondering why nobody likes you? Losing out on love? Wondering what's wrong with you? The short answer is: NOTHING. You're just lacking a little [charisma](https://bg3.wiki/wiki/Charisma)! It's a common misconception that charisma is something you're born with. The truth is, charisma can be learned, and by purchasing this book, you've just taken the first step on the path of becoming the best version of YOU.
+Life going down the latrine? Wondering why nobody likes you? Losing out on love? Wondering what's wrong with you? The short answer is: NOTHING. You're just lacking a little [charisma](../../core-rules/abilities/charisma.md)! It's a common misconception that charisma is something you're born with. The truth is, charisma can be learned, and by purchasing this book, you've just taken the first step on the path of becoming the best version of YOU.

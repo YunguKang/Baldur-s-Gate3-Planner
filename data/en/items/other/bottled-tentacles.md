@@ -20,13 +20,13 @@ wiki_categories:
 
 # Bottled Tentacles
 
-**Bottled Tentacles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottled Tentacles** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A long jar, packed full of severed tentacles. It's unclear if they're from a sea creature or something more sinister.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

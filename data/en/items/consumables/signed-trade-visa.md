@@ -18,14 +18,14 @@ uids:
 
 # Signed Trade Visa
 
-Signed Trade Visa is a very rare variant of the [Unsigned Trade Visa](https://bg3.wiki/wiki/Unsigned_Trade_Visa). It can be used to cast Flesh to Gold.
+Signed Trade Visa is a very rare variant of the [Unsigned Trade Visa](../books/unsigned-trade-visa.md). It can be used to cast Flesh to Gold.
 
 A visa promising safe passage to Baldur's Gate, stamped with the letters 'GT'.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
-- Author: [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Scrolls](scrolls.md)
+- Author: [Gerringothe Thorm](../../creatures/gerringothe-thorm.md)
 - Single Use
 - Rarity:
 - Weight: 0.02 kg (0.04 lb)
@@ -34,16 +34,16 @@ A visa promising safe passage to Baldur's Gate, stamped with the letters 'GT'.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Consume the scroll to cast [Flesh to Gold](https://bg3.wiki/wiki/Flesh_to_Gold).
+- Consume the scroll to cast [Flesh to Gold](../../spells/level-6/flesh-to-gold.md).
 
 ## Where to find
 
-- Obtained from Gerringothe Thorm in the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse)
+- Obtained from Gerringothe Thorm in the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md)
 
 ## Notes
 
 - This scroll can only be acquired through dialogue, in exchange for the entirety of the party's gold; provided it is at least 5000 gp.
-- This scroll cannot be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a [Wizard's](https://bg3.wiki/wiki/Wizard) spellbook.
+- This scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a [Wizard's](../../classes/wizard.md) spellbook.
 - Unlike other scrolls, the description for Flesh to Gold is not displayed on this item. Additionally, the right-click context menu states "Read" instead of "Cast spell".

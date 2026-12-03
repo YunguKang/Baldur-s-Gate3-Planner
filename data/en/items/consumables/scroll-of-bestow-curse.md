@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Bestow Curse
 
-**Scroll of Bestow Curse** is a single-use scroll that allows the user to cast [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) as an action.
+**Scroll of Bestow Curse** is a single-use scroll that allows the user to cast [Bestow Curse](../../spells/level-3/bestow-curse.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts any of the chosen conditions from [Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse) spell.
+- Inflicts any of the chosen conditions from [Bestow Curse](../../spells/level-3/bestow-curse.md) spell.
   - Melee: 1.5 m (5 ft)
 
 ## Where to find

@@ -17,13 +17,13 @@ uids:
 
 # Splint Mould
 
-**Splint Mould** is a common [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous#Other_Misc.). It is required to forge an [Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour) in the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It is one of the six [moulds](https://bg3.wiki/wiki/Mould) available in the game.
+**Splint Mould** is a common [Miscellaneous Item](miscellaneous.md). It is required to forge an [Adamantine Splint Armour](../../equipment/armour/adamantine-splint-armour.md) in the [Adamantine Forge](../../locations/adamantine-forge-location.md). It is one of the six [moulds](mould.md) available in the game.
 
 Deep channels suggest a shell of thick metal bands - splint armour, proof against the fiercest of blows.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -35,4 +35,4 @@ Can be used to shape a unique piece of equipment. The mould seems tailored for u
 
 ## Where to find
 
-In [Grymforge](https://bg3.wiki/wiki/Grymforge) near the Ancient Forge [Waypoint](https://bg3.wiki/wiki/Waypoint), on a rock ledge overlooking lava pools below at X: -593 Y: 311
+In [Grymforge](../../locations/grymforge.md) near the Ancient Forge [Waypoint](https://bg3.wiki/wiki/Waypoint), on a rock ledge overlooking lava pools below at X: -593 Y: 311

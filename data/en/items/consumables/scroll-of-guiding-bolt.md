@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-**Scroll of Guiding Bolt** is single-use scroll that allows the user to cast [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) as an action.
+**Scroll of Guiding Bolt** is single-use scroll that allows the user to cast [Guiding Bolt](../../spells/level-1/guiding-bolt.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)

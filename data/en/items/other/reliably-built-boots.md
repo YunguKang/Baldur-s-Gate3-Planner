@@ -17,7 +17,7 @@ uids:
 
 # Reliably Built Boots
 
-**Reliably Built Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Reliably Built Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -31,4 +31,4 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -27 Y: -48: on the ground, next to [Elyna](https://bg3.wiki/wiki/Elyna)
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -27 Y: -48: on the ground, next to [Elyna](../../creatures/elyna.md)

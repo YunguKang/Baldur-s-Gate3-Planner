@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Scroll of Longstrider** is a single-use scroll that allows the user to cast [Longstrider](https://bg3.wiki/wiki/Longstrider) as an action.
+**Scroll of Longstrider** is a single-use scroll that allows the user to cast [Longstrider](../../spells/level-1/longstrider.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -34,15 +34,15 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Longstrider](https://bg3.wiki/wiki/Longstrider_(condition))
+- Grants [Longstrider](../../conditions/longstrider-condition.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Longstrider
 
-**[Longstrider](https://bg3.wiki/wiki/Longstrider_(condition))**
+**[Longstrider](../../conditions/longstrider-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Increase a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+- Increase a creature's [Movement Speed](../../core-rules/resources.md) by 3 m (10 ft).

@@ -20,14 +20,14 @@ uids:
 
 # Orpheus, Prince of the Comet, Part Three: Resurrection
 
-**Orpheus, Prince of the Comet** is a three-part series spread by followers of [Orpheus](https://bg3.wiki/wiki/Orpheus), and considered heretical by [Githyanki](https://bg3.wiki/wiki/Githyanki) loyal to [Vlaakith](https://bg3.wiki/wiki/Vlaakith).
+**Orpheus, Prince of the Comet** is a three-part series spread by followers of [Orpheus](../../creatures/orpheus.md), and considered heretical by [Githyanki](../../races/githyanki.md) loyal to [Vlaakith](../../creatures/vlaakith.md).
 
-A round [slate](https://bg3.wiki/wiki/Githyanki_Slates) with circular symbols etched into it.
+A round [slate](../../lore/githyanki-slates.md) with circular symbols etched into it.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,15 +36,15 @@ A round [slate](https://bg3.wiki/wiki/Githyanki_Slates) with circular symbols et
 
 ## Where to find
 
-- On a bookshelf in [Balthazar's chambers](https://bg3.wiki/wiki/Balthazar%27s_chambers) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), at X: -128 Y: -182
+- On a bookshelf in [Balthazar's chambers](https://bg3.wiki/wiki/Balthazar's_chambers) in [Moonrise Towers](../../locations/moonrise-towers.md), at X: -128 Y: -182
 
 ## Usage
 
-- Reading this book advances [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus).
+- Reading this book advances [Discover the History of Prince Orpheus](../../quests/discover-the-history-of-prince-orpheus.md).
 
 ## Text
 
-The histories tell us that Commander [Voss](https://bg3.wiki/wiki/Voss), Jhe'stil Kith'rak, pierced Prince Orpheus clean through with his sword of silver. That his flesh was torn and fed to the great red dragon [Ephelomon](https://forgottenrealms.fandom.com/wiki/Ephelomon).
+The histories tell us that Commander [Voss](../../creatures/voss.md), Jhe'stil Kith'rak, pierced Prince Orpheus clean through with his sword of silver. That his flesh was torn and fed to the great red dragon [Ephelomon](https://forgottenrealms.fandom.com/wiki/Ephelomon).
 
 Vlaakith's faithful roar out this tale. But beneath the roars, we hear whispers carrying truth and prophecy.
 
@@ -59,12 +59,12 @@ Praise be to Mother [Gith](https://forgottenrealms.fandom.com/wiki/Gith), Queen 
 ## Notes
 
 - The slate is titled **Engraved Githyanki Disc** prior to reading it. It must be deciphered by:
-  - Giving it to [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
-  - Obtaining [The Careful Art of Tir'su Ciphers](https://bg3.wiki/wiki/The_Careful_Art_of_Tir%27su_Ciphers)
+  - Giving it to [Lae'zel](../../creatures/laezel.md)
+  - Obtaining [The Careful Art of Tir'su Ciphers](the-careful-art-of-tirsu-ciphers.md)
   - Obtaining the second part of the series, which can be used in place of the cipher
-  - Passing an DC 20 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check) check
-  - Passing a DC 12 [History](https://bg3.wiki/wiki/History) [Check](https://bg3.wiki/wiki/Ability_check) check with [Advantage](https://bg3.wiki/wiki/Advantage) - only available to Githyanki - [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) does not work
+  - Passing an DC 20 [Investigation](../../core-rules/skills/investigation.md) [Check](../../core-rules/abilities.md) check
+  - Passing a DC 12 [History](../../core-rules/skills/history.md) [Check](../../core-rules/abilities.md) check with [Advantage](../../core-rules/advantage.md) - only available to Githyanki - [Disguise Self](../../spells/level-1/disguise-self.md) does not work
 - See also:
-  - [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal)
-  - [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice)
-- If the party acquire one or more of the above [Githyanki Slates](https://bg3.wiki/wiki/Githyanki_Slates), they may be used as part of [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) idle animations at [camp](https://bg3.wiki/wiki/Camp)
+  - [Orpheus, Prince of the Comet, Part One: Betrayal](orpheus-prince-of-the-comet-part-one-betrayal.md)
+  - [Orpheus, Prince of the Comet, Part Two: Sacrifice](orpheus-prince-of-the-comet-part-two-sacrifice.md)
+- If the party acquire one or more of the above [Githyanki Slates](../../lore/githyanki-slates.md), they may be used as part of [Lae'zel's](../../creatures/laezel.md) idle animations at [camp](../../locations/campsite.md)

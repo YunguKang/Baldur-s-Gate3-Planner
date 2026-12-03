@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Books](../../lore/books.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) at X: 152 Y: -27
+- In the [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md) at X: 152 Y: -27
 
 ## Text
 

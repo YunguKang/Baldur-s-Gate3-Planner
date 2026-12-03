@@ -17,13 +17,13 @@ uids:
 
 # An Assurance
 
-**An Assurance** is a common [note](https://bg3.wiki/wiki/Note).
+**An Assurance** is a common [note](../../disambiguation/note.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the floor in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) after a long rest if [Dame Aylin](https://bg3.wiki/wiki/Aylin) is sided against and killed, but [Lorroakan](https://bg3.wiki/wiki/Lorroakan) is also killed during the battle
+- On the floor in [Ramazith's Tower](../../locations/ramaziths-tower.md) after a long rest if [Dame Aylin](../../creatures/aylin.md) is sided against and killed, but [Lorroakan](../../creatures/lorroakan.md) is also killed during the battle
 
 ## Text
 
-[Dame Aylin](https://bg3.wiki/wiki/Dame_Aylin) has never had an enemy
+[Dame Aylin](../../creatures/aylin.md) has never had an enemy
 
 She did not destroy,
 

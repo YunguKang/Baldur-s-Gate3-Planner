@@ -14,13 +14,13 @@ wiki_categories:
 
 # Wooden Bowl
 
-**Wooden Bowl** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item that can be sold for gold or bartered to a merchant
+**Wooden Bowl** is a common [Miscellaneous](miscellaneous.md) Item that can be sold for gold or bartered to a merchant
 
 Lumps of a sticky black substance line the inside of this plain bowl.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

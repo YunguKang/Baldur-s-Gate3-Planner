@@ -23,7 +23,7 @@ A collection of sheet music compiled by the bard Silke Roserna.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Silke Roserna
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ A collection of sheet music compiled by the bard Silke Roserna.
 
 ## Where to find
 
-- In the [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale) at X: -179 Y: -66
-- In the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6467 Y: 2952
-- In the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -138 Y: -102
+- In the [Chromatic Scale](../../locations/chromatic-scale.md) at X: -179 Y: -66
+- In the [House of Hope](../../locations/house-of-hope.md) at X: -6467 Y: 2952
+- In the [Lower City](../../locations/lower-city.md) at X: -138 Y: -102
 
 ## Text
 

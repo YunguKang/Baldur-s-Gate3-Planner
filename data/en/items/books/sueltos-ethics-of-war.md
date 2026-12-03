@@ -17,13 +17,13 @@ uids:
 
 # Suelto's Ethics of War
 
-**Suelto's Ethics of War** argues that destroying one's enemies is an ethical course of action. Written by by Cristina Suelto, a friend of [Paul Amaps](https://bg3.wiki/wiki/Amaps%27_Memoirs).
+**Suelto's Ethics of War** argues that destroying one's enemies is an ethical course of action. Written by by Cristina Suelto, a friend of [Paul Amaps](amaps-memoirs.md).
 
 A treatise by Cristina Suelto proposing harsh retaliation against political adversaries.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Cristina Suelto
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ A treatise by Cristina Suelto proposing harsh retaliation against political adve
 
 ## Where to find
 
-- In [Ketheric's Room](https://bg3.wiki/wiki/Moonrise_Towers#Ketheric's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -180 Y: -178
-- At [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) trials, in the Chamber of Insight
+- In [Ketheric's Room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -180 Y: -178
+- At [The Wyrmway](../../locations/the-wyrmway.md) trials, in the Chamber of Insight
 
 ## Text
 
@@ -41,7 +41,7 @@ A treatise by Cristina Suelto proposing harsh retaliation against political adve
 
 by Cristina Suelto
 
-My colleague [Amaps](https://bg3.wiki/wiki/Amaps%27_Memoirs) proposes fair rules of engagement in times of war - and forgiveness upon victory.
+My colleague [Amaps](amaps-memoirs.md) proposes fair rules of engagement in times of war - and forgiveness upon victory.
 
 Are we to spare our enemies, then, once they have fallen to our might? Are we to put all hatred behind us when surrender is offered?
 
@@ -52,5 +52,5 @@ Once an enemy kingdom is conquered, it must be razed to the ground. Only then ca
 ## Notes
 
 - See also:
-  - [Amaps' Memoirs](https://bg3.wiki/wiki/Amaps%27_Memoirs)
-  - [Stedd's Virtues of Unions](https://bg3.wiki/wiki/Stedd%27s_Virtues_of_Unions)
+  - [Amaps' Memoirs](amaps-memoirs.md)
+  - [Stedd's Virtues of Unions](stedds-virtues-of-unions.md)

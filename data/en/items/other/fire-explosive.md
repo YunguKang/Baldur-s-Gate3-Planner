@@ -14,18 +14,18 @@ wiki_categories:
 
 # Fire Explosive
 
-**Fire Explosives** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Fire Explosives** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In a wooden crate in Bonecloak's Basement in the [Lower City](https://bg3.wiki/wiki/Lower_City).X: 1418 Y: 844
+- In a wooden crate in Bonecloak's Basement in the [Lower City](../../locations/lower-city.md).X: 1418 Y: 844
 
 ## Notes
 

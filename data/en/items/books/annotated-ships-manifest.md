@@ -17,13 +17,13 @@ uids:
 
 # Annotated Ship's Manifest
 
-Annotated Ship's Manifest is a common [Book](https://bg3.wiki/wiki/Books).
+Annotated Ship's Manifest is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,6 +33,6 @@ This book is redolent with the enticing smell of paper and ink.
 
 [A ship's manifest. Amidst the mundane goods, a specific unit of crates has been circled with a note pinned on top.]
 
-REMINDER - [THE STONE LORD'S](https://bg3.wiki/wiki/Minsc) GOODS. We don't need to see the man to know he's serious about his property.
+REMINDER - [THE STONE LORD'S](../../creatures/minsc.md) GOODS. We don't need to see the man to know he's serious about his property.
 
 If you're tempted to crack a crate and take a look - remember Norin, and the wide-eyed loons who came to take him away last time out. I didn't raise a finger to stop those gods-mad bastards, and I won't for you either.

@@ -17,13 +17,13 @@ uids:
 
 # Detainee Census
 
-**Detainee Census** is a record of hostages kept at the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+**Detainee Census** is a record of hostages kept at the [Iron Throne](../../locations/iron-throne.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,23 +31,23 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a wooden desk in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -333 Y: -149 if [Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) is [dead](https://bg3.wiki/wiki/Dead_(condition)) and not at the Iron Throne
+- In a wooden desk in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -333 Y: -149 if [Ravengard](../../creatures/ulder-ravengard.md) is [dead](../../conditions/dead.md) and not at the Iron Throne
 
 ## Text
 
 Iron Throne Hostages: Twosday Roll Call
 
-[Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin)
+[Obelia Toobin](../../creatures/obelia-toobin.md)
 
-[Phoenix Lubbins](https://bg3.wiki/wiki/Phoenix_Lubbins)
+[Phoenix Lubbins](../../creatures/phoenix-lubbins.md)
 
-[Hastar Biggs](https://bg3.wiki/wiki/Hastar_Biggs)
+[Hastar Biggs](../../creatures/hastar-biggs.md)
 
-[Marlono Rhandle](https://bg3.wiki/wiki/Marlono_Rhandle)...
+[Marlono Rhandle](../../creatures/marlono-rhandle.md)...
 
 ...Roll call interrupted by attempted escape of Flo Hapgood, deceased.
 
 ## Notes
 
 - See also:
-  - [Hostage Census](https://bg3.wiki/wiki/Hostage_Census)
+  - [Hostage Census](hostage-census.md)

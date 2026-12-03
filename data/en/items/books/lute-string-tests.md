@@ -17,13 +17,13 @@ uids:
 
 # Lute String Tests
 
-**Lute String Tests** is a book noting materials for [lute](https://bg3.wiki/wiki/Lute) strings.
+**Lute String Tests** is a book noting materials for [lute](../other/lute.md) strings.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: T.C.
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the private room of the [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -178 Y: -57
+- On a table in the private room of the [Chromatic Scale](../../locations/chromatic-scale.md) in the [Lower City](../../locations/lower-city.md) at X: -178 Y: -57
 
 ## Text
 
 Notes on tests of different materials for lute strings.
 
-The prohibition against livestock in the city has always been a nuisance, but the [Absolute](https://bg3.wiki/wiki/Absolute) army's interdiction of trade has made the problem critical. In short, where am I to get sheepgut for lute strings? This will be a record of experiments in hopes of finding an available alternative with both good tone and durability. -T.C.
+The prohibition against livestock in the city has always been a nuisance, but the [Absolute](../../unsorted/absolute.md) army's interdiction of trade has made the problem critical. In short, where am I to get sheepgut for lute strings? This will be a record of experiments in hopes of finding an available alternative with both good tone and durability. -T.C.
 
 - Ratgut. Negative: too short, not easily processed into fibre, squeaks when played.
 

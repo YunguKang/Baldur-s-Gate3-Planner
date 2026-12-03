@@ -17,14 +17,14 @@ uids:
 
 # Blood-Stained Warning
 
-**Blood-Stained Warning** is a warning note from [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion).
+**Blood-Stained Warning** is a warning note from [Mystic Carrion](../../creatures/mystic-carrion.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Notes](../../lore/notes.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Text
 
-May [Thrumbo's](https://bg3.wiki/wiki/Thrumbo) fate be a lesson to all in need of such education: my undying will be your undoing.
+May [Thrumbo's](../../creatures/thrumbo.md) fate be a lesson to all in need of such education: my undying will be your undoing.
 
 Watch your step as you enter. The stupid boy made a terrible mess.
 

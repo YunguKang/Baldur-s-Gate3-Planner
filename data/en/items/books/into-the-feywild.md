@@ -17,14 +17,14 @@ uids:
 
 # Into the Feywild
 
-An unpublished memoir written by [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron).
+An unpublished memoir written by [Gyldro Angleiron](../../creatures/gyldro-angleiron.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron)
+- [Books](../../lore/books.md)
+- Author: [Gyldro Angleiron](../../creatures/gyldro-angleiron.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Rivington General](https://bg3.wiki/wiki/Rivington_General) at X: 1 Y: -56
+- In the [Rivington General](../../locations/rivington-general.md) at X: 1 Y: -56
 
 ## Text
 

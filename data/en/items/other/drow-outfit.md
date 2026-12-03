@@ -21,13 +21,13 @@ uids:
 
 # Drow Outfit
 
-**Drow Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Drow Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 With its harsh, almost arachnid cut and shape, this outfit evokes the spiderlike denizens of the Underdark.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp

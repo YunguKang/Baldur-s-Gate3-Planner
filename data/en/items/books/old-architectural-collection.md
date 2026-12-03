@@ -17,13 +17,13 @@ uids:
 
 # Old Architectural Collection
 
-**Old Architectural Collection** reveals a path from [Reithwin](https://bg3.wiki/wiki/Reithwin) to the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Old Architectural Collection** reveals a path from [Reithwin](https://bg3.wiki/wiki/Reithwin) to the [Underdark](../../locations/underdark.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Lying near the [Grymforge](https://bg3.wiki/wiki/Grymforge) elevator's entrance to the [Underdark](https://bg3.wiki/wiki/Underdark) at X: 55 Y: -1154 at the north edge of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Lying near the [Grymforge](../../locations/grymforge.md) elevator's entrance to the [Underdark](../../locations/underdark.md) at X: 55 Y: -1154 at the north edge of the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)
 
 ## Text
 

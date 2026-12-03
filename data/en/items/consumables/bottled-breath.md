@@ -23,13 +23,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Bottled Breath** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Bottled Breath** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 The howl of wind can be heard within this lightly vibrating bottle.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -38,18 +38,18 @@ The howl of wind can be heard within this lightly vibrating bottle.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to grant yourself [Bottled Breath](https://bg3.wiki/wiki/Bottled_Breath_(condition))
+- Consume the potion to grant yourself [Bottled Breath](../../conditions/bottled-breath-condition.md)
 
 ## Condition: Bottled Breath
 
-**[Bottled Breath](https://bg3.wiki/wiki/Bottled_Breath_(condition))**
+**[Bottled Breath](../../conditions/bottled-breath-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected Entity is able to cast [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) once per long rest.
+- Affected Entity is able to cast [Gust of Wind](../../spells/level-2/gust-of-wind.md) once per long rest.
 
 ## Bugs
 
-- Despite what the tooltip states, drinking this potion allows casting [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) an unlimited number of times per Long Rest.
+- Despite what the tooltip states, drinking this potion allows casting [Gust of Wind](../../spells/level-2/gust-of-wind.md) an unlimited number of times per Long Rest.

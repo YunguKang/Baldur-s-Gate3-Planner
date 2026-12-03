@@ -17,13 +17,13 @@ uids:
 
 # Forge Construction Log
 
-**Forge Construction Log** describes the construction of the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)).
+**Forge Construction Log** describes the construction of the [Adamantine Forge](../../locations/adamantine-forge-location.md).
 
-Rigorous and obscure analytics recorded by one [Silouv Yali](https://bg3.wiki/wiki/Silouv_Yali).
+Rigorous and obscure analytics recorded by one [Silouv Yali](../../characters/silouv-yali.md).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ Rigorous and obscure analytics recorded by one [Silouv Yali](https://bg3.wiki/wi
 
 ## Where to find
 
-- On a desk upstairs of the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -571 Y: 281
+- On a desk upstairs of the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -571 Y: 281
 
 ## Text
 

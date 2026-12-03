@@ -17,13 +17,13 @@ uids:
 
 # Klagga's Pants
 
-**Klagga's Pants** are common pair of [underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear), which [Klagga](https://bg3.wiki/wiki/Klagga) took from the mutilated dwarf [Brian](https://bg3.wiki/wiki/Brian).
+**Klagga's Pants** are common pair of [underwear](../../equipment/other/camp-clothing.md), which [Klagga](../../creatures/klagga.md) took from the mutilated dwarf [Brian](../../characters/brian.md).
 
 These pants, cinched at the waist, are stained with splotches of brown and crimson.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 6 gp
@@ -31,8 +31,8 @@ These pants, cinched at the waist, are stained with splotches of brown and crims
 
 ## Where to find
 
-- Carried (but not worn) by [Klagga](https://bg3.wiki/wiki/Klagga)
+- Carried (but not worn) by [Klagga](../../creatures/klagga.md)
 
 ## Notes
 
-- Normally, [underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) cannot be looted regularly; party members must pick up the character's corpse to loot it. However, this particular pair of underwear can be looted because it is not equipped/worn by the character carrying it.[*verify*]
+- Normally, [underwear](../../equipment/other/camp-clothing.md) cannot be looted regularly; party members must pick up the character's corpse to loot it. However, this particular pair of underwear can be looted because it is not equipped/worn by the character carrying it.[*verify*]

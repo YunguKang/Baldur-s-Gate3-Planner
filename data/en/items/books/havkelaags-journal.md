@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Havkelaag](https://bg3.wiki/wiki/Havkelaag)
+- [Books](../../lore/books.md)
+- Author: [Havkelaag](../../creatures/havkelaag.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,7 +36,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Text
 
-I have named him [Ptaris](https://bg3.wiki/wiki/Ptaris) in honour of the Ptarian Code under which he will be raised. We have concocted a means to accelerate his growth that we might condense our learnings into a shorter time period and yield quick results before the season's end.
+I have named him [Ptaris](../../creatures/ptaris.md) in honour of the Ptarian Code under which he will be raised. We have concocted a means to accelerate his growth that we might condense our learnings into a shorter time period and yield quick results before the season's end.
 
 The child seems to have taken well to the doctrine that is his namesake. He learns fast, with diligence, attentiveness, and fierce hunger. I daresay he is the best student I have ever seen in all regards but one - he has a certain rigidity when it comes to interpreting the rules of the code. For example, the other day I squashed a rat in his quarters, and Ptaris immediately struck me with a blow to the face. When asked why he had done this, he replied, 'Rule Number Five: Honour and Protection to the Lesser Species.' 'But Ptaris,' I reasoned, 'The rat was simply vermin.' The gith child replied, 'First one rat, then the entire species. You did not follow the code.' I had no response to this that would satisfy him.
 

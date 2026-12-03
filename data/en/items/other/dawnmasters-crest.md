@@ -17,13 +17,13 @@ uids:
 
 # Dawnmaster's Crest
 
-Dawnmaster's Crest can be used during the quest [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander) to disable the artefact's defences in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+Dawnmaster's Crest can be used during the quest [Find the Blood of Lathander](../../quests/find-the-blood-of-lathander.md) to disable the artefact's defences in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
 
-This unusually shaped crest bears the markings of a [Lathanderian](https://bg3.wiki/wiki/Lathander) high priest, but its practical function is unclear.
+This unusually shaped crest bears the markings of a [Lathanderian](../../creatures/lathander.md) high priest, but its practical function is unclear.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 220 gp
@@ -31,7 +31,7 @@ This unusually shaped crest bears the markings of a [Lathanderian](https://bg3.w
 
 ## Where to find
 
-- In a hidden chamber which appears once the [Ceremonial Longsword](https://bg3.wiki/wiki/Ceremonial_Longsword), [Ceremonial Mace](https://bg3.wiki/wiki/Ceremonial_Mace), [Ceremonial Warhammer](https://bg3.wiki/wiki/Ceremonial_Warhammer) and [Ceremonial Battleaxe](https://bg3.wiki/wiki/Ceremonial_Battleaxe) are placed on their respective altars:
+- In a hidden chamber which appears once the [Ceremonial Longsword](../../equipment/weapons/ceremonial-longsword.md), [Ceremonial Mace](../../equipment/weapons/ceremonial-mace.md), [Ceremonial Warhammer](../../equipment/weapons/ceremonial-warhammer.md) and [Ceremonial Battleaxe](../../equipment/weapons/ceremonial-battleaxe.md) are placed on their respective altars:
   - Dawnmaster Welkinglory (North-western Altar) - Ceremonial Longsword (already in place)
   - Dawnmaster Vaseid (South-western Altar) - Ceremonial Battleaxe
   - Dawnmaster Seed (North-eastern Altar)- Ceremonial Warhammer
@@ -40,6 +40,6 @@ This unusually shaped crest bears the markings of a [Lathanderian](https://bg3.w
 ## Notes
 
 - Any longswords, maces, warhammers, or battleaxes also work as long as they are placed on the correct altars.
-- Alternatively, passing a passive DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) reveals the hidden chamber containing the crest, and a DC 30 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) can unlock it, bypassing the need to put the weapons on the altars.
+- Alternatively, passing a passive DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) reveals the hidden chamber containing the crest, and a DC 30 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) can unlock it, bypassing the need to put the weapons on the altars.
 - See also:
-  - [The Parables of Dawnmaster Vaseid](https://bg3.wiki/wiki/The_Parables_of_Dawnmaster_Vaseid)
+  - [The Parables of Dawnmaster Vaseid](../books/the-parables-of-dawnmaster-vaseid.md)

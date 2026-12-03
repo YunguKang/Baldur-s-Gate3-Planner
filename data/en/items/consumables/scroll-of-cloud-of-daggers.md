@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Cloud of Daggers
 
-**Scroll of Cloud of Daggers** is a single-use scroll that allows the user to cast [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) as an action.
+**Scroll of Cloud of Daggers** is a single-use scroll that allows the user to cast [Cloud of Daggers](../../spells/level-2/cloud-of-daggers.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)

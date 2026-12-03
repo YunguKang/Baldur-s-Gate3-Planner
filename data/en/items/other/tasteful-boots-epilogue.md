@@ -17,7 +17,7 @@ uids:
 
 # Tasteful Boots (Epilogue)
 
-**Tasteful Boots (Epilogue)** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Tasteful Boots (Epilogue)** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -31,4 +31,4 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Available only in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only in the [epilogue](../../quests/acts/epilogue.md)

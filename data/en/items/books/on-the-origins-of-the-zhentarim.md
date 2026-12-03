@@ -17,13 +17,13 @@ uids:
 
 # On the Origins of the Zhentarim
 
-**On the Origins of the Zhentarim** describes the beginnings of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim), also known as the [Black Network](https://forgottenrealms.fandom.com/wiki/Zhentarim).
+**On the Origins of the Zhentarim** describes the beginnings of the [Zhentarim](../../lore/zhentarim.md), also known as the [Black Network](https://forgottenrealms.fandom.com/wiki/Zhentarim).
 
 A loose sheaf of paper, printed with an eye for quantity over quality.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Iosefa Elgin
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,15 +32,15 @@ A loose sheaf of paper, printed with an eye for quantity over quality.
 
 ## Where to find
 
-- In the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) at X: -59 Y: 70
-- On the Second floor of [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) at X: 15 Y: -70
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 39 Y: -58
+- In the [Secluded Chamber](../../locations/the-hollow.md) at X: -59 Y: 70
+- On the Second floor of [Arfur's Mansion](../../locations/arfurs-mansion.md) at X: 15 Y: -70
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 39 Y: -58
 
 ## Text
 
 [An excerpt from the ongoing *[Metatext: Rebound](https://forgottenrealms.fandom.com/wiki/Metatext:_Rebound)* by Iosefa Elgin, a scholar excommunicated from the Church of [Deneir](https://forgottenrealms.fandom.com/wiki/Deneir) for her heretical efforts to reconstruct the Metatext, her god's annal of lost and hidden knowledge.]
 
-But perhaps greater still than their monopoly as the continent's largest private army, the true achievement of the modern Zhentarim is in the sanitised image they present to the world. Viewed by most as an efficient - if unscrupulous - mercenary organisation, few would guess at the Black Network's dark origin: as a cult dedicated to the dark god [Bane](https://bg3.wiki/wiki/Bane_(deity)), once bent towards bringing all peoples to heel beneath his creed of tyranny and domination.
+But perhaps greater still than their monopoly as the continent's largest private army, the true achievement of the modern Zhentarim is in the sanitised image they present to the world. Viewed by most as an efficient - if unscrupulous - mercenary organisation, few would guess at the Black Network's dark origin: as a cult dedicated to the dark god [Bane](../../creatures/bane-deity.md), once bent towards bringing all peoples to heel beneath his creed of tyranny and domination.
 
 Many among their ranks scoff when confronted with this fact, citing overblown conspiracies and reassuring me that the only gods to whom the Zhentarim give worship today are the twin deities profit and power.
 

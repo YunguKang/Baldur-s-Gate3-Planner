@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Havkelaag](https://bg3.wiki/wiki/Havkelaag)
+- [Books](../../lore/books.md)
+- Author: [Havkelaag](../../creatures/havkelaag.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by [Havkelaag](https://bg3.wiki/wiki/Havkelaag) in [The Lodge](https://bg3.wiki/wiki/The_Lodge)
+- Carried by [Havkelaag](../../creatures/havkelaag.md) in [The Lodge](../../locations/the-lodge.md)
 
 ## Text
 

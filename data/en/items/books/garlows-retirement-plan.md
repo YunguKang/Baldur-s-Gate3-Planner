@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Old Garlow](https://bg3.wiki/wiki/Old_Garlow)
+- [Books](../../lore/books.md)
+- Author: [Old Garlow](../../characters/old-garlow.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: 799 Y: 746
+- In the basement of [Old Garlow's Place](../../locations/old-garlows-place.md) at X: 799 Y: 746
 
 ## Text
 
@@ -44,11 +44,11 @@ List of Things To Do:
 
 - Spend a whole day reading
 
-- Visit [Waterdeep](https://bg3.wiki/wiki/Waterdeep)
+- Visit [Waterdeep](../../locations/waterdeep.md)
 
 - Get a massage
 
-- Swim in the [Chionthar](https://bg3.wiki/wiki/River_Chionthar)
+- Swim in the [Chionthar](../../locations/river-chionthar.md)
 
 - Buy a new coat
 
@@ -57,5 +57,5 @@ List of Things To Do:
 ## Notes
 
 - See also:
-  - [A Greeting to this Home's New Occupants](https://bg3.wiki/wiki/A_Greeting_to_this_Home%27s_New_Occupants)
-  - [Inklings](https://bg3.wiki/wiki/Inklings)
+  - [A Greeting to this Home's New Occupants](a-greeting-to-this-homes-new-occupants.md)
+  - [Inklings](inklings.md)

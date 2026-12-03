@@ -17,13 +17,13 @@ uids:
 
 # Keepings of the Vaults
 
-**Keepings of the Vaults** lists the movement of all gold in and out of [The Counting House](https://bg3.wiki/wiki/The_Counting_House).
+**Keepings of the Vaults** lists the movement of all gold in and out of [The Counting House](../../locations/the-counting-house.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of the [Counting House](https://bg3.wiki/wiki/Counting_House) at X: -84 Y: -188
+- In the basement of the [Counting House](../../locations/the-counting-house.md) at X: -84 Y: -188
 
 ## Text
 
-[A detailed record of gold in and out of the various vaults. While the individual vaults seem to have large amounts of money deposited in them and then simply left there, the main vault is a constant stream of gold in and out - handfuls of coins constantly being added and subtracted. It's a record of the working life of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate): a tenday's profit from a trader, a family dipping into their savings to buy bread, a child depositing a coin they got for their birthday.]
+[A detailed record of gold in and out of the various vaults. While the individual vaults seem to have large amounts of money deposited in them and then simply left there, the main vault is a constant stream of gold in and out - handfuls of coins constantly being added and subtracted. It's a record of the working life of [Baldur's Gate](../../locations/baldurs-gate.md): a tenday's profit from a trader, a family dipping into their savings to buy bread, a child depositing a coin they got for their birthday.]

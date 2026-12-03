@@ -37,11 +37,11 @@ Now and again, a small ball of light flickers in the dark liquid, like the refle
 
 - Hurl a flask that bathes an area in light
   - Range: 18 m (60 ft)
-  - Creates area: [Dancing Lights (area)](https://bg3.wiki/wiki/Dancing_Lights_(area))
+  - Creates area: [Dancing Lights (area)](../../spells/areas/dancing-lights-area.md)
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
+**[Dancing Lights](../../spells/areas/dancing-lights-area.md)**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## Where to find
 

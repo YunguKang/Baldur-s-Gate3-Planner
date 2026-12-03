@@ -17,9 +17,9 @@ uids:
 
 # High Security Vault nº1 Key
 
-> Not to be confused with [Counting House Vault nº1 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA1_Key) and [Counting House Safe nº1 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA1_Key)
+> Not to be confused with [Counting House Vault nº1 Key](counting-house-vault-no1-key.md) and [Counting House Safe nº1 Key](counting-house-safe-no1-key.md)
 
-High Security Vault nº1 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+High Security Vault nº1 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 Singe marks and arcanic residue decorate this elaborately gilded key.
 
@@ -33,12 +33,12 @@ Singe marks and arcanic residue decorate this elaborately gilded key.
 
 ## Where to find
 
-- In a Display Case in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) X: 4975 Y: 700 (accessed via a portal in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City)), underneath the invisible barrier
+- In a Display Case in [Ramazith's Tower](../../locations/ramaziths-tower.md) X: 4975 Y: 700 (accessed via a portal in [Sorcerous Sundries](../../locations/sorcerous-sundries.md) in the [Lower City](../../locations/lower-city.md)), underneath the invisible barrier
 
 ## Usage
 
-- Unlocks **High Security Vault nº1** in [The Counting House](https://bg3.wiki/wiki/The_Counting_House) - High Security Vaults, which contains [Nymph Cloak](https://bg3.wiki/wiki/Nymph_Cloak) and [Spell Savant Amulet](https://bg3.wiki/wiki/Spell_Savant_Amulet)
+- Unlocks **High Security Vault nº1** in [The Counting House](../../locations/the-counting-house.md) - High Security Vaults, which contains [Nymph Cloak](../../equipment/cloaks/nymph-cloak.md) and [Spell Savant Amulet](../../equipment/amulets/spell-savant-amulet.md)
 
 ## Notes
 
-- See [The Counting House](https://bg3.wiki/wiki/The_Counting_House#Loot) for a list of key locations
+- See [The Counting House](../../locations/the-counting-house.md) for a list of key locations

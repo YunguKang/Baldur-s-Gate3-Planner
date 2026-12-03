@@ -17,14 +17,14 @@ uids:
 
 # Meditations, Vol. 1, Father Lorgan
 
-**Meditations, Vol. 1, Father Lorgan** contains sermons regarding the suffering in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and having faith in [Ilmater](https://bg3.wiki/wiki/Ilmater), also known as the Lord on the Rack.
+**Meditations, Vol. 1, Father Lorgan** contains sermons regarding the suffering in [Baldur's Gate](../../locations/baldurs-gate.md) and having faith in [Ilmater](../../creatures/ilmater.md), also known as the Lord on the Rack.
 
 Father Lorgan's memoirs, focused on the troubled city of Baldur's Gate.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Father Lorgan](https://bg3.wiki/wiki/Lorgan)
+- [Books](../../lore/books.md)
+- Author: [Father Lorgan](../../creatures/lorgan.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ Father Lorgan's memoirs, focused on the troubled city of Baldur's Gate.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -86 Y: -13
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -86 Y: -13
 
 ## Text
 

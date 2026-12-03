@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Elixir of Force Resistance is an uncommon [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Force](https://bg3.wiki/wiki/Force) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Force Resistance is an uncommon [Elixir](elixirs.md) that grants [Force](../../core-rules/damage-types/force.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 The surface of this concoction remains remarkably still, no matter how much the bottle is agitated.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -37,20 +37,20 @@ The surface of this concoction remains remarkably still, no matter how much the 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Force](https://bg3.wiki/wiki/Force) damage.
+- Consume the elixir to gain [resistance](../../core-rules/resistances.md) to [Force](../../core-rules/damage-types/force.md) damage.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [resistance](https://bg3.wiki/wiki/Resistance) to [Force](https://bg3.wiki/wiki/Force) damage for all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [resistance](../../core-rules/resistances.md) to [Force](../../core-rules/damage-types/force.md) damage for all creatures in a small 1 m (3 ft) radius.
 - Replaces effects of other elixirs when applied this way as well.
 
 ## Condition: Force Resistance
 
-**[Force Resistance](https://bg3.wiki/wiki/Force_Resistance)**
+**[Force Resistance](../../conditions/force-resistance.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Force](https://bg3.wiki/wiki/Force) damage.
+- [Resistant](../../core-rules/resistances.md) to [Force](../../core-rules/damage-types/force.md) damage.

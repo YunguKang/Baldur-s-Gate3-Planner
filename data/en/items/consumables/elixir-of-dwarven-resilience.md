@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Dwarven Resilience
 
-The Elixir of Dwarven Resilience is a rare [Elixir](https://bg3.wiki/wiki/Elixir) made up of all of a dwarf's best qualities distilled into a bottle. Dwarven blood lets you add your Proficiency Modifier to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) until you succeed on 3 of them or take a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The Elixir of Dwarven Resilience is a rare [Elixir](elixirs.md) made up of all of a dwarf's best qualities distilled into a bottle. Dwarven blood lets you add your Proficiency Modifier to [Saving Throws](../../core-rules/saving-throws.md) until you succeed on 3 of them or take a [Long Rest](../../core-rules/resting.md).
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,21 +33,21 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Add your Proficiency Modifier to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) until you succeed on 3 of them or take a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Add your Proficiency Modifier to [Saving Throws](../../core-rules/saving-throws.md) until you succeed on 3 of them or take a [Long Rest](../../core-rules/resting.md).
 
 ## Condition: Dwarven Resilience
 
-**[Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience_(condition))**
+**[Dwarven Resilience](../../conditions/dwarven-resilience-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until it makes three successful Saving Throws or until it takes a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Proficiency](../../core-rules/proficiency.md) in [Saving Throws](../../core-rules/saving-throws.md) until it makes three successful Saving Throws or until it takes a [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for a dwarven or duergar blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for a dwarven or duergar blood
 
 ## Notes
 

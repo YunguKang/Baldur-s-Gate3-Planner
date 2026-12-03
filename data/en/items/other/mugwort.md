@@ -31,5 +31,5 @@ A bane of farmers and gardeners, this quick-growing weed reappears mere days aft
 
 ## Where to find
 
-- In alchemy labs and abandoned homes, such as [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) in the [Lower City](../../locations/lower-city.md)
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- In alchemy labs and abandoned homes, such as [Old Garlow's Place](../../locations/old-garlows-place.md) in the [Lower City](../../locations/lower-city.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

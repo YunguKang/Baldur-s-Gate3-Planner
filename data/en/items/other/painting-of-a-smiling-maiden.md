@@ -17,13 +17,13 @@ uids:
 
 # Painting of a Smiling Maiden
 
-**Painting of a Smiling Maiden** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Painting of a Smiling Maiden** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Though her dress denotes humble origins, this young woman's gaze is steady and unabashed. Even unfinished, the portrait speaks of awe and affection in every brushstroke.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 55 gp

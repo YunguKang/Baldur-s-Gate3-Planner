@@ -18,13 +18,13 @@ uids:
 
 # Dusky Ensemble
 
-**Dusky Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Dusky Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Humble materials crafted with a light touch. This outfit is strong enough to withstand the elements but delicate as a sliver of moon.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Humble materials crafted with a light touch. This outfit is strong enough to wit
 
 ## Where to find
 
-- Available only to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she abandons [Shar](https://bg3.wiki/wiki/Shar)
+- Available only to [Shadowheart](../../creatures/shadowheart.md) in the [epilogue](../../quests/acts/epilogue.md) if she abandons [Shar](../../creatures/shar.md)

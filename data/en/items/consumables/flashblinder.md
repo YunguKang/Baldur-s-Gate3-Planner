@@ -18,7 +18,7 @@ uids:
 
 # Flashblinder
 
-Flashblinder is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to disable [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+Flashblinder is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) to disable [Steel Watchers](../../creatures/steel-watcher-creature.md).
 
 Gyroscopic whispers emanate from the device - gnomish machinery speaks with a metal tongue.
 
@@ -35,7 +35,7 @@ Gyroscopic whispers emanate from the device - gnomish machinery speaks with a me
 
 [Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a bomb that explodes on impact.
 
-- • Range: 18 m (60 ft)<br>• AoE: 6 m (20 ft) Radius<br>• Inflicts [Blinded](../../conditions/blinded.md)<br>• If a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is hit: • Inflicts [Malfunctioning](https://bg3.wiki/wiki/Malfunctioning)<br>• Inflicts [Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics)
+- • Range: 18 m (60 ft)<br>• AoE: 6 m (20 ft) Radius<br>• Inflicts [Blinded](../../conditions/blinded.md)<br>• If a [Steel Watcher](../../creatures/steel-watcher-creature.md) is hit: • Inflicts [Malfunctioning](../../conditions/malfunctioning.md)<br>• Inflicts [Burned Out Optics](../../conditions/burned-out-optics.md)
 
 ## Condition: Blinded
 
@@ -50,24 +50,24 @@ Duration: 10 turns
 
 ## Condition: Malfunctioning
 
-**[Malfunctioning](https://bg3.wiki/wiki/Malfunctioning)**
+**[Malfunctioning](../../conditions/malfunctioning.md)**
 
 Duration: 2 turns
 
-- The [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is [Stunned](../../conditions/stunned.md)
+- The [Steel Watcher](../../creatures/steel-watcher-creature.md) is [Stunned](../../conditions/stunned.md)
 
 ## Condition: Burned Out Optics
 
-**[Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics)**
+**[Burned Out Optics](../../conditions/burned-out-optics.md)**
 
 - Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](../../core-rules/attacks.md).
 
 ## Where to find
 
-- Sold by [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) in [Angleiron's Cellar](../../locations/rivington-general.md)
+- Sold by [Bumpnagel](../../creatures/bumpnagel.md) in [Angleiron's Cellar](../../locations/rivington-general.md)
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Behir Scales](../other/sublimate-of-behir-scales.md) (procured from [Behir Scales](../other/behir-scales.md)) and any [Ashes](../../core-rules/alchemy.md)
-- Carried by the [Death's Head of Bhaals](https://bg3.wiki/wiki/Death's_Head_of_Bhaal) at the top of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
+- Carried by the [Death's Head of Bhaals](../../creatures/deaths-head-of-bhaal.md) at the top of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
 
 ## Notes
 
-- This grenade is exceedingly effective against all Steel Watchers, particularly the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan). Any type of Steel Watcher is guaranteed to be stunned for 2 turns (1 turn in [Honour mode](../../core-rules/difficulty.md)) when hit by this grenade. Furthermore, it instantly deactivates the Steel Watcher Titan's [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)).
+- This grenade is exceedingly effective against all Steel Watchers, particularly the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md). Any type of Steel Watcher is guaranteed to be stunned for 2 turns (1 turn in [Honour mode](../../core-rules/difficulty.md)) when hit by this grenade. Furthermore, it instantly deactivates the Steel Watcher Titan's [Defensive Protocol: Bulwark](../../conditions/defensive-protocol-bulwark-condition.md).

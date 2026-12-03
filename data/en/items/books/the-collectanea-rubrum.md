@@ -18,14 +18,14 @@ uids:
 
 # The Collectanea Rubrum
 
-**The Collectanea Rubrum** contains multiple guides on death and reanimation. The writer is likely [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth).
+**The Collectanea Rubrum** contains multiple guides on death and reanimation. The writer is likely [Ilyn Toth](../../characters/ilyn-toth.md).
 
 A compendium of dark arcana.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth)
+- [Books](../../lore/books.md)
+- Author: [Ilyn Toth](../../characters/ilyn-toth.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ A compendium of dark arcana.
 
 ## Where to find
 
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -667 Y: -356
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -667 Y: -356
 
 ## Text
 

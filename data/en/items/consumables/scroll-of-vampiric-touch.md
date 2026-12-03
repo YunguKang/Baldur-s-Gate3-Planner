@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Vampiric Touch
 
-Scroll of Vampiric Touch is a single-use scroll that allows the user to cast [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) as an action.
+Scroll of Vampiric Touch is a single-use scroll that allows the user to cast [Vampiric Touch](../../spells/level-3/vampiric-touch.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,20 +31,20 @@ Scroll of Vampiric Touch is a single-use scroll that allows the user to cast [Va
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- Deal 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md)
   - Heals the user for half of the damage dealt
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Vampiric Touch
 
-**[Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch_(condition))**
+**[Vampiric Touch](../../conditions/vampiric-touch-condition.md)**
 
 Duration: 10 turns
 
-- Each turn, using an [Action](https://bg3.wiki/wiki/Action), can recast [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+- Each turn, using an [Action](../../core-rules/resources.md), can recast [Vampiric Touch](../../spells/level-3/vampiric-touch.md) without expending a [Spell Slot](../../spells/spells.md).
 
 ## Where to find
 

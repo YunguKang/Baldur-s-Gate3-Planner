@@ -19,14 +19,14 @@ uids:
 
 > See also: [Research Notes (disambiguation)](https://bg3.wiki/wiki/Research_Notes_(disambiguation))
 
-**Research Notes** was likely written by [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth). The notes describe repeated attempts at resurrection.
+**Research Notes** was likely written by [Ilyn Toth](../../characters/ilyn-toth.md). The notes describe repeated attempts at resurrection.
 
 Notes detailing a series of unholy experiments.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth)
+- [Notes](../../lore/notes.md)
+- Author: [Ilyn Toth](../../characters/ilyn-toth.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ Notes detailing a series of unholy experiments.
 
 ## Where to find
 
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -664 Y: -361
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -664 Y: -361
 
 ## Text
 
@@ -42,11 +42,11 @@ Notes detailing a series of unholy experiments.
 
 Failed - Gone too long. Body decomposed.
 
-[Reanimation](https://bg3.wiki/wiki/Animate_Dead)
+[Reanimation](../../spells/level-3/animate-dead.md)
 
 Failed - Came back as ghoul. Had to kill again.
 
-[Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead)
+[Speak with Dead](../../spells/level-3/speak-with-dead.md)
 
 Failed - Answers Unhelpful.
 
@@ -62,11 +62,11 @@ Failed - Had to kill both ghouls.
 
 Failed - Why?! Magical curse?
 
-[True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
+[True Resurrection](../consumables/scroll-of-true-resurrection.md)
 
 I have reached the limit of my skills and resources. The book offers help. Dare I accept?
 
 ## Notes
 
-- Lack of results recorded for the last attempt, along with the contents of [Dark Journal](https://bg3.wiki/wiki/Dark_Journal), suggest that Ilyn Toth was incapable of casting [True Resurrection](https://dnd5e.wikidot.com/spell:true-resurrection) and was pondering whether he should try to learn that from the [Necromancy of Thay](https://bg3.wiki/wiki/Necromancy_of_Thay).
+- Lack of results recorded for the last attempt, along with the contents of [Dark Journal](dark-journal.md), suggest that Ilyn Toth was incapable of casting [True Resurrection](https://dnd5e.wikidot.com/spell:true-resurrection) and was pondering whether he should try to learn that from the [Necromancy of Thay](necromancy-of-thay.md).
 - Since one of the limitations of the Resurrection spell is that it cannot restore undead creatures to life, it is possible that Ilyn Toth inadvertently sabotaged his own efforts by first reanimating his experiment subject as a ghoul.

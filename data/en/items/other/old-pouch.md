@@ -18,20 +18,20 @@ uids:
 
 # Old Pouch
 
-**Old Pouch** is a [Container](https://bg3.wiki/wiki/Containers).
+**Old Pouch** is a [Container](containers.md).
 
 A simple bag fashioned from a single piece of rough burlap.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - UID `S_LOW_JaheiraLeavingPouch` UUID `3893edd9-c2ac-49eb-87c2-f55ffd59e6bb` Stats `OBJ_GenericLootItem`
 
 ## Where to find
 
-- In the player character's inventory if [Jaheira](https://bg3.wiki/wiki/Jaheira) departs the party
+- In the player character's inventory if [Jaheira](../../creatures/jaheira.md) departs the party
 
 ## Notes
 
-The pouch contains [Parchment (Jaheira)](https://bg3.wiki/wiki/Parchment_(Jaheira)).
+The pouch contains [Parchment (Jaheira)](../books/parchment-jaheira.md).

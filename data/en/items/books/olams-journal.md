@@ -17,14 +17,14 @@ uids:
 
 # Olam's Journal
 
-**Olam's Journal** is a [book](https://bg3.wiki/wiki/Book). An [aasimar](https://bg3.wiki/wiki/Aasimar) [Harper](https://bg3.wiki/wiki/Harper) spellcaster present for the siege of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) records the arrival of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), the time as periods of darkness began passing after [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) death.
+**Olam's Journal** is a [book](https://bg3.wiki/wiki/Book). An [aasimar](../../races/aasimar.md) [Harper](https://bg3.wiki/wiki/Harper) spellcaster present for the siege of [Reithwin Town](../../locations/reithwin-town.md) records the arrival of the [Shadow Curse](../../lore/shadow-curse.md), the time as periods of darkness began passing after [Ketheric Thorm's](../../creatures/ketheric-thorm.md) death.
 
 A chilling account of an aasimar Harper's final tendays in the cursed lands.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Olam](https://bg3.wiki/wiki/Olam)
+- [Books](../../lore/books.md)
+- Author: [Olam](../../creatures/olam.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -37,16 +37,16 @@ A chilling account of an aasimar Harper's final tendays in the cursed lands.
 ## Usage
 
 - Reading the book grants the following inspiration:
-  - [Blessed's Final Rest](https://bg3.wiki/wiki/Acolyte#Blessed's_Final_Rest) ([Acolyte](https://bg3.wiki/wiki/Acolyte) backgrounds)
-  - [Snuffed Spark](https://bg3.wiki/wiki/Sage#Snuffed_Spark) ([Sage](https://bg3.wiki/wiki/Sage) backgrounds)
+  - [Blessed's Final Rest](../../backgrounds/acolyte.md) ([Acolyte](../../backgrounds/acolyte.md) backgrounds)
+  - [Snuffed Spark](../../backgrounds/sage.md) ([Sage](../../backgrounds/sage.md) backgrounds)
 
 ## Text
 
 *Day 2 of Darkness*
 
-I stood calm as Ketheric uttered his final curse and then withered. As my fellow Harpers dragged his putrid corpse from the [battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), I allowed myself to feel relief, even solace. A wrong had been righted, an evil thwarted. Victory had come - but I had yet to know its true cost.
+I stood calm as Ketheric uttered his final curse and then withered. As my fellow Harpers dragged his putrid corpse from the [battlefield](../../locations/ruined-battlefield.md), I allowed myself to feel relief, even solace. A wrong had been righted, an evil thwarted. Victory had come - but I had yet to know its true cost.
 
-The [darkness shrouded the land like a vast cloak](https://bg3.wiki/wiki/Shadow_Curse). It began as a chill, as if the Claw of Winter had gripped us. Within hours, every breath was a dagger piercing my throat. I hungered for air like a wolf hungers for meat - yet I could still get my fill, thanks to my armour. Would that the men and women of Reithwin had been so well-equipped. One by one they fell, only to rise as shadows of themselves, intent on extinguishing all light, and all life.
+The [darkness shrouded the land like a vast cloak](../../lore/shadow-curse.md). It began as a chill, as if the Claw of Winter had gripped us. Within hours, every breath was a dagger piercing my throat. I hungered for air like a wolf hungers for meat - yet I could still get my fill, thanks to my armour. Would that the men and women of Reithwin had been so well-equipped. One by one they fell, only to rise as shadows of themselves, intent on extinguishing all light, and all life.
 
 The shadows hang less heavy in this place. It still takes some effort to fill my lungs, but better to expend effort than to unite with darkness. My traps should keep me safe - or at least, safe enough.
 
@@ -60,7 +60,7 @@ Tomorrow I search, and not just for food and drink. I might find a scroll, or an
 
 It's a particular loneliness, in these shadows. Corvin shows great affection when I call him, even as he suffers. Those few minutes are at least some comfort, for us both.
 
-It is remarkably still in here, and even stiller *out there*. I have found a few scrolls and books near the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), as well as some scattered artefacts, but they hold nothing for me. The only answers call out from within the House itself, where I dare not enter. I hear the moans of the anguished, the shouts of the cruel. There are those who make their home in the shadows, but I am no less alone for them.
+It is remarkably still in here, and even stiller *out there*. I have found a few scrolls and books near the [House of Healing](../../locations/house-of-healing.md), as well as some scattered artefacts, but they hold nothing for me. The only answers call out from within the House itself, where I dare not enter. I hear the moans of the anguished, the shouts of the cruel. There are those who make their home in the shadows, but I am no less alone for them.
 
 *Day 26 of Darkness*
 
@@ -68,6 +68,6 @@ I called on Corvin yet again, but I cannot bear his torment. Nor can I bear my o
 
 ## Notes
 
-- Ketheric's death happened a hundred years before [the events of Baldur's Gate 3](https://bg3.wiki/wiki/Timeline), placing the events described in [Olam's](https://bg3.wiki/wiki/Olam) Journal some time in the 1300s
+- Ketheric's death happened a hundred years before [the events of Baldur's Gate 3](../../lore/timeline.md), placing the events described in [Olam's](../../creatures/olam.md) Journal some time in the 1300s
 - See also:
-  - [Research Notes (House of Healing)](https://bg3.wiki/wiki/Research_Notes_(House_of_Healing))
+  - [Research Notes (House of Healing)](research-notes-house-of-healing.md)

@@ -17,14 +17,14 @@ uids:
 
 # Illasera, the First
 
-**Illasera, the First** is a [cryptic note](https://bg3.wiki/wiki/Orin%27s_Ritual_Note) written by [Orin](https://bg3.wiki/wiki/Orin).
+**Illasera, the First** is a [cryptic note](orins-ritual-note.md) written by [Orin](../../creatures/orin.md).
 
 A note found on the corpse of a woman underneath the Open Hand Temple.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A note found on the corpse of a woman underneath the Open Hand Temple.
 
 ## Where to find
 
-- On the corpse of [Penela Lumpensicks](https://bg3.wiki/wiki/Penela_Lumpensicks) in the [cave underneath the Open Hand Temple](https://bg3.wiki/wiki/Under_Temple_Cave_Area) at X: 64 Y: -1028
+- On the corpse of [Penela Lumpensicks](../../creatures/penela-lumpensicks.md) in the [cave underneath the Open Hand Temple](../../locations/open-hand-temple-underground-area.md) at X: 64 Y: -1028
 
 ## Text
 

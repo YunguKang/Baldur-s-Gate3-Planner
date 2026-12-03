@@ -62,12 +62,12 @@ Duration: 3 turns
 
 ## Where to find
 
-- Sold by various merchants throughout the game with [Utility Potion Table](https://bg3.wiki/wiki/Utility_Potion_Table); examples of merchants selling this item include:
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+- Sold by various merchants throughout the game with [Utility Potion Table](../tables/utility-potion-table.md); examples of merchants selling this item include:
+  - [Cyrel](../../creatures/cyrel.md) in the [Risen Road Toll House](../../locations/the-risen-road.md)
   - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)
 - In the Harper cache hidden beneath the Scuffed Rock on the [Ravaged Beach](../../locations/ravaged-beach.md) at X: 141 Y: 280
-- Carried by some [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature))
+- Carried by some [Mind Flayers](../../creatures/mind-flayer-creature.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining any [Salt](../../core-rules/alchemy.md) with [Ashes of Hyena Ear](../other/ashes-of-hyena-ear.md), which are procured from [Hyena Ear](../other/hyena-ear.md))
 
 ## Notes

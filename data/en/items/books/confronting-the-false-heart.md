@@ -19,13 +19,13 @@ uids:
 
 **Confronting the False Heart** warns against self-deception, suggesting that silence can be the cure.
 
-Has the exact same text as [Forging Success](https://bg3.wiki/wiki/Forging_Success).
+Has the exact same text as [Forging Success](forging-success.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -34,7 +34,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by [Mirie](https://bg3.wiki/wiki/Mirie) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief)
+- Carried by [Mirie](../../creatures/mirie.md) in the [House of Grief](../../locations/house-of-grief.md)
 
 ## Text
 

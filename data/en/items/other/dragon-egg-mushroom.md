@@ -33,4 +33,4 @@ It's unclear whether the beautiful patterns on these mushrooms are the result of
 ## Where to find
 
 - Found throughout the game
-- Sold by various [merchants](../../core-rules/traders.md) throughout the game including, [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game including, [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

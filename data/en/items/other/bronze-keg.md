@@ -14,13 +14,13 @@ wiki_categories:
 
 # Bronze Keg
 
-**Bronze Keg** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Bronze Keg** is a common [Miscellaneous](miscellaneous.md) Item.
 
 Unidentifiable bits of food are dried into the spigot affixed to this large pot.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp

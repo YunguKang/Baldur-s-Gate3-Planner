@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Flesh to Stone
 
-A Scroll of Flesh to Stone is a single-use scroll that allows the user to cast [Flesh to Stone](https://bg3.wiki/wiki/Flesh_to_Stone) as an action.
+A Scroll of Flesh to Stone is a single-use scroll that allows the user to cast [Flesh to Stone](../../spells/level-6/flesh-to-stone.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

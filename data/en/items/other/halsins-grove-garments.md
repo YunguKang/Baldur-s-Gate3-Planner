@@ -20,13 +20,13 @@ uids:
 
 # Halsin's Grove Garments
 
-**Halsin's Grove Garments** are a common set of [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Halsin's Grove Garments** are a common set of [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Feeling the fabric, the strangest feeling occurs: your thumbs brush sun-dappled leaves, skim the water of a creek, tangle in the fur of some panting animal, heat and breath.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -35,4 +35,4 @@ Feeling the fabric, the strangest feeling occurs: your thumbs brush sun-dappled 
 
 ## Where to find
 
-- [Halsin's](https://bg3.wiki/wiki/Halsin) starting camp clothing
+- [Halsin's](../../creatures/halsin.md) starting camp clothing

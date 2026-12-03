@@ -17,13 +17,13 @@ uids:
 
 # Vase (Clutter)
 
-**Vase** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Vase** is a common [Miscellaneous](miscellaneous.md) Item.
 
 While plain, this vase has a glazed finish, giving it a luxurious sheen.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -31,8 +31,8 @@ While plain, this vase has a glazed finish, giving it a luxurious sheen.
 
 ## Where to find
 
-- Found on a shelf in Stelmane's Private Room in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City). X: 66 Y: -14
+- Found on a shelf in Stelmane's Private Room in the [Elfsong Tavern](../../locations/elfsong-tavern.md) in the [Lower City](../../locations/lower-city.md). X: 66 Y: -14
 
 ## Notes
 
-Unlike the significantly more common container [Vase](https://bg3.wiki/wiki/Vase), this item cannot be used to store items.
+Unlike the significantly more common container [Vase](vase.md), this item cannot be used to store items.

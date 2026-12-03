@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Ray of Enfeeblement
 
-**Scroll of Ray of Enfeeblement** is a single-use scroll that allows the user to cast [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement) as an action.
+**Scroll of Ray of Enfeeblement** is a single-use scroll that allows the user to cast [Ray of Enfeeblement](../../spells/level-2/ray-of-enfeeblement.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,23 +31,23 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Feeble](https://bg3.wiki/wiki/Feeble)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Inflicts [Feeble](../../conditions/feeble.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Feeble
 
-**[Feeble](https://bg3.wiki/wiki/Feeble)**
+**[Feeble](../../conditions/feeble.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md)
 
-- Deal only half damage with weapon attacks that use [Strength](https://bg3.wiki/wiki/Strength). At the end of each turn, the affected creature can make a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+- Deal only half damage with weapon attacks that use [Strength](../../core-rules/abilities/strength.md). At the end of each turn, the affected creature can make a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to end this condition.
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- Reward for successfully opening the [Book of Dead Gods](https://bg3.wiki/wiki/Book_of_Dead_Gods)
+- Reward for successfully opening the [Book of Dead Gods](../books/book-of-dead-gods.md)

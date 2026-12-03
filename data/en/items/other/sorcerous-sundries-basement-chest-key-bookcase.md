@@ -14,7 +14,7 @@ wiki_categories:
 
 # Sorcerous Sundries Basement Chest Key (Bookcase)
 
-[Sorcerous Sundries Basement Chest Key](https://bg3.wiki/wiki/Sorcerous_Sundries_Basement_Chest_Key) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+[Sorcerous Sundries Basement Chest Key](../../disambiguation/sorcerous-sundries-basement-chest-key.md) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- In Tolna Tome Monger's office in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), in the half-round bookcase at X: 17 Y: -73.
+- In Tolna Tome Monger's office in [Sorcerous Sundries](../../locations/sorcerous-sundries.md), in the half-round bookcase at X: 17 Y: -73.
 
 ## Usage
 
-- There are two keys with identical labels. This one unlocks the wooden chest at X: 371 Y: 1011 in the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault).
+- There are two keys with identical labels. This one unlocks the wooden chest at X: 371 Y: 1011 in the [Sorcerous Vault](../../locations/sorcerous-vault.md).

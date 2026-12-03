@@ -17,14 +17,14 @@ uids:
 
 # Circus of the Last Days: Employees
 
-A ledger with details on the current employees of the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+A ledger with details on the current employees of the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Lucretious](https://bg3.wiki/wiki/Lucretious)
+- [Books](../../lore/books.md)
+- Author: [Lucretious](../../creatures/lucretious.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,20 +32,20 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a chest in [Lucretious'](https://bg3.wiki/wiki/Lucretious) tent in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+- In a chest in [Lucretious'](../../creatures/lucretious.md) tent in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
 
 ## Text
 
 [A ledger containing all past and current circus employees. It's written in a dark brown ink that looks suspiciously like blood.]
 
-[Akabi](https://bg3.wiki/wiki/Akabi): Tried to trap and rob us in a demiplane. Bound him in a chamber pot until he freed us - lasted less than an hour. 110 years.
+[Akabi](../../creatures/akabi.md): Tried to trap and rob us in a demiplane. Bound him in a chamber pot until he freed us - lasted less than an hour. 110 years.
 
-[Zethino](https://bg3.wiki/wiki/Zethino): Appeared in my tent in the dead of night asking for a job. Agreed on the condition she let me sleep. She obliged.
+[Zethino](../../creatures/zethino.md): Appeared in my tent in the dead of night asking for a job. Agreed on the condition she let me sleep. She obliged.
 
-[Zara the Mummy](https://bg3.wiki/wiki/Zara): Showed up one day selling face-paints. Said nothing. Asked nothing.
+[Zara the Mummy](../../creatures/zara.md): Showed up one day selling face-paints. Said nothing. Asked nothing.
 
-[Popper](https://bg3.wiki/wiki/Popper): Caught him pickpocketing. The little minx tried to sell me what he'd just nicked. Hired him on the spot.
+[Popper](../../creatures/popper.md): Caught him pickpocketing. The little minx tried to sell me what he'd just nicked. Hired him on the spot.
 
-[Fred](https://bg3.wiki/wiki/Fred)/[Paramidious](https://bg3.wiki/wiki/Paramidious) (I forget which is which): 'Borrowed' from a hag. Excellent cleaners. 25 years.
+[Fred](../../creatures/fred.md)/[Paramidious](../../creatures/paramidious.md) (I forget which is which): 'Borrowed' from a hag. Excellent cleaners. 25 years.
 
-[Boney](https://bg3.wiki/wiki/Boney)/[Stoney](https://bg3.wiki/wiki/Stoney): Elemental Plane of Earth. Rescued them from an angry mob. Something about 'wonky lines'. No time debt - just a portion of their commissions.
+[Boney](../../creatures/boney.md)/[Stoney](../../creatures/stoney.md): Elemental Plane of Earth. Rescued them from an angry mob. Something about 'wonky lines'. No time debt - just a portion of their commissions.

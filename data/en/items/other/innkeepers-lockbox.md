@@ -28,7 +28,7 @@ This chest's fire-hardened wood and thick iron reinforcements offer exceptional 
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity:
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -37,10 +37,10 @@ This chest's fire-hardened wood and thick iron reinforcements offer exceptional 
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
 ## Where to find
 
-- Next to the bar at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -80 Y: 139
+- Next to the bar at [Last Light Inn](../../locations/last-light-inn.md) at X: -80 Y: 139

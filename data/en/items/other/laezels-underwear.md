@@ -18,13 +18,13 @@ uids:
 
 # Lae'zel's Underwear
 
-**Lae'zel's Underwear** is a common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear). According to Lae'zel, the under-harnesses are used for strapping oneself onto a red dragon.
+**Lae'zel's Underwear** is a common [Underwear](../../equipment/other/camp-clothing.md). According to Lae'zel, the under-harnesses are used for strapping oneself onto a red dragon.
 
 Built for function rather than fun.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Built for function rather than fun.
 
 ## Where to find
 
-- [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) starting underwear
+- [Lae'zel's](../../creatures/laezel.md) starting underwear
 
 ## Notes
 

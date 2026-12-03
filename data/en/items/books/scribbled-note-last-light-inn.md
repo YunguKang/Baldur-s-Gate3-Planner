@@ -19,13 +19,13 @@ uids:
 
 > See also: [Scribbled Note (disambiguation)](https://bg3.wiki/wiki/Scribbled_Note_(disambiguation))
 
-**Scribbled Note** is written by an unknown visitor who stayed at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+**Scribbled Note** is written by an unknown visitor who stayed at [Last Light Inn](../../locations/last-light-inn.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -34,7 +34,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Beneath a loose plank in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) X: -78 Y: 155
+- Beneath a loose plank in [Last Light Inn](../../locations/last-light-inn.md) X: -78 Y: 155
 
 ## Text
 
@@ -42,11 +42,11 @@ A plain, unadorned note.
 
 How much longer must I languish here? I'd hoped to be in Baldur's Gate a tenday ago, but that blasted tollhouse keeper won't accept my papers. When father hears about this, he'll be furious.
 
-There's something odd about this village. People skulk around like they've something to hide; the shrines to the [Moonmaiden](https://bg3.wiki/wiki/Sel%C3%BBne) seem ill-tended and barren. I'd hoped to learn more about [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), the village's leader, but talk of him seems to put people on edge.
+There's something odd about this village. People skulk around like they've something to hide; the shrines to the [Moonmaiden](../../creatures/selune.md) seem ill-tended and barren. I'd hoped to learn more about [Ketheric Thorm](../../creatures/ketheric-thorm.md), the village's leader, but talk of him seems to put people on edge.
 
 I'm not sure I can bear another hour in this loathsome place.
 
 ## Notes
 
-- As the note was written before the [shadow curse](https://bg3.wiki/wiki/Shadow_curse) befell [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), this note [must be over 100 years old](https://bg3.wiki/wiki/Timeline).
-- The author's awareness of the "ill-tended and barren" shrines points to this note possibly having been written after [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) renounced [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) and began following [Shar](https://bg3.wiki/wiki/Shar).
+- As the note was written before the [shadow curse](../../lore/shadow-curse.md) befell [Reithwin Town](../../locations/reithwin-town.md), this note [must be over 100 years old](../../lore/timeline.md).
+- The author's awareness of the "ill-tended and barren" shrines points to this note possibly having been written after [Ketheric Thorm](../../creatures/ketheric-thorm.md) renounced [Selûne](../../creatures/selune.md) and began following [Shar](../../creatures/shar.md).

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Blindness
 
-Scroll of Blindness is a single-use scroll that allows the user to cast [Blindness](https://bg3.wiki/wiki/Blindness) as an action.
+Scroll of Blindness is a single-use scroll that allows the user to cast [Blindness](../../spells/level-2/blindness.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,22 +31,22 @@ Scroll of Blindness is a single-use scroll that allows the user to cast [Blindne
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Blindness](https://bg3.wiki/wiki/Blindness_(condition))
+- Inflicts [Blindness](../../conditions/blindness-condition.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Blindness
 
-**[Blindness](https://bg3.wiki/wiki/Blindness_(condition))**
+**[Blindness](../../conditions/blindness-condition.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- At the end of each turn, the affected creature rolls a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against the [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) of the caster. If successful, the condition is removed.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
+- At the end of each turn, the affected creature rolls a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) against the [Spell Save DC](../../core-rules/dice-rolls.md) of the caster. If successful, the condition is removed.
 
 ## Where to find
 

@@ -29,7 +29,7 @@ Built to house large items - in the case of the Dalelands, usually a hearty leg 
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -38,7 +38,7 @@ Built to house large items - in the case of the Dalelands, usually a hearty leg 
 
 ## Where to find
 
-- On the ground floor of the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse)
+- On the ground floor of the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md)
 
 ## Notes
 

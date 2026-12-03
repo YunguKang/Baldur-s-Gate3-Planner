@@ -23,7 +23,7 @@ This sanctioned record has yellowed with time, yet the text inked upon it is sti
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Luna Shorn
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ This sanctioned record has yellowed with time, yet the text inked upon it is sti
 
 ## Where to find
 
-- On a wooden trunk in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: -38 Y: -16
+- On a wooden trunk in the [Ruined Battlefield](../../locations/ruined-battlefield.md) at X: -38 Y: -16
 
 ## Text
 
@@ -50,7 +50,7 @@ CE: 'Occupation.'
 
 DT: 'Farmer, ma'am. Potatoes.'
 
-CE: 'A farmer. Hm. [PAUSE] How many guards has [Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) stationed at the south wall, Dahl Timber?'
+CE: 'A farmer. Hm. [PAUSE] How many guards has [Thorm](../../creatures/ketheric-thorm.md) stationed at the south wall, Dahl Timber?'
 
 DT: 'What do you mean, south wall?'
 

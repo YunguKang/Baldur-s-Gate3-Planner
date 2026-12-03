@@ -38,11 +38,11 @@ WARNING: Extremely powerful knowledge. May include curses.
 
 The first character who reads the book receives the following effects:
 
-- [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering), which lowers their Constitution score. This can be cured with [Remove Curse](../../spells/level-3/remove-curse.md) or [Greater Restoration](../../spells/level-5/greater-restoration.md).
+- [Tharchiate Withering](../../conditions/tharchiate-withering.md), which lowers their Constitution score. This can be cured with [Remove Curse](../../spells/level-3/remove-curse.md) or [Greater Restoration](../../spells/level-5/greater-restoration.md).
 - [The Tharchiate Codex: Blessing](../../features/passive/the-tharchiate-codex-blessing.md), which applies [Tharchiate Vigour](../../conditions/tharchiate-vigour.md) (20 [temporary hit points](../../core-rules/hit-points.md)) automatically after every [long rest](../../core-rules/resting.md), once the curse is removed.
 - The reader may reopen the [Necromancy of Thay](necromancy-of-thay.md) to gain the [Danse Macabre](../../spells/level-5/danse-macabre.md) feature, allowing them to summon 4 ghouls once per long rest.
   - The reader must make a [DC](../../core-rules/dice-rolls.md) 20 [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) when learning Danse Macabre. A failed save does not prevent them from learning Danse Macabre, but they become cursed with [Baleful Knowledge](../../conditions/baleful-knowledge.md), which can be cured with Remove Curse or Greater Restoration.
-- [Astarion](../../creatures/astarion.md) can learn the meaning of his scars without the help of [Raphael](https://bg3.wiki/wiki/Raphael) by reading both the *Tharchiate Codex* and the *Necromancy of Thay*.
+- [Astarion](../../creatures/astarion.md) can learn the meaning of his scars without the help of [Raphael](../../creatures/raphael.md) by reading both the *Tharchiate Codex* and the *Necromancy of Thay*.
 
 ## Text
 
@@ -61,5 +61,5 @@ To look upon the Necromancy of [Thay](https://forgottenrealms.fandom.com/wiki/Th
 - Tharchiate Vigour is lost upon [respeccing](../../creatures/withers.md) with [Withers](../../creatures/withers.md) until the next long rest.
   - Since the game engine [overwrites temporary hit points](../../core-rules/hit-points.md) instead of keeping the highest amount, [Tharchiate Vigour](../../conditions/tharchiate-vigour.md) can easily be lost to smaller temporary sources. Passive or recurring triggers – such as those from the [Potent Robe](../../equipment/armour/potent-robe.md), [Dark One's Blessing](../../features/passive/dark-ones-blessing.md), or [Armour of Agathys](../../spells/level-1/armour-of-agathys.md) – will replace the 20 temporary hit points from Tharchiate Vigour as soon as they activate.
 - The party can learn that this book is needed to unlock the full potential of the *Necromancy of Thay* through one of two means:
-  - With the help of [Gale](https://bg3.wiki/wiki/Gale) and [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) at [Sorcerous Sundries](../../locations/sorcerous-sundries.md) in the [Lower City](../../locations/lower-city.md)
-  - By paying [Mystic Carrion](../../creatures/mystic-carrion.md) in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) a 1500 gp fee
+  - With the help of [Gale](../../creatures/gale.md) and [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) at [Sorcerous Sundries](../../locations/sorcerous-sundries.md) in the [Lower City](../../locations/lower-city.md)
+  - By paying [Mystic Carrion](../../creatures/mystic-carrion.md) in [Philgrave's Mansion](../../locations/philgraves-mansion.md) a 1500 gp fee

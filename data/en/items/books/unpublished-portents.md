@@ -14,13 +14,13 @@ wiki_categories:
 
 # Unpublished Portents
 
-The author of **Unpublished Portents** suggests that the disappearance of fog in [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks) and [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) is an omen.
+The author of **Unpublished Portents** suggests that the disappearance of fog in [Grey Harbour](../../locations/grey-harbour-docks.md) and [Baldur's Gate](../../locations/baldurs-gate.md) is an omen.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Katie Lowlochden
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a row of books in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -275 Y: 10
+- In a row of books in the [House of Grief](../../locations/house-of-grief.md) at X: -275 Y: 10
 
 ## Text
 

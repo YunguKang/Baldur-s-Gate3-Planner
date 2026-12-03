@@ -20,13 +20,13 @@ uids:
 
 # Scrap and Shrapnel Grenade
 
-**Scrap and Shrapnel Grenade** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action.
+**Scrap and Shrapnel Grenade** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action.
 
 A makeshift grenade that unleashes a storm of scrap metal upon detonation.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -35,25 +35,25 @@ A makeshift grenade that unleashes a storm of scrap metal upon detonation.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) a bomb that explodes on impact and deals 1 [Piercing](https://bg3.wiki/wiki/Piercing) damage
+- [Throw](../../features/actions/throw.md) a bomb that explodes on impact and deals 1 [Piercing](../../core-rules/damage-types/piercing.md) damage
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
-  - Inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding)
+  - Inflicts [Bleeding](../../conditions/bleeding.md)
     - Duration: 1 turn
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 1 turn
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## Where to find
 
-- Carried by [Blunder Bob](https://bg3.wiki/wiki/Blunder_Bob), [Two-Toes Rischer](https://bg3.wiki/wiki/Two-Toes_Rischer), [Bert Adams](https://bg3.wiki/wiki/Bert_Adams)
-- Sold by [Glynda Oltower](https://bg3.wiki/wiki/Glynda_Oltower)
-- On the deck of the boat on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) at X: -214 Y: 133
+- Carried by [Blunder Bob](../../creatures/blunder-bob.md), [Two-Toes Rischer](../../creatures/two-toes-rischer.md), [Bert Adams](../../creatures/bert-adams.md)
+- Sold by [Glynda Oltower](../../creatures/glynda-oltower.md)
+- On the deck of the boat on the [Western Beach](../../locations/western-beach.md) at X: -214 Y: 133

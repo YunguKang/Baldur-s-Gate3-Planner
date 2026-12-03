@@ -17,7 +17,7 @@ uids:
 
 # Deadly Dress Shoes
 
-**Deadly Dress Shoes** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Deadly Dress Shoes** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 The vivid purple design of these shoes was inspired by the dissolving effect certain poisons have on the body.
 
@@ -31,4 +31,4 @@ The vivid purple design of these shoes was inspired by the dissolving effect cer
 
 ## Where to find
 
-- Available only to [Minthara](https://bg3.wiki/wiki/Minthara) in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only to [Minthara](../../creatures/minthara.md) in the [epilogue](../../quests/acts/epilogue.md)

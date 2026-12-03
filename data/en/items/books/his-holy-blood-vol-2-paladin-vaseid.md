@@ -17,13 +17,13 @@ uids:
 
 # His Holy Blood, Vol. 2, Paladin Vaseid
 
-**His Holy Blood, Vol. 2, Paladin Vaseid** records a search for the [Blood of Lathander](https://bg3.wiki/wiki/Blood_of_Lathander).
+**His Holy Blood, Vol. 2, Paladin Vaseid** records a search for the [Blood of Lathander](../../equipment/weapons/the-blood-of-lathander.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,18 +32,18 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Behind a locked door near the main entrance of the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 82 Y: 46
+- Behind a locked door near the main entrance of the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 82 Y: 46
 
 ## Text
 
 [This missal charts an expedition to find a lost relic called The Blood of Lathander.]
 
-While mine eyes remain unscorched, we have made great progress in finding His lost Blood. After many suns of searching, I pen this entry as our gaze lies upon a [Sharran](https://bg3.wiki/wiki/Shar) outpost, nestled among the valleys of the [Chionthar](https://bg3.wiki/wiki/River_Chionthar).
+While mine eyes remain unscorched, we have made great progress in finding His lost Blood. After many suns of searching, I pen this entry as our gaze lies upon a [Sharran](../../creatures/shar.md) outpost, nestled among the valleys of the [Chionthar](../../locations/river-chionthar.md).
 
-We know the Sharrans hold the Blood - they dropped a cargo trunk during transport one eve, and its lid slipped open. 'Twas only a moment, but my shining adherents, what a *moment* it was. The entire riverbank aflame with a soothing radiance - the same rosy light of a summer dawn. I could practically hear his morning song bouncing between the valley walls. We advance upon those heretic nightbringers at the first [light of dawn](https://bg3.wiki/wiki/Lathander) tomorrow and shall leave naught but ashes in our wake.
+We know the Sharrans hold the Blood - they dropped a cargo trunk during transport one eve, and its lid slipped open. 'Twas only a moment, but my shining adherents, what a *moment* it was. The entire riverbank aflame with a soothing radiance - the same rosy light of a summer dawn. I could practically hear his morning song bouncing between the valley walls. We advance upon those heretic nightbringers at the first [light of dawn](../../creatures/lathander.md) tomorrow and shall leave naught but ashes in our wake.
 
 ## Notes
 
 - See also:
-  - [His Holy Blood, Vol. 1, Dawnmaster Dovaer](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._1,_Dawnmaster_Dovaer)
-  - [His Holy Blood, Vol. 3, Dawnmaster Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._3,_Dawnmaster_Vaseid)
+  - [His Holy Blood, Vol. 1, Dawnmaster Dovaer](his-holy-blood-vol-1-dawnmaster-dovaer.md)
+  - [His Holy Blood, Vol. 3, Dawnmaster Vaseid](his-holy-blood-vol-3-dawnmaster-vaseid.md)

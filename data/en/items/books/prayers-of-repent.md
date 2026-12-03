@@ -17,13 +17,13 @@ uids:
 
 # Prayers of Repent
 
-**Prayers of Repent** is a collection of prayers asking [Ilmater](https://bg3.wiki/wiki/Ilmater) for forgiveness.
+**Prayers of Repent** is a collection of prayers asking [Ilmater](../../creatures/ilmater.md) for forgiveness.
 
 A book of repentful prayers. Sin is like spicy food - too much of it makes you wish for the favour of higher powers.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A book of repentful prayers. Sin is like spicy food - too much of it makes you w
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -90 Y: 1
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -90 Y: 1
 
 ## Text
 

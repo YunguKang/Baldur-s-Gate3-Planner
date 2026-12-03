@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Otto's Irresistible Dance
 
-A Scroll of Otto's Irresistible Dance is a single-use scroll that allows the user to cast [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance) as an action.
+A Scroll of Otto's Irresistible Dance is a single-use scroll that allows the user to cast [Otto's Irresistible Dance](../../spells/level-6/ottos-irresistible-dance.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

@@ -14,21 +14,21 @@ wiki_categories:
 
 # Dorghan's Diary
 
-Dorghan's Diary is a common [Book](https://bg3.wiki/wiki/Books).
+Dorghan's Diary is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Dorghan](https://bg3.wiki/wiki/Dorghan)
+- [Books](../../lore/books.md)
+- Author: [Dorghan](../../creatures/dorghan.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- On [Dorghan's](https://bg3.wiki/wiki/Dorghan) corpse in the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal)
+- On [Dorghan's](../../creatures/dorghan.md) corpse in the [Temple of Bhaal](../../locations/bhaal-temple.md)
 
 ## Text
 
@@ -36,4 +36,4 @@ With all the patrons hurling within the hour of Horris' shift, I suspect foul pl
 
 ## Notes
 
-- This item is only on Dorghans's corpse if [Orin](https://bg3.wiki/wiki/Orin) has only disguised herself as one victim in Rivington at most.
+- This item is only on Dorghans's corpse if [Orin](../../creatures/orin.md) has only disguised herself as one victim in Rivington at most.

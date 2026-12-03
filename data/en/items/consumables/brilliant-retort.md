@@ -20,13 +20,13 @@ uids:
 
 # Brilliant Retort
 
-Brilliant Retort is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
+Brilliant Retort is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) on impact.
 
 All the bang and the boom of the original, but with an extra surprise.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.3 kg (0.6 lb)
@@ -35,25 +35,25 @@ All the bang and the boom of the original, but with an extra surprise.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a bomb that explodes on impact
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a bomb that explodes on impact
 
 ## When thrown
 
-[Bomb](https://bg3.wiki/wiki/Bomb_(Brilliant_Retort)) (Bonus Action)
+[Bomb](../../features/actions/bomb-brilliant-retort.md) (Bonus Action)
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
 ## Where to find
 
-- Rewarded by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) for [rescuing Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
+- Rewarded by [Barcus Wroot](../../creatures/barcus-wroot.md) for [rescuing Wulbren](../../quests/rescue-wulbren.md)
 
 ## Notes
 
-- This item is unique, and cannot be bought or crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
-- Upon obtaining it from Barcus, characters with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background are awarded with the [In the Palm of My Hand](https://bg3.wiki/wiki/Guild_Artisan#In_the_Palm_of_My_Hand) inspiration.
+- This item is unique, and cannot be bought or crafted via [Alchemy](../../core-rules/alchemy.md).
+- Upon obtaining it from Barcus, characters with the [Guild Artisan](../../backgrounds/guild-artisan.md) background are awarded with the [In the Palm of My Hand](../../backgrounds/guild-artisan.md) inspiration.
 
 ## Bugs
 
-- Brilliant Retort triggers the same scripting as a [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) does, which results in a second instance of damage being dealt when thrown or destroyed for a total of 6d4+18 [Force](https://bg3.wiki/wiki/Force) damage. This same scripting can also result in multiple instances of damage being triggered when the grenade object is destroyed by an attack with multiple damage sources. See [Smokepowder Bomb#bugs](https://bg3.wiki/wiki/Smokepowder_Bomb#bugs) for additional.
+- Brilliant Retort triggers the same scripting as a [Smokepowder Bomb](smokepowder-bomb.md) does, which results in a second instance of damage being dealt when thrown or destroyed for a total of 6d4+18 [Force](../../core-rules/damage-types/force.md) damage. This same scripting can also result in multiple instances of damage being triggered when the grenade object is destroyed by an attack with multiple damage sources. See [Smokepowder Bomb#bugs](smokepowder-bomb.md) for additional.

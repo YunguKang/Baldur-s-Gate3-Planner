@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Books](../../lore/books.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the mailbox of [The Lodge](https://bg3.wiki/wiki/The_Lodge) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -213 Y: -79
+- In the mailbox of [The Lodge](../../locations/the-lodge.md) in the [Lower City](../../locations/lower-city.md) at X: -213 Y: -79
 
 ## Text
 
-We are pleased to inform you that your thesis on the 'Study on the Representation of [Deep Gnomes](https://bg3.wiki/wiki/Deep_Gnome) in Mid-Century [Drow](https://bg3.wiki/wiki/Drow) Literature' has been approved for publication pending the below changes. -The Society of Brilliance.
+We are pleased to inform you that your thesis on the 'Study on the Representation of [Deep Gnomes](../../races/gnome.md) in Mid-Century [Drow](../../races/drow.md) Literature' has been approved for publication pending the below changes. -The Society of Brilliance.
 
 [Thirty-six pages of annotations follow.]

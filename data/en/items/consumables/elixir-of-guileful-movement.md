@@ -38,7 +38,7 @@ Though textured like half-frozen honey, this liquid flows as effortlessly as mer
 
 ## Condition: Elixir of Guileful Movement
 
-**[Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement_(condition))**
+**[Elixir of Guileful Movement](../../conditions/elixir-of-guileful-movement-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -49,4 +49,4 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Ochre Jelly](../other/suspension-of-ochre-jelly.md) (procured from [Ochre Jelly Slime](../other/ochre-jelly-slime.md)) and any [Sublimate](../../core-rules/alchemy.md).
-- Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.
+- Can be sold by any merchant that has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.

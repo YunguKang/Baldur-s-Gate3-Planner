@@ -23,7 +23,7 @@ This moth-eaten backpack is sticky with cobwebs.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This moth-eaten backpack is sticky with cobwebs.
 
 ## Where to find
 
-- In the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) next to the skeleton holding the [Spurred Band](https://bg3.wiki/wiki/Spurred_Band) at X: -494 Y: -367
+- In the [Whispering Depths](../../locations/whispering-depths.md) next to the skeleton holding the [Spurred Band](../../equipment/rings/spurred-band.md) at X: -494 Y: -367

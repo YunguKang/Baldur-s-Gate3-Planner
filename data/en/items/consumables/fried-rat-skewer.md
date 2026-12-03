@@ -21,14 +21,14 @@ uids:
 
 # Fried Rat Skewer
 
-**Fried Rat Skewer** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fried Rat Skewer** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Fried until crisp and covered with a mixture of garlic, lime and peppers.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 3
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 3
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -37,14 +37,14 @@ Fried until crisp and covered with a mixture of garlic, lime and peppers.
 
 # Variant
 
-**Fried Rat Skewer** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fried Rat Skewer** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 The mouth-watering smell wafting of these rats can't entirely get rid of the thought that your food might have been crawling through a sewer not long ago.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 3
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 3
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -53,14 +53,14 @@ The mouth-watering smell wafting of these rats can't entirely get rid of the tho
 
 # Variant
 
-**Fried Rat Skewer** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Fried Rat Skewer** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Succulent, crispy, and surprisingly tasty - as long as you don't think too hard about what it is you're eating.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 3
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 3
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -69,4 +69,4 @@ Succulent, crispy, and surprisingly tasty - as long as you don't think too hard 
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

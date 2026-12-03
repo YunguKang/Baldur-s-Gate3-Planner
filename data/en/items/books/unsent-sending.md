@@ -17,14 +17,14 @@ uids:
 
 # Unsent Sending
 
-**Unsent Sending** is an undelivered message from [Rion](https://bg3.wiki/wiki/Rion) to [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Unsent Sending** is an undelivered message from [Rion](../../creatures/rion.md) to [Jaheira](../../creatures/jaheira.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Rion](https://bg3.wiki/wiki/Rion)
+- [Notes](../../lore/notes.md)
+- Author: [Rion](../../creatures/rion.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -215 Y: -50
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -215 Y: -50
 
 ## Text
 
@@ -42,4 +42,4 @@ No. I *don't* know what to do. So come back and tell me, or I'll come find you. 
 
 ## Notes
 
-- This is a response to [Transcribed Sending](https://bg3.wiki/wiki/Transcribed_Sending).
+- This is a response to [Transcribed Sending](transcribed-sending.md).

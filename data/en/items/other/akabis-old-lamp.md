@@ -17,13 +17,13 @@ uids:
 
 # Akabi's Old Lamp
 
-**Akabi's Old Lamp** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Akabi's Old Lamp** is a common [Miscellaneous](miscellaneous.md) item.
 
 This lamp is empty, yet emanates the distinct smell of old socks.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This lamp is empty, yet emanates the distinct smell of old socks.
 
 ## Where to find
 
-Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)

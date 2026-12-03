@@ -23,13 +23,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Assassin's Blood** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties until [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Assassin's Blood** is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties until [Long Rest](../../core-rules/resting.md).
 
 This toxin, extracted from crimson flowers, has the colour and consistency of its namesake.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -38,18 +38,18 @@ This toxin, extracted from crimson flowers, has the colour and consistency of it
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Coat your active weapon with oil for Duration: 10 turns
-  - Inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned)
-    - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
-    - [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw): [DC](https://bg3.wiki/wiki/Difficulty_Class) 11 to negate
+  - Inflicts [Poisoned](../../conditions/poisoned.md)
+    - Duration: Until [long rest](../../core-rules/resting.md)
+    - [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md): [DC](../../core-rules/dice-rolls.md) 11 to negate
 
 ## Notes
 
-- Seemingly intended to appear on the skeleton carrying the [Sharran's Psalm](https://bg3.wiki/wiki/Sharran%27s_Psalm).
+- Seemingly intended to appear on the skeleton carrying the [Sharran's Psalm](../books/sharrans-psalm.md).
 - Table-top version of this item: [https://www.dndbeyond.com/equipment/assassins-blood-ingested](https://www.dndbeyond.com/equipment/assassins-blood-ingested)
 
 ## Bugs
 
-- The items description states that its effect is "Deal 1d12 [Poison](https://bg3.wiki/wiki/Poison) damage, halved if target succeeds a Constitution Saving Throw" in line with its Table-top counterpart, but in-game it only applies the basic [Poisoned](https://bg3.wiki/wiki/Poisoned) condition.
+- The items description states that its effect is "Deal 1d12 [Poison](../../core-rules/damage-types/poison.md) damage, halved if target succeeds a Constitution Saving Throw" in line with its Table-top counterpart, but in-game it only applies the basic [Poisoned](../../conditions/poisoned.md) condition.

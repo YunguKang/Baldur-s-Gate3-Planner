@@ -17,14 +17,14 @@ uids:
 
 # Threat from Mystic Carrion
 
-**Threat from Mystic Carrion** is letter given to the party if they defeat, but fail to permanently destroy, [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion).
+**Threat from Mystic Carrion** is letter given to the party if they defeat, but fail to permanently destroy, [Mystic Carrion](../../creatures/mystic-carrion.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Notes](../../lore/notes.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Appears in the party's inventory after defeating [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) and long resting without first destroying the [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Heart)[*verify*]
+- Appears in the party's inventory after defeating [Mystic Carrion](../../creatures/mystic-carrion.md) and long resting without first destroying the [Jar of Mystic Carrion's Heart](../other/jar-of-mystic-carrions-heart.md)[*verify*]
 
 ## Text
 

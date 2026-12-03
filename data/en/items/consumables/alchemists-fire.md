@@ -64,9 +64,9 @@ Duration: 3 turns
 ## Where to find
 
 - Sold by various [merchants](../../core-rules/traders.md) throughout the game, including:
-  - [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](../../locations/the-risen-road.md)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Brem](../../creatures/brem.md) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
+  - [Cyrel](../../creatures/cyrel.md) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)
   - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Fire Amber](../other/ashes-of-fire-amber.md) (procured from [Fire Amber](../other/fire-amber.md)) and any [Salt](../../core-rules/alchemy.md)
 - Carried by several enemies and found in various locations throughout the game
@@ -74,4 +74,4 @@ Duration: 3 turns
 ## Bugs
 
 - The shorter 1 turn duration [Burning](../../conditions/burning.md) effect applied by a [Fire](../../core-rules/surfaces/fire-surface.md) surface overwrites the longer 3 turn duration from the Alchemist's Fire itself. As a result, in most cases burning inflicted by Alchemist's Fire only lasts 1 turn.
-  - If the fire surface cannot be created for some reason (e.g. there is already a [Blood](https://bg3.wiki/wiki/Blood_(surface)) pool around the target), then the full 3 turn duration effect can be applied.
+  - If the fire surface cannot be created for some reason (e.g. there is already a [Blood](../../core-rules/surfaces/blood-surface.md) pool around the target), then the full 3 turn duration effect can be applied.

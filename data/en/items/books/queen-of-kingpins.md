@@ -17,13 +17,13 @@ uids:
 
 # Queen of Kingpins
 
-**Queen of Kingpins** describes the [The Guild](https://bg3.wiki/wiki/The_Guild) and [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene).
+**Queen of Kingpins** describes the [The Guild](../../lore/the-guild.md) and [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel) at X: 100 Y: -65
-- In a [Stack of Books](https://bg3.wiki/wiki/Stack_of_Books) in [The Counting House High Security Vaults](https://bg3.wiki/wiki/The_Counting_House#The_Counting_House_-_High_Security_Vaults) at X: -713 Y: 890
-- In a Mahogany Wardrobe on the top floor of [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) at X: -1242 Y: 976
+- On a bookshelf in [Nortale's Hostel](../../locations/nortales-hostel.md) at X: 100 Y: -65
+- In a [Stack of Books](../other/stack-of-books.md) in [The Counting House High Security Vaults](../../locations/the-counting-house.md) at X: -713 Y: 890
+- In a Mahogany Wardrobe on the top floor of [Szarr Palace](../../locations/szarr-palace.md) at X: -1242 Y: 976
 
 ## Text
 
-[Seems like the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) mercenary company has compiled a great deal of information on Nine Fingers and her crew, known as the 'Guild'. Some heavy named [Tusgront](https://bg3.wiki/wiki/Tusgront) guarding some entrance the Fist are intrigued by, in fact a very detailed account of the Guild's muscle, and, you note, a tide of derision from the Fist. Evidently they don't find Tusgront and criminals like him too bright. Not the sharpest scalpel in the surgeon kit. But Nine Fingers? Of her they write in sullen, fearful tones.]
+[Seems like the [Flaming Fist](../../lore/flaming-fist.md) mercenary company has compiled a great deal of information on Nine Fingers and her crew, known as the 'Guild'. Some heavy named [Tusgront](../../creatures/tusgront.md) guarding some entrance the Fist are intrigued by, in fact a very detailed account of the Guild's muscle, and, you note, a tide of derision from the Fist. Evidently they don't find Tusgront and criminals like him too bright. Not the sharpest scalpel in the surgeon kit. But Nine Fingers? Of her they write in sullen, fearful tones.]

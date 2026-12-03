@@ -17,13 +17,13 @@ uids:
 
 # Scaled Scions of Abeir
 
-**Scaled Scions of Abeir** describes the arrival of the [Dragonborn](https://bg3.wiki/wiki/Dragonborn) from [Abeir](https://bg3.wiki/wiki/Abeir) to [Toril](https://bg3.wiki/wiki/Toril) after [Ao](https://bg3.wiki/wiki/Ao) split the original combined world of Abeir-Toril in two.
+**Scaled Scions of Abeir** describes the arrival of the [Dragonborn](../../races/dragonborn.md) from [Abeir](../../lore/abeir.md) to [Toril](../../locations/toril.md) after [Ao](../../lore/deities/ao.md) split the original combined world of Abeir-Toril in two.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Cosomel Ixithir
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In a row of books in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) X: -95 Y: -78
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In a row of books in [Crimson Draughts](../../locations/crimson-draughts.md) X: -95 Y: -78
 
 ## Text
 

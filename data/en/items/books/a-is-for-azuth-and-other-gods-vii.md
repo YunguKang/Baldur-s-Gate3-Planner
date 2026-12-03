@@ -17,13 +17,13 @@ uids:
 
 # A is for Azuth, and other Gods VII
 
-**A is for Azuth, and other Gods VII** is part of a series of books about [deities](https://bg3.wiki/wiki/Deities).
+**A is for Azuth, and other Gods VII** is part of a series of books about [deities](../../lore/deities.md).
 
 A collection of children's rhymes about the gods Leira, Lliira, and Loviatar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ A collection of children's rhymes about the gods Leira, Lliira, and Loviatar.
 
 ## Where to find
 
-- Sold by [Mol](https://bg3.wiki/wiki/Mol)
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 15 Y: 362
+- Sold by [Mol](../../creatures/mol.md)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Blighted Village](../../meta/blighted-village.md) at X: 15 Y: 362
 
 ## Text
 
@@ -54,7 +54,7 @@ So find Her presence in festhalls;
 
 Do not give idleness a chance.
 
-[Loviatar's](https://bg3.wiki/wiki/Loviatar) pleasure is your pain,
+[Loviatar's](../../lore/deities.md) pleasure is your pain,
 
 Your scars an offering.
 
@@ -66,9 +66,9 @@ Can your devotion bring.
 
 The other books of this series are:
 
-- [A is for Azuth, and other Gods I](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_I)
-- [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
+- [A is for Azuth, and other Gods I](a-is-for-azuth-and-other-gods-i.md)
+- [A is for Azuth, and other Gods II](a-is-for-azuth-and-other-gods-ii.md)
+- [A is for Azuth, and other Gods III](a-is-for-azuth-and-other-gods-iii.md)
+- [A is for Azuth, and other Gods VI](a-is-for-azuth-and-other-gods-vi.md)
+- [A is for Azuth, and other Gods IX](a-is-for-azuth-and-other-gods-ix.md)
+- [A is for Azuth, and other Gods XI](a-is-for-azuth-and-other-gods-xi.md)

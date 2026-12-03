@@ -14,20 +14,20 @@ wiki_categories:
 
 # Mol's Eyepatch
 
-**Eyepatch** is a miscellaneous item. It is the eyepatch that belongs to [Mol](https://bg3.wiki/wiki/Mol).
+**Eyepatch** is a miscellaneous item. It is the eyepatch that belongs to [Mol](../../creatures/mol.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Balthazar's](https://bg3.wiki/wiki/Balthazar) laboratory at X: 693 Y: -111.
+- In the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Balthazar's](../../creatures/balthazar.md) laboratory at X: 693 Y: -111.
 
 ## Notes
 
-- Picking this item up advances [Find Mol](https://bg3.wiki/wiki/Find_Mol) and provides the [Amateur Optician](https://bg3.wiki/wiki/Urchin#Amateur_Optician) inspiration to party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background.
+- Picking this item up advances [Find Mol](../../quests/find-mol.md) and provides the [Amateur Optician](../../backgrounds/urchin.md) inspiration to party members with the [Urchin](../../backgrounds/urchin.md) background.
 - The eyepatch can be given back to Mol since Patch 7.

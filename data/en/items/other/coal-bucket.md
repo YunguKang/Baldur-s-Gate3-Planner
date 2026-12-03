@@ -14,17 +14,17 @@ wiki_categories:
 
 # Coal Bucket
 
-**Coal Bucket** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Coal Bucket** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Though scrubbed clean time and time again, this bucket's interior remains stained black.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Gained as a consolation prize from [Akabi](https://bg3.wiki/wiki/Akabi) for failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+Gained as a consolation prize from [Akabi](../../creatures/akabi.md) for failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)

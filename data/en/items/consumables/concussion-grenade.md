@@ -20,13 +20,13 @@ uids:
 
 # Concussion Grenade
 
-**Concussion Grenade** is a [grenade](https://bg3.wiki/wiki/Grenade) found in [Act Three](https://bg3.wiki/wiki/Act_Three). It explodes for a large amount of thunder damage.
+**Concussion Grenade** is a [grenade](grenades.md) found in [Act Three](../../quests/acts/act-three.md). It explodes for a large amount of thunder damage.
 
 Deals Fire and Thunder damage to nearby objects and knocks them back.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
 - Price: 10 gp
@@ -34,27 +34,27 @@ Deals Fire and Thunder damage to nearby objects and knocks them back.
 
 ### Effect
 
-- [Throw](https://bg3.wiki/wiki/Throw) a bomb that explodes on impact and deals 5d10+18 [Thunder](https://bg3.wiki/wiki/Thunder) damage
+- [Throw](../../features/actions/throw.md) a bomb that explodes on impact and deals 5d10+18 [Thunder](../../core-rules/damage-types/thunder.md) damage
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
-  - [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw): [DC](https://bg3.wiki/wiki/Difficulty_Class) 18 to halve the damage.
+  - [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md): [DC](../../core-rules/dice-rolls.md) 18 to halve the damage.
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Where to find
 
-- Summoned by [Grenade Impellers](https://bg3.wiki/wiki/Grenade_Impeller) in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress).
+- Summoned by [Grenade Impellers](../../world/grenade-impeller.md) in [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md).
 
 ## Notes
 
-- Gains [Quickly Ticking Mine](https://bg3.wiki/wiki/Quickly_Ticking_Mine) after being left on the ground for one turn. Picking up the grenade in this state will lead to it exploding in the owner's inventory at the start of the next turn.
-- Gains [Unstable Ballistics](https://bg3.wiki/wiki/Unstable_Ballistics) on [Tactician](https://bg3.wiki/wiki/Tactician) or [Honour Mode](https://bg3.wiki/wiki/Honour_Mode), causing them to explode immediately when interacted with.
-- Due to a script used in the `Item Template`, kills with this grenade *do not* reward [experience](https://bg3.wiki/wiki/Experience).
+- Gains [Quickly Ticking Mine](../../conditions/quickly-ticking-mine.md) after being left on the ground for one turn. Picking up the grenade in this state will lead to it exploding in the owner's inventory at the start of the next turn.
+- Gains [Unstable Ballistics](../../conditions/unstable-ballistics.md) on [Tactician](../../core-rules/difficulty.md) or [Honour Mode](../../core-rules/difficulty.md), causing them to explode immediately when interacted with.
+- Due to a script used in the `Item Template`, kills with this grenade *do not* reward [experience](../../core-rules/experience.md).
 - The explosion knocks targets back 4 m (13 ft) if they fail their saving throw. The knock back originates from the thrower's position, not the impact point of the grenade.
 
 ## Bugs
 
-- Due to an incorrectly coded `DealDamage()` functor, the explosion deals 5d10+9 [Thunder](https://bg3.wiki/wiki/Thunder) damage instead of half the listed tooltip damage.
-- Due to a peculiar `TargetConditions` entry, if a character with [Sculpt Spells](https://bg3.wiki/wiki/Sculpt_Spells) picks up and throws a Concussion Grenade, it will not deal any damage.
+- Due to an incorrectly coded `DealDamage()` functor, the explosion deals 5d10+9 [Thunder](../../core-rules/damage-types/thunder.md) damage instead of half the listed tooltip damage.
+- Due to a peculiar `TargetConditions` entry, if a character with [Sculpt Spells](../../features/passive/sculpt-spells.md) picks up and throws a Concussion Grenade, it will not deal any damage.

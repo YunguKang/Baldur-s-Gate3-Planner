@@ -17,14 +17,14 @@ uids:
 
 # Flaming Fist History
 
-**Flaming Fist History** is a welcome book for new [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) recruits.
+**Flaming Fist History** is a welcome book for new [Flaming Fist](../../lore/flaming-fist.md) recruits.
 
 A rousing welcome to new recruits to the Flaming Fist Mercenary Company.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Books](../../lore/books.md)
+- Author: [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A rousing welcome to new recruits to the Flaming Fist Mercenary Company.
 
 ## Where to find
 
-- On a bookshelf in [Wyrm's Rock Fortress'](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) barracks at X: -11 Y: 232
+- On a bookshelf in [Wyrm's Rock Fortress'](../../locations/wyrms-rock-fortress.md) barracks at X: -11 Y: 232
 
 ## Text
 
@@ -40,9 +40,9 @@ A rousing welcome to new recruits to the Flaming Fist Mercenary Company.
 
 Congratulations on your selection to the Flaming Fist Mercenary Company. The nature of our operation requires us to display a level of commitment, maturity, and teamwork that best represents the ideals of our founder, [Grand Duke Eltan](https://forgottenrealms.fandom.com/wiki/Eltan).
 
-Eltan's fierce leadership and unwavering commitment to justice shaped the [Flaming Fist](https://forgottenrealms.fandom.com/wiki/Flaming_Fist) into a formidable force against [Baldur's Gate's](https://bg3.wiki/wiki/Baldur%27s_Gate) criminal underbelly. Known for his strategic acumen and innovative tactics, Eltan moulded the Flaming Fist into the highly efficient and fearsome organisation it is today.
+Eltan's fierce leadership and unwavering commitment to justice shaped the [Flaming Fist](https://forgottenrealms.fandom.com/wiki/Flaming_Fist) into a formidable force against [Baldur's Gate's](../../locations/baldurs-gate.md) criminal underbelly. Known for his strategic acumen and innovative tactics, Eltan moulded the Flaming Fist into the highly efficient and fearsome organisation it is today.
 
-[A messy depiction of Duke Eltan appears beneath in an obvious attempt to obscure words that had been written beneath. You can make out a few: 'Iron', ['Sarevok'](https://bg3.wiki/wiki/Sarevok), ['crisis'](https://forgottenrealms.fandom.com/wiki/Iron_Crisis), among others.]
+[A messy depiction of Duke Eltan appears beneath in an obvious attempt to obscure words that had been written beneath. You can make out a few: 'Iron', ['Sarevok'](../../creatures/sarevok-anchev.md), ['crisis'](https://forgottenrealms.fandom.com/wiki/Iron_Crisis), among others.]
 
 Duke Eltan's spirit lives in us all as Flaming Fist soldiers. I am confident you will find this assignment professionally challenging and personally rewarding.
 

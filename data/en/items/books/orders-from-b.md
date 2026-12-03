@@ -17,14 +17,14 @@ uids:
 
 # Orders from B
 
-**Orders from B** is likely written by [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Orders from B** is likely written by [Balthazar](../../creatures/balthazar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Notes](../../lore/notes.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by a [Ghoul Scout](https://bg3.wiki/wiki/Ghoul_Scout) at the entrance of the Soft-Step Trial in [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) X: -751 Y: -760
+- Carried by a [Ghoul Scout](../../creatures/ghoul-scout.md) at the entrance of the Soft-Step Trial in [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) X: -751 Y: -760
 
 ## Text
 

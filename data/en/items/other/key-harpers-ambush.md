@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (Harpers' Ambush)
 
-Key (Harpers' Ambush) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (Harpers' Ambush) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- Lies on the roof of the same ruined house, next to a skeleton at X: -5 Y: -1 in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- Lies on the roof of the same ruined house, next to a skeleton at X: -5 Y: -1 in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md).
 
 ## Usage
 
-- Opens the wooden chest at X: -12 Y: -7 inside the ruined house with the [Hammergrim Mist Amulet](https://bg3.wiki/wiki/Hammergrim_Mist_Amulet) inside.
+- Opens the wooden chest at X: -12 Y: -7 inside the ruined house with the [Hammergrim Mist Amulet](../../equipment/amulets/hammergrim-mist-amulet.md) inside.

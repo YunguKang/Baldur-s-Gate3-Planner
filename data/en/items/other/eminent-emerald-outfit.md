@@ -21,13 +21,13 @@ uids:
 
 # Eminent Emerald Outfit
 
-**Eminent Emerald Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Eminent Emerald Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Each stitch not embellished with filigree and gold weave is gorgeous as the polished scales of a green dragon fully grown.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 30 gp

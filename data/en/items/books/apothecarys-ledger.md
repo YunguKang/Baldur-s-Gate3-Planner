@@ -23,8 +23,8 @@ A notebook with cultivation techniques for a variety of plants.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth)
+- [Books](../../lore/books.md)
+- Author: [Ilyn Toth](../../characters/ilyn-toth.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A notebook with cultivation techniques for a variety of plants.
 
 ## Where to find
 
-- In the [Apothecary](https://bg3.wiki/wiki/Blighted_Village#Apothecary) of the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 35 Y: 381
+- In the [Apothecary](../../meta/blighted-village.md) of the [Blighted Village](../../meta/blighted-village.md) at X: 35 Y: 381
 
 ## Text
 
@@ -40,4 +40,4 @@ A notebook with cultivation techniques for a variety of plants.
 
 ## Notes
 
-- Reading **Apothecary's Ledger** initiates the quest [Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar)
+- Reading **Apothecary's Ledger** initiates the quest [Search the Cellar](../../quests/search-the-cellar.md)

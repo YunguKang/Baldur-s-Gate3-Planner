@@ -17,13 +17,13 @@ uids:
 
 # Infernal Armoury
 
-**Infernal Armoury** is a [Book](https://bg3.wiki/wiki/Books).
+**Infernal Armoury** is a [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a shelf in [Helsik's Room](https://bg3.wiki/wiki/Devil%27s_Fee#Upper_floor) at the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -40 Y: 9
+- On a shelf in [Helsik's Room](../../locations/devils-fee.md) at the [Devil's Fee](../../locations/devils-fee.md) at X: -40 Y: 9
 
 ## Text
 
-['Infernal Arms': This tome details the various weapons and armour that can be found in the [Hells](https://bg3.wiki/wiki/Avernus), including their properties. The section on how to acquire them has been torn out.]
+['Infernal Arms': This tome details the various weapons and armour that can be found in the [Hells](../../locations/avernus.md), including their properties. The section on how to acquire them has been torn out.]

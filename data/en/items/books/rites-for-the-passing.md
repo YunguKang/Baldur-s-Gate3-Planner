@@ -17,13 +17,13 @@ uids:
 
 # Rites for the Passing
 
-**Rites for the Passing** contains death rites for followers of [Ilmater](https://bg3.wiki/wiki/Ilmater).
+**Rites for the Passing** contains death rites for followers of [Ilmater](../../creatures/ilmater.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) at X: 19 Y: -1006
+- In the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) at X: 19 Y: -1006
 
 ## Text
 

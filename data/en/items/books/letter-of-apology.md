@@ -17,13 +17,13 @@ uids:
 
 # Letter of Apology
 
-**Letter of Apology** suggests manifesting [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) to cleanse [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate).
+**Letter of Apology** suggests manifesting [Selûne](../../creatures/selune.md) to cleanse [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Dawnbringing Huang
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in [Lower City](https://bg3.wiki/wiki/Lower_City) X: -253 Y: -78, only if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was freed during [Act One](https://bg3.wiki/wiki/Act_One), causing the estate to be haunted.
+- In the mailbox of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) in [Lower City](../../locations/lower-city.md) X: -253 Y: -78, only if [Oskar Fevras](../../creatures/oskar-fevras.md) was freed during [Act One](../../quests/acts/act-one.md), causing the estate to be haunted.
 
 ## Text
 

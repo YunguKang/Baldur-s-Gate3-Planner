@@ -17,13 +17,13 @@ uids:
 
 # Fables of Faerûn II: The Daring Duergar
 
-**Fables of Faerûn II: The Daring Duergar** is part of a collection of fables on [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+**Fables of Faerûn II: The Daring Duergar** is part of a collection of fables on [Faerûn](../../locations/faerun.md).
 
 One of a series of thin tomes illustrating simple lessons to readers of all ages.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,15 +32,15 @@ One of a series of thin tomes illustrating simple lessons to readers of all ages
 
 ## Where to find
 
-- In the side building of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), at X: -82 Y: 597
+- In the side building of [Waukeen's Rest](../../locations/waukeens-rest.md), at X: -82 Y: 597
 
 ## Text
 
-In the deep city of [Gracklstugh](https://forgottenrealms.fandom.com/wiki/Gracklstugh) lived a young [duergar](https://bg3.wiki/wiki/Duergar) named Shull, who could conjure eerie whispers in his brothers' minds. Eager to develop his psionic powers and take over his clan, he asked the Godfather who could teach him further.
+In the deep city of [Gracklstugh](https://forgottenrealms.fandom.com/wiki/Gracklstugh) lived a young [duergar](../../races/dwarf.md) named Shull, who could conjure eerie whispers in his brothers' minds. Eager to develop his psionic powers and take over his clan, he asked the Godfather who could teach him further.
 
-'Cross the Darklake. On the south shore there is a chasm', said the Godfather. 'Within the chasm lives a rogue [mind flayer](https://bg3.wiki/wiki/Mind_flayer) called Ir. It will teach you all you must know.'
+'Cross the Darklake. On the south shore there is a chasm', said the Godfather. 'Within the chasm lives a rogue [mind flayer](../../races/mind-flayer.md) called Ir. It will teach you all you must know.'
 
-Shull's voyage was fraught with danger. He fended off [aboleths](https://forgottenrealms.fandom.com/wiki/Aboleth) and [cloakers](https://bg3.wiki/wiki/Cloaker) alike until he reached the mind flayer's chasm. Ir emerged from its hovel, tentacles writhing.
+Shull's voyage was fraught with danger. He fended off [aboleths](https://forgottenrealms.fandom.com/wiki/Aboleth) and [cloakers](../../races/cloaker.md) alike until he reached the mind flayer's chasm. Ir emerged from its hovel, tentacles writhing.
 
 'I am here to learn', Shull told it.
 
@@ -61,8 +61,8 @@ Said the Godfather, 'The lesson is complete'.
 ## Notes
 
 - See also:
-  - [Fables of Faerûn I: The Dimwitted Drow](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_I:_The_Dimwitted_Drow)
-  - [Fables of Faerûn III: The Enticing Elder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_III:_The_Enticing_Elder)
-  - [Fables of Faerûn IV: The Magnanimous Miner](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_IV:_The_Magnanimous_Miner)
-  - [Fables of Faerûn V: The Boy and the Beholder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_V:_The_Boy_and_the_Beholder)
-  - [Fables of Faerûn VI: The Cheerful Deep Gnome](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_VI:_The_Cheerful_Deep_Gnome)
+  - [Fables of Faerûn I: The Dimwitted Drow](fables-of-faerun-i-the-dimwitted-drow.md)
+  - [Fables of Faerûn III: The Enticing Elder](fables-of-faerun-iii-the-enticing-elder.md)
+  - [Fables of Faerûn IV: The Magnanimous Miner](fables-of-faerun-iv-the-magnanimous-miner.md)
+  - [Fables of Faerûn V: The Boy and the Beholder](fables-of-faerun-v-the-boy-and-the-beholder.md)
+  - [Fables of Faerûn VI: The Cheerful Deep Gnome](fables-of-faerun-vi-the-cheerful-deep-gnome.md)

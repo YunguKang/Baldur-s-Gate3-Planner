@@ -18,13 +18,13 @@ uids:
 
 # Dream Mist
 
-**Dream Mist** is a single-use [Consumable](https://bg3.wiki/wiki/Consumables) classified as a drug meant to incapacitate the user.
+**Dream Mist** is a single-use [Consumable](consumables.md) classified as a drug meant to incapacitate the user.
 
 Vaporous decoction that absolutely rocks the brainstem.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,22 +33,22 @@ Vaporous decoction that absolutely rocks the brainstem.
 
 ### Effect
 
-- When consumed, inflicts [Dream Mist Apparitions](https://bg3.wiki/wiki/Dream_Mist_Apparitions)
+- When consumed, inflicts [Dream Mist Apparitions](../../conditions/dream-mist-apparitions.md)
 
 ## Condition: Dream Mist Apparitions
 
-**[Dream Mist Apparitions](https://bg3.wiki/wiki/Dream_Mist_Apparitions)**
+**[Dream Mist Apparitions](../../conditions/dream-mist-apparitions.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
 - This creature is seeing myriad visions of a world beyond reckoning - or so they keep insisting.
 - The affected entity is incapacitated.
 
 ## Where to find
 
-- Sold by [Severn](https://bg3.wiki/wiki/Severn) in the [Guildhall](https://bg3.wiki/wiki/Guildhall)
-- On a barrel X: -1335 Y: -835 in the passageway from [Western Beach](https://bg3.wiki/wiki/Western_Beach).
-- In the wooden crate near [Huido](https://bg3.wiki/wiki/Huido) at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -212 Y: -100
-- In a pouch at the very top of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) at X: 57 Y: -16
+- Sold by [Severn](../../creatures/severn.md) in the [Guildhall](../../locations/guildhall.md)
+- On a barrel X: -1335 Y: -835 in the passageway from [Western Beach](../../locations/western-beach.md).
+- In the wooden crate near [Huido](../../creatures/huido.md) at the [Grey Harbour Docks](../../locations/grey-harbour-docks.md) at X: -212 Y: -100
+- In a pouch at the very top of the [Elfsong Tavern](../../locations/elfsong-tavern.md) at X: 57 Y: -16

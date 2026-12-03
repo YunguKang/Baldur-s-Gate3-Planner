@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Otiluke's Freezing Sphere
 
-A Scroll of Otiluke's Freezing Sphere is a single-use scroll that allows the user to cast [Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere) as an action.
+A Scroll of Otiluke's Freezing Sphere is a single-use scroll that allows the user to cast [Otiluke's Freezing Sphere](../../spells/level-6/otilukes-freezing-sphere.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

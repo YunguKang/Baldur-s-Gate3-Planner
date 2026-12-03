@@ -20,11 +20,11 @@ The blue streaks lining this shell secrete a sweet-smelling slime.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) ([Prologue](https://bg3.wiki/wiki/Prologue))
+Found on the [Nautiloid](../../locations/nautiloid.md) ([Prologue](../../quests/escape-the-nautiloid.md))

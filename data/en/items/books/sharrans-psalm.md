@@ -23,7 +23,7 @@ A Dark Justiciar's final decadent moments, put to page.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,13 +32,13 @@ A Dark Justiciar's final decadent moments, put to page.
 
 ## Where to find
 
-- On a skeleton near [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -73 Y: -133
+- On a skeleton near [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) at X: -73 Y: -133
 
 ## Text
 
 **Psalm, The Last**
 
-Mistress [Shar](https://bg3.wiki/wiki/Shar) spread putrid flesh across the table before me.
+Mistress [Shar](../../creatures/shar.md) spread putrid flesh across the table before me.
 
 'Eat of my bounty!' She urged.
 
@@ -50,7 +50,7 @@ Her tongue dripped poison into my mouth.
 
 'Be quenched!' She cried.
 
-The [Harpers](https://bg3.wiki/wiki/Harpers) near victory, our fates are writ.
+The [Harpers](../../lore/harpers.md) near victory, our fates are writ.
 
 Dark Goddess, we partake as you charged.
 

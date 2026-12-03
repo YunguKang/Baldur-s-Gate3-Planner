@@ -17,13 +17,13 @@ uids:
 
 # A is for Azuth, and other Gods II
 
-**A is for Azuth and other Gods II** is part of a series of books about [deities](https://bg3.wiki/wiki/Deities).
+**A is for Azuth and other Gods II** is part of a series of books about [deities](../../lore/deities.md).
 
 A collection of children's rhymes about the gods Azuth, Bane, and Beshaba.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ A collection of children's rhymes about the gods Azuth, Bane, and Beshaba.
 
 ## Where to find
 
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -666 Y: -321
-- On the second floor of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) at X: -87 Y: 603
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -666 Y: -321
+- On the second floor of [Waukeen's Rest](../../locations/waukeens-rest.md) at X: -87 Y: 603
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
@@ -44,9 +44,9 @@ Who spend their whole lives learning.
 
 He grants their spells both big and small,
 
-For [Mystra](https://bg3.wiki/wiki/Mystra) always yearning.
+For [Mystra](../../creatures/mystra.md) always yearning.
 
-[Bane](https://bg3.wiki/wiki/Bane_(deity)) the tyrant, the Black Hand
+[Bane](../../creatures/bane-deity.md) the tyrant, the Black Hand
 
 Makes sure the strong do rule.
 
@@ -66,9 +66,9 @@ She brings bad luck to spare.
 
 The other books of this series are:
 
-- [A is for Azuth, and other Gods I](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_I)
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A is for Azuth, and other Gods VII](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VII)
-- [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
+- [A is for Azuth, and other Gods I](a-is-for-azuth-and-other-gods-i.md)
+- [A is for Azuth, and other Gods III](a-is-for-azuth-and-other-gods-iii.md)
+- [A is for Azuth, and other Gods VI](a-is-for-azuth-and-other-gods-vi.md)
+- [A is for Azuth, and other Gods VII](a-is-for-azuth-and-other-gods-vii.md)
+- [A is for Azuth, and other Gods IX](a-is-for-azuth-and-other-gods-ix.md)
+- [A is for Azuth, and other Gods XI](a-is-for-azuth-and-other-gods-xi.md)

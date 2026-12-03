@@ -14,15 +14,15 @@ wiki_categories:
 
 # Bones
 
-**Bones** are a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item with little value or use to the player
+**Bones** are a common [Miscellaneous](miscellaneous.md) Item with little value or use to the player
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In the Sharan dining room in the [Grymforge](https://bg3.wiki/wiki/Grymforge) on a table at X: -594 Y: 404
+- In the Sharan dining room in the [Grymforge](../../locations/grymforge.md) on a table at X: -594 Y: 404

@@ -19,13 +19,13 @@ uids:
 
 # Butchered Mind
 
-The **Butchered Mind** is a unique item found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Butchered Mind** is a unique item found in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Act Two](../../quests/acts/act-two.md).
 
 A humanoid brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,11 +33,11 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Where to find
 
-- In the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue), on-top of a set of shelves with discarded armour
+- In the [Morgue](../../locations/mind-flayer-colony.md), on-top of a set of shelves with discarded armour
 
 ## Usage
 
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks:
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) speaks:
   - Ssssshhhh. This place listens. *It knows*.
   - If we're going to escape, we have to be smart.
     - Reply: Smart. Right. Use our brains.

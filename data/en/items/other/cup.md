@@ -14,39 +14,39 @@ wiki_categories:
 
 # Cup
 
-**Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 An unassuming cup, slightly chipped and scuffed.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 10 gp
 
 # Variant
 
-**Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A fine pewter cup ornamented with polished brass.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 10 gp
 
 # Variant
 
-**Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 An unassuming cup, slightly chipped and scuffed.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 1 gp

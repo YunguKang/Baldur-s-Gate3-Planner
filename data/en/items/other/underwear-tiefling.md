@@ -18,11 +18,11 @@ uids:
 
 # Underwear (Tiefling)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Tiefling](https://bg3.wiki/wiki/Tiefling) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Tiefling](../../races/tiefling.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

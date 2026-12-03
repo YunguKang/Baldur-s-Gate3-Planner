@@ -14,18 +14,18 @@ wiki_categories:
 
 # Drinking Horn
 
-**Drinking Horn** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Drinking Horn** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This hollowed-out rothé horn reeks of stale beer.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- [Apothecary](https://bg3.wiki/wiki/Blighted_Village#Apothecary) in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 44 Y: 378
+- [Apothecary](../../meta/blighted-village.md) in [Blighted Village](../../meta/blighted-village.md) X: 44 Y: 378
 - Found throughout the game as set-dressing and random loot.

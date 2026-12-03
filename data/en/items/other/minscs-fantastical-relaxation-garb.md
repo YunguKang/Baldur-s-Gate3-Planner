@@ -21,13 +21,13 @@ uids:
 
 # Minsc's Fantastical Relaxation Garb
 
-**Minsc's Fantastical Relaxation Garb** are common [Camp Clothes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Minsc's Fantastical Relaxation Garb** are common [Camp Clothes](../../equipment/other/camp-clothing.md).
 
 To the metaphorical eye, an absolute fantasia of an outfit, declaiming Minsc as a style icon without equal. To the literal eye, this is a belt-buckle shirt/pants combo.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -36,4 +36,4 @@ To the metaphorical eye, an absolute fantasia of an outfit, declaiming Minsc as 
 
 ## Where to find
 
-- [Minsc's](https://bg3.wiki/wiki/Minsc) starting camp clothing
+- [Minsc's](../../creatures/minsc.md) starting camp clothing

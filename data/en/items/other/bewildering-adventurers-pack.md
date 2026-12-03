@@ -17,13 +17,13 @@ uids:
 
 # Bewildering Adventurer's Pack
 
-The **Bewildering Adventurer's Pack** is a [Container](https://bg3.wiki/wiki/Containers) that spawns in the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at [camp](https://bg3.wiki/wiki/Campsite) after installing the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade).
+The **Bewildering Adventurer's Pack** is a [Container](containers.md) that spawns in the [Traveller's Chest](travellers-chest.md) at [camp](../../locations/campsite.md) after installing the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md).
 
 The lip of the pack is stitched with the likeness of a helmeted warrior, their eyes sheltered. Something protrudes from the helm, like a strange, floppy arrow.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,18 +31,18 @@ The lip of the pack is stitched with the likeness of a helmeted warrior, their e
 
 ## Where to find
 
-- In the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the [Campsite](https://bg3.wiki/wiki/Campsite)
+- In the [Traveller's Chest](travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Contents
 
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength)
-- [Frites](https://bg3.wiki/wiki/Frites)
-- [Haggis](https://bg3.wiki/wiki/Haggis)
-- [Mixed Coffee](https://bg3.wiki/wiki/Mixed_Coffee)
-- [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking)
-- [Potion of Feather Fall](https://bg3.wiki/wiki/Potion_of_Feather_Fall)
-- [Potion of Flying](https://bg3.wiki/wiki/Potion_of_Flying)
-- [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading)
-- [Poutine](https://bg3.wiki/wiki/Poutine)
-- [Stout Stew](https://bg3.wiki/wiki/Stout_Stew)
-- [Sun-Dappled Paella](https://bg3.wiki/wiki/Sun-Dappled_Paella)
+- [Elixir of Hill Giant Strength](../consumables/elixir-of-hill-giant-strength.md)
+- [Frites](../consumables/frites.md)
+- [Haggis](../consumables/haggis.md)
+- [Mixed Coffee](../consumables/mixed-coffee.md)
+- [Potion of Animal Speaking](../consumables/potion-of-animal-speaking.md)
+- [Potion of Feather Fall](../consumables/potion-of-feather-fall.md)
+- [Potion of Flying](../consumables/potion-of-flying.md)
+- [Potion of Mind Reading](../consumables/potion-of-mind-reading.md)
+- [Poutine](../consumables/poutine.md)
+- [Stout Stew](../consumables/stout-stew.md)
+- [Sun-Dappled Paella](../consumables/sun-dappled-paella.md)

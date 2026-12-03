@@ -17,14 +17,14 @@ uids:
 
 # REQUIREMENTS
 
-**REQUIREMENTS** is a note from [Lorroakan](https://bg3.wiki/wiki/Lorroakan) to ignore the complaints.
+**REQUIREMENTS** is a note from [Lorroakan](../../creatures/lorroakan.md) to ignore the complaints.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Notes](../../lore/notes.md)
+- Author: [Lorroakan](../../creatures/lorroakan.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Cordrane](https://bg3.wiki/wiki/Cordrane) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Carried by [Cordrane](../../creatures/cordrane.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 

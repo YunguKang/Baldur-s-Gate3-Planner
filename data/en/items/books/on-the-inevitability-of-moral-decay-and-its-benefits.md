@@ -20,7 +20,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,9 +28,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a chest in the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) at X: -723 Y: 545
-- On a bookshelf behind a destructible wall in the [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum)
+- In a chest in the [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) at X: -723 Y: 545
+- On a bookshelf behind a destructible wall in the [Hhune Mausoleum](../../locations/hhune-mausoleum.md)
 
 ## Text
 
-[A lengthy essay on the inevitability of moral decay, the opportunities it presents, and the ways to capitalise upon them.]<br><br>Introduction<br>Chapter I: Morality is Not [Absolute](https://bg3.wiki/wiki/Absolute)<br>Chapter II: Why Moral Decay is Not Immoral<br>Chapter III: One Man's Decline is Another Man's Gain<br>Chapter IV: Those Who Play and Those Who Make the Rules<br>Chapter V: How to Win the Game.
+[A lengthy essay on the inevitability of moral decay, the opportunities it presents, and the ways to capitalise upon them.]<br><br>Introduction<br>Chapter I: Morality is Not [Absolute](../../unsorted/absolute.md)<br>Chapter II: Why Moral Decay is Not Immoral<br>Chapter III: One Man's Decline is Another Man's Gain<br>Chapter IV: Those Who Play and Those Who Make the Rules<br>Chapter V: How to Win the Game.

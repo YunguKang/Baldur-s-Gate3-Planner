@@ -17,13 +17,13 @@ uids:
 
 # Gith Shard
 
-Gith Shard is a [Story item](https://bg3.wiki/wiki/Story_item) found in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek). It is required to pass through the [Githyanki Barrier Disruptor](https://bg3.wiki/wiki/Githyanki_Barrier_Disruptor).
+Gith Shard is a [Story item](story-items.md) found in [Crèche Y'llek](../../locations/creche-yllek.md). It is required to pass through the [Githyanki Barrier Disruptor](../../world/githyanki-barrier-disruptor.md).
 
 A psionic crystal that fits into a githyanki barrier disruptor to suppress nearby energy fields.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ A psionic crystal that fits into a githyanki barrier disruptor to suppress nearb
 
 ## Where to find
 
-- Carried by [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn)
+- Carried by [Kith'rak Therezzyn](../../creatures/therezzyn.md)

@@ -17,14 +17,14 @@ uids:
 
 # Diary of Ketheric Thorm, Vol 2
 
-**Diary of Ketheric Thorm, Vol 2** is the second of three diaries written by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+**Diary of Ketheric Thorm, Vol 2** is the second of three diaries written by [Ketheric Thorm](../../creatures/ketheric-thorm.md).
 
 A diary decorated with countless black circles.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ A diary decorated with countless black circles.
 
 ## Where to find
 
-- In the western chamber of the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) at X: -304 Y: -875
+- In the western chamber of the [Grand Mausoleum](../../locations/grand-mausoleum.md) at X: -304 Y: -875
 
 ## Text
 
-Forgetting evades me in this infinite darkness. [Balthazar](https://bg3.wiki/wiki/Balthazar) is my own source of the barest comfort - the thought that, perhaps, [she](https://bg3.wiki/wiki/Isobel) might be brought back to me.
+Forgetting evades me in this infinite darkness. [Balthazar](../../creatures/balthazar.md) is my own source of the barest comfort - the thought that, perhaps, [she](../../creatures/isobel.md) might be brought back to me.
 
 If oblivion can fail, what defence have we against death? None except its mastery.
 
@@ -45,5 +45,5 @@ Balthazar's words have never felt more promising.
 ## Notes
 
 - See also:
-  - [Diary of Ketheric Thorm, Vol 1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1)
-  - [Diary of Ketheric Thorm, Vol 3](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_3)
+  - [Diary of Ketheric Thorm, Vol 1](diary-of-ketheric-thorm-vol-1.md)
+  - [Diary of Ketheric Thorm, Vol 3](diary-of-ketheric-thorm-vol-3.md)

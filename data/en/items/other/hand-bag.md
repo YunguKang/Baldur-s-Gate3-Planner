@@ -17,13 +17,13 @@ uids:
 
 # Hand Bag
 
-Hand Bag is a story version of the standard [Pouch](https://bg3.wiki/wiki/Pouch) that can be found after defeating [Dolor](https://bg3.wiki/wiki/Dolor). It contains the severed hands of Dolor's victims.
+Hand Bag is a story version of the standard [Pouch](pouch.md) that can be found after defeating [Dolor](../../creatures/dolor.md). It contains the severed hands of Dolor's victims.
 
 A bag of severed hands - wet with suspicious viscera.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity:
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,16 +31,16 @@ A bag of severed hands - wet with suspicious viscera.
 
 ## Where to find
 
-- Carried by [Dolor](https://bg3.wiki/wiki/Dolor)
+- Carried by [Dolor](../../creatures/dolor.md)
 
 ## Related quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Impress the Murder Tribunal](../../quests/impress-the-murder-tribunal.md)
+- [Investigate the Murders](../../quests/investigate-the-murders.md)
 
 ## Contents
 
-- [Alexander Rainforest's Hand](https://bg3.wiki/wiki/Alexander%27s_Hand)
-- [Duke Stelmane's Hand](https://bg3.wiki/wiki/Duke_Stelmane%27s_Hand)
-- [Father Lorgan's Hand](https://bg3.wiki/wiki/Father_Lorgan%27s_Hand)
-- [Franc Peartree's Hand](https://bg3.wiki/wiki/Franc%27s_Hand)
+- [Alexander Rainforest's Hand](alexanders-hand.md)
+- [Duke Stelmane's Hand](duke-stelmanes-hand.md)
+- [Father Lorgan's Hand](father-lorgans-hand.md)
+- [Franc Peartree's Hand](francs-hand.md)

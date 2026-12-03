@@ -17,7 +17,7 @@ uids:
 
 # Potter's Chest Key
 
-Potter's Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Potter's Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A silver key marked with splotches of dried clay.
 
@@ -31,7 +31,7 @@ A silver key marked with splotches of dried clay.
 
 ## Where to find
 
-- Hidden in a moveable brick that is found with a DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) at the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -34 Y: 13
+- Hidden in a moveable brick that is found with a DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) at the [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -34 Y: 13
 
 ## Usage
 

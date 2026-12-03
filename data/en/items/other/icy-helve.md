@@ -17,13 +17,13 @@ uids:
 
 # Icy Helve
 
-**Icy Helve** is one of three pieces of the [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost) staff.
+**Icy Helve** is one of three pieces of the [Mourning Frost](../../equipment/weapons/mourning-frost.md) staff.
 
 The ice-cold handle of what must once have been a staff. A single screw sticks out from the top.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 70 gp
@@ -31,8 +31,8 @@ The ice-cold handle of what must once have been a staff. A single screw sticks o
 
 ## Where to find
 
-- Carried by [Dhourn](https://bg3.wiki/wiki/Dhourn), a petrified [drow](https://bg3.wiki/wiki/Drow) west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
+- Carried by [Dhourn](../../creatures/dhourn.md), a petrified [drow](../../races/drow.md) west of the [Selûnite Outpost](../../locations/selunite-outpost.md)
 
 ## Notes
 
-- This item can be [combined](https://bg3.wiki/wiki/Combining) with the [Icy Metal](https://bg3.wiki/wiki/Icy_Metal) and [Icy Crystal](https://bg3.wiki/wiki/Icy_Crystal) to create the quarterstaff [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost).
+- This item can be [combined](../../core-rules/combining.md) with the [Icy Metal](icy-metal.md) and [Icy Crystal](icy-crystal.md) to create the quarterstaff [Mourning Frost](../../equipment/weapons/mourning-frost.md).

@@ -17,14 +17,14 @@ uids:
 
 # Raphael's Diary - Chapter 2
 
-The second chapter of [Raphael's](https://bg3.wiki/wiki/Raphael) diary.
+The second chapter of [Raphael's](../../creatures/raphael.md) diary.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Books](../../lore/books.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Pick-pocketed or looted from [Raphael](https://bg3.wiki/wiki/Raphael)
+- Pick-pocketed or looted from [Raphael](../../creatures/raphael.md)
 
 ## Text
 
@@ -47,5 +47,5 @@ I am Raphael. I am not easily bested.
 ## Notes
 
 - See also:
-  - [Raphael's Diary - Chapter 1](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_1)
-  - [Raphael's Diary - Chapter 3](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_3)
+  - [Raphael's Diary - Chapter 1](raphaels-diary-chapter-1.md)
+  - [Raphael's Diary - Chapter 3](raphaels-diary-chapter-3.md)

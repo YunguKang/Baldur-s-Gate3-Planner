@@ -17,13 +17,13 @@ uids:
 
 # Oskar Fevras (Painting)
 
-**Oskar Fevras** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Oskar Fevras** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 A self portrait of Oskar at work, a bemused smile playing on his lips, as if the very act of mixing paints is a dainty and excellent pleasure.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,8 +31,8 @@ A self portrait of Oskar at work, a bemused smile playing on his lips, as if the
 
 ## Where to find
 
-- In [Oskar Fevras'](https://bg3.wiki/wiki/Oskar_Fevras) studio in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) if he is freed in [Act One](https://bg3.wiki/wiki/Act_One)
+- In [Oskar Fevras'](../../creatures/oskar-fevras.md) studio in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) if he is freed in [Act One](../../quests/acts/act-one.md)
 
 ## Notes
 
-- This self portrait was drawn by [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras).
+- This self portrait was drawn by [Oskar Fevras](../../creatures/oskar-fevras.md).

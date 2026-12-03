@@ -23,7 +23,7 @@ The reflections of Paul Amaps, a halfling [humanist](https://en.wikipedia.org/wi
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Paul Amaps
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,17 +32,17 @@ The reflections of Paul Amaps, a halfling [humanist](https://en.wikipedia.org/wi
 
 ## Where to find
 
-- In a bookshelf on the fourth floor / roof of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -29 Y: -295
-- At [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) trials, in the Chamber of Insight
+- In a bookshelf on the fourth floor / roof of the [Arcane Tower](../../locations/arcane-tower.md) at X: -29 Y: -295
+- At [The Wyrmway](../../locations/the-wyrmway.md) trials, in the Chamber of Insight
 
 ## Text
 
 My life has been a long succession of pleasures: to see my town take to my ideas and cease legal discrimination of local orcs, to see my fights against horrid living conditions in city factories take off, to have the chance to see a new generation take to these ideas of a better, kinder, fairer, intelligent world and run with it to new reaches of the continent.
 
-It was not a life without struggle, however, and I shall regret its failures. My old friend [Suelto](https://bg3.wiki/wiki/Suelto%27s_Ethic_of_War) comes to mind, who adopted such cruel ideologies later in life. I will forever console myself in the idea that such a brilliant mind would only conceive such theories under the strain of exile, and the promise of reinstatement, as she ultimately was.
+It was not a life without struggle, however, and I shall regret its failures. My old friend [Suelto](https://bg3.wiki/wiki/Suelto's_Ethic_of_War) comes to mind, who adopted such cruel ideologies later in life. I will forever console myself in the idea that such a brilliant mind would only conceive such theories under the strain of exile, and the promise of reinstatement, as she ultimately was.
 
 ## Notes
 
 - See also:
-  - [Suelto's Ethics of War](https://bg3.wiki/wiki/Suelto%27s_Ethics_of_War)
-  - [Stedd's Virtues of Unions](https://bg3.wiki/wiki/Stedd%27s_Virtues_of_Unions)
+  - [Suelto's Ethics of War](sueltos-ethics-of-war.md)
+  - [Stedd's Virtues of Unions](stedds-virtues-of-unions.md)

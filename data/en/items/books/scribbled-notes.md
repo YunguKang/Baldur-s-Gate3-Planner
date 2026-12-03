@@ -17,14 +17,14 @@ uids:
 
 # Scribbled Notes
 
-Scribbled Notes contains vague insights on the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) defenses. When reading, the entire party attempts a DC 15 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check). On success, the journal entry for [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) explains the forge guardian's weakness to magma and a 'hot hammer'.
+Scribbled Notes contains vague insights on the [Adamantine Forge](../../locations/adamantine-forge-location.md) defenses. When reading, the entire party attempts a DC 15 [Investigation](../../core-rules/skills/investigation.md) [Check](../../core-rules/abilities.md). On success, the journal entry for [Adamantine Forge](../../quests/adamantine-forge-quest.md) explains the forge guardian's weakness to magma and a 'hot hammer'.
 
 The unedited reflections of a mad wizard.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Filro](https://bg3.wiki/wiki/Filro)
+- [Notes](../../lore/notes.md)
+- Author: [Filro](../../creatures/filro.md)
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,22 +32,22 @@ The unedited reflections of a mad wizard.
 
 ## Where to find
 
-- Carried by [Filro the Forgotten](https://bg3.wiki/wiki/Filro) at [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) at X: -60 Y: -160
+- Carried by [Filro the Forgotten](../../creatures/filro.md) at [Dread Hollow](../../locations/dread-hollow.md) at X: -60 Y: -160
 
 ## Text
 
 [Scattered notes are scrawled by a chaotic hand.]
 
-Protector... [guardian](https://bg3.wiki/wiki/Grym) of the Adamantine Forge? From magma rose, only in magma destroyed. Hot. Hammer. HOT. HAMMER!
+Protector... [guardian](../../creatures/grym.md) of the Adamantine Forge? From magma rose, only in magma destroyed. Hot. Hammer. HOT. HAMMER!
 
 WHERE???
 
 [A small map is drawn underneath, marked by numerous 'X'es. The following words are scratched beneath it:]
 
-[DHOURN](https://bg3.wiki/wiki/Dhourn) KNOWS
+[DHOURN](../../creatures/dhourn.md) KNOWS
 
 ## Notes
 
-- There are three items that contain hints about the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) and advance the corresponding [quest](https://bg3.wiki/wiki/Adamantine_Forge_(quest)). Passing ability checks on all these three items grants the [If I Can't Have It...](https://bg3.wiki/wiki/Sage#If_I_Can't_Have_It...) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background. The other two items are:
-  - [Memory Shard](https://bg3.wiki/wiki/Memory_Shard)
-  - [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge)
+- There are three items that contain hints about the [Adamantine Forge](../../locations/adamantine-forge-location.md) and advance the corresponding [quest](../../quests/adamantine-forge-quest.md). Passing ability checks on all these three items grants the [If I Can't Have It...](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background. The other two items are:
+  - [Memory Shard](../other/memory-shard.md)
+  - [The Great Furnace of Grymforge](the-great-furnace-of-grymforge.md)

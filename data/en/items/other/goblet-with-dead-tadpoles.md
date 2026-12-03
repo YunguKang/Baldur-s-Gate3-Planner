@@ -17,13 +17,13 @@ uids:
 
 # Goblet With Dead Tadpoles
 
-**Goblet With Dead Tadpoles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Goblet With Dead Tadpoles** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This alloyed goblet is embossed with writhing tadpoles.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,9 +31,9 @@ This alloyed goblet is embossed with writhing tadpoles.
 
 ## Where to find
 
-- On a table in [Balthazar's](https://bg3.wiki/wiki/Balthazar) lab in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-- On a table in the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) infirmary
+- On a table in [Balthazar's](../../creatures/balthazar.md) lab in [Moonrise Towers](../../locations/moonrise-towers.md)
+- On a table in the [Crèche Y'llek](../../locations/creche-yllek.md) infirmary
 
 ## Notes
 
-- This is one of the few [misc items](https://bg3.wiki/wiki/Miscellaneous) that has a Use option. Using it in the presence of [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) triggers voiced floating text.
+- This is one of the few [misc items](miscellaneous.md) that has a Use option. Using it in the presence of [Lae'zel](../../creatures/laezel.md) triggers voiced floating text.

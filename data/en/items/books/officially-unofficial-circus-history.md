@@ -14,21 +14,21 @@ wiki_categories:
 
 # Officially Unofficial Circus History
 
-**Officially Unofficial Circus History** is a book containing the origin story of [Dribbles the Clown](https://bg3.wiki/wiki/Dribbles).
+**Officially Unofficial Circus History** is a book containing the origin story of [Dribbles the Clown](../../creatures/dribbles.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: -49 Y: -47
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: -49 Y: -47
 
 ## Text
 
@@ -42,7 +42,7 @@ And then everything changed.
 
 The man commanded the stage with the sheer joy of his presence. His one-liners were lightning quick, his comebacks even more so. The crowd were enthralled, myself included, as we laughed till we cried. By the end of the show, I had forgotten I was there to see Dumpy.
 
-[Lucretious](https://bg3.wiki/wiki/Lucretious), the circus' ever-charismatic leader is no fool. She saw the star this man would be, even in his rough, unpolished state. She offered him a job then and there. When he bashfully accepted, the crowd erupted in applause. I knew, even then, that I had just witnessed history.
+[Lucretious](../../creatures/lucretious.md), the circus' ever-charismatic leader is no fool. She saw the star this man would be, even in his rough, unpolished state. She offered him a job then and there. When he bashfully accepted, the crowd erupted in applause. I knew, even then, that I had just witnessed history.
 
 For Norris Greenie was the man's name. Or, as he would come to be better known...
 

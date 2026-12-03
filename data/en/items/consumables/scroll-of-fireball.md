@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Fireball
 
-Scroll of Fireball is a single-use scroll that allows the user to cast [Fireball](https://bg3.wiki/wiki/Fireball) as an action.
+Scroll of Fireball is a single-use scroll that allows the user to cast [Fireball](../../spells/level-3/fireball.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,12 +31,12 @@ Scroll of Fireball is a single-use scroll that allows the user to cast [Fireball
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deals 8d6 [Fire](https://bg3.wiki/wiki/Fire) to creatures in a radius.
+- Deals 8d6 [Fire](../../core-rules/damage-types/fire.md) to creatures in a radius.
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
-  - [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve the damage.
+  - [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve the damage.
 
 ## Where to find
 

@@ -17,7 +17,7 @@ uids:
 
 # Well-Cobbled Boots
 
-**Well-Cobbled Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Well-Cobbled Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Crafted from tough, reinforced leather, these oft-oiled boots are sure to survive many years of use.
 
@@ -31,4 +31,4 @@ Crafted from tough, reinforced leather, these oft-oiled boots are sure to surviv
 
 ## Where to find
 
-- Available only to [Wyll](https://bg3.wiki/wiki/Wyll) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he does not become a Duke of Baldur's Gate
+- Available only to [Wyll](../../creatures/wyll.md) in the [epilogue](../../quests/acts/epilogue.md) if he does not become a Duke of Baldur's Gate

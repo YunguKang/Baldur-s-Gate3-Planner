@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,9 +31,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a bookshelf in [Arfur's Basement](https://bg3.wiki/wiki/Arfur%27s_Basement) at X: 366 Y: -998
-- In the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -69 Y: 128
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a bookshelf in [Arfur's Basement](https://bg3.wiki/wiki/Arfur's_Basement) at X: 366 Y: -998
+- In the [Last Light Inn](../../locations/last-light-inn.md) at X: -69 Y: 128
 
 ## Text
 

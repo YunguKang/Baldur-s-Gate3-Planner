@@ -17,14 +17,14 @@ uids:
 
 # Battered Note
 
-**Battered Note** is an aggressive note written by [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn).
+**Battered Note** is an aggressive note written by [Sergeant Thrinn](../../creatures/elenna-thrinn.md).
 
 This crisp note is poked through in several places, apparently subject to the writer's ire.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Elenna Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
+- [Notes](../../lore/notes.md)
+- Author: [Elenna Thrinn](../../creatures/elenna-thrinn.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ This crisp note is poked through in several places, apparently subject to the wr
 
 ## Where to find
 
-- Hanging on a wall in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -642 Y: 415
+- Hanging on a wall in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -642 Y: 415
 
 ## Text
 
 HEY PRICKHEADS!
 
-Slave grub in the RIGHT barrel, [rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) chow in the LEFT! Next of you shits I see flubbing it is getting a hot poker up the arse SIDEWAYS.
+Slave grub in the RIGHT barrel, [rothé](../../creatures/deep-rothe.md) chow in the LEFT! Next of you shits I see flubbing it is getting a hot poker up the arse SIDEWAYS.
 
 THRINN

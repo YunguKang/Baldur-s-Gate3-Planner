@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Invisibility
 
-Scroll of Invisibility is a single-use scroll that allows the user to cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) as an action.
+Scroll of Invisibility is a single-use scroll that allows the user to cast [Invisibility](../../spells/level-2/invisibility-spell.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ Scroll of Invisibility is a single-use scroll that allows the user to cast [Invi
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Invisible](https://bg3.wiki/wiki/Invisible)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Grants [Invisible](../../conditions/invisible.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Invisible
 
-**[Invisible](https://bg3.wiki/wiki/Invisible)**
+**[Invisible](../../conditions/invisible.md)**
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on enemy Attack Rolls.
+- Has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and imposes [Disadvantage](../../core-rules/advantage.md) on enemy Attack Rolls.
 
 Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.
 

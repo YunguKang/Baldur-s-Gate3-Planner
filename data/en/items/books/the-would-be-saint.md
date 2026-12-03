@@ -17,13 +17,13 @@ uids:
 
 # The Would-Be Saint
 
-Bid to be canonised from a cleric of [Ilmater](https://bg3.wiki/wiki/Deities#Ilmater).
+Bid to be canonised from a cleric of [Ilmater](../../lore/deities.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) X: 8 Y: -1019
+- On a bookshelf in the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) X: 8 Y: -1019
 
 ## Text
 
@@ -40,4 +40,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 Herein is the full of true account of my bid to be canonised after my death as Saint Brigid of Ilmater, the Broken God, he of Compassion and Mercy, the One who Endures.
 
-I lived a blessed life of every privilege a patriar woman can fathom; my parents were loving and generous, my community warm; our larder was always full to bursting. But in the years after the death of [Sarevok](https://bg3.wiki/wiki/Sarevok_Anchev), my eyes were opened to the world as it is – a world of pain and danger. A world where evil, if left unchecked, can thrive. I realised that my blessings had a cost – why had I so much where others had so little?. I could no longer remain in the gilded Elysium of the [Upper City](https://bg3.wiki/wiki/Upper_City) and sought to see the world as it truly was.
+I lived a blessed life of every privilege a patriar woman can fathom; my parents were loving and generous, my community warm; our larder was always full to bursting. But in the years after the death of [Sarevok](../../creatures/sarevok-anchev.md), my eyes were opened to the world as it is – a world of pain and danger. A world where evil, if left unchecked, can thrive. I realised that my blessings had a cost – why had I so much where others had so little?. I could no longer remain in the gilded Elysium of the [Upper City](../../locations/upper-city.md) and sought to see the world as it truly was.

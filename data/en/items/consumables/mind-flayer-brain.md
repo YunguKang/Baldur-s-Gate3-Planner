@@ -16,7 +16,7 @@ wiki_categories:
 
 # Mind Flayer Brain
 
-> Not to be confused with [Elder Brain](https://bg3.wiki/wiki/Elder_Brain)
+> Not to be confused with [Elder Brain](../../creatures/elder-brain.md)
 
 The Mind Flayer Brain is a story item in Baldur's Gate 3.
 
@@ -32,7 +32,7 @@ This sticky, greying mass exudes a slightly sweet, putrid odour.
 
 ## Condition: Devouring Brain
 
-**[Devouring Brain](https://bg3.wiki/wiki/Devouring_Brain)**
+**[Devouring Brain](../../conditions/devouring-brain.md)**
 
 - The starving illithid is fully focused on eating its first brain in an age.
 - Consuming the brain provides the equivalent of one [Mind Flayer Parasite Specimen](mind-flayer-parasite-specimen.md).

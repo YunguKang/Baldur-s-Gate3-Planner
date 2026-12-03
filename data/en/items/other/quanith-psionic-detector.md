@@ -17,13 +17,13 @@ uids:
 
 # Qua'nith Psionic Detector
 
-Qua'nith Psionic Detector is a [Story-Related](https://bg3.wiki/wiki/Story_Item) miscellaneous item related to the [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior) [Quest](https://bg3.wiki/wiki/Quest). It will warn the holder of [Githyanki](https://bg3.wiki/wiki/Githyanki) ambushes.
+Qua'nith Psionic Detector is a [Story-Related](https://bg3.wiki/wiki/Story_Item) miscellaneous item related to the [The Githyanki Warrior](../../quests/the-githyanki-warrior.md) [Quest](../../quests/quests.md). It will warn the holder of [Githyanki](../../races/githyanki.md) ambushes.
 
 Barely-perceptible magic flows from this unusual device. It is searching, seeking, listening...
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0 kg (0 lb)
 - Price: 1 gp
@@ -31,11 +31,11 @@ Barely-perceptible magic flows from this unusual device. It is searching, seekin
 
 ## Where to find
 
-Given to the player character by [Kith'rak Voss](https://bg3.wiki/wiki/Kith%27rak_Voss) during a [Long Rest](https://bg3.wiki/wiki/Long_Rest) event after completing the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) part of [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior)
+Given to the player character by [Kith'rak Voss](../../creatures/voss.md) during a [Long Rest](../../core-rules/resting.md) event after completing the [Crèche Y'llek](../../locations/creche-yllek.md) part of [The Githyanki Warrior](../../quests/the-githyanki-warrior.md)
 
 ## Notes
 
 - These ambushes can occur regardless of whether the player character obtained the detector:
-  - At the bridge near the 'Road to Baldur's Gate' [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle) in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
-  - At the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+  - At the bridge near the 'Road to Baldur's Gate' [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle) in [Reithwin Town](../../locations/reithwin-town.md)
+  - At the [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) in the [Lower City](../../locations/lower-city.md) of [Baldur's Gate](../../locations/baldurs-gate.md)
 - The detector does not trigger when approaching the Knights of the Shield Hideout from the sewer side

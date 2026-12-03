@@ -17,13 +17,13 @@ uids:
 
 # End of My Rope
 
-**End of My Rope** requests advice from [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary).
+**End of My Rope** requests advice from [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Bugs Stillwater
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -22 Y: -47
+- In the mailbox of [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -22 Y: -47
 
 ## Text
 

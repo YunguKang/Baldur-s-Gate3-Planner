@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Sleet Storm
 
-**Scroll of Sleet Storm** is a single-use scroll that allows the user to cast [Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm) as an action.
+**Scroll of Sleet Storm** is a single-use scroll that allows the user to cast [Sleet Storm](../../spells/level-3/sleet-storm.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,11 +31,11 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 -
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Where to find
 

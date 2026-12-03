@@ -17,13 +17,13 @@ uids:
 
 # Broom and Bucket
 
-**Broom and Bucket** is a collection of anecdotes about [kobolds](https://bg3.wiki/wiki/Kobold) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Broom and Bucket** is a collection of anecdotes about [kobolds](../../races/kobold.md) in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a table in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) at X: 1363 Y: -829
-- Top floor of [The Lodge](https://bg3.wiki/wiki/The_Lodge) at X: -186 Y: -85
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a table in [Crèche Y'llek](../../locations/creche-yllek.md) at X: 1363 Y: -829
+- Top floor of [The Lodge](../../locations/the-lodge.md) at X: -186 Y: -85
 
 ## Text
 
-[A collection of anecdotes about [kobolds](https://bg3.wiki/wiki/Kobold) in Baldur's Gate. It seems a tribe of the industrious little scaly creatures were employed by the city to take care of sanitation. In essence, they were sewer workers, drain wardens, and waste-disposers. However, in recent times the city has been perplexed and thoroughly nose-wrinkled by the seeming departure of the kobolds. When asked about their disappearance, one citizen said, 'Yeah, right. Hope they turn up. Meantime, who's gonna broom up my piss and bucket my shit?']
+[A collection of anecdotes about [kobolds](../../races/kobold.md) in Baldur's Gate. It seems a tribe of the industrious little scaly creatures were employed by the city to take care of sanitation. In essence, they were sewer workers, drain wardens, and waste-disposers. However, in recent times the city has been perplexed and thoroughly nose-wrinkled by the seeming departure of the kobolds. When asked about their disappearance, one citizen said, 'Yeah, right. Hope they turn up. Meantime, who's gonna broom up my piss and bucket my shit?']

@@ -17,13 +17,13 @@ uids:
 
 # Elminster by Cherish Holdomen
 
-Elminster by Cherish Holdomen is a book written about the wizard [Elminster Aumar](https://bg3.wiki/wiki/Elminster).
+Elminster by Cherish Holdomen is a book written about the wizard [Elminster Aumar](../../creatures/elminster.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Cherish Holdomen
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries).
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md).
 
 ## Text
 
@@ -42,6 +42,6 @@ I spoke to a serving girl at a roadside tavern in the boonies of the Sword Coast
 
 Who was Elminster?
 
-Well, he was this astonishing figure in the arcane community. He'd shed the blood of the world's most cunning villains like Manshoon of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim), shared his bed with a [Goddess](https://bg3.wiki/wiki/Mystra), and inspired hundreds of magic-wielders to explore themselves, their craft, widen the scope of their ambitions. She nodded politely. I pressed her. Had she truly not heard of Elminster?
+Well, he was this astonishing figure in the arcane community. He'd shed the blood of the world's most cunning villains like Manshoon of the [Zhentarim](../../lore/zhentarim.md), shared his bed with a [Goddess](../../creatures/mystra.md), and inspired hundreds of magic-wielders to explore themselves, their craft, widen the scope of their ambitions. She nodded politely. I pressed her. Had she truly not heard of Elminster?
 
 'Miss,' she said. 'Aside from random drinkers in here, I know eight people. Nine including my dog, Binky. Those were nice little stories you told, but what has this Elminster to do with the price of butter?'

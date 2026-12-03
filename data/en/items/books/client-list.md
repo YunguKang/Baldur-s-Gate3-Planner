@@ -18,13 +18,13 @@ uids:
 
 # Client List
 
-**Client List** contains details on those who sought out the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) and underwent [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart).
+**Client List** contains details on those who sought out the [House of Grief](../../locations/house-of-grief.md) and underwent [Mapping of the Heart](../../locations/mapping-of-the-heart.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,11 +33,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -271 Y: -1
+- On a table in the [House of Grief](../../locations/house-of-grief.md) at X: -271 Y: -1
 
 ## Text
 
-[Oloric Witmirth](https://bg3.wiki/wiki/Oloric_Witmirth) - melancholy heart. Paid in full and referred for Unburdening.
+[Oloric Witmirth](../../creatures/oloric-witmirth.md) - melancholy heart. Paid in full and referred for Unburdening.
 
 Elvere Sunberry - craven heart. Paid in full, then backed out. Partial refund.
 
@@ -47,10 +47,10 @@ Jackrell Ironthumbs - prying heart. Paid in full. Had an adverse reaction to the
 
 [Marco Creenn](https://bg3.wiki/wiki/Marco_Creenn) (possible false name) - curious sort, not local, by accent. Black hair, pale complexion - prying heart. Paid in full with unknown gold currency and was referred for Unburdening, but fled.
 
-Note: [Mother V](https://bg3.wiki/wiki/Viconia_DeVir) has ordered we seek out this 'Marco Creenn' if possible; during his Mapping, she detected thoughts and memories of strange lands and unfamiliar people. Fixated on a sword - or possibly *zord(?)* Mother V's interest was piqued - she wants that mind.
+Note: [Mother V](../../creatures/viconia-devir.md) has ordered we seek out this 'Marco Creenn' if possible; during his Mapping, she detected thoughts and memories of strange lands and unfamiliar people. Fixated on a sword - or possibly *zord(?)* Mother V's interest was piqued - she wants that mind.
 
 Update: The trail has gone cold. It is as if he vanished entirely.
 
 Cliona Frossly - violent heart. Paid in full and referred for Unburdening.
 
-[Arves Silvermount](https://bg3.wiki/wiki/Arves) - melancholy heart. Paid in full and referred for Unburdening.
+[Arves Silvermount](../../creatures/arves.md) - melancholy heart. Paid in full and referred for Unburdening.

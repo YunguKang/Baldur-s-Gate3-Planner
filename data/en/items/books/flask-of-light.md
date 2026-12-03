@@ -17,14 +17,14 @@ uids:
 
 # Flask of Light
 
-**Flask of Light** is a recipe book potentially written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin). The copy in [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) has a note written by [Yrre](https://bg3.wiki/wiki/Yrre) to [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst).
+**Flask of Light** is a recipe book potentially written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md). The copy in [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) has a note written by [Yrre](../../creatures/yrre.md) to [Lenore De Hurst](../../characters/lenore-de-hurst.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,19 +32,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at X: -21 Y: 129
+- [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) at X: -21 Y: 129
 
 ## Text
 
-Today in the [Elfsong](https://bg3.wiki/wiki/Elfsong_Tavern), Nikros sat down across from me bold as you like. I gave him this recipe, just to see that smile of his. His face lit up, eyes twinkling, but that soothing feeling I'd hoped for didn't come. My skin just prickled painfully, as it always does.
+Today in the [Elfsong](../../locations/elfsong-tavern.md), Nikros sat down across from me bold as you like. I gave him this recipe, just to see that smile of his. His face lit up, eyes twinkling, but that soothing feeling I'd hoped for didn't come. My skin just prickled painfully, as it always does.
 
 RECIPE for 1 Flask of Light
 
 Extracts Needed:
 
-- [Essence of Nightlight](https://bg3.wiki/wiki/Essence_of_Nightlight)
+- [Essence of Nightlight](../other/essence-of-nightlight.md)
 
-- [Suspension of Laculite](https://bg3.wiki/wiki/Suspension_of_Laculite).
+- [Suspension of Laculite](../other/suspension-of-laculite.md).
 
 Method:
 
@@ -54,7 +54,7 @@ As always:
 
 When in doubt with alchemy
 
-Just recall the [rule of three](https://bg3.wiki/wiki/Extracts_-_The_Rule_of_Three)
+Just recall the [rule of three](extracts-the-rule-of-three.md)
 
 Thrice the same ingredient
 

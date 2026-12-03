@@ -32,4 +32,4 @@ Known as 'Fool's Emerald', [Viridian Crystal](https://forgottenrealms.fandom.com
 ## Where to find
 
 - Can be found in the [Underdark](../../locations/underdark.md)
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md).
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md).

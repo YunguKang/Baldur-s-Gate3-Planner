@@ -18,13 +18,13 @@ uids:
 
 # Tough Letter
 
-**Tough Letter** is an undelivered letter addressed to [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) from a former associate.
+**Tough Letter** is an undelivered letter addressed to [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md) from a former associate.
 
 Written in an irregular scrawl, this letter offers an olive branch.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: S.
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -33,17 +33,17 @@ Written in an irregular scrawl, this letter offers an olive branch.
 
 ## Where to find
 
-- Carried by [Gomwick](https://bg3.wiki/wiki/Gomwick), who can be found in [Forest](https://bg3.wiki/wiki/Forest) X: 74 Y: 479
+- Carried by [Gomwick](../../creatures/gomwick.md), who can be found in [Forest](../../locations/forest.md) X: 74 Y: 479
 
 ## Usage
 
-- Reading this letter provides additional options to deal with [Bugthimble](https://bg3.wiki/wiki/Bugthimble) in [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+- Reading this letter provides additional options to deal with [Bugthimble](../../creatures/bugthimble.md) in [Lower City Graveyard](../../locations/graveyard-lower-city.md) in [Act Three](../../quests/acts/act-three.md).
 
 ## Text
 
 Nine-Fingers,
 
-I won't come back to the city, not while you have your thugs looking for me. If you want the debt paid, you'll have to trust me and collect it yourself. Go to the [graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) and look for where a 'M Kurwin' is buried. Get digging and you'll find enough valuables to settle matters between us.
+I won't come back to the city, not while you have your thugs looking for me. If you want the debt paid, you'll have to trust me and collect it yourself. Go to the [graveyard](../../locations/graveyard-lower-city.md) and look for where a 'M Kurwin' is buried. Get digging and you'll find enough valuables to settle matters between us.
 
 Don't go looking for me. I'll know when I'm safe.
 

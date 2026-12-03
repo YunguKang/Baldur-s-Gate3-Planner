@@ -17,14 +17,14 @@ uids:
 
 # Manuscript
 
-**Manuscript** contains [Nansi Gretta's](https://bg3.wiki/wiki/Nansi_Gretta) notes on an adventure story draft.
+**Manuscript** contains [Nansi Gretta's](../../creatures/nansi-gretta.md) notes on an adventure story draft.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- [Books](../../lore/books.md)
+- Author: [Nansi Gretta](../../creatures/nansi-gretta.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 

@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Racha](https://bg3.wiki/wiki/Racha)
+- [Notes](../../lore/notes.md)
+- Author: [Racha](../../creatures/racha.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by the goblin Racha in the main floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) X: -150 Y: -196
+- Carried by the goblin Racha in the main floor of [Moonrise Towers](../../locations/moonrise-towers.md) X: -150 Y: -196
 
 ## Text
 
-You've got this, Racha. You're gonna be the bestest True Soul there ever was. All you got to do is trust [Minthara](https://bg3.wiki/wiki/Minthara), listen to the [Absolute](https://bg3.wiki/wiki/Absolute), and do as She says. Then you get your audience, and you'll be proper rewarded. Don't go listening to them fakers like [Drenn](https://bg3.wiki/wiki/Drenn). Drenn does not hear shit.
+You've got this, Racha. You're gonna be the bestest True Soul there ever was. All you got to do is trust [Minthara](../../creatures/minthara.md), listen to the [Absolute](../../unsorted/absolute.md), and do as She says. Then you get your audience, and you'll be proper rewarded. Don't go listening to them fakers like [Drenn](../../creatures/drenn.md). Drenn does not hear shit.

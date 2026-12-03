@@ -30,20 +30,20 @@ A canopic jar containing Mystic Carrion's curdled liver. An acrid smell emanates
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In a locked [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) at X: -1395 Y: 78
+- In a locked [Gilded Chest](gilded-chest.md) in the [Ancient Lair](../../locations/ancient-lair.md) at X: -1395 Y: 78
 
 ## Notes
 
-- When destroyed, the jar explodes and deals 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), [DC](https://bg3.wiki/wiki/Difficulty_Class) 10, to halve) on 4 m (13 ft) radius.
-- If directly attacked and the attacker fails to destroy the jar, they take 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- When destroyed, the jar explodes and deals 8d6 [Fire](../../core-rules/damage-types/fire.md) damage ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md), [DC](../../core-rules/dice-rolls.md) 10, to halve) on 4 m (13 ft) radius.
+- If directly attacked and the attacker fails to destroy the jar, they take 5 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 - See also:
-  - [Jar of Mystic Carrion's Brain](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Brain)
-  - [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Heart)
-  - [Jar of Mystic Carrion's Lungs](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Lungs)
+  - [Jar of Mystic Carrion's Brain](jar-of-mystic-carrions-brain.md)
+  - [Jar of Mystic Carrion's Heart](jar-of-mystic-carrions-heart.md)
+  - [Jar of Mystic Carrion's Lungs](jar-of-mystic-carrions-lungs.md)

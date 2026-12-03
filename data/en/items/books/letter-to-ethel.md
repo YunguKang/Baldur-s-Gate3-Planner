@@ -17,13 +17,13 @@ uids:
 
 # Letter to Ethel
 
-**Letter to Ethel** offers a girl to [Ethel](https://bg3.wiki/wiki/Ethel) in exchange for taking care of a client. The girl might be [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)), who sought out Ethel to find a cure for her mother.
+**Letter to Ethel** offers a girl to [Ethel](https://bg3.wiki/wiki/Ethel) in exchange for taking care of a client. The girl might be [Mask of Regret](../../creatures/mask-of-regret-overgrown-tunnel.md), who sought out Ethel to find a cure for her mother.
 
 A beautifully crafted letter written in an elegant hand.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: M.
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A beautifully crafted letter written in an elegant hand.
 
 ## Where to find
 
-- On a table in the [Acrid Workshop](https://bg3.wiki/wiki/Overgrown_Tunnel#Acrid_Workshop) at X: -418 Y: 603
+- On a table in the [Acrid Workshop](../../locations/overgrown-tunnel.md) at X: -418 Y: 603
 
 ## Text
 
@@ -42,7 +42,7 @@ Ethel,
 
 I've heard business has been slow. Rest assured, I have a job for you.
 
-A client fled [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) without payment. My agents picked up his trail along the [Chionthar](https://bg3.wiki/wiki/Chionthar) and have ensured he will pass through your territory. Do as you wish to him.
+A client fled [Baldur's Gate](../../locations/baldurs-gate.md) without payment. My agents picked up his trail along the [Chionthar](https://bg3.wiki/wiki/Chionthar) and have ensured he will pass through your territory. Do as you wish to him.
 
 In exchange, I have a girl who suits your particular appetites. Her mother's mind is failing. My contact has assured her you can help. I'll have her sent by the usual route.
 
@@ -51,4 +51,4 @@ M
 ## Notes
 
 - See also:
-  - [Letter from Ethel](https://bg3.wiki/wiki/Letter_from_Ethel)
+  - [Letter from Ethel](letter-from-ethel.md)

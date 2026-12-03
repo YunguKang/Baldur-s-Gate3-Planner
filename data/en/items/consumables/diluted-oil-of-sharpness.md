@@ -40,11 +40,11 @@ The flecks of shimmering crystal suspended within this murky oil make it hum wit
 
 ### Effect
 
-[Bonus Action](../../core-rules/resources.md) Coat your active weapon in [Oil of Sharpness](https://bg3.wiki/wiki/Coated_in_Diluted_Oil_of_Sharpness), making it magical and giving it a +1 Weapon Enchantment.
+[Bonus Action](../../core-rules/resources.md) Coat your active weapon in [Oil of Sharpness](../../conditions/coated-in-diluted-oil-of-sharpness.md), making it magical and giving it a +1 Weapon Enchantment.
 
 ## Condition: Coated in Diluted Oil of Sharpness
 
-**[Coated in Diluted Oil of Sharpness](https://bg3.wiki/wiki/Coated_in_Diluted_Oil_of_Sharpness)**
+**[Coated in Diluted Oil of Sharpness](../../conditions/coated-in-diluted-oil-of-sharpness.md)**
 
 Duration: 10 turns
 

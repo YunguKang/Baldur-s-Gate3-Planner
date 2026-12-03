@@ -17,13 +17,13 @@ uids:
 
 # Hi from Boareskyr Bridge! (We're alright)
 
-**Hi from Boareskyr Bridge! (We're alright)** is a letter addressed to [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco) from their child Thegglis.
+**Hi from Boareskyr Bridge! (We're alright)** is a letter addressed to [Oliver Tefoco](../../creatures/oliver-tefoco.md) from their child Thegglis.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Thegglis Tefoco
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a small table in the bedroom of [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home) at X: -76 Y: -112
+- On a small table in the bedroom of [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home) at X: -76 Y: -112
 
 ## Text
 

@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Elven Elegance
 
-Elixir of Elven Elegance is a unique rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of an elf's best qualities distilled into a bottle.
+Elixir of Elven Elegance is a unique rare [Elixir](elixirs.md) made up of all of an elf's best qualities distilled into a bottle.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,22 +33,22 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Upon consumption gain:
   - An additional 10m of movement speed
-  - [Darkvision](https://bg3.wiki/wiki/Darkvision)
-  - Immune to [Charmed](https://bg3.wiki/wiki/Charmed) until next [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+  - [Darkvision](../../features/passive/darkvision.md)
+  - Immune to [Charmed](../../conditions/charmed.md) until next [Long Rest](../../core-rules/resting.md)
 
 ## Condition: Elven Elegance
 
-**[Elven Elegance](https://bg3.wiki/wiki/Elven_Elegance)**
+**[Elven Elegance](../../conditions/elven-elegance.md)**
 
-- Noble elven arcana grants the affected entity an additional 10 m (33 ft) movement speed, [Superior Darkvision](https://bg3.wiki/wiki/Superior_Darkvision), and can't be [Charmed](https://bg3.wiki/wiki/Charmed) until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Noble elven arcana grants the affected entity an additional 10 m (33 ft) movement speed, [Superior Darkvision](../../features/passive/superior-darkvision.md), and can't be [Charmed](../../conditions/charmed.md) until its next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for elven or drow blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for elven or drow blood
 
 ## Notes
 

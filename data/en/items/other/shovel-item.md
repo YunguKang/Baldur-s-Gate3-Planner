@@ -20,13 +20,13 @@ uids:
 
 > This article is about the tool to dig up dirt mounds. For other uses, see [Shovel (disambiguation)](https://bg3.wiki/wiki/Shovel_(disambiguation)).
 
-**Shovel** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item that can be used to dig up treasure chests.
+**Shovel** is a common [Miscellaneous](miscellaneous.md) Item that can be used to dig up treasure chests.
 
 Dirt-covered hands have left the grain in this shovel's wooden handle stained black.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.6 kg (1.2 lb)
 - Price: 1 gp
@@ -34,17 +34,17 @@ Dirt-covered hands have left the grain in this shovel's wooden handle stained bl
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Shovels can be used to [Dig](https://bg3.wiki/wiki/Dig) up wonderous bounties hidden beneath the earth.
+- Shovels can be used to [Dig](../../features/actions/dig.md) up wonderous bounties hidden beneath the earth.
 
 ## Where to find
 
-- In the [Wilderness](https://bg3.wiki/wiki/Wilderness) X: 204 Y: 385 stuck in the dirt mound
-- In the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths), in the little room near the well entrance from the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
-- On the ground near the entrance to the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt)
+- In the [Wilderness](../../locations/wilderness.md) X: 204 Y: 385 stuck in the dirt mound
+- In the [Whispering Depths](../../locations/whispering-depths.md), in the little room near the well entrance from the [Blighted Village](../../meta/blighted-village.md)
+- On the ground near the entrance to the [Dank Crypt](../../locations/overgrown-ruins.md)
 - Many other places
 
 ## Notes
 
-- The party needs only one shovel to [Dig](https://bg3.wiki/wiki/Dig) a [Dirt Mound](https://bg3.wiki/wiki/Dirt_Mound); not every character requires one.
+- The party needs only one shovel to [Dig](../../features/actions/dig.md) a [Dirt Mound](../../core-rules/dirt-mound.md); not every character requires one.

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Crown of Madness
 
-Scroll of Crown of Madness is a single-use scroll that allows the user to cast [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness) as an action.
+Scroll of Crown of Madness is a single-use scroll that allows the user to cast [Crown of Madness](../../spells/level-2/crown-of-madness.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ Scroll of Crown of Madness is a single-use scroll that allows the user to cast [
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness_(condition))
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Inflicts [Crown of Madness](../../conditions/crown-of-madness-condition.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Crown of Madness
 
-**[Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness_(condition))**
+**[Crown of Madness](../../conditions/crown-of-madness-condition.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Instilled with magical madness. Will attack the nearest creature, other than the spellcaster.
 

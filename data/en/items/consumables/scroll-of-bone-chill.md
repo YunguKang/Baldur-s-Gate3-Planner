@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Bone Chill
 
-**Scroll of Bone Chill** is a single-use scroll that allows the user to cast [Bone Chill](https://bg3.wiki/wiki/Bone_Chill) as an action.
+**Scroll of Bone Chill** is a single-use scroll that allows the user to cast [Bone Chill](../../spells/level-0/bone-chill.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,21 +31,21 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
-  - Inflicts [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled)
+- Deal 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
+  - Inflicts [Bone Chilled](../../conditions/bone-chilled.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Bone Chilled
 
-**[Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled)**
+**[Bone Chilled](../../conditions/bone-chilled.md)**
 
 Duration: 1 turn
 
-- Can not regain [hit points](https://bg3.wiki/wiki/Hit_points).
-- Cannot help [Downed](https://bg3.wiki/wiki/Downed) characters.
-- If Undead, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Can not regain [hit points](../../core-rules/hit-points.md).
+- Cannot help [Downed](../../conditions/downed.md) characters.
+- If Undead, has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md).
 
 ## Where to find
 

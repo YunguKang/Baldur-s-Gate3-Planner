@@ -17,13 +17,13 @@ uids:
 
 # Sponge Tray
 
-Sponge Tray is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
+Sponge Tray is a [Miscellaneous](miscellaneous.md) item. Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
 
 A small tray filled with soft sponges cultivated in the Sea of Swords.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity:
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,15 +31,15 @@ A small tray filled with soft sponges cultivated in the Sea of Swords.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
+[Action](../../core-rules/resources.md) Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
 
 ## Where to find
 
-- In the cellar tunnels under the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple), in a storage area.
+- In the cellar tunnels under the [Open Hand Temple](../../locations/open-hand-temple.md), in a storage area.
 - In the Nymph's grotto in Sharess' Caress.
 - In the Last Light Inn's cellar.
 - In Reithwin Town's House of Healing.
 
 ## Notes
 
-- [Soap Bar](https://bg3.wiki/wiki/Soap_Bar) and [Holy Hand Soap](https://bg3.wiki/wiki/Holy_Hand_Soap) can clean you without using an action.
+- [Soap Bar](soap-bar.md) and [Holy Hand Soap](holy-hand-soap.md) can clean you without using an action.

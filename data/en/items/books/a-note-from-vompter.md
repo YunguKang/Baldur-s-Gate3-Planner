@@ -17,13 +17,13 @@ uids:
 
 # A Note from Vompter
 
-**A Note from Vompter** is a note instructing [Miklaur](https://bg3.wiki/wiki/Miklaur) to store the [djinni](https://bg3.wiki/wiki/Djinn) lamp in the vault.
+**A Note from Vompter** is a note instructing [Miklaur](../../creatures/miklaur.md) to store the [djinni](https://bg3.wiki/wiki/Djinn) lamp in the vault.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Vompter
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a board in one of the offices on the first floor of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- On a board in one of the offices on the first floor of [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
 Miklaur,
 
-As you refuse to speak to me following the incident with the three-eyed man, I have no choice but to make my request in writing. Master [Lorroakan](https://bg3.wiki/wiki/Lorroakan) instructs you to bring his newly-acquired lamp - the one with the [djinn](https://bg3.wiki/wiki/Yafeu) - to the vault, and store it behind the protective wall. It is far too dangerous to be left on display in the shop proper.
+As you refuse to speak to me following the incident with the three-eyed man, I have no choice but to make my request in writing. Master [Lorroakan](../../creatures/lorroakan.md) instructs you to bring his newly-acquired lamp - the one with the [djinn](../../creatures/yafeu.md) - to the vault, and store it behind the protective wall. It is far too dangerous to be left on display in the shop proper.
 
 Vompter

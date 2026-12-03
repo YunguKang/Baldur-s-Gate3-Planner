@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind)
+- [Books](../../lore/books.md)
+- Author: [Ffion Goldgrind](../../creatures/ffion-goldgrind.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the second floor of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse), in Ffion Goldgrind's chest, at X: -15 Y: 73
+- On the second floor of [Fraygo's Flophouse](../../locations/fraygos-flophouse.md), in Ffion Goldgrind's chest, at X: -15 Y: 73
 
 ## Text
 
 [A new, mostly blank book with only a handful of diary entries.]
 
-I've not written a diary before - [Dashkent](https://bg3.wiki/wiki/Dashkent_Moliver) said it might do wonders to settle my mind. Maybe distance is just what happens when the weans grow up, but it's still hard. My boy's never left the nest before, really, never cared to. I know he's older than most who still live with their mams, but I've never cared about that, and I don't think he has either! It's just... he acts so differently too. Secretive. Rude. Brash. Gods, I don't know about this. Maybe Dashkent was wrong - I don't feel better at all.
+I've not written a diary before - [Dashkent](../../creatures/dashkent-moliver.md) said it might do wonders to settle my mind. Maybe distance is just what happens when the weans grow up, but it's still hard. My boy's never left the nest before, really, never cared to. I know he's older than most who still live with their mams, but I've never cared about that, and I don't think he has either! It's just... he acts so differently too. Secretive. Rude. Brash. Gods, I don't know about this. Maybe Dashkent was wrong - I don't feel better at all.

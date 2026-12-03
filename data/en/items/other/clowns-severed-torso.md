@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Torso
 
-Clown's Severed Torso is a Story Item required for the quest [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+Clown's Severed Torso is a Story Item required for the quest [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).
 
 This chunk of corpse is still garbed in clown clothes.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 15 kg (30 lb)
 - Price: 1 gp
@@ -30,8 +30,8 @@ This chunk of corpse is still garbed in clown clothes.
 
 ## Where to find
 
-- On the corpse of [Penela Lumpensicks](https://bg3.wiki/wiki/Penela_Lumpensicks) in the [cave underneath the Open Hand Temple](https://bg3.wiki/wiki/Under_Temple_Cave_Area) at X: 64 Y: -1028
+- On the corpse of [Penela Lumpensicks](../../creatures/penela-lumpensicks.md) in the [cave underneath the Open Hand Temple](../../locations/open-hand-temple-underground-area.md) at X: 64 Y: -1028
 
 ## Notes
 
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).

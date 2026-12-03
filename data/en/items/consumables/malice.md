@@ -19,7 +19,7 @@ uids:
 
 # Malice
 
-> See also: [Malice (cloud)](https://bg3.wiki/wiki/Malice_(cloud))
+> See also: [Malice (cloud)](../../core-rules/surfaces/malice-cloud.md)
 
 Malice is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or [thrown](../../features/actions/throw.md) as a [Grenade](grenades.md) to inflict its effects in an area.
 
@@ -38,26 +38,26 @@ This vial contains a fine powder that resembles smoke when shaken - or tossed in
 
 [Bonus Action](../../core-rules/resources.md)
 
-- Applies [Coated in Malice](https://bg3.wiki/wiki/Coated_in_Malice) to your active weapon
+- Applies [Coated in Malice](../../conditions/coated-in-malice.md) to your active weapon
 
 [Action](../../core-rules/resources.md)
 
 - [Throw](../../features/actions/throw.md) the potion.
   - Range: 18 m (60 ft)
-  - Creates area: [Malice](https://bg3.wiki/wiki/Malice_(cloud))
+  - Creates area: [Malice](../../core-rules/surfaces/malice-cloud.md)
 
 ## Condition: Coated in Malice
 
-**[Coated in Malice](https://bg3.wiki/wiki/Coated_in_Malice)**
+**[Coated in Malice](../../conditions/coated-in-malice.md)**
 
 Duration: 10 turns
 
 - Targets must succeed a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Blinded](../../conditions/blinded.md) and [Poisoned](../../conditions/poisoned.md).
-- Targets that succeed the saving throw are granted the [Inoculated: Malice](https://bg3.wiki/wiki/Inoculated:_Malice) condition for 2 turns.
+- Targets that succeed the saving throw are granted the [Inoculated: Malice](../../conditions/inoculated-malice.md) condition for 2 turns.
 
 ## Condition: Stricken with Malice
 
-**[Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice)**
+**[Stricken with Malice](../../conditions/stricken-with-malice.md)**
 
 Duration: Until successful [saving throw](../../core-rules/saving-throws.md)
 
@@ -70,9 +70,9 @@ Duration: Until successful [saving throw](../../core-rules/saving-throws.md)
 
 ## Area: Malice
 
-**[Malice](https://bg3.wiki/wiki/Malice_(cloud))**Duration: 1 turnAoE: 1 m (3 ft) Radius [Poisons](../../conditions/poisoned.md) and [Blinds](../../conditions/blinded.md). Type: [Cloud](../../core-rules/areas.md) Condition: Stricken with Malice **[Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity is Blinded and Poisoned.<br>• Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).<br>• Suffers [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md).
+**[Malice](../../core-rules/surfaces/malice-cloud.md)**Duration: 1 turnAoE: 1 m (3 ft) Radius [Poisons](../../conditions/poisoned.md) and [Blinds](../../conditions/blinded.md). Type: [Cloud](../../core-rules/areas.md) Condition: Stricken with Malice **[Stricken with Malice](../../conditions/stricken-with-malice.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity is Blinded and Poisoned.<br>• Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).<br>• Suffers [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- Sold by [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- Sold by [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Lolth's Candle](../other/vitriol-of-lolths-candle.md) (procured from [Lolth's Candle](../other/lolths-candle.md)) and any [Ashes](../../core-rules/alchemy.md)

@@ -18,14 +18,14 @@ uids:
 
 # Lyre
 
-**Lyre** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Lyre** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 Devotees of the goddess Sune hold that that the lyre's seven strings represent the seven different forms of love.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -33,9 +33,9 @@ Devotees of the goddess Sune hold that that the lyre's seven strings represent t
 
 ## Grants:
 
-- [Perform (lyre)](https://bg3.wiki/wiki/Perform_(lyre))
+- [Perform (lyre)](../../features/actions/perform-lyre.md)
 
 ## Where to find
 
-- Starting Instrument for [Bard](https://bg3.wiki/wiki/Bard)
+- Starting Instrument for [Bard](../../classes/bard.md)
 - Random loot

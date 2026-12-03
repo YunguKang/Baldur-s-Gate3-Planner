@@ -23,13 +23,13 @@ uids:
 
 # Rustic Dark Outfit
 
-**Rustic Dark Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Rustic Dark Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 An ensemble very fitting for a relaxing sit by the campfire, wheupon stories are exchanged, generally over hipflasks.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 12 gp

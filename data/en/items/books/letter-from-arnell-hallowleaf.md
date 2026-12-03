@@ -17,14 +17,14 @@ uids:
 
 # Letter from Arnell Hallowleaf
 
-**Letter from Arnell Hallowleaf** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+**Letter from Arnell Hallowleaf** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
+- [Notes](../../lore/notes.md)
+- Author: [Arnell Hallowleaf](../../creatures/arnell-hallowleaf.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
-My dear [Shadowheart](https://bg3.wiki/wiki/Shadowheart),
+My dear [Shadowheart](../../creatures/shadowheart.md),
 
 I thought I might slip this into your satchel so you might find it upon the road. Enjoy the party, and give my best wishes to all your friends and comrades-at-arms. I shall take good care of the animals while you are gone. If you happen to come across any butcher upon your travels, I am sure that Buttons would appreciate a new bone to gnaw upon - at the rate he's growing, he'll soon need an ogre's shin bone to keep him occupied!
 
@@ -57,6 +57,6 @@ Arnell
 ## Notes
 
 - Contingent on:
-  - Arnell and [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf) surviving [Act Three](https://bg3.wiki/wiki/Act_Three)
-  - Shadowheart as [Origin](https://bg3.wiki/wiki/Origin) - she has to decide to live with her parents during scene were she is the lying on the bed and contemplating the future right before the epilogue.
-  - Shadowheart as [Companion](https://bg3.wiki/wiki/Companion) - if she is romanced, it is necessary to break off the relationship during the romance resolution scene before the epilogue.
+  - Arnell and [Emmeline Hallowleaf](../../creatures/emmeline-hallowleaf.md) surviving [Act Three](../../quests/acts/act-three.md)
+  - Shadowheart as [Origin](../../character-creation/origins.md) - she has to decide to live with her parents during scene were she is the lying on the bed and contemplating the future right before the epilogue.
+  - Shadowheart as [Companion](../../characters/companions.md) - if she is romanced, it is necessary to break off the relationship during the romance resolution scene before the epilogue.

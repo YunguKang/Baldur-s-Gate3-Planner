@@ -23,13 +23,13 @@ uids:
 
 # Swarthy Wayfarer in Cream
 
-**Swarthy Wayfarer in Cream** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Swarthy Wayfarer in Cream** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A most adventuresome and spring-heeled variety of ensemble, perfect for journey-makers and risk-takers.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -40,4 +40,4 @@ A most adventuresome and spring-heeled variety of ensemble, perfect for journey-
 
 ## Where to find
 
-- In the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- In the [Last Light Inn](../../locations/last-light-inn.md)

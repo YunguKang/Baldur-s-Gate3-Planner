@@ -17,13 +17,13 @@ uids:
 
 # Icy Metal
 
-**Icy Metal** is one of three pieces of the [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost) staff.
+**Icy Metal** is one of three pieces of the [Mourning Frost](../../equipment/weapons/mourning-frost.md) staff.
 
 Specks of frost cover the hole in the bottom of this chunky piece of iron, where it was clearly screwed onto something.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 60 gp
@@ -31,9 +31,9 @@ Specks of frost cover the hole in the bottom of this chunky piece of iron, where
 
 ## Where to find
 
-- On [Xargrim](https://bg3.wiki/wiki/Xargrim) the Pale Corpse in the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) at X: 49 Y: -72, near [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak), behind the wall of vines
+- On [Xargrim](../../creatures/xargrim.md) the Pale Corpse in the [Myconid Colony](../../locations/ebonlake-grotto.md) at X: 49 Y: -72, near [Derryth Bonecloak](../../creatures/derryth-bonecloak.md), behind the wall of vines
 
 ## Notes
 
-- The area where the Corpse of Xargrim is located can be unlocked by completing the quest [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders) or by casting [Knock](https://bg3.wiki/wiki/Knock).
-- This item can be [combined](https://bg3.wiki/wiki/Combining) with the [Icy Helve](https://bg3.wiki/wiki/Icy_Helve) and [Icy Crystal](https://bg3.wiki/wiki/Icy_Crystal) to create the quarterstaff [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost).
+- The area where the Corpse of Xargrim is located can be unlocked by completing the quest [Defeat the Duergar Intruders](../../quests/defeat-the-duergar-intruders.md) or by casting [Knock](../../spells/level-2/knock.md).
+- This item can be [combined](../../core-rules/combining.md) with the [Icy Helve](icy-helve.md) and [Icy Crystal](icy-crystal.md) to create the quarterstaff [Mourning Frost](../../equipment/weapons/mourning-frost.md).

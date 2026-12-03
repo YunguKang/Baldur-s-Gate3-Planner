@@ -23,13 +23,13 @@ uids:
 
 # Decorated Barrel
 
-**Decorated Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) which can be picked up or thrown by the party members. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Decorated Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) which can be picked up or thrown by the party members. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 What could have been a simple barrel is covered in silver filigree and encrusted with gems of all sizes, as if the maker had more time than sense.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp

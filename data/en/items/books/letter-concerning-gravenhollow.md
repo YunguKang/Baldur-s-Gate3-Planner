@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Dhunyl
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a counter just inside [The Lodge](https://bg3.wiki/wiki/The_Lodge) next to [Havkelaag's Notes](https://bg3.wiki/wiki/Havkelaag%27s_Notes).
+- On a counter just inside [The Lodge](../../locations/the-lodge.md) next to [Havkelaag's Notes](havkelaags-notes.md).
 
 ## Text
 
 Dearest Aenrahel,
 
-I think you knew this was coming. If you find this note, I've already gone - I tried everything you suggested, but the call of the [Gravenhollow](https://forgottenrealms.fandom.com/wiki/Gravenhollow) library grew too strong. I know you'll be angry with me, but I know that underneath that anger will be worry, so I'm writing to tell you - don't worry about me. I trust in the library to guide my way. After all, what better visitor can it have than one whose intent is pure as mine? And what are we if not explorers of the vast knowledge of the [Underdark](https://bg3.wiki/wiki/Underdark)? Oh how I wish I could have convinced you to come with me. But failing that, know that I am fully intent on returning to you in one piece. I won't ask you to wait for me, I only carry the hope in my heart that you will.
+I think you knew this was coming. If you find this note, I've already gone - I tried everything you suggested, but the call of the [Gravenhollow](https://forgottenrealms.fandom.com/wiki/Gravenhollow) library grew too strong. I know you'll be angry with me, but I know that underneath that anger will be worry, so I'm writing to tell you - don't worry about me. I trust in the library to guide my way. After all, what better visitor can it have than one whose intent is pure as mine? And what are we if not explorers of the vast knowledge of the [Underdark](../../locations/underdark.md)? Oh how I wish I could have convinced you to come with me. But failing that, know that I am fully intent on returning to you in one piece. I won't ask you to wait for me, I only carry the hope in my heart that you will.
 
 With all my love, Dhunyl.

@@ -52,13 +52,13 @@ uids:
 
 # Bottle
 
-**Bottles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. It can be used for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottles** is a common [Miscellaneous](miscellaneous.md) Item. It can be used for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A mysterious liquid has dried to the bottom of this bottle.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -67,13 +67,13 @@ A mysterious liquid has dried to the bottom of this bottle.
 
 # Variant
 
-**Bottles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. It can be used for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottles** is a common [Miscellaneous](miscellaneous.md) Item. It can be used for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Empty. The label's been worn off.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -82,13 +82,13 @@ Empty. The label's been worn off.
 
 # Variant
 
-**Bottles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. It can be used for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottles** is a common [Miscellaneous](miscellaneous.md) Item. It can be used for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This glass phial has been scrubbed clean of its former contents.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -97,13 +97,13 @@ This glass phial has been scrubbed clean of its former contents.
 
 # Variant
 
-**Bottles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. It can be used for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottles** is a common [Miscellaneous](miscellaneous.md) Item. It can be used for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A simple glass bottle. The cork's gone a bit rotten.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -112,13 +112,13 @@ A simple glass bottle. The cork's gone a bit rotten.
 
 # Variant
 
-**Bottles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. It can be used for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottles** is a common [Miscellaneous](miscellaneous.md) Item. It can be used for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The inside the bottle is coated with a thick layer of dust. It's been empty for a while.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -127,13 +127,13 @@ The inside the bottle is coated with a thick layer of dust. It's been empty for 
 
 # Variant
 
-**Bottles** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. It can be used for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bottles** is a common [Miscellaneous](miscellaneous.md) Item. It can be used for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The bottle's dark glass both hides and protects the liquid within.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

@@ -20,14 +20,14 @@ uids:
 
 # Orpheus, Prince of the Comet, Part Two: Sacrifice
 
-**Orpheus, Prince of the Comet** is a three-part series spread by followers of [Orpheus](https://bg3.wiki/wiki/Orpheus), and considered heretical by [Githyanki](https://bg3.wiki/wiki/Githyanki) loyal to [Vlaakith](https://bg3.wiki/wiki/Vlaakith).
+**Orpheus, Prince of the Comet** is a three-part series spread by followers of [Orpheus](../../creatures/orpheus.md), and considered heretical by [Githyanki](../../races/githyanki.md) loyal to [Vlaakith](../../creatures/vlaakith.md).
 
-A round [slate](https://bg3.wiki/wiki/Githyanki_Slates) with circular symbols etched into it.
+A round [slate](../../lore/githyanki-slates.md) with circular symbols etched into it.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,11 +36,11 @@ A round [slate](https://bg3.wiki/wiki/Githyanki_Slates) with circular symbols et
 
 ## Where to find
 
-- Carried by [Youth Varrl](https://bg3.wiki/wiki/Varrl) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), at X: 1370 Y: -768
+- Carried by [Youth Varrl](../../creatures/varrl.md) in [Crèche Y'llek](../../locations/creche-yllek.md), at X: 1370 Y: -768
 
 ## Usage
 
-- Reading this book advances [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus).
+- Reading this book advances [Discover the History of Prince Orpheus](../../quests/discover-the-history-of-prince-orpheus.md).
 
 ## Text
 
@@ -50,13 +50,13 @@ The Prince of the Comet, Orpheus himself, led his Honour Guard into battle. Thei
 
 The glorious prince cried to all who could hear him: 'Praise be to my mother [Gith](https://forgottenrealms.fandom.com/wiki/Gith), the Queen of the One Sky, sacrificed to the [Hells](https://forgottenrealms.fandom.com/wiki/Hells) by the renegade Vlaakith!
 
-But the True Heir, the Prince of the Comet, could not overcome Vlaakith's knights and their ill gotten wyrms. Mighty [Voss](https://bg3.wiki/wiki/Voss), Jhe'stil Kith'rak, lit the astral sky aflame. When the ash had cleared, beloved Orpheus was gone.
+But the True Heir, the Prince of the Comet, could not overcome Vlaakith's knights and their ill gotten wyrms. Mighty [Voss](../../creatures/voss.md), Jhe'stil Kith'rak, lit the astral sky aflame. When the ash had cleared, beloved Orpheus was gone.
 
 ## Notes
 
 - Unlike the other two entries in this series, this slate has no requirements to be read.
 - Varrl can be found in the classroom; the stone disc can be obtained as reward from him, purchased, or looted from his corpse.
 - See also:
-  - [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal)
-  - [Orpheus, Prince of the Comet, Part Three: Resurrection](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Three:_Resurrection)
-- If the party acquire one or more of the above [Githyanki Slates](https://bg3.wiki/wiki/Githyanki_Slates), they may be used as part of [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) idle animations at [camp](https://bg3.wiki/wiki/Camp)
+  - [Orpheus, Prince of the Comet, Part One: Betrayal](orpheus-prince-of-the-comet-part-one-betrayal.md)
+  - [Orpheus, Prince of the Comet, Part Three: Resurrection](orpheus-prince-of-the-comet-part-three-resurrection.md)
+- If the party acquire one or more of the above [Githyanki Slates](../../lore/githyanki-slates.md), they may be used as part of [Lae'zel's](../../creatures/laezel.md) idle animations at [camp](../../locations/campsite.md)

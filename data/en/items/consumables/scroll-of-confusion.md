@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Confusion
 
-A **Scroll of Confusion** is a single-use scroll that allows the user to cast [Confusion](https://bg3.wiki/wiki/Confusion) as an action.
+A **Scroll of Confusion** is a single-use scroll that allows the user to cast [Confusion](../../spells/level-4/confusion.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

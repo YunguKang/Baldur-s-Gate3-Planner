@@ -14,11 +14,11 @@ wiki_categories:
 
 # Valeria's Hookah
 
-**Valeria's Hookah** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Valeria's Hookah** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

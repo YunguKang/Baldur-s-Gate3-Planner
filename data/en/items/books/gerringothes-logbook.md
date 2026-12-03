@@ -17,14 +17,14 @@ uids:
 
 # Gerringothe's Logbook
 
-**Gerringothe's Logbook** is a an unofficial [Reithwin tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) ledger, written by [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm).
+**Gerringothe's Logbook** is a an unofficial [Reithwin tollhouse](../../locations/reithwin-tollhouse.md) ledger, written by [Gerringothe Thorm](../../creatures/gerringothe-thorm.md).
 
 An unofficial record of taxes collected by the Reithwin tollhouse.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Gerringothe Thorm](../../creatures/gerringothe-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ An unofficial record of taxes collected by the Reithwin tollhouse.
 
 ## Where to find
 
-- In a secret room in [the basement of the Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse#The_Basement)
+- In a secret room in [the basement of the Reithwin Tollhouse](../../locations/reithwin-tollhouse.md)
 
 ## Text
 

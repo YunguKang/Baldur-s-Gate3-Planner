@@ -14,21 +14,21 @@ wiki_categories:
 
 # Amelyssan, the Sixth
 
-**Amelyssan, the Sixth** is a [cryptic note](https://bg3.wiki/wiki/Orin%27s_Ritual_Note) written by [Orin](https://bg3.wiki/wiki/Orin).
+**Amelyssan, the Sixth** is a [cryptic note](orins-ritual-note.md) written by [Orin](../../creatures/orin.md).
 
 A note found on the chained corpse of a woman in the Undercity.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Carried by [Wilting Alex](https://bg3.wiki/wiki/Wilting_Alex) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) X: -65 Y: 1041
+- Carried by [Wilting Alex](../../creatures/wilting-alex.md) in the [Undercity Ruins](../../locations/undercity-ruins.md) X: -65 Y: 1041
 
 ## Text
 

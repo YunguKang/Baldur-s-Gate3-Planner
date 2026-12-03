@@ -23,7 +23,7 @@ It looks like someone was about to throw quite the party.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Dersu's Vintage Tipple
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,7 +32,7 @@ It looks like someone was about to throw quite the party.
 
 ## Where to find
 
-- On the table at the Watch Citadel in [High Hall](https://bg3.wiki/wiki/High_Hall)
+- On the table at the Watch Citadel in [High Hall](../../locations/high-hall.md)
 
 ## Text
 

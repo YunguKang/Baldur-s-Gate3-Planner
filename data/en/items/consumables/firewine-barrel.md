@@ -19,13 +19,13 @@ uids:
 
 # Firewine Barrel
 
-**Firewine Barrel** is a common [Consumable](https://bg3.wiki/wiki/Consumables) that can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) if ignited. It creates a flammable surface when broken.
+**Firewine Barrel** is a common [Consumable](consumables.md) that can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) if ignited. It creates a flammable surface when broken.
 
 Despite a tight seal, the boozy-sweet smell of spirits emanates from within.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 40 kg (80 lb)
@@ -34,25 +34,25 @@ Despite a tight seal, the boozy-sweet smell of spirits emanates from within.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a barrel
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a barrel
 
-- If broken, Creates area: [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface))
+- If broken, Creates area: [Alcohol](../../core-rules/surfaces/alcohol-surface.md)
 
 ## When ignited
 
-[Explosion](https://bg3.wiki/wiki/Explosion_(Firewine_Barrel))
+[Explosion](../../features/actions/explosion-firewine-barrel.md)
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius
 - Pushes: 3 m (10 ft)
 
 ## Area: Alcohol
 
-**[Alcohol](https://bg3.wiki/wiki/Alcohol_(surface))**AoE: 6 m (20 ft) Radius Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Alcohol](../../core-rules/surfaces/alcohol-surface.md)**AoE: 6 m (20 ft) Radius Flammable. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
-- In various locations throughout the game, including [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) and the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+- In various locations throughout the game, including [Waukeen's Rest](../../locations/waukeens-rest.md) and the [Goblin Camp](../../locations/goblin-camp.md)
 
 ## Notes
 

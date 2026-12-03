@@ -18,13 +18,13 @@ uids:
 
 # Oil Flask
 
-**Oil Flask** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be [thrown](https://bg3.wiki/wiki/Throw).
+**Oil Flask** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item that can be [thrown](../../features/actions/throw.md).
 
 This bottle was filled haphazardly - the outside is sticky with dried oil.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,7 +33,7 @@ This bottle was filled haphazardly - the outside is sticky with dried oil.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Throw this bottle to create a flammable oil surface.
   - Range: 18 m (60 ft)
@@ -41,7 +41,7 @@ This bottle was filled haphazardly - the outside is sticky with dried oil.
 
 ## Area: Oil
 
-**[Oil](https://bg3.wiki/wiki/Oil)**AoE: 3 m (10 ft) Radius Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Oil](../../core-rules/surfaces/oil.md)**AoE: 3 m (10 ft) Radius Flammable. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
@@ -49,5 +49,5 @@ This bottle was filled haphazardly - the outside is sticky with dried oil.
 
 ## Notes
 
-- When destroyed by [Fire](https://bg3.wiki/wiki/Fire) damage, or thrown onto a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface, the oil flask appears to explode. In actuality, the created oil surface is instantly converted into a fire surface; there is no true [explosion](https://bg3.wiki/wiki/Explosives) as there is with an [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel).
+- When destroyed by [Fire](../../core-rules/damage-types/fire.md) damage, or thrown onto a [Fire](../../core-rules/surfaces/fire-surface.md) surface, the oil flask appears to explode. In actuality, the created oil surface is instantly converted into a fire surface; there is no true [explosion](explosives.md) as there is with an [Oil Barrel](oil-barrel.md).
 - When destroyed by fire damage, the oil surface created is significantly smaller than when thrown.

@@ -23,8 +23,8 @@ A catalogue of potions.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Stylin' Horst](https://bg3.wiki/wiki/Horst)
+- [Books](../../lore/books.md)
+- Author: [Stylin' Horst](../../creatures/horst.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp

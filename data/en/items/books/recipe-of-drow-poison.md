@@ -17,14 +17,14 @@ uids:
 
 # Recipe of Drow Poison
 
-**Recipe of Drow Poison** is written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**Recipe of Drow Poison** is written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) at X: -150 Y: -169
+- On a bookshelf in [Balthazar's Chambers](../../locations/moonrise-towers.md) at X: -150 Y: -169
 
 ## Text
 
 [This entry from the master of Alchemy, Haskinn Xhesilaphin, begins with the formula for Drow Poison:]
 
-Combine Essence of Swarming Toadstool with any Salts, and lo, you'll have yourself a dose of [Drow Poison](https://bg3.wiki/wiki/Drow_Poison) as dark as the Goddess [Lolth's](https://bg3.wiki/wiki/Lolth) temper.
+Combine Essence of Swarming Toadstool with any Salts, and lo, you'll have yourself a dose of [Drow Poison](../consumables/drow-poison.md) as dark as the Goddess [Lolth's](../../creatures/lolth.md) temper.
 
 Time was I would grimace at the prospect of poison. Not that I think it's cowardly. I just didn't think that was my legacy: the scaleless dragonborn who wrote some books that jilted scum used to poison their heartbreakers. My old friend Nikros tried to convince me that such poison better equip adventurers for danger of the road. What a crude, happy-go-fuck-reality attitude. Adventurers make up a sliver of the Sword Coast's populance. Mostly it's folk trying to get by, and in this day and age that means poisoning your ex-lover, or some man who stole your prize goat, or some woman who called you a crabby little bitch behind your back.
 

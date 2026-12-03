@@ -24,8 +24,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Notes](../../lore/notes.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -33,10 +33,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the floor of the Feast Hall in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- On the floor of the Feast Hall in the [House of Hope](../../locations/house-of-hope.md)
 
 ## Text
 
-[A record written in Raphael's own hand, detailing the adventures of various travellers in [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), including yours.]
+[A record written in Raphael's own hand, detailing the adventures of various travellers in [Faerûn](../../locations/faerun.md), including yours.]
 
-The desperate will do anything to get out of a bind. That [mind flayer](https://bg3.wiki/wiki/The_Emperor) toys with its food, but it'll become hungry soon enough, and they have proven such malleable little things. The [Crown](https://bg3.wiki/wiki/Crown_of_Karsus) for the [Hammer](https://bg3.wiki/wiki/Orphic_Hammer) - more than a reasonable trade, I should think. After all, what use is power if you don't have freedom?
+The desperate will do anything to get out of a bind. That [mind flayer](../../creatures/the-emperor.md) toys with its food, but it'll become hungry soon enough, and they have proven such malleable little things. The [Crown](../other/crown-of-karsus.md) for the [Hammer](../../equipment/weapons/orphic-hammer.md) - more than a reasonable trade, I should think. After all, what use is power if you don't have freedom?

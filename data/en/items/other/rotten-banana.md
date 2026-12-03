@@ -21,13 +21,13 @@ uids:
 
 # Rotten Banana
 
-**Rotten Banana** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Rotten Banana** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 Little is left of this banana but patches of brown skin and mush.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.06 kg (0.12 lb)
@@ -38,15 +38,15 @@ Little is left of this banana but patches of brown skin and mush.
 ### Effect
 
 - When consumed:
-  - Grants the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition when consumed, granting [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+  - Grants the [Poisoned](../../conditions/poisoned.md) condition when consumed, granting [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 

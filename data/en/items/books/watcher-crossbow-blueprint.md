@@ -20,13 +20,13 @@ uids:
 
 # Watcher Crossbow Blueprint
 
-**Watcher Crossbow Blueprint** describes how to make a [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow).
+**Watcher Crossbow Blueprint** describes how to make a [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md).
 
 A detailed diagram with values using the Gondian measurement system.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -36,7 +36,7 @@ A detailed diagram with values using the Gondian measurement system.
 
 ## Where to find
 
-- Found on a desk in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) X: -333 Y: -157
+- Found on a desk in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) X: -333 Y: -157
 
 ## Text
 
@@ -44,4 +44,4 @@ A detailed diagram with values using the Gondian measurement system.
 
 ## Notes
 
-- One of three components used to [craft](https://bg3.wiki/wiki/Combining) the [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow), alongside the [Targeting Module](https://bg3.wiki/wiki/Targeting_Module) and [Steel Watcher Arm](https://bg3.wiki/wiki/Steel_Watcher_Arm).
+- One of three components used to [craft](../../core-rules/combining.md) the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md), alongside the [Targeting Module](../other/targeting-module.md) and [Steel Watcher Arm](../other/steel-watcher-arm.md).

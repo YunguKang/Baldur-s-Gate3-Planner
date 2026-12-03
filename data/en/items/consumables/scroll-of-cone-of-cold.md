@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Cone of Cold
 
-A Scroll of Cone of Cold is a single-use scroll that allows the user to cast [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold) as an action.
+A Scroll of Cone of Cold is a single-use scroll that allows the user to cast [Cone of Cold](../../spells/level-5/cone-of-cold.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

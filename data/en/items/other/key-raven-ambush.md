@@ -17,7 +17,7 @@ uids:
 
 # Key (Raven Ambush)
 
-Key (Raven Ambush) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (Raven Ambush) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -31,7 +31,7 @@ A small iron key.
 
 ## Where to find
 
-- Carried by a skeleton at X: 57 Y: 113 in [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield).
+- Carried by a skeleton at X: 57 Y: 113 in [Ruined Battlefield](../../locations/ruined-battlefield.md).
 
 ## Usage
 

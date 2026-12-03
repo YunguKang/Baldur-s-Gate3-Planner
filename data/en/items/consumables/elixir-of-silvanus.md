@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Silvanus
 
-**Elixir of Silvanus** is a common Utility [Potion](https://bg3.wiki/wiki/Potions) that neutralises the effects of all poisons when consumed.
+**Elixir of Silvanus** is a common Utility [Potion](potions.md) that neutralises the effects of all poisons when consumed.
 
-Blessed by the [Oak Father](https://bg3.wiki/wiki/Silvanus) himself, this tonic will cure even the most baneful of poisons.
+Blessed by the [Oak Father](../../creatures/silvanus.md) himself, this tonic will cure even the most baneful of poisons.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,30 +33,30 @@ Blessed by the [Oak Father](https://bg3.wiki/wiki/Silvanus) himself, this tonic 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion to neutralize the effects of all poisons.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to neutralize the effects of all poisons on all creatures in a small radius, or create a small cloud of antidote that a creature may pass through to receive the potion effect.
+- [Throw](../../features/actions/throw.md) the potion to neutralize the effects of all poisons on all creatures in a small radius, or create a small cloud of antidote that a creature may pass through to receive the potion effect.
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
 
 ## Condition: Curative Antidote
 
-**[Curative Antidote](https://bg3.wiki/wiki/Curative_Antidote)**
+**[Curative Antidote](../../conditions/curative-antidote.md)**
 
 Duration: 0 turns
 
-- A powerful antidote courses through your veins. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned).
+- A powerful antidote courses through your veins. You have [Advantage](../../core-rules/advantage.md) on [Saving Throw](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md).
 
 ## Where to find
 
-- Carried by [Nettie](https://bg3.wiki/wiki/Nettie) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
+- Carried by [Nettie](../../creatures/nettie.md) in the [Druid Grove](../../locations/emerald-grove.md)
 
 ## Notes
 
-- This elixir can be used to cure [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_1)) and following conditions.
-- This elixir can be used to cure [Thulla's](https://bg3.wiki/wiki/Thulla) poison in [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome).
-- Prior to Patch 1 this elixir could also be crafted by adding [Mugwort](https://bg3.wiki/wiki/Mugwort) to the Cauldron of Boiling Theriac in the [Druid's Chambers](https://bg3.wiki/wiki/Druid%27s_Chambers) after reading [Flora of the Dalelands](https://bg3.wiki/wiki/Flora_of_the_Dalelands).
+- This elixir can be used to cure [At Death's Door](../../conditions/at-deaths-door-stage-1.md) and following conditions.
+- This elixir can be used to cure [Thulla's](../../creatures/thulla.md) poison in [Cure the Poisoned Gnome](../../quests/cure-the-poisoned-gnome.md).
+- Prior to Patch 1 this elixir could also be crafted by adding [Mugwort](../other/mugwort.md) to the Cauldron of Boiling Theriac in the [Druid's Chambers](https://bg3.wiki/wiki/Druid's_Chambers) after reading [Flora of the Dalelands](../books/flora-of-the-dalelands.md).

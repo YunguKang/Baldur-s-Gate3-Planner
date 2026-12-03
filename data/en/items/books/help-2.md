@@ -17,13 +17,13 @@ uids:
 
 # HELP
 
-**HELP** is an urgent plea written to [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra), the owner of [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts).
+**HELP** is an urgent plea written to [Araj Oblodra](../../creatures/araj-oblodra.md), the owner of [Crimson Draughts](../../locations/crimson-draughts.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) at X: -78 Y: -83
+- In the mailbox of [Crimson Draughts](../../locations/crimson-draughts.md) at X: -78 Y: -83
 
 ## Text
 
@@ -43,4 +43,4 @@ What in the hells did you do to me?! My limbs are moving of their own volition, 
 ## Notes
 
 - See also:
-  - [Open Investigation](https://bg3.wiki/wiki/Open_Investigation)
+  - [Open Investigation](open-investigation.md)

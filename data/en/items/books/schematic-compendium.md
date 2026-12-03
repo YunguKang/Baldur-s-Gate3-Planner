@@ -23,8 +23,8 @@ A compendium of Gortash's fiendishly clever creations.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Books](../../lore/books.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A compendium of Gortash's fiendishly clever creations.
 
 ## Where to find
 
-- [Enver Gortash's](https://bg3.wiki/wiki/Enver_Gortash) Office on the top floor of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+- [Enver Gortash's](../../creatures/enver-gortash.md) Office on the top floor of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
 
 ## Text
 
-[This portfolio notebook is stuffed with page after page of diagrams and schematics, recognisable as [Gondian](https://bg3.wiki/wiki/Gondians) designs for magically enhanced mechanisms, but amended and expanded by notes in Gortash's precise handwriting, with emendations such as infernal 'hellfire' power sources, illithid synapse-cable wiring, and even [githyanki](https://bg3.wiki/wiki/Githyanki) image projection hexnology. Particularly striking is a diagram of a giant [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) variant, with a note in Gortash's hand reading, 'Weight insupportable? Cut the mass'.]
+[This portfolio notebook is stuffed with page after page of diagrams and schematics, recognisable as [Gondian](https://bg3.wiki/wiki/Gondians) designs for magically enhanced mechanisms, but amended and expanded by notes in Gortash's precise handwriting, with emendations such as infernal 'hellfire' power sources, illithid synapse-cable wiring, and even [githyanki](../../races/githyanki.md) image projection hexnology. Particularly striking is a diagram of a giant [Steel Watcher](../../races/steel-watcher.md) variant, with a note in Gortash's hand reading, 'Weight insupportable? Cut the mass'.]

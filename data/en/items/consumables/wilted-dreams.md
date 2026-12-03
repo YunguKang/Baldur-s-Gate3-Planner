@@ -18,13 +18,13 @@ uids:
 
 # Wilted Dreams
 
-**Wilted Dreams** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Wilted Dreams** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 Smells like a sleep potion turned sour.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,22 +33,22 @@ Smells like a sleep potion turned sour.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams_(condition)).
+- Consume the potion to inflict [Wilted Dreams](../../conditions/wilted-dreams-condition.md).
 
 ## Condition: Wilted Dreams
 
-**[Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams_(condition))**
+**[Wilted Dreams](../../conditions/wilted-dreams-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The target takes 3d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage during next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The target takes 3d6 [Psychic](../../core-rules/damage-types/psychic.md) damage during next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop[*verify*]
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop[*verify*]
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

@@ -23,13 +23,13 @@ uids:
 
 # Crude Chest
 
-**Crude Chest** is a [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) container.
+**Crude Chest** is a [miscellaneous](miscellaneous.md) container.
 
 This chest of animal skins and bones is held together by mud-covered straps.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -39,4 +39,4 @@ This chest of animal skins and bones is held together by mud-covered straps.
 ## Where to find
 
 - By the fireplace in the [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) at X: -65 Y: 267
-- At the checkpoint on the way to the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), next to [Tracker Bal](https://bg3.wiki/wiki/Tracker_Bal) at X: -84 Y: 346
+- At the checkpoint on the way to the [Goblin Camp](../../locations/goblin-camp.md), next to [Tracker Bal](https://bg3.wiki/wiki/Tracker_Bal) at X: -84 Y: 346

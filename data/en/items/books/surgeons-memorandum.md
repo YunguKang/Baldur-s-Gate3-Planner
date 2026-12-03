@@ -17,14 +17,14 @@ uids:
 
 # Surgeon's Memorandum
 
-**Surgeon's Memorandum** is a staff memo authored by [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) to enforce [Sharran](https://bg3.wiki/wiki/Shar) medical practices upon his team.
+**Surgeon's Memorandum** is a staff memo authored by [Malus Thorm](../../creatures/malus-thorm.md) to enforce [Sharran](../../creatures/shar.md) medical practices upon his team.
 
 A clear warning written in clear hand.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A clear warning written in clear hand.
 
 ## Where to find
 
-- On a shelf in [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -195 Y: -4
+- On a shelf in [House of Healing](../../locations/house-of-healing.md) X: -195 Y: -4
 
 ## Text
 
 Memorandum
 
-To: All [Reithwin](https://bg3.wiki/wiki/Reithwin) [House of Healing](https://bg3.wiki/wiki/House_of_Healing) medical personnel
+To: All [Reithwin](https://bg3.wiki/wiki/Reithwin) [House of Healing](../../locations/house-of-healing.md) medical personnel
 
 From: Malus Thorm, Head Surgeon
 

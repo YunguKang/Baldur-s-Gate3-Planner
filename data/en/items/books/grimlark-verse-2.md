@@ -24,8 +24,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Grimlark](https://bg3.wiki/wiki/Grimlark)
+- [Notes](../../lore/notes.md)
+- Author: [Grimlark](../../creatures/grimlark.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,8 +33,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), just before the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev), in a chest at X: -132 Y: 954
-- In the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -166 Y: 933
+- In the [Undercity Ruins](../../locations/undercity-ruins.md), just before the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev), in a chest at X: -132 Y: 954
+- In the [Undercity Ruins](../../locations/undercity-ruins.md) at X: -166 Y: 933
 
 ## Text
 
@@ -45,4 +45,4 @@ D is for [Deathstalkers](https://forgottenrealms.fandom.com/wiki/Deathstalker), 
 ## Notes
 
 - See also:
-  - [Grimlark Verses](https://bg3.wiki/wiki/Grimlark_Verses)
+  - [Grimlark Verses](../../unsorted/grimlark-verses.md)

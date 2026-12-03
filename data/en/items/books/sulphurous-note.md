@@ -19,11 +19,11 @@ uids:
 
 **Sulphurous Note** is a letter from Karlach's "friend".
 
-A hastily-folded paper that reeks of the [Hells](https://bg3.wiki/wiki/Nine_Hells), signed by Karlach's old 'friend,' Florenta the Garrotter.
+A hastily-folded paper that reeks of the [Hells](../../locations/nine-hells.md), signed by Karlach's old 'friend,' Florenta the Garrotter.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Florenta
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,15 +32,15 @@ A hastily-folded paper that reeks of the [Hells](https://bg3.wiki/wiki/Nine_Hell
 
 ## Where to find
 
-- Carried by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Carried by [Lann Tarv](../../creatures/lann-tarv.md) in [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Text
 
 To whom it may concern,
 
-Fruug got his head stuck in a butter barrel and when his little imp thing tried to help him, they both fell off a ledge into a volcano. I laughed so hard [Zariel](https://bg3.wiki/wiki/Zariel) sent me out of the room.
+Fruug got his head stuck in a butter barrel and when his little imp thing tried to help him, they both fell off a ledge into a volcano. I laughed so hard [Zariel](../../creatures/zariel.md) sent me out of the room.
 
-Other than that, [you](https://bg3.wiki/wiki/Karlach) haven't missed much, though I've sure as hell missed you.
+Other than that, [you](../../creatures/karlach.md) haven't missed much, though I've sure as hell missed you.
 
 XO,
 

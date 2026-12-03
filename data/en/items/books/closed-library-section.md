@@ -17,13 +17,13 @@ uids:
 
 # Closed Library Section
 
-**Closed Library Section** hints at finding passage through the iron portcullis in the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library).
+**Closed Library Section** hints at finding passage through the iron portcullis in the [Silent Library](../../locations/gauntlet-of-shar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) at X: -791 Y: -769
+- In the [Silent Library](../../locations/gauntlet-of-shar.md) at X: -791 Y: -769
 
 ## Text
 
-Only those who have proven themselves worthy to the [Mistress of Night](https://bg3.wiki/wiki/Shar) are invited to look upon her secrets. Four controls adorn these walls - one permits entry. Place yourself at the centre of the sanctum, seek the northwest corner. But be wary, enter here unwelcome, and darkness will be quick to find you.
+Only those who have proven themselves worthy to the [Mistress of Night](../../creatures/shar.md) are invited to look upon her secrets. Four controls adorn these walls - one permits entry. Place yourself at the centre of the sanctum, seek the northwest corner. But be wary, enter here unwelcome, and darkness will be quick to find you.

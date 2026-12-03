@@ -17,11 +17,11 @@ uids:
 
 # Targeting Module
 
-**Targeting Module** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily used to craft the [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow).
+**Targeting Module** is a common [Miscellaneous](miscellaneous.md) item. Primarily used to craft the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -29,9 +29,9 @@ uids:
 
 ## Where to find
 
-Found on a table in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) on the main floor next to the plaque labeled "Watcher Targeting Module". X: -307 Y: -157
+Found on a table in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) on the main floor next to the plaque labeled "Watcher Targeting Module". X: -307 Y: -157
 
 ## Notes
 
-- One of three components used to [craft](https://bg3.wiki/wiki/Combining) the [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow), alongside the [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint) and [Steel Watcher Arm](https://bg3.wiki/wiki/Steel_Watcher_Arm).
-- The plaque next to this item states "The Targeting Module, an optical focus device, is fitted within the [Watcher's Helm](https://bg3.wiki/wiki/Steelwatcher_Helmet) to enable aiming of the [Harpoon Bow](https://bg3.wiki/wiki/Watcher_Crossbow)".
+- One of three components used to [craft](../../core-rules/combining.md) the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md), alongside the [Watcher Crossbow Blueprint](../books/watcher-crossbow-blueprint.md) and [Steel Watcher Arm](steel-watcher-arm.md).
+- The plaque next to this item states "The Targeting Module, an optical focus device, is fitted within the [Watcher's Helm](../../equipment/headwear/steelwatcher-helmet.md) to enable aiming of the [Harpoon Bow](../../equipment/weapons/watcher-crossbow.md)".

@@ -14,13 +14,13 @@ wiki_categories:
 
 # Bellows
 
-**Bellows** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Bellows** is a common [Miscellaneous](miscellaneous.md) Item.
 
 Despite the splintered wood and cracked bag, these bellows still emit a considerable wheeze of air.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

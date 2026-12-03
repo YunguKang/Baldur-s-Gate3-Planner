@@ -14,13 +14,13 @@ wiki_categories:
 
 # Magical Histories, Volume 3: The Second Sundering
 
-**Magical Histories, Volume 3: The Second Sundering** provides contextual lore for the background stories of characters found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3), including [Gale](https://bg3.wiki/wiki/Gale), [Elminster Aumar](https://bg3.wiki/wiki/Elminster), and the goddess [Mystra](https://bg3.wiki/wiki/Mystra).
+**Magical Histories, Volume 3: The Second Sundering** provides contextual lore for the background stories of characters found in [Baldur's Gate 3](../../meta/baldurs-gate-3.md), including [Gale](../../creatures/gale.md), [Elminster Aumar](../../creatures/elminster.md), and the goddess [Mystra](../../creatures/mystra.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), either for purchase from nearby vendors, or sometimes found by looting the bookshelves along the walls.
+- In the [Sorcerous Sundries](../../locations/sorcerous-sundries.md), either for purchase from nearby vendors, or sometimes found by looting the bookshelves along the walls.
 
 ## Text
 
@@ -39,6 +39,6 @@ In the years following Mystra's assassination, the planes of existence were in [
 - The god "Ao" does not appear in-game, but in dialogue with Gale, AO is mentioned occasionally.
 - "Portfolio", in the context of Mystra and other gods broadly refers to "all of the things that the deity can do."
 - See also:
-  - [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
-  - [Magical Histories, Volume 2: The Spellplague](https://bg3.wiki/wiki/Magical_Histories,_Volume_2:_The_Spellplague)
-  - [Magical Histories, Volume 4: The Chosen of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_4:_The_Chosen_of_Mystra)
+  - [Magical Histories, Volume 1: The Origins of Mystra](magical-histories-volume-1-the-origins-of-mystra.md)
+  - [Magical Histories, Volume 2: The Spellplague](magical-histories-volume-2-the-spellplague.md)
+  - [Magical Histories, Volume 4: The Chosen of Mystra](magical-histories-volume-4-the-chosen-of-mystra.md)

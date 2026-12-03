@@ -14,21 +14,21 @@ wiki_categories:
 
 # Murder, Be My Muse
 
-**Murder, Be My Muse** is a book of poetry written by [Invoker Grimlark](https://bg3.wiki/wiki/Grimlark).
+**Murder, Be My Muse** is a book of poetry written by [Invoker Grimlark](../../creatures/grimlark.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Grimlark](https://bg3.wiki/wiki/Grimlark)
+- [Books](../../lore/books.md)
+- Author: [Grimlark](../../creatures/grimlark.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) at X: -279 Y: 858
+- In the [Abandoned Cistern](../../locations/abandoned-cistern.md) at X: -279 Y: 858
 
 ## Text
 

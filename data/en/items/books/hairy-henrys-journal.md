@@ -17,14 +17,14 @@ uids:
 
 # Hairy Henry's Journal
 
-**Hairy Henry's Journal** documents [Hairy Henry's](https://bg3.wiki/wiki/Hairy_Henry) descent into madness.
+**Hairy Henry's Journal** documents [Hairy Henry's](../../creatures/hairy-henry.md) descent into madness.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry)
+- [Books](../../lore/books.md)
+- Author: [Hairy Henry](../../creatures/hairy-henry.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a desk in [Hairy Henry's](https://bg3.wiki/wiki/Hairy_Henry) room, in the south-western part of the [Barracks](https://bg3.wiki/wiki/Mind_Flayer_Colony#Barracks), at X: 712 Y: 4
+- On a desk in [Hairy Henry's](../../creatures/hairy-henry.md) room, in the south-western part of the [Barracks](../../locations/mind-flayer-colony.md), at X: 712 Y: 4
 
 ## Text
 
-These slick innards, these fluid chambers. How long have we been here, making thralls? I don't want to any longer... [Myrkul](https://bg3.wiki/wiki/Myrkul) is drowned out in my head by my own spiral fears. The Bone Lord doesn't want a coward. None of this looks real. I am in a [kraken](https://forgottenrealms.fandom.com/wiki/Kraken) belly. I am turned inside-upside. I am dead. Myrkul's Gray Waste always sounded peaceful. Not like this.
+These slick innards, these fluid chambers. How long have we been here, making thralls? I don't want to any longer... [Myrkul](../../creatures/myrkul.md) is drowned out in my head by my own spiral fears. The Bone Lord doesn't want a coward. None of this looks real. I am in a [kraken](https://forgottenrealms.fandom.com/wiki/Kraken) belly. I am turned inside-upside. I am dead. Myrkul's Gray Waste always sounded peaceful. Not like this.

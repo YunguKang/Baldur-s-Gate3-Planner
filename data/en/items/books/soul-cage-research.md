@@ -17,14 +17,14 @@ uids:
 
 # Soul Cage Research
 
-**Soul Cage Research** contains [Balthazar's](https://bg3.wiki/wiki/Balthazar) work on soul cages.
+**Soul Cage Research** contains [Balthazar's](../../creatures/balthazar.md) work on soul cages.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- Carried by [Balthazar](../../creatures/balthazar.md)
 
 ## Text
 

@@ -14,7 +14,7 @@ wiki_categories:
 
 # Grief Key
 
-Grief Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Grief Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -27,7 +27,7 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Mirie](https://bg3.wiki/wiki/Mirie) and [Morann](https://bg3.wiki/wiki/Morann) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) in the [Lower City](https://bg3.wiki/wiki/Lower_City) X: -267 Y: -5
+- Carried by [Mirie](../../creatures/mirie.md) and [Morann](../../creatures/morann.md) in the [House of Grief](../../locations/house-of-grief.md) in the [Lower City](../../locations/lower-city.md) X: -267 Y: -5
 
 ## Usage
 

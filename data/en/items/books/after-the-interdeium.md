@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Head Clerk's](https://bg3.wiki/wiki/Bloris_Meadhoney) second-floor office, in the [Counting House](https://bg3.wiki/wiki/Counting_House), at X: -108 Y: -181
+- In the [Head Clerk's](../../creatures/bloris-meadhoney.md) second-floor office, in the [Counting House](../../locations/the-counting-house.md), at X: -108 Y: -181
 
 ## Text
 

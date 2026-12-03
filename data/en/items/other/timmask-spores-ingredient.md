@@ -19,7 +19,7 @@ uids:
 
 # Timmask Spores (ingredient)
 
-> See also: [Timmask Spores (disambiguation)](https://bg3.wiki/wiki/Timmask_Spores_(disambiguation))
+> See also: [Timmask Spores (disambiguation)](../../disambiguation/timmask-spores-disambiguation.md)
 
 **Timmask Spores** are an [Alchemical Ingredient](../../core-rules/alchemy.md) that can be refined into [Essence of Timmask Spores](essence-of-timmask-spores.md) and combined to create a [Fungal Bamboozler](../consumables/fungal-bamboozler.md).
 
@@ -37,10 +37,10 @@ Spores are the [Timmask's](https://forgottenrealms.fandom.com/wiki/Timmask) main
 ## Where to find
 
 - Sold by:
-  - [Omeluum](../../creatures/omeluum.md) at the [Ebonlake Grotto](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-  - [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) after reaching Level 6
-- In the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](../../locations/underdark.md)
-- On [Timmask](https://bg3.wiki/wiki/Timmask) mushrooms in the Underdark
+  - [Omeluum](../../creatures/omeluum.md) at the [Ebonlake Grotto](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) after reaching Level 6
+- In the [Arcane Tower](../../locations/arcane-tower.md) in the [Underdark](../../locations/underdark.md)
+- On [Timmask](../../world/timmask.md) mushrooms in the Underdark
 
 ## Notes
 

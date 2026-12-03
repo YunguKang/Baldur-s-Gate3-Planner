@@ -17,13 +17,13 @@ uids:
 
 # Get to Baldur's Gate
 
-**Get to Baldur's Gate** is an aged note that routes the path from [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Get to Baldur's Gate** is an aged note that routes the path from [Emerald Grove](../../locations/emerald-grove.md) to [Baldur's Gate](../../locations/baldurs-gate.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a lectern in [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -176 Y: 12, next to Arabella's parents
-- In a backpack at X: 101 Y: -21, in [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) near the entrance from [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)
+- On a lectern in [House of Healing](../../locations/house-of-healing.md) X: -176 Y: 12, next to Arabella's parents
+- In a backpack at X: 101 Y: -21, in [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) near the entrance from [Mountain Pass](../../locations/mountain-pass.md)
 
 ## Text
 
-[An old map in a druidic style of what appear to be hidden routes out of the [Emerald Enclave](https://forgottenrealms.fandom.com/wiki/Emerald_Enclave). The destination is marked as [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), and a note is attached.]
+[An old map in a druidic style of what appear to be hidden routes out of the [Emerald Enclave](https://forgottenrealms.fandom.com/wiki/Emerald_Enclave). The destination is marked as [Baldur's Gate](../../locations/baldurs-gate.md), and a note is attached.]
 
-Take only what you can carry. Go through the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). If anyone falls, leave them. You can't afford to be slowed down by excess baggage. Good luck.
+Take only what you can carry. Go through the [Mountain Pass](../../locations/mountain-pass.md). If anyone falls, leave them. You can't afford to be slowed down by excess baggage. Good luck.

@@ -17,11 +17,11 @@ uids:
 
 # Blessings for the Refugees
 
-**Blessings for the Refugees** is a scroll of prayers for refugees in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Blessings for the Refugees** is a scroll of prayers for refugees in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -30,7 +30,7 @@ uids:
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 105 Y: -28
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 105 Y: -28
 
 ## Text
 

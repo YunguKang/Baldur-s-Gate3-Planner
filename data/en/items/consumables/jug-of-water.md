@@ -17,13 +17,13 @@ uids:
 
 # Jug of Water
 
-**Jug of Water** is a [Consumable](https://bg3.wiki/wiki/Consumables). It can be thrown to create a Water surface.
+**Jug of Water** is a [Consumable](consumables.md). It can be thrown to create a Water surface.
 
 Slightly cloudy, but safe to drink.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -32,11 +32,11 @@ Slightly cloudy, but safe to drink.
 
 ### Effect
 
-- When thrown, creates a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+- When thrown, creates a [Water](../../core-rules/surfaces/water-surface.md) surface.
   - Range: 18 m (60 ft)
   - AoE: 2 m (7 ft) Radius
   - Duration: Permanent
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**AoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**AoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)

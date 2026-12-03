@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Fire Shield
 
-A Scroll of Fire Shield is a single-use scroll that allows the user to cast [Fire Shield](https://bg3.wiki/wiki/Fire_Shield) as an action.
+A Scroll of Fire Shield is a single-use scroll that allows the user to cast [Fire Shield](../../spells/level-4/fire-shield.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

@@ -17,13 +17,13 @@ uids:
 
 # Letter about Taxes
 
-**Letter about Taxes** is written by a resident of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). This note can be found in a bundle of letters related to the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters).
+**Letter about Taxes** is written by a resident of [Baldur's Gate](../../locations/baldurs-gate.md). This note can be found in a bundle of letters related to the quest [Find the Missing Letters](../../quests/find-the-missing-letters.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Inside a [Bundle of Letters (envelope)](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope)) on the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -45 Y: -4
+- Inside a [Bundle of Letters (envelope)](bundle-of-letters-envelope.md) on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -45 Y: -4
 
 ## Text
 
@@ -41,5 +41,5 @@ A plain, unadorned note.
 ## Notes
 
 - See also:
-  - [Anonymous letter](https://bg3.wiki/wiki/Anonymous_letter_(Sword_Coast_Couriers))
-  - [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
+  - [Anonymous letter](anonymous-letter-sword-coast-couriers.md)
+  - [Postmaster Shipment Enquiry](postmaster-shipment-enquiry.md)

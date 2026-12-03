@@ -17,14 +17,14 @@ uids:
 
 # Abazigal, the Fourth
 
-**Abazigal, the Fourth** is a [cryptic note](https://bg3.wiki/wiki/Orin%27s_Ritual_Note) written by [Orin](https://bg3.wiki/wiki/Orin).
+**Abazigal, the Fourth** is a [cryptic note](orins-ritual-note.md) written by [Orin](../../creatures/orin.md).
 
 A note found on the corpse of a blue dragon born in the Lower City.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A note found on the corpse of a blue dragon born in the Lower City.
 
 ## Where to find
 
-- Carried by [Winslow Reginol](https://bg3.wiki/wiki/Winslow_Reginol) in the basement of [Rainforest's Home](https://bg3.wiki/wiki/Rainforest%27s_Home) at X: 1419 Y: 1058
+- Carried by [Winslow Reginol](../../creatures/winslow-reginol.md) in the basement of [Rainforest's Home](../../locations/rainforests-home.md) at X: 1419 Y: 1058
 
 ## Text
 

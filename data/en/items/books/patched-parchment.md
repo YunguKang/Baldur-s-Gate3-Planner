@@ -23,7 +23,7 @@ A small poem about love and loss is inscribed on this torn paper.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,11 +31,11 @@ A small poem about love and loss is inscribed on this torn paper.
 
 ## Where to find
 
-- On a desk at the forth floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -30 Y: -288
+- On a desk at the forth floor of the [Arcane Tower](../../locations/arcane-tower.md) at X: -30 Y: -288
 
 ## Usage
 
-- Reading this note unlocks a dialog option with [Bernard](https://bg3.wiki/wiki/Bernard) who then gives the player character a [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing).
+- Reading this note unlocks a dialog option with [Bernard](../../creatures/bernard.md) who then gives the player character a [Potion of Greater Healing](../consumables/potion-of-greater-healing.md).
 
 ## Text
 

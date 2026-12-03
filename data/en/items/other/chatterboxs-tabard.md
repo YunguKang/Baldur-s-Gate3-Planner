@@ -22,13 +22,13 @@ uids:
 
 # Chatterbox's Tabard
 
-**Chatterbox's Tabard** is common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+**Chatterbox's Tabard** is common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Indigo cloth manipulated into elaborate patterns mark this outfit's wearer as a gregarious observer, listener, and conversationalist.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp

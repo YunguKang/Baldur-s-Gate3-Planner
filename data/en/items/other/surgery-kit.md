@@ -17,11 +17,11 @@ uids:
 
 # Surgery kit
 
-**Surgery kit** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Surgery kit** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -30,7 +30,7 @@ uids:
 ## Where to find
 
 - Throughout the game as set-dressing and random loot
-- In the [House of Grief](https://bg3.wiki/wiki/House_of_Grief)
+- In the [House of Grief](../../locations/house-of-grief.md)
 
 ## Notes
 

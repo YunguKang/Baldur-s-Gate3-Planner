@@ -24,14 +24,14 @@ uids:
 
 # Report on Old Garlow's
 
-**Report on Old Garlow's** is an espionage note on the activities in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place).
+**Report on Old Garlow's** is an espionage note on the activities in [Old Garlow's Place](../../locations/old-garlows-place.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Jatlo](https://bg3.wiki/wiki/Jatlo)
+- [Notes](../../lore/notes.md)
+- Author: [Jatlo](../../creatures/jatlo.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -40,30 +40,30 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) at X: -123 Y: -93
+- In the [Blushing Mermaid](../../locations/the-blushing-mermaid.md) at X: -123 Y: -93
 
 ## Usage
 
-- Reading **Report on Old Garlow's** advances the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra).
+- Reading **Report on Old Garlow's** advances the quest [Save Vanra](../../quests/save-vanra.md).
 
 ## Text
 
 - *If Mayrina was saved from Auntie Ethel* (UID `BOOK_LOW_BlushingMermaid_HagsInformantNote` / UUID `785e14ea-78ad-4583-9268-a5e64354b481`):
 
-Day One: I found [swamp-girl](https://bg3.wiki/wiki/Mayrina), [Auntie](https://bg3.wiki/wiki/Auntie_Ethel). Her and her little friends are hiding at Old Garlow's place - shaking like rattled babes. Your illusion worked perfectly, of course, and they welcomed me with open arms. They spent the day crying about hags - it's pathetic. They're no threat to you.
+Day One: I found [swamp-girl](../../creatures/mayrina.md), [Auntie](../../creatures/auntie-ethel.md). Her and her little friends are hiding at Old Garlow's place - shaking like rattled babes. Your illusion worked perfectly, of course, and they welcomed me with open arms. They spent the day crying about hags - it's pathetic. They're no threat to you.
 
 Day Two: Swamp-girl mentioned something about a book, but she won't tell me where it is. I'm investigating further - I'm sure it's nothing.
 
-Day Three: They have it, Auntie, they have *[the book](https://bg3.wiki/wiki/The_Hag%27s_Bane)*. I used your doll - the idiots are terrified. Once I find the book, I'll kill them. Don't worry, I'll take care of you, I'll take care of *everything*.
+Day Three: They have it, Auntie, they have *[the book](the-hags-bane.md)*. I used your doll - the idiots are terrified. Once I find the book, I'll kill them. Don't worry, I'll take care of you, I'll take care of *everything*.
 
 - *If Mayrina died* (UID `BOOK_LOW_BlushingMermaid_HagsInformantNote_NoMayrina` / UUID `974a42f2-00a9-4753-ac67-e5053d06b69b`):
 
-Day One: I found them, [Auntie](https://bg3.wiki/wiki/Auntie_Ethel). They were holed up in Old Garlow's place - shaking like rattled babes. Your illusion worked perfectly, of course, and they welcomed me with open arms. They spent the day crying about hags - it's pathetic. They're no threat to you.
+Day One: I found them, [Auntie](../../creatures/auntie-ethel.md). They were holed up in Old Garlow's place - shaking like rattled babes. Your illusion worked perfectly, of course, and they welcomed me with open arms. They spent the day crying about hags - it's pathetic. They're no threat to you.
 
-Day Two: The [cleric](https://bg3.wiki/wiki/Adrielle) mentioned something about a book, but she won't tell me where it is. I'm investigating further - I'm sure it's nothing.
+Day Two: The [cleric](../../creatures/adrielle.md) mentioned something about a book, but she won't tell me where it is. I'm investigating further - I'm sure it's nothing.
 
-Day Three: They have it, Auntie, they have *[the book](https://bg3.wiki/wiki/The_Hag%27s_Bane)*. I used your doll - the idiots are terrified. Once I find the book, I'll kill them. Don't worry, I'll take care of you, I'll take care of *everything*.
+Day Three: They have it, Auntie, they have *[the book](the-hags-bane.md)*. I used your doll - the idiots are terrified. Once I find the book, I'll kill them. Don't worry, I'll take care of you, I'll take care of *everything*.
 
 ## Notes
 
-- The text of this note is contingent on whether [Mayrina](https://bg3.wiki/wiki/Mayrina) survived or died after dealing with [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) in [Act One](https://bg3.wiki/wiki/Act_One)
+- The text of this note is contingent on whether [Mayrina](../../creatures/mayrina.md) survived or died after dealing with [Auntie Ethel](../../creatures/auntie-ethel.md) in [Act One](../../quests/acts/act-one.md)

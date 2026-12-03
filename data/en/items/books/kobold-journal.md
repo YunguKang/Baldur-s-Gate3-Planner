@@ -23,7 +23,7 @@ A tattered book of drawings, stained with wine and reeking of bodily fluids of a
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ A tattered book of drawings, stained with wine and reeking of bodily fluids of a
 
 ## Where to find
 
-- Carried by a [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter) in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 42 Y: 25
+- Carried by a [Kobold Looter](../../creatures/kobold-looter.md) in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 42 Y: 25
 
 ## Text
 
-[A collection of drawings, some cruder than others. Most of them feature [kobolds](https://bg3.wiki/wiki/Kobold) in varying degrees of nakedness, some performing sexual acts on themselves, and some on each other. The final pages, however, feature more varied subjects: a soaring [red dragon](https://bg3.wiki/wiki/Red_Dragon), [githyanki](https://bg3.wiki/wiki/Githyanki) of various ages, and surprisingly detailed depictions of wine bottles.]
+[A collection of drawings, some cruder than others. Most of them feature [kobolds](../../races/kobold.md) in varying degrees of nakedness, some performing sexual acts on themselves, and some on each other. The final pages, however, feature more varied subjects: a soaring [red dragon](../../creatures/red-dragon.md), [githyanki](../../races/githyanki.md) of various ages, and surprisingly detailed depictions of wine bottles.]

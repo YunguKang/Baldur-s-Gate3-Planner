@@ -17,14 +17,14 @@ uids:
 
 # Missive from Gortash
 
-**Missive from Gortash** is a note addressed to [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) regarding the artefact.
+**Missive from Gortash** is a note addressed to [Ketheric Thorm](../../creatures/ketheric-thorm.md) regarding the artefact.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Notes](../../lore/notes.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In [Ketheric's Room](https://bg3.wiki/wiki/Moonrise_Towers#Ketheric's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -159 Y: -172
+- In [Ketheric's Room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -159 Y: -172
 
 ## Text
 
 General -
 
-Given what we know from my research about the [gith artifact](https://bg3.wiki/wiki/Mysterious_Artefact), I can't emphasise enough how critical it is that it be recovered. The power that artefact contains can boost our own efforts to unforeseen levels, but if it falls into the hands of enemies of wit and persistence, it could bring down all of our plans and schemes.
+Given what we know from my research about the [gith artifact](../other/mysterious-artefact.md), I can't emphasise enough how critical it is that it be recovered. The power that artefact contains can boost our own efforts to unforeseen levels, but if it falls into the hands of enemies of wit and persistence, it could bring down all of our plans and schemes.
 
-The body of our handpicked [captain](https://bg3.wiki/wiki/The_Emperor) for the artefact raid wasn't found in the [wreckage of the nautiloid](https://bg3.wiki/wiki/Ravaged_Beach#Nautiloid_Wreck), and I'm not at all easy in my mind about that fact.
+The body of our handpicked [captain](../../creatures/the-emperor.md) for the artefact raid wasn't found in the [wreckage of the nautiloid](../../locations/ravaged-beach.md), and I'm not at all easy in my mind about that fact.
 
 Find the artefact. Employ rigorous means. Do not fail.
 
@@ -48,4 +48,4 @@ Find the artefact. Employ rigorous means. Do not fail.
 
 ## Notes
 
-- [The Astral Prism Heist](https://bg3.wiki/wiki/The_Astral_Prism_Heist) confirms it was the [Emperor](https://bg3.wiki/wiki/The_Emperor) who piloted the nautiloid.
+- [The Astral Prism Heist](the-astral-prism-heist.md) confirms it was the [Emperor](../../creatures/the-emperor.md) who piloted the nautiloid.

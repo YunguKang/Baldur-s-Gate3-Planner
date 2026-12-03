@@ -14,21 +14,21 @@ wiki_categories:
 
 # Balthazar, the Fifth
 
-**Balthazar, the Fifth** is a [cryptic note](https://bg3.wiki/wiki/Orin%27s_Ritual_Note) written by [Orin](https://bg3.wiki/wiki/Orin).
+**Balthazar, the Fifth** is a [cryptic note](orins-ritual-note.md) written by [Orin](../../creatures/orin.md).
 
 A note found on the decapitated corpse of a man in the Lower City.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Can be looted from [Gohumberry Tresp's](https://bg3.wiki/wiki/Gohumberry_Tresp) corpse in the [Lower City](https://bg3.wiki/wiki/Lower_City), in an empty home northwest of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) at X: 123 Y: 4.
+- Can be looted from [Gohumberry Tresp's](../../creatures/gohumberry-tresp.md) corpse in the [Lower City](../../locations/lower-city.md), in an empty home northwest of the [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md) at X: 123 Y: 4.
 
 ## Text
 

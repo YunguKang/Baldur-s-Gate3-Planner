@@ -16,13 +16,13 @@ uids:
 
 # Water Barrel
 
-Water Barrel is a common [Consumable](https://bg3.wiki/wiki/Consumables) that can be used to remove or create certain environmental hazards
+Water Barrel is a common [Consumable](consumables.md) that can be used to remove or create certain environmental hazards
 
 A barrel of fresh water, casked for storage or transport to drier regions of Faerun.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 18 kg (36 lb)
@@ -34,15 +34,15 @@ A barrel of fresh water, casked for storage or transport to drier regions of Fae
 - When damaged, the barrel spills waters.
   - Creates area: Water
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the barrel to break it, creating an wet surface.
+- [Throw](../../features/actions/throw.md) the barrel to break it, creating an wet surface.
   - Creates area: Water
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**AoE: 6 m (20 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**AoE: 6 m (20 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
-Found in various locations throughout the game, including [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest).
+Found in various locations throughout the game, including [Waukeen's Rest](../../locations/waukeens-rest.md).

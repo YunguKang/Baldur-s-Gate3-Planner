@@ -17,13 +17,13 @@ uids:
 
 # Missives of Candlekeep
 
-**Missives of Candlekeep** contains a note addressed to Sage [Elminster](https://bg3.wiki/wiki/Elminster) amongst a collection of meticulously copied letters.
+**Missives of Candlekeep** contains a note addressed to Sage [Elminster](../../creatures/elminster.md) amongst a collection of meticulously copied letters.
 
 This book is packed full of meticulously copied letters, preserving even the handwriting of the originals.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Trystan P. Shale
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is packed full of meticulously copied letters, preserving even the han
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta) and [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
-- In a bookshelf on the lowest floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: 157 Y: -415
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md) and [Echo of Abazigal](../../creatures/echo-of-abazigal.md)
+- In a bookshelf on the lowest floor of the [Arcane Tower](../../locations/arcane-tower.md) at X: 157 Y: -415
 
 ## Text
 
@@ -53,4 +53,4 @@ Yours in honour,
 
 [Trystan P. Shale](https://forgottenrealms.fandom.com/wiki/Trystan_Shale), Librarian at Candlekeep
 
-PS. I hope you'll forgive my curiosity, but might I ask - why do you need so much information about [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn)? What exactly are you working on?
+PS. I hope you'll forgive my curiosity, but might I ask - why do you need so much information about [Bhaalspawn](../../unsorted/bhaalspawn.md)? What exactly are you working on?

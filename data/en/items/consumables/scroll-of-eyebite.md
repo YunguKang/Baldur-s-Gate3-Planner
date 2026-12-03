@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Eyebite
 
-A Scroll of Eyebite is a single-use scroll that allows the user to cast [Eyebite](https://bg3.wiki/wiki/Eyebite) as an action.
+A Scroll of Eyebite is a single-use scroll that allows the user to cast [Eyebite](../../spells/level-6/eyebite.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,10 +31,10 @@ A Scroll of Eyebite is a single-use scroll that allows the user to cast [Eyebite
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflict one of the following:[Feared](https://bg3.wiki/wiki/Feared_(condition))[Poisoned](https://bg3.wiki/wiki/Poisoned_(condition))[Sleeping](https://bg3.wiki/wiki/Sleeping_(condition))
-- [Concentration](https://bg3.wiki/wiki/Concentration)
+- Inflict one of the following:[Feared](https://bg3.wiki/wiki/Feared_(condition))[Poisoned](../../conditions/poisoned.md)[Sleeping](../../conditions/sleeping.md)
+- [Concentration](../../core-rules/concentration.md)
 - Range: 18 m (60 ft)
 - Can be recast for Duration: 10 turns
 

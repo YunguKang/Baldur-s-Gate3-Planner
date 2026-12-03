@@ -17,13 +17,13 @@ uids:
 
 # The Surprising Habits of Kara-Turian Warlords
 
-**The Surprising Habits of Kara-Turian Warlords** claims that the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) will help those struggling with self-improvement.
+**The Surprising Habits of Kara-Turian Warlords** claims that the [House of Grief](../../locations/house-of-grief.md) will help those struggling with self-improvement.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table outside the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) X: -279 Y: -21
+- On a table outside the [House of Grief](../../locations/house-of-grief.md) X: -279 Y: -21
 
 ## Text
 
@@ -44,4 +44,4 @@ Alas, poor reader, not everyone can improve themselves without the help of other
 
 ## Notes
 
-- The book's text is identical to [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart), found in the nearby House of Grief. This may suggest that it was accidentally copied, replacing the text originally intended for this book.
+- The book's text is identical to [Absolving the Wayward Heart](absolving-the-wayward-heart.md), found in the nearby House of Grief. This may suggest that it was accidentally copied, replacing the text originally intended for this book.

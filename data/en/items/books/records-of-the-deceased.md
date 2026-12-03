@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Valmorba](https://bg3.wiki/wiki/Valmorba)
+- [Books](../../lore/books.md)
+- Author: [Valmorba](../../creatures/valmorba.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- At the entrance of the [Mortuarys Cellar](https://bg3.wiki/wiki/Mortuarys_Cellar) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- At the entrance of the [Mortuarys Cellar](https://bg3.wiki/wiki/Mortuarys_Cellar) in the [Lower City](../../locations/lower-city.md)
 
 ## Text
 
 [A seemingly endless list of names and causes of death are written in a delicate cursive. This details a recent entry.]
 
-Deceased: Duke [Belynne Stelmane](https://bg3.wiki/wiki/Belynne_Stelmane). Human female. Brown hair. Slight build.
+Deceased: Duke [Belynne Stelmane](../../creatures/belynne-stelmane.md). Human female. Brown hair. Slight build.
 
 Cause of death: Blood loss. Thirty-six stab wounds. Position of cuts suggests deliberate placement. Right hand removed from body post-mortem. Blood sample reactive to crawler mucus - deceased was paralysed when murder took place.
 
-Burial: On hold until [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) investigation is complete.
+Burial: On hold until [Flaming Fist](../../lore/flaming-fist.md) investigation is complete.

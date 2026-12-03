@@ -17,13 +17,13 @@ uids:
 
 # Shield Mould
 
-**Shield Mould** is a common [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous#Other_Misc.). It is required to forge an [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield) in the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It is one of the six [moulds](https://bg3.wiki/wiki/Mould) available in the game.
+**Shield Mould** is a common [Miscellaneous Item](miscellaneous.md). It is required to forge an [Adamantine Shield](../../equipment/shields/adamantine-shield.md) in the [Adamantine Forge](../../locations/adamantine-forge-location.md). It is one of the six [moulds](mould.md) available in the game.
 
 As hefty as the mould seems, the shield it outlines promises to be all the more stalwart
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -35,4 +35,4 @@ Can be used to shape a unique piece of equipment. The mould seems tailored for u
 
 ## Where to find
 
-On a Skeleton in [Grymforge](https://bg3.wiki/wiki/Grymforge) at the very top of the stairs in the Dormitory, near the room with the Merregon Legionnaire and the Hellsboars at X: -555 Y: 408
+On a Skeleton in [Grymforge](../../locations/grymforge.md) at the very top of the stairs in the Dormitory, near the room with the Merregon Legionnaire and the Hellsboars at X: -555 Y: 408

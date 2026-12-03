@@ -17,13 +17,13 @@ uids:
 
 # Rotten Lemon
 
-**Rotten Lemon** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+**Rotten Lemon** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 This shrivelled lemon is covered almost entirely in white and green mould.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,11 +32,11 @@ This shrivelled lemon is covered almost entirely in white and green mould.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 

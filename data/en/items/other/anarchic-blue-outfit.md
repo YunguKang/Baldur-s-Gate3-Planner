@@ -22,13 +22,13 @@ uids:
 
 # Anarchic Blue Outfit
 
-Anarchic Blue Outfit is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+Anarchic Blue Outfit is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 There is something of the blue-blooded rebel in this outfit, of the bandit princess or prince stealing blunder and hearts.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp
@@ -38,4 +38,4 @@ There is something of the blue-blooded rebel in this outfit, of the bandit princ
 
 ## Where to find
 
-- Sold by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
+- Sold by [Figaro Pennygood](../../creatures/figaro-pennygood.md)

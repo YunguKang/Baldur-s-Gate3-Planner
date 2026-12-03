@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Melf's Acid Arrow
 
-Scroll of Melf's Acid Arrow is a single-use scroll that allows the user to cast [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) as an action.
+Scroll of Melf's Acid Arrow is a single-use scroll that allows the user to cast [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,11 +31,11 @@ Scroll of Melf's Acid Arrow is a single-use scroll that allows the user to cast 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Casts [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
+- Casts [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- Inside [Gut's](https://bg3.wiki/wiki/Gut) chambers on the corridor floor in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+- Inside [Gut's](../../creatures/gut.md) chambers on the corridor floor in the [Shattered Sanctum](../../locations/shattered-sanctum.md)

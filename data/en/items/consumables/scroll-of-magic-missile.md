@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Magic Missile
 
-**Scroll of Magic Missile** is a single-use scroll that allows the user to cast [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) as an action.
+**Scroll of Magic Missile** is a single-use scroll that allows the user to cast [Magic Missile](../../spells/level-1/magic-missile.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3x1d4+1 [Force](https://bg3.wiki/wiki/Force)
+- Deal 3x1d4+1 [Force](../../core-rules/damage-types/force.md)
   - Range: 18 m (60 ft)
   - Always hits targets
 

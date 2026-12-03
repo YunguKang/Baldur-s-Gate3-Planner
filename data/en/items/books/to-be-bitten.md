@@ -17,14 +17,14 @@ uids:
 
 # To be bitten
 
-**To be bitten** is the personal journal of [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra).
+**To be bitten** is the personal journal of [Araj Oblodra](../../creatures/araj-oblodra.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra)
+- [Books](../../lore/books.md)
+- Author: [Araj Oblodra](../../creatures/araj-oblodra.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by Araj Oblodra in the [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) if she was bitten by [Astarion](https://bg3.wiki/wiki/Astarion) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Carried by Araj Oblodra in the [Crimson Draughts](../../locations/crimson-draughts.md) if she was bitten by [Astarion](../../creatures/astarion.md) in [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Text
 
@@ -40,4 +40,4 @@ I find it difficult to focus on my experiments, when my thoughts turn to you, As
 
 ## Notes
 
-- Given Astarion's [strong reaction](https://bg3.wiki/wiki/Araj_Oblodra#Interaction_with_Astarion) to biting Araj, her perceived view on his desire to do so again appears unrealistic.
+- Given Astarion's [strong reaction](../../creatures/araj-oblodra.md) to biting Araj, her perceived view on his desire to do so again appears unrealistic.

@@ -21,13 +21,13 @@ uids:
 
 # Sweetly Tailored Outfit
 
-**Sweetly Tailored Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Sweetly Tailored Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Fashioned at the hands of someone deeply skilled... or, at the very least, someone who was having a good day at the loom and tailor shop.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp
@@ -36,4 +36,4 @@ Fashioned at the hands of someone deeply skilled... or, at the very least, someo
 
 ## Notes
 
-- This item is visually the same as [Winter Gala Doublet](https://bg3.wiki/wiki/Winter_Gala_Doublet).
+- This item is visually the same as [Winter Gala Doublet](winter-gala-doublet.md).

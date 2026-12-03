@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Web
 
-Scroll of Web is a single-use scroll that allows the user to cast [Web](https://bg3.wiki/wiki/Web) as an action.
+Scroll of Web is a single-use scroll that allows the user to cast [Web](../../spells/level-2/web.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,10 +31,10 @@ Scroll of Web is a single-use scroll that allows the user to cast [Web](https://
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Creates Area:Web that can inflict [Enwebbed](https://bg3.wiki/wiki/Enwebbed)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Creates Area:Web that can inflict [Enwebbed](../../conditions/enwebbed.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
   - Duration: 10 turns

@@ -23,8 +23,8 @@ Barely-visible lines and numbers trace a plan of attack across the map's surface
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Minthara](https://bg3.wiki/wiki/Minthara)
+- [Notes](../../lore/notes.md)
+- Author: [Minthara](../../creatures/minthara.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ Barely-visible lines and numbers trace a plan of attack across the map's surface
 
 ## Where to find
 
-- In the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 335 Y: 45
+- In the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 335 Y: 45
 
 ## Text
 
@@ -42,6 +42,6 @@ Three additional locations are annotated.
 
 'Caravan - GOBLINS' is scrawled to the northwest of the camp.
 
-'[Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House) - GNOLLS' marks the far north territory.
+'[Toll House](../../locations/the-risen-road.md) - GNOLLS' marks the far north territory.
 
 'FOREST - SUPPLIES' hovers over an arrow pointing to the forest just to the camp's east. Beneath, in small letters: 'Between the laurel.']

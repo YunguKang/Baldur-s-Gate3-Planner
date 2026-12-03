@@ -21,7 +21,7 @@ uids:
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -30,7 +30,7 @@ uids:
 
 ## Where to find
 
-- On the floor of [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 116 Y: -23
+- On the floor of [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 116 Y: -23
 
 ## Text
 

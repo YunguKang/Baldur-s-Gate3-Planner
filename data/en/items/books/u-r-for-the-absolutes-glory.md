@@ -17,14 +17,14 @@ uids:
 
 # U. R. : For the Absolute's Glory
 
-**U. R.: For the Absolute's Glory** is a personal journal for [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) after he was infected.
+**U. R.: For the Absolute's Glory** is a personal journal for [Ulder Ravengard](../../creatures/ulder-ravengard.md) after he was infected.
 
 Grand Duke Ravengard's personal reflections.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Books](../../lore/books.md)
+- Author: [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ Grand Duke Ravengard's personal reflections.
 
 ## Where to find
 
-- In the south-east of the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), on top of a Wooden Trunk
+- In the south-east of the [Iron Throne](../../locations/iron-throne.md), on top of a Wooden Trunk
 
 ## Text
 
-[This journal was penned by Grand Duke Ravengard after his illithid infection. Early entries thrill in the wonder of the [Absolute's](https://bg3.wiki/wiki/Absolute) voice, praising the truth of Her message and the resplendent future for whish [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) is destined. The most recent entries, recorded after Ravengard was brought to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), reflect a different mind: one fighting for the release from the Absolute's grip.}
+[This journal was penned by Grand Duke Ravengard after his illithid infection. Early entries thrill in the wonder of the [Absolute's](../../unsorted/absolute.md) voice, praising the truth of Her message and the resplendent future for whish [Baldur's Gate](../../locations/baldurs-gate.md) is destined. The most recent entries, recorded after Ravengard was brought to the [Iron Throne](../../locations/iron-throne.md), reflect a different mind: one fighting for the release from the Absolute's grip.}
 
 Absolute, my goddess, how you fill me with the joy and peace of believing, how I abound in your glNO NO DAMNED VOICE SHAKE IT OFF SHAKE ITory. I was bound by lies, but in you did I seeHELLS STOP ITthe error of m...
 

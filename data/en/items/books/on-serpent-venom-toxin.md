@@ -17,14 +17,14 @@ uids:
 
 # On Serpent Venom Toxin
 
-**On Serpent Venom Toxin** is a recipe for [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin) written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**On Serpent Venom Toxin** is a recipe for [Serpent Fang Toxin](../consumables/serpent-fang-toxin.md) written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 Part 13 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ Part 13 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled drago
 
 ## Where to find
 
-- In a locked wooden chest in the back room of [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) at X: -258 Y: -94
+- In a locked wooden chest in the back room of [The Waning Moon](../../locations/the-waning-moon.md) at X: -258 Y: -94
 
 ## Text
 
 WOULD YOU LIKE TO KNOW SOMETHING INTERESTING
 
-IF YOU MIX [SUSPENSION OF VENOMOUS FANG](https://bg3.wiki/wiki/Suspension_of_Snake_Venom) WITH [VITRIOL OF LOLTHS CANDLE](https://bg3.wiki/wiki/Vitriol_of_Lolth%27s_Candle) (ANY [VITRIOL](https://bg3.wiki/wiki/Alchemy#Extractions) WILL DO!) OUT COMES A [POISON](https://bg3.wiki/wiki/Serpent_Fang_Toxin) DRIPDRIPDRIP
+IF YOU MIX [SUSPENSION OF VENOMOUS FANG](../other/suspension-of-snake-venom.md) WITH [VITRIOL OF LOLTHS CANDLE](../other/vitriol-of-lolths-candle.md) (ANY [VITRIOL](../../core-rules/alchemy.md) WILL DO!) OUT COMES A [POISON](../consumables/serpent-fang-toxin.md) DRIPDRIPDRIP
 
 when in doubt with alchemy
 

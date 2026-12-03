@@ -17,13 +17,13 @@ uids:
 
 # Flophouse Rules
 
-**Flophouse Rules** is a list of rules for [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse).
+**Flophouse Rules** is a list of rules for [Fraygo's Flophouse](../../locations/fraygos-flophouse.md).
 
 A list of rules tenants need to follow when living in the flophouse.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A list of rules tenants need to follow when living in the flophouse.
 
 ## Where to find
 
-- In [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) at X: -19 Y: 70
+- In [Fraygo's Flophouse](../../locations/fraygos-flophouse.md) at X: -19 Y: 70
 
 ## Text
 

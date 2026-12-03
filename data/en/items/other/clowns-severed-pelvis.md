@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Pelvis
 
-Clown's Severed Pelvis is a [quest](https://bg3.wiki/wiki/Quest) item
+Clown's Severed Pelvis is a [quest](../../quests/quests.md) item
 
 A pelvis, sundered from the rest of the body, still clothed in the stained tatters of a clown costume.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 15 kg (30 lb)
 - Price: 1 gp
@@ -30,8 +30,8 @@ A pelvis, sundered from the rest of the body, still clothed in the stained tatte
 
 ## Where to find
 
-- On the corpse of [Gohumberry Tresp](https://bg3.wiki/wiki/Gohumberry_Tresp) in the Lower City, in an empty home northwest of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) at X: 123 Y: 4
+- On the corpse of [Gohumberry Tresp](../../creatures/gohumberry-tresp.md) in the Lower City, in an empty home northwest of the [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md) at X: 123 Y: 4
 
 ## Notes
 
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).

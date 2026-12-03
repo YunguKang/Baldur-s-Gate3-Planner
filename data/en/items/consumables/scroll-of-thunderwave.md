@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Thunderwave
 
-**Scroll of Thunderwave** is a single-use scroll that allows the user to cast [Thunderwave](https://bg3.wiki/wiki/Thunderwave) as an action.
+**Scroll of Thunderwave** is a single-use scroll that allows the user to cast [Thunderwave](../../spells/level-1/thunderwave.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 2d8 [Thunder](https://bg3.wiki/wiki/Thunder) ([Constitution Save](https://bg3.wiki/wiki/Saving_Throw) to halve)
+- Deal 2d8 [Thunder](../../core-rules/damage-types/thunder.md) ([Constitution Save](../../core-rules/saving-throws.md) to halve)
   - Pushes away all creatures and objects
   - Melee: 1.5 m (5 ft)
   - AoE: 5 m (17 ft) Cube

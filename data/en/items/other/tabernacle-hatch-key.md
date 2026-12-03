@@ -17,7 +17,7 @@ uids:
 
 # Tabernacle Hatch Key
 
-Tabernacle Hatch Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Tabernacle Hatch Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,7 +31,7 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes) at [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
+- Carried by [Vicar Humbletoes](../../creatures/humbletoes.md) at [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md)
 
 ## Usage
 

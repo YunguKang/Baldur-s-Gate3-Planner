@@ -21,13 +21,13 @@ uids:
 
 # Opalescent Outfit
 
-**Opalescent Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Opalescent Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 When held out in the sun, the sleeves almost glitter, so richly woven is the fabric of this outfit.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 30 gp

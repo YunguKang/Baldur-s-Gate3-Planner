@@ -31,4 +31,4 @@ Many view [ki-rin](https://forgottenrealms.fandom.com/wiki/Ki-rin) as heralds of
 
 ## Where to find
 
-- Sold by various [merchants](../../core-rules/traders.md) later in the game, such as [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md), after reaching Level 6
+- Sold by various [merchants](../../core-rules/traders.md) later in the game, such as [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md), after reaching Level 6

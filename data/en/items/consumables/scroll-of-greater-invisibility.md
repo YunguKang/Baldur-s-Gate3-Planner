@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Greater Invisibility
 
-A Scroll of Greater Invisibility is a single-use scroll that allows the user to cast [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility) as an action.
+A Scroll of Greater Invisibility is a single-use scroll that allows the user to cast [Greater Invisibility](../../spells/level-4/greater-invisibility.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,22 +31,22 @@ A Scroll of Greater Invisibility is a single-use scroll that allows the user to 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility_(condition))
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Grants [Greater Invisibility](../../conditions/greater-invisibility-condition.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Greater Invisibility
 
-**[Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility_(condition))**
+**[Greater Invisibility](../../conditions/greater-invisibility-condition.md)**
 
 Duration: 10 turns
 
-- Entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Attack Rolls against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage)
-- When interacting with items, casting spells, or attacking, the entity needs to succeed on a [Stealth](https://bg3.wiki/wiki/Stealth) [Check](https://bg3.wiki/wiki/Ability_Check) to maintain Invisibility. The Check becomes harder with each successful attempt.
+- Entity has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Attack Rolls against it have [Disadvantage](../../core-rules/advantage.md)
+- When interacting with items, casting spells, or attacking, the entity needs to succeed on a [Stealth](../../core-rules/skills/stealth.md) [Check](../../core-rules/abilities.md) to maintain Invisibility. The Check becomes harder with each successful attempt.
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- Sold by [Nocturne](https://bg3.wiki/wiki/Nocturne) in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+- Sold by [Nocturne](../../creatures/nocturne.md) in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)

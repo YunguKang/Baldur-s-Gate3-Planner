@@ -15,29 +15,29 @@ wiki_categories:
 
 # Rune Slate
 
-**Rune Slates** are [Book](https://bg3.wiki/wiki/Books)-like items found on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) and in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony). When "read", the Narrator describes the mental images they impart.
+**Rune Slates** are [Book](../../lore/books.md)-like items found on the [Nautiloid](../../locations/nautiloid.md) and in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md). When "read", the Narrator describes the mental images they impart.
 
 Holding this tablet causes a flash of inscrutable images to appear before the eyes before vanishing, leaving a mild headache in their place.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
+- [Slates](../../lore/slates.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- 1x - on a desk in the room, the player character awakes in aboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) ([Prologue](https://bg3.wiki/wiki/Prologue))
+- 1x - on a desk in the room, the player character awakes in aboard the [Nautiloid](../../locations/nautiloid.md) ([Prologue](../../quests/escape-the-nautiloid.md))
 - 3x - on desks at the east side of the Nursery Room, northeast of the Brain Room (one called 'Eldritch Tablet') aboard the Nautiloid (Prologue)
-- 1x - on a desk at the east side of the room with [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) pod (see [Illithid Manuscript](https://bg3.wiki/wiki/Illithid_Manuscript)) aboard the Nautiloid (Prologue)
-- 2x - on the table in the Balthazar's study sideways from the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory) in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony)
+- 1x - on a desk at the east side of the room with [Shadowheart's](../../creatures/shadowheart.md) pod (see [Illithid Manuscript](illithid-manuscript.md)) aboard the Nautiloid (Prologue)
+- 2x - on the table in the Balthazar's study sideways from the [Necrotic Laboratory](../../locations/necrotic-laboratory.md) in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md)
 - 2x - on crates in the Mind Flayer Colony at X: 688 Y: -31 and X: 693 Y: -21
-- 1x - on an Illithid table at [High Hall](https://bg3.wiki/wiki/High_Hall) at X: 322 Y: 97
+- 1x - on an Illithid table at [High Hall](../../locations/high-hall.md) at X: 322 Y: 97
 
 ## Usage
 
-- Reading some of the rune slates in the Nautiloid can provide bonuses to certain Intelligence checks related to their topics later on in the game. For instance, reading the one with a Nautiloid schematic provides advantage on a check made when describing the Nautiloid to [Omeluum](https://bg3.wiki/wiki/Omeluum) during the quest [Help Omeluum Investigate the Parasite](https://bg3.wiki/wiki/Help_Omeluum_Investigate_the_Parasite).
+- Reading some of the rune slates in the Nautiloid can provide bonuses to certain Intelligence checks related to their topics later on in the game. For instance, reading the one with a Nautiloid schematic provides advantage on a check made when describing the Nautiloid to [Omeluum](../../creatures/omeluum.md) during the quest [Help Omeluum Investigate the Parasite](../../quests/help-omeluum-investigate-the-parasite.md).
 
 ## Text
 
@@ -54,5 +54,5 @@ Holding this tablet causes a flash of inscrutable images to appear before the ey
 
 ## Notes
 
-- To read the slates in the Mind Flayer Colony it is necessary to pass a DC 14 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check).
-- As of current version of the game ([4.1.1.6072089](https://bg3.wiki/wiki/Patch_notes)) the text on the slates found in the Colony can be read regardless of the roll result, though the party member who tries to read it issues a positive/negative comment according to the actual check. Also, the text of the each slate is currently displayed twice (like the contents of some books, clearly a bug).
+- To read the slates in the Mind Flayer Colony it is necessary to pass a DC 14 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md).
+- As of current version of the game ([4.1.1.6072089](../../meta/patch-notes.md)) the text on the slates found in the Colony can be read regardless of the roll result, though the party member who tries to read it issues a positive/negative comment according to the actual check. Also, the text of the each slate is currently displayed twice (like the contents of some books, clearly a bug).

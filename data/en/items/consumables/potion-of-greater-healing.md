@@ -58,12 +58,12 @@ A draught for curing moderate injuries.
 
 ## Area: Potion of Greater Healing
 
-**[Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 4d4+4 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
+**[Potion of Greater Healing](../../core-rules/surfaces/potion-of-greater-healing-cloud.md)**AoE: 1 m (3 ft) Radius Recover 4d4+4 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
 - Obtainable from various [merchants](../../core-rules/traders.md), enemies, and locations throughout the game (usually not at lowest character levels)
-  - An example of a merchant selling this item is [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+  - An example of a merchant selling this item is [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Balsam](../other/ashes-of-balsam.md) (procured from [Balsam](../other/balsam.md)) and any [Salt](../../core-rules/alchemy.md)
 
 ## Notes

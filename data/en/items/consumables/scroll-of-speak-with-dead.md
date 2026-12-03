@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Speak with Dead
 
-Scroll of Speak with Dead is a single-use [scroll](https://bg3.wiki/wiki/Scrolls) that allows the user to cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) as an action.
+Scroll of Speak with Dead is a single-use [scroll](scrolls.md) that allows the user to cast [Speak with Dead](../../spells/level-3/speak-with-dead.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ Scroll of Speak with Dead is a single-use [scroll](https://bg3.wiki/wiki/Scrolls
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Casts [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+- Casts [Speak with Dead](../../spells/level-3/speak-with-dead.md).
   - Range: 18 m (60 ft)
-- Grants the ability to recast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+- Grants the ability to recast [Speak with Dead](../../spells/level-3/speak-with-dead.md).
   - Range: 18 m (60 ft)
-  - Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+  - Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- Inside the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), next to [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) and the dead [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature))
+- Inside the [Goblin Camp](../../locations/goblin-camp.md), next to [Dror Ragzlin](../../creatures/dror-ragzlin.md) and the dead [Mind Flayer (creature)](../../creatures/mind-flayer-creature.md)
 
 ## Notes
 
-- Since [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) is not a [wizard](https://bg3.wiki/wiki/Wizard) spell, this scroll cannot be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a wizard's spellbook.
+- Since [Speak with Dead](../../spells/level-3/speak-with-dead.md) is not a [wizard](../../classes/wizard.md) spell, this scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.

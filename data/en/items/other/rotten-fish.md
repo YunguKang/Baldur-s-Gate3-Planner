@@ -23,13 +23,13 @@ uids:
 
 # Rotten Fish
 
-**Rotten Fish** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+**Rotten Fish** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 A layer of putrid slime covers this fish's scales.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -38,22 +38,22 @@ A layer of putrid slime covers this fish's scales.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Where to find
 
 - Found throughout the game as set-dressing and random loot.
-- On the bed in [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple).
+- On the bed in [Defiled Temple](../../locations/defiled-temple.md).
 
 # Variant
 
-**Rotten Fish** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+**Rotten Fish** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 A rancid smell radiates from this fish, invading your nostrils and throat, even from a distance.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -62,22 +62,22 @@ A rancid smell radiates from this fish, invading your nostrils and throat, even 
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Where to find
 
 - Found throughout the game as set-dressing and random loot.
-- On the bed in [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple).
+- On the bed in [Defiled Temple](../../locations/defiled-temple.md).
 
 # Variant
 
-**Rotten Fish** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+**Rotten Fish** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 A piece of discoloured fish, half-eaten by maggots.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -86,22 +86,22 @@ A piece of discoloured fish, half-eaten by maggots.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Where to find
 
 - Found throughout the game as set-dressing and random loot.
-- On the bed in [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple).
+- On the bed in [Defiled Temple](../../locations/defiled-temple.md).
 
 # Variant
 
-**Rotten Fish** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+**Rotten Fish** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 An overpowering stench suffuses everything this fish touches.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -110,9 +110,9 @@ An overpowering stench suffuses everything this fish touches.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Where to find
 
 - Found throughout the game as set-dressing and random loot.
-- On the bed in [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple).
+- On the bed in [Defiled Temple](../../locations/defiled-temple.md).

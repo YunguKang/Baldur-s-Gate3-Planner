@@ -14,13 +14,13 @@ wiki_categories:
 
 # Seekers
 
-**Seekers** encourages new applicants to join the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
+**Seekers** encourages new applicants to join the [Murder Tribunal](../../locations/murder-tribunal.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On on the dresser opposite the door to the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) in [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow%27s_Tombstones) in [Lower City](https://bg3.wiki/wiki/Lower_City) X: 89 Y: 15
+- On on the dresser opposite the door to the [Murder Tribunal](../../locations/murder-tribunal.md) in [Candulhallow's Tombstones](../../locations/candulhallows-tombstones.md) in [Lower City](../../locations/lower-city.md) X: 89 Y: 15
 
 ## Text
 

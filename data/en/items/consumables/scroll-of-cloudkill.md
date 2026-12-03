@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Cloudkill
 
-Scroll of Cloudkill is a single-use scroll that allows the user to cast [Cloudkill](https://bg3.wiki/wiki/Cloudkill).
+Scroll of Cloudkill is a single-use scroll that allows the user to cast [Cloudkill](../../spells/level-5/cloudkill.md).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,11 +31,11 @@ Scroll of Cloudkill is a single-use scroll that allows the user to cast [Cloudki
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Creates Area: Cloudkill that deals 5d8 [Poison](https://bg3.wiki/wiki/Poison) ([Constitution Save](https://bg3.wiki/wiki/Saving_Throw) to halve) to creatures starting their turns in it
-- The cloud can be repositioned by using an [Action](https://bg3.wiki/wiki/Action)
-- [Concentration](https://bg3.wiki/wiki/Concentration)
+- Creates Area: Cloudkill that deals 5d8 [Poison](../../core-rules/damage-types/poison.md) ([Constitution Save](../../core-rules/saving-throws.md) to halve) to creatures starting their turns in it
+- The cloud can be repositioned by using an [Action](../../core-rules/resources.md)
+- [Concentration](../../core-rules/concentration.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 - Duration: 10 turns

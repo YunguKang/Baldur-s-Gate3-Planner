@@ -42,7 +42,7 @@ Even when closed, a choking acrid smell emanates from this bottle.
 
 [Bonus Action](../../core-rules/resources.md)
 
-- Applies [Coated in Basic Poison](https://bg3.wiki/wiki/Coated_in_Basic_Poison) to your active weapon.
+- Applies [Coated in Basic Poison](../../conditions/coated-in-basic-poison.md) to your active weapon.
 
 [Action](../../core-rules/resources.md)
 
@@ -52,12 +52,12 @@ Even when closed, a choking acrid smell emanates from this bottle.
 
 ## Condition: Coated in Basic Poison
 
-**[Coated in Basic Poison](https://bg3.wiki/wiki/Coated_in_Basic_Poison)**
+**[Coated in Basic Poison](../../conditions/coated-in-basic-poison.md)**
 
 Duration: 10 turns
 
 - Targets must succeed a [DC](../../core-rules/dice-rolls.md) 11 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md).
-- On a successful save, target receives [Inoculated: Basic Poison](https://bg3.wiki/wiki/Inoculated:_Basic_Poison) for 2 turns.
+- On a successful save, target receives [Inoculated: Basic Poison](../../conditions/inoculated-basic-poison.md) for 2 turns.
 
 ## Area: Poison Cloud
 

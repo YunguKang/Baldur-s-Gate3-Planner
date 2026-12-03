@@ -23,7 +23,7 @@ A collection of essays on law and order. Embossed on the cover is a hand graspin
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,9 +31,9 @@ A collection of essays on law and order. Embossed on the cover is a hand graspin
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On the [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) at X: 114 Y: 556
-- In [Baldur's Mouth Basement](https://bg3.wiki/wiki/Baldur%27s_Mouth_Basement) at X: -1035 Y: 1022
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On the [The Risen Road](../../locations/the-risen-road.md) at X: 114 Y: 556
+- In [Baldur's Mouth Basement](https://bg3.wiki/wiki/Baldur's_Mouth_Basement) at X: -1035 Y: 1022
 
 ## Text
 
@@ -41,4 +41,4 @@ A collection of essays on law and order. Embossed on the cover is a hand graspin
 
 *Law* is commandment, of god or of mortals. It is the call of authority, and the sanction of its opponents. *Law* is the father of *order.* To renounce it is to invite chaos, in which there is neither meaning nor life. Law can be corrupted. *Lawfulness* is not *goodness.*
 
-I say to you, then, that we seek not to be good or to be lawful, but to be *just.* For what is it to be good, if we cannot define the acts that oppose it? What is to be lawful, if it is a devil's commands we obey? *Justice* is the hand that feeds the hungry, and the shield that guards the weak. It is the sword that fells the wicked, and the cloak that warms the indigent. It is for *justice* that the [Order of the Gauntlet](https://forgottenrealms.fandom.com/wiki/Order_of_the_Gauntlet) stands watch. And it is *justice* that [Tyr](https://bg3.wiki/wiki/Tyr) and [Torm](https://forgottenrealms.fandom.com/wiki/Torm), [Helm](https://bg3.wiki/wiki/Helm_(deity)) and [Hoar](https://forgottenrealms.fandom.com/wiki/Hoar) demand.
+I say to you, then, that we seek not to be good or to be lawful, but to be *just.* For what is it to be good, if we cannot define the acts that oppose it? What is to be lawful, if it is a devil's commands we obey? *Justice* is the hand that feeds the hungry, and the shield that guards the weak. It is the sword that fells the wicked, and the cloak that warms the indigent. It is for *justice* that the [Order of the Gauntlet](https://forgottenrealms.fandom.com/wiki/Order_of_the_Gauntlet) stands watch. And it is *justice* that [Tyr](../../creatures/tyr.md) and [Torm](https://forgottenrealms.fandom.com/wiki/Torm), [Helm](../../creatures/helm-deity.md) and [Hoar](https://forgottenrealms.fandom.com/wiki/Hoar) demand.

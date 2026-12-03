@@ -23,7 +23,7 @@ A surprisingly thick volume of drinking games attributed to 'Ko Bold'.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Ko Bold
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -38,7 +38,7 @@ A surprisingly thick volume of drinking games attributed to 'Ko Bold'.
 
 **Pain Spree**
 
-Gather your pack. Capture a [gnome](https://bg3.wiki/wiki/Gnome).
+Gather your pack. Capture a [gnome](../../races/gnome.md).
 
 One by one, your chums gloat how to best maim the gnome, in alpha-bet-eye-ickle order starting with 'A'. Come up short, take a drink. Last chum standing gets to kill the gnome.
 

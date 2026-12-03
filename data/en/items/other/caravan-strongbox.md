@@ -23,13 +23,13 @@ uids:
 
 # Caravan Strongbox
 
-Caravan Strongbox is a container found during the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment).
+Caravan Strongbox is a container found during the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md).
 
 A bloody handprint, still sticky to the touch, wraps around the iron handle of this heavy oak box, kept closed by a large iron lock.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Story Item
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -38,7 +38,7 @@ A bloody handprint, still sticky to the touch, wraps around the iron handle of t
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
@@ -46,21 +46,21 @@ A bloody handprint, still sticky to the touch, wraps around the iron handle of t
 
 Act 1
 
-- [Risen Road Cave](https://bg3.wiki/wiki/The_Risen_Road#Cave) at X: 39 Y: 628
+- [Risen Road Cave](../../locations/the-risen-road.md) at X: 39 Y: 628
 
 Act 3
 
-- In the [Guildhall](https://bg3.wiki/wiki/Guildhall) carried by [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra). Can be pickpocketed or looted off her corpse.
+- In the [Guildhall](../../locations/guildhall.md) carried by [Slick Inatra](../../creatures/slick-inatra.md). Can be pickpocketed or looted off her corpse.
 
 ## Notes
 
 ### Act One
 
-- If unopened, can be delivered to the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) in the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout) for the quest [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) to unlock the special stock of [Brem](https://bg3.wiki/wiki/Brem) the trader.
-- If the Caravan Strongbox is delivered to [Zarys](https://bg3.wiki/wiki/Zarys), it can be stolen back immediately or looted from [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra); the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) will still be inside.
-  - Multiple players have reported being unable to steal the strongbox back from Zarys once it is delivered to her, but this result does not manifest in an unmodified version of the game, at any [difficulty](https://bg3.wiki/wiki/Difficulty) level.
+- If unopened, can be delivered to the [Zhentarim](../../lore/zhentarim.md) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md) for the quest [Find the Missing Shipment](../../quests/find-the-missing-shipment.md) to unlock the special stock of [Brem](../../creatures/brem.md) the trader.
+- If the Caravan Strongbox is delivered to [Zarys](../../creatures/zarys.md), it can be stolen back immediately or looted from [Slick Inatra](../../creatures/slick-inatra.md); the [Iron Flask](../consumables/iron-flask.md) will still be inside.
+  - Multiple players have reported being unable to steal the strongbox back from Zarys once it is delivered to her, but this result does not manifest in an unmodified version of the game, at any [difficulty](../../core-rules/difficulty.md) level.
 
 ### Act Three
 
-- If the caravan strongbox is delivered, it can be found again in [Act Three](https://bg3.wiki/wiki/Act_Three) by pickpocketing [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra) at the [Guildhall](https://bg3.wiki/wiki/Guildhall) or looting her corpse. The [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) will still be inside.
+- If the caravan strongbox is delivered, it can be found again in [Act Three](../../quests/acts/act-three.md) by pickpocketing [Slick Inatra](../../creatures/slick-inatra.md) at the [Guildhall](../../locations/guildhall.md) or looting her corpse. The [Iron Flask](../consumables/iron-flask.md) will still be inside.
 - If not turned in during Act One, it can be turned in to Slick Inatra in the Guildhall, for 976gp and no other reward.

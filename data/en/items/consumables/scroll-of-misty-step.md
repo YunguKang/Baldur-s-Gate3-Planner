@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Misty Step
 
-Scroll of Misty Step is a single-use scroll that allows the user to cast [Misty Step](https://bg3.wiki/wiki/Misty_Step) as a bonus action.
+Scroll of Misty Step is a single-use scroll that allows the user to cast [Misty Step](../../spells/level-2/misty-step.md) as a bonus action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,12 +31,12 @@ Scroll of Misty Step is a single-use scroll that allows the user to cast [Misty 
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Move to a visible unoccupied space without triggering [reactions](https://bg3.wiki/wiki/Reactions)
+- Move to a visible unoccupied space without triggering [reactions](../../core-rules/reactions.md)
   - Range: 18 m (60 ft)
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- In [Baelen's Pack](https://bg3.wiki/wiki/Baelen%27s_Pack) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- In [Baelen's Pack](../other/baelens-pack.md) in the [Underdark](../../locations/underdark.md)

@@ -17,7 +17,7 @@ uids:
 
 # Bixa Root
 
-**Bixa Root** is an [Alchemical Ingredient](https://bg3.wiki/wiki/Alchemy) that is a renamed copy of [Mergrass](https://bg3.wiki/wiki/Mergrass). Combine 3 of these to create a [Suspension of Mergrass](https://bg3.wiki/wiki/Suspension_of_Mergrass). which is used to make [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading).
+**Bixa Root** is an [Alchemical Ingredient](../../core-rules/alchemy.md) that is a renamed copy of [Mergrass](mergrass.md). Combine 3 of these to create a [Suspension of Mergrass](suspension-of-mergrass.md). which is used to make [Potion of Mind Reading](../consumables/potion-of-mind-reading.md).
 
 This tough, inflexible reed grows in waterside clusters and makes for a fine building material.
 
@@ -31,4 +31,4 @@ This tough, inflexible reed grows in waterside clusters and makes for a fine bui
 
 ## Where to find
 
-Three can be found in the garden of the [House of Grief](https://bg3.wiki/wiki/House_of_Grief), along with two other Mergrass variants; [Poppy Flower](https://bg3.wiki/wiki/Poppy_Flower) and [Valerian Flower](https://bg3.wiki/wiki/Valerian_Flower).
+Three can be found in the garden of the [House of Grief](../../locations/house-of-grief.md), along with two other Mergrass variants; [Poppy Flower](poppy-flower.md) and [Valerian Flower](valerian-flower.md).

@@ -31,9 +31,9 @@ Glowing stones that flicker in the darkness. Some travellers find themselves fol
 
 ## Where to find
 
-- Several can be found in the [Bibberbang](https://bg3.wiki/wiki/Bibberbang) field west of the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-- One can be found in the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) on the table by the garden entrance to the tower
-- One can be found on the corpse of [Xargrim](https://bg3.wiki/wiki/Xargrim) at X: 55 Y: -90
+- Several can be found in the [Bibberbang](../../world/bibberbang.md) field west of the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- One can be found in the [Arcane Tower](../../locations/arcane-tower.md) on the table by the garden entrance to the tower
+- One can be found on the corpse of [Xargrim](../../creatures/xargrim.md) at X: 55 Y: -90
 
 ## Notes
 

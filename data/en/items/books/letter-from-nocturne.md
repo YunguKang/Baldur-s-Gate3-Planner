@@ -24,14 +24,14 @@ uids:
 
 # Letter from Nocturne
 
-**Letter from Nocturne** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue). It has two variations depending on whether [Shadowheart](https://bg3.wiki/wiki/Shadowheart) abandoned [Shar](https://bg3.wiki/wiki/Shar) or leads the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+**Letter from Nocturne** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md). It has two variations depending on whether [Shadowheart](../../creatures/shadowheart.md) abandoned [Shar](../../creatures/shar.md) or leads the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Nocturne](https://bg3.wiki/wiki/Nocturne)
+- [Notes](../../lore/notes.md)
+- Author: [Nocturne](../../creatures/nocturne.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -40,7 +40,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
@@ -71,6 +71,6 @@ Nocturne
 ## Notes
 
 - Contingent on:
-  - siding against [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) when completing [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
-  - completing [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- It is possible to receive this letter without feeding the [Noblestalk](https://bg3.wiki/wiki/Noblestalk) to Shadowheart, or even without meeting[*verify*] Nocturne entirely.
+  - siding against [Viconia DeVir](../../creatures/viconia-devir.md) when completing [Investigate the House of Grief](../../quests/investigate-the-house-of-grief.md)
+  - completing [Daughter of Darkness](../../quests/daughter-of-darkness.md)
+- It is possible to receive this letter without feeding the [Noblestalk](../other/noblestalk.md) to Shadowheart, or even without meeting[*verify*] Nocturne entirely.

@@ -17,14 +17,14 @@ uids:
 
 # Temple Map
 
-**Temple Map** is a diagram of the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar).
+**Temple Map** is a diagram of the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Notes](../../lore/notes.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a table in the central chamber of the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) X: -280 Y: -867
+- On a table in the central chamber of the [Grand Mausoleum](../../locations/grand-mausoleum.md) X: -280 Y: -867
 
 ## Text
 

@@ -19,13 +19,13 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Wyvern Poison is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties for ten turns or thrown as a [Grenade](https://bg3.wiki/wiki/Grenades) to inflict its effects in an area.
+Wyvern Poison is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns or thrown as a [Grenade](grenades.md) to inflict its effects in an area.
 
 As tasteless as it is deadly. Harvested from a gland at the base of wyvern's taill.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.2 kg (0.4 lb)
@@ -33,11 +33,11 @@ As tasteless as it is deadly. Harvested from a gland at the base of wyvern's tai
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Coat your active weapon with toxin that deals an additional 3d6 [Poison](https://bg3.wiki/wiki/Poison) damage when attacking.
-  - [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw): [DC](https://bg3.wiki/wiki/Difficulty_Class) 15 to halve the damage.
+- Coat your active weapon with toxin that deals an additional 3d6 [Poison](../../core-rules/damage-types/poison.md) damage when attacking.
+  - [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md): [DC](../../core-rules/dice-rolls.md) 15 to halve the damage.
 
 ## Notes
 
-- In [Early Access](https://bg3.wiki/wiki/Early_Access) this was the poison given to the player by [Nettie](https://bg3.wiki/wiki/Nettie), it was replaced by [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin) in the main release of the game.
+- In [Early Access](../../meta/early-access.md) this was the poison given to the player by [Nettie](../../creatures/nettie.md), it was replaced by [Wyvern Toxin](wyvern-toxin.md) in the main release of the game.

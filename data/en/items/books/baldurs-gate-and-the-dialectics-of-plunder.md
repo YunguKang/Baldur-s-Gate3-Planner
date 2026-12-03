@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In a cupboard in an abandoned house in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 33 Y: -59
-- On a bookshelf in [Peartree's Home](https://bg3.wiki/wiki/Peartree%27s_Home) at X: 39 Y: -91
-- On a bookshelf behind a destructible wall in the [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In a cupboard in an abandoned house in [Rivington](../../locations/rivington.md) at X: 33 Y: -59
+- On a bookshelf in [Peartree's Home](https://bg3.wiki/wiki/Peartree's_Home) at X: 39 Y: -91
+- On a bookshelf behind a destructible wall in the [Hhune Mausoleum](../../locations/hhune-mausoleum.md)
 
 ## Text
 
 [An excerpt on page 37 is circled in red.]
 
-There can be no doubt that the patriar families of the [Upper City](https://bg3.wiki/wiki/Upper_City) affect such an air of reserve and respectability because they are all too aware that their fortunes are founded on bloodshed, pillage, and exploitation. No one speaks now of [Xeremiah Eltan](https://forgottenrealms.fandom.com/wiki/Xeremiah_Eltan), who founded the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) as a ruthless mercenary company that slaughtered and burned for pay along the entire length of the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast). No one mentions [Baronne Ilza Bormul](https://bg3.wiki/wiki/Bormul) and the blood-spattered ingots shipped north from her slave-labour mines in the mountains of Amn. The schoolbooks don't mention [Bogo Sashenstar's](https://bg3.wiki/wiki/Sashenstar) Bone Flotilla that plundered Aster Cove and abducted the port's entire population.
+There can be no doubt that the patriar families of the [Upper City](../../locations/upper-city.md) affect such an air of reserve and respectability because they are all too aware that their fortunes are founded on bloodshed, pillage, and exploitation. No one speaks now of [Xeremiah Eltan](https://forgottenrealms.fandom.com/wiki/Xeremiah_Eltan), who founded the [Flaming Fist](../../lore/flaming-fist.md) as a ruthless mercenary company that slaughtered and burned for pay along the entire length of the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast). No one mentions [Baronne Ilza Bormul](../../disambiguation/bormul.md) and the blood-spattered ingots shipped north from her slave-labour mines in the mountains of Amn. The schoolbooks don't mention [Bogo Sashenstar's](../../disambiguation/sashenstar.md) Bone Flotilla that plundered Aster Cove and abducted the port's entire population.

@@ -17,14 +17,14 @@ uids:
 
 # The Hag's Bane
 
-**The Hag's Bane** contains its [recipe](https://bg3.wiki/wiki/Hag%27s_Bane). Prior to reading, this book is titled **Tear-stained Journal**.
+**The Hag's Bane** contains its [recipe](../consumables/hags-bane.md). Prior to reading, this book is titled **Tear-stained Journal**.
 
 A loosely bound collection of notes and diagrams.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Adrielle](https://bg3.wiki/wiki/Adrielle)
+- [Books](../../lore/books.md)
+- Author: [Adrielle](../../creatures/adrielle.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A loosely bound collection of notes and diagrams.
 
 ## Where to find
 
-- In a safe in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: -62 Y: -147
+- In a safe in [Old Garlow's Place](../../locations/old-garlows-place.md) at X: -62 Y: -147
 
 ## Text
 
@@ -40,10 +40,10 @@ A loosely bound collection of notes and diagrams.
 
 The girl is dead.
 
-We were close, so close to perfecting it. Another day, and she would have been safe. But we were too late. It was too much for the mother - I found her swinging from the rafters this morning. [Helm](https://bg3.wiki/wiki/Helm_(deity)), forgive me for not saving her. Forgive me for not saving her child - two years old and eaten alive by a hag. What is wrong with this world?
+We were close, so close to perfecting it. Another day, and she would have been safe. But we were too late. It was too much for the mother - I found her swinging from the rafters this morning. [Helm](../../creatures/helm-deity.md), forgive me for not saving her. Forgive me for not saving her child - two years old and eaten alive by a hag. What is wrong with this world?
 
 But it doesn't have to be this way. I'm onto something - I know it. Hags have powerful digestive systems - it's what allowes them to turn a child into a hag. However, their gut flora is incredibly sensitive to certain alchemical agents. With the right ingredients, and Helm on my side, I could theoretically force emesis - causing the hag to vomit up a stolen child.
 
 I both pray this works, and that I'll never have to use it.
 
-[Detailed instructions follow on how to make what the author calls the '[Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane)']
+[Detailed instructions follow on how to make what the author calls the '[Hag's Bane](../consumables/hags-bane.md)']

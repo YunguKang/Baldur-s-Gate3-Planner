@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Chain Lightning
 
-A Scroll of Chain Lightning is a single-use scroll that allows the user to cast [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) as an action.
+A Scroll of Chain Lightning is a single-use scroll that allows the user to cast [Chain Lightning](../../spells/level-6/chain-lightning.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

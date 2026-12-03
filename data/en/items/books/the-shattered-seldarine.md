@@ -17,13 +17,13 @@ uids:
 
 # The Shattered Seldarine
 
-**The Shattered Seldarine** describes [Lolth's](https://bg3.wiki/wiki/Lolth) betrayal to the [drow](https://bg3.wiki/wiki/Drow) and the ensuing war between [Eilistraee](https://bg3.wiki/wiki/Eilistraee) and Lolth followers. The book was written by priests of Eilistraee.
+**The Shattered Seldarine** describes [Lolth's](../../creatures/lolth.md) betrayal to the [drow](../../races/drow.md) and the ensuing war between [Eilistraee](../../creatures/eilistraee.md) and Lolth followers. The book was written by priests of Eilistraee.
 
 A finely-bound tome of black leather, inscribed with silver ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Silverhair Knights
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,20 +32,20 @@ A finely-bound tome of black leather, inscribed with silver ink.
 
 ## Where to find
 
-- Sold by [Blurg](https://bg3.wiki/wiki/Blurg) in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 109 Y: -88
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Blurg](../../creatures/blurg.md) in the [Ebonlake Grotto](../../locations/ebonlake-grotto.md) at X: 109 Y: -88
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
 [An excerpt from *The Shattered Seldarine*, produced by the Silverhair Knights for distribution in Eilistraee's temples.]
 
-While some modern philosophers blame the fall of our people on infighting, Lolth's betrayal cannot be understated. Yes, it was the drow's choice to believe her lie that [Corellon Larethian](https://bg3.wiki/wiki/Corellon_Larethian) had turned from us, but they did not try and dissuade our ancestors of that belief, now did they? Corellon's silence was a betrayal too.
+While some modern philosophers blame the fall of our people on infighting, Lolth's betrayal cannot be understated. Yes, it was the drow's choice to believe her lie that [Corellon Larethian](../../creatures/corellon-larethian.md) had turned from us, but they did not try and dissuade our ancestors of that belief, now did they? Corellon's silence was a betrayal too.
 
 Records show that few comprehended the depths of Lolth's evil intentions. To be stolen from our homeland and have our bloodline split asunder was something only the most sadistic would agree to - those cruel heralds became her first cultists. They sowed her seeds into the very foundations of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan), and that city has produced wicked fruit ever since.
 
 At the time of this writing, we remain at war. The drow are not simply divided in two - we are fractured entirely, split along as many allegiances as we have cities. There are far too many brave and kind warriors putting blades to each other's throats.
 
-The [Underdark](https://bg3.wiki/wiki/Underdark) has changed us for good, but perhaps when Lolth falls, the [Seldarine](https://bg3.wiki/wiki/Seldarine_drow) faithful will be welcome in Corellon's halls again. At least Eilistraee is kind enough to share our exile and watch over us until that day comes.
+The [Underdark](../../locations/underdark.md) has changed us for good, but perhaps when Lolth falls, the [Seldarine](https://bg3.wiki/wiki/Seldarine_drow) faithful will be welcome in Corellon's halls again. At least Eilistraee is kind enough to share our exile and watch over us until that day comes.
 
 ## Notes
 

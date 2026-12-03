@@ -17,14 +17,14 @@ uids:
 
 # Recipe of Elixir of Darkvision
 
-**Recipe of Elixir of Darkvision** is a book that unlocks the recipe for [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision).
+**Recipe of Elixir of Darkvision** is a book that unlocks the recipe for [Elixir of Darkvision](../consumables/elixir-of-darkvision.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp

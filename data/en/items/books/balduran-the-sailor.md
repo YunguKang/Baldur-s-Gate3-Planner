@@ -17,13 +17,13 @@ uids:
 
 # Balduran the Sailor
 
-**Balduran the Sailor** is a [novel](https://bg3.wiki/wiki/Book) about [Balduran](https://bg3.wiki/wiki/Balduran), written by Zeinzifel.
+**Balduran the Sailor** is a [novel](https://bg3.wiki/wiki/Book) about [Balduran](../../characters/balduran.md), written by Zeinzifel.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Zeinzifel
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Lowest floor of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) X: -1961 Y: 614
+- Lowest floor of [Beehive General Goods](../../locations/beehive-general-goods.md) X: -1961 Y: 614
 
 ## Text
 

@@ -17,13 +17,13 @@ uids:
 
 # Guide to Taming Worgs
 
-**Guide to Taming Worgs** contains information on the [creatures](https://bg3.wiki/wiki/Worg).
+**Guide to Taming Worgs** contains information on the [creatures](../../creatures/worg.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) at X: -166 Y: -150
+- In [Flymm Cargo](../../locations/flymm-cargo.md) at X: -166 Y: -150
 
 ## Text
 
 CHAPTER 10: A Summary
 
-- [Worgs](https://bg3.wiki/wiki/Worg) are SMART. Probably smarter than you. Never forget it.
+- [Worgs](../../creatures/worg.md) are SMART. Probably smarter than you. Never forget it.
 
 - They'll hunt in packs but only if they like each other. Best mix is some quiet types and other aggros. Keep each other calm-like.
 

@@ -19,18 +19,18 @@ uids:
 
 # Oil of Sharpness
 
-> Not to be confused with [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
+> Not to be confused with [Diluted Oil of Sharpness](diluted-oil-of-sharpness.md)
 
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Oil of Sharpness** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Coating](https://bg3.wiki/wiki/Coatings)). It can be applied to a weapon to give it special properties until [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+**Oil of Sharpness** is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties until [Long Rest](../../core-rules/resting.md).
 
 Tiny silver shards give this clear, gelatinous substance an uneven sparkle.
 
 ## Properties
 
-- [Coatings](https://bg3.wiki/wiki/Coatings)
+- [Coatings](coatings.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -39,7 +39,7 @@ Tiny silver shards give this clear, gelatinous substance an uneven sparkle.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Coat your active weapon with oil until [Long Rest](https://bg3.wiki/wiki/Long_Rest).
-  - Grants a +3 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage](https://bg3.wiki/wiki/Damage_Roll) when applied to [Piercing](https://bg3.wiki/wiki/Piercing) or [Slashing](https://bg3.wiki/wiki/Slashing) weapons.
+- Coat your active weapon with oil until [Long Rest](../../core-rules/resting.md).
+  - Grants a +3 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Damage](../../core-rules/damage.md) when applied to [Piercing](../../core-rules/damage-types/piercing.md) or [Slashing](../../core-rules/damage-types/slashing.md) weapons.

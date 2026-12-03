@@ -18,13 +18,13 @@ uids:
 
 # Very Handsome Shirt
 
-**Very Handsome Shirt** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Very Handsome Shirt** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Whichever rodent chose this outfit must have thought its wearer looked very handsome in it.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Whichever rodent chose this outfit must have thought its wearer looked very hand
 
 ## Where to find
 
-- Available only to [Minsc](https://bg3.wiki/wiki/Minsc) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) do not take over the [Guild](https://bg3.wiki/wiki/Guild)
+- Available only to [Minsc](../../creatures/minsc.md) in the [epilogue](../../quests/acts/epilogue.md) if the [Zhentarim](../../lore/zhentarim.md) do not take over the [Guild](../../lore/the-guild.md)

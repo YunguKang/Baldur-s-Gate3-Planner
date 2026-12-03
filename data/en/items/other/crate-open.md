@@ -17,13 +17,13 @@ uids:
 
 # Crate (open)
 
-**Crate** is a common [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. It can be picked up, but does not function as a [container](https://bg3.wiki/wiki/Container).
+**Crate** is a common [miscellaneous](miscellaneous.md) item. It can be picked up, but does not function as a [container](https://bg3.wiki/wiki/Container).
 
 Often hauled about by merchants and mongers.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp

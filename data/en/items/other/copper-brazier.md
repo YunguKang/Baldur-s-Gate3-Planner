@@ -14,13 +14,13 @@ wiki_categories:
 
 # Copper Brazier
 
-**Copper Brazier** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Copper Brazier** is a common [Miscellaneous](miscellaneous.md) Item.
 
 A hefty copper brazier, decorated with filigreed flowers and cording.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

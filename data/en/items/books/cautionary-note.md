@@ -17,14 +17,14 @@ uids:
 
 # Cautionary Note
 
-**Cautionary Note** is a warning to not move the painting in the attic of [The Lodge](https://bg3.wiki/wiki/The_Lodge).
+**Cautionary Note** is a warning to not move the painting in the attic of [The Lodge](../../locations/the-lodge.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Notes](../../lore/notes.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Behind the counter at [The Lodge](https://bg3.wiki/wiki/The_Lodge)
+- Behind the counter at [The Lodge](../../locations/the-lodge.md)
 
 ## Text
 

@@ -18,13 +18,13 @@ uids:
 
 # Haste Spore Flask
 
-**Haste Spore Flask** is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action.
+**Haste Spore Flask** is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action.
 
 Thousands of white spores buzz against the glass, impatient to be released.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,7 +33,7 @@ Thousands of white spores buzz against the glass, impatient to be released.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Hurl a flask of trapped spores that explodes on impact
   - Range: 18 m (60 ft)
@@ -41,7 +41,7 @@ Thousands of white spores buzz against the glass, impatient to be released.
 
 ## Area: Haste Spores
 
-**[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(cloud))**AoE: 3 m (10 ft) Radius Creatures have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), their [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled, and they can take one additional [action](https://bg3.wiki/wiki/Action) per turn. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Haste Spores **[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition))**Duration: 1 turn • Affected entity has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Haste_Spores_(condition)#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
+**[Haste Spores](../../core-rules/surfaces/haste-spores-cloud.md)**AoE: 3 m (10 ft) Radius Creatures have a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on Dexterity [Saving Throws](../../core-rules/saving-throws.md), their [movement speed](../../core-rules/resources.md) is doubled, and they can take one additional [action](../../core-rules/resources.md) per turn. Type: [Cloud](../../core-rules/areas.md) Condition: Haste Spores **[Haste Spores](../../conditions/haste-spores-condition.md)**Duration: 1 turn • Affected entity has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/haste-spores-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
 
 ## Where to find
 

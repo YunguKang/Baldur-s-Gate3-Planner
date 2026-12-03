@@ -22,13 +22,13 @@ uids:
 
 # Green Flare Leather Outfit
 
-**Green Flare Leather Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Green Flare Leather Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A minimalist leather binding get-up that clings to the skin and creaks just the slightest bit when you move.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -38,7 +38,7 @@ A minimalist leather binding get-up that clings to the skin and creaks just the 
 
 ## Where to find
 
-- Randomly sold by traders in [Act Three](https://bg3.wiki/wiki/Act_Three):
-  - [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood) at [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
-  - [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) at [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
-- Randomly generated in wardrobes within [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) and safes in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- Randomly sold by traders in [Act Three](../../quests/acts/act-three.md):
+  - [Carmen Pennygood](../../creatures/carmen-pennygood.md) at [Carm's Garms](../../locations/carms-garms.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+  - [Figaro Pennygood](../../creatures/figaro-pennygood.md) at [Facemaker's Boutique](../../locations/facemakers-boutique.md) in the [Lower City](../../locations/lower-city.md)
+- Randomly generated in wardrobes within [Sharess' Caress](../../locations/sharess-caress.md) and safes in [The Counting House](../../locations/the-counting-house.md)

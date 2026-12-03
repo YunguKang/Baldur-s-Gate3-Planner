@@ -20,7 +20,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Sisters Macabre
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,8 +28,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile) at X: -103 Y: -123
-- On the lowest floor of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) at X: -1961 Y: 614
+- On a bookshelf in [The Bibliophile](../../locations/the-bibliophile.md) at X: -103 Y: -123
+- On the lowest floor of [Beehive General Goods](../../locations/beehive-general-goods.md) at X: -1961 Y: 614
 
 ## Text
 

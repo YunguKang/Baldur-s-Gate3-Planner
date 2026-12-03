@@ -17,13 +17,13 @@ uids:
 
 # Adamantine Chest
 
-**Adamantine Chest** is a [Container](https://bg3.wiki/wiki/Miscellaneous#Containers) that can be searched for items, or picked up. It is unusually heavy.
+**Adamantine Chest** is a [Container](miscellaneous.md) that can be searched for items, or picked up. It is unusually heavy.
 
 Made of precious stone and covered in gold, this chest is both sturdy and pleasing to the eye.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 50 kg (100 lb)
 - Price: 1 gp
@@ -31,10 +31,10 @@ Made of precious stone and covered in gold, this chest is both sturdy and pleasi
 
 ## Where to find
 
-- In the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge), west of the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)), on an island of rubble, in the middle of a small lake of bubbling lava at X: -627 Y: 223
+- In the [Abandoned Refuge](../../locations/abandoned-refuge.md), west of the [Adamantine Forge](../../locations/adamantine-forge-location.md), on an island of rubble, in the middle of a small lake of bubbling lava at X: -627 Y: 223
 
 ## Notes
 
-- The chest contains the [Sentient Amulet](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)).
+- The chest contains the [Sentient Amulet](../../equipment/amulets/sentient-amulet-rare.md).
 - This chest is almost three times as heavy as visually similar chests.
-- Unlike most other chests, it has neither [Hit Points](https://bg3.wiki/wiki/Hit_Points) nor toughness condition, making it effectively indestructible.
+- Unlike most other chests, it has neither [Hit Points](../../core-rules/hit-points.md) nor toughness condition, making it effectively indestructible.

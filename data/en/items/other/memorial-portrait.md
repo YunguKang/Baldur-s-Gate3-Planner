@@ -15,20 +15,20 @@ wiki_categories:
 
 # Memorial Portrait
 
-**Memory Portrait** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable).
+**Memory Portrait** is a common [Valuable](miscellaneous.md).
 
 Written with care along the bottom of the frame is the epitaph *"In loving memory of Michèle"*.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 30 gp
 
 ## Where to find
 
-- At X: -18 Y: -55, on the wall above a small flowerbed outside the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+- At X: -18 Y: -55, on the wall above a small flowerbed outside the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 

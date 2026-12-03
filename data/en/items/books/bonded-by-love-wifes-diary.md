@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -36,11 +36,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Text
 
-In the fifth year of our union, we faced the biggest hurdle yet: My parents became quite ill, and we became their caretakers. It was a dark and difficult time, filled with emergencies of every possible type. Gone were the easeful days in which our time was our own, our days were filled with work, each other, and little else. During our darkest moments, I wondered if we'd survive it. But the [bond of love](https://bg3.wiki/wiki/True_Love%27s_Caress) we had was resilient; it could bend and bend and bend but would not break, no matter the pressure.
+In the fifth year of our union, we faced the biggest hurdle yet: My parents became quite ill, and we became their caretakers. It was a dark and difficult time, filled with emergencies of every possible type. Gone were the easeful days in which our time was our own, our days were filled with work, each other, and little else. During our darkest moments, I wondered if we'd survive it. But the [bond of love](../../equipment/rings/true-loves-caress.md) we had was resilient; it could bend and bend and bend but would not break, no matter the pressure.
 
 ## Notes
 
 - See also:
-  - [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband%27s_Diary)
-  - [True Love's Caress](https://bg3.wiki/wiki/True_Love%27s_Caress)
-  - [True Love's Embrace](https://bg3.wiki/wiki/True_Love%27s_Embrace)
+  - [Bonded By Love - Husband's Diary](bonded-by-love-husbands-diary.md)
+  - [True Love's Caress](../../equipment/rings/true-loves-caress.md)
+  - [True Love's Embrace](../../equipment/rings/true-loves-embrace.md)

@@ -20,13 +20,13 @@ uids:
 
 # Raffish Garb
 
-**Raffish Garb** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Raffish Garb** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Something slightly perilous and fun imbues this design of garments.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp
@@ -34,4 +34,4 @@ Something slightly perilous and fun imbues this design of garments.
 
 ## Notes
 
-- This item is visually identical to [Raffish Metallic-Shaded Outfit](https://bg3.wiki/wiki/Raffish_Metallic-Shaded_Outfit).
+- This item is visually identical to [Raffish Metallic-Shaded Outfit](raffish-metallic-shaded-outfit.md).

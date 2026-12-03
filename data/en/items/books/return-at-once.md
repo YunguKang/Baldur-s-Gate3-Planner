@@ -17,13 +17,13 @@ uids:
 
 # Return at Once
 
-**Return at Once** is a written order to [He Who Was](https://bg3.wiki/wiki/He_Who_Was).
+**Return at Once** is a written order to [He Who Was](../../creatures/he-who-was.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Of Thine Will
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+- Carried by [He Who Was](../../creatures/he-who-was.md)
 
 ## Text
 

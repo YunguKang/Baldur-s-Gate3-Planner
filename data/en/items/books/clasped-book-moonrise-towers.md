@@ -18,7 +18,7 @@ uids:
 
 # Clasped Book (Moonrise Towers)
 
-> This article is about the Clasped Book in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). For other uses, see [Clasped Book (disambiguation)](https://bg3.wiki/wiki/Clasped_Book_(disambiguation)).
+> This article is about the Clasped Book in [Moonrise Towers](../../locations/moonrise-towers.md). For other uses, see [Clasped Book (disambiguation)](https://bg3.wiki/wiki/Clasped_Book_(disambiguation)).
 
 **Clasped Book** describes one of Kressa Bonedaughter's "pets".
 
@@ -26,8 +26,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -35,16 +35,16 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -126 Y: -179
+- In [Balthazar's Chambers](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -126 Y: -179
 
 ## Text
 
-[This is a log on the work of one of [Balthazar's](https://bg3.wiki/wiki/Balthazar) necromancers, [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter), dated two tendays ago.]
+[This is a log on the work of one of [Balthazar's](../../creatures/balthazar.md) necromancers, [Kressa Bonedaughter](../../creatures/kressa-bonedaughter.md), dated two tendays ago.]
 
-After the state the [fallen one](https://bg3.wiki/wiki/The_Dark_Urge) was in, I never expected Kressa would be able to save it. I was hoping the usurped thing would die; that's what it would have wanted. It's not as if Kressa studying it is going to prove much - it was damaged in the attack far beyond what the mere tadpole could do. But she seems fond of the foul creature. Let her play with it.
+After the state the [fallen one](../../creatures/the-dark-urge-origin.md) was in, I never expected Kressa would be able to save it. I was hoping the usurped thing would die; that's what it would have wanted. It's not as if Kressa studying it is going to prove much - it was damaged in the attack far beyond what the mere tadpole could do. But she seems fond of the foul creature. Let her play with it.
 
 [Another entry seems to be written into this log, dated a tenday later.]
 
-I should not have, in hindsight, let Kressa keep her pet. Ever since it was shipped onto one of the [nautiloids](https://bg3.wiki/wiki/Nautiloid) to be deployed, she has been inconsolable. 'It won't survive out there. It needs me. It isn't like the others.' The feral thing will make a fine warrior for the [Absolute](https://bg3.wiki/wiki/Absolute), and now my best assistant is distracted thinking about it.
+I should not have, in hindsight, let Kressa keep her pet. Ever since it was shipped onto one of the [nautiloids](../../locations/nautiloid.md) to be deployed, she has been inconsolable. 'It won't survive out there. It needs me. It isn't like the others.' The feral thing will make a fine warrior for the [Absolute](../../unsorted/absolute.md), and now my best assistant is distracted thinking about it.
 
 Pah. She will come to heel again soon enough.

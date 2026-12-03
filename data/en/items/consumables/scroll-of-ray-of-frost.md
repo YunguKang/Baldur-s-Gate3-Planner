@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Ray of Frost
 
-**Scroll of Ray of Frost** is a single-use scroll that allows the user to cast [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) as an action.
+**Scroll of Ray of Frost** is a single-use scroll that allows the user to cast [Ray of Frost](../../spells/level-0/ray-of-frost.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 2d8 [Cold](https://bg3.wiki/wiki/Cold)
-  - Inflicts [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost_(condition))
+- Deal 2d8 [Cold](../../core-rules/damage-types/cold.md)
+  - Inflicts [Ray of Frost](../../conditions/ray-of-frost-condition.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Ray of Frost
 
-**[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost_(condition))**
+**[Ray of Frost](../../conditions/ray-of-frost-condition.md)**
 
 Duration: 1 turn
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 3 m (10 ft).
+- [Movement Speed](../../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## Where to find
 

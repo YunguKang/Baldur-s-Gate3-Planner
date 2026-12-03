@@ -19,7 +19,7 @@ uids:
 
 # Elixir of Bloodlust
 
-> This article is about the elixir that grants an action on kill. For the class action used by redcaps, see [Bloodlust](https://bg3.wiki/wiki/Bloodlust).
+> This article is about the elixir that grants an action on kill. For the class action used by redcaps, see [Bloodlust](../../features/actions/bloodlust.md).
 
 Elixir of Bloodlust is an uncommon [elixir](elixirs.md) that grants a buff which gives 5 [temporary hit points](../../core-rules/hit-points.md) and an additional [Action](../../core-rules/resources.md) on kill, once per turn.
 
@@ -43,7 +43,7 @@ Those willing to immerse themselves in savagery often reap a blood-red reward.
 
 ## Condition: Elixir of Bloodlust
 
-**[Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust_(condition))**
+**[Elixir of Bloodlust](../../conditions/elixir-of-bloodlust-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -54,21 +54,21 @@ Duration: Until [long rest](../../core-rules/resting.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Worg Fang](../other/ashes-of-worg-fang.md) (procured from [Worg Fang](../other/worg-fang.md)) and any [Salt](../../core-rules/alchemy.md)
 - Sold by various merchants throughout the game, including (but not limited to):
   - Act 1
-    - [Cyrel](https://bg3.wiki/wiki/Cyrel) at the [Risen Road Toll House](../../locations/the-risen-road.md)
-    - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
-    - [Stonemason Kith](https://bg3.wiki/wiki/Kith) at [Grymforge](../../locations/grymforge.md)
+    - [Cyrel](../../creatures/cyrel.md) at the [Risen Road Toll House](../../locations/the-risen-road.md)
+    - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)
+    - [Stonemason Kith](../../creatures/kith.md) at [Grymforge](../../locations/grymforge.md)
   - Act 2
     - [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
     - [Roah Moonglow](../../creatures/roah-moonglow.md) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
-    - [Quatermaster Talli](https://bg3.wiki/wiki/Talli) at [Last Light Inn](../../locations/last-light-inn.md) and on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
+    - [Quatermaster Talli](../../creatures/talli.md) at [Last Light Inn](../../locations/last-light-inn.md) and on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
   - Act 3
-    - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
-    - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
+    - [Popper](../../creatures/popper.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
+    - [Entharl Danthelon](../../creatures/entharl-danthelon.md) in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
     - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) (or [Baelen Bonecloak](../../creatures/baelen-bonecloak.md) depending on player character choices) in [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md)
 
 ## Notes
 
-- Although stated in the description, it is worth noting that opponents must be killed to obtain the [temporary hit points](../../core-rules/hit-points.md) and additional [action](../../core-rules/resources.md); using [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage) to knock out foes does not grant these benefits.
+- Although stated in the description, it is worth noting that opponents must be killed to obtain the [temporary hit points](../../core-rules/hit-points.md) and additional [action](../../core-rules/resources.md); using [Non-Lethal Damage](../../conditions/non-lethal-damage.md) to knock out foes does not grant these benefits.
 - In [Honour mode](../../core-rules/difficulty.md), the extra [Action](../../core-rules/resources.md) does not benefit from [Extra Attack](../../features/passive/extra-attack.md) so martial classes only get a single additional attack from the elixir.
-- This item spawns randomly for many [traders](../../core-rules/traders.md). It has a 38% chance to be stocked between levels 1-5, 22% for levels 6-8 and 11% for levels 9-12 from their [Elixir Table](https://bg3.wiki/wiki/Elixir_Table)
+- This item spawns randomly for many [traders](../../core-rules/traders.md). It has a 38% chance to be stocked between levels 1-5, 22% for levels 6-8 and 11% for levels 9-12 from their [Elixir Table](../tables/elixir-table.md)
 - Enemies killed by [Cull the Weak](../../features/illithid-powers/cull-the-weak.md) or [Nyrulna's](../../equipment/weapons/nyrulna.md) area damage do not trigger any benefit from this Elixir.

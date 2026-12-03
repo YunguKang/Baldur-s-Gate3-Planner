@@ -17,13 +17,13 @@ uids:
 
 # Sharran's Journal
 
-**Sharran's Journal** is a book detailing a Sharran's encounter with [Yurgir](https://bg3.wiki/wiki/Yurgir).
+**Sharran's Journal** is a book detailing a Sharran's encounter with [Yurgir](../../creatures/yurgir.md).
 
 A dusty old prayer-book, scripture hastily overwritten by scrawled diary entries.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,15 +32,15 @@ A dusty old prayer-book, scripture hastily overwritten by scrawled diary entries
 
 ## Where to find
 
-- On the ground in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -523 Y: 465
+- On the ground in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -523 Y: 465
 
 ## Text
 
 Day 1:
 
-Never saw a [beast](https://bg3.wiki/wiki/Yurgir) like it. Bloated with muscle, tusks as long as my arms. Scent of charred flesh, but I saw no flames. The stone might have been parchment, so quick did the creature charge through it. The other [Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) are dead - or close to it.
+Never saw a [beast](../../creatures/yurgir.md) like it. Bloated with muscle, tusks as long as my arms. Scent of charred flesh, but I saw no flames. The stone might have been parchment, so quick did the creature charge through it. The other [Justiciars](../../races/dark-justiciar.md) are dead - or close to it.
 
-It wasn't alone. [Hellknights](https://bg3.wiki/wiki/Merregon), too. Masks bolted to their faces, like plaques to a keep wall.
+It wasn't alone. [Hellknights](../../races/merregon.md), too. Masks bolted to their faces, like plaques to a keep wall.
 
 Day 3:
 
@@ -48,4 +48,4 @@ Trapped. Another rampage, and down the walls came. Started to dig. Not sure...
 
 Day 7:
 
-It's done. May [Shar's](https://bg3.wiki/wiki/Shar) shadows keep me.
+It's done. May [Shar's](../../creatures/shar.md) shadows keep me.

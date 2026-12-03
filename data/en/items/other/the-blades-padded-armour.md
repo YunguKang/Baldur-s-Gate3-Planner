@@ -18,13 +18,13 @@ uids:
 
 # The Blade's Padded Armour
 
-**The Blade's Padded Armour** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**The Blade's Padded Armour** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A standard gambeson of quilted cloth. Good for catching blows, though unbearably warm against the skin.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ A standard gambeson of quilted cloth. Good for catching blows, though unbearably
 
 ## Where to find
 
-- Available only to [Wyll](https://bg3.wiki/wiki/Wyll) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he does not become a Duke of Baldur's Gate
+- Available only to [Wyll](../../creatures/wyll.md) in the [epilogue](../../quests/acts/epilogue.md) if he does not become a Duke of Baldur's Gate

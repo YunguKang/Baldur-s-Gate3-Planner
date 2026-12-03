@@ -17,13 +17,13 @@ uids:
 
 # Devil Don't Rhyme - A Verse Epic
 
-Devil Don't Rhyme - A Verse Epic is a common [Book](https://bg3.wiki/wiki/Books).
+Devil Don't Rhyme - A Verse Epic is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,10 +31,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a nightstand in the [Devil's Den](https://bg3.wiki/wiki/Devil%27s_Den) in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) at X: -17 Y: 118
+- On a nightstand in the [Devil's Den](../../locations/devils-den.md) in [Sharess' Caress](../../locations/sharess-caress.md) at X: -17 Y: 118
 
 ## Text
 
-[This is a heroic fantasy in verse form, told in the first person by a bold poet who challenges a [devil](https://bg3.wiki/wiki/Devil) (clearly modelled on [Raphael](https://bg3.wiki/wiki/Raphael)) to an improvised poetry contest to win back the soul of his lover. The following couplet has been circled in red ink.]
+[This is a heroic fantasy in verse form, told in the first person by a bold poet who challenges a [devil](https://bg3.wiki/wiki/Devil) (clearly modelled on [Raphael](../../creatures/raphael.md)) to an improvised poetry contest to win back the soul of his lover. The following couplet has been circled in red ink.]
 
 'If the line doesn’t scan,' the [devil](https://forgottenrealms.fandom.com/wiki/Devil) sneers, 'you forfeit your soul and end in tears.' / 'Ha! I’ll keep my time and make my rhyme, with vim and snap and no "down came the claw" crap.'

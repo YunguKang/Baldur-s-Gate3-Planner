@@ -17,13 +17,13 @@ uids:
 
 # Runepowder and the Modern Gnome
 
-Runepowder and the Modern Gnome is a common [Book](https://bg3.wiki/wiki/Books).
+Runepowder and the Modern Gnome is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight:.5 kg (1 lb)
 - Price: 14 gp
@@ -31,11 +31,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Rivington General](https://bg3.wiki/wiki/Rivington_General) at X: 1 Y: -56
+- In the [Rivington General](../../locations/rivington-general.md) at X: 1 Y: -56
 
 ## Text
 
-This extremely wordy treatise supposes about the possibility of recreating [runepowder](https://bg3.wiki/wiki/Runepowder), the mythical explosive documented in gnomish legends.]
+This extremely wordy treatise supposes about the possibility of recreating [runepowder](../consumables/runepowder.md), the mythical explosive documented in gnomish legends.]
 
 I ask my most renervated and prodigiously talented audience to suppose the following: Runepowder as we know of it may no longer exist at our particular space-time-environment, but it most absolutely exists within our minds, both singular and collective. Ah! Now we've landed upon a fascinating bit of philosophy. Think (ha!) of the following formula: thought + behaviour = action. Then why the following? Thought + *idea* = action. With our knowledge of runepowder's unique properties, why can we - the reader, myself, anyone with an interest, really, not manifest that which we can imagine?
 

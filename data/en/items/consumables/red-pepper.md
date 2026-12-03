@@ -17,14 +17,14 @@ uids:
 
 # Red Pepper
 
-**Red Pepper** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Red Pepper** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Known regionally as a 'chime pepper' or 'whip pepper', this mild vegetable can be dried and crushed to make a flavourful seasoning that forms the basis of many central [Faerûnian](https://forgottenrealms.fandom.com/wiki/Faer%C3%BBn) stews.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
 - Price: 2 gp

@@ -18,13 +18,13 @@ uids:
 
 # Halsin's Underwear
 
-**Halsin's Underwear** are common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Halsin's Underwear** are common [Underwear](../../equipment/other/camp-clothing.md).
 
 Why does it smell like a herb garden?
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Why does it smell like a herb garden?
 
 ## Where to find
 
-- [Halsin's](https://bg3.wiki/wiki/Halsin) starting underwear
+- [Halsin's](../../creatures/halsin.md) starting underwear
 
 ## Notes
 

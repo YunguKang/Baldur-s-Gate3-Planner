@@ -17,14 +17,14 @@ uids:
 
 # Potion of Healing Recipe
 
-**Potion of Healing Recipe** is likely written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**Potion of Healing Recipe** is likely written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -708 Y: -355
-- In a bookshelf in [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) at X: -147 Y: -170
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -708 Y: -355
+- In a bookshelf in [Balthazar's Chambers](../../locations/moonrise-towers.md) at X: -147 Y: -170
 
 ## Text
 
@@ -41,9 +41,9 @@ This small recipe has helped me through a lot. Without my scales, my hide smarts
 
 [Someone has filled the rest of this page with repetitions of 'WHY IS IT ALWAYS HEALING POTIONS?????', 'THIS GODSDAMNED PRIMITIVE VILLAGE', and the occasional 'Some day, I'll kill that mongrel of a master'. Luckily, the recipe itself is still mostly legible.]
 
-RECIPE for 1 [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
+RECIPE for 1 [Potion of Healing](../consumables/potion-of-healing.md)
 
-Extracts needed: ---- [Salts of Rogue's Morsel](https://bg3.wiki/wiki/Salts_of_Rogue%27s_Morsel) ---- [Suspension of Mergrass](https://bg3.wiki/wiki/Suspension_of_Mergrass)
+Extracts needed: ---- [Salts of Rogue's Morsel](../other/salts-of-rogues-morsel.md) ---- [Suspension of Mergrass](../other/suspension-of-mergrass.md)
 
 Method:
 
@@ -51,7 +51,7 @@ Stir the suspension until a vortex forms. Carefully tip in the salts. Keep stirr
 
 And keep in mind:
 
-When in doubt with [alchemy](https://bg3.wiki/wiki/Alchemy)
+When in doubt with [alchemy](../../core-rules/alchemy.md)
 
 Just recall the rule of three
 

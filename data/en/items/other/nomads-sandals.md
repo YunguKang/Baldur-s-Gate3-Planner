@@ -17,7 +17,7 @@ uids:
 
 # Nomad's Sandals
 
-**Nomad's Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Nomad's Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Unusually plain, unusually versatile. Only slightly stained by the the blood of the wearer's unfortunate prey.
 
@@ -31,4 +31,4 @@ Unusually plain, unusually versatile. Only slightly stained by the the blood of 
 
 ## Where to find
 
-- Available only to [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she stays in Faerûn
+- Available only to [Lae'zel](../../creatures/laezel.md) in the [epilogue](../../quests/acts/epilogue.md) if she stays in Faerûn

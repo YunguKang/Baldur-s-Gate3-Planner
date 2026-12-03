@@ -17,18 +17,18 @@ uids:
 
 # Execution Notice
 
-**Execution Notice** is an announcement informing the citizens of Baldur's Gate about the death sentence passed on [Counsellor Florrick](https://bg3.wiki/wiki/Florrick).
+**Execution Notice** is an announcement informing the citizens of Baldur's Gate about the death sentence passed on [Counsellor Florrick](../../creatures/florrick.md).
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - UID `Quest_BasiliskGate_Florrick_ExecutionNotice` UUID `435685c4-f7ec-4720-8d3c-c297b75267ea`
 
 ## Where to find
 
-- Copies of the Execution Notice are hanged on the walls in various points of [Lower City](https://bg3.wiki/wiki/Lower_City).
+- Copies of the Execution Notice are hanged on the walls in various points of [Lower City](../../locations/lower-city.md).
 
 ## Text
 
@@ -38,6 +38,6 @@ uids:
 ## Notes
 
 - The Execution Notice, despite looking like a piece of parchment (like other notes and documents), upon interacting works like a signboard or a signpost, prompting its contents to be read by Narrator.
-- Reading any copy of the Execution Notice for the first time starts the **time-sensitive** quest [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick).
+- Reading any copy of the Execution Notice for the first time starts the **time-sensitive** quest [Free Counsellor Florrick](../../quests/free-counsellor-florrick.md).
 - While progressing the quest, the Execution Notices' text changes.
 - If the quest is resolved in Florrick's execution, the Execution Notices disappear from the walls.

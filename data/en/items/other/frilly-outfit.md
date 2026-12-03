@@ -17,13 +17,13 @@ uids:
 
 # Frilly Outfit
 
-**Frilly Outfit** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Frilly Outfit** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 For the wearer who likes every ruffle and pleat just so.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,4 +31,4 @@ For the wearer who likes every ruffle and pleat just so.
 
 ## Where to find
 
-- Available in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available in the [epilogue](../../quests/acts/epilogue.md)

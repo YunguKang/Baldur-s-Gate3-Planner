@@ -17,13 +17,13 @@ uids:
 
 # Ancient Selûnite Journal
 
-**Ancient Selûnite Journal** was written by a follower of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) before the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) fell.
+**Ancient Selûnite Journal** was written by a follower of [Selûne](../../creatures/selune.md) before the [Selûnite Outpost](../../locations/selunite-outpost.md) fell.
 
 A densely scrawled journal. Only a few pages have been spared the ravages of time.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A densely scrawled journal. Only a few pages have been spared the ravages of tim
 
 ## Where to find
 
-- By the entrance of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the Underdark at X: 152 Y: -197
+- By the entrance of the [Selûnite Outpost](../../locations/selunite-outpost.md) in the Underdark at X: 152 Y: -197
 
 ## Text
 
@@ -40,7 +40,7 @@ I can't sleep without the moon and stars. As a child, I prayed to them before I 
 
 When I walk the battlements, the only light I see is the glow of their eyes. Out there, waiting.
 
-I know the [High Initiate](https://bg3.wiki/wiki/Journal_of_High_Initiate_Jarrus) is making a plan. He'll get us out of this.
+I know the [High Initiate](journal-of-high-initiate-jarrus.md) is making a plan. He'll get us out of this.
 
 ---
 

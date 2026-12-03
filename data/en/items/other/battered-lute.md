@@ -24,8 +24,8 @@ A lute with the initials AC meticulously carved into the body.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -33,13 +33,13 @@ A lute with the initials AC meticulously carved into the body.
 
 ## Grants:
 
-- [Perform (lute)](https://bg3.wiki/wiki/Perform_(lute))
+- [Perform (lute)](../../features/actions/perform-lute.md)
 
 ## Where to find
 
-- On the corpse of [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- On the corpse of [Malus Thorm](../../creatures/malus-thorm.md) in the [House of Healing](../../locations/house-of-healing.md)
 
 ## Notes
 
-- The Battered Lute is a necessary part of the [Wake Art Cullagh](https://bg3.wiki/wiki/Wake_Art_Cullagh) objective of the [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) quest.
+- The Battered Lute is a necessary part of the [Wake Art Cullagh](../../quests/wake-art-cullagh.md) objective of the [Lift the Shadow Curse](../../quests/lift-the-shadow-curse.md) quest.
 - The party is awarded 35 experience when this item picked up.

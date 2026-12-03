@@ -38,7 +38,7 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 ## Usage
 
 - Speaking to the head can grant the permanent buff [Githzerai Mind Barrier](../../conditions/githzerai-mind-barrier.md). The player character must choose either [Illithid Persuasion](../../features/illithid-powers/illithid-persuasion.md) dialogue option (consume / purge her mind) to receive this buff.
-- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks:
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) speaks:
 
 - • HmmMM... fine bones... sharp jaw... some variety of elf?<br>• Pretty enough for a flesh-prison - if not the noble githzerai features I was born with.<br>• I'd guess you're no willing guest of the *ghaik* either. Perhaps we might aid one another.
 

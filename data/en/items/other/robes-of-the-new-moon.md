@@ -18,13 +18,13 @@ uids:
 
 # Robes of the New Moon
 
-**Robes of the New Moon** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Robes of the New Moon** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 These Sharran robes emphasise authority and austerity over comfort - a negative, like the black hole of the new moon.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ These Sharran robes emphasise authority and austerity over comfort - a negative,
 
 ## Where to find
 
-- Available only to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she embraces [Shar](https://bg3.wiki/wiki/Shar)
+- Available only to [Shadowheart](../../creatures/shadowheart.md) in the [epilogue](../../quests/acts/epilogue.md) if she embraces [Shar](../../creatures/shar.md)

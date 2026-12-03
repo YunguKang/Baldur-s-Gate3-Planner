@@ -17,13 +17,13 @@ uids:
 
 # Record of Complaints
 
-**Record of Complaints** describes the origins of the [Gremishkas](https://bg3.wiki/wiki/Gremishka_(creature)) in [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+**Record of Complaints** describes the origins of the [Gremishkas](../../creatures/gremishka-creature.md) in [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf near the Gremishka Nest on the upper floor of the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 46 Y: 39
+- On a bookshelf near the Gremishka Nest on the upper floor of the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 46 Y: 39
 
 ## Text
 
 [A dust-covered tome of complaints to the Dawnmaster.]
 
-Who allowed a pilgrim to [pay for wine with a cat](https://bg3.wiki/wiki/Winery_Records)? And what sort of cat even is it?! One of my novices told me they saw it grow to the size of a humongous hound. That was moments before it attacked. The poor novice didn't stop trembling for a tenday. Please, I beg of you, can we just accept gold for goods like ordinary folk? And for gods' sakes, call on someone to get rid of that nasty animal!
+Who allowed a pilgrim to [pay for wine with a cat](winery-records.md)? And what sort of cat even is it?! One of my novices told me they saw it grow to the size of a humongous hound. That was moments before it attacked. The poor novice didn't stop trembling for a tenday. Please, I beg of you, can we just accept gold for goods like ordinary folk? And for gods' sakes, call on someone to get rid of that nasty animal!

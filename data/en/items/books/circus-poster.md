@@ -14,21 +14,21 @@ wiki_categories:
 
 # Circus Poster
 
-Circus Poster is an advertisement of the extraplanar circus performances available to attend in [Rivington](https://bg3.wiki/wiki/Rivington).
+Circus Poster is an advertisement of the extraplanar circus performances available to attend in [Rivington](../../locations/rivington.md).
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+- [Notes](../../lore/notes.md)
+- Author: [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Hung in various places in [Rivington](https://bg3.wiki/wiki/Rivington), [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) and [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Hung in various places in [Rivington](../../locations/rivington.md), [Wyrm's Crossing](../../locations/wyrms-crossing.md) and [Lower City](../../locations/lower-city.md)
 - Jackstraw dummies around Rivington
 
 ## Text
 
-The Circus of the Last Days has RETURNED! See [dryads](https://bg3.wiki/wiki/Zethino), [djinn](https://bg3.wiki/wiki/Akabi), and [Dribbles the Clown](https://bg3.wiki/wiki/Dribbles_the_Clown) - back with a new act!
+The Circus of the Last Days has RETURNED! See [dryads](../../creatures/zethino.md), [djinn](../../creatures/akabi.md), and [Dribbles the Clown](https://bg3.wiki/wiki/Dribbles_the_Clown) - back with a new act!

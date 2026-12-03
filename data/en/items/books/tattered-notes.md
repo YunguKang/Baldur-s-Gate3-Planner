@@ -14,13 +14,13 @@ wiki_categories:
 
 # Tattered Notes
 
-**Tattered Notes** contains the last written account of an unknown [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) follower.
+**Tattered Notes** contains the last written account of an unknown [Selûnite](../../creatures/selune.md) follower.
 
 This timeworn note is thin and ragged. A harsh touch might cause it to disintegrate.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,11 +28,11 @@ This timeworn note is thin and ragged. A harsh touch might cause it to disintegr
 
 ## Where to find
 
-- On a skeleton atop the ramparts of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) at X: 152 Y: -219
+- On a skeleton atop the ramparts of the [Selûnite Outpost](../../locations/selunite-outpost.md) at X: 152 Y: -219
 
 ## Text
 
-This place is dark, but the [Lady's](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne) Light shines yet. Just as the [drow](https://bg3.wiki/wiki/Drow) had almost broken through, Jarrus rallied the last of the initiates and charged forth. For a moment, the cavern shone with Selûne's own brilliance.
+This place is dark, but the [Lady's](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne) Light shines yet. Just as the [drow](../../races/drow.md) had almost broken through, Jarrus rallied the last of the initiates and charged forth. For a moment, the cavern shone with Selûne's own brilliance.
 
 I'd have gladly gone with them, wound or no, but Jarrus bade me stay and hold the gate until his return. I am to keep the records, too - I'll save space to write of his victory.
 
@@ -52,5 +52,5 @@ My eyes won't get used to this darkness, but I can hear them stripping the dead.
 
 See also:
 
-- [Journal of High Initiate Jarrus](https://bg3.wiki/wiki/Journal_of_High_Initiate_Jarrus)
-- [Logbook of Sendings](https://bg3.wiki/wiki/Logbook_of_Sendings)
+- [Journal of High Initiate Jarrus](journal-of-high-initiate-jarrus.md)
+- [Logbook of Sendings](logbook-of-sendings.md)

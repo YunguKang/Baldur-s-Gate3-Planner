@@ -19,13 +19,13 @@ uids:
 
 # Noblestalk Piece
 
-Noblestalk Piece is a consumable herb that works similar as [Noblestalk](https://bg3.wiki/wiki/Noblestalk) when consumed.
+Noblestalk Piece is a consumable herb that works similar as [Noblestalk](noblestalk.md) when consumed.
 
 A sharp medicinal aroma wafts off this sizeable noblestalk chunk.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0 kg (0 lb)
@@ -34,14 +34,14 @@ A sharp medicinal aroma wafts off this sizeable noblestalk chunk.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) Restores a creature to full health and removes all [conditions](https://bg3.wiki/wiki/Conditions) that negatively affect it when consumed.
+[Action](../../core-rules/resources.md) Restores a creature to full health and removes all [conditions](../../core-rules/conditions.md) that negatively affect it when consumed.
 
 ## Where to find
 
-- In [Figaro's Basement](https://bg3.wiki/wiki/Figaro%27s_Basement) (under [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique)) on one of the tables with lab equipment at X: 2334 Y: 1314
-- On a table in Withers' workshop in the [Epilogue](https://bg3.wiki/wiki/Epilogue)
+- In [Figaro's Basement](https://bg3.wiki/wiki/Figaro's_Basement) (under [Facemaker's Boutique](../../locations/facemakers-boutique.md)) on one of the tables with lab equipment at X: 2334 Y: 1314
+- On a table in Withers' workshop in the [Epilogue](../../quests/acts/epilogue.md)
 
 ## Notes
 
-- While being similar to [Noblestalk](https://bg3.wiki/wiki/Noblestalk), this item cannot be used to restore a memory for [Shadowheart](https://bg3.wiki/wiki/Shadowheart). It does, however, restore a memory for [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)).
+- While being similar to [Noblestalk](noblestalk.md), this item cannot be used to restore a memory for [Shadowheart](../../creatures/shadowheart.md). It does, however, restore a memory for [The Dark Urge](../../creatures/the-dark-urge-origin.md).
 - This item is not highlighted when the "highlight objects" key/button is pressed.[*verify*]

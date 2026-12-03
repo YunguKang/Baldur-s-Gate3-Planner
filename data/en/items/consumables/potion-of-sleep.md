@@ -25,13 +25,13 @@ uids:
 
 # Potion of Sleep
 
-**Potion of Sleep** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It applies the [Sleeping](https://bg3.wiki/wiki/Sleeping) condition.
+**Potion of Sleep** is a [Consumable](consumables.md) ([Potion](potions.md)). It applies the [Sleeping](../../conditions/sleeping.md) condition.
 
 Hypnotic patterns swirl within this hazy potion.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -41,36 +41,36 @@ Hypnotic patterns swirl within this hazy potion.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to apply [Sleeping](https://bg3.wiki/wiki/Sleeping) on yourself.
+- Consume the potion to apply [Sleeping](../../conditions/sleeping.md) on yourself.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to apply [Sleeping](https://bg3.wiki/wiki/Sleeping) to all creatures in an area
+- [Throw](../../features/actions/throw.md) the potion to apply [Sleeping](../../conditions/sleeping.md) to all creatures in an area
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
 
 ## Condition: Sleeping
 
-**[Sleeping](https://bg3.wiki/wiki/Sleeping)**
+**[Sleeping](../../conditions/sleeping.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11)
 
 - A sleeping creature cannot move or act.
-- Moreover, the creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), and any attack that hits the creature is a [critical hit](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 1.5 m (5 ft) of the creature.
-- Removed by taking damage, becoming [Wet](https://bg3.wiki/wiki/Wet), receiving [Help](https://bg3.wiki/wiki/Help) or being [Shoved](https://bg3.wiki/wiki/Shove).
+- Moreover, the creature automatically fails [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), and any attack that hits the creature is a [critical hit](../../core-rules/critical-hit.md) if the attacker is within 1.5 m (5 ft) of the creature.
+- Removed by taking damage, becoming [Wet](../../conditions/wet.md), receiving [Help](../../features/actions/help.md) or being [Shoved](../../features/actions/shove.md).
 
 ## Where to find
 
-- On the counter of [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) apothecary
-- Carried by [Gut](https://bg3.wiki/wiki/Gut) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
-- In a cabinet in the room east of the entrance of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
-- On the counter in front of the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) vendor
+- On the counter of [Blighted Village](../../meta/blighted-village.md) apothecary
+- Carried by [Gut](../../creatures/gut.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
+- In a cabinet in the room east of the entrance of the [House of Healing](../../locations/house-of-healing.md)
+- On the counter in front of the [Sorcerous Sundries](../../locations/sorcerous-sundries.md) vendor
 
 ## Notes
 
-- This item cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- This item cannot be crafted via [Alchemy](../../core-rules/alchemy.md).

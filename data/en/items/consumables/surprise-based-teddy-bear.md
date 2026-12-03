@@ -19,13 +19,13 @@ uids:
 
 # Surprise-Based Teddy Bear
 
-**Surprise-Based Teddy Bear** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) after a brief delay.
+**Surprise-Based Teddy Bear** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) after a brief delay.
 
 This teddy bear toy is stuffed with explosives. Still adorable.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -34,22 +34,22 @@ This teddy bear toy is stuffed with explosives. Still adorable.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a teddy bear that explodes shortly after impact
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a teddy bear that explodes shortly after impact
 
 ## When thrown
 
-[Really Warm Hug](https://bg3.wiki/wiki/Really_Warm_Hug)
+[Really Warm Hug](../../features/actions/really-warm-hug.md)
 
 Explode.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius
 - Pushes: 2 m (7 ft)
 
 ## Where to find
 
-- Three are in a locked and trapped crate at X: 83 Y: -108 in the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in [Rivington](https://bg3.wiki/wiki/Rivington)
-- Unique - cannot be bought or crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy)
+- Three are in a locked and trapped crate at X: 83 Y: -108 in the [Requisitioned Barn](../../locations/requisitioned-barn.md) in [Rivington](../../locations/rivington.md)
+- Unique - cannot be bought or crafted via [Alchemy](../../core-rules/alchemy.md)
 
 ## Notes
 
@@ -68,4 +68,4 @@ Explode.
 
 ## Related Quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../../quests/investigate-the-suspicious-toys.md)

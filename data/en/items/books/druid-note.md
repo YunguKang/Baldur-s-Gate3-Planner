@@ -17,14 +17,14 @@ uids:
 
 # Druid Note
 
-**Druid Note** contains what might be the thoughts of [Halsin](https://bg3.wiki/wiki/Halsin).
+**Druid Note** contains what might be the thoughts of [Halsin](../../creatures/halsin.md).
 
 Remarks on the Emerald Enclave, written with a heavy hand.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Halsin](https://bg3.wiki/wiki/Halsin)
+- [Notes](../../lore/notes.md)
+- Author: [Halsin](../../creatures/halsin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -36,6 +36,6 @@ Remarks on the Emerald Enclave, written with a heavy hand.
 
 ## Text
 
-The [Emerald Enclave](https://bg3.wiki/wiki/Emerald_Grove) won't send help, even if I asked. This [land](https://bg3.wiki/wiki/Shadow-Cursed_Lands) is wounded, and the rot is deep, but it's deep everywhere.
+The [Emerald Enclave](../../locations/emerald-grove.md) won't send help, even if I asked. This [land](../../locations/shadow-cursed-lands.md) is wounded, and the rot is deep, but it's deep everywhere.
 
 I can't wait for help to come, but perhaps I need not face the darkness alone.

@@ -17,13 +17,13 @@ uids:
 
 # Unfinished Sending
 
-**Unfinished Sending** was written during an invasion of [Grymforge](https://bg3.wiki/wiki/Grymforge).
+**Unfinished Sending** was written during an invasion of [Grymforge](../../locations/grymforge.md).
 
 A hastily scrawled note, intended as a magical sending. It remains unfinished.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A hastily scrawled note, intended as a magical sending. It remains unfinished.
 
 ## Where to find
 
-- Carried by a skeleton in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -620 Y: 303
+- Carried by a skeleton in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -620 Y: 303
 
 ## Text
 

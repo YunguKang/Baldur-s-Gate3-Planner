@@ -17,7 +17,7 @@ uids:
 
 # Ribcage
 
-> For the clutter item that does not function as a container see [Ribcage (Clutter)](https://bg3.wiki/wiki/Ribcage_(Clutter)).
+> For the clutter item that does not function as a container see [Ribcage (Clutter)](ribcage-clutter.md).
 
 **Ribcage** is a lightweight [Container](https://bg3.wiki/wiki/Container) that can be found throughout the game.
 
@@ -25,7 +25,7 @@ Fastidiously separated from the rest of the skeleton and cleaned of flesh and or
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

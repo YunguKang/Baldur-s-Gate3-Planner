@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a backpack in [The Counting House](https://bg3.wiki/wiki/The_Counting_House) X: -107 Y: -185
+- In a backpack in [The Counting House](../../locations/the-counting-house.md) X: -107 Y: -185
 
 ## Text
 
-Do the dice never seem to roll in your favour? Do you always pull the wrong card at the wrong moment? Does the good [Lady Luck](https://bg3.wiki/wiki/Deities#Tymora) simply never smile on you?
+Do the dice never seem to roll in your favour? Do you always pull the wrong card at the wrong moment? Does the good [Lady Luck](../../lore/deities.md) simply never smile on you?
 
 Some of us feel cursed by terrible luck*, but there are simple, easy steps you can take to turn your luck around! Practice these basic spells and see just how much your fate can change!
 
@@ -46,7 +46,7 @@ Some of us feel cursed by terrible luck*, but there are simple, easy steps you c
 
 Although a little difficult for beginners, Foresight can be the perfect spell to help any gambler. Look into your immediate future to see how the dice will fall, what cards will be played, or if anyone around you is about to pull a knife.
 
-**[Guidance](https://bg3.wiki/wiki/Guidance)**
+**[Guidance](../../spells/level-0/guidance.md)**
 
 If all you need is a subtle boost to your skills, Guidance is the spell for you! Quick and easy to deploy without drawing attention to yourself - all it takes is a word and a touch.
 
@@ -60,4 +60,4 @@ Want to literally grant yourself more luck? For the small price of one white pea
 
 ## Notes
 
-- [Foresight](https://dnd5e.wikidot.com/spell:foresight) and [Fortune's Favour](https://dnd5e.wikidot.com/spell:fortunes-favor) are D&D spells that are are unavailable in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+- [Foresight](https://dnd5e.wikidot.com/spell:foresight) and [Fortune's Favour](https://dnd5e.wikidot.com/spell:fortunes-favor) are D&D spells that are are unavailable in [Baldur's Gate 3](../../meta/baldurs-gate-3.md).

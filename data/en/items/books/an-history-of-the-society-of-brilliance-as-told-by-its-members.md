@@ -17,14 +17,14 @@ uids:
 
 # An History of the Society of Brilliance as Told by Its Members
 
-**An History of the Society of Brilliance as Told by Its Members** describes the origins of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance).
+**An History of the Society of Brilliance as Told by Its Members** describes the origins of the [Society of Brilliance](../../lore/society-of-brilliance.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Books](../../lore/books.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,4 +36,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Text
 
-[A transcript of the original meeting between [Omeluum](https://bg3.wiki/wiki/Omeluum), Grazilaxx, [Blurg](https://bg3.wiki/wiki/Blurg), Sloopidoop, Y, and Skriss, that led to the founding of The Society of Brilliance, followed by transcripts of ensuing meetings. Also featured: statements and testimonies of new members who have since joined.]
+[A transcript of the original meeting between [Omeluum](../../creatures/omeluum.md), Grazilaxx, [Blurg](../../creatures/blurg.md), Sloopidoop, Y, and Skriss, that led to the founding of The Society of Brilliance, followed by transcripts of ensuing meetings. Also featured: statements and testimonies of new members who have since joined.]

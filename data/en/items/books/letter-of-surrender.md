@@ -17,13 +17,13 @@ uids:
 
 # Letter of Surrender
 
-**Letter of Surrender** was a formal surrender to [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) by [Khelben Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun) that was subsequently declined.
+**Letter of Surrender** was a formal surrender to [Ketheric Thorm](../../creatures/ketheric-thorm.md) by [Khelben Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun) that was subsequently declined.
 
 An official letter of surrender addressed to General Ketheric Thorm.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Khelben Arunsun
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,13 +32,13 @@ An official letter of surrender addressed to General Ketheric Thorm.
 
 ## Where to find
 
-- Below a skull on a post at [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -51 Y: -80
+- Below a skull on a post at [Ruined Battlefield](../../locations/ruined-battlefield.md) X: -51 Y: -80
 
 ## Text
 
 General Ketheric Thorm:
 
-It is with heavy heart that I must announce the surrender of the [Harper](https://bg3.wiki/wiki/Harper) forces and its allies to your [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) army, under unanimous agreement.
+It is with heavy heart that I must announce the surrender of the [Harper](https://bg3.wiki/wiki/Harper) forces and its allies to your [Dark Justiciar](../../races/dark-justiciar.md) army, under unanimous agreement.
 
 '*Harpers work against villainy and wickedness wherever they find it...*' So states our code, and so here have we acted. But I also know, all too well, how the statement continues: '*... but they work ever mindful of the consequences of what they do.*' We cannot be party to the suffering of the people of [Reithwin](https://bg3.wiki/wiki/Reithwin), and indeed, of the great loss of life that this war will visit upon the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast) - and, perhaps, beyond it.
 
@@ -52,4 +52,4 @@ SURRENDER DECLINED
 
 ## Notes
 
-- [Khelben Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun) (also known as **the Blackstaff**) was a powerful archmage and the Lord Mage of [Waterdeep](https://bg3.wiki/wiki/Waterdeep) as well as one of [Mystra](https://bg3.wiki/wiki/Mystra)'s Chosen. He died 118 years before the events of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+- [Khelben Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun) (also known as **the Blackstaff**) was a powerful archmage and the Lord Mage of [Waterdeep](../../locations/waterdeep.md) as well as one of [Mystra](../../creatures/mystra.md)'s Chosen. He died 118 years before the events of *[Baldur's Gate 3](../../meta/baldurs-gate-3.md)*.

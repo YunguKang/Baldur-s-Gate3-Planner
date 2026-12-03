@@ -17,13 +17,13 @@ uids:
 
 # Bloodstained Parchment
 
-Bloodstained Parchment is a [Story-related](https://bg3.wiki/wiki/Story_Item) [Note](https://bg3.wiki/wiki/Notes) pertaining to the [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders) sub-quest in [Act 3](https://bg3.wiki/wiki/Act_3). This note contains a list of murder targets that serves as hard evidence of a [Bhaalist](https://bg3.wiki/wiki/Bhaal) plot in the investigation. Finding this note leads to the Save the Victims objective of the quest.
+Bloodstained Parchment is a [Story-related](https://bg3.wiki/wiki/Story_Item) [Note](../../lore/notes.md) pertaining to the [Investigate the Murders](../../quests/investigate-the-murders.md) sub-quest in [Act 3](https://bg3.wiki/wiki/Act_3). This note contains a list of murder targets that serves as hard evidence of a [Bhaalist](../../creatures/bhaal.md) plot in the investigation. Finding this note leads to the Save the Victims objective of the quest.
 
 This messily annotated scrap of parchment emits a dreadful stench.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
@@ -32,36 +32,36 @@ This messily annotated scrap of parchment emits a dreadful stench.
 
 ## Where to find
 
-- On the table to the right of the room's entrance to [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
-- In [Peartree's Home](https://bg3.wiki/wiki/Peartree%27s_Home) at X: 41 Y: -96
-- In [Rainforest's Home](https://bg3.wiki/wiki/Rainforest%27s_Home) at X: -90 Y: -117
-- Given by [Olfaith Olumssdottir](https://bg3.wiki/wiki/Olfaith_Olumssdottir)
+- On the table to the right of the room's entrance to [Fraygo's Flophouse](../../locations/fraygos-flophouse.md)
+- In [Peartree's Home](https://bg3.wiki/wiki/Peartree's_Home) at X: 41 Y: -96
+- In [Rainforest's Home](../../locations/rainforests-home.md) at X: -90 Y: -117
+- Given by [Olfaith Olumssdottir](../../creatures/olfaith-olumssdottir.md)
 
 ## Text
 
 [Messy splatters of deep red-brown adorn this scrap of parchment.]
 
-Those wishing to face the [Dread Lord's](https://bg3.wiki/wiki/Bhaal) Tribunal and enter the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal) must slay the targets on this list and frame the corpses as a murder by the cult of the Absolute.
+Those wishing to face the [Dread Lord's](../../creatures/bhaal.md) Tribunal and enter the [Temple of Bhaal](../../locations/bhaal-temple.md) must slay the targets on this list and frame the corpses as a murder by the cult of the Absolute.
 
 Bring the victim's hand as proof of the killing. Walk in blood, Aspirant.
 
-Duke [Belynne Stelmane](https://bg3.wiki/wiki/Belynne_Stelmane) - [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), [Lower City](https://bg3.wiki/wiki/Lower_City). *(Killed)*
+Duke [Belynne Stelmane](../../creatures/belynne-stelmane.md) - [Elfsong Tavern](../../locations/elfsong-tavern.md), [Lower City](../../locations/lower-city.md). *(Killed)*
 
-Father [Lorgan](https://bg3.wiki/wiki/Lorgan) - [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple), [Rivington](https://bg3.wiki/wiki/Rivington). *(Killed)*
+Father [Lorgan](../../creatures/lorgan.md) - [Open Hand Temple](../../locations/open-hand-temple.md), [Rivington](../../locations/rivington.md). *(Killed)*
 
-[Dribbles](https://bg3.wiki/wiki/Dribbles) the Clown - [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days), Rivington. *(Killed)*
+[Dribbles](../../creatures/dribbles.md) the Clown - [Circus of the Last Days](../../locations/circus-of-the-last-days.md), Rivington. *(Killed)*
 
-[Alexander Rainforest](https://bg3.wiki/wiki/Alexander_Rainforest) - [Office](https://bg3.wiki/wiki/Rainforest%27s_Home) near the [Counting House](https://bg3.wiki/wiki/Counting_House), Lower City. *(Killed)*
+[Alexander Rainforest](../../creatures/alexander-rainforest.md) - [Office](../../locations/rainforests-home.md) near the [Counting House](../../locations/the-counting-house.md), Lower City. *(Killed)*
 
-[Franc Peartree](https://bg3.wiki/wiki/Franc_Peartree) - [Abode](https://bg3.wiki/wiki/Peartree%27s_Home) near [Feolgyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks), Lower City. *(Killed)*
+[Franc Peartree](../../creatures/franc-peartree.md) - [Abode](https://bg3.wiki/wiki/Peartree's_Home) near [Feolgyr's Fireworks](../../locations/felogyrs-fireworks.md), Lower City. *(Killed)*
 
-[Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry) - [Large home](https://bg3.wiki/wiki/Highberry%27s_Home) near [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) Gazette, Lower City.
+[Cora Highberry](../../creatures/cora-highberry.md) - [Large home](../../locations/highberrys-home.md) near [Baldur's Mouth](../../locations/baldurs-mouth.md) Gazette, Lower City.
 
-[Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) - [Facemaker's Fashion](https://bg3.wiki/wiki/Facemaker%27s_Boutique), Lower City.
+[Figaro Pennygood](../../creatures/figaro-pennygood.md) - [Facemaker's Fashion](../../locations/facemakers-boutique.md), Lower City.
 
-Chef [Roveer](https://bg3.wiki/wiki/Roveer) - Elfsong Tavern kitchen, Lower City.
+Chef [Roveer](../../creatures/roveer.md) - Elfsong Tavern kitchen, Lower City.
 
-[Nesha Leesha](https://bg3.wiki/wiki/Nesha_Leesha) - [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), Lower City.
+[Nesha Leesha](../../creatures/nesha-leesha.md) - [Blushing Mermaid](../../locations/the-blushing-mermaid.md), Lower City.
 
 Varri Vanthampur - Vanthampur Villa, Upper City.
 
@@ -69,4 +69,4 @@ Fridrik Hhune - Hhune House, Upper City.
 
 ## Notes
 
-- The last two entries of the parchment are victims which cannot be found in-game, mainly because the [Upper City](https://bg3.wiki/wiki/Upper_City) is only partially accessible
+- The last two entries of the parchment are victims which cannot be found in-game, mainly because the [Upper City](../../locations/upper-city.md) is only partially accessible

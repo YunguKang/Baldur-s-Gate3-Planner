@@ -17,14 +17,14 @@ uids:
 
 # Letter from Araj
 
-**Letter from Araj** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+**Letter from Araj** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra)
+- [Notes](../../lore/notes.md)
+- Author: [Araj Oblodra](../../creatures/araj-oblodra.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
@@ -54,4 +54,4 @@ Master of the Sanguine Arts.
 
 ## Notes
 
-- Contingent on drinking [Araj Oblodra's](https://bg3.wiki/wiki/Araj_Oblodra) [Mysterious Potion](https://bg3.wiki/wiki/Mysterious_Potion) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+- Contingent on drinking [Araj Oblodra's](../../creatures/araj-oblodra.md) [Mysterious Potion](../consumables/mysterious-potion.md) in [Act Three](../../quests/acts/act-three.md).

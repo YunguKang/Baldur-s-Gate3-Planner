@@ -23,7 +23,7 @@ Looking at this chest fills you with a suspiciously overwhelming feeling that th
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 100 kg (200 lb)
 - Price: 1 gp
@@ -31,13 +31,13 @@ Looking at this chest fills you with a suspiciously overwhelming feeling that th
 
 ## Where to find
 
-- On the northern balcony of the main floor (the one with the large main gate guarded by [Arcane Turrets](https://bg3.wiki/wiki/Arcane_Turret)) of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](https://bg3.wiki/wiki/Underdark) region of [Act One](https://bg3.wiki/wiki/Act_One)
+- On the northern balcony of the main floor (the one with the large main gate guarded by [Arcane Turrets](../../creatures/arcane-turret.md)) of the [Arcane Tower](../../locations/arcane-tower.md) in the [Underdark](../../locations/underdark.md) region of [Act One](../../quests/acts/act-one.md)
 
 ## Usage
 
-- The chest contains: [Mystra's Grace](https://bg3.wiki/wiki/Mystra%27s_Grace), a [Scroll of Mage Armour](https://bg3.wiki/wiki/Scroll_of_Mage_Armour), a [Scroll of Protection from Evil and Good](https://bg3.wiki/wiki/Scroll_of_Protection_from_Evil_and_Good), a [Gold Ingot](https://bg3.wiki/wiki/Gold_Ingot) and a [Hearthlight Bomb](https://bg3.wiki/wiki/Hearthlight_Bomb).
-- While appearing as a regular gilded chest, the Chest of the Mundane is actually a magical chest which makes any items stored in it appear to be completely mundane objects, such as a mug, ladle, plate, and so on. Its effects can be negated by the anti-magic aura of a [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom), or by simply by taking the items out of it.
-- When first interacting with the chest by putting something in it or taking something out, the player character may remark that it is a "Chest of Transformation". Doing so grants the inspiration [Trash & Treasure](https://bg3.wiki/wiki/Guild_Artisan#Trash_&_Treasure) for party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background. It may require to specifically put an item in and take it out to observe the full cycle and get the inspiration.
+- The chest contains: [Mystra's Grace](../../equipment/footwear/mystras-grace.md), a [Scroll of Mage Armour](../consumables/scroll-of-mage-armour.md), a [Scroll of Protection from Evil and Good](../consumables/scroll-of-protection-from-evil-and-good.md), a [Gold Ingot](gold-ingot.md) and a [Hearthlight Bomb](../consumables/hearthlight-bomb.md).
+- While appearing as a regular gilded chest, the Chest of the Mundane is actually a magical chest which makes any items stored in it appear to be completely mundane objects, such as a mug, ladle, plate, and so on. Its effects can be negated by the anti-magic aura of a [Sussur Bloom](sussur-bloom.md), or by simply by taking the items out of it.
+- When first interacting with the chest by putting something in it or taking something out, the player character may remark that it is a "Chest of Transformation". Doing so grants the inspiration [Trash & Treasure](../../backgrounds/guild-artisan.md) for party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background. It may require to specifically put an item in and take it out to observe the full cycle and get the inspiration.
 - The chest does not transform corpses.
 
 ## Notes

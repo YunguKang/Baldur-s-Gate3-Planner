@@ -17,11 +17,11 @@ uids:
 
 # Hear My Prayer. Please?
 
-**Hear My Prayer. Please?** is a letter written by Barnie Pins to unspecified [deities](https://bg3.wiki/wiki/Deities).
+**Hear My Prayer. Please?** is a letter written by Barnie Pins to unspecified [deities](../../lore/deities.md).
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Barnie Pins
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -30,7 +30,7 @@ uids:
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 110 Y: -13
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 110 Y: -13
 
 ## Text
 

@@ -17,16 +17,16 @@ uids:
 
 # Inscribed Githyanki Slate (map)
 
-> Not to be confused with [Elaborate Slate](https://bg3.wiki/wiki/Elaborate_Slate)
+> Not to be confused with [Elaborate Slate](elaborate-slate.md)
 
 This **Inscribed Githyanki Slate** is engraved with a map.
 
-This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circular runes and pictographs.
+This [stone disc](../../lore/githyanki-slates.md) is carved with circular runes and pictographs.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,8 +34,8 @@ This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 ## Where to find
 
-- Carried by a dead githyanki on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), at X: -54 Y: -80
+- Carried by a dead githyanki on the [Ruined Battlefield](../../locations/ruined-battlefield.md), at X: -54 Y: -80
 
 ## Text
 
-[A map has been etched onto this intricate disc. The [Risen Road](https://bg3.wiki/wiki/Risen_Road) winds through a [mountain pass](https://bg3.wiki/wiki/Mountain_Pass). Within the hills is nestled a sizeable [temple](https://bg3.wiki/wiki/Rosymorn_Monastery); within the temple, the [githyanki](https://bg3.wiki/wiki/Githyanki) people have established a [stronghold.](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) Pictographs reveal their mission: to retrieve a polyhedric relic on behalf of the githyanki [queen](https://bg3.wiki/wiki/Vlaakith).]
+[A map has been etched onto this intricate disc. The [Risen Road](../../locations/the-risen-road.md) winds through a [mountain pass](../../locations/mountain-pass.md). Within the hills is nestled a sizeable [temple](../../locations/rosymorn-monastery.md); within the temple, the [githyanki](../../races/githyanki.md) people have established a [stronghold.](../../locations/creche-yllek.md) Pictographs reveal their mission: to retrieve a polyhedric relic on behalf of the githyanki [queen](../../creatures/vlaakith.md).]

@@ -20,7 +20,7 @@ This heart is tiny and jagged. In certain lights, it looks closer to stone than 
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -28,7 +28,7 @@ This heart is tiny and jagged. In certain lights, it looks closer to stone than 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) Extract to combine with two other unknown elements to create unknown item.
+[Action](../../core-rules/resources.md) Extract to combine with two other unknown elements to create unknown item.
 
 ## Where to find
 
@@ -36,4 +36,4 @@ Cellar of the Crimson Draught, Araj Oblodra's residence in the Lower City.
 
 ## Notes and references
 
-1. ↑ There are currently no known items it can be combine with. This may be an early version of [Heart-Shaped Rock](https://bg3.wiki/wiki/Heart-Shaped_Rock). [Alchemy](https://bg3.wiki/wiki/Alchemy) and [Combining](https://bg3.wiki/wiki/Combining) may have been a joint crafting mechanic at that stage of development. This comports with the crafting mechanic in Divinity:Original Sin 2. Baldur's Gate 3 uses an updated version of the Divinity game engine.
+1. ↑ There are currently no known items it can be combine with. This may be an early version of [Heart-Shaped Rock](heart-shaped-rock.md). [Alchemy](../../core-rules/alchemy.md) and [Combining](../../core-rules/combining.md) may have been a joint crafting mechanic at that stage of development. This comports with the crafting mechanic in Divinity:Original Sin 2. Baldur's Gate 3 uses an updated version of the Divinity game engine.

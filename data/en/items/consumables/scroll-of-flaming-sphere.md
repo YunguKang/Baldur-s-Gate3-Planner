@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Flaming Sphere
 
-Scroll of Flaming Sphere is single-use scroll that allows the user to cast [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere) as an action.
+Scroll of Flaming Sphere is single-use scroll that allows the user to cast [Flaming Sphere](../../spells/level-2/flaming-sphere.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,7 +31,7 @@ Scroll of Flaming Sphere is single-use scroll that allows the user to cast [Flam
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Summons a [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere_(Creature))
   - Duration: 10 turns

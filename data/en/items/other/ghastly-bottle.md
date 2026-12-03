@@ -14,17 +14,17 @@ wiki_categories:
 
 # Ghastly Bottle
 
-**Ghastly Bottle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ghastly Bottle** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Ghastly Bottle
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found in the bedroom of the alchemy shop above [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) on [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing). X: -19 Y: 127
+Found in the bedroom of the alchemy shop above [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) on [Wyrm's Crossing](../../locations/wyrms-crossing.md). X: -19 Y: 127

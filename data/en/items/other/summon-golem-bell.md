@@ -18,11 +18,11 @@ uids:
 
 # Summon Golem Bell
 
-**Summon Golem Bell** is a miscellaneous item which is only functional in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). While in combat there, it can be used to summon the construct [Flesh](https://bg3.wiki/wiki/Flesh).
+**Summon Golem Bell** is a miscellaneous item which is only functional in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md). While in combat there, it can be used to summon the construct [Flesh](../../creatures/flesh.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0 kg (0 lb)
 - Price: 1 gp
@@ -30,18 +30,18 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Summon [Flesh](https://bg3.wiki/wiki/Flesh)
-  - Only works while inside the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
+- Summon [Flesh](../../creatures/flesh.md)
+  - Only works while inside the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
   - Only works while in combat
 
 ## Where to find
 
-Given by [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), if the player character asks him for aid
+Given by [Balthazar](../../creatures/balthazar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md), if the player character asks him for aid
 
 ## Notes
 
-- Using the bell to summon Flesh grants the [Meat Shield](https://bg3.wiki/wiki/Noble#Meat_Shield) inspiration to party members with the [Noble](https://bg3.wiki/wiki/Noble) background.
+- Using the bell to summon Flesh grants the [Meat Shield](../../backgrounds/noble.md) inspiration to party members with the [Noble](../../backgrounds/noble.md) background.
 - Flesh can be summoned repeatedly, but does not heal between uses of the bell.
-- Prior to Patch 5, using the bell did not require an [Action](https://bg3.wiki/wiki/Resources#Action) to use and it also counted as a dash for the purposes of triggering items like the [Boots of Arcane Bolstering](https://bg3.wiki/wiki/Boots_of_Arcane_Bolstering).
+- Prior to Patch 5, using the bell did not require an [Action](../../core-rules/resources.md) to use and it also counted as a dash for the purposes of triggering items like the [Boots of Arcane Bolstering](../../equipment/footwear/boots-of-arcane-bolstering.md).

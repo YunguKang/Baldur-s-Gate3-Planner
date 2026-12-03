@@ -23,7 +23,7 @@ This thin tome is bookmarked with scraps of illegibly-annotated scraps of paper.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ This thin tome is bookmarked with scraps of illegibly-annotated scraps of paper.
 
 ## Where to find
 
-- Found by reading Stone Tablets in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) at X: -442 Y: 40
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a bookshelf in the south-eastern corner of the 4th floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -31 Y: 296
+- Found by reading Stone Tablets in the [Enclave Library](../../locations/inner-sanctum.md) at X: -442 Y: 40
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a bookshelf in the south-eastern corner of the 4th floor of the [Arcane Tower](../../locations/arcane-tower.md) at X: -31 Y: 296
 
 ## Text
 
@@ -64,7 +64,7 @@ An empire of brain-eaters, soul-wasters -
 
 They called themselves illithids;
 
-the [flayers of minds](https://bg3.wiki/wiki/Mind_flayer).
+the [flayers of minds](../../races/mind-flayer.md).
 
 The children of [Gith](https://forgottenrealms.fandom.com/wiki/Gith) were bowed,
 
@@ -99,5 +99,5 @@ And broken, till today.
 ## Notes
 
 - See also:
-  - [Oral Histories of Faerûn: Paladin Oathbreakers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Paladin_Oathbreakers)
-  - [Oral Histories of Faerûn: The Spellplague](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_The_Spellplague)
+  - [Oral Histories of Faerûn: Paladin Oathbreakers](oral-histories-of-faerun-paladin-oathbreakers.md)
+  - [Oral Histories of Faerûn: The Spellplague](oral-histories-of-faerun-the-spellplague.md)

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of False Life
 
-**Scroll of False Life** is a is a single-use scroll that allows the user to cast [False Life](https://bg3.wiki/wiki/False_Life) as an action.
+**Scroll of False Life** is a is a single-use scroll that allows the user to cast [False Life](../../spells/level-1/false-life.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,18 +31,18 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [False Life](https://bg3.wiki/wiki/False_Life_(condition))
+- Grants [False Life](../../conditions/false-life-condition.md)
   - Range: Self
 
 ## Condition: False Life
 
-**[False Life](https://bg3.wiki/wiki/False_Life_(condition))**
+**[False Life](../../conditions/false-life-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Gain 7 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) plus 5 additional for each spell slot level above the first.
+- Gain 7 [temporary hit points](../../core-rules/hit-points.md) plus 5 additional for each spell slot level above the first.
 
 ## Where to find
 

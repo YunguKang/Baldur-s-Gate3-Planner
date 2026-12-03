@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-**Scroll of Resistance** is single-use scroll that allows the user to cast [Resistance](https://bg3.wiki/wiki/Resistance_(cantrip)) as an action.
+**Scroll of Resistance** is single-use scroll that allows the user to cast [Resistance](../../spells/level-0/resistance-cantrip.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)

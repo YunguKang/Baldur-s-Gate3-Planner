@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Scroll of Phantasmal Force is a single-use scroll that allows the user to cast [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force) as an action.
+Scroll of Phantasmal Force is a single-use scroll that allows the user to cast [Phantasmal Force](../../spells/level-2/phantasmal-force.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -34,22 +34,22 @@ Scroll of Phantasmal Force is a single-use scroll that allows the user to cast [
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force_(condition))
+- Inflicts [Phantasmal Force](../../conditions/phantasmal-force-condition.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Condition: Phantasmal Force
 
-**[Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force_(condition))**
+**[Phantasmal Force](../../conditions/phantasmal-force-condition.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 Haunted by an echo of the last thing that attacked them.
 
-- Takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage each turn.
+- Takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md) damage each turn.
 - When the target takes damage from another source, Phantasmal Force changes to that damage type.
-- At the end of each turn, the target makes an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a success, the condition ends.
+- At the end of each turn, the target makes an [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md). On a success, the condition ends.

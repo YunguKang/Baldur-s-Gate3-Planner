@@ -17,14 +17,14 @@ uids:
 
 # Letter from Counsellor Florrick
 
-**Letter from Counsellor Florrick** details Florrick's plan to reinforce with more soldiers and return for an assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+**Letter from Counsellor Florrick** details Florrick's plan to reinforce with more soldiers and return for an assault on [Moonrise Towers](../../locations/moonrise-towers.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Florrick](https://bg3.wiki/wiki/Florrick)
+- [Notes](../../lore/notes.md)
+- Author: [Florrick](../../creatures/florrick.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- After Florrick departs from [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), on a table at X: -67 Y: 159
+- After Florrick departs from [Last Light Inn](../../locations/last-light-inn.md), on a table at X: -67 Y: 159
 
 ## Text
 
-To those searching for the [Grand Duke](https://bg3.wiki/wiki/Ulder_Ravengard):
+To those searching for the [Grand Duke](../../creatures/ulder-ravengard.md):
 
-Our [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) detachment is returning to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) for reinforcements. We have identified the [Absolute](https://bg3.wiki/wiki/Absolute) cult as Duke Ravengard's abductors, and that Moonrise Towers is their base, but we are too few to assault it. Upon our return to the city, I will urge the immediate formation of an expeditionary force, led by those new [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher), to attempt a rescue of the Grand Duke.
+Our [Flaming Fist](../../lore/flaming-fist.md) detachment is returning to [Baldur's Gate](../../locations/baldurs-gate.md) for reinforcements. We have identified the [Absolute](../../unsorted/absolute.md) cult as Duke Ravengard's abductors, and that Moonrise Towers is their base, but we are too few to assault it. Upon our return to the city, I will urge the immediate formation of an expeditionary force, led by those new [Steel Watchers](../../races/steel-watcher.md), to attempt a rescue of the Grand Duke.
 
 In the meantime, we could be wrong, so keep searching. Be of stout heart - help is on the way.
 

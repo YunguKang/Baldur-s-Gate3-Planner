@@ -23,13 +23,13 @@ uids:
 
 # Wooden Chest
 
-**Wooden Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. They usually contain [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. They usually contain [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 A common chest of timber and iron.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -37,23 +37,23 @@ A common chest of timber and iron.
 
 ## Condition: sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-Can be dug up by interacting with a [Dirt Mound](https://bg3.wiki/wiki/Dirt_Mound) while having a [shovel](https://bg3.wiki/wiki/Shovel_(item)) and found through the game as set-dressing and containers for loot.
+Can be dug up by interacting with a [Dirt Mound](../../core-rules/dirt-mound.md) while having a [shovel](shovel-item.md) and found through the game as set-dressing and containers for loot.
 
 # Variant
 
-**Wooden Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot. Has few visual variants.
+**Wooden Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot. Has few visual variants.
 
 A common chest of timber and iron.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -62,7 +62,7 @@ A common chest of timber and iron.
 
 ## Condition: sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 

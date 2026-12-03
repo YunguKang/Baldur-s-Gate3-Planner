@@ -17,7 +17,7 @@ uids:
 
 # Bandit's Key
 
-Bandit's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) found in [Act One](https://bg3.wiki/wiki/Act_One).
+Bandit's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) found in [Act One](../../quests/acts/act-one.md).
 
 Held by a bandit guarding the entrance of a cliffside chapel.
 
@@ -31,7 +31,7 @@ Held by a bandit guarding the entrance of a cliffside chapel.
 
 ## Where to find
 
-- Carried by [Andorn](https://bg3.wiki/wiki/Andorn), who is typically in the [Refectory](https://bg3.wiki/wiki/Refectory) at X: -160 Y: -290
+- Carried by [Andorn](../../creatures/andorn.md), who is typically in the [Refectory](https://bg3.wiki/wiki/Refectory) at X: -160 Y: -290
 
 ## Usage
 

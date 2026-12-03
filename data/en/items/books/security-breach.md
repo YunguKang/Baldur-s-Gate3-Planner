@@ -17,14 +17,14 @@ uids:
 
 # Security Breach
 
-A plain, unadorned [note](https://bg3.wiki/wiki/Note). Contains a report and a plea.
+A plain, unadorned [note](../../disambiguation/note.md). Contains a report and a plea.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Archivist](https://bg3.wiki/wiki/Archivist)
+- [Notes](../../lore/notes.md)
+- Author: [Archivist](../../creatures/archivist.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a table in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6466 Y: 2935
+- On a table in the [House of Hope](../../locations/house-of-hope.md) at X: -6466 Y: 2935
 
 ## Text
 
-We are concerned to report a regrettable incident within our esteemed [House of Hope](https://bg3.wiki/wiki/House_of_Hope). It has come to our attention that one of the guests, driven to madness by insatiable curiosity, attempted to breach the sanctity of your revered [Boudoir](https://bg3.wiki/wiki/House_of_Hope#Boudoir).<br><br>The misguided individual, their mind clouded by desperate desire for forbidden knowledge, sought to gain access to your private quarters and uncover the secrets that lie within. They believed that back door on the balcony would serve as their clandestine path to knowledge.<br><br>However, rest assured, [My Lord](https://bg3.wiki/wiki/Raphael), that our vigilant guardians swiftly intervened and prevented any further trespassing. (So please don't turn us into lemures.)
+We are concerned to report a regrettable incident within our esteemed [House of Hope](../../locations/house-of-hope.md). It has come to our attention that one of the guests, driven to madness by insatiable curiosity, attempted to breach the sanctity of your revered [Boudoir](../../locations/house-of-hope.md).<br><br>The misguided individual, their mind clouded by desperate desire for forbidden knowledge, sought to gain access to your private quarters and uncover the secrets that lie within. They believed that back door on the balcony would serve as their clandestine path to knowledge.<br><br>However, rest assured, [My Lord](../../creatures/raphael.md), that our vigilant guardians swiftly intervened and prevented any further trespassing. (So please don't turn us into lemures.)

@@ -17,14 +17,14 @@ uids:
 
 # Flaming Fist Company Applications Approved
 
-**Flaming Fist Company Applications Approved** is an acceptance letter for Blunce and Harvel Tefoco to join the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
+**Flaming Fist Company Applications Approved** is an acceptance letter for Blunce and Harvel Tefoco to join the [Flaming Fist](../../lore/flaming-fist.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Seyama](https://bg3.wiki/wiki/Seyama)
+- [Notes](../../lore/notes.md)
+- Author: [Seyama](../../creatures/seyama.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a desk in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home) at X: -72 Y: -106
+- In a desk in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home) at X: -72 Y: -106
 
 ## Text
 
-[Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco), The [Bee Hive](https://bg3.wiki/wiki/Bee_Hive)-
+[Oliver Tefoco](../../creatures/oliver-tefoco.md), The [Bee Hive](https://bg3.wiki/wiki/Bee_Hive)-
 
 We are pleased to inform you that the applications of your sons, Blunce Tefoco and Harvel Tefoco, to join the Flaming Fist Company have been APPROVED. They are to report immediately to the Seatower for equipment and training.
 
-- Manip Seyama, [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks)
+- Manip Seyama, [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md)

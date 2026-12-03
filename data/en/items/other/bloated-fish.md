@@ -17,13 +17,13 @@ uids:
 
 # Bloated Fish
 
-**Bloated Fish** is a backup [Container](https://bg3.wiki/wiki/Container) item carrying the [Netherstones](https://bg3.wiki/wiki/Netherstones), if the party dropped them in the Iron Throne and both the [Sahuagin](https://bg3.wiki/wiki/Sahuagin) on the beach and [Old Troutman](https://bg3.wiki/wiki/Old_Troutman) are dead.
+**Bloated Fish** is a backup [Container](https://bg3.wiki/wiki/Container) item carrying the [Netherstones](https://bg3.wiki/wiki/Netherstones), if the party dropped them in the Iron Throne and both the [Sahuagin](../../creatures/sahuagin.md) on the beach and [Old Troutman](../../creatures/old-troutman.md) are dead.
 
 Silver light reflects brightly off of its dead scales.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -31,8 +31,8 @@ Silver light reflects brightly off of its dead scales.
 
 ## Where to find
 
-- On the beach in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: 62 Y: -130.
+- On the beach in the [Lower City](../../locations/lower-city.md) at X: 62 Y: -130.
 
 ## Notes
 
-- Also contains 2x [Heavy Stone](https://bg3.wiki/wiki/Heavy_Stone).
+- Also contains 2x [Heavy Stone](heavy-stone.md).

@@ -17,14 +17,14 @@ uids:
 
 # Pale Mint
 
-**Pale Mint** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Pale Mint** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 From the scorched sands of the [Calim desert](https://forgottenrealms.fandom.com/wiki/Calim_Desert) rises this rare, culinary jewel. Once dried and crushed, its lemony sweetness graces only the rarest gourmet dishes.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Single Use
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -33,4 +33,4 @@ From the scorched sands of the [Calim desert](https://forgottenrealms.fandom.com
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

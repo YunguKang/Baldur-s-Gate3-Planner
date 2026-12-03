@@ -21,11 +21,11 @@ uids:
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity:
 - Weight: 250 kg (500 lb)
 - UID `OBJ_Skeleton_Sheep` UUID `662c82b0-b1f8-42cc-9523-e7c02cf275b9`
 
 ## Where to find
 
-- Throughout the game as set-dressing and random object for example in front of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Throughout the game as set-dressing and random object for example in front of the [Arcane Tower](../../locations/arcane-tower.md) in the [Underdark](../../locations/underdark.md)

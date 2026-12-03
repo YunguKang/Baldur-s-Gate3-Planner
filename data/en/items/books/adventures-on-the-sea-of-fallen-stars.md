@@ -18,13 +18,13 @@ uids:
 
 # Adventures on the Sea of Fallen Stars
 
-**Adventures on the [Sea of Fallen Stars](https://forgottenrealms.fandom.com/wiki/Sea_of_Fallen_Stars)** is a storybook, likely a gift from [Tim Twofingers](https://bg3.wiki/wiki/Tim_Twofingers) to [Vanra Bergauz](https://bg3.wiki/wiki/Vanra_Bergauz).
+**Adventures on the [Sea of Fallen Stars](https://forgottenrealms.fandom.com/wiki/Sea_of_Fallen_Stars)** is a storybook, likely a gift from [Tim Twofingers](../../characters/tim-twofingers.md) to [Vanra Bergauz](../../creatures/vanra-bergauz.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,7 +33,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Lora's Home](https://bg3.wiki/wiki/Lora%27s_House) at X: -64 Y: -91
+- In [Lora's Home](../../locations/loras-house.md) at X: -64 Y: -91
 
 ## Text
 
@@ -52,4 +52,4 @@ While Gracie is long gone, they say you can still see the red sails of the Liber
 ## Notes
 
 - See also:
-  - [An Overdue Reunion](https://bg3.wiki/wiki/An_Overdue_Reunion)
+  - [An Overdue Reunion](an-overdue-reunion.md)

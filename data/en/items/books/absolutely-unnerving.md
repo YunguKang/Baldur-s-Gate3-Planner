@@ -17,13 +17,13 @@ uids:
 
 # Absolutely Unnerving
 
-**Absolutely Unnerving** is written by an author who is concerned about the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+**Absolutely Unnerving** is written by an author who is concerned about the [Cult of the Absolute](../../unsorted/absolute.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) at X: -133 Y: -14
+- In [Bloomridge Park](../../locations/bloomridge-park.md) at X: -133 Y: -14
 - On the second floor of the [Lodge](https://bg3.wiki/wiki/Lodge) at X: -206 Y: -85
 
 ## Text

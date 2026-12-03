@@ -32,5 +32,5 @@ A favourite food of many forest animals, this hardy truffle is prized by druids 
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - In (some) barrels in the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) in Act 1

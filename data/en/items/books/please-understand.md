@@ -17,13 +17,13 @@ uids:
 
 # Please, understand
 
-**Please, understand** is a note written to [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion).
+**Please, understand** is a note written to [Mystic Carrion](../../creatures/mystic-carrion.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Second floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) X: 2 Y: -169
+- Second floor of [Philgrave's Mansion](../../locations/philgraves-mansion.md) X: 2 Y: -169
 
 ## Text
 

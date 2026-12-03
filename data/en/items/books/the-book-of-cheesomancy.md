@@ -24,7 +24,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Brie Kurdstreiner
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,7 +33,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- At the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) at X: -78 Y: -74
+- At the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) at X: -78 Y: -74
 
 ## Text
 
@@ -41,8 +41,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 **By Mistress Brie Kurdstreiner.**
 
-If you come to this book today, I humbly request you to consider that the Wild Art of Cheese Magic is no laughing matter. Yes indeed, for while one might amuse themselves at the conjuration of fermented milk through the [Veil](https://forgottenrealms.fandom.com/wiki/Veil_(town)), curds can be a most dangerous tool. A Cheezard can, of course, bludgeon his enemies with a young and vigorous wheel of [Waterdhavian](https://bg3.wiki/wiki/Waterdhavian_Cheese_Wheel), but those of more subtle inclinations will learn the benefit of destroying their enemies' standing with a curse of Blue Cheese sweat. When learning the Arts, one must be able to imagine a delightful Runny Luiren and Cider pairing, as well as the gassy agony of the lactose intolerants.
+If you come to this book today, I humbly request you to consider that the Wild Art of Cheese Magic is no laughing matter. Yes indeed, for while one might amuse themselves at the conjuration of fermented milk through the [Veil](https://forgottenrealms.fandom.com/wiki/Veil_(town)), curds can be a most dangerous tool. A Cheezard can, of course, bludgeon his enemies with a young and vigorous wheel of [Waterdhavian](../consumables/waterdhavian-cheese-wheel.md), but those of more subtle inclinations will learn the benefit of destroying their enemies' standing with a curse of Blue Cheese sweat. When learning the Arts, one must be able to imagine a delightful Runny Luiren and Cider pairing, as well as the gassy agony of the lactose intolerants.
 
 ## Notes
 
-- If the circus leaves [Rivington](https://bg3.wiki/wiki/Rivington), the book disappears as well.
+- If the circus leaves [Rivington](../../locations/rivington.md), the book disappears as well.

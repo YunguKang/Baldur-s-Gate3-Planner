@@ -17,14 +17,14 @@ uids:
 
 # Grilled Pork Belly
 
-**Grilled Pork Belly** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Grilled Pork Belly** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Succulent and layered with crispy fat.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 8
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 8
 - Single Use
 - Rarity: Common
 - Weight: 3 kg (6 lb)
@@ -33,4 +33,4 @@ Succulent and layered with crispy fat.
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

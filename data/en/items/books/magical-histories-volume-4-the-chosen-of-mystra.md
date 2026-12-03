@@ -14,13 +14,13 @@ wiki_categories:
 
 # Magical Histories, Volume 4: The Chosen of Mystra
 
-**Magical Histories, Volume 4: The Chosen of Mystra** discusses how [Mystra](https://bg3.wiki/wiki/Mystra) retains and selects 'Chosen' and imbues them with power; it also mentions [Elminster Aumar's](https://bg3.wiki/wiki/Elminster) personal history with Mystra.
+**Magical Histories, Volume 4: The Chosen of Mystra** discusses how [Mystra](../../creatures/mystra.md) retains and selects 'Chosen' and imbues them with power; it also mentions [Elminster Aumar's](../../creatures/elminster.md) personal history with Mystra.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), either for purchase from nearby vendor, or sometimes found by looting the bookshelves along the walls.
+- In the [Sorcerous Sundries](../../locations/sorcerous-sundries.md), either for purchase from nearby vendor, or sometimes found by looting the bookshelves along the walls.
 
 ## Text
 
@@ -36,9 +36,9 @@ To be the chosen of a god is to be empowered with their very essence, and to be 
 
 ## Notes
 
-- This book discusses the 'Chosen' of the goddess Mystra, including [Elminster Aumar](https://bg3.wiki/wiki/Elminster) and formerly, [Gale of Waterdeep](https://bg3.wiki/wiki/Gale), even though the latter detail is probably more widely known by *players* of Baldur's Gate 3, rather than being common knowledge "in-game."
+- This book discusses the 'Chosen' of the goddess Mystra, including [Elminster Aumar](../../creatures/elminster.md) and formerly, [Gale of Waterdeep](../../creatures/gale.md), even though the latter detail is probably more widely known by *players* of Baldur's Gate 3, rather than being common knowledge "in-game."
 - This book also discusses a few "in-world" theories about how, and why, Elminster became a Chosen of Mystra.
 - See also:
-  - [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
-  - [Magical Histories, Volume 2: The Spellplague](https://bg3.wiki/wiki/Magical_Histories,_Volume_2:_The_Spellplague)
-  - [Magical Histories, Volume 3: The Second Sundering](https://bg3.wiki/wiki/Magical_Histories,_Volume_3:_The_Second_Sundering)
+  - [Magical Histories, Volume 1: The Origins of Mystra](magical-histories-volume-1-the-origins-of-mystra.md)
+  - [Magical Histories, Volume 2: The Spellplague](magical-histories-volume-2-the-spellplague.md)
+  - [Magical Histories, Volume 3: The Second Sundering](magical-histories-volume-3-the-second-sundering.md)

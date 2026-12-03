@@ -17,14 +17,14 @@ uids:
 
 # A List of Essential Personnel
 
-**A List of Essential Personnel** is a common [Book](https://bg3.wiki/wiki/Books). It contains a record of Raphael's staff, their duties and performance.
+**A List of Essential Personnel** is a common [Book](../../lore/books.md). It contains a record of Raphael's staff, their duties and performance.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Books](../../lore/books.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On top of a Rosewood Desk, in [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6518 Y: 2913
+- On top of a Rosewood Desk, in [House of Hope](../../locations/house-of-hope.md) at X: -6518 Y: 2913
 
 ## Text
 
 [A record of various associates of Raphael's, listing their duties, and their respective performance.]
 
-[Korrilla Hearthflame](https://bg3.wiki/wiki/Korrilla_Hearthflame) - field work - so far I've barely<br>had to singe the tips of her fingers. This one shows promise.<br>[Archivist](https://bg3.wiki/wiki/Archivist) - naughty boy, supposed to be looking after the collection,<br>but has a tendency to drift. May have to start breaking his neck to<br>give his spine a chance to recover.<br>[Nubaldin](https://bg3.wiki/wiki/Nubaldin) - little shit let [Gortash](https://bg3.wiki/wiki/Gortash) get away. Not letting<br>him near the prisons ever again. Chamber of Egress will<br>do fine until I find a replacement for him.
+[Korrilla Hearthflame](../../creatures/korrilla-hearthflame.md) - field work - so far I've barely<br>had to singe the tips of her fingers. This one shows promise.<br>[Archivist](../../creatures/archivist.md) - naughty boy, supposed to be looking after the collection,<br>but has a tendency to drift. May have to start breaking his neck to<br>give his spine a chance to recover.<br>[Nubaldin](../../creatures/nubaldin.md) - little shit let [Gortash](../../creatures/enver-gortash.md) get away. Not letting<br>him near the prisons ever again. Chamber of Egress will<br>do fine until I find a replacement for him.

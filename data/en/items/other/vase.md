@@ -72,13 +72,13 @@ uids:
 
 # Vase
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 Lovely, delicate, and quite old, judging by its dated design.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -94,13 +94,13 @@ Lovely, delicate, and quite old, judging by its dated design.
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 Plain and unadorned, its potter clearly valued form over function.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -112,13 +112,13 @@ Plain and unadorned, its potter clearly valued form over function.
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 Painted and fired in the Elturgardian style.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 4 gp
@@ -129,13 +129,13 @@ Painted and fired in the Elturgardian style.
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 Painted and fired in the Elturgardian style.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -145,13 +145,13 @@ Painted and fired in the Elturgardian style.
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 Though cracked and missing an ear, this brittle vase is still intact. For now.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -160,13 +160,13 @@ Though cracked and missing an ear, this brittle vase is still intact. For now.
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 Though mostly cracked and faded, blue and red paint once lavishly adorned this vase.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -185,7 +185,7 @@ A rough earthen vase, decorated only with the silhouette of a stag, the symbol o
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -196,15 +196,15 @@ A rough earthen vase, decorated only with the silhouette of a stag, the symbol o
 
 ## Where to find
 
-Throughout the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) as set-dressing and random loot
+Throughout the [Emerald Grove](../../locations/emerald-grove.md) as set-dressing and random loot
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -213,11 +213,11 @@ Throughout the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) as set-dress
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -226,11 +226,11 @@ Throughout the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) as set-dress
 
 # Variant
 
-**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](https://bg3.wiki/wiki/Notes), and other [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) loot.
+**Vase** is a static clutter container that cannot be picked up but can be moved. Usually empty, although it may contain [keys](https://bg3.wiki/wiki/Key), [notes](../../lore/notes.md), and other [miscellaneous](miscellaneous.md) loot.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp

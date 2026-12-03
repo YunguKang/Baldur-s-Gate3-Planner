@@ -17,13 +17,13 @@ uids:
 
 # Innkeeper's Journal
 
-**Innkeeper's Journal**, written by Halfred, reveals how [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) threatened those who resisted [Shar](https://bg3.wiki/wiki/Shar) and mentions the author's brother, [Morfred](https://bg3.wiki/wiki/Infernal_Mason).
+**Innkeeper's Journal**, written by Halfred, reveals how [Ketheric Thorm](../../creatures/ketheric-thorm.md) threatened those who resisted [Shar](../../creatures/shar.md) and mentions the author's brother, [Morfred](../../creatures/infernal-mason.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Halfred](https://bg3.wiki/wiki/Halfred)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside the Inkeeper's Lockbox in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -80 Y: 141
+- Inside the Inkeeper's Lockbox in the [Last Light Inn](../../locations/last-light-inn.md) at X: -80 Y: 141
 
 ## Text
 
-May the [Moonmaiden](https://bg3.wiki/wiki/Sel%C3%BBne) protect us - I delayed my meeting with Morfred, only to find the entire masonry had been raided, and all its inhabitants taken for questioning. I doubt I'll ever see my brother again. If they get to him, I'll be next. One look at my shrine will tell on me. But I could not - would not - deny Our Lady of Silver, even under pain of what Ketheric has promised any who do not convert.
+May the [Moonmaiden](../../creatures/selune.md) protect us - I delayed my meeting with Morfred, only to find the entire masonry had been raided, and all its inhabitants taken for questioning. I doubt I'll ever see my brother again. If they get to him, I'll be next. One look at my shrine will tell on me. But I could not - would not - deny Our Lady of Silver, even under pain of what Ketheric has promised any who do not convert.

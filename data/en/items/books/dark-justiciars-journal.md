@@ -17,13 +17,13 @@ uids:
 
 # Dark Justiciar's Journal
 
-**Dark Justiciar's Journal** belonged to a follower of [Shar](https://bg3.wiki/wiki/Shar). The writer describes a cursed amulet that caused fits of uncontrollable laughter.
+**Dark Justiciar's Journal** belonged to a follower of [Shar](../../creatures/shar.md). The writer describes a cursed amulet that caused fits of uncontrollable laughter.
 
 A thin diary, smelling faintly of prayer-smoke.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,17 +32,17 @@ A thin diary, smelling faintly of prayer-smoke.
 
 ## Where to find
 
-- On a skeleton in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -654 Y: 424
+- On a skeleton in [Grymforge](../../locations/grymforge.md) at X: -654 Y: 424
 
 ## Text
 
 [Cycle Forty]
 
-I know it is forbidden to enter the Inquisitor's chambers, but I could not help myself. Has Master [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) not commanded us to use every possible tool to best Shar's rivals? Besides, if Sybil meant to keep the amulet a secret, she would have hidden it better.
+I know it is forbidden to enter the Inquisitor's chambers, but I could not help myself. Has Master [Ketheric](../../creatures/ketheric-thorm.md) not commanded us to use every possible tool to best Shar's rivals? Besides, if Sybil meant to keep the amulet a secret, she would have hidden it better.
 
 [Cycle Forty and Two]
 
-The [amulet](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)) has gifted me a power, an energy, heretofore unknown to me. I've never known such might - and such... cheer! I can barely keep myself from smiling, much to the others' chagrin.
+The [amulet](../../equipment/amulets/sentient-amulet-rare.md) has gifted me a power, an energy, heretofore unknown to me. I've never known such might - and such... cheer! I can barely keep myself from smiling, much to the others' chagrin.
 
 [Cy... Ff n! Ha!]
 
@@ -54,4 +54,4 @@ It is done, thank the Dark Lady. Sybil ripped the amulet from my throat and cast
 
 ## Notes
 
-- Reading **Dark Justiciar's Journal** initiates the quest [Help the Spirit of the Amulet](https://bg3.wiki/wiki/Help_the_Cursed_Monk)
+- Reading **Dark Justiciar's Journal** initiates the quest [Help the Spirit of the Amulet](../../quests/help-the-spirit-of-the-amulet.md)

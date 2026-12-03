@@ -17,14 +17,14 @@ uids:
 
 # SPECIAL ORDER
 
-**SPECIAL ORDER** is an order to kill on sight any [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand).
+**SPECIAL ORDER** is an order to kill on sight any [Ironhand Gnomes](../../lore/clan-ironhand.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Notes](../../lore/notes.md)
+- Author: [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a table inside the barracks of the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) at X: -10 Y: 53.
+- On a table inside the barracks of the [South Span Checkpoint](../../locations/south-span-checkpoint.md) at X: -10 Y: 53.
 
 ## Text
 

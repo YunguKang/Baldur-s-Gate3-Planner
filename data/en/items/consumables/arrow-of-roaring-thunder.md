@@ -23,13 +23,13 @@ uids:
 
 # Arrow of Roaring Thunder
 
-Arrow of Roaring Thunder is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
+Arrow of Roaring Thunder is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md) and [explodes](explosives.md) on impact.
 
 When nocked, this arrow vibrates and emits a faint but distinctive crackle.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -39,9 +39,9 @@ When nocked, this arrow vibrates and emits a faint but distinctive crackle.
 
 ## Where to find
 
-- Sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House)
-  - [Dammon](https://bg3.wiki/wiki/Dammon) and [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and on the Main Floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [A'jak'nir Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - [Cyrel](../../creatures/cyrel.md) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+  - [Dammon](../../creatures/dammon.md) and [Barcus Wroot](../../creatures/barcus-wroot.md) at the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) and on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
 - Occasionally carried by enemies who use ranged weapons

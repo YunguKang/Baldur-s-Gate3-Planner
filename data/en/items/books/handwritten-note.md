@@ -23,7 +23,7 @@ A meticulously-written note, scented with perfume.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Amanda
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A meticulously-written note, scented with perfume.
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 20 Y: 362
+- [Blighted Village](../../meta/blighted-village.md) at X: 20 Y: 362
 
 ## Text
 

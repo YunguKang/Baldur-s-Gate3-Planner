@@ -17,13 +17,13 @@ uids:
 
 # Post-House Dog's Log
 
-**Post-House Dog's Log** contains information on the dogs of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) Post-House. It mentions [Scratch](https://bg3.wiki/wiki/Scratch), a dog that can be found in [Act 1](https://bg3.wiki/wiki/Act_1).
+**Post-House Dog's Log** contains information on the dogs of the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) Post-House. It mentions [Scratch](../../creatures/scratch.md), a dog that can be found in [Act 1](../../quests/acts/act-one.md).
 
 A well kept account of the dogs kept in the kennel and their health.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A well kept account of the dogs kept in the kennel and their health.
 
 ## Where to find
 
-- In the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 26 Y: 16
+- In the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 26 Y: 16
 
 ## Text
 

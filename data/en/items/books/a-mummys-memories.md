@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Books](../../lore/books.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,19 +32,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion#Basement) at X: -1505 Y: -127
+- In the basement of [Philgrave's Mansion](../../locations/philgraves-mansion.md) at X: -1505 Y: -127
 
 ## Text
 
-Some mortals might wonder why a mummy lord would abandon a subterranean crypt where he has abided for several human lifetimes, safely conducting delicate experiments into the very nature of life and its so-called opposite death, and trade all that for a perilous existence in a ramshackle waterfront house in the cesspit of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Some mortals might wonder why a mummy lord would abandon a subterranean crypt where he has abided for several human lifetimes, safely conducting delicate experiments into the very nature of life and its so-called opposite death, and trade all that for a perilous existence in a ramshackle waterfront house in the cesspit of [Baldur's Gate](../../locations/baldurs-gate.md).
 
 Some mortals might be morons.
 
-An entity of erudition and taste must naturally have a keen appreciation for what the surface world has to offer: the lilt of music and the lyricism of poetry, the cry of seagulls over [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks) at sunset, the touch of a soft, non-decayed hand. You don't need a nose to savour a fine wine.
+An entity of erudition and taste must naturally have a keen appreciation for what the surface world has to offer: the lilt of music and the lyricism of poetry, the cry of seagulls over [Grey Harbour](../../locations/grey-harbour-docks.md) at sunset, the touch of a soft, non-decayed hand. You don't need a nose to savour a fine wine.
 
 All of these things and more I have earned through my dedication to esoteric studies, and but all of these things, as well as rare alchemy ingredients, alembics, and athanors, cost money - a lot of it.
 
-Thus my new career as a high-priced and exclusive mystic consultant to the wealthy of the [Upper City](https://bg3.wiki/wiki/Upper_City). I have needs, and they will not be denied.
+Thus my new career as a high-priced and exclusive mystic consultant to the wealthy of the [Upper City](../../locations/upper-city.md). I have needs, and they will not be denied.
 
 ## Notes
 

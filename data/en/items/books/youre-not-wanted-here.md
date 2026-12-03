@@ -17,13 +17,13 @@ uids:
 
 # You're Not Wanted Here
 
-**You're Not Wanted Here** is an anonymous letter sent to [The Lodge](https://bg3.wiki/wiki/The_Lodge).
+**You're Not Wanted Here** is an anonymous letter sent to [The Lodge](../../locations/the-lodge.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [The Lodge](https://bg3.wiki/wiki/The_Lodge) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -213 Y: -79
+- In the mailbox of [The Lodge](../../locations/the-lodge.md) in the [Lower City](../../locations/lower-city.md) at X: -213 Y: -79
 
 ## Text
 
-I don't know what you think gives you the right to set up shop in our fine city but [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) doesn't want you here. Go back to the [Underdark](https://bg3.wiki/wiki/Underdark) or the [Absolute](https://bg3.wiki/wiki/Absolute) or wherever it is you come from and stop bringing your mind flayer nonsense into our city!
+I don't know what you think gives you the right to set up shop in our fine city but [Baldur's Gate](../../locations/baldurs-gate.md) doesn't want you here. Go back to the [Underdark](../../locations/underdark.md) or the [Absolute](../../unsorted/absolute.md) or wherever it is you come from and stop bringing your mind flayer nonsense into our city!

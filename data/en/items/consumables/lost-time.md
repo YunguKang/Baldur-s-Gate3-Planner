@@ -18,13 +18,13 @@ uids:
 
 # Lost Time
 
-**Lost Time** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Lost Time** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 Its seal is dry and cracked with age, yet the clear potion within bears no signs of spoilage.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,23 +33,23 @@ Its seal is dry and cracked with age, yet the clear potion within bears no signs
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Lost Time](https://bg3.wiki/wiki/Lost_Time_(condition)).
+- Consume the potion to inflict [Lost Time](../../conditions/lost-time-condition.md).
 
 ## Condition: Lost Time
 
-**[Lost Time](https://bg3.wiki/wiki/Lost_Time_(condition))**
+**[Lost Time](../../conditions/lost-time-condition.md)**
 
 Duration: 50 turns
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 2. Can't take [reactions](https://bg3.wiki/wiki/Reactions).
+- [Armour Class](../../core-rules/armour-class.md) is reduced by 2. Can't take [reactions](../../core-rules/reactions.md).
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop
-- Underneath the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), in the Hag's Basement
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop
+- Underneath the [Blushing Mermaid](../../locations/the-blushing-mermaid.md), in the Hag's Basement
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

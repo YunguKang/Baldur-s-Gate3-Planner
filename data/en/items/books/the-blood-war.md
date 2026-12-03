@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Araj Oblodra's](https://bg3.wiki/wiki/Araj_Oblodra) lab in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -126 Y: -193
+- In [Araj Oblodra's](../../creatures/araj-oblodra.md) lab in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -126 Y: -193
 
 ## Text
 

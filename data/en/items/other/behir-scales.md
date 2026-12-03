@@ -34,4 +34,4 @@ Parabolas of lightning spark around the corners of this hard, smooth scale.
 
 - Sold in [Act Three](../../quests/acts/act-three.md) by:
   - [Stylin' Horst](../../creatures/horst.md) at the [Velveteen Elixir](https://bg3.wiki/wiki/Velveteen_Elixir)
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) (occasionally)
+  - [Popper](../../creatures/popper.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) (occasionally)

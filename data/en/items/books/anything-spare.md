@@ -17,13 +17,13 @@ uids:
 
 # Anything Spare?
 
-**Anything Spare?** is a request for goods for [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel).
+**Anything Spare?** is a request for goods for [Nortale's Hostel](../../locations/nortales-hostel.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,14 +32,14 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Beehive Goods and Wares](https://bg3.wiki/wiki/Beehive_General_Goods) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -79 Y: -109
+- In the mailbox of [Beehive Goods and Wares](../../locations/beehive-general-goods.md) in the [Lower City](../../locations/lower-city.md) at X: -79 Y: -109
 
 ## Text
 
-Dear [Oliver](https://bg3.wiki/wiki/Oliver_Tefoco),
+Dear [Oliver](../../creatures/oliver-tefoco.md),
 
 Forgive the instrusion, but you wouldn't happen to have any supplies that we might be able to take off your hands in order to distribute to the refugees would you? Anything you can spare would be greatly appreciated it - drop off at Notale's Hostel any time you can. Thank you.
 
 ## Notes
 
-- As of Hotfix #17, the in-game note contains a spelling mistake for [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel)
+- As of Hotfix #17, the in-game note contains a spelling mistake for [Nortale's Hostel](../../locations/nortales-hostel.md)

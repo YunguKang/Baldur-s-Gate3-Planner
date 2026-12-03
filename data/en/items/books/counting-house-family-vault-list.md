@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)
+- [Books](../../lore/books.md)
+- Author: [Rakath Glitterbeard](../../creatures/rakath-glitterbeard.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Counting House](https://bg3.wiki/wiki/Counting_House) at X: -121 Y: -172
-- In a [Stack of Books](https://bg3.wiki/wiki/Stack_of_Books) in [The Counting House High Security Vaults](https://bg3.wiki/wiki/The_Counting_House#The_Counting_House_-_High_Security_Vaults) at X: -711 Y: 853
+- In the [Counting House](../../locations/the-counting-house.md) at X: -121 Y: -172
+- In a [Stack of Books](../other/stack-of-books.md) in [The Counting House High Security Vaults](../../locations/the-counting-house.md) at X: -711 Y: 853
 
 ## Text
 
@@ -41,20 +41,20 @@ Reminder from the Head Banker for any new hires: memorise the names of our legac
 
 Counting House Family Vaults (head of household has key)
 
-- Vault One: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- Vault One: [Lorroakan](../../creatures/lorroakan.md)
 
 - Vault Two: [Jannath](https://bg3.wiki/wiki/Lady_Jannath)
 
-- Vault Three: [Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- Vault Three: [Szarr](../../creatures/cazador-szarr.md)
 
-- Vault Four: [Grey](https://bg3.wiki/wiki/Allandra_Grey)
+- Vault Four: [Grey](../../creatures/allandra-grey.md)
 
-- Vault Five: [Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- Vault Five: [Ravengard](../../creatures/ulder-ravengard.md)
 
-- Vault Six: [Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- Vault Six: [Gortash](../../creatures/enver-gortash.md)
 
-- Vault Seven: [Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene)
+- Vault Seven: [Keene](../../creatures/nine-fingers-keene.md)
 
-- Vault Eight: [DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- Vault Eight: [DeVir](../../creatures/viconia-devir.md)
 
-- Vault Nine: [Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)
+- Vault Nine: [Glitterbeard](../../creatures/rakath-glitterbeard.md)

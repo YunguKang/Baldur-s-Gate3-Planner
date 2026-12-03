@@ -17,14 +17,14 @@ uids:
 
 # Recipe of Elixir of Necrotic Resistance
 
-**Recipe of Elixir of Necrotic Resistance** contains a recipe for [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance).
+**Recipe of Elixir of Necrotic Resistance** contains a recipe for [Elixir of Necrotic Resistance](../consumables/elixir-of-necrotic-resistance.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at X: -22 Y: 127
+- In [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) at X: -22 Y: 127
 
 ## Text
 

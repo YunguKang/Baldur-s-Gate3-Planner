@@ -17,7 +17,7 @@ uids:
 
 # Storage Key (Stylin' Horst)
 
-Storage Key (Stylin' Horst) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Storage Key (Stylin' Horst) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A silver key found on Wyrm's Crossing Alchemy Merchant.
 
@@ -31,4 +31,4 @@ A silver key found on Wyrm's Crossing Alchemy Merchant.
 
 ## Where to find
 
-- Carried by [Stylin' Horst](https://bg3.wiki/wiki/Horst) in [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir)
+- Carried by [Stylin' Horst](../../creatures/horst.md) in [The Velveteen Elixir](../../locations/the-velveteen-elixir.md)

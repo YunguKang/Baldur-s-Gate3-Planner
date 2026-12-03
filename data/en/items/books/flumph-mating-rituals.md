@@ -17,13 +17,13 @@ uids:
 
 # Flumph Mating Rituals
 
-Flumph Mating Rituals is a [story-related](https://bg3.wiki/wiki/Story_Item) [book](https://bg3.wiki/wiki/Books). The book contains *questionable, non-academic* diagrams and references to tentacles. If passing an [ability check](https://bg3.wiki/wiki/Ability_check), it is revealed, that this book is an illusion and that its true title is [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge).
+Flumph Mating Rituals is a [story-related](https://bg3.wiki/wiki/Story_Item) [book](../../lore/books.md). The book contains *questionable, non-academic* diagrams and references to tentacles. If passing an [ability check](../../core-rules/abilities.md), it is revealed, that this book is an illusion and that its true title is [The Great Furnace of Grymforge](the-great-furnace-of-grymforge.md).
 
 The cover features an embossed image of two [flumphs](https://forgottenrealms.fandom.com/wiki/Flumph) with their tendrils entwined.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,13 +31,13 @@ The cover features an embossed image of two [flumphs](https://forgottenrealms.fa
 
 ## Where to find
 
-- On the corpse of [Xargrim](https://bg3.wiki/wiki/Xargrim) in the hidden room of [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 49 Y: -72
+- On the corpse of [Xargrim](../../creatures/xargrim.md) in the hidden room of [Ebonlake Grotto](../../locations/ebonlake-grotto.md) at X: 49 Y: -72
 
 ## Text
 
-*[See: [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge)]*
+*[See: [The Great Furnace of Grymforge](the-great-furnace-of-grymforge.md)]*
 
 ## Notes
 
-- [Drow](https://bg3.wiki/wiki/Drow) characters have a special interaction with this book.
-- A [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom) can also lift the illusion around this book.
+- [Drow](../../races/drow.md) characters have a special interaction with this book.
+- A [Sussur Bloom](../other/sussur-bloom.md) can also lift the illusion around this book.

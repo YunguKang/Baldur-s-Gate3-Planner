@@ -17,13 +17,13 @@ uids:
 
 # Gond and Gripping Life By The Tongs
 
-**Gond and Gripping Life By The Tongs** describes the creation of the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) by the [Gondians](https://bg3.wiki/wiki/Save_the_Gondians).
+**Gond and Gripping Life By The Tongs** describes the creation of the [Steel Watchers](../../races/steel-watcher.md) by the [Gondians](../../quests/save-the-gondians.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 109 Y: -13
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 109 Y: -13
 
 ## Text
 

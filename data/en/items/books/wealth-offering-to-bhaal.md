@@ -20,7 +20,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,8 +28,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest) in [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) X: 59 Y: 972
+- In a [Gilded Chest](../other/gilded-chest.md) in [Bhaal Temple](../../locations/bhaal-temple.md) X: 59 Y: 972
 
 ## Text
 
-Lord [Bhaal](https://bg3.wiki/wiki/Bhaal), the poison that quack sold me was not effective diluted in the ale. Writhing failure of a slave that I am, I offer all of the gouted landlord's gold, grifted from deviants in their excess. I pray only it can fund a mighty homicide, and one day my corpse may sip on gall-goblets with you, in your domain.
+Lord [Bhaal](../../creatures/bhaal.md), the poison that quack sold me was not effective diluted in the ale. Writhing failure of a slave that I am, I offer all of the gouted landlord's gold, grifted from deviants in their excess. I pray only it can fund a mighty homicide, and one day my corpse may sip on gall-goblets with you, in your domain.

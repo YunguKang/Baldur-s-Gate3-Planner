@@ -20,13 +20,13 @@ uids:
 
 # Wyll's Earthy Garb
 
-**Wyll's Earthy Garb** is the default [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing) of [Wyll](https://bg3.wiki/wiki/Wyll).
+**Wyll's Earthy Garb** is the default [Camp Clothing](../../equipment/other/camp-clothing.md) of [Wyll](../../creatures/wyll.md).
 
 In his good-humored performativity, Wyll could not resist a puff of perfume on these clothes. Possible eau du Frontiers.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -35,9 +35,9 @@ In his good-humored performativity, Wyll could not resist a puff of perfume on t
 
 ## Where to find
 
-- [Wyll's](https://bg3.wiki/wiki/Wyll) starting camp clothing
+- [Wyll's](../../creatures/wyll.md) starting camp clothing
 
 ## Notes
 
-- Despite having a unique appearance when worn, the clothes use the same icon as the the [Homely Clothes](https://bg3.wiki/wiki/Homely_Clothes).
-- If Wyll has equipped different clothing, he temporarily switches back to his default Camp Garb while [Mizora](https://bg3.wiki/wiki/Mizora) punishes or rewards Wyll for his quest regarding [Karlach](https://bg3.wiki/wiki/Karlach).
+- Despite having a unique appearance when worn, the clothes use the same icon as the the [Homely Clothes](homely-clothes.md).
+- If Wyll has equipped different clothing, he temporarily switches back to his default Camp Garb while [Mizora](../../creatures/mizora.md) punishes or rewards Wyll for his quest regarding [Karlach](../../creatures/karlach.md).

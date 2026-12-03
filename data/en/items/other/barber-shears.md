@@ -14,17 +14,17 @@ wiki_categories:
 
 # Barber Shears
 
-**Barber Shears** are a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Barber Shears** are a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Its blades have been worn dull from years of use.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found in [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+Found in [Facemaker's Boutique](../../locations/facemakers-boutique.md) in the [Lower City](../../locations/lower-city.md).

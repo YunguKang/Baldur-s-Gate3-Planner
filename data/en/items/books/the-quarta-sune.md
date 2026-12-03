@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Randomly spawned as part of the [Treasure Table](https://bg3.wiki/wiki/Smut_Books_Table) `GEN_Book_Smut`. Potential spawning locations include:
-  - [Nansi Gretta's](https://bg3.wiki/wiki/Nansi_Gretta) trading interface
-  - A row of books in [Elminster's Library](https://bg3.wiki/wiki/Elminster%27s_Library) at X: 9 Y: 102, X: 4 Y: 100, or X: -6 Y: 110
-  - In [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) at X: -110 Y: -87
-  - In Raphael's Boudior in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
-  - In the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) in the [Chamberlain's Suite](https://bg3.wiki/wiki/Szarr_Palace#Chamberlain's_Suite) at X: -1255 Y: 1001
+- Randomly spawned as part of the [Treasure Table](../tables/smut-books-table.md) `GEN_Book_Smut`. Potential spawning locations include:
+  - [Nansi Gretta's](../../creatures/nansi-gretta.md) trading interface
+  - A row of books in [Elminster's Library](../../locations/elminsters-library.md) at X: 9 Y: 102, X: 4 Y: 100, or X: -6 Y: 110
+  - In [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) at X: -110 Y: -87
+  - In Raphael's Boudior in the [House of Hope](../../locations/house-of-hope.md)
+  - In the [Szarr Palace](../../locations/szarr-palace.md) in the [Chamberlain's Suite](../../locations/szarr-palace.md) at X: -1255 Y: 1001
 
 ## Text
 

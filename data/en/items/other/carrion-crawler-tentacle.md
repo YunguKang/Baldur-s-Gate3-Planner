@@ -33,4 +33,4 @@ Waxy-white slime excretes from the pores of this prehensile tentacle.
 
 - In [Balthazar's Outpost](../../locations/gauntlet-of-shar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
 - Sold by [merchants](../../core-rules/traders.md) in [Act Three](../../quests/acts/act-three.md) (rarely)
-- Dead [Crabs](../../races/crab.md) on the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks)
+- Dead [Crabs](../../races/crab.md) on the [Grey Harbour Docks](../../locations/grey-harbour-docks.md)

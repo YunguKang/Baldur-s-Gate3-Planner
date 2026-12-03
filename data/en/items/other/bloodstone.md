@@ -18,13 +18,13 @@ uids:
 
 # Bloodstone
 
-**Bloodstone** is a common [Gemstone](https://bg3.wiki/wiki/Valuables#Gemstones) that is primarily sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
+**Bloodstone** is a common [Gemstone](valuables.md) that is primarily sold for [Gold](gold.md) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
 
 Anyone can squeeze blood from a stone if the edges are sharp enough.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 40 gp

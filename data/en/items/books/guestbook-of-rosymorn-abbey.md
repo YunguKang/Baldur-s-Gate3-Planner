@@ -17,13 +17,13 @@ uids:
 
 # Guestbook of Rosymorn Abbey
 
-**Guestbook of Rosymorn Abbey** contains comments from [Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) visitors.
+**Guestbook of Rosymorn Abbey** contains comments from [Monastery](../../locations/rosymorn-monastery.md) visitors.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the floor in the stained glass room of the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 66 Y: 72
+- On the floor in the stained glass room of the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 66 Y: 72
 
 ## Text
 
@@ -46,4 +46,4 @@ Never been here before in person - the stained-glass windows are astonishing! Wi
 
 Monks are friendly, will visit again soon.
 
-As a blacksmith, what an honour to see the [four ceremonial](https://bg3.wiki/wiki/Rosymorn_Monastery#Find_the_Blood_of_Lathander) weapons of the Dawnmasters themselves! I'm not a [Lathanderian](https://bg3.wiki/wiki/Lathander) myself, but I'd highly recommend it to anyone in the trade. The intricacy of the metalwork is astounding!
+As a blacksmith, what an honour to see the [four ceremonial](../../locations/rosymorn-monastery.md) weapons of the Dawnmasters themselves! I'm not a [Lathanderian](../../creatures/lathander.md) myself, but I'd highly recommend it to anyone in the trade. The intricacy of the metalwork is astounding!

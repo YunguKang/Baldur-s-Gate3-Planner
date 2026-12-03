@@ -14,21 +14,21 @@ wiki_categories:
 
 # Rune of the Wolf
 
-Rune of the Wolf is a [Story Item](https://bg3.wiki/wiki/Story_Item). It is used in the Empty Socket to open the [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault), in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library).
+Rune of the Wolf is a [Story Item](https://bg3.wiki/wiki/Story_Item). It is used in the Empty Socket to open the [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault), in the [Enclave Library](../../locations/inner-sanctum.md).
 
 A dusty clay tablet, portraying a wolf.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Obtained by speaking with [Rath](https://bg3.wiki/wiki/Rath) after completing [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid), or by pickpocketing or killing him
+- Obtained by speaking with [Rath](../../creatures/rath.md) after completing [Save the First Druid](../../quests/save-the-first-druid.md), or by pickpocketing or killing him
 
 ## Notes
 
-- Rath is located in the first room of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+- Rath is located in the first room of the [Emerald Grove](../../locations/emerald-grove.md).

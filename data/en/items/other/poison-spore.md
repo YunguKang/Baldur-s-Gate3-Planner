@@ -32,5 +32,5 @@ Although they abhor violence, [myconids](https://forgottenrealms.fandom.com/wiki
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - On a dead [Myconid](../../races/myconid.md) at X: 104 Y: -146

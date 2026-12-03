@@ -19,13 +19,13 @@ uids:
 
 # Book of Dead Gods
 
-**Book of Dead Gods** records the names of current and past [deities](https://bg3.wiki/wiki/Deities), and is written by an unknown author.
+**Book of Dead Gods** records the names of current and past [deities](../../lore/deities.md), and is written by an unknown author.
 
 A hefty, gold-embossed tome, listing gods immemorial.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -34,7 +34,7 @@ A hefty, gold-embossed tome, listing gods immemorial.
 
 ## Where to find
 
-- In the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) at X: -321 Y: -269
+- In the [Dank Crypt](../../locations/overgrown-ruins.md) at X: -321 Y: -269
 
 ## Opening the Book
 
@@ -62,10 +62,10 @@ A hefty, gold-embossed tome, listing gods immemorial.
 
 ## Rewards
 
-- Attempting the [Religion](https://bg3.wiki/wiki/Religion) [Ability Check](https://bg3.wiki/wiki/Ability_Check) when reading the book produces a [Scroll of Ray of Enfeeblement](https://bg3.wiki/wiki/Scroll_of_Ray_of_Enfeeblement), even if the check fails.
+- Attempting the [Religion](../../core-rules/skills/religion.md) [Ability Check](../../core-rules/abilities.md) when reading the book produces a [Scroll of Ray of Enfeeblement](../consumables/scroll-of-ray-of-enfeeblement.md), even if the check fails.
 - Interacting with the book may grant one or both of the following inspirations:
-  - [Divinity Undone](https://bg3.wiki/wiki/Acolyte#Divinity_Undone) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background) - for succeeding the Religion check specifically.
-  - [Secrets of the Sundering](https://bg3.wiki/wiki/Sage#Secrets_of_the_Sundering) ([Sage](https://bg3.wiki/wiki/Sage) background) for simply opening the book.
+  - [Divinity Undone](../../backgrounds/acolyte.md) ([Acolyte](../../backgrounds/acolyte.md) background) - for succeeding the Religion check specifically.
+  - [Secrets of the Sundering](../../backgrounds/sage.md) ([Sage](../../backgrounds/sage.md) background) for simply opening the book.
 
 ## Text
 
@@ -74,5 +74,5 @@ A hefty, gold-embossed tome, listing gods immemorial.
 ## Notes
 
 - The generic Strength check to open the book can still be attempted even after trying and failing one of the class-specific options.
-- The three names mentioned in the Investigation check are a possible reference to the [Dead Three](https://bg3.wiki/wiki/Dead_Three).
-- It is also possible to lockpick DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) the book from the inventory and then read it afterward, to get the Scroll of Ray of Enfeeblement, without any of the dialogue above
+- The three names mentioned in the Investigation check are a possible reference to the [Dead Three](../../lore/deities/dead-three.md).
+- It is also possible to lockpick DC 10 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) the book from the inventory and then read it afterward, to get the Scroll of Ray of Enfeeblement, without any of the dialogue above

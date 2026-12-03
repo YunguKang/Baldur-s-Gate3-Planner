@@ -17,14 +17,14 @@ uids:
 
 # A Brush with Evil: On Hags
 
-**A Brush with Evil: On Hags** is a book written by [Elizabeth M. Soot](https://forgottenrealms.fandom.com/wiki/Elizabeth_Soot) on the dangers of [hags](https://bg3.wiki/wiki/Hag).
+**A Brush with Evil: On Hags** is a book written by [Elizabeth M. Soot](https://forgottenrealms.fandom.com/wiki/Elizabeth_Soot) on the dangers of [hags](../../races/hag.md).
 
 Part of a series examining some of Faerûn's more infamous creatures, this exploration on hags remains one of Soot's most popular works.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Elizabeth M. Soot](https://bg3.wiki/wiki/Elizabeth_M._Soot)
+- [Books](../../lore/books.md)
+- Author: [Elizabeth M. Soot](../../characters/elizabeth-m-soot.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ Part of a series examining some of Faerûn's more infamous creatures, this explo
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Servants' Quarters](https://bg3.wiki/wiki/Servants%27_Quarters) at X: -464 Y: -1
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Servants' Quarters](https://bg3.wiki/wiki/Servants'_Quarters) at X: -464 Y: -1
 
 ## Text
 
@@ -55,6 +55,6 @@ And so I rescind my previous guides to dealing with a hag, my suggestions for cl
 
 ## Notes
 
-- According to the Forgotten Realms lore there are more then three subspecies of [Hags](https://forgottenrealms.fandom.com/wiki/Hag) in [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+- According to the Forgotten Realms lore there are more then three subspecies of [Hags](https://forgottenrealms.fandom.com/wiki/Hag) in [Faerûn](../../locations/faerun.md).
 - See also:
-  - [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye)
+  - [The Evil Eye](the-evil-eye.md)

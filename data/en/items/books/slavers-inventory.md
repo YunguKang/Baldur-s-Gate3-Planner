@@ -17,14 +17,14 @@ uids:
 
 # Slaver's Inventory
 
-**Slaver's Inventory** belongs to [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn). This list contains the most recent statuses and locations of enslaved [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand).
+**Slaver's Inventory** belongs to [Sergeant Thrinn](../../creatures/elenna-thrinn.md). This list contains the most recent statuses and locations of enslaved [Ironhand Gnomes](../../lore/clan-ironhand.md).
 
 An inventory of gnome slaves that outlines where each gnome is at present.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Elenna Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
+- [Notes](../../lore/notes.md)
+- Author: [Elenna Thrinn](../../creatures/elenna-thrinn.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ An inventory of gnome slaves that outlines where each gnome is at present.
 
 ## Where to find
 
-- On a wooden trunk in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -629 Y: 328
+- On a wooden trunk in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -629 Y: 328
 
 ## Text
 
@@ -40,26 +40,26 @@ An inventory of gnome slaves that outlines where each gnome is at present.
 
 **Name - Location - Status**
 
-[Beldron](https://bg3.wiki/wiki/Beldron) - Trapped -?
+[Beldron](../../creatures/beldron.md) - Trapped -?
 
-[Laridda](https://bg3.wiki/wiki/Laridda) - Dig - Healthy
+[Laridda](../../creatures/laridda.md) - Dig - Healthy
 
-[Lunkbug](https://bg3.wiki/wiki/Lunkbug) - Dig - Healthy
+[Lunkbug](../../creatures/lunkbug.md) - Dig - Healthy
 
-[Meerna](https://bg3.wiki/wiki/Meerna) - Trapped -?
+[Meerna](../../creatures/meerna.md) - Trapped -?
 
-[Philomeen](https://bg3.wiki/wiki/Philomeen) -? - Missing
+[Philomeen](../../creatures/philomeen.md) -? - Missing
 
-[Skickpit](https://bg3.wiki/wiki/Skickpit) - See [Magmar](https://bg3.wiki/wiki/Magmar) -?
+[Skickpit](../../creatures/skickpit.md) - See [Magmar](../../creatures/magmar.md) -?
 
-[Thulla](https://bg3.wiki/wiki/Thulla) -? - Missing
+[Thulla](../../creatures/thulla.md) -? - Missing
 
-[Welso](https://bg3.wiki/wiki/Welso) - Dig - Healthy
+[Welso](../../creatures/welso.md) - Dig - Healthy
 
-[Wicky](https://bg3.wiki/wiki/Wicky) - Trapped -?
+[Wicky](../../creatures/wicky.md) - Trapped -?
 
 [The final scribble is impossible to make out]
 
 ## Notes
 
-- The last entry likely refers to [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle) who had been a part of the group of enslaved gnomes, but was taken to the [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) before the party's arrival, and hence his name was scribbled out. The absence of [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) on the list might be due to him being the newest one in the group.
+- The last entry likely refers to [Wulbren Bongle](../../creatures/wulbren-bongle.md) who had been a part of the group of enslaved gnomes, but was taken to the [Moonrise Towers](../../locations/moonrise-towers.md) before the party's arrival, and hence his name was scribbled out. The absence of [Barcus Wroot](../../creatures/barcus-wroot.md) on the list might be due to him being the newest one in the group.

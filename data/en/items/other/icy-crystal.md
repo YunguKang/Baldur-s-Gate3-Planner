@@ -17,13 +17,13 @@ uids:
 
 # Icy Crystal
 
-**Icy Crystal** is one of three pieces of the [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost) staff.
+**Icy Crystal** is one of three pieces of the [Mourning Frost](../../equipment/weapons/mourning-frost.md) staff.
 
 This crystal is freezing to the touch, no matter how long you hold it. Shallow grooves run along the bottom, as if it used to be attached to something.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 180 gp
@@ -31,8 +31,8 @@ This crystal is freezing to the touch, no matter how long you hold it. Shallow g
 
 ## Where to find
 
-- Carried by [Filro the Forgotten](https://bg3.wiki/wiki/Filro) near the Sussur Tree in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Carried by [Filro the Forgotten](../../creatures/filro.md) near the Sussur Tree in the [Underdark](../../locations/underdark.md)
 
 ## Notes
 
-- This item can be [combined](https://bg3.wiki/wiki/Combining) with the [Icy Helve](https://bg3.wiki/wiki/Icy_Helve) and [Icy Metal](https://bg3.wiki/wiki/Icy_Metal) to create the quarterstaff [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost).
+- This item can be [combined](../../core-rules/combining.md) with the [Icy Helve](icy-helve.md) and [Icy Metal](icy-metal.md) to create the quarterstaff [Mourning Frost](../../equipment/weapons/mourning-frost.md).

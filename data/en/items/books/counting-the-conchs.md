@@ -17,13 +17,13 @@ uids:
 
 # Counting the Conchs
 
-Counting the Conchs is a common [Book](https://bg3.wiki/wiki/Books).
+Counting the Conchs is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Umberlee](https://bg3.wiki/wiki/Church_of_Umberlee)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the wooden desk on the first floor of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) at X: -212 Y: -243
+- On the wooden desk on the first floor of the [Water Queen's House](../../locations/water-queens-house.md) at X: -212 Y: -243
 
 ## Text
 
@@ -42,6 +42,6 @@ For the second conch on your cord, remember the drowned.
 
 For the third conch on your cord, remember the tempests that whip her.
 
-For the fourth conch on your cord, remember the breath which fills your lungs, but that she might press out of you according to [her](https://bg3.wiki/wiki/Umberlee) will.
+For the fourth conch on your cord, remember the breath which fills your lungs, but that she might press out of you according to [her](../../creatures/umberlee.md) will.
 
 For the fifth conch on your cord, remember the bounty of her body, the queen, the sea.

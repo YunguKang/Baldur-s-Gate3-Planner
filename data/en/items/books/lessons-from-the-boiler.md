@@ -23,8 +23,8 @@ A series of letters are attached to this installation manual for a machine named
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Books](../../lore/books.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A series of letters are attached to this installation manual for a machine named
 
 ## Where to find
 
-- On a bookshelf in [Wyrm's Rock Fortress'](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) barracks at X: -11 Y: 232
+- On a bookshelf in [Wyrm's Rock Fortress'](../../locations/wyrms-rock-fortress.md) barracks at X: -11 Y: 232
 
 ## Text
 
@@ -40,7 +40,7 @@ A series of letters are attached to this installation manual for a machine named
 
 Gauntlet Dee,
 
-Our generous patriar benefactors have delivered unto us 'The Boiler' - state of the art defence technology already implemented in some [Upper City](https://bg3.wiki/wiki/Upper_City) estates. It boils lots of oil and then tips it out - fairly self-explanatory. Attached are instructions regarding its installation and maintenance. See to its quick and seamless installation.
+Our generous patriar benefactors have delivered unto us 'The Boiler' - state of the art defence technology already implemented in some [Upper City](../../locations/upper-city.md) estates. It boils lots of oil and then tips it out - fairly self-explanatory. Attached are instructions regarding its installation and maintenance. See to its quick and seamless installation.
 
 - Blaze Leo
 
@@ -58,7 +58,7 @@ Gauntlet Dee
 
 Gauntlet Dee,
 
-You appear to have confused my missive for a request. Put the damned cauldron atop the damned [fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress), and don't write me back until you have.
+You appear to have confused my missive for a request. Put the damned cauldron atop the damned [fortress](../../locations/wyrms-rock-fortress.md), and don't write me back until you have.
 
 - Blaze Leo
 

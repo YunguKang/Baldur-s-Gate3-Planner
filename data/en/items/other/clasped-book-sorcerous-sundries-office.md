@@ -16,15 +16,15 @@ uids:
 
 # Clasped Book (Sorcerous Sundries Office)
 
-> This article is about the Clasped Book in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries). For other uses, see [Clasped Book (disambiguation)](https://bg3.wiki/wiki/Clasped_Book_(disambiguation)).
+> This article is about the Clasped Book in [Sorcerous Sundries](../../locations/sorcerous-sundries.md). For other uses, see [Clasped Book (disambiguation)](https://bg3.wiki/wiki/Clasped_Book_(disambiguation)).
 
-Clasped Book (Sorcerous Sundries Office) is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+Clasped Book (Sorcerous Sundries Office) is a common [Miscellaneous](miscellaneous.md) item.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookcase shelf in Tolna Tome-Monger's office in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) at X: 17 Y: -73.
+- On a bookcase shelf in Tolna Tome-Monger's office in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md) at X: 17 Y: -73.
 
 ## Usage
 
-- This book cannot be read. Instead, it opens a portal to the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) upon interacting.
+- This book cannot be read. Instead, it opens a portal to the [Sorcerous Vault](../../locations/sorcerous-vault.md) upon interacting.

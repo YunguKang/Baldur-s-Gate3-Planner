@@ -17,14 +17,14 @@ uids:
 
 # Myth Drannan Amphigory
 
-Myth Drannan Amphigory is a common [Book](https://bg3.wiki/wiki/Books).
+Myth Drannan Amphigory is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Elminster](https://bg3.wiki/wiki/Elminster)
+- [Books](../../lore/books.md)
+- Author: [Elminster](../../creatures/elminster.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- At [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) as part of the [Treasure Table](https://bg3.wiki/wiki/Treasure_Table) `GEN_Book_Magic`
+- At [Sorcerous Sundries](../../locations/sorcerous-sundries.md) as part of the [Treasure Table](../tables/treasure-table.md) `GEN_Book_Magic`
 
 ## Text
 

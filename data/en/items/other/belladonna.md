@@ -31,5 +31,5 @@ The old rhyme goes, 'If you fear the changer moon / If befall'd by curse or doom
 
 ## Where to find
 
-- Sold by various [merchants](../../core-rules/traders.md) throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - Growing in the wild throughout the game, including at X: 192 Y: 247.

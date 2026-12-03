@@ -23,7 +23,7 @@ One of a series of thin tomes illustrating simple lessons to readers of all ages
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ One of a series of thin tomes illustrating simple lessons to readers of all ages
 
 ## Where to find
 
-- In the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 10 Y: 376
-- On a bookshelf in [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
+- In the [Blighted Village](../../meta/blighted-village.md) at X: 10 Y: 376
+- On a bookshelf in [The Bibliophile](../../locations/the-bibliophile.md)
 
 ## Text
 
-A shepherd's son tended to his father's flocks on the banks of the [Chionthar](https://bg3.wiki/wiki/Chionthar). The days grew long and the boy grew bored. To amuse himself, he called out '[Beholder](https://bg3.wiki/wiki/Beholder)! Beholder!'
+A shepherd's son tended to his father's flocks on the banks of the [Chionthar](https://bg3.wiki/wiki/Chionthar). The days grew long and the boy grew bored. To amuse himself, he called out '[Beholder](../../races/beholder.md)! Beholder!'
 
 The shepherd came running, but there was no beholder. The boy pointed and giggled, but the shepherd scolded him. 'Do not cry "beholder" when there is no beholder. Promise?'
 
@@ -59,8 +59,8 @@ The boy never cried 'beholder' again.
 
 - **Fables of Faerûn V: The Boy and the Beholder** may be a reference to **[The Boy Who Cried Wolf](https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf)**.
 - See also:
-  - [Fables of Faerûn I: The Dimwitted Drow](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_I:_The_Dimwitted_Drow)
-  - [Fables of Faerûn II: The Daring Duergar](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_II:_The_Daring_Duergar)
-  - [Fables of Faerûn III: The Enticing Elder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_III:_The_Enticing_Elder)
-  - [Fables of Faerûn IV: The Magnanimous Miner](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_IV:_The_Magnanimous_Miner)
-  - [Fables of Faerûn VI: The Cheerful Deep Gnome](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_VI:_The_Cheerful_Deep_Gnome)
+  - [Fables of Faerûn I: The Dimwitted Drow](fables-of-faerun-i-the-dimwitted-drow.md)
+  - [Fables of Faerûn II: The Daring Duergar](fables-of-faerun-ii-the-daring-duergar.md)
+  - [Fables of Faerûn III: The Enticing Elder](fables-of-faerun-iii-the-enticing-elder.md)
+  - [Fables of Faerûn IV: The Magnanimous Miner](fables-of-faerun-iv-the-magnanimous-miner.md)
+  - [Fables of Faerûn VI: The Cheerful Deep Gnome](fables-of-faerun-vi-the-cheerful-deep-gnome.md)

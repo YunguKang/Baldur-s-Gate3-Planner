@@ -20,13 +20,13 @@ uids:
 
 # Astarion's Eccentric Clothes
 
-Astarion's Eccentric Clothes is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+Astarion's Eccentric Clothes is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A once-fine shirt that's seen years of cuts, tears, and careful repairs. Clearly someone cares about looking good.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -35,4 +35,4 @@ A once-fine shirt that's seen years of cuts, tears, and careful repairs. Clearly
 
 ## Where to find
 
-- [Astarion's](https://bg3.wiki/wiki/Astarion) starting camp clothing
+- [Astarion's](../../creatures/astarion.md) starting camp clothing

@@ -16,13 +16,13 @@ uids:
 
 # Acid Barrel
 
-**Acid Barrel** is a common [Consumable](https://bg3.wiki/wiki/Consumables) that can be broken to spread acid in a large area.
+**Acid Barrel** is a common [Consumable](consumables.md) that can be broken to spread acid in a large area.
 
 Enchantments prevent this barrel's caustic contents from eating straight through the wood.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 18 kg (36 lb)
@@ -34,19 +34,19 @@ Enchantments prevent this barrel's caustic contents from eating straight through
 - When damaged to zero hit points:
   - Creates area: Acid
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the barrel to break it, creating an acidic surface.
+- [Throw](../../features/actions/throw.md) the barrel to break it, creating an acidic surface.
   - Creates area: Acid Surface
 
 ## Area: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(surface))**AoE: 6 m (20 ft) Radius Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Acid **[Acid](https://bg3.wiki/wiki/Acid_(condition))**Duration: Whilst on surface • Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+**[Acid](../../core-rules/surfaces/acid-surface.md)**AoE: 6 m (20 ft) Radius Reduces [Armour Class](../../core-rules/armour-class.md) by 2. Type: [Surface](../../core-rules/areas.md) Condition: Acid **[Acid](../../conditions/acid-condition.md)**Duration: Whilst on surface • Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Where to find
 
 Found in various locations throughout the game:
 
-- One can be found in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress), behind the quartermaster.
-- A few can be found in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison)
-- Many are strewn about the [Lower City](https://bg3.wiki/wiki/Lower_City) alongside other barrels.
+- One can be found in [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md), behind the quartermaster.
+- A few can be found in [Wyrm's Rock Prison](../../locations/wyrms-rock-prison.md)
+- Many are strewn about the [Lower City](../../locations/lower-city.md) alongside other barrels.

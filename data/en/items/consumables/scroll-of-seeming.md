@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Seeming
 
-A Scroll of Seeming is a single-use scroll that allows the user to cast [Seeming](https://bg3.wiki/wiki/Seeming) as an action.
+A Scroll of Seeming is a single-use scroll that allows the user to cast [Seeming](../../spells/level-5/seeming.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

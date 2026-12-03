@@ -23,8 +23,8 @@ An overwhelming list of refugee names and their dates of arrival. If they keep c
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Books](../../lore/books.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,30 +32,30 @@ An overwhelming list of refugee names and their dates of arrival. If they keep c
 
 ## Where to find
 
-- On a table in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 62 Y: -110
+- On a table in [Rivington](../../locations/rivington.md) at X: 62 Y: -110
 
 ## Text
 
-[A record, maintained by the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist), of refugees arriving in Rivington in the last tenday. The number increases in each of the previous five days - clearly, the town outside [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) will be unable to accommodate all of them. Some of the names on the list are:
+[A record, maintained by the [Flaming Fists](../../lore/flaming-fist.md), of refugees arriving in Rivington in the last tenday. The number increases in each of the previous five days - clearly, the town outside [Wyrm's Crossing](../../locations/wyrms-crossing.md) will be unable to accommodate all of them. Some of the names on the list are:
 
-- [Zindra Manne](https://bg3.wiki/wiki/Zindra_Manne)
+- [Zindra Manne](../../creatures/zindra-manne.md)
 
-- [Tinker Nayzeem](https://bg3.wiki/wiki/Nayzeem)
+- [Tinker Nayzeem](../../creatures/nayzeem.md)
 
 - Sendron Vanderhoof
 
-- [Otterdance Fenton](https://bg3.wiki/wiki/Otterdance_Fenton)
+- [Otterdance Fenton](../../creatures/otterdance-fenton.md)
 
-- [Gregory Bright](https://bg3.wiki/wiki/Gregory_Bright)
+- [Gregory Bright](../../creatures/gregory-bright.md)
 
 - Andlervosh
 
-- [Marpha Golewits](https://bg3.wiki/wiki/Marpha_Golewits)
+- [Marpha Golewits](../../creatures/marpha-golewits.md)
 
-- [Brilgor](https://bg3.wiki/wiki/Brilgor)
+- [Brilgor](../../creatures/brilgor.md)
 
-- [Buckle](https://bg3.wiki/wiki/Buckle)
+- [Buckle](../../creatures/buckle.md)
 
-- [Sconnor](https://bg3.wiki/wiki/Sconnor)
+- [Sconnor](../../creatures/sconnor.md)
 
-- [Leucis Kallista](https://bg3.wiki/wiki/Leucis_Kallista)... and many more]
+- [Leucis Kallista](../../creatures/leucis-kallista.md)... and many more]

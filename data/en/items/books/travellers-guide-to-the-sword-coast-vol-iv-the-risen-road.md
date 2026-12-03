@@ -24,7 +24,7 @@ An old, cheaply-bound book that's starting to fall to pieces.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,26 +33,26 @@ An old, cheaply-bound book that's starting to fall to pieces.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) at X: -58 Y: 69
-- At the [Risen Road](https://bg3.wiki/wiki/Risen_Road) at X: 111 Y: 560
-- In a the southeastern bookcase inside the atrium of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -182 Y: 36
-- On the first floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Secluded Chamber](../../locations/the-hollow.md) at X: -58 Y: 69
+- At the [Risen Road](../../locations/the-risen-road.md) at X: 111 Y: 560
+- In a the southeastern bookcase inside the atrium of the [House of Healing](../../locations/house-of-healing.md) at X: -182 Y: 36
+- On the first floor of [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Text
 
 [The stained, well-thumbed pages filled with travelling advice that seems to be decades out of date]
 
-... those who seek to journey to the coast from the interior regions lying to the east will typically seek out the Risen Road. Running parallel to the River [Chionthar](https://bg3.wiki/wiki/Chionthar), the [Risen Road](https://bg3.wiki/wiki/Risen_Road) provides an overland route all the way from [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), and has proven tempting to travellers seeking an alternate to the river barges that sail the Chionthar.
+... those who seek to journey to the coast from the interior regions lying to the east will typically seek out the Risen Road. Running parallel to the River [Chionthar](https://bg3.wiki/wiki/Chionthar), the [Risen Road](../../locations/the-risen-road.md) provides an overland route all the way from [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) to [Baldur's Gate](../../locations/baldurs-gate.md), and has proven tempting to travellers seeking an alternate to the river barges that sail the Chionthar.
 
-A portion of the road approximately halfway between Elturel and Baldur's Gate has in recent years developed into an enclave for [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) worship, with a temple of not insignificant splendour lying near the road. Indeed an entire village, [Moonhaven](https://bg3.wiki/wiki/Blighted_Village), has developed alongside the temple, and can provide food and shelter to weary travellers.
+A portion of the road approximately halfway between Elturel and Baldur's Gate has in recent years developed into an enclave for [Selûne](../../creatures/selune.md) worship, with a temple of not insignificant splendour lying near the road. Indeed an entire village, [Moonhaven](../../meta/blighted-village.md), has developed alongside the temple, and can provide food and shelter to weary travellers.
 
-Farther east lies the citadel of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), where a toll is required for onward passage of goods and folk alike. Some are tempted to go off-road in order to avoid the toll, however bandits and other dangers may cause them to pay a much steeper price...
+Farther east lies the citadel of [Moonrise Towers](../../locations/moonrise-towers.md), where a toll is required for onward passage of goods and folk alike. Some are tempted to go off-road in order to avoid the toll, however bandits and other dangers may cause them to pay a much steeper price...
 
 ## Notes
 
 See also:
 
-- [Traveller's Guide to the Sword Coast Vol. VIII: The Outer City](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol._VIII:_The_Outer_City)
-- [Traveller's Guide to the Sword Coast Vol IX: Inns and Guesthouses](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol_IX:_Inns_and_Guesthouses)
+- [Traveller's Guide to the Sword Coast Vol. VIII: The Outer City](travellers-guide-to-the-sword-coast-vol-viii-the-outer-city.md)
+- [Traveller's Guide to the Sword Coast Vol IX: Inns and Guesthouses](travellers-guide-to-the-sword-coast-vol-ix-inns-and-guesthouses.md)
 - *(The other presumed volumes do not exist in-game.)*

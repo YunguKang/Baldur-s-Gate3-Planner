@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Feign Death
 
-Scroll of Feign Death is a single-use scroll that allows the user to cast [Feign Death](https://bg3.wiki/wiki/Feign_Death) as an action.
+Scroll of Feign Death is a single-use scroll that allows the user to cast [Feign Death](../../spells/level-3/feign-death.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,20 +31,20 @@ Scroll of Feign Death is a single-use scroll that allows the user to cast [Feign
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Feigning Death](https://bg3.wiki/wiki/Feigning_Death)
+- Grants [Feigning Death](../../conditions/feigning-death.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Feigning Death
 
-**[Feigning Death](https://bg3.wiki/wiki/Feigning_Death)**
+**[Feigning Death](../../conditions/feigning-death.md)**
 
 Duration: 10 turns
 
 - Has sunk into a magical coma deep enough to imitate death
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage, and Disease and Poison no longer have any effect
-- Removed when [Helped](https://bg3.wiki/wiki/Help)
+- [Resistant](../../core-rules/damage.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage, and Disease and Poison no longer have any effect
+- Removed when [Helped](../../features/actions/help.md)
 
 ## Where to find
 

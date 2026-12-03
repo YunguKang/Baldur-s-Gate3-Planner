@@ -19,13 +19,13 @@ uids:
 
 # Lae'zel's Clothes
 
-**Lae'zel's Clothes** are a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Lae'zel's Clothes** are a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 As exciting as a trade deposition and as functional as a brick.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -33,9 +33,9 @@ As exciting as a trade deposition and as functional as a brick.
 
 ## Where to find
 
-- [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) starting camp clothing
+- [Lae'zel's](../../creatures/laezel.md) starting camp clothing
 
 ## Notes
 
-- Like [Umber Trousers](https://bg3.wiki/wiki/Umber_Trousers), Lae'zel's Clothes only cover the lower half.
-- If [Underwear](https://bg3.wiki/wiki/Underwear) is worn, it appears on the upper body of female characters when wearing these clothes.
+- Like [Umber Trousers](umber-trousers.md), Lae'zel's Clothes only cover the lower half.
+- If [Underwear](underwear.md) is worn, it appears on the upper body of female characters when wearing these clothes.

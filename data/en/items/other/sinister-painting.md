@@ -19,13 +19,13 @@ uids:
 
 # Sinister Painting
 
-**Sinister Painting** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Sinister Painting** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Here [Corellon](https://bg3.wiki/wiki/Corellon_Larethian) is not shown as a beautiful golden haired elven God, but as a dark haired elven Goddess, the body mirrored and contorted with a delicious grace and embedded upon maroon muslin.
+Here [Corellon](../../creatures/corellon-larethian.md) is not shown as a beautiful golden haired elven God, but as a dark haired elven Goddess, the body mirrored and contorted with a delicious grace and embedded upon maroon muslin.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 35 gp
@@ -33,21 +33,21 @@ Here [Corellon](https://bg3.wiki/wiki/Corellon_Larethian) is not shown as a beau
 
 ## Where to find
 
-- In the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) as set-dressing
+- In the [Szarr Palace](../../locations/szarr-palace.md) as set-dressing
 
 ## Notes
 
-This is a copy of [The Lay of Larethian](https://bg3.wiki/wiki/The_Lay_of_Larethian) with a generic name.
+This is a copy of [The Lay of Larethian](the-lay-of-larethian.md) with a generic name.
 
 # Variant
 
-**Sinister Painting** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Sinister Painting** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Two sisters, one alive and a ballerina, the other killed in her crib, dance together framed in malefic smoky reds and oranges.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 35 gp
@@ -55,8 +55,8 @@ Two sisters, one alive and a ballerina, the other killed in her crib, dance toge
 
 ## Where to find
 
-- In the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) as set-dressing
+- In the [Szarr Palace](../../locations/szarr-palace.md) as set-dressing
 
 ## Notes
 
-This is a copy of [Sororal Dance](https://bg3.wiki/wiki/Sororal_Dance) with a generic name.
+This is a copy of [Sororal Dance](sororal-dance.md) with a generic name.

@@ -18,13 +18,13 @@ uids:
 
 # Hot Pants
 
-**Hot Pants** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Hot Pants** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Hewn with rough style, these trousers are fire-resistant, blood-proof, and tough to pull off unless you're a big barbarian lady.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,8 +32,8 @@ Hewn with rough style, these trousers are fire-resistant, blood-proof, and tough
 
 ## Where to find
 
-- Available to [Karlach](https://bg3.wiki/wiki/Karlach) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she does not become a mind flayer and goes to Avernus
+- Available to [Karlach](../../creatures/karlach.md) in the [epilogue](../../quests/acts/epilogue.md) if she does not become a mind flayer and goes to Avernus
 
 ## Notes
 
-- This clothing is also available to the player character if they join Karlach in [Avernus](https://bg3.wiki/wiki/Avernus).
+- This clothing is also available to the player character if they join Karlach in [Avernus](../../locations/avernus.md).

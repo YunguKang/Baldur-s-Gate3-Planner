@@ -17,14 +17,14 @@ uids:
 
 # Deed of Ownership
 
-**Deed of Ownership** claims that the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) own the entirety of the [Underdark](https://bg3.wiki/wiki/Underdark) beneath the Western Heartlands. The deed was written by [Wulbren](https://bg3.wiki/wiki/Wulbren).
+**Deed of Ownership** claims that the [Ironhand Gnomes](../../lore/clan-ironhand.md) own the entirety of the [Underdark](../../locations/underdark.md) beneath the Western Heartlands. The deed was written by [Wulbren](../../creatures/wulbren-bongle.md).
 
 A formal declaration of territory ownership by the Ironhand Gnomes.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle)
+- [Notes](../../lore/notes.md)
+- Author: [Wulbren Bongle](../../creatures/wulbren-bongle.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A formal declaration of territory ownership by the Ironhand Gnomes.
 
 ## Where to find
 
-- In a locked [heavy chest](https://bg3.wiki/wiki/Heavy_Chest) at [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -627 Y: 327
+- In a locked [heavy chest](../other/heavy-chest.md) at [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -627 Y: 327
 
 ## Text
 

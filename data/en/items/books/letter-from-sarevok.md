@@ -14,21 +14,21 @@ wiki_categories:
 
 # Letter from Sarevok
 
-**Letter from Sarevok** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue)
+**Letter from Sarevok** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md)
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Notes](../../lore/notes.md)
+- Author: [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
@@ -38,16 +38,16 @@ Bhaal's line has ended with you, for now. And even if your blood's gifts were st
 
 One day, it may be next year - it may be in a decade - you are going to feel like your life is worthless. That you are missing purpose. That you were robbed of your true destiny. And at that point, when you are at your lowest, you will be claimed by the urge to procreate, as are all animals on this doomed plane.
 
-Your children will pass through my [Tribunal](https://bg3.wiki/wiki/Murder_Tribunal). I will sit here, and I will wait, as I waited a century for you. It was nothing. I am eager for the day I watch your spawn rip each other to shreds in the [Temple](https://bg3.wiki/wiki/Bhaal_Temple). Our killing fate will repeat itself - don't you know that, [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn)?
+Your children will pass through my [Tribunal](../../locations/murder-tribunal.md). I will sit here, and I will wait, as I waited a century for you. It was nothing. I am eager for the day I watch your spawn rip each other to shreds in the [Temple](../../locations/bhaal-temple.md). Our killing fate will repeat itself - don't you know that, [Bhaalspawn](../../unsorted/bhaalspawn.md)?
 
-My [granddaughter](https://bg3.wiki/wiki/Orin) is in Bhaal's domain now. The red sky. The red sun. At the end of time. I do not mourn her. Not as I mourn what could have come from you.
+My [granddaughter](../../creatures/orin.md) is in Bhaal's domain now. The red sky. The red sun. At the end of time. I do not mourn her. Not as I mourn what could have come from you.
 
 With unbridled hate, your dead kin, Sarevok Anchev.
 
 ## Notes
 
 - Contingent on:
-  - choosing [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) as [Origin](https://bg3.wiki/wiki/Origin)
+  - choosing [Dark Urge](../../creatures/the-dark-urge-origin.md) as [Origin](../../character-creation/origins.md)
   - becoming an [Unholy assassin](https://bg3.wiki/wiki/Unholy_assassin)
-  - then rejecting [Bhaal](https://bg3.wiki/wiki/Bhaal)
+  - then rejecting [Bhaal](../../creatures/bhaal.md)
   - not Killing Saravok

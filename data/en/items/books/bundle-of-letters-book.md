@@ -17,7 +17,7 @@ uids:
 
 # Bundle of Letters (book)
 
-> See also: [Bundle of Letters (envelope)](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope))
+> See also: [Bundle of Letters (envelope)](bundle-of-letters-envelope.md)
 
 **Bundle of Letters** is a collection of letters between Golbraith and his son.
 
@@ -25,8 +25,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas)
+- [Books](../../lore/books.md)
+- Author: [Golbraith Stredivas](../../creatures/golbraith-stredivas.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Rustic Chest](https://bg3.wiki/wiki/Rustic_Chest) on the second floor of [Golbraith's Home](https://bg3.wiki/wiki/Golbraith%27s_Cellar) X: -154 Y: -58
+- In the [Rustic Chest](../other/rustic-chest.md) on the second floor of [Golbraith's Home](../../locations/golbraiths-cellar.md) X: -154 Y: -58
 
 ## Text
 
@@ -42,4 +42,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Notes
 
-- The chest can be opened with [Golbraith's Chest Key](https://bg3.wiki/wiki/Golbraith%27s_Chest_Key).
+- The chest can be opened with [Golbraith's Chest Key](../other/golbraiths-chest-key.md).

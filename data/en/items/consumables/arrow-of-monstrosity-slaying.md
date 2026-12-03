@@ -18,13 +18,13 @@ uids:
 
 # Arrow of Monstrosity Slaying
 
-Arrow of Monstrosity Slaying is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+Arrow of Monstrosity Slaying is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Its barbed arrowhead is as wicked in appearance as the abominations it was crafted to kill.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -33,17 +33,17 @@ Its barbed arrowhead is as wicked in appearance as the abominations it was craft
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage.
   - Range: 18 m (60 ft)
-  - Damage is doubled against [Monstrosities](https://bg3.wiki/wiki/List_of_Creature_Types).
-  - Can **ONLY** be used against [Monstrosities](https://bg3.wiki/wiki/List_of_Creature_Types).
+  - Damage is doubled against [Monstrosities](../../lists/list-of-creature-types.md).
+  - Can **ONLY** be used against [Monstrosities](../../lists/list-of-creature-types.md).
 
 ## Where to find
 
-- Once party members reach character level 6, this item is often sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House)
-  - [Dammon](https://bg3.wiki/wiki/Dammon) and [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and on the Main Floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Once party members reach character level 6, this item is often sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [A'jak'nir Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - [Cyrel](../../creatures/cyrel.md) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+  - [Dammon](../../creatures/dammon.md) and [Barcus Wroot](../../creatures/barcus-wroot.md) at the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) and on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)

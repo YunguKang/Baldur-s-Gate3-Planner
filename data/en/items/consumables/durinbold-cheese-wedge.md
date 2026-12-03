@@ -21,14 +21,14 @@ uids:
 
 # Durinbold Cheese Wedge
 
-**Durinbold Cheese Wedge** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Durinbold Cheese Wedge** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Doused in honey and wrapped in chestnut leaves, this creamy sheep milk cheese is known for its distinct nutty taste.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -37,24 +37,24 @@ Doused in honey and wrapped in chestnut leaves, this creamy sheep milk cheese is
 
 ## Where to find
 
-- In various locations throughout the world as set loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world as set loot or sold by [Traders](../../core-rules/traders.md)
 
 ## Notes
 
-- Named after the [Durinbold](https://bg3.wiki/wiki/Durinbold) patriar family
+- Named after the [Durinbold](../../disambiguation/durinbold.md) patriar family
 - See also:
-  - [Rotten Durinbold Cheese Wedge](https://bg3.wiki/wiki/Rotten_Durinbold_Cheese_Wedge)
+  - [Rotten Durinbold Cheese Wedge](../other/rotten-durinbold-cheese-wedge.md)
 
 # Variant
 
-**Durinbold Cheese Wedge** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Durinbold Cheese Wedge** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Doused in honey and wrapped in chestnut leaves, this creamy sheep milk cheese is known for its distinct nutty taste.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -63,18 +63,18 @@ Doused in honey and wrapped in chestnut leaves, this creamy sheep milk cheese is
 
 ## Where to find
 
-- In various locations throughout the world as set loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world as set loot or sold by [Traders](../../core-rules/traders.md)
 
 # Variant
 
-**Durinbold Cheese Wedge** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Durinbold Cheese Wedge** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Doused in honey and wrapped in chestnut leaves, this creamy sheep milk cheese is known for its distinct nutty taste.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -83,4 +83,4 @@ Doused in honey and wrapped in chestnut leaves, this creamy sheep milk cheese is
 
 ## Where to find
 
-- In various locations throughout the world as set loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world as set loot or sold by [Traders](../../core-rules/traders.md)

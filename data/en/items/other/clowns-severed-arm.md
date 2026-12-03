@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Arm
 
-Clown's Severed Arm is a [quest](https://bg3.wiki/wiki/Quest) item
+Clown's Severed Arm is a [quest](../../quests/quests.md) item
 
 A hacked-off arm, still sporting the brightly coloured sleeve of a circus clown's costume.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 8 kg (16 lb)
 - Price: 1 gp
@@ -30,8 +30,8 @@ A hacked-off arm, still sporting the brightly coloured sleeve of a circus clown'
 
 ## Where to find
 
-- On the corpse of [Courageous Little Kimmabeth](https://bg3.wiki/wiki/Courageous_Little_Kimmabeth) in the basement of the [Peartree House](https://bg3.wiki/wiki/Peartree_House) at X: 32 Y: -96 located south east of Sorcerous Sundries in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- On the corpse of [Courageous Little Kimmabeth](../../creatures/courageous-little-kimmabeth.md) in the basement of the [Peartree House](../../locations/peartree-house.md) at X: 32 Y: -96 located south east of Sorcerous Sundries in the [Lower City](../../locations/lower-city.md)
 
 ## Notes
 
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).

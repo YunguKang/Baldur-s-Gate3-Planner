@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Cold Resistance
 
-Elixir of Cold Resistance is an uncommon [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Cold](https://bg3.wiki/wiki/Cold) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Cold Resistance is an uncommon [Elixir](elixirs.md) that grants [Cold](../../core-rules/damage-types/cold.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 This bottle feels warm, as if it's been sitting by a hearth.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,27 +33,27 @@ This bottle feels warm, as if it's been sitting by a hearth.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- Consume the elixir to gain [resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage for all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage for all creatures in a small 1 m (3 ft) radius.
 - Replaces effects of other elixirs when applied this way as well.
 
 ## Condition: Cold Resistance
 
-**[Cold Resistance](https://bg3.wiki/wiki/Cold_Resistance)**
+**[Cold Resistance](../../conditions/cold-resistance.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Resistant](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Where to find
 
-- On a table in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- On a table in [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Notes
 

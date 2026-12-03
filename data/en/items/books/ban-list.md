@@ -17,13 +17,13 @@ uids:
 
 # BAN LIST
 
-**BAN LIST** is a NO EXCEPTIONS list of people who MUST NOT be permitted on [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) premises.
+**BAN LIST** is a NO EXCEPTIONS list of people who MUST NOT be permitted on [The Waning Moon](../../locations/the-waning-moon.md) premises.
 
 A list of customers banned from the Waning Moon distillery.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -44,13 +44,13 @@ Martin Doughty - human? - chug-and-run
 
 Adam Smythe - lascivious behaviour, also known as 'The Pickle Incident'
 
-[Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm) - SHE KNOWS WHAT SHE DID
+[Gerringothe Thorm](../../creatures/gerringothe-thorm.md) - SHE KNOWS WHAT SHE DID
 
 Kavin Ort - tall dwarf - exceedingly boring
 
 Syrah Bee - short half-elf - vomited on the waiter (purposefully)
 
-[Unknown elf](https://bg3.wiki/wiki/Astarion)[1] - pale skin, snide mouth - referring to master distiller as 'the porcine publican'
+[Unknown elf](../../creatures/astarion.md)[1] - pale skin, snide mouth - referring to master distiller as 'the porcine publican'
 
 Rochelle Kwark - halfling - groin-punching
 

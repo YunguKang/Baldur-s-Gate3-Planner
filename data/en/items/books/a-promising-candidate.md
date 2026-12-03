@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Shallar Koll](https://bg3.wiki/wiki/Shallar_Koll)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by a [Doppelganger](https://bg3.wiki/wiki/Doppelganger) named [Koll](https://bg3.wiki/wiki/Koll_(doppelganger)) at the [Wine Festival](https://bg3.wiki/wiki/Wine_Festival) next to [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) at X: 21 Y: -39
+- Carried by a [Doppelganger](../../races/doppelganger.md) named [Koll](../../creatures/koll-doppelganger.md) at the [Wine Festival](../../locations/highberrys-home.md) next to [Highberry's Home](../../locations/highberrys-home.md) at X: 21 Y: -39
 
 ## Text
 
-Interim report - [The scarred dwarf](https://bg3.wiki/wiki/Dolor) is a promising candidate for Unholy Assassin. Though he is personally crude, his methods of homicide are artistic and even innovative. He has set up a deadly wine festival to eliminate his next target, and I, for one, will be observing it closely.
+Interim report - [The scarred dwarf](../../creatures/dolor.md) is a promising candidate for Unholy Assassin. Though he is personally crude, his methods of homicide are artistic and even innovative. He has set up a deadly wine festival to eliminate his next target, and I, for one, will be observing it closely.
 
 - Shallar Koll

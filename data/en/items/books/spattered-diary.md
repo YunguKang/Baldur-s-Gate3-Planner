@@ -17,14 +17,14 @@ uids:
 
 # Spattered Diary
 
-The **Spattered Diary** belongs to [Wulbren](https://bg3.wiki/wiki/Wulbren).
+The **Spattered Diary** belongs to [Wulbren](../../creatures/wulbren-bongle.md).
 
 A sturdy book lined with lists, ponderings, and enumerations.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle)
+- [Books](../../lore/books.md)
+- Author: [Wulbren Bongle](../../creatures/wulbren-bongle.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A sturdy book lined with lists, ponderings, and enumerations.
 
 ## Where to find
 
-- On a table in the south-west building of [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) at X: 32 Y: -215
+- On a table in the south-west building of [Decrepit Village](../../locations/decrepit-village.md) at X: 32 Y: -215
 
 ## Text
 
-[A badly charred diary with 'Property of [Wulbren](https://bg3.wiki/wiki/Wulbren)' written on the inside cover. In one of the few legible entries, the author wonders if he'll ever see his friend [Barcus](https://bg3.wiki/wiki/Barcus) again, now that he's departed for the surface world.]
+[A badly charred diary with 'Property of [Wulbren](../../creatures/wulbren-bongle.md)' written on the inside cover. In one of the few legible entries, the author wonders if he'll ever see his friend [Barcus](https://bg3.wiki/wiki/Barcus) again, now that he's departed for the surface world.]

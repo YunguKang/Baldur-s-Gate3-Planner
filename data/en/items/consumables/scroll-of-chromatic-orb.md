@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Chromatic Orb
 
-**Scroll of Chromatic Orb** is a single-use scroll that allows the user to cast [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb) as an action.
+**Scroll of Chromatic Orb** is a single-use scroll that allows the user to cast [Chromatic Orb](../../spells/level-1/chromatic-orb.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,17 +31,17 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3d8 [Thunder](https://bg3.wiki/wiki/Thunder)
-- Or Choose to deal 2d8 [Acid](https://bg3.wiki/wiki/Acid), 2d8 [Cold](https://bg3.wiki/wiki/Cold), 2d8 [Fire](https://bg3.wiki/wiki/Fire), 2d8 [Lightning](https://bg3.wiki/wiki/Lightning), 2d8 [Poison](https://bg3.wiki/wiki/Poison)
-  - Creates a [Surface](https://bg3.wiki/wiki/Surface) on impact.
+- Deal 3d8 [Thunder](../../core-rules/damage-types/thunder.md)
+- Or Choose to deal 2d8 [Acid](../../core-rules/damage-types/acid.md), 2d8 [Cold](../../core-rules/damage-types/cold.md), 2d8 [Fire](../../core-rules/damage-types/fire.md), 2d8 [Lightning](../../core-rules/damage-types/lightning.md), 2d8 [Poison](../../core-rules/damage-types/poison.md)
+  - Creates a [Surface](../../core-rules/surfaces/surfaces.md) on impact.
   - Range: 18 m (60 ft)
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- Above [Gut's](https://bg3.wiki/wiki/Gut) chambers in the rafters in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+- Above [Gut's](../../creatures/gut.md) chambers in the rafters in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 
 ## Usage
 

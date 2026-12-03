@@ -17,14 +17,14 @@ uids:
 
 # On Antidotes
 
-On Antidotes contains the recipe for [Antidote](https://bg3.wiki/wiki/Antidote).
+On Antidotes contains the recipe for [Antidote](../consumables/antidote.md).
 
 Part 2 of the Basics of Alchemy series by [Haskinn Xhesilaphin](https://forgottenrealms.fandom.com/wiki/Haskinn_Xhesilaphin), a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ Part 2 of the Basics of Alchemy series by [Haskinn Xhesilaphin](https://forgotte
 
 ## Where to find
 
-- In [Nettie's](https://bg3.wiki/wiki/Nettie) Room in the [Druids' Chambers](https://bg3.wiki/wiki/Druids%27_Chambers) at X: -445 Y: -7
+- In [Nettie's](../../creatures/nettie.md) Room in the [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) at X: -445 Y: -7
 
 ## Text
 
@@ -40,17 +40,17 @@ Part 2 of the Basics of Alchemy series by [Haskinn Xhesilaphin](https://forgotte
 
 This is it. The recipe that made me decide to publish my notes. The story might not interest you, but I shall record it for posterity (feel free to skip to the actual recipe).
 
-I was sitting in the [Elfsong](https://bg3.wiki/wiki/Elfsong_Tavern), sipping my usual hot cocoa, the heat soothing the pain in my scale-less hands. A small child - human - stumbled through the door, sick as a dog. All the other patrons seemed like they wanted to help, but nobody could pay for an antidote for a stranger's child.
+I was sitting in the [Elfsong](../../locations/elfsong-tavern.md), sipping my usual hot cocoa, the heat soothing the pain in my scale-less hands. A small child - human - stumbled through the door, sick as a dog. All the other patrons seemed like they wanted to help, but nobody could pay for an antidote for a stranger's child.
 
 Meanwhile, the ingredients were just lying around, in the kitchen. Every single one of those people could have saved that child, but only I knew how. It felt like a crime.
 
-RECIPE for 1 bottle of [Antidote](https://bg3.wiki/wiki/Antidote)
+RECIPE for 1 bottle of [Antidote](../consumables/antidote.md)
 
 Extracts needed:
 
----- [Salts of Mugwort](https://bg3.wiki/wiki/Salts_of_Mugwort)
+---- [Salts of Mugwort](../other/salts-of-mugwort.md)
 
----- [Suspension of Bullywug Trumpet](https://bg3.wiki/wiki/Suspension_of_Bullywug_Trumpet)
+---- [Suspension of Bullywug Trumpet](../other/suspension-of-bullywug-trumpet.md)
 
 Method:
 
@@ -60,7 +60,7 @@ And remember:
 
 When in doubt with alchemy
 
-Just recall the [rule of three](https://bg3.wiki/wiki/Extracts_-_The_Rule_of_Three)
+Just recall the [rule of three](extracts-the-rule-of-three.md)
 
 Thrice the same ingredient
 

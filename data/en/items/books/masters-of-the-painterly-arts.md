@@ -14,26 +14,26 @@ wiki_categories:
 
 # Masters of the Painterly Arts
 
-Masters of the Painterly Arts is a common [Book](https://bg3.wiki/wiki/Books).
+Masters of the Painterly Arts is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 500 gp
 
 ## Where to find
 
-- On a table on the second floor of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -250 Y: -63
+- On a table on the second floor of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) at X: -250 Y: -63
 
 ## Text
 
 [A catalogue of great painters, historically and contemporary. The spine is bent in a particular spot, and the book opens on the following page.]
 
-[OSKAR FEVRAS](https://bg3.wiki/wiki/Oskar_Fevras)
+[OSKAR FEVRAS](../../creatures/oskar-fevras.md)
 
 Fevras may be best known for the calibre of his clientele, but should really be commended for his attention to detail.
 

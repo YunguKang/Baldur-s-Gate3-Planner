@@ -31,5 +31,5 @@ Found where the Feywild touches the Material Plane, these [crystals](https://for
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - [Overgrown Tunnel](../../locations/overgrown-tunnel.md), the hag's lair; many of them can be found near the Mushroom Circle, which teleports its users to the [Underdark](../../locations/underdark.md)

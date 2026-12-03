@@ -17,13 +17,13 @@ uids:
 
 # Whittled Duck
 
-**Whittled Duck** is a toy duck, whittled by [Halsin](https://bg3.wiki/wiki/Halsin).
+**Whittled Duck** is a toy duck, whittled by [Halsin](../../creatures/halsin.md).
 
 A duck whittled out of wood. It smells of the deep forest.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ A duck whittled out of wood. It smells of the deep forest.
 
 ## Where to find
 
-Given to the player character by [Halsin](https://bg3.wiki/wiki/Halsin) in the [Epilogue](https://bg3.wiki/wiki/Epilogue)
+Given to the player character by [Halsin](../../creatures/halsin.md) in the [Epilogue](../../quests/acts/epilogue.md)

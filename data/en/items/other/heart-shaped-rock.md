@@ -32,4 +32,4 @@ Upon death, a magma mephit's cardiac system floods with sulphur, cooling and har
 ## Where to find
 
 - Carried by [Magma Mephits](../../creatures/magma-mephit.md)
-- Carried by the [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
+- Carried by the [Lava Elemental (creature)](../../creatures/lava-elemental-creature.md)

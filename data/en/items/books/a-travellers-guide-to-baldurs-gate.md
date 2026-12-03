@@ -17,13 +17,13 @@ uids:
 
 # A Traveller's Guide to Baldur's Gate
 
-**A Traveller's Guide to Baldur's Gate** is written for visitors and newcomers of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**A Traveller's Guide to Baldur's Gate** is written for visitors and newcomers of [Baldur's Gate](../../locations/baldurs-gate.md).
 
 An older book on Baldur's Gate, well-travelled and read.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ An older book on Baldur's Gate, well-travelled and read.
 
 ## Where to find
 
-- [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) X: -56 Y: 69
+- [Secluded Chamber](../../locations/the-hollow.md) X: -56 Y: 69
 
 ## Text
 

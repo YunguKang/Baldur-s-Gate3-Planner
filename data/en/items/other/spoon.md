@@ -19,13 +19,13 @@ uids:
 
 # Spoon
 
-**Spoon** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Spoon** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A heavy spoon inlaid with gold accents.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
 - Price: 10 gp
@@ -37,13 +37,13 @@ A heavy spoon inlaid with gold accents.
 
 # Variant
 
-**Spoon** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Spoon** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Numerous teeth marks dent this cheap metal spoon.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 1 gp

@@ -22,11 +22,11 @@ uids:
 
 # Underwear (Dragonborn)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Dragonborn](https://bg3.wiki/wiki/Dragonborn) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Dragonborn](../../races/dragonborn.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -34,11 +34,11 @@ uids:
 
 # Underwear (Dragonborn Bronze)
 
-**Underwear** is the bronze recolour of the [Dragonborn](https://bg3.wiki/wiki/Dragonborn)'s starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Underwear** is the bronze recolour of the [Dragonborn](../../races/dragonborn.md)'s starting [Underwear](../../equipment/other/camp-clothing.md).
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

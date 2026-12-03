@@ -23,13 +23,13 @@ uids:
 
 # Society of Brilliance Traveller's Chest
 
-**Society of Brilliance Traveller's Chest** is a [chest](https://bg3.wiki/wiki/Container) in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) near [Blurg](https://bg3.wiki/wiki/Blurg) and [Omeluum](https://bg3.wiki/wiki/Omeluum). The [Society of Brilliance Traveller's Chest Key](https://bg3.wiki/wiki/Society_of_Brilliance_Traveller%27s_Chest_Key) that is used to unlock this chest can be pickpocketed off of Blurg or, alternatively, looted off of his corpse.
+**Society of Brilliance Traveller's Chest** is a [chest](https://bg3.wiki/wiki/Container) in the [Ebonlake Grotto](../../locations/ebonlake-grotto.md) near [Blurg](../../creatures/blurg.md) and [Omeluum](../../creatures/omeluum.md). The [Society of Brilliance Traveller's Chest Key](society-of-brilliance-travellers-chest-key.md) that is used to unlock this chest can be pickpocketed off of Blurg or, alternatively, looted off of his corpse.
 
 A chest suitable for lashing to carts and wagons.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 20 gp
@@ -37,16 +37,16 @@ A chest suitable for lashing to carts and wagons.
 
 ## Where to find
 
-- [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) near [Blurg](https://bg3.wiki/wiki/Blurg) and [Omeluum](https://bg3.wiki/wiki/Omeluum).
+- [Ebonlake Grotto](../../locations/ebonlake-grotto.md) near [Blurg](../../creatures/blurg.md) and [Omeluum](../../creatures/omeluum.md).
 
 ## Contents
 
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies)
+- [Camp Supplies](../consumables/camp-supplies.md)
 - 50 gp
-- [Missives of Candlekeep](https://bg3.wiki/wiki/Missives_of_Candlekeep)
-- [Oral Histories of Faerûn: Gith and Mind Flayers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Gith_and_Mind_Flayers)
-- [Scroll of Crown of Madness](https://bg3.wiki/wiki/Scroll_of_Crown_of_Madness)
-- [Scroll of Darkvision](https://bg3.wiki/wiki/Scroll_of_Darkvision)
-- [Scroll of Dimension Door](https://bg3.wiki/wiki/Scroll_of_Dimension_Door)
-- [Scroll of Mirror Image](https://bg3.wiki/wiki/Scroll_of_Mirror_Image)
-- [Scroll of Thunderwave](https://bg3.wiki/wiki/Scroll_of_Thunderwave)
+- [Missives of Candlekeep](../books/missives-of-candlekeep.md)
+- [Oral Histories of Faerûn: Gith and Mind Flayers](../books/oral-histories-of-faerun-gith-and-mind-flayers.md)
+- [Scroll of Crown of Madness](../consumables/scroll-of-crown-of-madness.md)
+- [Scroll of Darkvision](../consumables/scroll-of-darkvision.md)
+- [Scroll of Dimension Door](../consumables/scroll-of-dimension-door.md)
+- [Scroll of Mirror Image](../consumables/scroll-of-mirror-image.md)
+- [Scroll of Thunderwave](../consumables/scroll-of-thunderwave.md)

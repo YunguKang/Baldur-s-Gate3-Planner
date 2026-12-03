@@ -17,13 +17,13 @@ uids:
 
 # An Archduke's Leadership: Protection
 
-**An Archduke's Leadership: Protection** is one of a series of pamphlets supporting [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) for Archduke.
+**An Archduke's Leadership: Protection** is one of a series of pamphlets supporting [Enver Gortash](../../creatures/enver-gortash.md) for Archduke.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
@@ -45,9 +45,9 @@ As archduke, Lord Gortash's top priority will be Protection, the physical defenc
 ## Notes
 
 - See also:
-  - [An Archduke's Leadership: Decorum](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Decorum)
-  - [An Archduke's Leadership: Discipline](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Discipline)
-  - [An Archduke's Leadership: Public Works](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Public_Works)
-  - [An Archduke's Leadership: Surveillance](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Surveillance)
-  - [An Archduke's Leadership: Verification](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Verification)
+  - [An Archduke's Leadership: Decorum](an-archdukes-leadership-decorum.md)
+  - [An Archduke's Leadership: Discipline](an-archdukes-leadership-discipline.md)
+  - [An Archduke's Leadership: Public Works](an-archdukes-leadership-public-works.md)
+  - [An Archduke's Leadership: Surveillance](an-archdukes-leadership-surveillance.md)
+  - [An Archduke's Leadership: Verification](an-archdukes-leadership-verification.md)
 - Somewhat paradoxically, all Gortash's texts end with the proclamation, "No policy can be more important."

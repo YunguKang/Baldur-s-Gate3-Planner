@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Books](../../lore/books.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -38,4 +38,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 [A curiously passionate collection of research notes about ores.]
 
-Of most surprise to me is the above-grounders' enthusiasm for gold and silver. Such metals have neither the practical benefit of [mithral](https://bg3.wiki/wiki/Mithral_Ore), nor the astonishing properties of [hizagkuur](https://forgottenrealms.fandom.com/wiki/hizagkuur), and yet are coveted as if they were the output of [Moradin's](https://bg3.wiki/wiki/Moradin) own forge. Either the above-grounders are deluded, or they're onto something. Only one way to find out. I have acquired some samples for testing. For now, these are stored in a private room, but should they prove to be as valuable as the denizens of the World Above would have us think, I suppose I shall have to transfer them to an even more secure location.
+Of most surprise to me is the above-grounders' enthusiasm for gold and silver. Such metals have neither the practical benefit of [mithral](../consumables/mithral-ore.md), nor the astonishing properties of [hizagkuur](https://forgottenrealms.fandom.com/wiki/hizagkuur), and yet are coveted as if they were the output of [Moradin's](../../lore/deities.md) own forge. Either the above-grounders are deluded, or they're onto something. Only one way to find out. I have acquired some samples for testing. For now, these are stored in a private room, but should they prove to be as valuable as the denizens of the World Above would have us think, I suppose I shall have to transfer them to an even more secure location.

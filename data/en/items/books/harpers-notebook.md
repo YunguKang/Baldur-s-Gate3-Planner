@@ -17,14 +17,14 @@ uids:
 
 # Harper's Notebook
 
-The **[Harper's](https://bg3.wiki/wiki/Harpers) Notebook** is a common [Book](https://bg3.wiki/wiki/Books).
+The **[Harper's](../../lore/harpers.md) Notebook** is a common [Book](../../lore/books.md).
 
 Various accounts of impiety and blasphemy among locals, all bound in one ragged book.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Harpers](https://bg3.wiki/wiki/Harpers)
+- [Books](../../lore/books.md)
+- Author: [Harpers](../../lore/harpers.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ Various accounts of impiety and blasphemy among locals, all bound in one ragged 
 
 ## Where to find
 
-- Inside an [Ornate Chest](https://bg3.wiki/wiki/Ornate_Chest) under a Scuffed Rock on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) at X: 145 Y: 280
+- Inside an [Ornate Chest](../other/ornate-chest.md) under a Scuffed Rock on the [Ravaged Beach](../../locations/ravaged-beach.md) at X: 145 Y: 280
 
 ## Text
 
-[A tattered collection of reports held together with a moon-and-harp seal. There is frequent mention of sacrilegious activity among a local [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) sect.]
+[A tattered collection of reports held together with a moon-and-harp seal. There is frequent mention of sacrilegious activity among a local [Selûnite](../../creatures/selune.md) sect.]

@@ -51,16 +51,16 @@ A draught for healing life-threatening injuries.
 
 ## Area: Potion of Supreme Healing
 
-**[Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 10d4+20 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
+**[Potion of Supreme Healing](../../core-rules/surfaces/potion-of-supreme-healing-cloud.md)**AoE: 1 m (3 ft) Radius Recover 10d4+20 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
 - Obtainable from various merchants (usually not until characters have progressed to level 10+)
   - Examples of merchants typically offering this item include:
-  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - [A'jak'nir Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
   - [Araj Oblodra](../../creatures/araj-oblodra.md) in [Crimson Draughts](../../locations/crimson-draughts.md), [Baldur's Gate](../../locations/baldurs-gate.md)
-  - [Helsik](../../creatures/helsik.md) in [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee), [Baldur's Gate](../../locations/baldurs-gate.md)
-  - [Oliver Tefoco](../../creatures/oliver-tefoco.md) in [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods), [Baldur's Gate](../../locations/baldurs-gate.md)
+  - [Helsik](../../creatures/helsik.md) in [Devil's Fee](../../locations/devils-fee.md), [Baldur's Gate](../../locations/baldurs-gate.md)
+  - [Oliver Tefoco](../../creatures/oliver-tefoco.md) in [Beehive General Goods](../../locations/beehive-general-goods.md), [Baldur's Gate](../../locations/baldurs-gate.md)
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Ki-Rin Hair](../other/sublimate-of-ki-rin-hair.md) (procured from [Ki-Rin Hair](../other/ki-rin-hair.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes

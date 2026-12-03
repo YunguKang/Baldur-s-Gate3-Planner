@@ -17,9 +17,9 @@ uids:
 
 # High Security Vault nº3 Key
 
-> Not to be confused with [Counting House Vault nº3 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA3_Key) and [Counting House Safe nº3 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA3_Key)
+> Not to be confused with [Counting House Vault nº3 Key](counting-house-vault-no3-key.md) and [Counting House Safe nº3 Key](counting-house-safe-no3-key.md)
 
-High Security Vault nº3 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+High Security Vault nº3 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 This silver key is cold to the touch - reminding of a long unattended gravestone in the dead of night.
 
@@ -33,12 +33,12 @@ This silver key is cold to the touch - reminding of a long unattended gravestone
 
 ## Where to find
 
-- In [Cazador's](https://bg3.wiki/wiki/Cazador) sarcophagus in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon)
+- In [Cazador's](../../creatures/cazador-szarr.md) sarcophagus in [Cazador's Dungeon](../../locations/cazadors-dungeon.md)
 
 ## Usage
 
-- Opens **High Security Vault nº3** in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- Opens **High Security Vault nº3** in [The Counting House](../../locations/the-counting-house.md)
 
 ## Notes
 
-- See [The Counting House](https://bg3.wiki/wiki/The_Counting_House#Loot) for a list of key locations
+- See [The Counting House](../../locations/the-counting-house.md) for a list of key locations

@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -80 Y: -12
-- On a cabinet in the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House) at X: 567 Y: 755
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -80 Y: -12
+- On a cabinet in the basement of [Peartree House](../../locations/peartree-house.md) at X: 567 Y: 755
 
 ## Text
 

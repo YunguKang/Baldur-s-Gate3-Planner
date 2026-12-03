@@ -21,13 +21,13 @@ uids:
 
 # Chocolatier Style Doublet
 
-**Chocolatier Style Doublet** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Chocolatier Style Doublet** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 This lovely ensemble is evocative of the apron of a master chocolatier - and just as scrumptious.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

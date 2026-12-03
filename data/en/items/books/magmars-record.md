@@ -17,14 +17,14 @@ uids:
 
 # Magmar's Record
 
-**Magmar's Record** is a collection of [Magmar's](https://bg3.wiki/wiki/Magmar) drinking diaries.
+**Magmar's Record** is a collection of [Magmar's](../../creatures/magmar.md) drinking diaries.
 
 A duergar's drinking journal.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Magmar](https://bg3.wiki/wiki/Magmar)
+- [Books](../../lore/books.md)
+- Author: [Magmar](../../creatures/magmar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,17 +32,17 @@ A duergar's drinking journal.
 
 ## Where to find
 
-- Carried by [Ward Magmar](https://bg3.wiki/wiki/Magmar) in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -605 Y: 384
+- Carried by [Ward Magmar](../../creatures/magmar.md) in [Grymforge](../../locations/grymforge.md) at X: -605 Y: 384
 
 ## Text
 
 Night One
 
-Just a few sips of Slow Spout and I was perspiring piss, swear to [Laduguer](https://bg3.wiki/wiki/Deities#Laduguer). It was pitch black till the [mind flayer](https://bg3.wiki/wiki/Mind_flayer) came, so real I heard its tentacles writhing. 'Strip!' it commanded, straight in my head, and my hands peeled my rags right off like they had minds of their own. 'Take it!', it said next, and held out a dagger, black with old blood. I watched as my fingers wrapped around the hilt. Then came the final command.
+Just a few sips of Slow Spout and I was perspiring piss, swear to [Laduguer](../../lore/deities.md). It was pitch black till the [mind flayer](../../races/mind-flayer.md) came, so real I heard its tentacles writhing. 'Strip!' it commanded, straight in my head, and my hands peeled my rags right off like they had minds of their own. 'Take it!', it said next, and held out a dagger, black with old blood. I watched as my fingers wrapped around the hilt. Then came the final command.
 
 'Carve!'
 
-I cried out and shook my head. 'No, no no!' - and then shot straight up, sticky with sweat and caked in shit. Just a dream, [Pist](https://bg3.wiki/wiki/Pistle) told me, but it didn't feel like one. More like a memory.
+I cried out and shook my head. 'No, no no!' - and then shot straight up, sticky with sweat and caked in shit. Just a dream, [Pist](../../creatures/pistle.md) told me, but it didn't feel like one. More like a memory.
 
 Night Two
 
@@ -50,6 +50,6 @@ Kept down a whole mug of it before my head hit the stone. I stood naked and shiv
 
 'Carve!'
 
-I screamed and shook as my own hand brought the blade to my chest and sliced across it. When my hand removed the blade, the bloody likeness of a mind flayer remained. Woke up in a flash, with [Brithvar](https://bg3.wiki/wiki/Brithvar) looming over. Lingering memories of our illithid enslavement, he said, from back when we were [dwarf](https://bg3.wiki/wiki/Dwarf)-folk. Then he gave me a good wallop for sucking down ale.
+I screamed and shook as my own hand brought the blade to my chest and sliced across it. When my hand removed the blade, the bloody likeness of a mind flayer remained. Woke up in a flash, with [Brithvar](../../creatures/brithvar.md) looming over. Lingering memories of our illithid enslavement, he said, from back when we were [dwarf](../../races/dwarf.md)-folk. Then he gave me a good wallop for sucking down ale.
 
 'Drink won't lead no place good', he said. But that shit sure feels good going down.

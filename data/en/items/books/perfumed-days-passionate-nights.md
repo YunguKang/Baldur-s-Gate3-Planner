@@ -17,13 +17,13 @@ uids:
 
 # Perfumed Days, Passionate Nights
 
-**Perfumed Days, Passionate Nights** is a diary logging Wisteria Jannath's affair with [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Perfumed Days, Passionate Nights** is a diary logging Wisteria Jannath's affair with [Enver Gortash](../../creatures/enver-gortash.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Wisteria Jannath
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In High Security Vault nº2 in the [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- In High Security Vault nº2 in the [The Counting House](../../locations/the-counting-house.md)
 
 ## Text
 
-[A lavender-scented diary of florid prose that describes Lady Wisteria Jannath's brief but torrid affair with a young scapegrace named [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash). A typical excerpt reads as below.]
+[A lavender-scented diary of florid prose that describes Lady Wisteria Jannath's brief but torrid affair with a young scapegrace named [Enver Gortash](../../creatures/enver-gortash.md). A typical excerpt reads as below.]
 
-'When he held me in his burly yet tender arms, it was as if the years melted away and I was once again the reigning debutante of the [Upper City's](https://bg3.wiki/wiki/Upper_City) soirees and cotillions. What matter if the diamond ring I gifted him, heirloom of the Jannaths for generations, was worth more than the value of the mansion? It looked so well glittering on his long, strong fingers, and his glowing smile as he slipped it on was worth a dozen mansions - or more!'
+'When he held me in his burly yet tender arms, it was as if the years melted away and I was once again the reigning debutante of the [Upper City's](../../locations/upper-city.md) soirees and cotillions. What matter if the diamond ring I gifted him, heirloom of the Jannaths for generations, was worth more than the value of the mansion? It looked so well glittering on his long, strong fingers, and his glowing smile as he slipped it on was worth a dozen mansions - or more!'

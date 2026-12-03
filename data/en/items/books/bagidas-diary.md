@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Bagida
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a skeleton in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: 92 Y: 82
+- On a skeleton in the [Ruined Battlefield](../../locations/ruined-battlefield.md) at X: 92 Y: 82
 
 ## Text
 
-I need to rest. I will make it, but if I don't, let these words tell my story. The [curse](https://bg3.wiki/wiki/Shadow_Curse) came. Most ran - my Ron included. But I'd spent too long in the trenches of this town building up what little I had to let it go. Took what I could in the barrow and followed. I was slower but I made it, nearly. Gods-damned barrow broke but I'm nearly out. Just need one last rest. A breath or two, and to tell my story.
+I need to rest. I will make it, but if I don't, let these words tell my story. The [curse](../../lore/shadow-curse.md) came. Most ran - my Ron included. But I'd spent too long in the trenches of this town building up what little I had to let it go. Took what I could in the barrow and followed. I was slower but I made it, nearly. Gods-damned barrow broke but I'm nearly out. Just need one last rest. A breath or two, and to tell my story.

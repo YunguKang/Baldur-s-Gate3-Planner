@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Lightning Bolt
 
-Scroll of Lightning Bolt is a single-use scroll that allows the user to cast [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) as an action.
+Scroll of Lightning Bolt is a single-use scroll that allows the user to cast [Lightning Bolt](../../spells/level-3/lightning-bolt.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,12 +31,12 @@ Scroll of Lightning Bolt is a single-use scroll that allows the user to cast [Li
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deals 8d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage in a line.
+- Deals 8d6 [Lightning](../../core-rules/damage-types/lightning.md) damage in a line.
   - Range: Self
   - AoE: 30 m (100 ft) Line
-  - [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve the damage.
+  - [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve the damage.
 
 ## Where to find
 

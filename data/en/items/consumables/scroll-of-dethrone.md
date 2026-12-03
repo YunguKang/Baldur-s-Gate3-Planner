@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Dethrone
 
-A Scroll of Dethrone is single-use scroll which can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) or used to cast [Dethrone](https://bg3.wiki/wiki/Dethrone).
+A Scroll of Dethrone is single-use scroll which can be [transcribed](../../core-rules/transcribing-scrolls.md) or used to cast [Dethrone](../../spells/level-5/dethrone.md).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,16 +31,16 @@ A Scroll of Dethrone is single-use scroll which can be [transcribed](https://bg3
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Cast [Dethrone](https://bg3.wiki/wiki/Dethrone).
+- Cast [Dethrone](../../spells/level-5/dethrone.md).
 
 ## Where to find
 
-- On a bookshelf in the Karsus section of the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) at X: 319 Y: 1000
-- Obtained by reading [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus)
+- On a bookshelf in the Karsus section of the [Sorcerous Vault](../../locations/sorcerous-vault.md) at X: 319 Y: 1000
+- Obtained by reading [The Annals of Karsus](../books/the-annals-of-karsus.md)
 
 ## Notes
 
 - The Karsus section is unlocked by opening doors in this order: Silverhand, Abjuration, Silver. Pulling the lever at the end and returning to the beginning of the door puzzle lets the party enter the Karsus door.
-- This scroll can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a [wizard's](https://bg3.wiki/wiki/Wizard) spellbook, which allows [Dethrone](https://bg3.wiki/wiki/Dethrone) to be cast using a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) once per [long rest](https://bg3.wiki/wiki/Long_rest).
+- This scroll can be [transcribed](../../core-rules/transcribing-scrolls.md) into a [wizard's](../../classes/wizard.md) spellbook, which allows [Dethrone](../../spells/level-5/dethrone.md) to be cast using a [Level 5 Spell Slot](../../spells/spells.md) once per [long rest](../../core-rules/resting.md).

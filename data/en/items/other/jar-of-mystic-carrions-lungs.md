@@ -30,22 +30,22 @@ A canopic jar containing Mystic Carrion's breathless lungs. If you put your ear 
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- On a table in the [Graveyard's](https://bg3.wiki/wiki/Graveyard_(Lower_City)) Mortuary cellar, in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: 1259 Y: 867
+- On a table in the [Graveyard's](../../locations/graveyard-lower-city.md) Mortuary cellar, in the [Lower City](../../locations/lower-city.md) at X: 1259 Y: 867
 
 ## Notes
 
-- The jar continues to sizzle with [necrotic](https://bg3.wiki/wiki/Necrotic) energy, even if the rest of [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) is defeated.
-- When destroyed, the jar explodes and deals 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), [DC](https://bg3.wiki/wiki/Difficulty_Class) 10, to halve) on 4 m (13 ft) radius.
-- If directly attacked and the attacker fails to destroy the jar, they take 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- The jar continues to sizzle with [necrotic](../../core-rules/damage-types/necrotic.md) energy, even if the rest of [Mystic Carrion](../../creatures/mystic-carrion.md) is defeated.
+- When destroyed, the jar explodes and deals 8d6 [Fire](../../core-rules/damage-types/fire.md) damage ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md), [DC](../../core-rules/dice-rolls.md) 10, to halve) on 4 m (13 ft) radius.
+- If directly attacked and the attacker fails to destroy the jar, they take 5 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 - The hatch to the cellar is located at X: 33 Y: 22.
 - See also:
-  - [Jar of Mystic Carrion's Brain](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Brain)
-  - [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Heart)
-  - [Jar of Mystic Carrion's Liver](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Liver)
+  - [Jar of Mystic Carrion's Brain](jar-of-mystic-carrions-brain.md)
+  - [Jar of Mystic Carrion's Heart](jar-of-mystic-carrions-heart.md)
+  - [Jar of Mystic Carrion's Liver](jar-of-mystic-carrions-liver.md)

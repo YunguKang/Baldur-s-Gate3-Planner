@@ -14,17 +14,17 @@ wiki_categories:
 
 # Worg Dung
 
-**Worg Dung** is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item, primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Worg Dung** is a [Miscellaneous](miscellaneous.md) item, primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 A wet, dark heap of dung with the sharp stench of rotting meat. Still slightly warm.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found in the north-easternmost prison cell in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) area. X: -1244 Y: 547
+Found in the north-easternmost prison cell in the [Murder Tribunal](../../locations/murder-tribunal.md) area. X: -1244 Y: 547

@@ -20,13 +20,13 @@ uids:
 
 # Karlach's Infernal Trousers
 
-**Karlach's Infernal Trousers** is the default [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing) for [Karlach](https://bg3.wiki/wiki/Karlach).
+**Karlach's Infernal Trousers** is the default [Camp Clothing](../../equipment/other/camp-clothing.md) for [Karlach](../../creatures/karlach.md).
 
 Torn and hell-scented, these trousers have seen a good deal of action - though not perhaps the sort Karlach might prefer.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -35,4 +35,4 @@ Torn and hell-scented, these trousers have seen a good deal of action - though n
 
 ## Where to find
 
-- [Karlach's](https://bg3.wiki/wiki/Karlach) starting camp clothing
+- [Karlach's](../../creatures/karlach.md) starting camp clothing

@@ -20,14 +20,14 @@ uids:
 
 # Spoiled Treacle Tart
 
-**Spoiled Treacle Tart** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Spoiled Treacle Tart** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 So sweet you can barely taste the mould.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 1
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 1
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -36,16 +36,16 @@ So sweet you can barely taste the mould.
 
 ### Effect
 
-- Restores 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- Restores 1d4 [Hit Points](../../core-rules/hit-points.md)
 - Has no resource cost when used in combat
 
 ## Condition: Treacly Tummy
 
-**[Treacly Tummy](https://bg3.wiki/wiki/Treacly_Tummy)**
+**[Treacly Tummy](../../conditions/treacly-tummy.md)**
 
 Duration: 20 turns
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Intelligence](https://bg3.wiki/wiki/Intelligence) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) and [Intelligence](../../core-rules/abilities/intelligence.md) [Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
@@ -53,4 +53,4 @@ Duration: 20 turns
 
 ## Bugs
 
-- This item does not cost any [action](https://bg3.wiki/wiki/Action) to consume in combat but triggers on-heal effects, which can be very useful. See [healing](https://bg3.wiki/wiki/Healing) for a full list of such items.
+- This item does not cost any [action](../../core-rules/resources.md) to consume in combat but triggers on-heal effects, which can be very useful. See [healing](../../core-rules/healing.md) for a full list of such items.

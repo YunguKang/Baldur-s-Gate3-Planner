@@ -22,7 +22,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: John Meadowlin
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -31,11 +31,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a shelf in the Selûnite temple under the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) in [Reithwin](https://bg3.wiki/wiki/Reithwin)
-- In [Isobel's room](https://bg3.wiki/wiki/Moonrise_Towers#Isobel's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -180 Y: -193
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 105 Y: -28
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a shelf in the Selûnite temple under the [Mason's Guild](../../locations/masons-guild.md) in [Reithwin](https://bg3.wiki/wiki/Reithwin)
+- In [Isobel's room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -180 Y: -193
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 105 Y: -28
 
 ## Text
 
-[This diary records the life of John Meadowlin. He suffered from lycanthropy, becoming a [werebear](https://forgottenrealms.fandom.com/wiki/werebear) at the advent of the full moon. Cured of his condition by a priestess of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), John Meadowlin exchanged his claws for a [greatsword](https://bg3.wiki/wiki/Greatsword) and a cause: he would keep this priestess (her name was Erlona) safe from all trouble on the highways and byways. Further, he would bear witness to her many miracles, for Erlona was a saint of the Goddess, and gifted even more than he could have imagined. They never fell in love, though their friendship was quite something.]
+[This diary records the life of John Meadowlin. He suffered from lycanthropy, becoming a [werebear](https://forgottenrealms.fandom.com/wiki/werebear) at the advent of the full moon. Cured of his condition by a priestess of [Selûne](../../creatures/selune.md), John Meadowlin exchanged his claws for a [greatsword](../../equipment/weapons/greatsword.md) and a cause: he would keep this priestess (her name was Erlona) safe from all trouble on the highways and byways. Further, he would bear witness to her many miracles, for Erlona was a saint of the Goddess, and gifted even more than he could have imagined. They never fell in love, though their friendship was quite something.]

@@ -23,8 +23,8 @@ The fourth volume and final novel, this book has had almost every single page ri
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Roan Featherway](https://bg3.wiki/wiki/Roan_Featherway)
+- [Books](../../lore/books.md)
+- Author: [Roan Featherway](../../characters/roan-featherway.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ The fourth volume and final novel, this book has had almost every single page ri
 
 ['Shadow's Kiss' is written in bold on the front. Pages of crossed out lines have notes in the margin reading 'finale!', 'more exciting!'. The final entry reads:]
 
-'Get out of here.' Roa whispers, clutching his side. Blood pours from his fingers, a final gift from [Ketheric's](https://bg3.wiki/wiki/Ketheric_Thorm) blade. 'I'm not leaving you,' Selene sobs, blue eyes filling with tears. Roa cups her face. 'I won't make it out in time. But you can.'
+'Get out of here.' Roa whispers, clutching his side. Blood pours from his fingers, a final gift from [Ketheric's](../../creatures/ketheric-thorm.md) blade. 'I'm not leaving you,' Selene sobs, blue eyes filling with tears. Roa cups her face. 'I won't make it out in time. But you can.'
 
 Selene presses her forehead against his. Her ebony hair falls forward, forming a curtain that envelops them both. Roa closes his eyes, a smile lifting his lips as her scent, wild roses, washes over him.
 
@@ -44,17 +44,17 @@ Selene presses her forehead against his. Her ebony hair falls forward, forming a
 
 **Epilogue:**
 
-'Selfish bastard.' Selene says, kicking the base of the grave. Balsin places a comforting hand on her shoulder. 'He was the greatest of us all,' Balsin says, a towering behemoth of a [druid](https://bg3.wiki/wiki/Druid), although not as tall as Roa. 'We will forever honour him, for he single-handedly broke [Shar's](https://bg3.wiki/wiki/Shar) hold on the land, and helped -'
+'Selfish bastard.' Selene says, kicking the base of the grave. Balsin places a comforting hand on her shoulder. 'He was the greatest of us all,' Balsin says, a towering behemoth of a [druid](../../classes/druid.md), although not as tall as Roa. 'We will forever honour him, for he single-handedly broke [Shar's](../../creatures/shar.md) hold on the land, and helped -'
 
 [A different hand appears beneath the final entry.]
 
-Roan, you had one job. This is not a historical record of what occurred, it is poorly written romance with no basis in fact. And if I ever see the name 'Balsin' again, I will personally feed you to [Ormn](https://bg3.wiki/wiki/Ormn).
+Roan, you had one job. This is not a historical record of what occurred, it is poorly written romance with no basis in fact. And if I ever see the name 'Balsin' again, I will personally feed you to [Ormn](../../creatures/ormn.md).
 
-[Halsin](https://bg3.wiki/wiki/Halsin)
+[Halsin](../../creatures/halsin.md)
 
 ## Notes
 
 - See also:
-  - [Book Draft - Volume I](https://bg3.wiki/wiki/Book_Draft_-_Volume_I)
-  - [Book Draft - Volume II](https://bg3.wiki/wiki/Book_Draft_-_Volume_II)
-  - [Book Draft - Volume III](https://bg3.wiki/wiki/Book_Draft_-_Volume_III)
+  - [Book Draft - Volume I](book-draft-volume-i.md)
+  - [Book Draft - Volume II](book-draft-volume-ii.md)
+  - [Book Draft - Volume III](book-draft-volume-iii.md)

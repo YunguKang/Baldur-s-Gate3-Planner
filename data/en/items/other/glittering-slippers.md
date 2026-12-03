@@ -17,7 +17,7 @@ uids:
 
 # Glittering Slippers
 
-**Glittering Slippers** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Glittering Slippers** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Gold on your toes. The very height of luxury.
 
@@ -31,4 +31,4 @@ Gold on your toes. The very height of luxury.
 
 ## Where to find
 
-- Available only in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only in the [epilogue](../../quests/acts/epilogue.md)

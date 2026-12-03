@@ -17,7 +17,7 @@ uids:
 
 # Sorcerous Sundries Office Key
 
-Sorcerous Sundries Office Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Sorcerous Sundries Office Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,8 +31,8 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger)
+- Carried by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md)
 
 ## Usage
 
-- Opens [Tolna's office](https://bg3.wiki/wiki/Sorcerous_Sundries#Tolna's_office) in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Opens [Tolna's office](../../locations/sorcerous-sundries.md) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md)

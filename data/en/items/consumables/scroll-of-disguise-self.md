@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Disguise Self
 
-**Scroll of Disguise Self** is a single-use scroll which allows the user to cast [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) as an action.
+**Scroll of Disguise Self** is a single-use scroll which allows the user to cast [Disguise Self](../../spells/level-1/disguise-self.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,20 +31,20 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition))
+- Grants [Disguise Self](../../conditions/disguise-self-condition.md)
   - Range: Self
 
 ## Condition: Disguise Self
 
-**[Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition))**
+**[Disguise Self](../../conditions/disguise-self-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Appearance is entirely changed.
 
 ## Where to find
 
-- In the back room of the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason%27s_Guild_Basement) at X: 134 Y: -738, accessible by spotting the button to it with a DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)
-- Sold by [Zara the Mummy](https://bg3.wiki/wiki/Zara) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+- In the back room of the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason's_Guild_Basement) at X: 134 Y: -738, accessible by spotting the button to it with a DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md)
+- Sold by [Zara the Mummy](../../creatures/zara.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md)

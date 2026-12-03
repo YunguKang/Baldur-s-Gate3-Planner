@@ -17,13 +17,13 @@ uids:
 
 # Flintdigger's Abridged Dwarven History
 
-**Flintdigger's Abridged Dwarven History** contains a hint for entering the [high security vaults](https://bg3.wiki/wiki/The_Counting_House#The_Counting_House_-_High_Security_Vaults) in [The Counting House](https://bg3.wiki/wiki/The_Counting_House).
+**Flintdigger's Abridged Dwarven History** contains a hint for entering the [high security vaults](../../locations/the-counting-house.md) in [The Counting House](../../locations/the-counting-house.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Flintdigger
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,15 +32,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Rakath's](https://bg3.wiki/wiki/Rakath_Glitterbeard) office on the top floor of the [Counting House](https://bg3.wiki/wiki/Counting_House) at X: -93 Y: -181
+- In [Rakath's](../../creatures/rakath-glitterbeard.md) office on the top floor of the [Counting House](../../locations/the-counting-house.md) at X: -93 Y: -181
 
 ## Usage
 
-- Reading this book awards 75 experience and progresses the quests [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and [The High Harper](https://bg3.wiki/wiki/The_High_Harper).
+- Reading this book awards 75 experience and progresses the quests [Aid the Underduke](../../quests/aid-the-underduke.md) and [The High Harper](../../quests/the-high-harper.md).
 
 ## Text
 
-[A compendium of [dwarf](https://bg3.wiki/wiki/Dwarf) history, recording the shifting fortunes of clans and kingdoms over centuries. There are pages of dates, noting important battles, births, and deaths. One in particular, 1356, is circled with a note scribbled beneath.]
+[A compendium of [dwarf](../../races/dwarf.md) history, recording the shifting fortunes of clans and kingdoms over centuries. There are pages of dates, noting important battles, births, and deaths. One in particular, 1356, is circled with a note scribbled beneath.]
 
 **1356**
 

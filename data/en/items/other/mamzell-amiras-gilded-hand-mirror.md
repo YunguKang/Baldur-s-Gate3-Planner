@@ -14,20 +14,20 @@ wiki_categories:
 
 # Mamzell Amira's Gilded Hand Mirror
 
-**Mamzell Amira's Gilded Hand Mirror** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders). It is a unique variant of [Mirror (Clutter)](https://bg3.wiki/wiki/Mirror_(Clutter)).
+**Mamzell Amira's Gilded Hand Mirror** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md). It is a unique variant of [Mirror (Clutter)](mirror-clutter.md).
 
 This handheld mirror has seen better days.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Found in a wooden chest behind [Uktar](https://bg3.wiki/wiki/Uktar) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). X: -31 Y: 756
+- Found in a wooden chest behind [Uktar](../../creatures/uktar.md) in the [Guildhall](../../locations/guildhall.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md). X: -31 Y: 756
 
 ## Notes
 

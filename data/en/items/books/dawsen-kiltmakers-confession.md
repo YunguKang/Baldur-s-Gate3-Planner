@@ -17,13 +17,13 @@ uids:
 
 # Dawsen Kiltmaker's Confession
 
-Dawsen Kiltmaker's Confession is a common [Book](https://bg3.wiki/wiki/Books).
+Dawsen Kiltmaker's Confession is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Dawsen Kiltmaker
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Secret Puzzle Area](https://bg3.wiki/wiki/Szarr_Palace#Secret_puzzle_area) inside [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace)
+- In the [Secret Puzzle Area](../../locations/szarr-palace.md) inside [Szarr Palace](../../locations/szarr-palace.md)
 
 ## Text
 
-After that gloating visit by the master of the vampires, named [Cazador](https://bg3.wiki/wiki/Cazador) it seems, I believe my incarceration can end in nothing but death - or worse. As such, it behoves me to confess my sins, if only in this small notebook, to lift their burden from my soul or, if that is not granted me, to record the reasons for my atonement.
+After that gloating visit by the master of the vampires, named [Cazador](../../creatures/cazador-szarr.md) it seems, I believe my incarceration can end in nothing but death - or worse. As such, it behoves me to confess my sins, if only in this small notebook, to lift their burden from my soul or, if that is not granted me, to record the reasons for my atonement.
 
 As a child, I was often coldly cruel to small animals, though I kept such abuse well hidden.
 

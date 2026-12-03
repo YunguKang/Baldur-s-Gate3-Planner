@@ -17,14 +17,14 @@ uids:
 
 # Inquisitor's Prerogative - A Reminder
 
-**Inquisitor's Prerogative - A Reminder** is a terse letter from [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz) to [Therezzyn](https://bg3.wiki/wiki/Therezzyn), the [Kith'rak](https://bg3.wiki/wiki/Githyanki_vocabulary#kith'rak) of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek).
+**Inquisitor's Prerogative - A Reminder** is a terse letter from [Inquisitor W'wargaz](../../creatures/wwargaz.md) to [Therezzyn](../../creatures/therezzyn.md), the [Kith'rak](../../lore/githyanki-vocabulary.md) of [Crèche Y'llek](../../locations/creche-yllek.md).
 
-This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circular runes and pictographs.
+This [stone disc](../../lore/githyanki-slates.md) is carved with circular runes and pictographs.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [W'wargaz](https://bg3.wiki/wiki/W%27wargaz)
+- [Slates](../../lore/slates.md)
+- Author: [W'wargaz](../../creatures/wwargaz.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 ## Where to find
 
-- On a table in the [Captain's Quarters](https://bg3.wiki/wiki/Captain%27s_Quarters), at X: 1406 Y: -765
+- On a table in the [Captain's Quarters](https://bg3.wiki/wiki/Captain's_Quarters), at X: 1406 Y: -765
 
 ## Text
 
 [This stone disc has githyanki runes carved into it. Below them is drawn a translation into the [common](https://forgottenrealms.fandom.com/wiki/common) tongue.]
 
-Therezzyn, it would behoove you to remember that should you or any other member of Crèche Y'llek flout the new rules, this will be considered an act of treason. Do not think that I am blind to your disdain. I am our [Queen's](https://bg3.wiki/wiki/Vlaakith) eyes, and I see all. The Inquisition will proceed as planned until it is complete and the weapon is found. As decreed by the Queen *to me*. - Inquisitor W'wargaz.
+Therezzyn, it would behoove you to remember that should you or any other member of Crèche Y'llek flout the new rules, this will be considered an act of treason. Do not think that I am blind to your disdain. I am our [Queen's](../../creatures/vlaakith.md) eyes, and I see all. The Inquisition will proceed as planned until it is complete and the weapon is found. As decreed by the Queen *to me*. - Inquisitor W'wargaz.

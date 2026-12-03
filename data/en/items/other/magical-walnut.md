@@ -17,13 +17,13 @@ uids:
 
 # Magical Walnut
 
-**Magical Walnut** is a [Container](https://bg3.wiki/wiki/Containers) that can be won from [Akabi](https://bg3.wiki/wiki/Akabi)'s wheel.
+**Magical Walnut** is a [Container](containers.md) that can be won from [Akabi](../../creatures/akabi.md)'s wheel.
 
 If planted, this nut will grow into a tree that grants the planter a single wish. However, its a nasty-minded nut, and will only flower into a tree once the planter is dead.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
 - Price: 11 gp
@@ -31,8 +31,8 @@ If planted, this nut will grow into a tree that grants the planter a single wish
 
 ## Where to find
 
-- Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+- Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 
-- This bag contains five [Walnuts](https://bg3.wiki/wiki/Walnut).
+- This bag contains five [Walnuts](../consumables/walnut.md).

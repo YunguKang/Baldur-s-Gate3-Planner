@@ -17,13 +17,13 @@ uids:
 
 # A Plea
 
-**A Plea** is a letter written by The Good Wife Sutton to [Vicar Humbletoes](https://bg3.wiki/wiki/Vicar_Humbletoes).
+**A Plea** is a letter written by The Good Wife Sutton to [Vicar Humbletoes](../../creatures/humbletoes.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: The Good Wife Sutton
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 114 Y: -13
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 114 Y: -13
 
 ## Text
 

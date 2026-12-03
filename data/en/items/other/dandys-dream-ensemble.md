@@ -18,13 +18,13 @@ uids:
 
 # Dandy's Dream Ensemble
 
-**Dandy's Dream Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Dandy's Dream Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 While the leather is cheap and the silver is simply paint, this outfit is clearly loved and well looked after.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ While the leather is cheap and the silver is simply paint, this outfit is clearl
 
 ## Where to find
 
-- Available only to [Astarion](https://bg3.wiki/wiki/Astarion) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he remains a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)
+- Available only to [Astarion](../../creatures/astarion.md) in the [epilogue](../../quests/acts/epilogue.md) if he remains a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)

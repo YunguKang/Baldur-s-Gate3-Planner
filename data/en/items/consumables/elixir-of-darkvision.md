@@ -43,11 +43,11 @@ Enfolded in darkness, monsters and tucked-away treasures hide, glimpsed only by 
 
 [Bonus Action](../../core-rules/resources.md)
 
-- Drink to gain the condition [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision_(condition)), allowing the ability to see in the dark up to 12 m (40 ft).
+- Drink to gain the condition [Elixir of Darkvision](../../conditions/elixir-of-darkvision-condition.md), allowing the ability to see in the dark up to 12 m (40 ft).
 
 ## Condition: Elixir of Darkvision
 
-**[Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision_(condition))**
+**[Elixir of Darkvision](../../conditions/elixir-of-darkvision-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

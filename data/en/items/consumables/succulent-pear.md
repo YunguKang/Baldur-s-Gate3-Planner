@@ -17,14 +17,14 @@ uids:
 
 # Succulent Pear
 
-**Succulent Pear** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Succulent Pear** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Impossibly plump, this scrumptious pear looks hale and hearty.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 3
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 3
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,13 +33,13 @@ Impossibly plump, this scrumptious pear looks hale and hearty.
 
 ## Condition: Refreshed (Succulent Pear)
 
-**[Refreshed](https://bg3.wiki/wiki/Refreshed_(Succulent_Pear))**
+**[Refreshed](../../conditions/refreshed-succulent-pear.md)**
 
 Duration: 1 turn
 
 - Suddenly feeling a lot better.
-- Removes [Feverish](https://bg3.wiki/wiki/Feverish), [Filth Fever](https://bg3.wiki/wiki/Filth_Fever_(condition)), [Rotting](https://bg3.wiki/wiki/Rotting), and [Flesh Rot](https://bg3.wiki/wiki/Flesh_Rot).
+- Removes [Feverish](../../conditions/feverish.md), [Filth Fever](../../conditions/filth-fever-condition.md), [Rotting](../../conditions/rotting.md), and [Flesh Rot](../../conditions/flesh-rot.md).
 
 ## Where to find
 
-Found in a [barbed bulrush](https://bg3.wiki/wiki/Sunlit_Wetlands#Barbed_bulrush) near the [campsite carnage](https://bg3.wiki/wiki/Sunlit_Wetlands#Campsite_carnage) in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands)
+Found in a [barbed bulrush](../../locations/sunlit-wetlands.md) near the [campsite carnage](../../locations/sunlit-wetlands.md) in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md)

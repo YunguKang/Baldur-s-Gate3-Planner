@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Telekinesis
 
-A Scroll of Telekinesis is a single-use scroll that allows the user to cast [Telekinesis](https://bg3.wiki/wiki/Telekinesis) as an action.
+A Scroll of Telekinesis is a single-use scroll that allows the user to cast [Telekinesis](../../spells/level-5/telekinesis.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

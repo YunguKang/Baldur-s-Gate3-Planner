@@ -25,13 +25,13 @@ uids:
 
 # Wooden Crate (Zhentarim)
 
-**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 The symbol of a wyrm in flight adorns the side of this rugged crate.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -40,13 +40,13 @@ The symbol of a wyrm in flight adorns the side of this rugged crate.
 
 # Variant
 
-**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 The symbol of a wyrm in flight adorns the side of this rugged crate.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -55,7 +55,7 @@ The symbol of a wyrm in flight adorns the side of this rugged crate.
 
 ## Where to find
 
-- Scattered around in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) as set-dressing and containers for loot
+- Scattered around in the [Zhentarim Basement](../../locations/zhentarim-basement.md) as set-dressing and containers for loot
 
 ## Notes
 

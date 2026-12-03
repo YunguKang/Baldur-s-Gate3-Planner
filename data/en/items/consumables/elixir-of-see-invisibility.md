@@ -34,11 +34,11 @@ Beneath its vial of glass the liquid floods with colour, goes translucent, and b
 
 ### Effect
 
-[Bonus Action](../../core-rules/resources.md) Grants [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition,_elixir)) until next [Long Rest](../../core-rules/resting.md).
+[Bonus Action](../../core-rules/resources.md) Grants [See Invisibility](../../conditions/see-invisibility-condition-elixir.md) until next [Long Rest](../../core-rules/resting.md).
 
 ## Condition: See Invisibility (condition, elixir)
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition,_elixir))**
+**[See Invisibility](../../conditions/see-invisibility-condition-elixir.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -48,4 +48,4 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Nothic Eye](../other/suspension-of-nothic-eye.md) (procured from [Nothic Eye](../other/nothic-eye.md)) and any [Vitriol](../../core-rules/alchemy.md)
-- Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.
+- Can be sold by any merchant that has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.

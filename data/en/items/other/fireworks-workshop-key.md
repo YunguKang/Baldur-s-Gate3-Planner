@@ -17,7 +17,7 @@ uids:
 
 # Fireworks Workshop Key
 
-Fireworks Workshop Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Fireworks Workshop Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -31,7 +31,7 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) in [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) in [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Carried by [Avery Sonshal](../../creatures/avery-sonshal.md) in [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) in [Lower City](../../locations/lower-city.md)
 
 ## Usage
 

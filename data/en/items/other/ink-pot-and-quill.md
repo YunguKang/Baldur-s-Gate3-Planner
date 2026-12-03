@@ -14,13 +14,13 @@ wiki_categories:
 
 # Ink Pot and Quill
 
-**Ink Pot and Quill** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ink Pot and Quill** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The quill is frayed and the ink is runny. Not of high quality.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
 - Price: 10 gp

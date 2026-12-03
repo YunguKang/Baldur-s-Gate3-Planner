@@ -19,11 +19,11 @@ uids:
 
 # Brown Fungus
 
-**Brown Fungus** is a unique miscellaneous item (although marked as common). Its only instance is found in the locked workshop behind [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir).
+**Brown Fungus** is a unique miscellaneous item (although marked as common). Its only instance is found in the locked workshop behind [The Velveteen Elixir](../../locations/the-velveteen-elixir.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ uids:
 
 ## Where to find
 
-- On a shelf in the locked workshop behind [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at X: -22 Y: 154
+- On a shelf in the locked workshop behind [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) at X: -22 Y: 154

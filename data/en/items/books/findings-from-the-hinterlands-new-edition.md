@@ -17,13 +17,13 @@ uids:
 
 # Findings from the Hinterlands - New Edition
 
-**Findings from the Hinterlands - New Edition** covers the recent rise of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+**Findings from the Hinterlands - New Edition** covers the recent rise of the [Cult of the Absolute](../../unsorted/absolute.md).
 
 This quarterly journal appears to have been recently published and rapidly passed through several hands, its front and back cover grimy and soft with use. Most of its pages have been ripped out.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Mingus Etcherly
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This quarterly journal appears to have been recently published and rapidly passe
 
 ## Where to find
 
-- At the [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) at X: 106 Y: 567
-- In a cupboard in an abandoned house in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 33 Y: -59
+- At the [The Risen Road](../../locations/the-risen-road.md) at X: 106 Y: 567
+- In a cupboard in an abandoned house in [Rivington](../../locations/rivington.md) at X: 33 Y: -59
 
 ## Text
 
@@ -41,9 +41,9 @@ Esteemed Reader,
 
 While this journal is no stranger to surprising news from the outermost reaches of our fair land, I must warn that this season's edition contains news some might find, in a word, shocking.
 
-It might be that the 'cult of the Absolute' reported by our agents in [Elturgard](https://forgottenrealms.fandom.com/wiki/Elturgard) will fade like any other, but reports of alliances between [goblin](https://bg3.wiki/wiki/Goblin) and [Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow), [troll](https://forgottenrealms.fandom.com/wiki/Troll) and [duergar](https://bg3.wiki/wiki/Duergar), are a particular cause for alarm.
+It might be that the 'cult of the Absolute' reported by our agents in [Elturgard](https://forgottenrealms.fandom.com/wiki/Elturgard) will fade like any other, but reports of alliances between [goblin](../../races/goblin.md) and [Lolth-sworn drow](../../races/drow.md), [troll](https://forgottenrealms.fandom.com/wiki/Troll) and [duergar](../../races/dwarf.md), are a particular cause for alarm.
 
-The seriousness of the enclosed report is quite unique in our history. Prior to publication, messengers were sent to localities including [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), [Scornubel](https://forgottenrealms.fandom.com/wiki/Scornubel), and [Candlekeep](https://baldursgate.fandom.com/wiki/Candlekeep). Let us hope these reports are received with the proper gravity, for the safety of all.
+The seriousness of the enclosed report is quite unique in our history. Prior to publication, messengers were sent to localities including [Baldur's Gate](../../locations/baldurs-gate.md), [Scornubel](https://forgottenrealms.fandom.com/wiki/Scornubel), and [Candlekeep](https://baldursgate.fandom.com/wiki/Candlekeep). Let us hope these reports are received with the proper gravity, for the safety of all.
 
 Sincerely,
 

@@ -18,13 +18,13 @@ uids:
 
 # Scroll of True Resurrection
 
-**Scroll of True Resurrection** is a unique, single-use scroll that allows the user to cast [True Resurrection](https://bg3.wiki/wiki/True_Resurrection) to raise a [Companion](https://bg3.wiki/wiki/Companions) from death with full [Hit Points](https://bg3.wiki/wiki/Hit_Points). As with the [lesser version](https://bg3.wiki/wiki/Revivify) of this spell, this scroll cannot be used on non-companion characters.
+**Scroll of True Resurrection** is a unique, single-use scroll that allows the user to cast [True Resurrection](../../spells/level-9/true-resurrection.md) to raise a [Companion](../../characters/companions.md) from death with full [Hit Points](../../core-rules/hit-points.md). As with the [lesser version](../../spells/level-3/revivify.md) of this spell, this scroll cannot be used on non-companion characters.
 
 Resurrect a companion. They return to life with all of their hit points.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -33,15 +33,15 @@ Resurrect a companion. They return to life with all of their hit points.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) Revives a [Companion](https://bg3.wiki/wiki/Companion) with all of their hit points.
+[Action](../../core-rules/resources.md) Revives a [Companion](../../characters/companions.md) with all of their hit points.
 
 ## Where to find
 
-- Reward for completing the quest [In Case of Death...](https://bg3.wiki/wiki/In_Case_of_Death...)
+- Reward for completing the quest [In Case of Death...](../../quests/in-case-of-death.md)
 
 ## Notes
 
-- Because True Resurrection is not a [wizard](https://bg3.wiki/wiki/Wizard) spell, this scroll cannot be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a wizard's spellbook.
+- Because True Resurrection is not a [wizard](../../classes/wizard.md) spell, this scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.
 - See also:
-  - [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- Obtaining the scroll throughout the quest grants the [Reanimator](https://bg3.wiki/wiki/Sage#Reanimator) inspiration to Gale, if he is played as a [Origin](https://bg3.wiki/wiki/Origin). If Gale is a recruited companion, this inspiration is granted on successfully using the scroll to resurrect Gale, and only to *another* character with the [Sage](https://bg3.wiki/wiki/Sage) background in the party.
+  - [Scroll of Revivify](scroll-of-revivify.md)
+- Obtaining the scroll throughout the quest grants the [Reanimator](../../backgrounds/sage.md) inspiration to Gale, if he is played as a [Origin](../../character-creation/origins.md). If Gale is a recruited companion, this inspiration is granted on successfully using the scroll to resurrect Gale, and only to *another* character with the [Sage](../../backgrounds/sage.md) background in the party.

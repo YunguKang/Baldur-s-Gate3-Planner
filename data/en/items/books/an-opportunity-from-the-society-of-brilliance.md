@@ -17,14 +17,14 @@ uids:
 
 # An Opportunity from the Society of Brilliance
 
-An Opportunity from the Society of Brilliance is a [Letter](https://bg3.wiki/wiki/Books) related to the quest [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg), which is requires the party to acquire a [Githyanki](https://bg3.wiki/wiki/Githyanki) egg for the Society of Brilliance.
+An Opportunity from the Society of Brilliance is a [Letter](../../lore/books.md) related to the quest [Steal a Githyanki Egg](../../quests/steal-a-githyanki-egg.md), which is requires the party to acquire a [Githyanki](../../races/githyanki.md) egg for the Society of Brilliance.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Notes](../../lore/notes.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On [Lady Esther](https://bg3.wiki/wiki/Esther) at the Rosymorn Monastery Trail.
-- On [Lady Esther's](https://bg3.wiki/wiki/Esther) corpse in the basement docks of [The Lodge](https://bg3.wiki/wiki/The_Lodge).
+- On [Lady Esther](../../creatures/esther.md) at the Rosymorn Monastery Trail.
+- On [Lady Esther's](../../creatures/esther.md) corpse in the basement docks of [The Lodge](../../locations/the-lodge.md).
 
 ## Text
 

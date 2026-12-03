@@ -17,12 +17,12 @@ uids:
 
 # Nocturne's Journal
 
-**Nocturne's Journal** is a journal written by [Nocturne](https://bg3.wiki/wiki/Nocturne).
+**Nocturne's Journal** is a journal written by [Nocturne](../../creatures/nocturne.md).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Nocturne](https://bg3.wiki/wiki/Nocturne)
+- [Books](../../lore/books.md)
+- Author: [Nocturne](../../creatures/nocturne.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -30,15 +30,15 @@ uids:
 
 ## Where to find
 
-- In the dormitory of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace#Dormitories)
+- In the dormitory of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 ## Text
 
 [The earlier entries of this journal have been erased or heavily redacted, before settling into a normal rhythm.]
 
-I am Nocturne. I think as her. I see her when I look in the mirror. I can't remember the last time someone called me by the wrong name - [Shadowheart](https://bg3.wiki/wiki/Shadowheart) has been swift to gently correct slips of the tongue, and even swifter in challenging those who'd use my forsworn name in malice. I'm lucky to have her as a friend.
+I am Nocturne. I think as her. I see her when I look in the mirror. I can't remember the last time someone called me by the wrong name - [Shadowheart](../../creatures/shadowheart.md) has been swift to gently correct slips of the tongue, and even swifter in challenging those who'd use my forsworn name in malice. I'm lucky to have her as a friend.
 
-They took Shadowheart's memories again - more than they took before. But I know what to do now. I know she'll be frightened, and that she won't remember much - not even me. I can take her to our hideaway and remind her of herself. I'm getting better at it each time; I love seeing that look in her eyes when she finally remembers me. Why must the [Mother Superior](https://bg3.wiki/wiki/Viconia_DeVir) do this to her? Why must she grind *her* under heel like she does to no other?
+They took Shadowheart's memories again - more than they took before. But I know what to do now. I know she'll be frightened, and that she won't remember much - not even me. I can take her to our hideaway and remind her of herself. I'm getting better at it each time; I love seeing that look in her eyes when she finally remembers me. Why must the [Mother Superior](../../creatures/viconia-devir.md) do this to her? Why must she grind *her* under heel like she does to no other?
 
 They are grooming her for a mission, and will soon take away her memories again. I need to see her again while she still remembers me. I need to tell her to stay safe, and that I'll see her again.
 

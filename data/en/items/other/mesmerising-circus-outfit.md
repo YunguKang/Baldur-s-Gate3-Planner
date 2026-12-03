@@ -21,13 +21,13 @@ uids:
 
 # Mesmerising Circus Outfit
 
-**Mesmerising Circus Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Mesmerising Circus Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A burst of fun and colour, this outfit completely avoids the general sensation of damp misery inherent to the standard circus clown.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -37,4 +37,4 @@ A burst of fun and colour, this outfit completely avoids the general sensation o
 
 ## Where to find
 
-- In a travel case, on the backstage section of the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days), in [Rivington](https://bg3.wiki/wiki/Rivington)
+- In a travel case, on the backstage section of the [Circus of the Last Days](../../locations/circus-of-the-last-days.md), in [Rivington](../../locations/rivington.md)

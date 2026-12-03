@@ -23,7 +23,7 @@ This letter is addressed to someone in Baldur's Gate, but the exact address is i
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,16 +31,16 @@ This letter is addressed to someone in Baldur's Gate, but the exact address is i
 
 ## Where to find
 
-- Carried by a skeleton in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: 73 Y: 151
+- Carried by a skeleton in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) at X: 73 Y: 151
 
 ## Text
 
 I'm. A. Godsdamned. GENIUS.
 
-This ['curse'](https://bg3.wiki/wiki/Shadow_Curse) has people legging it. A couple of idiots begged me to run back and grab their stuff, but the ring - the ring is my ticket to the city.
+This ['curse'](../../lore/shadow-curse.md) has people legging it. A couple of idiots begged me to run back and grab their stuff, but the ring - the ring is my ticket to the city.
 
-The old man was desperate; you should have heard the sob story. Ellie May was his wife, love of his life, blah, blah. He used to camp by her grave. Kind of... weird, if you ask me. Anyway, she was buried with this [family ring](https://bg3.wiki/wiki/Family_Ring) - it's deeper into the darkness. I'll grab it and be on my way to you.
+The old man was desperate; you should have heard the sob story. Ellie May was his wife, love of his life, blah, blah. He used to camp by her grave. Kind of... weird, if you ask me. Anyway, she was buried with this [family ring](../../equipment/rings/family-ring.md) - it's deeper into the darkness. I'll grab it and be on my way to you.
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) better prepare itself, 'cause with the two of us in the city, we'll wring every last copper out of the place.
+[Baldur's Gate](../../locations/baldurs-gate.md) better prepare itself, 'cause with the two of us in the city, we'll wring every last copper out of the place.
 
 Love you, dandelion. See you soon.

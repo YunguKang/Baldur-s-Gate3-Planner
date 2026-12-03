@@ -17,7 +17,7 @@ uids:
 
 # Hook
 
-> For the Hook class action, see [Hook (class action)](https://bg3.wiki/wiki/Hook_(class_action)).
+> For the Hook class action, see [Hook (class action)](../../features/actions/hook-class-action.md).
 
 **Hook** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 to create a [Sublimate of Bloodstained Hook](sublimate-of-bloodstained-hook.md), which is used to make [Elixir of Vigilance](../consumables/elixir-of-vigilance.md).
 
@@ -33,5 +33,5 @@ A bone hook splattered with blood. It is cold and sharp, like a whetted blade.
 
 ## Where to find
 
-- Carried by [Hook Horrors](https://bg3.wiki/wiki/Hook_Horror_(creature))
-- Sold by [Popper](https://bg3.wiki/wiki/Popper)
+- Carried by [Hook Horrors](../../creatures/hook-horror-creature.md)
+- Sold by [Popper](../../creatures/popper.md)

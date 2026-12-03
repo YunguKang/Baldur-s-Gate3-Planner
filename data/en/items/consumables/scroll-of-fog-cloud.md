@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Fog Cloud
 
-**Scroll of Fog Cloud** is a single-use scroll that allows the user to cast [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) as an action.
+**Scroll of Fog Cloud** is a single-use scroll that allows the user to cast [Fog Cloud](../../spells/level-1/fog-cloud.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,10 +31,10 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Creates Area: Fog that inflicts [Blinded](https://bg3.wiki/wiki/Blinded)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Creates Area: Fog that inflicts [Blinded](../../conditions/blinded.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
   - AoE: 5 m (17 ft) Radius
   - Duration: 10 turns

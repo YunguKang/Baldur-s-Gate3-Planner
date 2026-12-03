@@ -18,13 +18,13 @@ uids:
 
 # Faltering Will
 
-**Faltering Will** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Faltering Will** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 A sweet, intoxicating aroma hangs around this bottle, It reminds you of home.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,23 +33,23 @@ A sweet, intoxicating aroma hangs around this bottle, It reminds you of home.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Faltering Will](https://bg3.wiki/wiki/Faltering_Will_(condition))
+- Consume the potion to inflict [Faltering Will](../../conditions/faltering-will-condition.md)
 
 ## Condition: Faltering Will
 
-**[Faltering Will](https://bg3.wiki/wiki/Faltering_Will_(condition))**
+**[Faltering Will](../../conditions/faltering-will-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Checks) until [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- [Disadvantage](../../core-rules/advantage.md) on Wisdom [Checks](../../core-rules/abilities.md) until [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop
-- Underneath the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), in the Hag's Basement
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop
+- Underneath the [Blushing Mermaid](../../locations/the-blushing-mermaid.md), in the Hag's Basement
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

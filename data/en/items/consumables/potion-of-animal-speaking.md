@@ -25,7 +25,7 @@ uids:
 
 # Potion of Animal Speaking
 
-> "Animal Speaking" redirects here. For the spell, see [Speak with Animals](../../spells/level-1/speak-with-animals.md). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
+> "Animal Speaking" redirects here. For the spell, see [Speak with Animals](../../spells/level-1/speak-with-animals.md). For other uses, see [Speak with Animals (disambiguation)](../../disambiguation/speak-with-animals-disambiguation.md).
 
 **Potion of Animal Speaking** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
@@ -43,11 +43,11 @@ A heady aroma of hay, musk, and manure greets your nose upon opening the bottle.
 
 ### Effect
 
-[Bonus Action](../../core-rules/resources.md) Grants [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))
+[Bonus Action](../../core-rules/resources.md) Grants [Speak with Animals](../../conditions/speak-with-animals-condition.md)
 
 ## Condition: Speak with Animals
 
-**[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
+**[Speak with Animals](../../conditions/speak-with-animals-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -56,9 +56,9 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Sold by various merchants throughout the game, including:
-  - [Arron](https://bg3.wiki/wiki/Arron) in the [Druid Grove](../../locations/emerald-grove.md)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
-  - [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+  - [Arron](../../creatures/arron.md) in the [Druid Grove](../../locations/emerald-grove.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)
+  - [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md)
   - [Volo](../../creatures/volo.md) in the [Druid Grove](../../locations/emerald-grove.md) (first encounter only) or anytime he is in camp
 - On the ground near the Selûnite chest in the [Owlbear Nest](../../locations/owlbear-nest.md)
 - At the [Campsite](../../locations/campsite.md) if the Digital Deluxe Upgrade is installed

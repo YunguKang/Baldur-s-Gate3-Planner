@@ -32,11 +32,11 @@ A rotten pungency undercuts this potion's otherwise pleasant aroma of roses and 
 
 ### Effect
 
-[Bonus Action](../../core-rules/resources.md) Consume the potion to inflict [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition)).
+[Bonus Action](../../core-rules/resources.md) Consume the potion to inflict [Lover's Avarice](../../conditions/lovers-avarice-condition.md).
 
 ## Condition: Lover's Avarice
 
-**[Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition))**
+**[Lover's Avarice](../../conditions/lovers-avarice-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -49,4 +49,4 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Notes
 
 - Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
-- Throwing the potion at an enemy does not inflict [Lover's Avarice](https://bg3.wiki/wiki/Lover's_Avarice_(condition)).
+- Throwing the potion at an enemy does not inflict [Lover's Avarice](../../conditions/lovers-avarice-condition.md).

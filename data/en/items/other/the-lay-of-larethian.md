@@ -17,13 +17,13 @@ uids:
 
 # The Lay of Larethian
 
-**The Lay of Larethian** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**The Lay of Larethian** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Here [Corellon](https://bg3.wiki/wiki/Corellon_Larethian) is not shown as a beautiful golden haired elven God, but as a dark haired elven Goddess, the body mirrored and contorted with a delicious grace and embedded upon maroon muslin.
+Here [Corellon](../../creatures/corellon-larethian.md) is not shown as a beautiful golden haired elven God, but as a dark haired elven Goddess, the body mirrored and contorted with a delicious grace and embedded upon maroon muslin.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 35 gp
@@ -31,9 +31,9 @@ Here [Corellon](https://bg3.wiki/wiki/Corellon_Larethian) is not shown as a beau
 
 ## Where to find
 
-- Throughout the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) as set-dressing
+- Throughout the [Szarr Palace](../../locations/szarr-palace.md) as set-dressing
 
 ## Notes
 
 - Depicting Corellon Larethian as a woman is not inaccurate to the lore of Forgotten Realms, as he is stated to be simultaneously male and female, even though elves perceive him as a father figure and refer to him using only masculine pronouns.
-- See also [Sinister Painting](https://bg3.wiki/wiki/Sinister_Painting) – a painting, with which this one shares its graphics and in-game description.
+- See also [Sinister Painting](sinister-painting.md) – a painting, with which this one shares its graphics and in-game description.

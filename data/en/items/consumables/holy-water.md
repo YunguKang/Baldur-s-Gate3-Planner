@@ -19,13 +19,13 @@ uids:
 
 # Holy Water
 
-**Holy Water** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item which can be [Thrown](https://bg3.wiki/wiki/Throw).
+**Holy Water** is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [Thrown](../../features/actions/throw.md).
 
 A splash of the sacred for those in need.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -34,16 +34,16 @@ A splash of the sacred for those in need.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- This small flask explodes on impact, damaging nearby [fiends](https://bg3.wiki/wiki/Fiend) and [undead](https://bg3.wiki/wiki/Undead).
-  - Deals 3d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage to [fiends and undead](https://bg3.wiki/wiki/List_of_creature_types)
+- This small flask explodes on impact, damaging nearby [fiends](../../races/fiend.md) and [undead](../../races/undead.md).
+  - Deals 3d6 [Radiant](../../core-rules/damage-types/radiant.md) damage to [fiends and undead](../../lists/list-of-creature-types.md)
   - Range: 18 m (60 ft)
-  - [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw): [DC](https://bg3.wiki/wiki/Difficulty_Class) 13 to halve damage
+  - [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md): [DC](../../core-rules/dice-rolls.md) 13 to halve damage
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**AoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**AoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
@@ -51,4 +51,4 @@ A splash of the sacred for those in need.
 
 ## Notes
 
-- Cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- Cannot be crafted via [Alchemy](../../core-rules/alchemy.md).

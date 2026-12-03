@@ -18,7 +18,7 @@ uids:
 
 # Fungal Bamboozler
 
-Fungal Bamboozler is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../equipment/weapon-properties/thrown.md) to disperse [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud)).
+Fungal Bamboozler is a [Consumable](consumables.md) ([Grenade](grenades.md)) item which can be [thrown](../../equipment/weapon-properties/thrown.md) to disperse [Timmask Spores](../../core-rules/surfaces/timmask-spores-cloud.md).
 
 Inhaling the wrong spores can dissolve even the sharpest intellect into fizzling confusion.
 
@@ -41,7 +41,7 @@ Inhaling the wrong spores can dissolve even the sharpest intellect into fizzling
 
 ## Area: Timmask Spores
 
-**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity can't control its actions and wanders around without direction.
+**[Timmask Spores](../../core-rules/surfaces/timmask-spores-cloud.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity can't control its actions and wanders around without direction.
 
 ## Where to find
 

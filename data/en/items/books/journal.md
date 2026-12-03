@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield)
+- [Books](../../lore/books.md)
+- Author: [Knights of the Shield](../../lore/knights-of-the-shield.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On an altar behind a destructible wall in the [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum)
+- On an altar behind a destructible wall in the [Hhune Mausoleum](../../locations/hhune-mausoleum.md)
 
 ## Text
 
 [This old diary contains thousands of short entries describing the writer's doings in short, factual sentences. One entry catches your eye.]
 
-It was introduced to me as '[the Emperor](https://bg3.wiki/wiki/The_Emperor)'. Surprising. But its information was good; its ideas, brilliant. I'll not turn up my nose. A boon to the [Knights](https://bg3.wiki/wiki/Knights_of_the_Shield), I think.
+It was introduced to me as '[the Emperor](../../creatures/the-emperor.md)'. Surprising. But its information was good; its ideas, brilliant. I'll not turn up my nose. A boon to the [Knights](../../lore/knights-of-the-shield.md), I think.

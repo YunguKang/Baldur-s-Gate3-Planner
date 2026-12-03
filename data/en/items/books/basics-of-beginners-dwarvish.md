@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Horatius Drackt
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a [Backpack](https://bg3.wiki/wiki/Backpack) in the [Counting House](https://bg3.wiki/wiki/Counting_House) at X: -92 Y: -186
+- In a [Backpack](../other/backpack.md) in the [Counting House](../../locations/the-counting-house.md) at X: -92 Y: -186
 
 ## Text
 
 FORWARD
 
-It is with great pride I, Horatius Drackt, lifelong scholar of the [Dwarvish](https://bg3.wiki/wiki/Dwarf) culture, bring you this annotated and updated version of my classic manual. It has taken years of study and immersion to bring this comprehensive guide to [Dethek](https://forgottenrealms.fandom.com/wiki/Dethek) to your sitting rooms, and it is not a responsibility I take lightly - I'd refer you to my wife, Geirda, for evidence of my dedication, but she'd fob both of us with a pragmatic shrug. She often says my pursuit of Dethek is a waste of time, for nearly all dwarves speak the common tongue, and outsiders will never get the inflections right, anyway. I offer this humble tome as a tool to get you as far as any can toward that elusive goal. With great reverence I give you: Basics of Beginner's Dwarvish in its Seventh Edition.
+It is with great pride I, Horatius Drackt, lifelong scholar of the [Dwarvish](../../races/dwarf.md) culture, bring you this annotated and updated version of my classic manual. It has taken years of study and immersion to bring this comprehensive guide to [Dethek](https://forgottenrealms.fandom.com/wiki/Dethek) to your sitting rooms, and it is not a responsibility I take lightly - I'd refer you to my wife, Geirda, for evidence of my dedication, but she'd fob both of us with a pragmatic shrug. She often says my pursuit of Dethek is a waste of time, for nearly all dwarves speak the common tongue, and outsiders will never get the inflections right, anyway. I offer this humble tome as a tool to get you as far as any can toward that elusive goal. With great reverence I give you: Basics of Beginner's Dwarvish in its Seventh Edition.

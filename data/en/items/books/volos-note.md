@@ -17,12 +17,12 @@ uids:
 
 # Volo's Note
 
-A note from [Volo](https://bg3.wiki/wiki/Volo) informing the party of his temporarily leave.
+A note from [Volo](../../creatures/volo.md) informing the party of his temporarily leave.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Volo](https://bg3.wiki/wiki/Volo)
+- [Notes](../../lore/notes.md)
+- Author: [Volo](../../creatures/volo.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -30,7 +30,7 @@ A note from [Volo](https://bg3.wiki/wiki/Volo) informing the party of his tempor
 
 ## Where to find
 
-- At the start of [Act Three](https://bg3.wiki/wiki/Act_Three), this note can be found close to the spawning point in camp *[See Notes]*
+- At the start of [Act Three](../../quests/acts/act-three.md), this note can be found close to the spawning point in camp *[See Notes]*
 
 ## Text
 
@@ -44,4 +44,4 @@ Volothamp Geddarm"
 
 ## Notes
 
-- This note can only be obtained if the party did nothing which would result in [Volo](https://bg3.wiki/wiki/Volo) leaving camp during [Act One](https://bg3.wiki/wiki/Act_One) or [Act Two](https://bg3.wiki/wiki/Act_Two)
+- This note can only be obtained if the party did nothing which would result in [Volo](../../creatures/volo.md) leaving camp during [Act One](../../quests/acts/act-one.md) or [Act Two](../../quests/acts/act-two.md)

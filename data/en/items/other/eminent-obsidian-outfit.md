@@ -21,13 +21,13 @@ uids:
 
 # Eminent Obsidian Outfit
 
-**Eminent Obsidian Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Eminent Obsidian Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Black as volcanic glass and just as valuable, this ensemble would turn the eye of an entire court.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 30 gp

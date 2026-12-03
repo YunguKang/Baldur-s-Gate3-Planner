@@ -33,8 +33,8 @@ This long, slender mushroom is named both for its resemblance to an oversized hu
 ## Where to find
 
 - Sold by the following merchants at higher character levels:
-  - [Auntie Ethel](../../creatures/auntie-ethel.md) at the [Riverside Teahouse](../../locations/sunlit-wetlands.md) in the [Wilderness](https://bg3.wiki/wiki/Wilderness)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-  - [Omeluum](../../creatures/omeluum.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
-- On the First floor (Greenhouse) and in the basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](../../locations/underdark.md)
+  - [Auntie Ethel](../../creatures/auntie-ethel.md) at the [Riverside Teahouse](../../locations/sunlit-wetlands.md) in the [Wilderness](../../locations/wilderness.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Omeluum](../../creatures/omeluum.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Popper](../../creatures/popper.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
+- On the First floor (Greenhouse) and in the basement of the [Arcane Tower](../../locations/arcane-tower.md) in the [Underdark](../../locations/underdark.md)

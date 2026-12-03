@@ -23,13 +23,13 @@ uids:
 
 # Rotten Waterdhavian Cheese Wedge
 
-A **Rotten Waterdhavian Cheese Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+A **Rotten Waterdhavian Cheese Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 Hard as a rock, green, and smelly, this cheese is more hazard than food.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -38,15 +38,15 @@ Hard as a rock, green, and smelly, this cheese is more hazard than food.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
@@ -54,13 +54,13 @@ Duration: 10 turns
 
 # Variant
 
-A **Rotten Waterdhavian Cheese Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions). It has 1 Hit Point.
+A **Rotten Waterdhavian Cheese Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md). It has 1 Hit Point.
 
 A single white worm wriggles through this cheese wedge.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -69,15 +69,15 @@ A single white worm wriggles through this cheese wedge.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
@@ -85,6 +85,6 @@ Duration: 10 turns
 
 ## Notes
 
-- Named after [Waterdeep](https://bg3.wiki/wiki/Waterdeep)
+- Named after [Waterdeep](../../locations/waterdeep.md)
 - See also:
-  - [Waterdhavian Cheese Wedge](https://bg3.wiki/wiki/Waterdhavian_Cheese_Wedge)
+  - [Waterdhavian Cheese Wedge](../consumables/waterdhavian-cheese-wedge.md)

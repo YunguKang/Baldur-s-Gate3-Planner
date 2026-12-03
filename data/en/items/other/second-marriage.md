@@ -18,13 +18,13 @@ uids:
 
 # Second Marriage
 
-**Second Marriage** is a wand that can be used to summon [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) as an undead thrall.
+**Second Marriage** is a wand that can be used to summon [Connor Vinderblad](../../creatures/connor-vinderblad.md) as an undead thrall.
 
 Clumps of hair and flesh stick out from the twisted roots that make up the shaft of this wand. 'Connor' is scratched into the surface.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.45 kg (0.9 lb)
 - Price: 100 gp
@@ -32,15 +32,15 @@ Clumps of hair and flesh stick out from the twisted roots that make up the shaft
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- **[Second Marriage](https://bg3.wiki/wiki/Second_Marriage_(class_action)) (Action)**: Summon the remains of [Mayrina's](https://bg3.wiki/wiki/Mayrina) [husband](https://bg3.wiki/wiki/Connor_Vinderblad).
+- **[Second Marriage](../../features/actions/second-marriage-class-action.md) (Action)**: Summon the remains of [Mayrina's](../../creatures/mayrina.md) [husband](../../creatures/connor-vinderblad.md).
 
 ## Where to find
 
-- Transformed from [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce) when it is first used to 'resurrect' Connor at the conclusion of [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- Transformed from [Bitter Divorce](bitter-divorce.md) when it is first used to 'resurrect' Connor at the conclusion of [Save Mayrina](../../quests/save-mayrina.md)
 
 ## Notes
 
 - Connor can be re-summoned indefinitely, even if he is killed before the summons duration expires.
-- The transformation of Bitter Divorce to this wand is conditional. Refer to the notes on [its page](https://bg3.wiki/wiki/Bitter_Divorce) for more details.
+- The transformation of Bitter Divorce to this wand is conditional. Refer to the notes on [its page](bitter-divorce.md) for more details.

@@ -38,7 +38,7 @@ A spellcaster who cannot maintain their spells is about as useful as a chocolate
 
 ## Condition: Elixir of Peerless Focus
 
-**[Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus_(condition))**
+**[Elixir of Peerless Focus](../../conditions/elixir-of-peerless-focus-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

@@ -17,7 +17,7 @@ uids:
 
 # Worn Shoes
 
-**Worn Shoes** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Worn Shoes** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Newly repaired soles and a lick of polish can't hide the fact that these shoes have been nearly worn through.
 
@@ -31,4 +31,4 @@ Newly repaired soles and a lick of polish can't hide the fact that these shoes h
 
 ## Where to find
 
-- Available only to [Astarion](https://bg3.wiki/wiki/Astarion) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he remains a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)
+- Available only to [Astarion](../../creatures/astarion.md) in the [epilogue](../../quests/acts/epilogue.md) if he remains a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)

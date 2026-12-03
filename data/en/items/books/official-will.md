@@ -20,15 +20,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Felix Farrahd](https://bg3.wiki/wiki/Felix_Farrahd)
+- [Books](../../lore/books.md)
+- Author: [Felix Farrahd](../../creatures/felix-farrahd.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In the grave of R. Sandryl in the [Lower City](https://bg3.wiki/wiki/Lower_City) [Graveyard](https://bg3.wiki/wiki/Graveyard) at X: 5 Y: 15
+- In the grave of R. Sandryl in the [Lower City](../../locations/lower-city.md) [Graveyard](https://bg3.wiki/wiki/Graveyard) at X: 5 Y: 15
 
 ## Text
 

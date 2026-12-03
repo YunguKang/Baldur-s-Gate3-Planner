@@ -31,4 +31,4 @@ Thanks to the finger's vast size, each spot of fungus, mud, and flesh stuck bene
 
 ## Where to find
 
-- Sold by various [merchants](../../core-rules/traders.md) throughout the game, including (but not limited to) [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, including (but not limited to) [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

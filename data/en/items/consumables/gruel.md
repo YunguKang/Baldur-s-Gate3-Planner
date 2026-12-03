@@ -20,14 +20,14 @@ uids:
 
 # Gruel
 
-**Gruel** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Gruel** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 This watery sludge slowly drips off your spoon.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 1
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 1
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -36,19 +36,19 @@ This watery sludge slowly drips off your spoon.
 
 ### Effect
 
-- Restores 3d4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- Restores 3d4 [Hit Points](../../core-rules/hit-points.md)
 - Has no resource cost when used in combat
 
 ## Where to find
 
-- Given by [Okta](https://bg3.wiki/wiki/Okta) in the [Hollow](https://bg3.wiki/wiki/Druid_Grove)
+- Given by [Okta](../../creatures/okta.md) in the [Hollow](../../locations/emerald-grove.md)
 
 ## Notes
 
 - It is possible to obtain multiple portions of gruel by having another character speak to Okta.
-- Having the same character use [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) and speaking to Okta again prompts the initial dialogue but does not award an extra portion.
-- A special dialogue option which results in two portions is available to [halflings](https://bg3.wiki/wiki/Halfling) and characters disguised as halflings.
+- Having the same character use [Disguise Self](../../spells/level-1/disguise-self.md) and speaking to Okta again prompts the initial dialogue but does not award an extra portion.
+- A special dialogue option which results in two portions is available to [halflings](../../races/halfling.md) and characters disguised as halflings.
 
 ## Bugs
 
-- This item does not cost any [action](https://bg3.wiki/wiki/Action) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](https://bg3.wiki/wiki/Healing) for a full list of such items.
+- This item does not cost any [action](../../core-rules/resources.md) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](../../core-rules/healing.md) for a full list of such items.

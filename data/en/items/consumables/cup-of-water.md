@@ -20,13 +20,13 @@ uids:
 
 # Cup of Water
 
-**Cup of Water** is a [Consumable](https://bg3.wiki/wiki/Consumables). It restores [Hit Points](https://bg3.wiki/wiki/Hit_Points) when consumed.
+**Cup of Water** is a [Consumable](consumables.md). It restores [Hit Points](../../core-rules/hit-points.md) when consumed.
 
 Because one can't live on ale alone.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -35,15 +35,15 @@ Because one can't live on ale alone.
 
 ### Effect
 
-- Restores 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- Restores 1d4 [Hit Points](../../core-rules/hit-points.md)
 - Has no resource cost when used in combat
 
 ## Where to find
 
 - Around the game as set dressing and random loot
-- On a table next to [Abdirak](https://bg3.wiki/wiki/Abdirak) in [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 330 Y: 22
-- On a table in the first room of the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) basement at X: 775 Y: 1171
+- On a table next to [Abdirak](../../creatures/abdirak.md) in [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 330 Y: 22
+- On a table in the first room of the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) basement at X: 775 Y: 1171
 
 ## Bugs
 
-- This item does not cost any [action](https://bg3.wiki/wiki/Action) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](https://bg3.wiki/wiki/Healing) for a full list of such items.
+- This item does not cost any [action](../../core-rules/resources.md) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](../../core-rules/healing.md) for a full list of such items.

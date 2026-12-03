@@ -15,24 +15,24 @@ wiki_categories:
 
 # Stuffed Bear (Faded)
 
-A **Stuffed Bear** is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous#Clutter) Item found in various locations in the world.
+A **Stuffed Bear** is a [Miscellaneous](miscellaneous.md) Item found in various locations in the world.
 
 This bear - oft-torn and repaired - seems one good squeeze away from crumbling into mouldered stuffing and threadbare patchwork.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In various locations in [Act One](https://bg3.wiki/wiki/Act_One), including in the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) and the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
+- In various locations in [Act One](../../quests/acts/act-one.md), including in the [Dank Crypt](../../locations/overgrown-ruins.md) and the [Blighted Village](../../meta/blighted-village.md)
 
 ## Notes
 
-- This an alternate texture version of the [Stuffed Bear](https://bg3.wiki/wiki/Stuffed_Bear).
+- This an alternate texture version of the [Stuffed Bear](stuffed-bear.md).
 - See also:
-  - [Fuzzy](https://bg3.wiki/wiki/Fuzzy)
-  - [Lukasz](https://bg3.wiki/wiki/Lukasz)
+  - [Fuzzy](fuzzy.md)
+  - [Lukasz](lukasz.md)

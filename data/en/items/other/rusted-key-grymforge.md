@@ -17,9 +17,9 @@ uids:
 
 # Rusted Key (Grymforge)
 
-Rusted Key (Grymforge) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Rusted Key (Grymforge) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
-A heavy old key, marked with a purple ring - [Shar's](https://bg3.wiki/wiki/Shar) symbol.
+A heavy old key, marked with a purple ring - [Shar's](../../creatures/shar.md) symbol.
 
 ## Properties
 
@@ -31,7 +31,7 @@ A heavy old key, marked with a purple ring - [Shar's](https://bg3.wiki/wiki/Shar
 
 ## Where to find
 
-- Next to an altar on the upper floor of the building directly east of [Grymforge](https://bg3.wiki/wiki/Grymforge) Docks X: -576 Y: 375
+- Next to an altar on the upper floor of the building directly east of [Grymforge](../../locations/grymforge.md) Docks X: -576 Y: 375
 
 ## Usage
 

@@ -14,13 +14,13 @@ wiki_categories:
 
 # Larethian
 
-**Larethian** is a book on the deity [Corellon Larethian](https://bg3.wiki/wiki/Corellon_Larethian), the elf god of art and magic.
+**Larethian** is a book on the deity [Corellon Larethian](../../creatures/corellon-larethian.md), the elf god of art and magic.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Palmer Junisugga
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,8 +28,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6545 Y: 2928
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 100 Y: -25
+- In the [House of Hope](../../locations/house-of-hope.md) at X: -6545 Y: 2928
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 100 Y: -25
 
 ## Text
 

@@ -18,13 +18,13 @@ uids:
 
 # Night-Night, Pirate Ship
 
-**Night-Night, Pirate Ship** is a nursery rhyme about [Umberlee](https://bg3.wiki/wiki/Umberlee).
+**Night-Night, Pirate Ship** is a nursery rhyme about [Umberlee](../../creatures/umberlee.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Umberlee](https://bg3.wiki/wiki/Church_of_Umberlee)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,8 +33,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale) at X: -166 Y: -67
-- On the first floor of [Lora's Home](https://bg3.wiki/wiki/Lora%27s_House) at X: -65 Y: -94
+- In the [Chromatic Scale](../../locations/chromatic-scale.md) at X: -166 Y: -67
+- On the first floor of [Lora's Home](../../locations/loras-house.md) at X: -65 Y: -94
 
 ## Text
 

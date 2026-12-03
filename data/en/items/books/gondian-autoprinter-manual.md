@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: -1024 Y: 1023
+- In the basement of [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: -1024 Y: 1023
 
 ## Text
 

@@ -14,15 +14,15 @@ wiki_categories:
 
 # Strongbox
 
-> See also: [Safe](https://bg3.wiki/wiki/Safe)
+> See also: [Safe](../../disambiguation/safe.md)
 
-**Strongbox** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout [Act Three](https://bg3.wiki/wiki/Act_Three) of the game. Usually contains valuable items and requires DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to lockpick.
+**Strongbox** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout [Act Three](../../quests/acts/act-three.md) of the game. Usually contains valuable items and requires DC 15 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md) to lockpick.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 
 ## Where to find
 
-Found throughout [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+Found throughout [Act Three](../../quests/acts/act-three.md) of the game.

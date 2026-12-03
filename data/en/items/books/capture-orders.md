@@ -17,13 +17,13 @@ uids:
 
 # Capture Orders
 
-**Capture Orders** is a letter from a cultist of the [Absolute](https://bg3.wiki/wiki/Absolute) recommending killing [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) for being a bit too crazy.
+**Capture Orders** is a letter from a cultist of the [Absolute](../../unsorted/absolute.md) recommending killing [Aelis Siryasius](../../creatures/aelis-siryasius.md) for being a bit too crazy.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the corpse of a Cultist in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) at X: -116 Y: 834
+- On the corpse of a Cultist in the [Lower City Sewers](../../locations/lower-city-sewers.md) at X: -116 Y: 834
 
 ## Text
 
-The wizard is a lunatic who already murdered one of his close [companions](https://bg3.wiki/wiki/Sarin) out of sheer paranoia. It is likely none would believe his tale of the [tadpoles](https://bg3.wiki/wiki/Mind_Flayer_Tadpole), no matter what truth we saw.
+The wizard is a lunatic who already murdered one of his close [companions](../../creatures/sarin.md) out of sheer paranoia. It is likely none would believe his tale of the [tadpoles](../../creatures/mind-flayer-tadpole.md), no matter what truth we saw.
 
-But end him all the same. [Orin](https://bg3.wiki/wiki/Orin) will brook no failure when we are so close, and even so lost a soul will make a fine offering to our [Lord](https://bg3.wiki/wiki/Bhaal).
+But end him all the same. [Orin](../../creatures/orin.md) will brook no failure when we are so close, and even so lost a soul will make a fine offering to our [Lord](../../creatures/bhaal.md).

@@ -17,11 +17,11 @@ uids:
 
 # Prayer to Tempus
 
-**Prayer to Tempus** is a written prayer to [Tempus](https://bg3.wiki/wiki/Deities), also known as Foehammer and Lord of Battles.
+**Prayer to Tempus** is a written prayer to [Tempus](../../lore/deities.md), also known as Foehammer and Lord of Battles.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -29,7 +29,7 @@ uids:
 
 ## Where to find
 
-- [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) X: 110 Y: -13
+- [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) X: 110 Y: -13
 
 ## Text
 

@@ -24,8 +24,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Grimlark](https://bg3.wiki/wiki/Grimlark)
+- [Notes](../../lore/notes.md)
+- Author: [Grimlark](../../creatures/grimlark.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -33,15 +33,15 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), on a backtrack on the path towards the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) docks, at X: -87 Y: 1057
+- In the [Undercity Ruins](../../locations/undercity-ruins.md), on a backtrack on the path towards the [Morphic Pool](../../locations/morphic-pool.md) docks, at X: -87 Y: 1057
 
 ## Text
 
-I is for [Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), Bhaalspawn fighter-mage
+I is for [Illasera](../../creatures/echo-of-illasera.md), Bhaalspawn fighter-mage
 
-J is for [Jergal](https://bg3.wiki/wiki/Jergal), exhaused by age
+J is for [Jergal](../../creatures/jergal.md), exhaused by age
 
 ## Notes
 
 - See also:
-  - [Grimlark Verses](https://bg3.wiki/wiki/Grimlark_Verses)
+  - [Grimlark Verses](../../unsorted/grimlark-verses.md)

@@ -38,7 +38,7 @@ Instantly upon inhaling this elixir, your abdomen seems to swell, and the muscle
 
 ## Condition: Elixir of The Colossus
 
-**[Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition))**
+**[Elixir of The Colossus](../../conditions/elixir-of-the-colossus-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

@@ -38,7 +38,7 @@ Gazing through the glass bottle, everything seems shrunken and contracted - almo
 
 ## Condition: Coated in Oil of Diminution
 
-**[Coated in Oil of Diminution](https://bg3.wiki/wiki/Coated_in_Oil_of_Diminution)**
+**[Coated in Oil of Diminution](../../conditions/coated-in-oil-of-diminution.md)**
 
 Duration: 10 turns
 
@@ -46,7 +46,7 @@ Duration: 10 turns
 
 ## Condition: Reduced
 
-**[Reduced](https://bg3.wiki/wiki/Reduced)**
+**[Reduced](../../conditions/reduced.md)**
 
 Duration: 2 turns
 

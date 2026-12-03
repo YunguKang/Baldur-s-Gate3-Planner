@@ -18,13 +18,13 @@ uids:
 
 # Arrow of Darkness
 
-Arrow of Darkness is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+Arrow of Darkness is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Black as the Styx, beautiful as a starless night.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -33,7 +33,7 @@ Black as the Styx, beautiful as a starless night.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage
   - Range: 18 m (60 ft)
@@ -41,23 +41,23 @@ Black as the Styx, beautiful as a starless night.
 
 ## Area: Darkness
 
-**[Darkness](https://bg3.wiki/wiki/Darkness_(cloud))**Duration: 3 turnsAoE: 3 m (10 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Blinded **[Blinded](https://bg3.wiki/wiki/Blinded)**Duration: Whilst on surface • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+**[Darkness](../../core-rules/surfaces/darkness-cloud.md)**Duration: 3 turnsAoE: 3 m (10 ft) Radius A shroud of magical darkness that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of the darkness. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## Where to find
 
-- Sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
+- Sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
   - Act I
-    - [Arron](https://bg3.wiki/wiki/Arron) and [Dammon](https://bg3.wiki/wiki/Dammon) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove)
-    - [Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+    - [Arron](../../creatures/arron.md) and [Dammon](../../creatures/dammon.md) in the [Druid Grove](../../locations/emerald-grove.md)
+    - [Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
   - Act II
-    - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) and [Quatermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-    - [Dammon](https://bg3.wiki/wiki/Dammon) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-    - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) and on the Main Floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+    - [Barcus Wroot](../../creatures/barcus-wroot.md) and [Quatermaster Talli](../../creatures/talli.md) at the [Last Light Inn](../../locations/last-light-inn.md)
+    - [Dammon](../../creatures/dammon.md) at the [Last Light Inn](../../locations/last-light-inn.md)
+    - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) and on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
   - Act III
-    - [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington General](https://bg3.wiki/wiki/Rivington_General)
-    - [Fytz](https://bg3.wiki/wiki/Fytz) in the [Lower City](https://bg3.wiki/wiki/Lower_City) by the Lower City Central Wall waypoint
+    - [Exxvikyap](../../creatures/exxvikyap.md) in [Rivington General](../../locations/rivington-general.md)
+    - [Fytz](../../creatures/fytz.md) in the [Lower City](../../locations/lower-city.md) by the Lower City Central Wall waypoint
 - Occasionally carried by enemies who use ranged weapons
 
 ## Notes
 
-- Shooting this arrow does not end [Invisibility](https://bg3.wiki/wiki/Invisible) or [Hiding](https://bg3.wiki/wiki/Hiding), even if it deals damage.
+- Shooting this arrow does not end [Invisibility](../../conditions/invisible.md) or [Hiding](../../conditions/hiding.md), even if it deals damage.

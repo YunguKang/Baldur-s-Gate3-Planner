@@ -18,13 +18,13 @@ uids:
 
 # Hellish Landscape
 
-**Hellish Landscape** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Hellish Landscape** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Savaage strokes of the brush depict the city of [Elturel](https://bg3.wiki/wiki/Elturel) as it was dragged into [Hell](https://bg3.wiki/wiki/Avernus), Fearsome [Zariel's](https://bg3.wiki/wiki/Zariel) dark wings blot out the waxy light of the Companion.
+Savaage strokes of the brush depict the city of [Elturel](../../lore/elturel.md) as it was dragged into [Hell](../../locations/avernus.md), Fearsome [Zariel's](../../creatures/zariel.md) dark wings blot out the waxy light of the Companion.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 45 gp

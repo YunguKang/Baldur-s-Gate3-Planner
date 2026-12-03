@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Melodia Thorm](https://bg3.wiki/wiki/Melodia_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Melodia Thorm](../../creatures/melodia-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In an opulent chest in [Ketheric's Room](https://bg3.wiki/wiki/Moonrise_Towers#Ketheric's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -168 Y: -172
+- In an opulent chest in [Ketheric's Room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -168 Y: -172
 
 ## Usage
 
-- Reading the letter grants the [To Have Loved and Lost](https://bg3.wiki/wiki/Sage#To_Have_Loved_and_Lost) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
-- Reading the letter grants the [Ketheric's Loss](https://bg3.wiki/wiki/Noble#Ketheric's_Loss) inspiration to party members with the [Noble](https://bg3.wiki/wiki/Noble) background.
+- Reading the letter grants the [To Have Loved and Lost](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background.
+- Reading the letter grants the [Ketheric's Loss](../../backgrounds/noble.md) inspiration to party members with the [Noble](../../backgrounds/noble.md) background.
 
 ## Text
 
@@ -47,11 +47,11 @@ I know my time is drawing near.
 
 I don't want to leave you. I don't want to leave our little girl. But I'm not writing to lament our lot. It's ours and no other's.
 
-Though the [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement) is dark, I know Our [Lady's](https://bg3.wiki/wiki/Sel%C3%BBne) light will find me even there.
+Though the [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement) is dark, I know Our [Lady's](../../creatures/selune.md) light will find me even there.
 
 I will see her shining spires and walk the silver gardens we've both dreamt of. I go to my reward - and leave quite a task to you yet, my heart.
 
-[Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) light shines bright in our little one, but she will need a guide to keep on her path. I have no doubt that she will keep you on yours.
+[Selûne's](../../creatures/selune.md) light shines bright in our little one, but she will need a guide to keep on her path. I have no doubt that she will keep you on yours.
 
 It is the same path - our Lady's path - and one day I know it will bring you both back to me.
 

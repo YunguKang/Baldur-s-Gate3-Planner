@@ -24,14 +24,14 @@ uids:
 
 # Postmaster Shipment Enquiry
 
-**Postmaster Shipment Enquiry** is a letter from [Danzo Arkwright](https://bg3.wiki/wiki/Danzo_Arkwright) to [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow). This note can be found in a bundle of letters related to the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters).
+**Postmaster Shipment Enquiry** is a letter from [Danzo Arkwright](../../creatures/danzo-arkwright.md) to [Roah Moonglow](../../creatures/roah-moonglow.md). This note can be found in a bundle of letters related to the quest [Find the Missing Letters](../../quests/find-the-missing-letters.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Danzo Arkwright](https://bg3.wiki/wiki/Danzo_Arkwright)
+- [Notes](../../lore/notes.md)
+- Author: [Danzo Arkwright](../../creatures/danzo-arkwright.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -40,23 +40,23 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Inside a [Bundle of Letters (envelope)](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope)) on the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -45 Y: -4
+- Inside a [Bundle of Letters (envelope)](bundle-of-letters-envelope.md) on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -45 Y: -4
 
 ## Text
 
-- *If the [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox) was not delivered to [Zarys](https://bg3.wiki/wiki/Zarys) during Act One* (UID `S_WYR_Posthouse_MissingLetter1_Opened` / UUID `e925ac28-b36e-4281-80f0-3dc1b94b726e`):
+- *If the [Caravan Strongbox](../other/caravan-strongbox.md) was not delivered to [Zarys](../../creatures/zarys.md) during Act One* (UID `S_WYR_Posthouse_MissingLetter1_Opened` / UUID `e925ac28-b36e-4281-80f0-3dc1b94b726e`):
 
 For the special and direct attention of Roah Moonglow ONLY
 
-Look, Roah. You city [Zhent](https://bg3.wiki/wiki/Zhentarim) have always been consumate professionals to me, so I don't understand why the [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) cell is so useless. I was supposed to receive several items from them a few days ago but have heard absolutely nothing. Could you put out some feelers? [Zarys](https://bg3.wiki/wiki/Zarys) doesn't answer my correspondence anymore.<br>-Danzo
+Look, Roah. You city [Zhent](../../lore/zhentarim.md) have always been consumate professionals to me, so I don't understand why the [Waukeen's Rest](../../locations/waukeens-rest.md) cell is so useless. I was supposed to receive several items from them a few days ago but have heard absolutely nothing. Could you put out some feelers? [Zarys](../../creatures/zarys.md) doesn't answer my correspondence anymore.<br>-Danzo
 
 ---
 
-- *If the Caravan Strongbox with the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) was delivered to Zarys during Act One* (UID `S_WYR_Posthouse_MissingLetter1_Opened` / UUID `e925ac28-b36e-4281-80f0-3dc1b94b726e`):
+- *If the Caravan Strongbox with the [Iron Flask](../consumables/iron-flask.md) was delivered to Zarys during Act One* (UID `S_WYR_Posthouse_MissingLetter1_Opened` / UUID `e925ac28-b36e-4281-80f0-3dc1b94b726e`):
 
 For the special and direct attention of Roah Moonglow ONLY
 
-Look, far be it from me to question Zhent directives - but you can't just take from every arrival without consulting me first. That Iron Flask you skimmed from the last shipment was *exceptionally* valuable, and we've lost the [Vanthampurs](https://bg3.wiki/wiki/Vanthampur) as clients for good now. If you just give me a warning first, I can smooth this sort of thing over.
+Look, far be it from me to question Zhent directives - but you can't just take from every arrival without consulting me first. That Iron Flask you skimmed from the last shipment was *exceptionally* valuable, and we've lost the [Vanthampurs](../../disambiguation/vanthampur.md) as clients for good now. If you just give me a warning first, I can smooth this sort of thing over.
 
 - Danzo
 
@@ -65,5 +65,5 @@ PS. Be *careful* with that Iron Flask. There was something about it - felt like 
 ## Notes
 
 - See also:
-  - [Anonymous letter](https://bg3.wiki/wiki/Anonymous_letter_(Sword_Coast_Couriers))
-  - [Letter about Taxes](https://bg3.wiki/wiki/Letter_about_Taxes)
+  - [Anonymous letter](anonymous-letter-sword-coast-couriers.md)
+  - [Letter about Taxes](letter-about-taxes.md)

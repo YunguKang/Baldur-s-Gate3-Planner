@@ -23,13 +23,13 @@ uids:
 
 # Wooden Crate (Emerald Enclave)
 
-**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Crate** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 The symbol of a proud stag is burned into the side of this crate.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -38,7 +38,7 @@ The symbol of a proud stag is burned into the side of this crate.
 
 ## Where to find
 
-- Scattered around inside the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) and [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) in [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) as set-dressing and containers for loot
+- Scattered around inside the [Inner Sanctum](../../locations/inner-sanctum.md) and [Secluded Chamber](../../locations/the-hollow.md) in [Emerald Grove](../../locations/emerald-grove.md) as set-dressing and containers for loot
 
 ## Notes
 

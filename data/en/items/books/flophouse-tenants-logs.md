@@ -17,13 +17,13 @@ uids:
 
 # Flophouse Tenants Logs
 
-**Flophouse Tenants Logs** is a list of tenants in [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse).
+**Flophouse Tenants Logs** is a list of tenants in [Fraygo's Flophouse](../../locations/fraygos-flophouse.md).
 
 A list of current tenants.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,31 +32,31 @@ A list of current tenants.
 
 ## Where to find
 
-- In [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) at X: -20 Y: 73
+- In [Fraygo's Flophouse](../../locations/fraygos-flophouse.md) at X: -20 Y: 73
 
 ## Text
 
 [Scrawled records of guests cover pages stained with ink, grease, and gods-know what else.]
 
-Name: [Bernyr](https://bg3.wiki/wiki/Bernyr)
+Name: [Bernyr](../../creatures/bernyr.md)
 
 Stay: Indefinite
 
 Paid 'til: tenday hence
 
-Name: [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind)
+Name: [Ffion Goldgrind](../../creatures/ffion-goldgrind.md)
 
 Stay: One Month
 
 Paid 'til: **TENDAY LATE!**
 
-Name: [Grishka](https://bg3.wiki/wiki/Griska)
+Name: [Grishka](../../creatures/griska.md)
 
 Stay: Unsure
 
 Paid 'til: five nights hence
 
-Name: [Rosanna](https://bg3.wiki/wiki/Rosanna)
+Name: [Rosanna](../../creatures/rosanna.md)
 
 Stay: "Short as bloody possible"
 

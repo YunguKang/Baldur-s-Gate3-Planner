@@ -17,9 +17,9 @@ uids:
 
 # Selûnite Key
 
-Selûnite Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Selûnite Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
-This pure silver key was found on the corpse of a worshipper of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+This pure silver key was found on the corpse of a worshipper of [Selûne](../../creatures/selune.md).
 
 ## Properties
 
@@ -31,7 +31,7 @@ This pure silver key was found on the corpse of a worshipper of [Selûne](https:
 
 ## Where to find
 
-- Carried by a skeleton at [The Selûnite Outpost](https://bg3.wiki/wiki/Underdark#Selûnite_Outpost) at X: 153 Y: 222
+- Carried by a skeleton at [The Selûnite Outpost](../../locations/underdark.md) at X: 153 Y: 222
 
 ## Usage
 

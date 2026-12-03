@@ -17,14 +17,14 @@ uids:
 
 # Letter from Orin
 
-**Letter from Orin** is a letter from Orin to [Gozz](https://bg3.wiki/wiki/Jaheira_(doppelganger)) to disguise as [Jaheira](https://bg3.wiki/wiki/Jaheira) to recruit [Minsc](https://bg3.wiki/wiki/Minsc).
+**Letter from Orin** is a letter from Orin to [Gozz](../../creatures/jaheira-doppelganger.md) to disguise as [Jaheira](../../creatures/jaheira.md) to recruit [Minsc](../../creatures/minsc.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -34,6 +34,6 @@ A plain, unadorned note.
 
 The Stone Lord's skull echoes with absence, and the tadpole alone is not enough to fill it. Take on the crone's dust-pocked form and fill his thoughts with old adventures, so that he might smile sweetly while he slaughters for us.
 
-And do **not** pulp [the rodent](https://bg3.wiki/wiki/Boo). If its chittering gives the Stone Lord pause, then set it aside for me - so that we might give the great hero a final meal when his work is done.
+And do **not** pulp [the rodent](../../creatures/boo.md). If its chittering gives the Stone Lord pause, then set it aside for me - so that we might give the great hero a final meal when his work is done.
 
 -Orin

@@ -34,4 +34,4 @@ A sour, unappetising mushroom, the Bullywug Trumpet is found anywhere dark and d
 
 - Commonly in the underground and [Underdark](../../locations/underdark.md)
 - In the [Enclave Library](../../locations/inner-sanctum.md)
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

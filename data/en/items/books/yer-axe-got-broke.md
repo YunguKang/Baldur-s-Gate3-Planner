@@ -17,13 +17,13 @@ uids:
 
 # Yer Axe Got Broke!
 
-Yer Axe Got Broke! is a common [Note](https://bg3.wiki/wiki/Notes).
+Yer Axe Got Broke! is a common [Note](../../lore/notes.md).
 
 A barely legible ditty is scrawled across this ale-stained, ragged sheet of paper
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A barely legible ditty is scrawled across this ale-stained, ragged sheet of pape
 
 ## Where to find
 
-- By the bench in the library near [Minthara's](https://bg3.wiki/wiki/Minthara) command post in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 326 Y: 19
+- By the bench in the library near [Minthara's](../../creatures/minthara.md) command post in the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 326 Y: 19
 
 ## Text
 
@@ -41,8 +41,8 @@ Yer whips don't sting, yer priests all croaked
 
 Show yer face and we'll take yer eyes
 
-Then chop you down to [goblin](https://bg3.wiki/wiki/Goblin) size
+Then chop you down to [goblin](../../races/goblin.md) size
 
-The [Absolute](https://bg3.wiki/wiki/Absolute) will make you kneel
+The [Absolute](../../unsorted/absolute.md) will make you kneel
 
 Beg and grovel, bleed and squeal

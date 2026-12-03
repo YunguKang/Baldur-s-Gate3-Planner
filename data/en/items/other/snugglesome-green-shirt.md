@@ -21,13 +21,13 @@ uids:
 
 # Snugglesome Green Shirt
 
-**Snugglesome Green Shirt** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Snugglesome Green Shirt** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Soft and green and ideal for a good sleep under the stars.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp

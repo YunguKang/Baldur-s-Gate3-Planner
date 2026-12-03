@@ -21,13 +21,13 @@ uids:
 
 # Solemnity Outfit in Gold Medallions
 
-**Solemnity Outfit in Gold Medallions** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Solemnity Outfit in Gold Medallions** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 One of master Figaro's collection pieces, this outfit maintains the poise and grace of the wearer. Honestly, it elevates it considerably. Bad poise becomes competent poise. Competent becomes strong. Strong becomes spiffing.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

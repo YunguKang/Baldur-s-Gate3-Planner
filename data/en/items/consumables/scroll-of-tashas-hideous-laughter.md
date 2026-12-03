@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Tasha's Hideous Laughter
 
-**Scroll of Tasha's Hideous Laughter** is a single-use scroll that allows the user to cast [Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter) as an action.
+**Scroll of Tasha's Hideous Laughter** is a single-use scroll that allows the user to cast [Tasha's Hideous Laughter](../../spells/level-1/tashas-hideous-laughter.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,22 +31,22 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter) on a creature of 5 [Intelligence](https://bg3.wiki/wiki/Intelligence) or more
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Inflicts [Hideous Laughter](../../conditions/hideous-laughter.md) on a creature of 5 [Intelligence](../../core-rules/abilities/intelligence.md) or more
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Hideous Laughter
 
-**[Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter)**
+**[Hideous Laughter](../../conditions/hideous-laughter.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
 - At the end of its turn or when it takes damage, the entity can try to shake off the effect.
 
 ## Where to find

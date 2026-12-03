@@ -17,14 +17,14 @@ uids:
 
 # Blood Bank Log
 
-**Blood Bank Log** is a [book](https://bg3.wiki/wiki/Book) that records the blood and other fluids removed from visitors to the [House of Healing](https://bg3.wiki/wiki/House_of_Healing).
+**Blood Bank Log** is a [book](https://bg3.wiki/wiki/Book) that records the blood and other fluids removed from visitors to the [House of Healing](../../locations/house-of-healing.md).
 
 Crimson fingerprints mar this catalogue of donors to Reithwin's blood bank.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -44,7 +44,7 @@ Adendum the Second: You will use either the term 'donor' or 'vessel' when descri
 
 Name: [REDACTED]
 
-Race: [Half-Elf](https://bg3.wiki/wiki/Half-Elf)
+Race: [Half-Elf](../../races/half-elf.md)
 
 Occupation: Farmer
 
@@ -56,7 +56,7 @@ Notes: Cadaver dumped in canal
 
 Name: [REDACTED]
 
-Race: [Human](https://bg3.wiki/wiki/Human)
+Race: [Human](../../races/human.md)
 
 Occupation: Unknown
 
@@ -68,7 +68,7 @@ Notes: Refused toll payment. Cadaver cremated after extraction.
 
 Name: UNKNOWN
 
-Race: [Ogre](https://bg3.wiki/wiki/Ogre)
+Race: [Ogre](../../races/ogre.md)
 
 Occupation:
 
@@ -76,10 +76,10 @@ Cause of Death: Fatal wounds to skull and torso
 
 Extraction fluid: Blood
 
-Notes: Corpse confiscated by [Balthazar](https://bg3.wiki/wiki/Balthazar)
+Notes: Corpse confiscated by [Balthazar](../../creatures/balthazar.md)
 
 [The list continues for many pages.]
 
 ## Notes
 
-- "MT" is likely [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm).
+- "MT" is likely [Malus Thorm](../../creatures/malus-thorm.md).

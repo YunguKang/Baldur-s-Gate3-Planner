@@ -17,13 +17,13 @@ uids:
 
 # The Most Holy Sermons of Lashbearer Catrine
 
-**The Most Holy Sermons of Lashbearer Catrine** is a collection of sermons by Catrine, the predecessor of [Father Lorgan](https://bg3.wiki/wiki/Lorgan) of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple). The sermons are in service of [Ilmater](https://bg3.wiki/wiki/Ilmater), also known as The Broken God.
+**The Most Holy Sermons of Lashbearer Catrine** is a collection of sermons by Catrine, the predecessor of [Father Lorgan](../../creatures/lorgan.md) of the [Open Hand Temple](../../locations/open-hand-temple.md). The sermons are in service of [Ilmater](../../creatures/ilmater.md), also known as The Broken God.
 
 A memoirs by Father Lorgan's predecessor.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Catrine
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ A memoirs by Father Lorgan's predecessor.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -79 Y: -13
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -79 Y: -13
 
 ## Text
 
-[The collected sermons of Lashbearer Catrine, commissioned on her ascension from Open Hand Temple High Priest to the House of the [Broken God's](https://bg3.wiki/wiki/Ilmater) Revered Mistress.]
+[The collected sermons of Lashbearer Catrine, commissioned on her ascension from Open Hand Temple High Priest to the House of the [Broken God's](../../creatures/ilmater.md) Revered Mistress.]
 
 Oh, piteous tormented, we live in wretched times. So eager is our populace to beg succour from the city's teat, and so readily is such succour available, that our Broken God is seldom lamented to. The weeping of the fetid masses should fail righteously onto the blood-burned ears of Ilmater, not into the hands of useless bureaucrats.
 

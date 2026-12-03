@@ -17,14 +17,14 @@ uids:
 
 # FOR THE STOUT AND STURDY
 
-**FOR THE STOUT AND STURDY** is a flyer that can be found in many locations throughout [Lower City](https://bg3.wiki/wiki/Lower_City). The advertisement was put up by [Lorroakan](https://bg3.wiki/wiki/Lorroakan), who promises gold and fame to anyone who delivers the [Nightsong](https://bg3.wiki/wiki/Aylin).
+**FOR THE STOUT AND STURDY** is a flyer that can be found in many locations throughout [Lower City](../../locations/lower-city.md). The advertisement was put up by [Lorroakan](../../creatures/lorroakan.md), who promises gold and fame to anyone who delivers the [Nightsong](../../creatures/aylin.md).
 
 A mass-printed flyer listing the details of a contract guaranteeing fortune in exchange for a 'relic' called the Nightsong.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Notes](../../lore/notes.md)
+- Author: [Lorroakan](../../creatures/lorroakan.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A mass-printed flyer listing the details of a contract guaranteeing fortune in e
 
 ## Where to find
 
-- On a message board in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: 125 Y: -71
-- On a table next to [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 74 Y: -44
+- On a message board in the [Lower City](../../locations/lower-city.md) at X: 125 Y: -71
+- On a table next to [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 74 Y: -44
 
 ## Usage
 
-- Reading the note advances [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong).
+- Reading the note advances [Find the Nightsong](../../quests/find-the-nightsong.md).
 
 ## Text
 
@@ -45,6 +45,6 @@ A mass-printed flyer listing the details of a contract guaranteeing fortune in e
 
 *for perilous and profitable quest*
 
-Master [Lorroakan](https://bg3.wiki/wiki/Lorroakan) - the Arcanist of [Athkatla](https://baldursgate.fandom.com/wiki/Athkatla), the Recluse of [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) - seeks brave and enterprising individuals to delve treacherous temple and recover storied artefact **[THE NIGHTSONG](https://bg3.wiki/wiki/Aylin)** for preservation in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Master [Lorroakan](../../creatures/lorroakan.md) - the Arcanist of [Athkatla](https://baldursgate.fandom.com/wiki/Athkatla), the Recluse of [Ramazith's Tower](../../locations/ramaziths-tower.md) - seeks brave and enterprising individuals to delve treacherous temple and recover storied artefact **[THE NIGHTSONG](../../creatures/aylin.md)** for preservation in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 Only stout of heart and keen of mind need apply. Fame, glory, and incredible fortune assured.

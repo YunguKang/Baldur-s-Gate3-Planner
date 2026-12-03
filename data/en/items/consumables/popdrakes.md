@@ -20,13 +20,13 @@ uids:
 
 # Popdrakes
 
-**Popdrakes** are a common [Consumable](https://bg3.wiki/wiki/Consumables) item that can thrown.
+**Popdrakes** are a common [Consumable](consumables.md) item that can thrown.
 
 Jimmied up to the throat with dark powder, popdrakes give off a smell like singeing dragon breath.
 
 ## Properties
 
-- [consumables](https://bg3.wiki/wiki/Consumables)
+- [consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 2.4 kg (4.8 lb)
@@ -35,24 +35,24 @@ Jimmied up to the throat with dark powder, popdrakes give off a smell like singe
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Send a small rocket at a foe, blasting the target and inflicting [Colour Spray](https://bg3.wiki/wiki/Colour_Spray).
-  - 3d6 (3~18) [Fire](https://bg3.wiki/wiki/Fire)
+- Send a small rocket at a foe, blasting the target and inflicting [Colour Spray](../../spells/level-1/colour-spray.md).
+  - 3d6 (3~18) [Fire](../../core-rules/damage-types/fire.md)
 
 ## Condition: Colour Spray
 
-**[Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition))**
+**[Colour Spray](../../conditions/colour-spray-condition.md)**
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
 
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## Where to find
 
-- In [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks)
+- In [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md)
 
 ## Bugs
 

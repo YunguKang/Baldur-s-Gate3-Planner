@@ -29,7 +29,7 @@ A heavy traveller's chest pockmarked with arrow strikes.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 20 gp
@@ -38,10 +38,10 @@ A heavy traveller's chest pockmarked with arrow strikes.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- In [The Hollow](https://bg3.wiki/wiki/The_Hollow) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at X: 160 Y: 542
+- In [The Hollow](../../locations/the-hollow.md) of the [Emerald Grove](../../locations/emerald-grove.md) at X: 160 Y: 542

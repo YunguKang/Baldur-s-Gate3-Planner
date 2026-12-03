@@ -61,4 +61,4 @@ The pale sludge within this bottle doesn't pour easily, oozing out in fatty clum
 
 - This item cannot be crafted via [Alchemy](../../core-rules/alchemy.md).
 - Unlike the spell Grease, which lasts for 10 turns, the grease from a grease bottle appears to be unlimited in duration.
-- When destroyed by [Fire](../../core-rules/damage-types/fire.md) damage, or thrown onto a [Fire](../../core-rules/surfaces/fire-surface.md) surface, a grease bottle appears to explode, and the combat log lists *Grease surface turned into Explosion*. In actuality, the created grease surface is instantly converted into a fire surface; there is no true [explosion](https://bg3.wiki/wiki/Explosives).
+- When destroyed by [Fire](../../core-rules/damage-types/fire.md) damage, or thrown onto a [Fire](../../core-rules/surfaces/fire-surface.md) surface, a grease bottle appears to explode, and the combat log lists *Grease surface turned into Explosion*. In actuality, the created grease surface is instantly converted into a fire surface; there is no true [explosion](explosives.md).

@@ -20,13 +20,13 @@ wiki_categories:
 
 # Metal Trunk
 
-**Metal Trunk** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Metal Trunk** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Built to accommodate items too large for a standard crate.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 16 kg (32 lb)
 - Price: 1 gp

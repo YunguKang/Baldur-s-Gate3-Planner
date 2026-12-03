@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood)
+- [Books](../../lore/books.md)
+- Author: [Figaro Pennygood](../../creatures/figaro-pennygood.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,9 +32,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) at X: -175 Y: -31
-- In the basement of [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) at X: -2344 Y: 1301
-- On a table in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -255 Y: -67
+- In [Facemaker's Boutique](../../locations/facemakers-boutique.md) at X: -175 Y: -31
+- In the basement of [Facemaker's Boutique](../../locations/facemakers-boutique.md) at X: -2344 Y: 1301
+- On a table in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) at X: -255 Y: -67
 
 ## Text
 

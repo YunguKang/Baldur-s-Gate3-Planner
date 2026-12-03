@@ -23,7 +23,7 @@ Stained and torn, most of this book has been lost to time.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ Stained and torn, most of this book has been lost to time.
 
 ## Where to find
 
-- On a shelf on the first floor / greenhouse of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -52 Y: -288
+- On a shelf on the first floor / greenhouse of the [Arcane Tower](../../locations/arcane-tower.md) at X: -52 Y: -288
 
 ## Usage
 
-- Reading this book unlocks a dialog option with [Bernard](https://bg3.wiki/wiki/Bernard) who then gives [Guiding Light](https://bg3.wiki/wiki/Guiding_Light) to the player character to access the tower's basement.
+- Reading this book unlocks a dialog option with [Bernard](../../creatures/bernard.md) who then gives [Guiding Light](../../equipment/rings/guiding-light.md) to the player character to access the tower's basement.
 
 ## Text
 

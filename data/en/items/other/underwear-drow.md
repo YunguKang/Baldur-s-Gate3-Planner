@@ -18,11 +18,11 @@ uids:
 
 # Underwear (Drow)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Drow](https://bg3.wiki/wiki/Drow) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Drow](../../races/drow.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

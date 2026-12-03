@@ -43,7 +43,7 @@ From hedge wizards to high priests, these elixirs are coveted by spellcasters of
 
 ## Condition: Greater Elixir of Arcane Cultivation
 
-**[Greater Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Greater_Elixir_of_Arcane_Cultivation_(condition))**
+**[Greater Elixir of Arcane Cultivation](../../conditions/greater-elixir-of-arcane-cultivation-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

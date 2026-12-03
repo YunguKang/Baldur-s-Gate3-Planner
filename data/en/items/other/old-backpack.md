@@ -23,7 +23,7 @@ A threadbare backpack, filled inside and out with cobwebs.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ A threadbare backpack, filled inside and out with cobwebs.
 
 ## Where to find
 
-- In the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths)
+- In the [Whispering Depths](../../locations/whispering-depths.md)

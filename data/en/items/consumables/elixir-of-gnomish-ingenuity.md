@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Gnomish Ingenuity
 
-Elixir of Gnomish Ingenuity is a rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of a gnome's best qualities distilled into a bottle. You are [Proficient](https://bg3.wiki/wiki/Proficient) in Sleight of Hand [Checks](https://bg3.wiki/wiki/Ability_Check) and can cast [Knock](https://bg3.wiki/wiki/Knock) until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest) thanks to the crafty wiles of the Forgotten Folk.
+Elixir of Gnomish Ingenuity is a rare [Elixir](elixirs.md) made up of all of a gnome's best qualities distilled into a bottle. You are [Proficient](../../core-rules/proficiency.md) in Sleight of Hand [Checks](../../core-rules/abilities.md) and can cast [Knock](../../spells/level-2/knock.md) until your next [Long Rest](../../core-rules/resting.md) thanks to the crafty wiles of the Forgotten Folk.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,22 +33,22 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- You are [Proficient](https://bg3.wiki/wiki/Proficient) in Sleight of Hand [Checks](https://bg3.wiki/wiki/Ability_check)
-- Can cast [Knock](https://bg3.wiki/wiki/Knock) once until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- You are [Proficient](../../core-rules/proficiency.md) in Sleight of Hand [Checks](../../core-rules/abilities.md)
+- Can cast [Knock](../../spells/level-2/knock.md) once until your next [Long Rest](../../core-rules/resting.md)
 
 ## Condition: Gnomish Ingenuity
 
-**[Gnomish Ingenuity](https://bg3.wiki/wiki/Gnomish_Ingenuity)**
+**[Gnomish Ingenuity](../../conditions/gnomish-ingenuity.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity is [Proficient](https://bg3.wiki/wiki/Proficient) in Sleight of Hand [Checks](https://bg3.wiki/wiki/Ability_Check) and can cast [Knock](https://bg3.wiki/wiki/Knock) until it takes a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity is [Proficient](../../core-rules/proficiency.md) in Sleight of Hand [Checks](../../core-rules/abilities.md) and can cast [Knock](../../spells/level-2/knock.md) until it takes a [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for gnomish blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for gnomish blood
 
 ## Notes
 

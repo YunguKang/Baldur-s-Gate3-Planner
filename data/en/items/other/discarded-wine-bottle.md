@@ -14,23 +14,23 @@ wiki_categories:
 
 # Discarded Wine Bottle
 
-**Discarded Wine Bottle** is a common miscellaneous item that can be used to attempt a DC 15 Medicine check to recieve [Master Metzil's Karabasan's Gift](https://bg3.wiki/wiki/Master_Metzil%27s_Karabasan%27s_Gift).
+**Discarded Wine Bottle** is a common miscellaneous item that can be used to attempt a DC 15 Medicine check to recieve [Master Metzil's Karabasan's Gift](https://bg3.wiki/wiki/Master_Metzil's_Karabasan's_Gift).
 
 A strong paralytic Poison
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ### Effect
 
-- When used, the interacting character rolls a DC 15 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_check).
-  - Success replaces the Discarded Wine Bottle with [Master Meztil's Karabasan's Gift](https://bg3.wiki/wiki/Master_Meztil%27s_Karabasan%27s_Gift).
+- When used, the interacting character rolls a DC 15 [Medicine](../../core-rules/skills/medicine.md) [Check](../../core-rules/abilities.md).
+  - Success replaces the Discarded Wine Bottle with [Master Meztil's Karabasan's Gift](master-meztils-karabasans-gift.md).
   - Failure causes the interacting character to play a dialogue line mentioning that the bottle smells of poison.
 
 ## Where to find
 
-- On a shelf in [Stelmane's Private Room](https://bg3.wiki/wiki/Stelmane) in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) at X: 66 Y: -14
+- On a shelf in [Stelmane's Private Room](../../creatures/belynne-stelmane.md) in the [Elfsong Tavern](../../locations/elfsong-tavern.md) at X: 66 Y: -14

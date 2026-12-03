@@ -17,13 +17,13 @@ uids:
 
 # 'Hshar'lak Voss'
 
-'**Hshar'lak Voss'** questions whether [Voss](https://bg3.wiki/wiki/Voss) is a traitor to [Vlaakith](https://bg3.wiki/wiki/Vlaakith).
+'**Hshar'lak Voss'** questions whether [Voss](../../creatures/voss.md) is a traitor to [Vlaakith](../../creatures/vlaakith.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
+- [Slates](../../lore/slates.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- [Inquisitor's Chamber](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Inquisitor's_Chamber), at X: 1345 Y: -669
+- [Inquisitor's Chamber](../../locations/creche-yllek.md), at X: 1345 Y: -669
 
 ## Text
 
-[The slate is densely packed with carvings. A few words recur throughout: 'Voss', '[hshar'lak](https://bg3.wiki/wiki/Githyanki_vocabulary#hshar'lak)', 'Vlaakith', 'loyalty'. A note has been written over the text in Common.]
+[The slate is densely packed with carvings. A few words recur throughout: 'Voss', '[hshar'lak](../../lore/githyanki-vocabulary.md)', 'Vlaakith', 'loyalty'. A note has been written over the text in Common.]
 
 Voss - traitor?
 

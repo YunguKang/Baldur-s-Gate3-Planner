@@ -17,7 +17,7 @@ uids:
 
 # Iron Key (Grymforge)
 
-[Iron Key](https://bg3.wiki/wiki/Iron_Key) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+[Iron Key](../../disambiguation/iron-key.md) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 A big iron key. Found on a skeleton in Grymforge.
 
@@ -31,7 +31,7 @@ A big iron key. Found on a skeleton in Grymforge.
 
 ## Where to find
 
-- Carried by a skeleton on the [Grymforge](https://bg3.wiki/wiki/Grymforge) balcony with the fire traps at X: -649 Y: 396
+- Carried by a skeleton on the [Grymforge](../../locations/grymforge.md) balcony with the fire traps at X: -649 Y: 396
 
 ## Usage
 

@@ -23,8 +23,8 @@ A simple note is scratched into the stone.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Slates](../../lore/slates.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A simple note is scratched into the stone.
 
 ## Where to find
 
-- In the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair), at X: -1395 Y: 84
+- In the [Ancient Lair](../../locations/ancient-lair.md), at X: -1395 Y: 84
 
 ## Text
 
@@ -45,5 +45,5 @@ A brilliant idea, but not an idea of genius such as the concept it inspires in m
 ## Notes
 
 - See also:
-  - [I shall ascend with him](https://bg3.wiki/wiki/I_shall_ascend_with_him)
-  - [Immortality (Practically)](https://bg3.wiki/wiki/Immortality_(Practically))
+  - [I shall ascend with him](i-shall-ascend-with-him.md)
+  - [Immortality (Practically)](immortality-practically.md)

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Knock
 
-Scroll of Knock is a single-use scroll that allows the user to cast [Knock](https://bg3.wiki/wiki/Knock) as an action.
+Scroll of Knock is a single-use scroll that allows the user to cast [Knock](../../spells/level-2/knock.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity:
 - Weight: 0.02 kg (0.04 lb)
@@ -31,12 +31,12 @@ Scroll of Knock is a single-use scroll that allows the user to cast [Knock](http
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Unlocks an object that is held shut by a mundane lock.
   - Range: 18 m (60 ft)
 
 ## Where to find
 
-- In the back room of the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason%27s_Guild_Basement) at X: 134 Y: -738, accessible by spotting the button to it with a DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)
-- Sold by [Skittle](https://bg3.wiki/wiki/Skittle)
+- In the back room of the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason's_Guild_Basement) at X: 134 Y: -738, accessible by spotting the button to it with a DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md)
+- Sold by [Skittle](../../creatures/skittle.md)

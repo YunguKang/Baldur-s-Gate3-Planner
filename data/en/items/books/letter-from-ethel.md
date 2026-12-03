@@ -17,16 +17,16 @@ uids:
 
 # Letter from Ethel
 
-> Not to be confused with [Letter from Auntie Ethel](https://bg3.wiki/wiki/Letter_from_Auntie_Ethel)
+> Not to be confused with [Letter from Auntie Ethel](letter-from-auntie-ethel.md)
 
-**Letter from Ethel** is an unfinished response to [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel).
+**Letter from Ethel** is an unfinished response to [Letter to Ethel](letter-to-ethel.md).
 
 Written in a rough, sloping scrawl, this letter is unfinished.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Notes](../../lore/notes.md)
+- Author: [Auntie Ethel](../../creatures/auntie-ethel.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ Written in a rough, sloping scrawl, this letter is unfinished.
 
 ## Where to find
 
-- On a table in the [Acrid Workshop](https://bg3.wiki/wiki/Overgrown_Tunnel#Acrid_Workshop) at X: -418 Y: 603
+- On a table in the [Acrid Workshop](../../locations/overgrown-tunnel.md) at X: -418 Y: 603
 
 ## Text
 
@@ -42,13 +42,13 @@ Written in a rough, sloping scrawl, this letter is unfinished.
 
 Sister dearest,
 
-Are you feeling all right, petal? I can't believe you let some pup give you the slip. I'd be mortified. Worry not, my [redcaps](https://bg3.wiki/wiki/Redcap_(creature)) nabbed the bugger. They're taking their sweet time with him. The screaming stopped a few nights past, but the sobbing continues. He'll die regretting he crossed a hag.
+Are you feeling all right, petal? I can't believe you let some pup give you the slip. I'd be mortified. Worry not, my [redcaps](../../creatures/redcap-creature.md) nabbed the bugger. They're taking their sweet time with him. The screaming stopped a few nights past, but the sobbing continues. He'll die regretting he crossed a hag.
 
-A mother with a failing mind? You know me so well. I have the most darling [mask](https://bg3.wiki/wiki/Whispering_Mask) for [her](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)).
+A mother with a failing mind? You know me so well. I have the most darling [mask](../../equipment/headwear/whispering-mask.md) for [her](../../creatures/mask-of-regret-overgrown-tunnel.md).
 
 You must come to vis -
 
 ## Notes
 
 - See also:
-  - [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel)
+  - [Letter to Ethel](letter-to-ethel.md)

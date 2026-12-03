@@ -14,17 +14,17 @@ wiki_categories:
 
 # Potion
 
-> For the category of consumable items, see [Potions](https://bg3.wiki/wiki/Potions)
+> For the category of consumable items, see [Potions](../consumables/potions.md)
 
-Potion is a [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. It is found as set dressing and serves no other function. Contrary to what its name might suggest, it cannot be consumed.
+Potion is a [miscellaneous](miscellaneous.md) item. It is found as set dressing and serves no other function. Contrary to what its name might suggest, it cannot be consumed.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- On a desk in [Ketrheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) bedroom in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -165 Y: -178
+- On a desk in [Ketrheric Thorm's](../../creatures/ketheric-thorm.md) bedroom in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -165 Y: -178

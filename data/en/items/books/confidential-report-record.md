@@ -17,14 +17,14 @@ uids:
 
 # CONFIDENTIAL: REPORT RECORD
 
-**CONFIDENTIAL: REPORT RECORD** pertains to a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) investigation in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**CONFIDENTIAL: REPORT RECORD** pertains to a [Flaming Fist](../../lore/flaming-fist.md) investigation in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead)
+- [Notes](../../lore/notes.md)
+- Author: [Devella Fountainhead](../../creatures/devella-fountainhead.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Stormshore Tabernacle Basement](https://bg3.wiki/wiki/Stormshore_Tabernacle#Basement) at X: 776 Y: 1168
+- In the [Stormshore Tabernacle Basement](../../locations/stormshore-tabernacle.md) at X: 776 Y: 1168
 
 ## Text
 

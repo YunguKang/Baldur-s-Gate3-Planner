@@ -20,11 +20,11 @@ uids:
 
 Orin's Netherstone is a quest item.
 
-This stone once belonged to Orin, and is one of three [controllers](https://bg3.wiki/wiki/Netherstones) of the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus).
+This stone once belonged to Orin, and is one of three [controllers](https://bg3.wiki/wiki/Netherstones) of the [Crown of Karsus](crown-of-karsus.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -32,12 +32,12 @@ This stone once belonged to Orin, and is one of three [controllers](https://bg3.
 
 ## Where to find
 
-- Attached to [Orin's](https://bg3.wiki/wiki/Orin) dagger, [Netherstone-Pommelled Bloodthirst](https://bg3.wiki/wiki/Netherstone-Pommelled_Bloodthirst), until picked up
+- Attached to [Orin's](../../creatures/orin.md) dagger, [Netherstone-Pommelled Bloodthirst](../../equipment/weapons/netherstone-pommelled-bloodthirst.md), until picked up
 
 ## Notes
 
 See also:
 
-- [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash%27s_Netherstone)
-- [Ketheric's Netherstone](https://bg3.wiki/wiki/Ketheric%27s_Netherstone)
-- [Triune Netherstone](https://bg3.wiki/wiki/Triune_Netherstone)
+- [Gortash's Netherstone](gortashs-netherstone.md)
+- [Ketheric's Netherstone](ketherics-netherstone.md)
+- [Triune Netherstone](triune-netherstone.md)

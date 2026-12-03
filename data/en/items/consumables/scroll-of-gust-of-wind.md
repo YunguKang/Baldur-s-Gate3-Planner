@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Gust of Wind
 
-Scroll of Gust of Wind is a single-use scroll that allows the user to cast [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) as an action.
+Scroll of Gust of Wind is a single-use scroll that allows the user to cast [Gust of Wind](../../spells/level-2/gust-of-wind.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,24 +31,24 @@ Scroll of Gust of Wind is a single-use scroll that allows the user to cast [Gust
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Summon a strong wind that clears [clouds](https://bg3.wiki/wiki/Surface).
+- Summon a strong wind that clears [clouds](../../core-rules/surfaces/surfaces.md).
   - Range: Self
   - AoE: 12 m (40 ft) Line
-  - Creatures caught in the blast are pushed back 5 m (17 ft) and are thrown [Off Balance](https://bg3.wiki/wiki/Off_Balance).
-    - [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw)
+  - Creatures caught in the blast are pushed back 5 m (17 ft) and are thrown [Off Balance](../../conditions/off-balance.md).
+    - [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md)
 
 ## Condition: Off Balance
 
-**[Off Balance](https://bg3.wiki/wiki/Off_Balance)**
+**[Off Balance](../../conditions/off-balance.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the entity have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Removed by taking damage or when [Helped](https://bg3.wiki/wiki/Help).
+- The affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Ability Checks](../../core-rules/abilities.md), and [Attack Rolls](../../core-rules/attacks.md) against the entity have [Advantage](../../core-rules/advantage.md).
+- Removed by taking damage or when [Helped](../../features/actions/help.md).
 
 ## Where to find
 

@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Sarin](https://bg3.wiki/wiki/Sarin)
+- [Books](../../lore/books.md)
+- Author: [Sarin](../../creatures/sarin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Beneath a loose stone in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) X: -147 Y: 902
+- Beneath a loose stone in the [Lower City Sewers](../../locations/lower-city-sewers.md) X: -147 Y: 902
 
 ## Text
 
 [A hastily scrawled journal entry – apparently the last in a series.]
 
-[Aelis](https://bg3.wiki/wiki/Aelis_Siryasius), [Bareki](https://bg3.wiki/wiki/Bareki),
+[Aelis](../../creatures/aelis-siryasius.md), [Bareki](../../creatures/bareki.md),
 
-Don’t be mad if you find this, boys. I’m not trying to keep the treasure from you. We just ripped off [Gortash](https://bg3.wiki/wiki/Enver_Gortash), and if I know you two at all you’re going to spend it all in the one spot and draw the bastard Archduke-to-be’s notice.
+Don’t be mad if you find this, boys. I’m not trying to keep the treasure from you. We just ripped off [Gortash](../../creatures/enver-gortash.md), and if I know you two at all you’re going to spend it all in the one spot and draw the bastard Archduke-to-be’s notice.
 
 (Before you protest – remember Talik’s bakery, years back? I’m doing my best to deny it all to the Fist, and you don’t even bother to wash the cake from your gobs.)
 
@@ -52,5 +52,5 @@ And wipe your faces. Sarin.
 
 - A perception check must be passed to locate this item.
 - See also:
-  - [Torn Journal Fragment](https://bg3.wiki/wiki/Torn_Journal_Fragment)
-  - [Stained Journal Fragment](https://bg3.wiki/wiki/Stained_Journal_Fragment)
+  - [Torn Journal Fragment](torn-journal-fragment.md)
+  - [Stained Journal Fragment](stained-journal-fragment.md)

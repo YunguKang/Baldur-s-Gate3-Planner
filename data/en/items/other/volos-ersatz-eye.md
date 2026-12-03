@@ -14,7 +14,7 @@ wiki_categories:
 
 # Volo's Ersatz Eye
 
-> For the passive feature that can be obtained via surgery see [Volo's Ersatz Eye (passive feature)](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)).
+> For the passive feature that can be obtained via surgery see [Volo's Ersatz Eye (passive feature)](../../features/passive/volos-ersatz-eye-passive-feature.md).
 
 **Volo's Ersatz Eye** is a common item.
 
@@ -40,8 +40,8 @@ A hollow bead of white glass, carefully painted to resemble a realistic eye. Its
 
 ## Notes
 
-- To obtain [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)) the player character must undergo surgery with Volo:
-  - Once [Volo](../../creatures/volo.md) has been rescued (see the quest [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)), he must be told to find the party in camp.
+- To obtain [Volo's Ersatz Eye](../../features/passive/volos-ersatz-eye-passive-feature.md) the player character must undergo surgery with Volo:
+  - Once [Volo](../../creatures/volo.md) has been rescued (see the quest [Rescue Volo](../../quests/rescue-volo.md)), he must be told to find the party in camp.
   - In camp, Volo can attempt to remove the player's tadpole via an experimental operation.
   - Because Volo is more of a hubristic grandstander than a respectable surgeon, this operation is unsuccessful and leaves the player character permanently blind in their right eye. However, out of either guilt or sympathy, Volo then gives the PC the ersatz eye, which negates the blindness and grants a permanent [See Invisibility](../../conditions/see-invisibility-condition.md) buff.
 - Volo's surgery is irreversible; once inserted, the ersatz eye cannot be removed and its appearance cannot be changed with the [Magic Mirror](../../world/magic-mirror.md).

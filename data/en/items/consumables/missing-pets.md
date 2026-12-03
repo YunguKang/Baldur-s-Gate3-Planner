@@ -18,13 +18,13 @@ uids:
 
 # Missing Pets
 
-**Missing Pets** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Missing Pets** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 Thousands of little legs skitter inside this bottle, seeking an escape.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,23 +33,23 @@ Thousands of little legs skitter inside this bottle, seeking an escape.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition))
+- Consume the potion to inflict [Missing Pets](../../conditions/missing-pets-condition.md)
 
 ## Condition: Missing Pets
 
-**[Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition))**
+**[Missing Pets](../../conditions/missing-pets-condition.md)**
 
 Duration: 3 turns
 
 - Cannot move.
-- Affected entities have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Affected entities have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop[*verify*]
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop[*verify*]
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

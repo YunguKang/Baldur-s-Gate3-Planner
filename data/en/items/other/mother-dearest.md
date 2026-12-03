@@ -14,22 +14,22 @@ wiki_categories:
 
 # Mother Dearest
 
-**Mother Dearest** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Having this item in your inventory will trigger new dialogue choices.
+**Mother Dearest** is a common [Miscellaneous](miscellaneous.md) item. Having this item in your inventory will trigger new dialogue choices.
 
 They really are still close...
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- On a shelf next to [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -854 Y: -781
+- On a shelf next to [Balthazar](../../creatures/balthazar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -854 Y: -781
 
 ## Notes
 
-- Looting this item and then speaking to [Balthazar](https://bg3.wiki/wiki/Balthazar) will trigger new dialogue choices after persuading him to give you the [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell) and then, before taking it, asking about his mother.
-- This item is a specifc version of [Bottled Eye](https://bg3.wiki/wiki/Bottled_Eye).
+- Looting this item and then speaking to [Balthazar](../../creatures/balthazar.md) will trigger new dialogue choices after persuading him to give you the [Summon Golem Bell](summon-golem-bell.md) and then, before taking it, asking about his mother.
+- This item is a specifc version of [Bottled Eye](bottled-eye.md).

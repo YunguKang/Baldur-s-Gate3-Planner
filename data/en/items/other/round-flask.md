@@ -21,13 +21,13 @@ uids:
 
 # Round Flask
 
-**Round Flask** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Round Flask** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 A thick glass bottle, meticulously shaped to resist fire and distribute heat evenly.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp
@@ -35,13 +35,13 @@ A thick glass bottle, meticulously shaped to resist fire and distribute heat eve
 
 # Variant
 
-**Round Flask** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Round Flask** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Heat-resistant glass was first invented by a [gnome](https://bg3.wiki/wiki/Gnome) [wizard](https://bg3.wiki/wiki/Wizard) trying to make imitation quartz. Although she deemed the experiment a failure - and lost an eye - her accidental creation made her rich.
+Heat-resistant glass was first invented by a [gnome](../../races/gnome.md) [wizard](../../classes/wizard.md) trying to make imitation quartz. Although she deemed the experiment a failure - and lost an eye - her accidental creation made her rich.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp
@@ -49,13 +49,13 @@ Heat-resistant glass was first invented by a [gnome](https://bg3.wiki/wiki/Gnome
 
 # Variant
 
-**Round Flask** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Round Flask** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Soot covers the bottom of the glass, as well as its iron stand.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp

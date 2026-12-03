@@ -18,13 +18,13 @@ uids:
 
 # Finely Crafted Ensemble
 
-**Finely Crafted Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Finely Crafted Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Whoever crafted this outfit designed it to be both practical and stylish - an excellent combination.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Whoever crafted this outfit designed it to be both practical and stylish - an ex
 
 ## Where to find
 
-- Available only to [Halsin](https://bg3.wiki/wiki/Halsin) in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only to [Halsin](../../creatures/halsin.md) in the [epilogue](../../quests/acts/epilogue.md)

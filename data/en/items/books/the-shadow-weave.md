@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
-[A cautious treatise on the power of the [Shadow Weave](https://forgottenrealms.fandom.com/wiki/Shadow_Weave). The author talks about the formation of the Shadow Weave as a counterpart to [Mystra's Weave](https://forgottenrealms.fandom.com/wiki/Weave). The Shadow version is in some ways more potent as a source of magic, but it's also unreliable and volatile. [Shar](https://bg3.wiki/wiki/Shar), mistress of shadow, has a much more fickle nature than [Mystra](https://bg3.wiki/wiki/Mystra), and according to the author this manifests as a seemingly fraught and dangerous position as vigilant - dangerous to those who tap into her font of arcane excess, that is.]
+[A cautious treatise on the power of the [Shadow Weave](https://forgottenrealms.fandom.com/wiki/Shadow_Weave). The author talks about the formation of the Shadow Weave as a counterpart to [Mystra's Weave](https://forgottenrealms.fandom.com/wiki/Weave). The Shadow version is in some ways more potent as a source of magic, but it's also unreliable and volatile. [Shar](../../creatures/shar.md), mistress of shadow, has a much more fickle nature than [Mystra](../../creatures/mystra.md), and according to the author this manifests as a seemingly fraught and dangerous position as vigilant - dangerous to those who tap into her font of arcane excess, that is.]

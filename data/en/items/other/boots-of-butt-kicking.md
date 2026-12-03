@@ -17,7 +17,7 @@ uids:
 
 # Boots of Butt-Kicking
 
-**Boots of Butt-Kicking** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Boots of Butt-Kicking** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 These shoes were made for stomping villainy wherever it rears its evil head.
 
@@ -31,4 +31,4 @@ These shoes were made for stomping villainy wherever it rears its evil head.
 
 ## Where to find
 
-- Available only to [Minsc](https://bg3.wiki/wiki/Minsc) in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only to [Minsc](../../creatures/minsc.md) in the [epilogue](../../quests/acts/epilogue.md)

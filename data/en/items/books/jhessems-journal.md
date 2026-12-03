@@ -17,14 +17,14 @@ uids:
 
 # Jhessem's Journal
 
-**Jheseem's Journal** is a notebook that belongs to [Jhessem](https://bg3.wiki/wiki/Jhessem).
+**Jheseem's Journal** is a notebook that belongs to [Jhessem](../../creatures/jhessem.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Jhessem](https://bg3.wiki/wiki/Jhessem)
+- [Books](../../lore/books.md)
+- Author: [Jhessem](../../creatures/jhessem.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the first floor of [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -218 Y: -42
+- On the first floor of [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -218 Y: -42
 
 ## Text
 

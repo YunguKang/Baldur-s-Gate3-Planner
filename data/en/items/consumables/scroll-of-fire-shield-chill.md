@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Scroll of Fire Shield: Chill is a single-use scroll that allows the user to cast [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill) as an action.
+Scroll of Fire Shield: Chill is a single-use scroll that allows the user to cast [Fire Shield: Chill](../../spells/level-4/fire-shield-chill.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -34,4 +34,4 @@ Scroll of Fire Shield: Chill is a single-use scroll that allows the user to cast
 
 ## Notes
 
-Teaches the same version of [Fire Shield](https://bg3.wiki/wiki/Fire_Shield) as [Scroll of Fire Shield](https://bg3.wiki/wiki/Scroll_of_Fire_Shield) does.
+Teaches the same version of [Fire Shield](../../spells/level-4/fire-shield.md) as [Scroll of Fire Shield](scroll-of-fire-shield.md) does.

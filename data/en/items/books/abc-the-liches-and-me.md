@@ -17,13 +17,13 @@ uids:
 
 # ABC, the Liches and Me
 
-ABC, the Liches and Me is a book about various [liches](https://bg3.wiki/wiki/Lich).
+ABC, the Liches and Me is a book about various [liches](../../creatures/lich.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
@@ -40,6 +40,6 @@ T is for [Tarul Var](https://forgottenrealms.fandom.com/wiki/Tarul_Var), wizard 
 
 U is for the empty loop, the death that does not die.
 
-V is for [Queen Vlaakith](https://bg3.wiki/wiki/Vlaakith), the Lich Queen of the gith
+V is for [Queen Vlaakith](../../creatures/vlaakith.md), the Lich Queen of the gith
 
 W is for dread [Wulgreth](https://forgottenrealms.fandom.com/wiki/Wulgreth_(Ascalhorn)), the scourge of Dire Wood

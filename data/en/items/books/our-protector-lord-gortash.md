@@ -17,13 +17,13 @@ uids:
 
 # Our Protector: Lord Gortash
 
-**Our Protector: Lord Gortash** is a poster dedicated to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Our Protector: Lord Gortash** is a poster dedicated to [Enver Gortash](../../creatures/enver-gortash.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a notice board in [Rivington](https://bg3.wiki/wiki/Rivington), just outside the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 5 Y: 0
+- On a notice board in [Rivington](../../locations/rivington.md), just outside the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 5 Y: 0
 
 ## Text
 

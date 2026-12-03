@@ -17,13 +17,13 @@ uids:
 
 # Crumbling Journal
 
-A book describing a mortal's encounter with [Jergal](https://bg3.wiki/wiki/Jergal).
+A book describing a mortal's encounter with [Jergal](../../creatures/jergal.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Ancient Mausoleum](https://bg3.wiki/wiki/Ancient_Mausoleum) past the double doors at X: 1078 Y: 848
+- On a table in the [Ancient Mausoleum](../../locations/ancient-mausoleum.md) past the double doors at X: 1078 Y: 848
 
 ## Text
 

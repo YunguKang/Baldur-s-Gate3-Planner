@@ -17,14 +17,14 @@ uids:
 
 # Hag Research Notes
 
-**Hag Research Notes** records the unsuccessful attempts of the [Anti-Hag Support Group](https://bg3.wiki/wiki/Help_the_Hag_Survivors) to create a useful defense against hags.
+**Hag Research Notes** records the unsuccessful attempts of the [Anti-Hag Support Group](../../quests/help-the-hag-survivors.md) to create a useful defense against hags.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group)
+- [Books](../../lore/books.md)
+- Author: [Anti-Hag Support Group](../../lore/anti-hag-support-group.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside a safe in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: -49 Y: -127
+- Inside a safe in [Old Garlow's Place](../../locations/old-garlows-place.md) at X: -49 Y: -127
 
 ## Text
 
@@ -44,8 +44,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 *The Anatomy of Hag* by Knuckles Gallow - chapter 18!
 
-[Dragon Egg Mushroom](https://bg3.wiki/wiki/Dragon_Egg_Mushroom) + [Autumn Crocus](https://bg3.wiki/wiki/Autumncrocus)? Non-reactive.
+[Dragon Egg Mushroom](../other/dragon-egg-mushroom.md) + [Autumn Crocus](../other/autumncrocus.md)? Non-reactive.
 
 Elmorin Wings + Whisperlight Venom - potential, but two unstable.
 
-[Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus) + Fibber's Trumpet + Melloweed - useless.
+[Crawler Mucus](../consumables/crawler-mucus.md) + Fibber's Trumpet + Melloweed - useless.

@@ -24,13 +24,13 @@ uids:
 
 # Traveller's Chest (small)
 
-**Traveller's Chest** is a type of static clutter [Container](https://bg3.wiki/wiki/Container) which cannot be picked up or moved. It usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Traveller's Chest** is a type of static clutter [Container](https://bg3.wiki/wiki/Container) which cannot be picked up or moved. It usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Dusty fingerprints mottle the exterior of this worn traveller's trunk.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 20 gp
@@ -39,10 +39,10 @@ Dusty fingerprints mottle the exterior of this worn traveller's trunk.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- In the [Hollow](https://bg3.wiki/wiki/Hollow) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at X: 173 Y: 543
+- In the [Hollow](../../locations/the-hollow.md) of the [Emerald Grove](../../locations/emerald-grove.md) at X: 173 Y: 543

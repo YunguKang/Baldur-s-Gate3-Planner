@@ -23,7 +23,7 @@ An elaborate chest made from strange metals and wood you've never seen before.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -31,6 +31,6 @@ An elaborate chest made from strange metals and wood you've never seen before.
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.

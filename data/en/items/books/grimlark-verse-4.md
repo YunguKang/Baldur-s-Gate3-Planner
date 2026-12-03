@@ -24,8 +24,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Grimlark](https://bg3.wiki/wiki/Grimlark)
+- [Notes](../../lore/notes.md)
+- Author: [Grimlark](../../creatures/grimlark.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -33,15 +33,15 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), within the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) at X: -143 Y: 965
+- In the [Undercity Ruins](../../locations/undercity-ruins.md), within the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) at X: -143 Y: 965
 
 ## Text
 
 G is for [Gorion's Ward](https://baldursgate.fandom.com/wiki/Gorion%27s_Ward), foe like no other
 
-H is [Helena](https://bg3.wiki/wiki/Helena_Anchev), shapechanger mother
+H is [Helena](../../creatures/helena-anchev.md), shapechanger mother
 
 ## Notes
 
 - See also:
-  - [Grimlark Verses](https://bg3.wiki/wiki/Grimlark_Verses)
+  - [Grimlark Verses](../../unsorted/grimlark-verses.md)

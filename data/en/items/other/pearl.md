@@ -18,13 +18,13 @@ uids:
 
 # Pearl
 
-**Pearl** is a common [Gemstone](https://bg3.wiki/wiki/Valuables#Gemstones) that is primarily sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
+**Pearl** is a common [Gemstone](valuables.md) that is primarily sold for [Gold](gold.md) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
 
 Perfectly round and ever-so-slightly pink.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 50 gp

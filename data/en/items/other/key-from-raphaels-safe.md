@@ -17,7 +17,7 @@ uids:
 
 # Key From Raphael's Safe
 
-Key From Raphael's Safe is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Key From Raphael's Safe is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -31,7 +31,7 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by [Haarlep](https://bg3.wiki/wiki/Haarlep) in the [Boudoir](https://bg3.wiki/wiki/House_of_Hope#Boudoir)
+- Carried by [Haarlep](../../creatures/haarlep.md) in the [Boudoir](../../locations/house-of-hope.md)
 
 ## Usage
 

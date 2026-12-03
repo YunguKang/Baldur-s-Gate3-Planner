@@ -17,13 +17,13 @@ uids:
 
 # Scale Mail Mould
 
-**Scale Mail Mould** is a common [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous#Other_Misc.). It is required to forge an [Adamantine Scale Mail](https://bg3.wiki/wiki/Adamantine_Scale_Mail) in the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It is one of the six [moulds](https://bg3.wiki/wiki/Mould) available in the game.
+**Scale Mail Mould** is a common [Miscellaneous Item](miscellaneous.md). It is required to forge an [Adamantine Scale Mail](../../equipment/armour/adamantine-scale-mail.md) in the [Adamantine Forge](../../locations/adamantine-forge-location.md). It is one of the six [moulds](mould.md) available in the game.
 
 The cycloid scales etched into this mould would be perfect for scale mail armour.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -35,4 +35,4 @@ Can be used to shape a unique piece of equipment. The mould seems tailored for u
 
 ## Where to find
 
-In [Grymforge](https://bg3.wiki/wiki/Grymforge), near the [Ancient Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) Waypoint on the floor next to a standing torch at X: -618 Y: 264.
+In [Grymforge](../../locations/grymforge.md), near the [Ancient Forge](../../locations/adamantine-forge-location.md) Waypoint on the floor next to a standing torch at X: -618 Y: 264.

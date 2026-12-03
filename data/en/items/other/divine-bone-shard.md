@@ -31,13 +31,13 @@ The hairs on your arms stand on end each time you touch this remnant of a once-g
 
 ## Where to find
 
-- 1x – Carried by [Raider Zar'an](https://bg3.wiki/wiki/Zar'an) in the [Hatchery](https://bg3.wiki/wiki/Hatchery) at [Crèche Y'llek](../../locations/creche-yllek.md)
-- 2x – in the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) upon entering it at [Crèche Y'llek](../../locations/creche-yllek.md)
-- 3x – in the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) upon entering it at the start of [Act Three](../../quests/acts/act-three.md) when being ambushed by Githyanki, two on islands floating around the skull, and one on the skull island where [Orpheus](../../creatures/orpheus.md) is imprisoned
-- 1x – inside a wooden trunk in a shed north of [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+- 1x – Carried by [Raider Zar'an](../../creatures/zaran.md) in the [Hatchery](https://bg3.wiki/wiki/Hatchery) at [Crèche Y'llek](../../locations/creche-yllek.md)
+- 2x – in the [Astral Plane](../../locations/astral-plane.md) upon entering it at [Crèche Y'llek](../../locations/creche-yllek.md)
+- 3x – in the [Astral Plane](../../locations/astral-plane.md) upon entering it at the start of [Act Three](../../quests/acts/act-three.md) when being ambushed by Githyanki, two on islands floating around the skull, and one on the skull island where [Orpheus](../../creatures/orpheus.md) is imprisoned
+- 1x – inside a wooden trunk in a shed north of [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) at [Wyrm's Crossing](../../locations/wyrms-crossing.md)
 - Sold by various merchants once the party reaches sufficient level, including:
-  - [Bareki](https://bg3.wiki/wiki/Bareki) at the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers)
+  - [Bareki](../../creatures/bareki.md) at the [Undercity Ruins](../../locations/undercity-ruins.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md)
   - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) (after Level 6) in the [Underdark](../../locations/underdark.md)
-  - [Helsik](../../creatures/helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) in the [Lower City](../../locations/lower-city.md)
-  - [Popper](https://bg3.wiki/wiki/Popper) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
-  - [Thrumbo](https://bg3.wiki/wiki/Thrumbo) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) in the [Lower City](../../locations/lower-city.md)
+  - [Helsik](../../creatures/helsik.md) in the [Devil's Fee](../../locations/devils-fee.md) in the [Lower City](../../locations/lower-city.md)
+  - [Popper](../../creatures/popper.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
+  - [Thrumbo](../../creatures/thrumbo.md) at [Philgrave's Mansion](../../locations/philgraves-mansion.md) in the [Lower City](../../locations/lower-city.md)

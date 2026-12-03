@@ -31,7 +31,7 @@ uids:
 ## Where to find
 
 - Throughout the [Ruined Battlefield](../../locations/ruined-battlefield.md), including at X: 54 Y: 175, X: 39 Y: 35, and X: 88 Y: 104
-- Sold by [Popper](https://bg3.wiki/wiki/Popper)
+- Sold by [Popper](../../creatures/popper.md)
 - In the hidden Night Orchid Cave within the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 ## Trivia

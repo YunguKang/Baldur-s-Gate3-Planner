@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Arrow of Fey Slaying is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+Arrow of Fey Slaying is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Fire this and a Formorian laughs.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -37,12 +37,12 @@ Fire this and a Formorian laughs.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage.
   - Range: 18 m (60 ft)
-  - Damage is doubled against [Fey](https://bg3.wiki/wiki/List_of_Creature_Types).
-  - Can **ONLY** be used against [Fey](https://bg3.wiki/wiki/List_of_Creature_Types).
+  - Damage is doubled against [Fey](../../lists/list-of-creature-types.md).
+  - Can **ONLY** be used against [Fey](../../lists/list-of-creature-types.md).
 
 ## Notes
 

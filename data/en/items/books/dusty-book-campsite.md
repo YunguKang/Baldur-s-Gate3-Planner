@@ -17,13 +17,13 @@ uids:
 
 # Dusty Book (Campsite)
 
-[Dusty Book](https://bg3.wiki/wiki/Dusty_Book) is a text in an advanced state of decay.
+[Dusty Book](dusty-book.md) is a text in an advanced state of decay.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a lectern, in the [Baldur's Gate Alley Campsite](https://bg3.wiki/wiki/Campsite#Act_Three) during [Act Three](https://bg3.wiki/wiki/Act_Three), at X: -1449 Y: -2586
+- On a lectern, in the [Baldur's Gate Alley Campsite](../../locations/campsite.md) during [Act Three](../../quests/acts/act-three.md), at X: -1449 Y: -2586
 
 ## Text
 

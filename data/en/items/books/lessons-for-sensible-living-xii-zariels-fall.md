@@ -17,13 +17,13 @@ uids:
 
 # Lessons for Sensible Living XII: Zariel's Fall
 
-**Lessons for Sensible Living XII: Zariel's Fall** describes [Zariel's](https://bg3.wiki/wiki/Zariel) role in the Blood War.
+**Lessons for Sensible Living XII: Zariel's Fall** describes [Zariel's](../../creatures/zariel.md) role in the Blood War.
 
 A slim, cheaply constructed book. The front cover is decorated with an engraving of a grimacing man, holding a tankard of ale.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Harrington Nethalin
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ A slim, cheaply constructed book. The front cover is decorated with an engraving
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the docktower at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -161 Y: -215
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the docktower at the [Grey Harbour Docks](../../locations/grey-harbour-docks.md) at X: -161 Y: -215
 
 ## Text
 
 [The foreword to this brief account of Zariel's fall captures the tone of the entire text.]
 
-Greetings, Sensible Folk. Already, I can detect grumbling and the agitated rattle of pipe-stem against teeth. 'A Lesson dedicated to an Archduke of [Avernus](https://bg3.wiki/wiki/Avernus)? Has Harrington taken leave of his senses?' Quiet your complaints - I assure you I have not.
+Greetings, Sensible Folk. Already, I can detect grumbling and the agitated rattle of pipe-stem against teeth. 'A Lesson dedicated to an Archduke of [Avernus](../../locations/avernus.md)? Has Harrington taken leave of his senses?' Quiet your complaints - I assure you I have not.
 
 It is true that cosmic occurrences are often Insensible by their very nature, but the tale of Zariel strikes close to home. In her downfall, you will be reminded of those haughty, do-gooding neighbours and acquaintances who rightfully arouse your suspicions. One moment they are suggesting you grow turnips rather than potatoes on that fallow patch, and the next they have their kitchen knife strapped to their belt and are suggesting you explore the abandoned crypt behind the Giles' farm.
 
@@ -49,10 +49,10 @@ She invaded Avernus, was defeated, and now rules there, corrupt and wicked.
 
 What can Sensible Folk learn from this foolish tale? It is obvious! Do not strive to correct what cannot be corrected. Look not to distant lands and conflicts, but to your fields, your family and your friends. There is nothing but misery to be gained from interfering in the hardships of others.
 
-[Harrington Nethalin](https://bg3.wiki/wiki/Books_by_Author#Harrington_Nethalin)
+[Harrington Nethalin](../../lore/books-by-author.md)
 
 ## Notes
 
 See also:
 
-- [Lessons for Sensible Living IV: Cities and How to Survive Them](https://bg3.wiki/wiki/Lessons_for_Sensible_Living_IV:_Cities_and_How_to_Survive_Them)
+- [Lessons for Sensible Living IV: Cities and How to Survive Them](lessons-for-sensible-living-iv-cities-and-how-to-survive-them.md)

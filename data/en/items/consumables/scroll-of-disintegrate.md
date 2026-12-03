@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Disintegrate
 
-A Scroll of Disintegrate is a single-use [scroll](https://bg3.wiki/wiki/Scrolls). It allows the user to cast [Disintegrate](https://bg3.wiki/wiki/Disintegrate) as an [Action](https://bg3.wiki/wiki/Resources#Action).
+A Scroll of Disintegrate is a single-use [scroll](scrolls.md). It allows the user to cast [Disintegrate](../../spells/level-6/disintegrate.md) as an [Action](../../core-rules/resources.md).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,5 +31,5 @@ A Scroll of Disintegrate is a single-use [scroll](https://bg3.wiki/wiki/Scrolls)
 
 ## Where to find
 
-- Sold by [traders](https://bg3.wiki/wiki/Trader), found in [containers](https://bg3.wiki/wiki/Container), and carried by enemies
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta) in the [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile) at X: -109 Y: -122 in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Sold by [traders](../../core-rules/traders.md), found in [containers](https://bg3.wiki/wiki/Container), and carried by enemies
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md) in the [The Bibliophile](../../locations/the-bibliophile.md) at X: -109 Y: -122 in the [Lower City](../../locations/lower-city.md)

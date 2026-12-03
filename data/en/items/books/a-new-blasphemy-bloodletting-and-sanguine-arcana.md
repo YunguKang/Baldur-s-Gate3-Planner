@@ -17,13 +17,13 @@ uids:
 
 # A New Blasphemy: Bloodletting and Sanguine Arcana
 
-**A New Blasphemy: Bloodletting and Sanguine Arcana** is written by Catrine, who was the predecessor of [Father Lorgan](https://bg3.wiki/wiki/Lorgan) at [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**A New Blasphemy: Bloodletting and Sanguine Arcana** is written by Catrine, who was the predecessor of [Father Lorgan](../../creatures/lorgan.md) at [Open Hand Temple](../../locations/open-hand-temple.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Catrine
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -27 Y: 5
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -27 Y: 5
 
 ## Text
 
 [Penned on official House of the Broken God parchment by the Revered Mistress of the House, Lashbearer Catrine.]
 
-BE ON YOUR GUARD, mine faithful - for SPECULATION and HERETICAL WONDERING has spread amongst the [Broken flock](https://bg3.wiki/wiki/Ilmater) in recent times. If you are offered BLOOD TRANSFERENCE, report it to your temple's rector IMMEDIATELY. It shall not HEAL you. It shall not DELIVER you. To suffer truly in the name of our Lord on the Rack, YOUR OWN BLOOD MUST ENDURE.
+BE ON YOUR GUARD, mine faithful - for SPECULATION and HERETICAL WONDERING has spread amongst the [Broken flock](../../creatures/ilmater.md) in recent times. If you are offered BLOOD TRANSFERENCE, report it to your temple's rector IMMEDIATELY. It shall not HEAL you. It shall not DELIVER you. To suffer truly in the name of our Lord on the Rack, YOUR OWN BLOOD MUST ENDURE.

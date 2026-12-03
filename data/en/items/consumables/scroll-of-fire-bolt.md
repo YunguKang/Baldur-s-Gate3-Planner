@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Fire Bolt
 
-**Scroll of Fire Bolt** is a single-use scroll that allows the user to cast [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) as an action.
+**Scroll of Fire Bolt** is a single-use scroll that allows the user to cast [Fire Bolt](../../spells/level-0/fire-bolt.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 2d10 [Fire](https://bg3.wiki/wiki/Fire)
+- Deal 2d10 [Fire](../../core-rules/damage-types/fire.md)
   - Range: 18 m (60 ft)
 
 ## Where to find

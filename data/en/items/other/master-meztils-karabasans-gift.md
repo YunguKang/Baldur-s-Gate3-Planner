@@ -20,15 +20,15 @@ A strong paralytic Poison
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Obtained when succeeding a DC 15 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_check) check when using the [Discarded Wine Bottle](https://bg3.wiki/wiki/Discarded_Wine_Bottle).
+- Obtained when succeeding a DC 15 [Medicine](../../core-rules/skills/medicine.md) [Check](../../core-rules/abilities.md) check when using the [Discarded Wine Bottle](discarded-wine-bottle.md).
 
 ## Notes
 
-- This item is intended to belong to [Dolor](https://bg3.wiki/wiki/Dolor), who uses the alias Meztli. However, in this item's name this is incorrectly spelled as Meztil.
+- This item is intended to belong to [Dolor](../../creatures/dolor.md), who uses the alias Meztli. However, in this item's name this is incorrectly spelled as Meztil.

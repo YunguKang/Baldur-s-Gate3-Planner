@@ -14,18 +14,18 @@ wiki_categories:
 
 # Bluejay corpse
 
-**Bluejay corpse** is a common [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that provides [camp supplies](https://bg3.wiki/wiki/Camp_supplies).
+**Bluejay corpse** is a common [miscellaneous](../other/miscellaneous.md) item that provides [camp supplies](camp-supplies.md).
 
 This bluejay is certainly less snarky in a pulped form.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 6
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 6
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 6 gp
 
 ## Where to find
 
-Looted from the [Blue Jay](https://bg3.wiki/wiki/Blue_Jay) on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -60 Y: -20
+Looted from the [Blue Jay](../../creatures/blue-jay.md) on the [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -60 Y: -20

@@ -17,15 +17,15 @@ uids:
 
 # Notice (Bonecloak)
 
-> Not to be confused with [Notice (Malus Thorm)](https://bg3.wiki/wiki/Notice_(Malus_Thorm))
+> Not to be confused with [Notice (Malus Thorm)](notice-malus-thorm.md)
 
-Notice (Bonecloak) is a common [Note](https://bg3.wiki/wiki/Notes).
+Notice (Bonecloak) is a common [Note](../../lore/notes.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -34,7 +34,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the basement of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: 1451 Y: 839
+- In the basement of [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: 1451 Y: 839
 
 ## Text
 

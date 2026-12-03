@@ -17,7 +17,7 @@ uids:
 
 # Adamantine Key
 
-Adamantine Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Adamantine Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 A key made from the rare and precious adamantine. It was discovered near lava. Whatever this unlocks, it must be valuable.
 
@@ -31,8 +31,8 @@ A key made from the rare and precious adamantine. It was discovered near lava. W
 
 ## Where to find
 
-- Carried by a skeleton in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -619 Y: 244
+- Carried by a skeleton in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -619 Y: 244
 
 ## Usage
 
-- Unlocks the [Adamantine Chest](https://bg3.wiki/wiki/Adamantine_Chest) in the Abandoned Refuge on an island of rubble at X: -627 Y: 223
+- Unlocks the [Adamantine Chest](adamantine-chest.md) in the Abandoned Refuge on an island of rubble at X: -627 Y: 223

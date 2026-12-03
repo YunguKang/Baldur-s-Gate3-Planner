@@ -18,13 +18,13 @@ uids:
 
 # Disguise Kit
 
-**Disguise Kit** is a common [Consumable](https://bg3.wiki/wiki/Consumables) item that can be used to change the appearance of a character, as if using [Disguise Self](https://bg3.wiki/wiki/Disguise_Self).
+**Disguise Kit** is a common [Consumable](consumables.md) item that can be used to change the appearance of a character, as if using [Disguise Self](../../spells/level-1/disguise-self.md).
 
 A case containing makeup, prosthetics, and wigs - tools for concealing one's identity, or adopting someone else's.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,15 +33,15 @@ A case containing makeup, prosthetics, and wigs - tools for concealing one's ide
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) A disguise kit allows the user to select between two body types for each race to change their appearance to. The item is consumed and the disguise active until a long rest or dispelled by the user.
+[Action](../../core-rules/resources.md) A disguise kit allows the user to select between two body types for each race to change their appearance to. The item is consumed and the disguise active until a long rest or dispelled by the user.
 
 ## Where to find
 
 Sold by various traders:
 
-- Sold by [Zara the Mummy](https://bg3.wiki/wiki/Zara_the_Mummy) in [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -53 Y: -75
-- Sold by [Mohan](https://bg3.wiki/wiki/Mohan) in the [Lower City](https://bg3.wiki/wiki/Lower_City) X: -40 Y: -40
+- Sold by [Zara the Mummy](https://bg3.wiki/wiki/Zara_the_Mummy) in [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -53 Y: -75
+- Sold by [Mohan](../../creatures/mohan.md) in the [Lower City](../../locations/lower-city.md) X: -40 Y: -40
 
 Found in the following locations:
 
-- On a desk inside [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) in [Rivington](https://bg3.wiki/wiki/Rivington) X: 44 Y: -66
+- On a desk inside [Arfur's Mansion](../../locations/arfurs-mansion.md) in [Rivington](../../locations/rivington.md) X: 44 Y: -66

@@ -48,7 +48,7 @@ If the poison is [potent enough](https://forgottenrealms.fandom.com/wiki/Purple_
 
 ## Condition: Coated in Purple Worm Toxin
 
-**[Coated in Purple Worm Toxin](https://bg3.wiki/wiki/Coated_in_Purple_Worm_Toxin)**
+**[Coated in Purple Worm Toxin](../../conditions/coated-in-purple-worm-toxin.md)**
 
 Duration: 10 turns
 
@@ -56,14 +56,14 @@ Duration: 10 turns
 
 ## Area: Purple Worm Poison
 
-**[Purple Worm Poison](https://bg3.wiki/wiki/Purple_Worm_Poison)**AoE: 1 m (3 ft) Radius Deals Poisoned damage. Type: [Surface](../../core-rules/areas.md) Condition: Purple Worm Toxin **[Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition))**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 19) • Affected entity takes 1d10 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
+**[Purple Worm Poison](../../core-rules/surfaces/purple-worm-poison.md)**AoE: 1 m (3 ft) Radius Deals Poisoned damage. Type: [Surface](../../core-rules/areas.md) Condition: Purple Worm Toxin **[Purple Worm Toxin](../../conditions/purple-worm-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 19) • Affected entity takes 1d10 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## Where to find
 
 - Sold by:
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-  - [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in [Rivington](../../locations/rivington.md)
-  - [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Ferg Drogher](../../creatures/ferg-drogher.md) in [Rivington](../../locations/rivington.md)
+  - [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md)
   - [Araj Oblodra](../../creatures/araj-oblodra.md) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
 - Crafted by combining [Suspension of Purple Worm Slime](../other/suspension-of-purple-worm-slime.md) procured from [Purple Worm Gullet](../other/purple-worm-gullet.md) and any [Vitriol](../../core-rules/alchemy.md)
 
@@ -73,5 +73,5 @@ Duration: 10 turns
 
 ## Bugs
 
-- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
+- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](../../conditions/protection-from-poison-condition.md), has no effect on the saving throw against being affected by this toxin.
 - On damaging a target with a weapon coated by this toxin, the description of a hidden technical passive states in the combat log that the affected entity takes half damage if it succeeds a Constitution saving throw. This is not true; on a successful throw, it does not receive the damage-applying condition at all.

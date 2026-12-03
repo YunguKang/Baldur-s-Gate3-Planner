@@ -31,5 +31,5 @@ Colloquially known as Wizard's Beard, this lichen can grow wherever the Weave is
 
 ## Where to find
 
-- Sold by various [merchants](../../core-rules/traders.md) throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by various [merchants](../../core-rules/traders.md) throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - Random loot throughout the game

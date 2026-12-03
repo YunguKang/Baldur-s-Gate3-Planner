@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))
+- [Books](../../lore/books.md)
+- Author: [Dark Urge](../../creatures/the-dark-urge-origin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a wardrobe in [The Chosen's Room](https://bg3.wiki/wiki/Bhaal_Temple#The_Chosen's_Room) X: 95 Y: 994
+- In a wardrobe in [The Chosen's Room](../../locations/bhaal-temple.md) X: 95 Y: 994
 
 ## Text
 
-Little sister, whatever in the [Grey Wastes](https://forgottenrealms.fandom.com/wiki/Hades) are we going to do with you? [Bhaal](https://bg3.wiki/wiki/Bhaal) will never care that you waste your time, posing your corpse-dollies. Bhaal doesn't care whether you give him the corpse of a pauper or a king. At the end of the day, all Father wants is death in droves, death in numbers. To sap away the life of this dull world as swiftly and widely as we can. You plan, you plot, you prevaricate, and you waste his time. Bhaal doesn't need us to think. He needs us to kill.
+Little sister, whatever in the [Grey Wastes](https://forgottenrealms.fandom.com/wiki/Hades) are we going to do with you? [Bhaal](../../creatures/bhaal.md) will never care that you waste your time, posing your corpse-dollies. Bhaal doesn't care whether you give him the corpse of a pauper or a king. At the end of the day, all Father wants is death in droves, death in numbers. To sap away the life of this dull world as swiftly and widely as we can. You plan, you plot, you prevaricate, and you waste his time. Bhaal doesn't need us to think. He needs us to kill.
 
 You kill beautifully, and have talents in your shapes' magics that I never will. But you do not understand Lord Bhaal. Perhaps it is a failing of your diluted blood, as a mere grandchild. I am his sole living pureblood. I will accept no challenge from you, until you show some damned respect.

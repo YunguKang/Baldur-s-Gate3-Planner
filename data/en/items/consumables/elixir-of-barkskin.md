@@ -48,7 +48,7 @@ Before your eyes, the elixir firms into a tough, striated twig, then it liquefie
 
 ## Condition: Elixir of Barkskin
 
-**[Elixir of Barkskin](https://bg3.wiki/wiki/Elixir_of_Barkskin_(condition))**
+**[Elixir of Barkskin](../../conditions/elixir-of-barkskin-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -56,7 +56,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md))
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md))
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Tree Bark](../other/salts-of-tree-bark.md) (procured from [Wood Bark](../other/wood-bark.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes

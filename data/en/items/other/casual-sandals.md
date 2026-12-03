@@ -18,7 +18,7 @@ uids:
 
 # Casual Sandals
 
-**Casual Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Casual Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Strapped and lined in an either piscine or arboreal motif, these sandals are perfect for a warm morning stroll.
 

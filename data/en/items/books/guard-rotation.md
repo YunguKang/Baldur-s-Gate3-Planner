@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
+- [Notes](../../lore/notes.md)
+- Author: [Tamia Holzt](../../creatures/tamia-holzt.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Found on the lab level of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -1983 Y: 432
+- Found on the lab level of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -1983 Y: 432
 
 ## Text
 
-Effective next tenday, all Banites will be on rotating shifts to guard the submersible - beginning with [Fist Throaks](https://bg3.wiki/wiki/Gasper_Throaks). Report to [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) on the first day of your shift. Complaints will not be tolerated.
+Effective next tenday, all Banites will be on rotating shifts to guard the submersible - beginning with [Fist Throaks](../../creatures/gasper-throaks.md). Report to [Flymm Cargo](../../locations/flymm-cargo.md) on the first day of your shift. Complaints will not be tolerated.
 
 Black Gauntlet Holzt

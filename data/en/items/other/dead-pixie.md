@@ -17,11 +17,11 @@ uids:
 
 # Dead Pixie
 
-A **Dead Pixie** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily used to craft the [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern).
+A **Dead Pixie** is a common [Miscellaneous](miscellaneous.md) item. Primarily used to craft the [Shadow Lantern](../../equipment/weapons/shadow-lantern.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -29,8 +29,8 @@ A **Dead Pixie** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous
 
 ## Where to find
 
-- Found in [Balthazar's](https://bg3.wiki/wiki/Balthazar) secret lab in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+- Found in [Balthazar's](../../creatures/balthazar.md) secret lab in [Moonrise Towers](../../locations/moonrise-towers.md).
 
 ## Notes
 
-- A dead Pixie can be [combined](https://bg3.wiki/wiki/Combining) with a [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern) in Balthazar' lab to create a [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) if [Gale](https://bg3.wiki/wiki/Gale) is in the party.
+- A dead Pixie can be [combined](../../core-rules/combining.md) with a [Broken Moonlantern](broken-moonlantern.md) in Balthazar' lab to create a [Shadow Lantern](../../equipment/weapons/shadow-lantern.md) if [Gale](../../creatures/gale.md) is in the party.

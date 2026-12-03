@@ -17,14 +17,14 @@ uids:
 
 # Avernus Survival Guide
 
-**Avernus Survival Guide** is part of a series of books written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**Avernus Survival Guide** is part of a series of books written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 Part 5 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ Part 5 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragon
 
 ## Where to find
 
-- On a bookshelf in [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile) at X: -107 Y: -125
-- In the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -25 Y: 3
+- On a bookshelf in [The Bibliophile](../../locations/the-bibliophile.md) at X: -107 Y: -125
+- In the [Devil's Fee](../../locations/devils-fee.md) at X: -25 Y: 3
 
 ## Text
 
-[A chapter titled 'On Traversing the First Layer'. The text details the terrain of the [Avernus](https://bg3.wiki/wiki/Avernus) - a bleak, rocky landscape beneath a black sky, with rivers of blood rushing between the cracks. The most frequent guidance given to adventurers on encountering any of plane's many physical perils - to simply turn around and run.
+[A chapter titled 'On Traversing the First Layer'. The text details the terrain of the [Avernus](../../locations/avernus.md) - a bleak, rocky landscape beneath a black sky, with rivers of blood rushing between the cracks. The most frequent guidance given to adventurers on encountering any of plane's many physical perils - to simply turn around and run.
 
 To combat the spiritual perils, the company of a cleric is of paramount importance: to soothe those swayed by the plane's evil influence, or to consecrate the corpses of those who succumb.]

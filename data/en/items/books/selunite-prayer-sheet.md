@@ -17,13 +17,13 @@ uids:
 
 # Selûnite Prayer Sheet
 
-**Selûnite Prayer Sheet** can be read near a Gilded Chest protected by [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest). Reading the note using any character will unlock the chest, with the exception of [Shadowheart](https://bg3.wiki/wiki/Shadowheart), who follows the Moonmaiden's sister [Shar](https://bg3.wiki/wiki/Shar).
+**Selûnite Prayer Sheet** can be read near a Gilded Chest protected by [Selûne](../../creatures/selune.md) in the [Owlbear Nest](../../locations/owlbear-nest.md). Reading the note using any character will unlock the chest, with the exception of [Shadowheart](../../creatures/shadowheart.md), who follows the Moonmaiden's sister [Shar](../../creatures/shar.md).
 
 A handwritten prayer to Selûne.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,11 +32,11 @@ A handwritten prayer to Selûne.
 
 ## Where to find
 
-- [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) X: -325 Y: -145
+- [Owlbear Nest](../../locations/owlbear-nest.md) X: -325 Y: -145
 
 ## Usage
 
-- Reading the prayer sheet also grants the inspiration [Her Gift of Silver](https://bg3.wiki/wiki/Acolyte#Her_Gift_of_Silver) to characters (including [Shadowheart](https://bg3.wiki/wiki/Shadowheart)) with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.
+- Reading the prayer sheet also grants the inspiration [Her Gift of Silver](../../backgrounds/acolyte.md) to characters (including [Shadowheart](../../creatures/shadowheart.md)) with the [Acolyte](../../backgrounds/acolyte.md) background.
 
 ## Text
 

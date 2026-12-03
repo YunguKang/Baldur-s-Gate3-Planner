@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Flame Blade
 
-Scroll of Flame Blade is single-use scroll that allows the user to cast [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) as an action.
+Scroll of Flame Blade is single-use scroll that allows the user to cast [Flame Blade](../../spells/level-2/flame-blade.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,16 +31,16 @@ Scroll of Flame Blade is single-use scroll that allows the user to cast [Flame B
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Conjures a [Flame Blade](https://bg3.wiki/wiki/Flame_Blade_(weapon)) in the casters hand.
+- Conjures a [Flame Blade](../../equipment/weapons/flame-blade-weapon.md) in the casters hand.
   - Duration: 10 turns
 
 ## Where to find
 
-- On a table in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- On a table in [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Notes
 
 - This scroll appears to be unique.
-- Since [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) is not a [wizard](https://bg3.wiki/wiki/Wizard) spell, this scroll cannot be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a wizard's spellbook.
+- Since [Flame Blade](../../spells/level-2/flame-blade.md) is not a [wizard](../../classes/wizard.md) spell, this scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.

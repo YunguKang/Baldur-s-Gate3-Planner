@@ -23,7 +23,7 @@ A toll inspector's stern letter of warning.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: J.
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A toll inspector's stern letter of warning.
 
 ## Where to find
 
-- On a Dale shipment trunk in [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -106 Y: -55
+- On a Dale shipment trunk in [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) at X: -106 Y: -55
 
 ## Text
 

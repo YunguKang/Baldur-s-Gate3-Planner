@@ -17,13 +17,13 @@ uids:
 
 # Winery Records
 
-**Winery Records** lists the bottles of wine that were sold by [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+**Winery Records** lists the bottles of wine that were sold by [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) X: 43 Y: 45
+- [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: 43 Y: 45
 
 ## Text
 

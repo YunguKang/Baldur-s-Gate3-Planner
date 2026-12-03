@@ -40,7 +40,7 @@ It is said that the glimmer in this elixir is the reflection of light on the Wea
 
 ## Condition: Supreme Elixir of Arcane Cultivation
 
-**[Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation_(condition))**
+**[Supreme Elixir of Arcane Cultivation](../../conditions/supreme-elixir-of-arcane-cultivation-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -49,7 +49,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Crafted via [alchemy](../../core-rules/alchemy.md) by combining [Essence of Beholder Eye](../other/essence-of-beholder-eye.md) (procured from [Beholder Iris](../other/beholder-iris.md)) and any [suspension](../../core-rules/alchemy.md).
-- Sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 9*; as stock is semi-random, merchants may have anywhere from 0 to 2.
+- Sold by any merchant that has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 9*; as stock is semi-random, merchants may have anywhere from 0 to 2.
 - Possibly obtained by using [Divine Intervention](../../features/actions/divine-intervention.md) when choosing "Golden Generosity".
 
 ## Notes

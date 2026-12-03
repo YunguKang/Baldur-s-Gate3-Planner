@@ -18,13 +18,13 @@ uids:
 
 # Onyx
 
-**Onyx** is a common [Gemstone](https://bg3.wiki/wiki/Valuables#Gemstones) that is primarily sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
+**Onyx** is a common [Gemstone](valuables.md) that is primarily sold for [Gold](gold.md) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
 
-It's said when [Shar](https://bg3.wiki/wiki/Shar) walks upon the earth, she leaves a path of onyx behind her.
+It's said when [Shar](../../creatures/shar.md) walks upon the earth, she leaves a path of onyx behind her.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 35 gp
@@ -33,4 +33,4 @@ It's said when [Shar](https://bg3.wiki/wiki/Shar) walks upon the earth, she leav
 ## Where to find
 
 - Throughout the game as set-dressing and random loot
-- Gifted to the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) by the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) for respecting its wishes to live out its life in its current chosen form
+- Gifted to the [Dark Urge](../../creatures/the-dark-urge-origin.md) by the [Strange Ox](../../creatures/strange-ox.md) for respecting its wishes to live out its life in its current chosen form

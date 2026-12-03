@@ -23,7 +23,7 @@ Loosely bound, uneven pages hang out of this book. The script is uneven, and see
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Jake
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ Loosely bound, uneven pages hang out of this book. The script is uneven, and see
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On the second floor of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) at X: -38 Y: 595
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 55 Y: -55
-- In the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason%27s_Guild#Mason's_Guild_Basement) at X: 119 Y: -752
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On the second floor of [Waukeen's Rest](../../locations/waukeens-rest.md) at X: -38 Y: 595
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 55 Y: -55
+- In the [Mason's Guild Basement](../../locations/masons-guild.md) at X: 119 Y: -752
 
 ## Text
 
@@ -43,7 +43,7 @@ Foreword: 'No one wants to read about eels', eh? You stuck-up Candlekeep gits ca
 
 Right. Let's get one thing straight: giant lightning eels? Not technically eels. They look like 'em, sure, and everyone calls 'em eels, but the shape of the head? The bone structure? You can't tell me that's the same as a Giant Moray.
 
-Now, where can you catch eels? Bloody everywhere! From Neverwinter to [Elturel](https://bg3.wiki/wiki/Elturel) to [Calimport](https://forgottenrealms.fandom.com/wiki/Calimport) - you can find an eel. But where do they breed? And how? Well, you probably heard the stories that they're just snakes that learned to swim, or they're baby leviathans, or they're [Underdark](https://bg3.wiki/wiki/Underdark) spies, but that's all bunkum. They breed in the [Sea of Moonshae](https://forgottenrealms.fandom.com/wiki/Sea_of_Moonshae), I'm sure, and then swim all over Faerûn. And if those pricks in [Candlekeep'd](https://forgottenrealms.fandom.com/wiki/Candlekeep) give me the money to sail there, I'd be able to prove it!
+Now, where can you catch eels? Bloody everywhere! From Neverwinter to [Elturel](../../lore/elturel.md) to [Calimport](https://forgottenrealms.fandom.com/wiki/Calimport) - you can find an eel. But where do they breed? And how? Well, you probably heard the stories that they're just snakes that learned to swim, or they're baby leviathans, or they're [Underdark](../../locations/underdark.md) spies, but that's all bunkum. They breed in the [Sea of Moonshae](https://forgottenrealms.fandom.com/wiki/Sea_of_Moonshae), I'm sure, and then swim all over Faerûn. And if those pricks in [Candlekeep'd](https://forgottenrealms.fandom.com/wiki/Candlekeep) give me the money to sail there, I'd be able to prove it!
 
 But no. They're too busy studying demon puzzle boxes and mumbling 'bout whatever Alaundo said years ago. Bet Al couldn't tie a good fishing knot for nothing...
 

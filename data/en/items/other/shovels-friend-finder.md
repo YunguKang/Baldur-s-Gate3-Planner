@@ -18,13 +18,13 @@ uids:
 
 # Shovel's Friend-Finder
 
-**Shovel's Friend-Finder** is a named [shovel](https://bg3.wiki/wiki/Shovel_(item)) that can be used to dig up treasure chests.
+**Shovel's Friend-Finder** is a named [shovel](shovel-item.md) that can be used to dig up treasure chests.
 
-Just because it is pitted with rust doesn't mean it isn't ideal for digging up new [friends](https://bg3.wiki/wiki/Friend).
+Just because it is pitted with rust doesn't mean it isn't ideal for digging up new [friends](friend.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.6 kg (1.2 lb)
 - Price: 1 gp
@@ -32,14 +32,14 @@ Just because it is pitted with rust doesn't mean it isn't ideal for digging up n
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Shovels can be used to [Dig](https://bg3.wiki/wiki/Dig) up wonderous bounties hidden beneath the world
+- Shovels can be used to [Dig](../../features/actions/dig.md) up wonderous bounties hidden beneath the world
 
 ## Where to find
 
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar), behind the moveable bookshelf, in the casket immediately to the right
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md), behind the moveable bookshelf, in the casket immediately to the right
 
 ## Notes
 
-- This functions identically to a normal [Shovel](https://bg3.wiki/wiki/Shovel_(item)).
+- This functions identically to a normal [Shovel](shovel-item.md).

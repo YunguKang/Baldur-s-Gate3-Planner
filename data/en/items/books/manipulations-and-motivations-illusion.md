@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bane](https://bg3.wiki/wiki/Cult_of_Bane)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,14 +32,14 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a table in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) at X: -8 Y: 18
+- On a table in the [Iron Throne](../../locations/iron-throne.md) at X: -8 Y: 18
 
 ## Text
 
-To what extent does one need to see reality in order to believe it to be reality? Taking the offspring remaining from the 'Sacrifice' experiment, we used [illusions](https://bg3.wiki/wiki/Illusion_School) to create the impression that their parents never died. Eight out of the twelve offspring believed their new reality, and were able to accept that their parents were still alive. The remaining four went mad.
+To what extent does one need to see reality in order to believe it to be reality? Taking the offspring remaining from the 'Sacrifice' experiment, we used [illusions](../../classes/subclasses/illusion-school.md) to create the impression that their parents never died. Eight out of the twelve offspring believed their new reality, and were able to accept that their parents were still alive. The remaining four went mad.
 
 ## Notes
 
 - See also:
-  - [Manipulations and Motivations: Amputation](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Amputation)
-  - [Manipulations and Motivations: Sacrifice](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Sacrifice)
+  - [Manipulations and Motivations: Amputation](manipulations-and-motivations-amputation.md)
+  - [Manipulations and Motivations: Sacrifice](manipulations-and-motivations-sacrifice.md)

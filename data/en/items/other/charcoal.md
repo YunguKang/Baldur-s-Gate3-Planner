@@ -14,19 +14,19 @@ wiki_categories:
 
 # Charcoal
 
-**Charcoal** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Charcoal** is a common [Miscellaneous](miscellaneous.md) Item.
 
 A necessary staple for any component pouch.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0 kg (0 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), on the First Floor sitting on a plate on the altar, in front of the door to the roof, at X: -164 Y: -202
-- On the ground in front of the forge, at the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine), in the [Lower City](https://bg3.wiki/wiki/Lower_City), at X: 3 Y: -4
-- Given to the player when they steal an item while wearing [Unlucky Thief's Gloves](https://bg3.wiki/wiki/Unlucky_Thief%27s_Gloves)
+- In [Moonrise Towers](../../locations/moonrise-towers.md), on the First Floor sitting on a plate on the altar, in front of the door to the roof, at X: -164 Y: -202
+- On the ground in front of the forge, at the [Forge of the Nine](../../locations/forge-of-the-nine.md), in the [Lower City](../../locations/lower-city.md), at X: 3 Y: -4
+- Given to the player when they steal an item while wearing [Unlucky Thief's Gloves](../../equipment/handwear/unlucky-thiefs-gloves.md)

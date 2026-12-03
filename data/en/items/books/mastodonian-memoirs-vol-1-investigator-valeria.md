@@ -20,15 +20,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Valeria](https://bg3.wiki/wiki/Valeria)
+- [Books](../../lore/books.md)
+- Author: [Valeria](../../creatures/valeria.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In a [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) at X: -1264 Y: 458
+- In a [Traveller's Chest](../other/travellers-chest.md) at the [Murder Tribunal](../../locations/murder-tribunal.md) at X: -1264 Y: 458
 
 ## Text
 
@@ -36,15 +36,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 [...]
 
-Bloody [planetars](https://forgottenrealms.fandom.com/wiki/Planetar). I tell them every time they deploy her: if you send someone to observe the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War), there's a danger they could be recruited. Every time they say it's a 'minor heresy.' Why? [Zariel](https://bg3.wiki/wiki/Zariel) wouldn't be the first to fall - [Lathander's](https://bg3.wiki/wiki/Lathander) light doesn't reach that far down the planes.
+Bloody [planetars](https://forgottenrealms.fandom.com/wiki/Planetar). I tell them every time they deploy her: if you send someone to observe the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War), there's a danger they could be recruited. Every time they say it's a 'minor heresy.' Why? [Zariel](../../creatures/zariel.md) wouldn't be the first to fall - [Lathander's](../../creatures/lathander.md) light doesn't reach that far down the planes.
 
 [...]
 
-They say crime doesn't pay around here. They say that in a world of purest good, who'd have motive to do evil? They also say the path to the [Hells](https://bg3.wiki/wiki/Nine_Hells) is paved in good intentions. So which is it? Of course *they* don't really know. Hypocrites, the lot of them. It's just one bloody adage after another up here. But if you ask what any of them mean? Why, who, what? No one's interested.
+They say crime doesn't pay around here. They say that in a world of purest good, who'd have motive to do evil? They also say the path to the [Hells](../../locations/nine-hells.md) is paved in good intentions. So which is it? Of course *they* don't really know. Hypocrites, the lot of them. It's just one bloody adage after another up here. But if you ask what any of them mean? Why, who, what? No one's interested.
 
 [...]
 
-[Lulu](https://forgottenrealms.fandom.com/wiki/Lulu)'s no help either. She's a model [hollyphant](https://bg3.wiki/wiki/Hollyphant) (a *perfect* example, my superiors are quick to remind me), and she's fallen for Zariel's act - hook and all. No, it's not an act. Zariel believes what she's saying, she's just wrong. Foolish. And Lulu's a fool to believe it too.
+[Lulu](https://forgottenrealms.fandom.com/wiki/Lulu)'s no help either. She's a model [hollyphant](../../races/hollyphant.md) (a *perfect* example, my superiors are quick to remind me), and she's fallen for Zariel's act - hook and all. No, it's not an act. Zariel believes what she's saying, she's just wrong. Foolish. And Lulu's a fool to believe it too.
 
 [...]
 
@@ -52,4 +52,4 @@ It's official. I depart for Baldur's Gate at the earliest opportunity. Spreading
 
 [...]
 
-Not to say 'I told you so,' but my connections tell me Zariel's broken code to intervene in the Blood War. If *ONLY* someone had warned them! Apparently she killed a horde of [Yeenoghu's](https://bg3.wiki/wiki/Yeenoghu) [gnolls](https://bg3.wiki/wiki/Gnoll) running rampant down here in Toril. Her heart's in the right place - it's a shame her sword isn't. She's too reckless to be let near the Blood War, and I reckon this is just the beginning. But alas - I've picked up a rather handy new phrase since setting up in Baldur's Gate: 'That's *none* of my business.'
+Not to say 'I told you so,' but my connections tell me Zariel's broken code to intervene in the Blood War. If *ONLY* someone had warned them! Apparently she killed a horde of [Yeenoghu's](../../creatures/yeenoghu.md) [gnolls](../../races/gnoll.md) running rampant down here in Toril. Her heart's in the right place - it's a shame her sword isn't. She's too reckless to be let near the Blood War, and I reckon this is just the beginning. But alas - I've picked up a rather handy new phrase since setting up in Baldur's Gate: 'That's *none* of my business.'

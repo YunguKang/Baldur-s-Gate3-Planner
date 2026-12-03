@@ -17,13 +17,13 @@ uids:
 
 # Broken Cane
 
-**Broken Cane** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that can be sold or bartered. It is a broken version of [Whipping Cane](https://bg3.wiki/wiki/Whipping_Cane).
+**Broken Cane** is a common [Miscellaneous](miscellaneous.md) item that can be sold or bartered. It is a broken version of [Whipping Cane](../../equipment/weapons/whipping-cane.md).
 
 This splintering cane has struck enough victims to have cracked from overuse.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This splintering cane has struck enough victims to have cracked from overuse.
 
 ## Where to find
 
-- In the [Duergar](https://bg3.wiki/wiki/Duergar) camp in [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -632 Y: 323
+- In the [Duergar](../../races/dwarf.md) camp in [Grymforge](../../locations/grymforge.md) X: -632 Y: 323

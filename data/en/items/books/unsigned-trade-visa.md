@@ -17,14 +17,14 @@ uids:
 
 # Unsigned Trade Visa
 
-The **Unsigned Trade Visa** is a note obtained in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Unsigned Trade Visa** is a note obtained in [Act Two](../../quests/acts/act-two.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Gerringothe Thorm](../../creatures/gerringothe-thorm.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm) in the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse)
+- Carried by [Gerringothe Thorm](../../creatures/gerringothe-thorm.md) in the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md)
 
 ## Text
 
@@ -40,4 +40,4 @@ A plain, unadorned note.
 
 ## Notes
 
-- In order to receive the [Signed Trade Visa](https://bg3.wiki/wiki/Signed_Trade_Visa), the encounter with Gerringothe must be resolved by giving her at least 5000 gp, and she must have this item in her inventory when paying the toll.
+- In order to receive the [Signed Trade Visa](../consumables/signed-trade-visa.md), the encounter with Gerringothe must be resolved by giving her at least 5000 gp, and she must have this item in her inventory when paying the toll.

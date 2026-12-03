@@ -17,14 +17,14 @@ uids:
 
 # Letter from Viconia
 
-**Letter from Viconia** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+**Letter from Viconia** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Notes](../../lore/notes.md)
+- Author: [Viconia DeVir](../../creatures/viconia-devir.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,22 +32,22 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
 To my unlikely ally,
 
-I must confess I was surprised to receive an invitation to your gathering, but not entirely displeased; though circumstances placed us on the same side once battle lines were drawn, you proved to be a most admirable instrument in bringing about the end to the [Absolute](https://bg3.wiki/wiki/Absolute). Nevertheless, I cannot step away from Lady [Shar's](https://bg3.wiki/wiki/Shar) sacred work. Please, raise a goblet on my behalf, and know that I shall gaze upon the very same umbral tapestry that you feast under.
+I must confess I was surprised to receive an invitation to your gathering, but not entirely displeased; though circumstances placed us on the same side once battle lines were drawn, you proved to be a most admirable instrument in bringing about the end to the [Absolute](../../unsorted/absolute.md). Nevertheless, I cannot step away from Lady [Shar's](../../creatures/shar.md) sacred work. Please, raise a goblet on my behalf, and know that I shall gaze upon the very same umbral tapestry that you feast under.
 
 Viconia DeVir
 
-Mother Superior of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+Mother Superior of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
-P.S. Our [mutual acquaintance](https://bg3.wiki/wiki/Shadowheart) has settled back into her life of servitude very well, I am glad to report. Her mind is a blank slate, eager to learn of the Dark Lady's ways. I shall make something of her yet.
+P.S. Our [mutual acquaintance](../../creatures/shadowheart.md) has settled back into her life of servitude very well, I am glad to report. Her mind is a blank slate, eager to learn of the Dark Lady's ways. I shall make something of her yet.
 
 ## Notes
 
 - Contingent on:
-  - surrendering [Shadowheart](https://bg3.wiki/wiki/Shadowheart) to Viconia
-  - Viconia surviving [Act Three](https://bg3.wiki/wiki/Act_Three)
+  - surrendering [Shadowheart](../../creatures/shadowheart.md) to Viconia
+  - Viconia surviving [Act Three](../../quests/acts/act-three.md)

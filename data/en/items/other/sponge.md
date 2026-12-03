@@ -18,13 +18,13 @@ uids:
 
 # Sponge
 
-**Sponge** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders). Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
+**Sponge** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md). Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
 
 A single sponge. Still slightly moist.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -32,17 +32,17 @@ A single sponge. Still slightly moist.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
+[Action](../../core-rules/resources.md) Using this will clean off dirt, blood, and face-paint, and you will remove conditions that make you smell.
 
 ## Where to find
 
-- [Elminster's Library](https://bg3.wiki/wiki/Elminster%27s_Library) at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing). X: 7 Y: 110
-- [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp). X: -104 Y: 403
+- [Elminster's Library](../../locations/elminsters-library.md) at [Sharess' Caress](../../locations/sharess-caress.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md). X: 7 Y: 110
+- [Goblin Camp](../../locations/goblin-camp.md). X: -104 Y: 403
 
 ## Notes
 
-- [Soap Bar](https://bg3.wiki/wiki/Soap_Bar) and [Holy Hand Soap](https://bg3.wiki/wiki/Holy_Hand_Soap) can clean you without using an action.
+- [Soap Bar](soap-bar.md) and [Holy Hand Soap](holy-hand-soap.md) can clean you without using an action.
 
 ## Bugs
 
-- In Patch 5, the cleaning effect is bugged and using the Soap bar or Sponge won't clean you. [Sponge Tray](https://bg3.wiki/wiki/Sponge_Tray) still works.
+- In Patch 5, the cleaning effect is bugged and using the Soap bar or Sponge won't clean you. [Sponge Tray](sponge-tray.md) still works.

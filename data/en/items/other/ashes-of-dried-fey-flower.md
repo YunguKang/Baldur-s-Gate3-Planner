@@ -32,7 +32,7 @@ Floral needles of scent thread the air around this extract with the smell of hon
 
 ## Where to find
 
-- Inside a safe in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place)
+- Inside a safe in [Old Garlow's Place](../../locations/old-garlows-place.md)
 
 ## Notes
 

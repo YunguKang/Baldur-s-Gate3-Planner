@@ -32,5 +32,5 @@ This fang stinks of rotting flesh and death - the remnants of this [worg's](http
 ## Where to find
 
 - Carried by [Worgs](../../creatures/worg.md)
-- Sold by certain traders, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-- Always restocked by [Olak](https://bg3.wiki/wiki/Olak), [Puce](https://bg3.wiki/wiki/Puce), [Rindle](https://bg3.wiki/wiki/Rindle), and [Bal](https://bg3.wiki/wiki/Bal) who are guarding the entrance to the [Goblin Camp](../../locations/goblin-camp.md)
+- Sold by certain traders, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Always restocked by [Olak](../../creatures/olak.md), [Puce](../../creatures/puce.md), [Rindle](../../creatures/rindle.md), and [Bal](../../creatures/bal.md) who are guarding the entrance to the [Goblin Camp](../../locations/goblin-camp.md)

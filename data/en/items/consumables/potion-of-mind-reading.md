@@ -43,11 +43,11 @@ Fragments of memory and perception smatter this liquid - a crude constellation o
 
 [Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to grant yourself [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)).
+- Consume the potion to grant yourself [Detect Thoughts](../../conditions/detect-thoughts-condition.md).
 
 ## Condition: Detect Thoughts
 
-**[Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition))**
+**[Detect Thoughts](../../conditions/detect-thoughts-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -56,5 +56,5 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Sold by various merchants throughout the game
-  - An example of a merchant selling this item is [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+  - An example of a merchant selling this item is [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Mergrass](../other/suspension-of-mergrass.md) (procured from [Mergrass](../other/mergrass.md)) and any [Sublimate](../../core-rules/alchemy.md)

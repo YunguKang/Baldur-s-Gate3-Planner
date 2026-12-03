@@ -17,14 +17,14 @@ uids:
 
 # Intelligence concerning the weapon
 
-**Intelligence concerning the weapon** is a report on the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact).
+**Intelligence concerning the weapon** is a report on the [Mysterious Artefact](mysterious-artefact.md).
 
-This [stone disk](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circular runes and pictographs.
+This [stone disk](../../lore/githyanki-slates.md) is carved with circular runes and pictographs.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This [stone disk](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 ## Where to find
 
-- In the [Inquisitor's Chamber](https://bg3.wiki/wiki/Inquisitor%27s_Chamber), at X: 1344 Y: -673
+- In the [Inquisitor's Chamber](https://bg3.wiki/wiki/Inquisitor's_Chamber), at X: 1344 Y: -673
 
 ## Text
 

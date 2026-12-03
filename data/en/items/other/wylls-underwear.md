@@ -18,13 +18,13 @@ uids:
 
 # Wyll's Underwear
 
-**Wyll's Underwear** is the default [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) for [Wyll](https://bg3.wiki/wiki/Wyll).
+**Wyll's Underwear** is the default [Underwear](../../equipment/other/camp-clothing.md) for [Wyll](../../creatures/wyll.md).
 
 Long may these gird the Blade of Frontiers.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Long may these gird the Blade of Frontiers.
 
 ## Where to find
 
-- [Wyll's](https://bg3.wiki/wiki/Wyll) starting underwear
+- [Wyll's](../../creatures/wyll.md) starting underwear
 
 ## Notes
 

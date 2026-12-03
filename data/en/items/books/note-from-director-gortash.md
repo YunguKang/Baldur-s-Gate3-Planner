@@ -17,14 +17,14 @@ uids:
 
 # Note from Director Gortash
 
-**Note from Director Gortash** is a note from Gortash to [Helsik](https://bg3.wiki/wiki/Helsik),.
+**Note from Director Gortash** is a note from Gortash to [Helsik](../../creatures/helsik.md),.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Notes](../../lore/notes.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Hidden under a loose floorboard (DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)) on the second floor of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) near [Helsik](https://bg3.wiki/wiki/Helsik)'s bed.
+- Hidden under a loose floorboard (DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md)) on the second floor of the [Devil's Fee](../../locations/devils-fee.md) near [Helsik](../../creatures/helsik.md)'s bed.
 
 ## Text
 

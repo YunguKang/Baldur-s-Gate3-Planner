@@ -17,14 +17,14 @@ uids:
 
 # Regarding Prayer Monitoring
 
-**Regarding Prayer Monitoring** contains [Vicar Humbletoes'](https://bg3.wiki/wiki/Vicar_Humbletoes) refusal to record all prayers offered at [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle).
+**Regarding Prayer Monitoring** contains [Vicar Humbletoes'](../../creatures/humbletoes.md) refusal to record all prayers offered at [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes)
+- [Notes](../../lore/notes.md)
+- Author: [Vicar Humbletoes](../../creatures/humbletoes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle#Basement) at X: 778 Y: 1169
+- In the basement of the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 778 Y: 1169
 
 ## Text
 
-My dearest [Duke Portyr](https://bg3.wiki/wiki/Dillard_Portyr) - I appreciate we live in unusual times, and the cult of the Absolute poses an unprecedented threat. HOWEVER - I will not be logging the prayers offered at the Tabernacle under ANY circumstances. It is a violation of the trust of the gathered faithful of our great city and beyond place in the institution, and quite frankly I am insulted you would ask this of me. Besides, parchment is expensive, and we get a LOT of prayers.
+My dearest [Duke Portyr](../../creatures/dillard-portyr.md) - I appreciate we live in unusual times, and the cult of the Absolute poses an unprecedented threat. HOWEVER - I will not be logging the prayers offered at the Tabernacle under ANY circumstances. It is a violation of the trust of the gathered faithful of our great city and beyond place in the institution, and quite frankly I am insulted you would ask this of me. Besides, parchment is expensive, and we get a LOT of prayers.
 
 Yours indignantly,
 

@@ -32,5 +32,5 @@ Soft, patchy and ragged, the ears are one of the most appealing parts of a [hyen
 ## Where to find
 
 - In alchemy labs
-- Carried by [hyenas](https://bg3.wiki/wiki/Hyena_(creature)) and [gnolls](../../races/gnoll.md)
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Carried by [hyenas](../../creatures/hyena-creature.md) and [gnolls](../../races/gnoll.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

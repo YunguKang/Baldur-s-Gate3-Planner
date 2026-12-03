@@ -17,14 +17,14 @@ uids:
 
 # Surgeon's Research Notes
 
-**Surgeon's Research Notes** is a record possibly authored by [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm).
+**Surgeon's Research Notes** is a record possibly authored by [Malus Thorm](../../creatures/malus-thorm.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,7 +36,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Usage
 
-- Reading the book grants the inspiration [Hippocratic No More](https://bg3.wiki/wiki/Sage#Hippocratic_No_More) to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+- Reading the book grants the inspiration [Hippocratic No More](../../backgrounds/sage.md) to party members with the [Sage](../../backgrounds/sage.md) background.
 
 ## Text
 

@@ -15,13 +15,13 @@ wiki_categories:
 
 # Withered Sussur Petal
 
-Withered Sussur Petal is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that a [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom) will transform into when drained or removed from the [Underdark](https://bg3.wiki/wiki/Underdark).
+Withered Sussur Petal is a [Miscellaneous](miscellaneous.md) item that a [Sussur Bloom](sussur-bloom.md) will transform into when drained or removed from the [Underdark](../../locations/underdark.md).
 
 A gossamer petal, all that remains of a sussur bloom when drained of its energy or exposed to surface air.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

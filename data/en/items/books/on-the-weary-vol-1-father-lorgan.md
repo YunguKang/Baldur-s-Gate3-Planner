@@ -17,14 +17,14 @@ uids:
 
 # On the Weary, Vol. 1, Father Lorgan
 
-**On the Weary, Vol. 1, Father Lorgan** is a collection of [Father Lorgan's](https://bg3.wiki/wiki/Father_Lorgan) writings on supporting others in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**On the Weary, Vol. 1, Father Lorgan** is a collection of [Father Lorgan's](https://bg3.wiki/wiki/Father_Lorgan) writings on supporting others in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Father Lorgan](https://bg3.wiki/wiki/Lorgan)
+- [Books](../../lore/books.md)
+- Author: [Father Lorgan](../../creatures/lorgan.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) at X: 18 Y: -1004
+- In the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) at X: 18 Y: -1004
 
 ## Text
 

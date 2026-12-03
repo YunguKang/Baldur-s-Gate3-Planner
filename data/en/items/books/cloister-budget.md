@@ -17,14 +17,14 @@ uids:
 
 # Cloister Budget
 
-**Cloister Budget** is a note on the finances of the [House of Grief](https://bg3.wiki/wiki/House_of_Grief).
+**Cloister Budget** is a note on the finances of the [House of Grief](../../locations/house-of-grief.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Notes](../../lore/notes.md)
+- Author: [Viconia DeVir](../../creatures/viconia-devir.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a small table off to the side in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief)
+- On a small table off to the side in the [House of Grief](../../locations/house-of-grief.md)
 
 ## Text
 
-[A detailed budget breaks down the [Cloister's](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) income and expenditure.
+[A detailed budget breaks down the [Cloister's](../../locations/cloister-of-sombre-embrace.md) income and expenditure.
 
 In one column are listed items such as 'donations', 'book sales', and 'profits from sale of memories'.
 
@@ -44,4 +44,4 @@ The next column includes 'supplies', 'bribes and informer fees', 'poisons and ra
 
 Next to one paltry offering in the income column, an angry note has been added in elegant script:]
 
-Unacceptable. The [Dark Lady's](https://bg3.wiki/wiki/Shar) church cannot thrive on crumbs. Do better, or be replaced - V.
+Unacceptable. The [Dark Lady's](../../creatures/shar.md) church cannot thrive on crumbs. Do better, or be replaced - V.

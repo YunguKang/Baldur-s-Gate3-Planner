@@ -19,11 +19,11 @@ uids:
 
 **Idol of Shar** is a common miscellaneous item that can be sold to a merchant for a modest sum, or gifted to a companion.
 
-Carved from black marble, this effigy is as terrible and perfect as the [Lady of Loss](https://bg3.wiki/wiki/Shar) herself.
+Carved from black marble, this effigy is as terrible and perfect as the [Lady of Loss](../../creatures/shar.md) herself.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 400 gp
@@ -31,9 +31,9 @@ Carved from black marble, this effigy is as terrible and perfect as the [Lady of
 
 ## Where to find
 
-- On a pedestal behind the gate at the end of the Gargoyle Statue trap gauntlet in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -644 Y: 366
+- On a pedestal behind the gate at the end of the Gargoyle Statue trap gauntlet in [Grymforge](../../locations/grymforge.md) at X: -644 Y: 366
 
 ## Notes
 
-- If [Shadowheart](https://bg3.wiki/wiki/Shadowheart) picks this up, or the player character has it in their inventory when speaking with her, it can unlock unique dialogue options, and an opportunity to improve her attitude towards the player character.
+- If [Shadowheart](../../creatures/shadowheart.md) picks this up, or the player character has it in their inventory when speaking with her, it can unlock unique dialogue options, and an opportunity to improve her attitude towards the player character.
 - If romancing Shadowheart as a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBnite) cleric, additional unique dialogue and behavior are available when offering the idol to her.

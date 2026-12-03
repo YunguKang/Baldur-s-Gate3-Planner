@@ -17,13 +17,13 @@ uids:
 
 # Mysterious Potion
 
-**Mysterious Potion** or **Formula Gruna** is a potion given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) at her store in the Lower City, [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts). Araj only returns to her store if blood is donated to her during Act Two.
+**Mysterious Potion** or **Formula Gruna** is a potion given by [Araj Oblodra](../../creatures/araj-oblodra.md) at her store in the Lower City, [Crimson Draughts](../../locations/crimson-draughts.md). Araj only returns to her store if blood is donated to her during Act Two.
 
-Drinking this potion grants the [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood) passive.
+Drinking this potion grants the [Unstable Blood](../../features/passive/unstable-blood.md) passive.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity:
 - Weight: 0.2 kg (0.4 lb)
@@ -34,16 +34,16 @@ Drinking this potion grants the [Unstable Blood](https://bg3.wiki/wiki/Unstable_
 
 - Gain the condition *Test Subject*. When the condition ends:
   - Deals 1d4 Slashing damage to the drinker
-  - Drinker explodes and creates a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface
+  - Drinker explodes and creates a [Fire](../../core-rules/surfaces/fire-surface.md) surface
   - Gain the permanent passive feature Unstable Blood
 
 ## Condition: Test Subject
 
-**[Test Subject](https://bg3.wiki/wiki/Test_Subject)**
+**[Test Subject](../../conditions/test-subject.md)**
 
-- You have ingested [Araj's](https://bg3.wiki/wiki/Araj_Oblodra) potion as part of an experiment.
-- You take 1d4 [slashing](https://bg3.wiki/wiki/Slashing) damage.
+- You have ingested [Araj's](../../creatures/araj-oblodra.md) potion as part of an experiment.
+- You take 1d4 [slashing](../../core-rules/damage-types/slashing.md) damage.
 
 ## Where to find
 
-[Act Three](https://bg3.wiki/wiki/Act_Three): Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts), after she asks the interacting party member to help in finishing her research
+[Act Three](../../quests/acts/act-three.md): Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Crimson Draughts](../../locations/crimson-draughts.md), after she asks the interacting party member to help in finishing her research

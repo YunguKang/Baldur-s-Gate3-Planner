@@ -17,14 +17,14 @@ uids:
 
 # On the Matter of Soups and Starvation
 
-**On the Matter of Soups and Starvation** is a letter written by Fortuno Dibbs requesting [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) to re-open their soup kitchen.
+**On the Matter of Soups and Starvation** is a letter written by Fortuno Dibbs requesting [Open Hand Temple](../../locations/open-hand-temple.md) to re-open their soup kitchen.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Fortuno Dibbs](https://bg3.wiki/wiki/Fortuno_Dibbs)
+- [Notes](../../lore/notes.md)
+- Author: [Fortuno Dibbs](../../creatures/fortuno-dibbs.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -32 Y: -16
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -32 Y: -16
 
 ## Text
 

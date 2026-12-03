@@ -17,14 +17,14 @@ uids:
 
 # The Path to Elminster
 
-A [note](https://bg3.wiki/wiki/Notes) used for the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault).
+A [note](../../lore/notes.md) used for the [Sorcerous Vault](../../locations/sorcerous-vault.md).
 
 A hand-written note, mysterious in its intention.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ramazith](https://bg3.wiki/wiki/Ramazith)
+- [Notes](../../lore/notes.md)
+- Author: [Ramazith](../../disambiguation/ramazith.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A hand-written note, mysterious in its intention.
 
 ## Where to find
 
-- Under the counter of [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) on the ground floor of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) at X: 10 Y: -92.
+- Under the counter of [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) on the ground floor of [Sorcerous Sundries](../../locations/sorcerous-sundries.md) at X: 10 Y: -92.
 
 ## Text
 

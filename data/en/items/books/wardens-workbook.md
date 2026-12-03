@@ -18,14 +18,14 @@ uids:
 
 # Warden's Workbook
 
-**Warden's Workbook** describes [Meerna's](https://bg3.wiki/wiki/Meerna) most recent expedition.
+**Warden's Workbook** describes [Meerna's](../../creatures/meerna.md) most recent expedition.
 
 A logbook detailing the various expeditions of Burrow Warden Meerna.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Meerna](https://bg3.wiki/wiki/Meerna)
+- [Notes](../../lore/notes.md)
+- Author: [Meerna](../../creatures/meerna.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,13 +33,13 @@ A logbook detailing the various expeditions of Burrow Warden Meerna.
 
 ## Where to find
 
-- On a table in one of the ruined buildings on the upper floors in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) at X: 11 Y: -172
+- On a table in one of the ruined buildings on the upper floors in the [Decrepit Village](../../locations/decrepit-village.md) at X: 11 Y: -172
 
 ## Text
 
 [The inside cover reads 'Burrow Warden Meerna'. The pages are lined with neat calculations, equipment logs, and expedition notes. The final entry reads:]
 
-Expedition #42: Back after a tenday in the northern quadrant. Two potential mining sites scouted. Discovered a vein of [arandur](https://forgottenrealms.fandom.com/wiki/arandur). [Welso](https://bg3.wiki/wiki/Welso) did a bang up job. Organised shifts and led the first dig. Brother or not, he'll be a great Burrow Warden one day. But he needs to keep his temper in check, and practice reading the stone. He's as blind as a surfacer sometimes. Planning to take him out later along the [Ebonlake](https://bg3.wiki/wiki/Ebonlake) to practice.
+Expedition #42: Back after a tenday in the northern quadrant. Two potential mining sites scouted. Discovered a vein of [arandur](https://forgottenrealms.fandom.com/wiki/arandur). [Welso](../../creatures/welso.md) did a bang up job. Organised shifts and led the first dig. Brother or not, he'll be a great Burrow Warden one day. But he needs to keep his temper in check, and practice reading the stone. He's as blind as a surfacer sometimes. Planning to take him out later along the [Ebonlake](https://bg3.wiki/wiki/Ebonlake) to practice.
 
 ## Notes
 

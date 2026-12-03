@@ -17,14 +17,14 @@ uids:
 
 # Extracts - The Rule of Three
 
-**Extracts - The Rule of Three** is one of the most well-known alchemy texts in all of [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+**Extracts - The Rule of Three** is one of the most well-known alchemy texts in all of [Faerûn](../../locations/faerun.md).
 
 The back cover of this book proudly proclaims: 'The most famed and comprehensive beginner's guide to all things alchemy, in a beautiful 50th anniversary edition. Now with foreword by Adynn Ilvar.'
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ The back cover of this book proudly proclaims: 'The most famed and comprehensive
 
 ## Where to find
 
-- In the [Apothecary](https://bg3.wiki/wiki/Blighted_Village#Apothecary) in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 35 Y: 379
+- In the [Apothecary](../../meta/blighted-village.md) in the [Blighted Village](../../meta/blighted-village.md) at X: 35 Y: 379
 
 ## Text
 
-[A long-winded introduction explains that [Haskinn Xhesilaphin's](https://bg3.wiki/wiki/Haskinn_Xhesilaphin) notes - published as-is from their work journal - have helped bring alchemy to the masses.
+[A long-winded introduction explains that [Haskinn Xhesilaphin's](../../characters/haskinn-xhesilaphin.md) notes - published as-is from their work journal - have helped bring alchemy to the masses.
 
 It starts with a full history on the dragonborn, who had been de-scaled as a teenager and started their alchemical research in hopes of restoring their hide.
 

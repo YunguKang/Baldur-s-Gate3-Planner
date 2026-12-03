@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Pinned on a prison cell wall in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) at X: -1265 Y: 543
+- Pinned on a prison cell wall in the [Murder Tribunal](../../locations/murder-tribunal.md) at X: -1265 Y: 543
 
 ## Text
 

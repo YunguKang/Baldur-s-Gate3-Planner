@@ -53,7 +53,7 @@ Popular among politicians and adventurers alike.
 
 ## Condition: Poison Resistance
 
-**[Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance)**
+**[Poison Resistance](../../conditions/poison-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -61,7 +61,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Where to find
 
-- Sold by [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](../../locations/emerald-grove.md)
+- Sold by [Arron](../../creatures/arron.md) in the [Emerald Grove](../../locations/emerald-grove.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Muddy Goo](../other/suspension-of-muddy-goo.md) (procured from [Mud Mephit Wing](../other/mud-mephit-wing.md)) and any [Sublimate](../../core-rules/alchemy.md)
 
 ## Notes

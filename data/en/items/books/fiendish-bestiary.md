@@ -17,14 +17,14 @@ uids:
 
 # Fiendish Bestiary
 
-**Fiendish Bestiary** is about the various life-forms in [Avernus](https://bg3.wiki/wiki/Avernus).
+**Fiendish Bestiary** is about the various life-forms in [Avernus](../../locations/avernus.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,9 +32,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) at X: 1 Y: -160
-- On a bookshelf in [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -54 Y: 6
+- On a bookshelf in [Philgrave's Mansion](../../locations/philgraves-mansion.md) at X: 1 Y: -160
+- On a bookshelf in [Devil's Fee](../../locations/devils-fee.md) at X: -54 Y: 6
 
 ## Text
 
-['Fiendish Fauna': an attempt to catalogue the many varied life-forms that daily do battle on the front lines of the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War). The section on category of [devil](https://bg3.wiki/wiki/Fiend#Devil) alone dominates most of the book's bulk.]
+['Fiendish Fauna': an attempt to catalogue the many varied life-forms that daily do battle on the front lines of the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War). The section on category of [devil](../../races/fiend.md) alone dominates most of the book's bulk.]

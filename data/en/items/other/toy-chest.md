@@ -14,21 +14,21 @@ wiki_categories:
 
 # Toy Chest
 
-A tiny chest that can be found in the [Grymforge](https://bg3.wiki/wiki/Grymforge). Interacting with it reveals another chest.
+A tiny chest that can be found in the [Grymforge](../../locations/grymforge.md). Interacting with it reveals another chest.
 
 A tiny chest, perfect for tiny hands.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2.5 kg (5 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In [Grymforge](https://bg3.wiki/wiki/Grymforge), near some [Mimics](https://bg3.wiki/wiki/Mimic) at X: -701 Y: 377
+- In [Grymforge](../../locations/grymforge.md), near some [Mimics](../../creatures/mimic.md) at X: -701 Y: 377
 
 ## Notes
 
-- Interacting with the toy chest reveals a trapped chest that can be disarmed with the [Light](https://bg3.wiki/wiki/Light) cantrip, as described by the tortured harper in an [Undelivered Letter](https://bg3.wiki/wiki/Undelivered_Letter) found near the [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire).
+- Interacting with the toy chest reveals a trapped chest that can be disarmed with the [Light](../../spells/level-0/light.md) cantrip, as described by the tortured harper in an [Undelivered Letter](../books/undelivered-letter.md) found near the [Merregon Legionnaire](../../creatures/merregon-legionnaire.md).

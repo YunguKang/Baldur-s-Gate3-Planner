@@ -17,14 +17,14 @@ uids:
 
 # Baldurian Seafood Stew
 
-**Baldurian Seafood Stew** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Baldurian Seafood Stew** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 A signature dish of the bustling harbour city, this stew is fragrant with garlic, fried tomato paste, and the day's catch. Best enjoyed with a hunk of crusty bread lashed with butter.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 15
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 15
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,4 +33,4 @@ A signature dish of the bustling harbour city, this stew is fragrant with garlic
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

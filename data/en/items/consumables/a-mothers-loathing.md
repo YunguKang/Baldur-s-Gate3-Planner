@@ -17,13 +17,13 @@ uids:
 
 # A Mother's Loathing
 
-**A Mother's Loathing** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions) that can be consumed for a positive effect.
+**A Mother's Loathing** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions) that can be consumed for a positive effect.
 
 A hint of blood lingers around the stopper. It's enough to make your mouth water.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,23 +32,23 @@ A hint of blood lingers around the stopper. It's enough to make your mouth water
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) Consume the potion to grant yourself [Mother's Loathing](https://bg3.wiki/wiki/Mother%27s_Loathing_(condition)).
+[Bonus Action](../../core-rules/resources.md) Consume the potion to grant yourself [Mother's Loathing](../../conditions/mothers-loathing-condition.md).
 
 ## Condition: Mother's Loathing
 
-**[Mother's Loathing](https://bg3.wiki/wiki/Mother%27s_Loathing_(condition))**
+**[Mother's Loathing](../../conditions/mothers-loathing-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Gains [Bite](https://bg3.wiki/wiki/Bite_(Mother%27s_Loathing)) until next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Gains [Bite](../../features/actions/bite-mothers-loathing.md) until next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop
-- Underneath the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), in the Hag's Basement
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop
+- Underneath the [Blushing Mermaid](../../locations/the-blushing-mermaid.md), in the Hag's Basement
 
 ## Notes
 
-- One of two unique potions in the Acrid Workshop which has strictly beneficial properties, the other being [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone).
-- While the potion has no negative effects (unlike most of Auntie Ethel's unique potions), the bite is vastly inferior to those given by [Wild Shape](https://bg3.wiki/wiki/Wild_Shape).
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- One of two unique potions in the Acrid Workshop which has strictly beneficial properties, the other being [Heart of Stone](heart-of-stone.md).
+- While the potion has no negative effects (unlike most of Auntie Ethel's unique potions), the bite is vastly inferior to those given by [Wild Shape](../../features/actions/wild-shape.md).
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

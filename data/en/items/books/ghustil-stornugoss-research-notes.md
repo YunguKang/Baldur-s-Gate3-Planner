@@ -17,14 +17,14 @@ uids:
 
 # Ghustil Stornugoss' Research Notes
 
-**Ghustil Stornugoss' Research Notes** describes experiments on [illithid](https://bg3.wiki/wiki/Illithid) parasites.
+**Ghustil Stornugoss' Research Notes** describes experiments on [illithid](../../races/mind-flayer.md) parasites.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
+- [Books](../../lore/books.md)
+- Author: [Stornugoss](../../creatures/stornugoss.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [office](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Doctor's_Office) of [Ghustil Stornugoss](https://bg3.wiki/wiki/Ghustil_Stornugoss) at X: 1287 Y: -820
+- On a table in the [office](../../locations/creche-yllek.md) of [Ghustil Stornugoss](https://bg3.wiki/wiki/Ghustil_Stornugoss) at X: 1287 Y: -820
 
 ## Text
 

@@ -18,7 +18,7 @@ uids:
 
 # Raphael's Notes
 
-> See also: [Raphael's Notes (deal made)](https://bg3.wiki/wiki/Raphael%27s_Notes_(deal_made))
+> See also: [Raphael's Notes (deal made)](raphaels-notes-deal-made.md)
 
 Raphael's Notes is a note recording Raphael's plans for the party in Baldur's Gate.
 
@@ -26,8 +26,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Notes](../../lore/notes.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,8 +35,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Inside the locked safe behind a large painting in the Boudoir of the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- Inside the locked safe behind a large painting in the Boudoir of the [House of Hope](../../locations/house-of-hope.md)
 
 ## Text
 
-The actors have finally reached [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), so I can commence the next stage of my play. They have learned the [Astral Prism's](https://bg3.wiki/wiki/Mysterious_Artefact) secret, but I will tell them that I have the key: the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer), the only thing that can break the [prince's](https://bg3.wiki/wiki/Orpheus) chains. The Hammer will be kept safely in the Archive, protected by a password. What shall it be? Perhaps, 'Give me my heart's desire'!
+The actors have finally reached [Baldur's Gate](../../locations/baldurs-gate.md), so I can commence the next stage of my play. They have learned the [Astral Prism's](../other/mysterious-artefact.md) secret, but I will tell them that I have the key: the [Orphic Hammer](../../equipment/weapons/orphic-hammer.md), the only thing that can break the [prince's](../../creatures/orpheus.md) chains. The Hammer will be kept safely in the Archive, protected by a password. What shall it be? Perhaps, 'Give me my heart's desire'!

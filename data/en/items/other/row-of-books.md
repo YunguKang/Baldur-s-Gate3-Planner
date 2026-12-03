@@ -21,47 +21,47 @@ wiki_categories:
 
 # Row of Books
 
-**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](https://bg3.wiki/wiki/Books), [notes](https://bg3.wiki/wiki/Notes) or [scrolls](https://bg3.wiki/wiki/Scrolls).
+**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](../../lore/books.md), [notes](../../lore/notes.md) or [scrolls](../consumables/scrolls.md).
 
 Books on various unrelated subjects, organised in no obvious order.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 
 # Variant
 
-**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](https://bg3.wiki/wiki/Books), [notes](https://bg3.wiki/wiki/Notes) or [scrolls](https://bg3.wiki/wiki/Scrolls).
+**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](../../lore/books.md), [notes](../../lore/notes.md) or [scrolls](../consumables/scrolls.md).
 
 The owner of these books has tried several methods of organization, each less successful than the last.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 
 # Variant
 
-**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](https://bg3.wiki/wiki/Books), [notes](https://bg3.wiki/wiki/Notes) or [scrolls](https://bg3.wiki/wiki/Scrolls).
+**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](../../lore/books.md), [notes](../../lore/notes.md) or [scrolls](../consumables/scrolls.md).
 
 Filled with scholarly texts from across Faerûn - with a few tawdry heroic tales in the mix.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 
 # Variant
 
-**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](https://bg3.wiki/wiki/Books), [notes](https://bg3.wiki/wiki/Notes) or [scrolls](https://bg3.wiki/wiki/Scrolls).
+**Row of Books** is a static clutter container that cannot be picked up or moved. Usually contains various [books](../../lore/books.md), [notes](../../lore/notes.md) or [scrolls](../consumables/scrolls.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 
@@ -71,13 +71,13 @@ Throughout the game as set-dressing and random loot
 
 ## Passive features
 
-Row of Books has 4 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Row of Books has 4 [Hit Points](../../core-rules/hit-points.md).
 
-| [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) | Vulnerable |
+| [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) | Vulnerable |
 |---|---|
-| [Piercing](https://bg3.wiki/wiki/Piercing) | Resistant |
-| [Fire](https://bg3.wiki/wiki/Fire) | Vulnerable |
-| [Necrotic](https://bg3.wiki/wiki/Necrotic) | Resistant |
-| [Poison](https://bg3.wiki/wiki/Poison) | Immune |
-| [Psychic](https://bg3.wiki/wiki/Psychic) | Immune |
-| [Radiant](https://bg3.wiki/wiki/Radiant) | Resistant |
+| [Piercing](../../core-rules/damage-types/piercing.md) | Resistant |
+| [Fire](../../core-rules/damage-types/fire.md) | Vulnerable |
+| [Necrotic](../../core-rules/damage-types/necrotic.md) | Resistant |
+| [Poison](../../core-rules/damage-types/poison.md) | Immune |
+| [Psychic](../../core-rules/damage-types/psychic.md) | Immune |
+| [Radiant](../../core-rules/damage-types/radiant.md) | Resistant |

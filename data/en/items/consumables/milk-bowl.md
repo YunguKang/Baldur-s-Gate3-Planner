@@ -20,14 +20,14 @@ uids:
 
 # Milk bowl
 
-**Milk bowl** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Milk bowl** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 A plain bowl, filled to the brim with fresh milk.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 3
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 3
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -36,13 +36,13 @@ A plain bowl, filled to the brim with fresh milk.
 
 ### Effect
 
-- Restores 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- Restores 1d4 [Hit Points](../../core-rules/hit-points.md)
 - Has no resource cost when used in combat
 
 ## Where to find
 
-- In various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)
 
 ## Bugs
 
-- This item does not cost any [action](https://bg3.wiki/wiki/Action) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](https://bg3.wiki/wiki/Healing) for a full list of such items.
+- This item does not cost any [action](../../core-rules/resources.md) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](../../core-rules/healing.md) for a full list of such items.

@@ -19,11 +19,11 @@ uids:
 
 **Discarded Journal** describes a friend's surprise party.
 
-A diary detailing the daily life of a Gnomish village in the [Underdark](https://bg3.wiki/wiki/Underdark).
+A diary detailing the daily life of a Gnomish village in the [Underdark](../../locations/underdark.md).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ A diary detailing the daily life of a Gnomish village in the [Underdark](https:/
 
 ## Where to find
 
-- On a dock in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) at X: 6 Y: -215
+- On a dock in the [Decrepit Village](../../locations/decrepit-village.md) at X: 6 Y: -215
 
 ## Text
 
-We threw a surprise party for Ironfoot. How that idiot made it past 150 is a mystery, but it's cause for celebration either way. When he saw the fire-whiskey we'd been brewing, I swear he teared up. I'd only a cup of the stuff, but I can't feel my tongue anymore. The lunatic finished the barrel that night. I have no idea how he made it to his next shift, but [Meerna](https://bg3.wiki/wiki/Meerna) claimed she needed him inside the wagon to 'guard inventory'.
+We threw a surprise party for Ironfoot. How that idiot made it past 150 is a mystery, but it's cause for celebration either way. When he saw the fire-whiskey we'd been brewing, I swear he teared up. I'd only a cup of the stuff, but I can't feel my tongue anymore. The lunatic finished the barrel that night. I have no idea how he made it to his next shift, but [Meerna](../../creatures/meerna.md) claimed she needed him inside the wagon to 'guard inventory'.
 
 The Burrow Warden didn't say a word when the snores started. Layabout is lucky she's got a soft touch.
 

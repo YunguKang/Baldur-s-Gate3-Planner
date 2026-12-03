@@ -17,13 +17,13 @@ uids:
 
 # Unfinished Stuffed Bear
 
-The unfinished stuffed bear is a unique variant of the [Stuffed Bear](https://bg3.wiki/wiki/Stuffed_Bear) that is related to the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+The unfinished stuffed bear is a unique variant of the [Stuffed Bear](stuffed-bear.md) that is related to the quest [Investigate the Suspicious Toys](../../quests/investigate-the-suspicious-toys.md).
 
 A knitted toy bear stuffed with soft fur. It has a dimple chin and is stitched with the name Goodwillington.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 2 gp
@@ -31,4 +31,4 @@ A knitted toy bear stuffed with soft fur. It has a dimple chin and is stitched w
 
 ## Where to find
 
-Found in the basement of [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion), on the ground facing towards a corner between two shelves on the raised platform. X: 353 Y: -999
+Found in the basement of [Arfur's Mansion](../../locations/arfurs-mansion.md), on the ground facing towards a corner between two shelves on the raised platform. X: 353 Y: -999

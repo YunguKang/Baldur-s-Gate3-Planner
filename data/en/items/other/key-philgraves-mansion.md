@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (Philgrave's Mansion)
 
-Key (Philgrave's Mansion) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Key (Philgrave's Mansion) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Ulnar](https://bg3.wiki/wiki/Ulnar) and [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion)
+- Carried by [Ulnar](../../creatures/ulnar.md) and [Mystic Carrion](../../creatures/mystic-carrion.md) in [Philgrave's Mansion](../../locations/philgraves-mansion.md)
 
 ## Usage
 
-- Opens the locked double doors upstairs in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion)
+- Opens the locked double doors upstairs in [Philgrave's Mansion](../../locations/philgraves-mansion.md)

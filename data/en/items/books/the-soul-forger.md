@@ -18,13 +18,13 @@ uids:
 
 # The Soul Forger
 
-**The Soul Forger** is a book on [Moradin](https://bg3.wiki/wiki/Moradin), the dwarven god of creation.
+**The Soul Forger** is a book on [Moradin](../../lore/deities.md), the dwarven god of creation.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,13 +33,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 116 Y: -23
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 116 Y: -23
 
 ## Text
 
 [Introduction to *The Soul Forger*]
 
-[Dwarven](https://bg3.wiki/wiki/Dwarf) myths are so engaging because the skeleton of their story is tied to a craft of the modern era. The bones are made of steel, iron, nickel, copper, a whole hostt of metals alloyed and superheated and fused together at the joints of legend.
+[Dwarven](../../races/dwarf.md) myths are so engaging because the skeleton of their story is tied to a craft of the modern era. The bones are made of steel, iron, nickel, copper, a whole hostt of metals alloyed and superheated and fused together at the joints of legend.
 
 Moradin, Soul Forger, All-Father, is said to have crafted the dwarven species from the very core of the planet [Abeir-Toril](https://forgottenrealms.fandom.com/wiki/Abeir-Toril). By retelling this story, dwarves link themselves to the craft of blacksmithing; they have in one fell swoop tapped an ore-vein of metaphor and discovered a seam of cultural import.
 

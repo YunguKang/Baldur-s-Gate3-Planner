@@ -17,7 +17,7 @@ uids:
 
 # Felogyr's Fireworks Cellar Key
 
-Felogyr's Fireworks Cellar Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Felogyr's Fireworks Cellar Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key carrying the sharp scent of smokepowder.
 
@@ -31,7 +31,7 @@ A small iron key carrying the sharp scent of smokepowder.
 
 ## Where to find
 
-- Carried by [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) in [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) shop in [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Carried by [Avery Sonshal](../../creatures/avery-sonshal.md) in [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) shop in [Lower City](../../locations/lower-city.md)
 
 ## Usage
 

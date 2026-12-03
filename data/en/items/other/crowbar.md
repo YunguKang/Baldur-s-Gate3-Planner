@@ -14,11 +14,11 @@ wiki_categories:
 
 # Crowbar
 
-**Crowbar** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Crowbar** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp

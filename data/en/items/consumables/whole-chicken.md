@@ -19,14 +19,14 @@ uids:
 
 # Whole Chicken
 
-**Whole Chicken** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Whole Chicken** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 The plucked neck hangs floppily to one side, its dead eyes ever-so-slightly open.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 6
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 6
 - Single Use
 - Rarity: Common
 - Weight: 1 kg (2 lb)
@@ -35,14 +35,14 @@ The plucked neck hangs floppily to one side, its dead eyes ever-so-slightly open
 
 # Variant
 
-**Whole Chicken** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Whole Chicken** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 The plucked neck hangs floppily to one side, its dead eyes ever-so-slightly open.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 6
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 6
 - Single Use
 - Rarity: Common
 - Weight: 1 kg (2 lb)
@@ -51,4 +51,4 @@ The plucked neck hangs floppily to one side, its dead eyes ever-so-slightly open
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

@@ -17,13 +17,13 @@ uids:
 
 # Scimitar Mould
 
-**Scimitar Mould** is a common [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous#Other_Misc.). It is required to forge an [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar) in the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It is one of the six [moulds](https://bg3.wiki/wiki/Mould) available in the game.
+**Scimitar Mould** is a common [Miscellaneous Item](miscellaneous.md). It is required to forge an [Adamantine Scimitar](../../equipment/weapons/adamantine-scimitar.md) in the [Adamantine Forge](../../locations/adamantine-forge-location.md). It is one of the six [moulds](mould.md) available in the game.
 
 Despite a dent in the mould's edge, the wicked shape of a scimitar is clear and well-defined.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -35,8 +35,8 @@ Can be used to shape a unique piece of equipment. The mould seems tailored for u
 
 ## Where to find
 
-On a skeleton in [Grymforge](https://bg3.wiki/wiki/Grymforge) on a ruined stairwell with two levers at X: -604 Y: 322 overlooking the rubble that has trapped [Nere](https://bg3.wiki/wiki/Nere)
+On a skeleton in [Grymforge](../../locations/grymforge.md) on a ruined stairwell with two levers at X: -604 Y: 322 overlooking the rubble that has trapped [Nere](../../creatures/nere.md)
 
 ## Notes
 
-- The stairwell is above ground level and [Jumping](https://bg3.wiki/wiki/Jump) or spells like [Misty Step](https://bg3.wiki/wiki/Misty_Step) are useful in reaching this location.
+- The stairwell is above ground level and [Jumping](../../features/actions/jump.md) or spells like [Misty Step](../../spells/level-2/misty-step.md) are useful in reaching this location.

@@ -18,13 +18,13 @@ uids:
 
 # Request for further Consultation
 
-Request for further Consultation is a common [Note](https://bg3.wiki/wiki/Notes).
+Request for further Consultation is a common [Note](../../lore/notes.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: K.C.
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -33,10 +33,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a pouch inside a barrel in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -8 Y: -156
+- In a pouch inside a barrel in the [Lower City](../../locations/lower-city.md) at X: -8 Y: -156
 
 ## Text
 
-Dear [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion),
+Dear [Mystic Carrion](../../creatures/mystic-carrion.md),
 
 I did exactly as you asked, I wore garlic mittens overnight, doused my floor with honey, and set alight a candle infused with [Malefic Mead](https://forgottenrealms.fandom.com/wiki/Malefic_Mead), and all I got was a raging headache and a stomachache. Not a single whisper of a word from my departed wife. Did I do something wrong? I'll stop by again - perhaps you might instruct me with your wisdom once more. - K.C.

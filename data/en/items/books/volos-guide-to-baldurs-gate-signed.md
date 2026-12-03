@@ -17,16 +17,16 @@ uids:
 
 # Volo's Guide to Baldur's Gate (Signed)
 
-> Not to be confused with [Volo's Guide to Baldur's Gate](https://bg3.wiki/wiki/Volo%27s_Guide_to_Baldur%27s_Gate)
+> Not to be confused with [Volo's Guide to Baldur's Gate](volos-guide-to-baldurs-gate.md)
 
-**Volo's Guide to Baldur's Gate** is a common [Book](https://bg3.wiki/wiki/Books). It's a descriptive book on the city of Baldur's Gate, and is written by [Volothamp Geddarm](https://bg3.wiki/wiki/Volo). It has been signed by Volo.
+**Volo's Guide to Baldur's Gate** is a common [Book](../../lore/books.md). It's a descriptive book on the city of Baldur's Gate, and is written by [Volothamp Geddarm](../../creatures/volo.md). It has been signed by Volo.
 
 With a dedication written with an extravagant hand, this book is packed full of tales of the grimy streets, raucous taverns, and outlandish characters of Baldur's Gate.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Volo](https://bg3.wiki/wiki/Volo)
+- [Books](../../lore/books.md)
+- Author: [Volo](../../creatures/volo.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ With a dedication written with an extravagant hand, this book is packed full of 
 
 ## Where to find
 
-- Sitting on [Withers](https://bg3.wiki/wiki/Withers)' desk in the [epilogue](https://bg3.wiki/wiki/Epilogue) campsite at X: -460 Y: -517
+- Sitting on [Withers](../../creatures/withers.md)' desk in the [epilogue](../../quests/acts/epilogue.md) campsite at X: -460 Y: -517
 
 ## Text
 

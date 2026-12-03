@@ -23,8 +23,8 @@ A loosely bound collection of papers containing rough sketches of a goblin pries
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Volo](https://bg3.wiki/wiki/Volo)
+- [Books](../../lore/books.md)
+- Author: [Volo](../../creatures/volo.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ A loosely bound collection of papers containing rough sketches of a goblin pries
 
 ## Where to find
 
-- On a turret in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), near a wicker basket and pile of food waste at X: -92 Y: 442
-- Carried by [Piddle](https://bg3.wiki/wiki/Piddle)
+- On a turret in the [Goblin Camp](../../locations/goblin-camp.md), near a wicker basket and pile of food waste at X: -92 Y: 442
+- Carried by [Piddle](../../creatures/piddle.md)
 
 ## Usage
 
-- Reading the book grants the inspiration [Secrets of the High Chieftain](https://bg3.wiki/wiki/Sage#Secrets_of_the_High_Chieftain) to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+- Reading the book grants the inspiration [Secrets of the High Chieftain](../../backgrounds/sage.md) to party members with the [Sage](../../backgrounds/sage.md) background.
 
 ## Text
 
 [An excerpt from Volo’s forthcoming guide to goblin society, My Life Among the Conquering Host.]
 
-It has oft been noted that [goblins](https://bg3.wiki/wiki/Goblins) are cowardly, tending to flee from robust challenges, and scattering far and wide if their leaders are felled. I tell you that it is not always so! The goblins of my recent acquaintance – fine though uncouth fellows by and large – have a fiery courage, fuelled by their love of the [Absolute](https://bg3.wiki/wiki/Absolute). From the mighty magic-wielding [booyahg](https://bg3.wiki/wiki/Goblin_Booyahg) to the lowly muck- troubling [pariah](https://bg3.wiki/wiki/Goblin_Sapper), they seem more willing to fight – and indeed to die – for this new god than even the most stalwart devotee of [Helm](https://bg3.wiki/wiki/Helm_(deity)) or [Tempus](https://bg3.wiki/wiki/Tempus). So far, I have been unable to discover the domain or provenance of this emboldening deity, but with every hour that passes, I come closer to the truth of the matter. For now, know this – priests and trusted devotees of this god, even be they goblins, are capable of wielding more powerful magics than even I can conjure!
+It has oft been noted that [goblins](../../races/goblin.md) are cowardly, tending to flee from robust challenges, and scattering far and wide if their leaders are felled. I tell you that it is not always so! The goblins of my recent acquaintance – fine though uncouth fellows by and large – have a fiery courage, fuelled by their love of the [Absolute](../../unsorted/absolute.md). From the mighty magic-wielding [booyahg](../../creatures/goblin-booyahg.md) to the lowly muck- troubling [pariah](../../creatures/goblin-sapper.md), they seem more willing to fight – and indeed to die – for this new god than even the most stalwart devotee of [Helm](../../creatures/helm-deity.md) or [Tempus](../../lore/deities.md). So far, I have been unable to discover the domain or provenance of this emboldening deity, but with every hour that passes, I come closer to the truth of the matter. For now, know this – priests and trusted devotees of this god, even be they goblins, are capable of wielding more powerful magics than even I can conjure!

@@ -16,22 +16,22 @@ wiki_categories:
 
 # Stuffed Bear (Container)
 
-**Stuffed Bear** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. It is a stuffed bear that contains a note, and can be used as a [Container](https://bg3.wiki/wiki/Containers), like a [Backpack](https://bg3.wiki/wiki/Backpack).
+**Stuffed Bear** is a common [Miscellaneous](miscellaneous.md) item. It is a stuffed bear that contains a note, and can be used as a [Container](containers.md), like a [Backpack](backpack.md).
 
 A knitted toy bear stuffed with soft fur.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.10 kg (0.2 lb)
 - Price: 16 gp
 
 ## Where to find
 
-- Can be found in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) in the northern edge of a patch of shallow water at X: 82 Y: 318.
+- Can be found in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md) in the northern edge of a patch of shallow water at X: 82 Y: 318.
 
 ## Notes
 
-- The Stuffed Bear contains a [Muddy Note](https://bg3.wiki/wiki/Muddy_Note).
-- This item can be useful for organizing the player's inventory because it is visually distinct from other [Containers](https://bg3.wiki/wiki/Containers).
+- The Stuffed Bear contains a [Muddy Note](../books/muddy-note.md).
+- This item can be useful for organizing the player's inventory because it is visually distinct from other [Containers](containers.md).

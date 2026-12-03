@@ -14,21 +14,21 @@ wiki_categories:
 
 # Sendai, the Third
 
-**Sendai, the Third** is a [cryptic note](https://bg3.wiki/wiki/Orin%27s_Ritual_Note) written by [Orin](https://bg3.wiki/wiki/Orin).
+**Sendai, the Third** is a [cryptic note](orins-ritual-note.md) written by [Orin](../../creatures/orin.md).
 
 A note found on the corpse of a drow in the Lower City.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Carried by [Danfora of the Kingfish](https://bg3.wiki/wiki/Danfora_of_the_Kingfish) and [Incontinentia Figgin](https://bg3.wiki/wiki/Incontinentia_Figgin) in the basement of [Lavernica's Home](https://bg3.wiki/wiki/Lavernica%27s_Home) X: 794 Y: 993, X: 794 Y: 980
+- Carried by [Danfora of the Kingfish](../../creatures/danfora-of-the-kingfish.md) and [Incontinentia Figgin](../../creatures/incontinentia-figgin.md) in the basement of [Lavernica's Home](../../locations/lavernicas-home.md) X: 794 Y: 993, X: 794 Y: 980
 
 ## Text
 

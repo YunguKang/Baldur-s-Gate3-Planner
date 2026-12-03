@@ -14,21 +14,21 @@ wiki_categories:
 
 # Needle's Points: Tips for Top Stories
 
-**Needle's Points: Tips for Top Stories** is a guide written by [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle) on publishing for [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth).
+**Needle's Points: Tips for Top Stories** is a guide written by [Ettvard Needle](../../creatures/ettvard-needle.md) on publishing for [Baldur's Mouth](../../locations/baldurs-mouth.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle)
+- [Books](../../lore/books.md)
+- Author: [Ettvard Needle](../../creatures/ettvard-needle.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 47 Y: -47
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 47 Y: -47
 
 ## Text
 

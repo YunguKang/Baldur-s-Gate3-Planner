@@ -14,23 +14,23 @@ wiki_categories:
 
 # The Price of Pride
 
-**The Price of Pride** is a speech given by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) at the start of an assault against the [Druids](https://bg3.wiki/wiki/Druid) and [Harpers](https://bg3.wiki/wiki/Harpers).
+**The Price of Pride** is a speech given by [Ketheric Thorm](../../creatures/ketheric-thorm.md) at the start of an assault against the [Druids](../../classes/druid.md) and [Harpers](../../lore/harpers.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- On a bookshelf in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -213 Y: 34
+- On a bookshelf in the [House of Healing](../../locations/house-of-healing.md) at X: -213 Y: 34
 - On a skeleton at X: -33 Y: -37
-- On a skeleton at the center of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) at X: -145 Y: -63
+- On a skeleton at the center of [Reithwin Town](../../locations/reithwin-town.md) at X: -145 Y: -63
 
 ## Text
 

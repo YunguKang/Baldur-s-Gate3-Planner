@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Olimuncle Shrewsburry
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -40 Y: -30
+- In [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -40 Y: -30
 
 ## Text
 
-[In his second work *Don't Prod the Specimen*, Professor Olimuncle Shrewsburry lays out in languid detail his experiences cataloguing the many plants and mushrooms he encountered in the weird bioluminous caverns of the [Underdark](https://bg3.wiki/wiki/Underdark). He propounds the bambozzling properties of the [Timmask Spore](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)); the luminosity of the [Nightlight](https://bg3.wiki/wiki/Nightlight) mushroom; the rarity of the [Sussur Tree](https://forgottenrealms.fandom.com/wiki/Sussur); preponderance of the charming [myconid](https://bg3.wiki/wiki/Myconid) folk, who are sentient fungi; and much more for... golly gosh gumdrops, three-thousand pages, and not including appendices.]
+[In his second work *Don't Prod the Specimen*, Professor Olimuncle Shrewsburry lays out in languid detail his experiences cataloguing the many plants and mushrooms he encountered in the weird bioluminous caverns of the [Underdark](../../locations/underdark.md). He propounds the bambozzling properties of the [Timmask Spore](../other/timmask-spores-ingredient.md); the luminosity of the [Nightlight](../../world/nightlight.md) mushroom; the rarity of the [Sussur Tree](https://forgottenrealms.fandom.com/wiki/Sussur); preponderance of the charming [myconid](../../races/myconid.md) folk, who are sentient fungi; and much more for... golly gosh gumdrops, three-thousand pages, and not including appendices.]
 
 ## Notes
 
 - See also:
-  - [Don't Sniff the Specimen](https://bg3.wiki/wiki/Don%27t_Sniff_the_Specimen)
-  - [Don't Swallow the Specimen](https://bg3.wiki/wiki/Don%27t_Swallow_the_Specimen)
+  - [Don't Sniff the Specimen](dont-sniff-the-specimen.md)
+  - [Don't Swallow the Specimen](dont-swallow-the-specimen.md)

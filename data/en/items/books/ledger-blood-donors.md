@@ -20,19 +20,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Antwun Dufay](https://bg3.wiki/wiki/Antwun_Dufay)
+- [Books](../../lore/books.md)
+- Author: [Antwun Dufay](../../creatures/antwun-dufay.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- At [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace)
+- At [Szarr Palace](../../locations/szarr-palace.md)
 
 ## Text
 
-[Cazador's](https://bg3.wiki/wiki/Cazador) finest -
+[Cazador's](../../creatures/cazador-szarr.md) finest -
 
 When you're on the hunt, take prey by preference from the city's lower classes. Patriars may smell better, but it will attract unwanted attention if too many aristocrats vanish when they're out slumming. In the last month you already brought in a [Dlusker](https://forgottenrealms.fandom.com/wiki/Dlusker), a [Jhasso](https://forgottenrealms.fandom.com/wiki/Jhasso), and an Oathoon, and now three wealthy families are up in the arms. Watch it.
 

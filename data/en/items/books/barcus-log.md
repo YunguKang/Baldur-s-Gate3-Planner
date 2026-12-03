@@ -17,14 +17,14 @@ uids:
 
 # Barcus' Log
 
-**Barcus' Log** belongs to [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot). It contains a list of possible leads to find his friend [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren).
+**Barcus' Log** belongs to [Barcus Wroot](../../creatures/barcus-wroot.md). It contains a list of possible leads to find his friend [Wulbren Bongle](../../creatures/wulbren-bongle.md).
 
 A well-maintained but evidently weather-worn journal containing the notes of Barcus Wroot.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
+- [Books](../../lore/books.md)
+- Author: [Barcus Wroot](../../creatures/barcus-wroot.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,19 +32,19 @@ A well-maintained but evidently weather-worn journal containing the notes of Bar
 
 ## Where to find
 
-- Carried by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
+- Carried by [Barcus Wroot](../../creatures/barcus-wroot.md)
 
 ## Text
 
 Locations of Interest:
 
-- [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+- [Elfsong Tavern](../../locations/elfsong-tavern.md)
 
-- [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid)
+- [Blushing Mermaid](../../locations/the-blushing-mermaid.md)
 
-- [Moonhaven Ruins](https://bg3.wiki/wiki/Blighted_Village)
+- [Moonhaven Ruins](../../meta/blighted-village.md)
 
-- [Underdark](https://bg3.wiki/wiki/Underdark)
+- [Underdark](../../locations/underdark.md)
 
 Wulbren - likely taken by force.
 

@@ -17,14 +17,14 @@ uids:
 
 # Registry of Citizens' Complaints
 
-**Registry of Citizens' Complaints** is a list of concerns that the residents of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) have raised to the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
+**Registry of Citizens' Complaints** is a list of concerns that the residents of [Baldur's Gate](../../locations/baldurs-gate.md) have raised to the [Flaming Fist](../../lore/flaming-fist.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Books](../../lore/books.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) at X: 154 Y: -13
+- In the [Basilisk Gate Barracks](../../locations/basilisk-gate-barracks.md) at X: 154 Y: -13
 
 ## Text
 
-- Lodged by an anonymous elf who declined to give address. Reports of suspicious characters hanging around the manor [Philgrave](https://bg3.wiki/wiki/Philgrave%27s_Mansion).
+- Lodged by an anonymous elf who declined to give address. Reports of suspicious characters hanging around the manor [Philgrave](../../locations/philgraves-mansion.md).
 
 - Logged by Eloise Thurman, resident of [Brampton](https://baldursgate.fandom.com/wiki/Baldur%27s_Gate_(city)). Reports neighbours making house calls late at night, failing to make offering at shrine of Umberlee. Claims these to be evidence of Absolute worship.
 
-- Lodged by Heyman Arst, resident of [Rivington](https://bg3.wiki/wiki/Rivington). Claims children's toys have been sabotaged by bad-faith actors within the city. Failed to provide evidence.
+- Lodged by Heyman Arst, resident of [Rivington](../../locations/rivington.md). Claims children's toys have been sabotaged by bad-faith actors within the city. Failed to provide evidence.

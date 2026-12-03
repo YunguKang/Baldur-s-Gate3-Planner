@@ -23,7 +23,7 @@ A thorough record of Reithwin's sick and injured.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ A thorough record of Reithwin's sick and injured.
 
 ## Where to find
 
-- On the reception desk in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -203 Y: -7
+- On the reception desk in the [House of Healing](../../locations/house-of-healing.md) at X: -203 Y: -7
 
 ## Text
 
 [This exhaustive log lists each and every patient to have sought healing in Reithwin, along with their ailments. The minor injuries and common diseases of the early pages give way to critical wounds and deep lacerations - the repercussions of battle.
 
-Several unbound scrolls have been slid among the final pages, demanding that healers turn away wounded [Harpers](https://bg3.wiki/wiki/Harpers) and [Selûnites](https://bg3.wiki/wiki/Sel%C3%BBne), and reserve their tonics for wounded [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) - on the orders of General [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).]
+Several unbound scrolls have been slid among the final pages, demanding that healers turn away wounded [Harpers](../../lore/harpers.md) and [Selûnites](../../creatures/selune.md), and reserve their tonics for wounded [Dark Justiciars](../../races/dark-justiciar.md) - on the orders of General [Ketheric Thorm](../../creatures/ketheric-thorm.md).]

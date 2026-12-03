@@ -17,13 +17,13 @@ uids:
 
 # Dispatches Ledger
 
-**Dispatches Ledger** contains information about the latest dispatches of couriers from [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers).
+**Dispatches Ledger** contains information about the latest dispatches of couriers from [Sword Coast Couriers](../../locations/sword-coast-couriers.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 15 Y: 10
+- In [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 15 Y: 10
 
 ## Text
 
@@ -39,18 +39,18 @@ This book is redolent with the enticing smell of paper and ink.
 
 **Packages Sent**
 
-Pigeon acquisition request - [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park)
+Pigeon acquisition request - [Bloomridge Park](../../locations/bloomridge-park.md)
 
-Posthouse apology missives - Nit, Frigglebottom, [Carrion](https://bg3.wiki/wiki/Mystic_Carrion), Vanthampur
+Posthouse apology missives - Nit, Frigglebottom, [Carrion](../../creatures/mystic-carrion.md), Vanthampur
 
-[Baldur's Mouth Gazettes](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) - Outer City Circulation (*note, chase up [Estra](https://bg3.wiki/wiki/Estra_Stir) for promised personal interview - D*)
+[Baldur's Mouth Gazettes](../other/baldurs-mouth-gazette.md) - Outer City Circulation (*note, chase up [Estra](../../creatures/estra-stir.md) for promised personal interview - D*)
 
-Frontline war report - [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+Frontline war report - [Duke Ravengard](../../creatures/ulder-ravengard.md)
 
-Component pouches - [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+Component pouches - [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
-Refugee letters - [Rector Yannis](https://bg3.wiki/wiki/Yannis), [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple)
+Refugee letters - [Rector Yannis](../../creatures/yannis.md), [Open Hand Temple](../../locations/open-hand-temple.md)
 
 ## Notes
 
-- The Posthouse apology missives refers to all people who filed complaints in [Post House Delivery Complaints](https://bg3.wiki/wiki/Post_House_Delivery_Complaints).
+- The Posthouse apology missives refers to all people who filed complaints in [Post House Delivery Complaints](post-house-delivery-complaints.md).

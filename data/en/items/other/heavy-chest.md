@@ -29,7 +29,7 @@ This chest's fire-hardened wood and thick iron reinforcements offer exceptional 
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 50 kg (100 lb)
 - Price: 1 gp
@@ -38,7 +38,7 @@ This chest's fire-hardened wood and thick iron reinforcements offer exceptional 
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 

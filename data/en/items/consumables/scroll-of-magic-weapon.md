@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Magic Weapon
 
-Scroll of Magic Weapon is a single-use scroll that allows the user to cast [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon) as an action.
+Scroll of Magic Weapon is a single-use scroll that allows the user to cast [Magic Weapon](../../spells/level-2/magic-weapon.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ Scroll of Magic Weapon is a single-use scroll that allows the user to cast [Magi
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon_(condition)) to the currently equipped weapon.
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Grants [Magic Weapon](../../conditions/magic-weapon-condition.md) to the currently equipped weapon.
+  - [Concentration](../../core-rules/concentration.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Magic Weapon
 
-**[Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon_(condition))**
+**[Magic Weapon](../../conditions/magic-weapon-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Weapon has become magical, receiving a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll).
+- Weapon has become magical, receiving a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and [Damage Rolls](../../core-rules/damage.md).
 
 ## Where to find
 

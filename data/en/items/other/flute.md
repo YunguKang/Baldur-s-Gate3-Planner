@@ -18,14 +18,14 @@ uids:
 
 # Flute
 
-**Flute** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Flute** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 It is said Diores the Charming once lured a nest of harpies to their deaths, using only a flute.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,10 +33,10 @@ It is said Diores the Charming once lured a nest of harpies to their deaths, usi
 
 ## Grants:
 
-- [Perform (flute)](https://bg3.wiki/wiki/Perform_(flute))
+- [Perform (flute)](../../features/actions/perform-flute.md)
 
 ## Where to find
 
-- Starting Instrument for [Bard](https://bg3.wiki/wiki/Bard)
-- Inside [Gale's Pouch](https://bg3.wiki/wiki/Gale%27s_Pouch)
+- Starting Instrument for [Bard](../../classes/bard.md)
+- Inside [Gale's Pouch](gales-pouch.md)
 - Random loot

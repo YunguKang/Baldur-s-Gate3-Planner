@@ -18,13 +18,13 @@ uids:
 
 # Gale's Pouch
 
-**Gale's Pouch** is a small pouch containing items to be used [in case of Gale's death](https://bg3.wiki/wiki/In_Case_of_Death...).
+**Gale's Pouch** is a small pouch containing items to be used [in case of Gale's death](../../quests/in-case-of-death.md).
 
 A small pouch sealed tight with an array of purple, yellow and scarlet threads. An inscription reads: 'don't open unless I've told you to. In case of doubt, await instructions near my body.'
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -32,14 +32,14 @@ A small pouch sealed tight with an array of purple, yellow and scarlet threads. 
 
 ## Where to find
 
-- Looted from [Gale](https://bg3.wiki/wiki/Gale) once he is dead
+- Looted from [Gale](../../creatures/gale.md) once he is dead
 
 ## Usage
 
-- The pouch is opened through dialogue by pulling the purple thread, see [In Case of Death...](https://bg3.wiki/wiki/In_Case_of_Death...)
+- The pouch is opened through dialogue by pulling the purple thread, see [In Case of Death...](../../quests/in-case-of-death.md)
 
 ## Notes
 
 - The pouch contains:
-  - [Flute](https://bg3.wiki/wiki/Flute)
-  - [Scroll (Gale's Pouch)](https://bg3.wiki/wiki/Scroll_(Gale%27s_Pouch))
+  - [Flute](flute.md)
+  - [Scroll (Gale's Pouch)](../books/scroll-gales-pouch.md)

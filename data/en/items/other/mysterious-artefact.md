@@ -32,7 +32,7 @@ A many-sided box of blackened iron, engraved with pulsating runes. Something sti
 
 ## Condition: Bound
 
-**[Bound](https://bg3.wiki/wiki/Bound)**
+**[Bound](../../conditions/bound.md)**
 
 - This relic is bound to its current owner by a powerful aura.
 - Bound items cannot be removed from your inventory.
@@ -43,7 +43,7 @@ A many-sided box of blackened iron, engraved with pulsating runes. Something sti
 
 ## Notes
 
-- If Shadowheart is dead, has not been recruited, or is not present when the party first approaches the [Goblin Camp](../../locations/goblin-camp.md) or the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), the artefact is teleported into a party member's inventory in order to protect them from the [Absolute's](../../unsorted/absolute.md) influence during the triggered cutscene.
+- If Shadowheart is dead, has not been recruited, or is not present when the party first approaches the [Goblin Camp](../../locations/goblin-camp.md) or the [Mountain Pass](../../locations/mountain-pass.md), the artefact is teleported into a party member's inventory in order to protect them from the [Absolute's](../../unsorted/absolute.md) influence during the triggered cutscene.
 - The artefact can be interacted with and investigated, but cannot be opened.
   - It is covered in [Tir'su](https://bg3.wiki/wiki/Githyanki_Vocabulary).
   - It is the only item in the game with the **Bound** property (aside from the [Necromancy of Thay](../books/necromancy-of-thay.md), which is only bound under [specific circumstances](../../quests/unlock-the-ancient-tome.md)): *"This relic is bound to its current owner by a powerful aura."*

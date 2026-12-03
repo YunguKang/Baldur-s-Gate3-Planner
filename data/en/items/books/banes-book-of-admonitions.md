@@ -17,13 +17,13 @@ uids:
 
 # Bane's Book of Admonitions
 
-Bane's Book of Admonitions is a common [Book](https://bg3.wiki/wiki/Books).
+Bane's Book of Admonitions is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Cult of Bane](https://bg3.wiki/wiki/Cult_of_Bane)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the lab level of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -1956 Y: 417
+- On the lab level of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -1956 Y: 417
 
 ## Text
 
-[A book of adages and precepts for Banites, providing the basic tenets of worship of the [Lord of Tyranny](https://bg3.wiki/wiki/Bane_(deity)), with suggested prayers for common situations. The heart of the book is Bane's Twelve Admonitions, a dozen rules for proper Banite conduct, with punishments specified for failure to comply. The book opens easily to a page with two of Bane's most popular admonitions, number six, the Reprimand for Leniency, and number seven, the Rebuke for False Compassion.]
+[A book of adages and precepts for Banites, providing the basic tenets of worship of the [Lord of Tyranny](../../creatures/bane-deity.md), with suggested prayers for common situations. The heart of the book is Bane's Twelve Admonitions, a dozen rules for proper Banite conduct, with punishments specified for failure to comply. The book opens easily to a page with two of Bane's most popular admonitions, number six, the Reprimand for Leniency, and number seven, the Rebuke for False Compassion.]

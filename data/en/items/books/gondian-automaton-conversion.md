@@ -17,14 +17,14 @@ uids:
 
 # Gondian Automaton Conversion
 
-Gondian Automaton Conversion is a common [Book](https://bg3.wiki/wiki/Books).
+Gondian Automaton Conversion is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- [Books](../../lore/books.md)
+- Author: [Zanner Toobin](../../creatures/zanner-toobin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a row of books in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -310 Y: -168
+- In a row of books in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -310 Y: -168
 
 ## Text
 
 Automaton Conversion Plan
 
-Draft plan for converting the Hall of Wonders 'Auto-Guard' project to Director [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) specifications for a 'Steel Watch'
+Draft plan for converting the Hall of Wonders 'Auto-Guard' project to Director [Gortash's](../../creatures/enver-gortash.md) specifications for a 'Steel Watch'
 
 Artificer: Zanner Toobin
 

@@ -17,14 +17,14 @@ uids:
 
 # Confessions, Vol. 1, Father Lorgan
 
-**Confessions, Vol. 1, Father Lorgan** is a book written by [Father Lorgan](https://bg3.wiki/wiki/Father_Lorgan) on his faith in [Ilmater](https://bg3.wiki/wiki/Ilmater).
+**Confessions, Vol. 1, Father Lorgan** is a book written by [Father Lorgan](https://bg3.wiki/wiki/Father_Lorgan) on his faith in [Ilmater](../../creatures/ilmater.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Lorgan](https://bg3.wiki/wiki/Lorgan)
+- [Books](../../lore/books.md)
+- Author: [Lorgan](../../creatures/lorgan.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the middle locked chest in [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -94 Y: -3, requires succeeding a DC 10 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check).
+- In the middle locked chest in [Open Hand Temple](../../locations/open-hand-temple.md) at X: -94 Y: -3, requires succeeding a DC 10 [Investigation](../../core-rules/skills/investigation.md) [Check](../../core-rules/abilities.md).
 
 ## Text
 

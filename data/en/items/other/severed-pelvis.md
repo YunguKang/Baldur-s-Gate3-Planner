@@ -14,17 +14,17 @@ wiki_categories:
 
 # Severed Pelvis
 
-**Severed Pelvis** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Severed Pelvis** is a common [Miscellaneous](miscellaneous.md) Item.
 
 Maggots and flies cover the opened legs, crawling over and under each other in search for a place to feed.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 15 kg (30 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Several can be found upstairs in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+Several can be found upstairs in [Philgrave's Mansion](../../locations/philgraves-mansion.md) in the [Lower City](../../locations/lower-city.md).

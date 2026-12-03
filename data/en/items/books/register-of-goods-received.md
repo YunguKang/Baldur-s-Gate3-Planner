@@ -20,18 +20,18 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [The Guild](https://bg3.wiki/wiki/The_Guild)
+- [Books](../../lore/books.md)
+- Author: [The Guild](../../lore/the-guild.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In [Bruc and Pishe's Emporium](https://bg3.wiki/wiki/Bruc_and_Pishe%27s_Emporium) at X: 56 Y: -108
+- In [Bruc and Pishe's Emporium](../../locations/bruc-and-pishes-emporium.md) at X: 56 Y: -108
 
 ## Text
 
-[An inventory of goods passing through the [Guildhall](https://bg3.wiki/wiki/Guildhall), ranging from basic food items to exotic alchemical blends of indeterminate purpose. Entries from the past tenday grow increasingly thin, underscored by a note scrawled in the margins:]
+[An inventory of goods passing through the [Guildhall](../../locations/guildhall.md), ranging from basic food items to exotic alchemical blends of indeterminate purpose. Entries from the past tenday grow increasingly thin, underscored by a note scrawled in the margins:]
 
-[Stone Lord](https://bg3.wiki/wiki/Minsc) hitting supply depots. Advise winding down most entertainment enterprises until he's been dealt with.
+[Stone Lord](../../creatures/minsc.md) hitting supply depots. Advise winding down most entertainment enterprises until he's been dealt with.

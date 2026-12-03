@@ -17,13 +17,13 @@ uids:
 
 # Patriars Journal
 
-**Patriars Journal** contains the Parliament of Peers' official approval of [Gortash](https://bg3.wiki/wiki/Gortash) as Archduke of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Patriars Journal** contains the Parliament of Peers' official approval of [Gortash](../../creatures/enver-gortash.md) as Archduke of [Baldur's Gate](../../locations/baldurs-gate.md).
 
 A log of the subject of today's Patriars' meeting and a list of patriars present.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A log of the subject of today's Patriars' meeting and a list of patriars present
 
 ## Where to find
 
-- In [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at X: -17 Y: 191
+- In [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) at X: -17 Y: 191
 
 ## Text
 
@@ -46,6 +46,6 @@ Abstained: 1
 
 Resolved: The Parliament of Peers declares its intention to name Lord Enver Gortash as Archduke of Baldur's Gate;
 
-Resolved: Duke [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) shall perform the investiture in Wyrm's Rock Fortress;
+Resolved: Duke [Ulder Ravengard](../../creatures/ulder-ravengard.md) shall perform the investiture in Wyrm's Rock Fortress;
 
 Resolved: The [Parliament of Peers](https://forgottenrealms.fandom.com/wiki/Parliament_of_Peers) and the [Council of Four](https://forgottenrealms.fandom.com/wiki/Council_of_Four) shall be dissolved at the completion of investiture.

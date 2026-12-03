@@ -17,14 +17,14 @@ uids:
 
 # Owlbear Egg
 
-**Owlbear Egg** is a [consumable](https://bg3.wiki/wiki/Consumables) item. It can be used as a [Camp Supply](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Owlbear Egg** is a [consumable](consumables.md) item. It can be used as a [Camp Supply](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
-[Owlbear](https://bg3.wiki/wiki/Owlbear) hatchlings are tiny and adorable for the first few tendays of their life. Then they eat you out of house and home. Then they simply eat you.
+[Owlbear](../../creatures/owlbear.md) hatchlings are tiny and adorable for the first few tendays of their life. Then they eat you out of house and home. Then they simply eat you.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 40
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 40
 - Single Use
 - Rarity: Common
 - Weight: 1 kg (2 lb)
@@ -33,19 +33,19 @@ uids:
 
 ### Effect
 
-- Taking the egg gives the holder the [Eggbearer](https://bg3.wiki/wiki/Eggbearer) condition which attracts its mother (Only in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest))
+- Taking the egg gives the holder the [Eggbearer](../../conditions/eggbearer.md) condition which attracts its mother (Only in the [Owlbear Nest](../../locations/owlbear-nest.md))
 
 ## Condition: Eggbearer
 
-**[Eggbearer](https://bg3.wiki/wiki/Eggbearer)**
+**[Eggbearer](../../conditions/eggbearer.md)**
 
 - Carries an owlbear's egg. Its scent will attract the egg's mother.
 
 ## Where to find
 
-- In a small nest behind the [Owlbear](https://bg3.wiki/wiki/Owlbear) in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest)
+- In a small nest behind the [Owlbear](../../creatures/owlbear.md) in the [Owlbear Nest](../../locations/owlbear-nest.md)
 
 ## Notes
 
-- The Owlbear Egg may be used in the [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg) quest, as an alternative to fetching [Lady Esther](https://bg3.wiki/wiki/Esther) an egg from [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek).
-- As the egg is counted among the camp supplies, it can unintentionally be fed to the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) when it firsts appears at the camp, or automatically selected when resting, proving to be a rather expensive dinner.
+- The Owlbear Egg may be used in the [Steal a Githyanki Egg](../../quests/steal-a-githyanki-egg.md) quest, as an alternative to fetching [Lady Esther](../../creatures/esther.md) an egg from [Crèche Y'llek](../../locations/creche-yllek.md).
+- As the egg is counted among the camp supplies, it can unintentionally be fed to the [Owlbear Cub](../../creatures/owlbear-cub.md) when it firsts appears at the camp, or automatically selected when resting, proving to be a rather expensive dinner.

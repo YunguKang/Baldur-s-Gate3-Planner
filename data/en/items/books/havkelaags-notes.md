@@ -14,14 +14,14 @@ wiki_categories:
 
 # Havkelaag's Notes
 
-**Havkelaag's Notes** suggests an urgent need for a [Githyanki](https://bg3.wiki/wiki/Githyanki) egg.
+**Havkelaag's Notes** suggests an urgent need for a [Githyanki](../../races/githyanki.md) egg.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Havkelaag](https://bg3.wiki/wiki/Havkelaag)
+- [Books](../../lore/books.md)
+- Author: [Havkelaag](../../creatures/havkelaag.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp

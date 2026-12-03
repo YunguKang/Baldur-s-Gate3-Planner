@@ -18,13 +18,13 @@ uids:
 
 # Phase Optimiser
 
-**Phase Optimiser** is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action.
+**Phase Optimiser** is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action.
 
 Grant nearby Steel Watchers an additional action with roiling arcana.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,15 +33,15 @@ Grant nearby Steel Watchers an additional action with roiling arcana.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Hurl a bomb that explodes on impact and grants a buff to [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) hit.
+- Hurl a bomb that explodes on impact and grants a buff to [Steel Watchers](../../creatures/steel-watcher-creature.md) hit.
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
 
 ## Condition: Phase Optimiser Active
 
-**[Phase Optimiser Active](https://bg3.wiki/wiki/Phase_Optimiser_Active)**
+**[Phase Optimiser Active](../../conditions/phase-optimiser-active.md)**
 
 Duration: 2 turns
 
@@ -49,5 +49,5 @@ Duration: 2 turns
 
 ## Where to find
 
-- Looted from [Gortash](https://bg3.wiki/wiki/Gortash).
+- Looted from [Gortash](../../creatures/enver-gortash.md).
   - If pickpocketed a total of 4 can be gained.

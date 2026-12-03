@@ -17,13 +17,13 @@ uids:
 
 # The Rumour of Reithwin
 
-**The Rumour of Reithwin** is a poem about [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town).
+**The Rumour of Reithwin** is a poem about [Reithwin Town](../../locations/reithwin-town.md).
 
 Black ash and flecks of dead skin coat the spine and cover of this decaying tome.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ Black ash and flecks of dead skin coat the spine and cover of this decaying tome
 
 ## Where to find
 
-- On a skeleton on the roof of the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) X: -95 Y: -90
+- On a skeleton on the roof of the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) X: -95 Y: -90
 
 ## Text
 
@@ -42,9 +42,9 @@ Author: Unknown
 
 Land of darkness, land of gold,
 
-Land of [Sharran](https://bg3.wiki/wiki/Shar) soldiers bold.
+Land of [Sharran](../../creatures/shar.md) soldiers bold.
 
-The [tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) countless riches keeps,
+The [tollhouse](../../locations/reithwin-tollhouse.md) countless riches keeps,
 
 Where darkest shadow curse still creeps.
 
@@ -52,9 +52,9 @@ The greatest treasures of them all
 
 Lurks deep within sepulchre's walls.
 
-[Tomb of Thorm](https://bg3.wiki/wiki/Grand_Mausoleum), O veiled by night,
+[Tomb of Thorm](../../locations/grand-mausoleum.md), O veiled by night,
 
-Reveal the means of [Keth'ric's](https://bg3.wiki/wiki/Ketheric_Thorm) might.
+Reveal the means of [Keth'ric's](../../creatures/ketheric-thorm.md) might.
 
 [Scribbled beneath the final verse:]
 
@@ -62,4 +62,4 @@ IT'S TRUE. ALL OF IT.
 
 ## Notes
 
-- "Tollhouse" refers to [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse), "Keth'ric" is [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), and the closing stanza provides a hint about the questline [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong).
+- "Tollhouse" refers to [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md), "Keth'ric" is [Ketheric Thorm](../../creatures/ketheric-thorm.md), and the closing stanza provides a hint about the questline [Find the Nightsong](../../quests/find-the-nightsong.md).

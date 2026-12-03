@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Halfred](https://bg3.wiki/wiki/Halfred)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the altar of the Selûnite shrine under the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- On the altar of the Selûnite shrine under the [Last Light Inn](../../locations/last-light-inn.md)
 
 ## Text
 
-[Hidden amidst columns detailing the income and expenditure of a tavern is an aside, written in tiny, urgent handwriting.] I have concealed the sacred relics of our revered [goddess](https://bg3.wiki/wiki/Sel%C3%BBne) in the darkest corner of this place. Morfred, my loyal brother, seeks to forge a network of allies to stand against the oppressive reign of [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). Sadly, fear has gripped the hearts of many, turning them away from our cause. I cannot truly blame them, for trepidation fills my soul as well - but I must put aside my own fears and reunite with Morfred in the bowels of the Mason's Guild. Together, we shall preserve what we can of the [Moonmaiden's](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne) light, and hope that the banners of the faithful soon rise against that treacherous dog, Thorm.
+[Hidden amidst columns detailing the income and expenditure of a tavern is an aside, written in tiny, urgent handwriting.] I have concealed the sacred relics of our revered [goddess](../../creatures/selune.md) in the darkest corner of this place. Morfred, my loyal brother, seeks to forge a network of allies to stand against the oppressive reign of [Ketheric Thorm](../../creatures/ketheric-thorm.md). Sadly, fear has gripped the hearts of many, turning them away from our cause. I cannot truly blame them, for trepidation fills my soul as well - but I must put aside my own fears and reunite with Morfred in the bowels of the Mason's Guild. Together, we shall preserve what we can of the [Moonmaiden's](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne) light, and hope that the banners of the faithful soon rise against that treacherous dog, Thorm.
 
 ## Notes
 
-- Morfred is the [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason) in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- Morfred is the [Infernal Mason](../../creatures/infernal-mason.md) in the [House of Hope](../../locations/house-of-hope.md).

@@ -40,7 +40,7 @@ The cloying scent of this oil makes one feel foolish, ill-prepared, not quite wo
 
 ## Condition: Coated in Oil of Bane
 
-**[Coated in Oil of Bane](https://bg3.wiki/wiki/Coated_in_Oil_of_Bane)**
+**[Coated in Oil of Bane](../../conditions/coated-in-oil-of-bane.md)**
 
 Duration: 10 turns
 

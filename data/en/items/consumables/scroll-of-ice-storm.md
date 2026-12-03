@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Ice Storm
 
-A Scroll of Ice Storm is a single-use scroll that allows the user to cast [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) as an action.
+A Scroll of Ice Storm is a single-use scroll that allows the user to cast [Ice Storm](../../spells/level-4/ice-storm.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

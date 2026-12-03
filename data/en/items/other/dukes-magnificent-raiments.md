@@ -18,13 +18,13 @@ uids:
 
 # Duke's Magnificent Raiments
 
-**Duke's Magnificent Raiments** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Duke's Magnificent Raiments** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Envisioned and created by a tailor of considerable talents. To wear it is to make one the envy of both friend and enemy.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Envisioned and created by a tailor of considerable talents. To wear it is to mak
 
 ## Where to find
 
-- Available only to [Wyll](https://bg3.wiki/wiki/Wyll) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he becomes a Duke of Baldur's Gate
+- Available only to [Wyll](../../creatures/wyll.md) in the [epilogue](../../quests/acts/epilogue.md) if he becomes a Duke of Baldur's Gate

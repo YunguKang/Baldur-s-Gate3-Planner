@@ -18,13 +18,13 @@ uids:
 
 # Ye Follye of Karsus
 
-**Ye Follye of Karsus** is a common [Book](https://bg3.wiki/wiki/Books).
+**Ye Follye of Karsus** is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,13 +33,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) and sometimes in one of the in the bookshelves at [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) and sometimes in one of the in the bookshelves at [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
 [This ancient water-damaged tome is largely illegible except for the following.]
 
-...did [Karsus](https://bg3.wiki/wiki/Karsus), mystic, autodidact, in all his vainglory, disdainful as ever of received wisdom, proclaim that, crisis-bound, he would safeguard the magic tapestry of all wizardry by supplanting the failing weavegod Mystryl with another immortal guardian, wiser and stronger of mind. Who could that be, asked the [Netherese](https://bg3.wiki/wiki/Netheril), amazed, and Karsus gave them reply, Who but I? Have I not mastered all spells that are known and divers others that are not? Have I not forged this [Crown](https://bg3.wiki/wiki/Crown_of_Karsus), thrice-finialed, that shall convey into my brainmind all the enchanted wisdom of Netheril - yea, indeed, and of Mystryl herself? It shall be so!
+...did [Karsus](https://bg3.wiki/wiki/Karsus), mystic, autodidact, in all his vainglory, disdainful as ever of received wisdom, proclaim that, crisis-bound, he would safeguard the magic tapestry of all wizardry by supplanting the failing weavegod Mystryl with another immortal guardian, wiser and stronger of mind. Who could that be, asked the [Netherese](../../lore/netheril.md), amazed, and Karsus gave them reply, Who but I? Have I not mastered all spells that are known and divers others that are not? Have I not forged this [Crown](../other/crown-of-karsus.md), thrice-finialed, that shall convey into my brainmind all the enchanted wisdom of Netheril - yea, indeed, and of Mystryl herself? It shall be so!
 
 Canst thou but wait, implored Lord Shadow, until...
 

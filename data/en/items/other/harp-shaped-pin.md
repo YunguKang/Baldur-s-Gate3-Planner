@@ -14,13 +14,13 @@ wiki_categories:
 
 # Harp-Shaped Pin
 
-**Harp-Shaped Pin** is a common miscellaneous item. It's a pin worn by [Harpers](https://bg3.wiki/wiki/Harpers) and can be used to unlock the passage to Jaheira's basement in [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home).
+**Harp-Shaped Pin** is a common miscellaneous item. It's a pin worn by [Harpers](../../lore/harpers.md) and can be used to unlock the passage to Jaheira's basement in [Elerrathin's Home](../../locations/elerrathins-home.md).
 
 A small but detailed pin, depicting a harp offset against a crescent moon.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -28,10 +28,10 @@ A small but detailed pin, depicting a harp offset against a crescent moon.
 ## Where to find
 
 - Act One:
-  - On the corpse of an executed [Drow](https://bg3.wiki/wiki/Jhaam) in the [Grymforge](https://bg3.wiki/wiki/Grymforge)
+  - On the corpse of an executed [Drow](../../creatures/jhaam.md) in the [Grymforge](../../locations/grymforge.md)
 - Act Two:
-  - In a pile of viscera in the [Oubliette](https://bg3.wiki/wiki/Oubliette) at X: 623 Y: -99
+  - In a pile of viscera in the [Oubliette](../../locations/oubliette.md) at X: 623 Y: -99
 - Act Three:
-  - Obtained by talking to [Tate](https://bg3.wiki/wiki/Tate), upstairs in the [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home), or in the upstairs wardrobe if Jaheira died in Act Two
-  - In a mahogany casket in the [Lower City Graveyard mortuary](https://bg3.wiki/wiki/Graveyard_(Lower_City)#Mortuary) at X: 40 Y: 29
-  - In the old pouch at X: -217 Y: -53 on top of the roof of [Jaheira's](https://bg3.wiki/wiki/Jaheira) home
+  - Obtained by talking to [Tate](../../creatures/tate.md), upstairs in the [Elerrathin's Home](../../locations/elerrathins-home.md), or in the upstairs wardrobe if Jaheira died in Act Two
+  - In a mahogany casket in the [Lower City Graveyard mortuary](../../locations/graveyard-lower-city.md) at X: 40 Y: 29
+  - In the old pouch at X: -217 Y: -53 on top of the roof of [Jaheira's](../../creatures/jaheira.md) home

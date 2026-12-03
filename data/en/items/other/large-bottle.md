@@ -20,13 +20,13 @@ wiki_categories:
 
 # Large Bottle
 
-**Large Bottle** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Large Bottle** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A thick glass bottle commonly used in breweries.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.7 kg (1.4 lb)
 - Price: 5 gp

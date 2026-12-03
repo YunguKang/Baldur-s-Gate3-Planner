@@ -14,21 +14,21 @@ wiki_categories:
 
 # Selûnite Brooch
 
-Selûnite Brooch is a miscellaneous item found in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Selûnite Brooch is a miscellaneous item found in [Act Two](../../quests/acts/act-two.md).
 
 Selûnite Brooch embossed with 'A+I'.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Looted from Isobel's room in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), within a Rosewood Desk. X: -180 Y: -196
+- Looted from Isobel's room in [Moonrise Towers](../../locations/moonrise-towers.md), within a Rosewood Desk. X: -180 Y: -196
 
 ## Notes
 
-- The initials 'A+I' refer to [Dame Aylin](https://bg3.wiki/wiki/Aylin) and [Isobel](https://bg3.wiki/wiki/Isobel_Thorm).
+- The initials 'A+I' refer to [Dame Aylin](../../creatures/aylin.md) and [Isobel](../../creatures/isobel.md).

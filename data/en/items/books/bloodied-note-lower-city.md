@@ -17,7 +17,7 @@ uids:
 
 # Bloodied Note (Lower City)
 
-> Not to be confused with [Bloodied Note](https://bg3.wiki/wiki/Bloodied_Note)
+> Not to be confused with [Bloodied Note](bloodied-note.md)
 
 **Bloodied Note (Lower City)** is a threatening message.
 
@@ -25,8 +25,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,11 +34,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Franc Peartree](https://bg3.wiki/wiki/Franc_Peartree)
-- In the mailbox of [Alexander Rainforest's](https://bg3.wiki/wiki/Alexander_Rainforest) home in [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -92 Y: -109
+- Carried by [Franc Peartree](../../creatures/franc-peartree.md)
+- In the mailbox of [Alexander Rainforest's](../../creatures/alexander-rainforest.md) home in [Lower City](../../locations/lower-city.md) at X: -92 Y: -109
 
 ## Text
 
 [This scrap of bloodied paper is scrawled in an erratic, excitable hand.]
 
-You've been picking where you shouldn't, Peartree. Placing the [lordling](https://bg3.wiki/wiki/Enver_Gortash)'s [fire-spitters](https://bg3.wiki/wiki/Fireworks) throughout my city - *disgusting*. They leave no blood, there's no art to it at all, just burnt ash and corpse-cinder. I walk through your basement here as I pen this - it's rather large. Roomy. They'd never find all the bits of you if I spread them out here properly.
+You've been picking where you shouldn't, Peartree. Placing the [lordling](../../creatures/enver-gortash.md)'s [fire-spitters](../../disambiguation/fireworks.md) throughout my city - *disgusting*. They leave no blood, there's no art to it at all, just burnt ash and corpse-cinder. I walk through your basement here as I pen this - it's rather large. Roomy. They'd never find all the bits of you if I spread them out here properly.

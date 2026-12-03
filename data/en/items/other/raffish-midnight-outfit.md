@@ -20,13 +20,13 @@ uids:
 
 # Raffish Midnight Outfit
 
-**Raffish Midnight Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Raffish Midnight Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Raffish (meaning sly and disreputable in an alluring way) comes from Raffish Buck Daederum, whose fashion this ensemble mimicks closely.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

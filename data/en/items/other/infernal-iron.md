@@ -18,7 +18,7 @@ uids:
 
 # Infernal Iron
 
-**Infernal Iron** is a metal superficially similar to iron produced in the Nine Hells. It is used to manufacture all kinds of infernal-touched items, such as the [Helldusk set](https://bg3.wiki/wiki/Helldusk_set).
+**Infernal Iron** is a metal superficially similar to iron produced in the Nine Hells. It is used to manufacture all kinds of infernal-touched items, such as the [Helldusk set](../../equipment/sets/helldusk-set.md).
 
 This dented piece of black metal has a red shine to it, no matter the lighting. Faint screams echo through your mind whenever you touch it.
 
@@ -37,20 +37,20 @@ This dented piece of black metal has a red shine to it, no matter the lighting. 
 - Inside a chest in the forge basement in the [Blighted Village](../../meta/blighted-village.md) at X: -434 Y: -370
 - Inside [Dror Ragzlin's](../../creatures/dror-ragzlin.md) Treasure Crates in the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 298 Y: 66
 - Inside a trapped chest, in a locked room in the [Zhentarim Basement](../../locations/zhentarim-basement.md) at X: 285 Y: -165
-- Sold or given as reward by [Stonemason Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](../../locations/grymforge.md) at X: -662 Y: 375, labelled as [Infernal Alloy](https://bg3.wiki/wiki/Infernal_Alloy)
+- Sold or given as reward by [Stonemason Kith](../../creatures/kith.md) in [Grymforge](../../locations/grymforge.md) at X: -662 Y: 375, labelled as [Infernal Alloy](infernal-alloy.md)
 
 #### Act 2
 
-- In the [Reithwin Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) at X: -105 Y: 18
+- In the [Reithwin Mason's Guild](../../locations/masons-guild.md) at X: -105 Y: 18
 - Inside an Opulent Chest in the vault room near [Balthazar](../../creatures/balthazar.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -821 Y: -752
-- Carried by [Yurgir](https://bg3.wiki/wiki/Yurgir) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -647 Y: -758, labelled as [Infernal Metal](https://bg3.wiki/wiki/Infernal_Metal)
+- Carried by [Yurgir](../../creatures/yurgir.md) in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -647 Y: -758, labelled as [Infernal Metal](infernal-metal.md)
 
 #### Act 3
 
-- On the floor in [Flymm Cargo's Basement](https://bg3.wiki/wiki/Flymm_Cargo) at X: -1078 Y: 312
-- Carried by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) in the [Lower City](../../locations/lower-city.md) of [Baldur's Gate](../../locations/baldurs-gate.md)
+- On the floor in [Flymm Cargo's Basement](../../locations/flymm-cargo.md) at X: -1078 Y: 312
+- Carried by [Steel Watchers](../../creatures/steel-watcher-creature.md) in the [Lower City](../../locations/lower-city.md) of [Baldur's Gate](../../locations/baldurs-gate.md)
 - On a table in the submersible dock room at the start of the [Iron Throne](../../locations/iron-throne.md)
-- Sold by [Huido](https://bg3.wiki/wiki/Huido) at the docks for 1,000 gp after passing a successful dialogue check (certain classes can avoid paying)
+- Sold by [Huido](../../creatures/huido.md) at the docks for 1,000 gp after passing a successful dialogue check (certain classes can avoid paying)
 
 ## Usage
 
@@ -60,17 +60,17 @@ If given a piece of infernal alloy at the [Last Light Inn](../../locations/last-
 
 - [Flawed Helldusk Armour](../../equipment/armour/flawed-helldusk-armour.md)
 - [Flawed Helldusk Helmet](../../equipment/headwear/flawed-helldusk-helmet.md)
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
+- [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md)
 
 #### Quests
 
-- Infernal Iron is needed for [Karlach's](../../creatures/karlach.md) companion quest, [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart).
-  - Giving Dammon a piece of **Infernal Iron** in the [Druid Grove](../../locations/emerald-grove.md) allows him to upgrade Karlach's infernal engine, granting her the [Heart of Iron](https://bg3.wiki/wiki/Heart_of_Iron) passive feature.
-  - Later, when the party meet Dammon again at the Last Light Inn blacksmith, he can be given another piece of **Infernal Iron** to further upgrade Karlach's infernal engine, replacing her previous bonus with [Heart Ablaze](https://bg3.wiki/wiki/Heart_Ablaze).
+- Infernal Iron is needed for [Karlach's](../../creatures/karlach.md) companion quest, [The Hellion's Heart](../../quests/the-hellions-heart.md).
+  - Giving Dammon a piece of **Infernal Iron** in the [Druid Grove](../../locations/emerald-grove.md) allows him to upgrade Karlach's infernal engine, granting her the [Heart of Iron](../../features/passive/heart-of-iron.md) passive feature.
+  - Later, when the party meet Dammon again at the Last Light Inn blacksmith, he can be given another piece of **Infernal Iron** to further upgrade Karlach's infernal engine, replacing her previous bonus with [Heart Ablaze](../../features/passive/heart-ablaze.md).
 
 ## Notes
 
 - See also:
-  - [Infernal Alloy](https://bg3.wiki/wiki/Infernal_Alloy)
-  - [Infernal Metal](https://bg3.wiki/wiki/Infernal_Metal)
-  - [Enriched Infernal Iron](https://bg3.wiki/wiki/Enriched_Infernal_Iron)
+  - [Infernal Alloy](infernal-alloy.md)
+  - [Infernal Metal](infernal-metal.md)
+  - [Enriched Infernal Iron](enriched-infernal-iron.md)

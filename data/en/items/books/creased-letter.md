@@ -17,14 +17,14 @@ uids:
 
 # Creased Letter
 
-**Creased Letter** is addressed to Jhaam from Jaheira. The letter contains instructions for investigating [Grymforge](https://bg3.wiki/wiki/Grymforge).
+**Creased Letter** is addressed to Jhaam from Jaheira. The letter contains instructions for investigating [Grymforge](../../locations/grymforge.md).
 
 Scouting orders found on a drow's caged corpse.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Notes](../../lore/notes.md)
+- Author: [Jaheira](../../creatures/jaheira.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,16 +32,16 @@ Scouting orders found on a drow's caged corpse.
 
 ## Where to find
 
-- Carried by [Jhaam](https://bg3.wiki/wiki/Jhaam) an executed drow in the [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -632 Y: 387
+- Carried by [Jhaam](../../creatures/jhaam.md) an executed drow in the [Grymforge](../../locations/grymforge.md) at X: -632 Y: 387
 
 ## Text
 
 Jhaam,
 
-Like a phoenix from the ashes, [Grymforge](https://bg3.wiki/wiki/Grymforge) has risen from the dead.
+Like a phoenix from the ashes, [Grymforge](../../locations/grymforge.md) has risen from the dead.
 
-I've word of a drow cultist gathering [duergar](https://bg3.wiki/wiki/Duergar) in the old city's halls. That the [Absolute](https://bg3.wiki/wiki/Absolute) means to recruit them, I've no doubt. Yet it's what they might seek amidst the ruins that most troubles me.
+I've word of a drow cultist gathering [duergar](../../races/dwarf.md) in the old city's halls. That the [Absolute](../../unsorted/absolute.md) means to recruit them, I've no doubt. Yet it's what they might seek amidst the ruins that most troubles me.
 
-You've not failed me yet. Go to Grymforge, cling to shadow - and bring word of the cult's intentions to [Last Light](https://bg3.wiki/wiki/Last_Light_Inn). I will be waiting.
+You've not failed me yet. Go to Grymforge, cling to shadow - and bring word of the cult's intentions to [Last Light](../../locations/last-light-inn.md). I will be waiting.
 
 J

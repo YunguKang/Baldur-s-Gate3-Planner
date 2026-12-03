@@ -20,14 +20,14 @@ uids:
 |  | This article contains sensitive content, including mentions of or allusions to self-harm and suicide. |
 |---|---|
 
-**Helm-Embossed Journal** is a diary written by someone who fell to a [Hag](https://bg3.wiki/wiki/Auntie_Ethel) only to rediscover [Helm](https://bg3.wiki/wiki/Helm_(deity)).
+**Helm-Embossed Journal** is a diary written by someone who fell to a [Hag](../../creatures/auntie-ethel.md) only to rediscover [Helm](../../creatures/helm-deity.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Adrielle](https://bg3.wiki/wiki/Adrielle)
+- [Books](../../lore/books.md)
+- Author: [Adrielle](../../creatures/adrielle.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -35,15 +35,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a desk in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: -61 Y: -146
+- On a desk in [Old Garlow's Place](../../locations/old-garlows-place.md) at X: -61 Y: -146
 
 ## Text
 
 [This journal is written in an elegant hand. On each page, a gauntlet with a staring eye is carefully drawn.]
 
-I was lost when I came to this [city](https://bg3.wiki/wiki/Baldur%27s_Gate). A coward. A drunkard. I thought everything that made me worthy had been stripped away by the Annis Hag.
+I was lost when I came to this [city](../../locations/baldurs-gate.md). A coward. A drunkard. I thought everything that made me worthy had been stripped away by the Annis Hag.
 
-And then [Mayrina](https://bg3.wiki/wiki/Mayrina) found me. She helped me remember the tenets I once fought for - courage. Honour. Duty. She brought me back to [Helm](https://forgottenrealms.fandom.com/wiki/Helm) - she saved my life.
+And then [Mayrina](../../creatures/mayrina.md) found me. She helped me remember the tenets I once fought for - courage. Honour. Duty. She brought me back to [Helm](https://forgottenrealms.fandom.com/wiki/Helm) - she saved my life.
 
 Now my saviour, my *friend*, is in pain. A hag hexed her, trapping her in the body of a sheep.
 

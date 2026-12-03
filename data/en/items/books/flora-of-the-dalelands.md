@@ -26,13 +26,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Flora of the Dalelands is a [Story-related](https://bg3.wiki/wiki/Story_Item) [Book](https://bg3.wiki/wiki/Books). It describes how to brew an [Antidote](https://bg3.wiki/wiki/Antidote) and updates the quest [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie), and was written by an unknown herbalist.
+Flora of the Dalelands is a [Story-related](https://bg3.wiki/wiki/Story_Item) [Book](../../lore/books.md). It describes how to brew an [Antidote](../consumables/antidote.md) and updates the quest [Get Help from Healer Nettie](../../quests/get-help-from-healer-nettie.md), and was written by an unknown herbalist.
 
 A volume detailing the many plants found in the [Dalelands](https://forgottenrealms.fandom.com/wiki/Dalelands) of north Faerûn.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
@@ -42,20 +42,20 @@ A volume detailing the many plants found in the [Dalelands](https://forgottenrea
 
 ## Where to find
 
-- Prior to patch #1, this item was on a table in the Druids' Chambers of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+- Prior to patch #1, this item was on a table in the Druids' Chambers of the [Emerald Grove](../../locations/emerald-grove.md)
 
 ## Text
 
 [You flick through meticulously illustrated pages, listing plants, their uses, and how best to harvest them. The book is in immaculate condition, obviously well-cared for, but on one page you find a hastily scribbled note in the margins of an entry.]
 
-[Kelemvor's Kiss](https://bg3.wiki/wiki/Kelemvor%27s_Kiss_Branch)
+[Kelemvor's Kiss](../other/kelemvors-kiss-branch.md)
 
 A briar that grows in the darkest forests of [Shadowdale](https://forgottenrealms.fandom.com/wiki/Shadowdale). Its thorn secretes a poison that can kill in hours. Strong victims have lasted up to two days.
 
 Although deadly, this poison is shunned by some, as its effects are painless.
 
-*To treat, boil bundle of mugwort in cauldron of theriac, blessed by [Silvanus](https://bg3.wiki/wiki/Silvanus). Consume at once. Hope for his mercy.*
+*To treat, boil bundle of mugwort in cauldron of theriac, blessed by [Silvanus](../../creatures/silvanus.md). Consume at once. Hope for his mercy.*
 
 ## Notes
 
-This book was replaced with [On Antidotes](https://bg3.wiki/wiki/On_Antidotes) when [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) was reworked in Patch #1.
+This book was replaced with [On Antidotes](on-antidotes.md) when [Get Help from Healer Nettie](../../quests/get-help-from-healer-nettie.md) was reworked in Patch #1.

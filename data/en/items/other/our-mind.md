@@ -20,21 +20,21 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-**Our Mind** is a unique item found on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue).
+**Our Mind** is a unique item found on the [Nautiloid](../../locations/nautiloid.md) in the [Prologue](../../quests/escape-the-nautiloid.md).
 
 An eldritch brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- On the corpse of a dead Mind Flayer Thrall at the bow of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) ([Prologue](https://bg3.wiki/wiki/Prologue)) at X: -154 Y: -387
+- On the corpse of a dead Mind Flayer Thrall at the bow of the [Nautiloid](../../locations/nautiloid.md) ([Prologue](../../quests/escape-the-nautiloid.md)) at X: -154 Y: -387
 
 ## Notes
 
-- Only present in [Early Access](https://bg3.wiki/wiki/Early_Access)
+- Only present in [Early Access](../../meta/early-access.md)

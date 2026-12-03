@@ -14,21 +14,21 @@ wiki_categories:
 
 # Ritual Pouch
 
-A **Ritual Pouch** is a pouch held by [Helsik](https://bg3.wiki/wiki/Helsik), containing the items required to visit the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+A **Ritual Pouch** is a pouch held by [Helsik](../../creatures/helsik.md), containing the items required to visit the [House of Hope](../../locations/house-of-hope.md).
 
 A plain leather bag, cinched at the top with knotted cord.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.76 kg (1.52 lb)
 - Price: 254 gp
 
 ## Where to find
 
-- Carried by [Helsik](https://bg3.wiki/wiki/Helsik) in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee). Can be looted or given by her after making a deal. Can be pickpocketed.
+- Carried by [Helsik](../../creatures/helsik.md) in the [Devil's Fee](../../locations/devils-fee.md). Can be looted or given by her after making a deal. Can be pickpocketed.
 
 ## Notes
 
-- Contains: [Skull](https://bg3.wiki/wiki/Skull), [Incense](https://bg3.wiki/wiki/Incense), [Diamond](https://bg3.wiki/wiki/Diamond), [Infernal Marble](https://bg3.wiki/wiki/Infernal_Marble), [Coin of Mammon](https://bg3.wiki/wiki/Coin_of_Mammon)
+- Contains: [Skull](skull.md), [Incense](incense.md), [Diamond](diamond.md), [Infernal Marble](infernal-marble.md), [Coin of Mammon](coin-of-mammon.md)

@@ -43,7 +43,7 @@ A small bottle, filled to the brim with arcane energy.
 
 ## Condition: Elixir of Arcane Cultivation
 
-**[Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation_(condition))**
+**[Elixir of Arcane Cultivation](../../conditions/elixir-of-arcane-cultivation-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

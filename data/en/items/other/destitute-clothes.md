@@ -20,13 +20,13 @@ uids:
 
 # Destitute Clothes
 
-**Destitute Clothes** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Destitute Clothes** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Lowly and poorly fitting on any physique, this garb is of worst quality.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp

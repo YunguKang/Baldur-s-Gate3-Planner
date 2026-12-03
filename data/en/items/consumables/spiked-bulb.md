@@ -21,13 +21,13 @@ uids:
 
 # Spiked Bulb
 
-**Spiked Bulb** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)). It can be [thrown](https://bg3.wiki/wiki/Throw) and explodes on impact.
+**Spiked Bulb** is a [Consumable](consumables.md) ([Grenade](grenades.md)). It can be [thrown](../../features/actions/throw.md) and explodes on impact.
 
 A sticky, sap-like substance trickles down the spikes of this bulb.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -36,29 +36,29 @@ A sticky, sap-like substance trickles down the spikes of this bulb.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - The barbs inside this bulb explode on impact, making all nearby creatures Bleed
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
-  - Deals 1 [Piercing](https://bg3.wiki/wiki/Piercing) damage
-  - Inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding)
+  - Deals 1 [Piercing](../../core-rules/damage-types/piercing.md) damage
+  - Inflicts [Bleeding](../../conditions/bleeding.md)
     - Duration: 1 turn
 
 ## Condition: Bleeding
 
-**[Bleeding](https://bg3.wiki/wiki/Bleeding)**
+**[Bleeding](../../conditions/bleeding.md)**
 
 Duration: 1 turn
 
-- Takes 2 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage at the start of each turn and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 2 [Slashing](../../core-rules/damage-types/slashing.md)[DRS](../../core-rules/damage-mechanics.md) damage at the start of each turn and has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Removed by healing.
 
 ## Where to find
 
-- Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto)
-- Scattered throughout the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the [Prologue](https://bg3.wiki/wiki/Prologue)
+- Sold by [Omeluum](../../creatures/omeluum.md) in [Ebonlake Grotto](../../locations/ebonlake-grotto.md)
+- Scattered throughout the [Nautiloid](../../locations/nautiloid.md) during the [Prologue](../../quests/escape-the-nautiloid.md)
 
 ## Notes
 
-- Spiked Bulbs cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- Spiked Bulbs cannot be crafted via [Alchemy](../../core-rules/alchemy.md).

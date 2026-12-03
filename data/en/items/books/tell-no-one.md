@@ -17,13 +17,13 @@ uids:
 
 # Tell no one
 
-**Tell no one** is a map pointing to a weakness in [Wyrm's Rock](https://bg3.wiki/wiki/Wyrm%27s_Rock) Prison.
+**Tell no one** is a map pointing to a weakness in [Wyrm's Rock](../../locations/wyrms-rock-fortress.md) Prison.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a wooden trunk in the [Smuggler's Cave](https://bg3.wiki/wiki/Western_Beach#Smugglers'_cave) at X: -1329 Y: -825
+- On a wooden trunk in the [Smuggler's Cave](../../locations/western-beach.md) at X: -1329 Y: -825
 
 ## Text
 
-[A map pointing to a secret breach in the wall of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). It looks like it could lead to the prison and from there, the inside of the fortess itself.]
+[A map pointing to a secret breach in the wall of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md). It looks like it could lead to the prison and from there, the inside of the fortess itself.]

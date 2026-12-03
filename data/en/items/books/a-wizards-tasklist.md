@@ -17,14 +17,14 @@ uids:
 
 # A Wizard's Tasklist
 
-**A Wizard's Tasklist** is a book written by [Lorroakan](https://bg3.wiki/wiki/Lorroakan).
+**A Wizard's Tasklist** is a book written by [Lorroakan](../../creatures/lorroakan.md).
 
 Scribbled with inscrutable instructions and lists, this page is written in Lorroakan's elaborate hand
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Books](../../lore/books.md)
+- Author: [Lorroakan](../../creatures/lorroakan.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ Scribbled with inscrutable instructions and lists, this page is written in Lorro
 
 ## Where to find
 
-- In [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower)
+- In [Ramazith's Tower](../../locations/ramaziths-tower.md)
 
 ## Text
 
@@ -42,8 +42,8 @@ TASKS FOR WHICH I REQUIRE AID
 
 - Removing [Ramazith's](https://forgottenrealms.fandom.com/wiki/Ramazith_Flamesinger) personal effects from my chambers
 
-- Placing such valuable tomes as the [Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus) in the [Karsus Vault](https://bg3.wiki/wiki/Sorcerous_Vault#The_Karsus_vault) for safekeeping.
+- Placing such valuable tomes as the [Annals of Karsus](the-annals-of-karsus.md) in the [Karsus Vault](../../locations/sorcerous-vault.md) for safekeeping.
 
 - et al.
 
-If [Miklaur](https://bg3.wiki/wiki/Miklaur) cannot handle such simple matters, I ought to replace him with an animated armour or two.
+If [Miklaur](../../creatures/miklaur.md) cannot handle such simple matters, I ought to replace him with an animated armour or two.

@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a stack of scrolls, in the attic of [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace), at X: -745 Y: 1079
+- In a stack of scrolls, in the attic of [Szarr Palace](../../locations/szarr-palace.md), at X: -745 Y: 1079
 
 ## Text
 
-[A scroll written by an astral plane zoologist. As to the care of [space hamsters](https://bg3.wiki/wiki/Boo) (especially those imbued with the rare feature of being extremely tiny, though no less cosmic and incredible), the scroll advises the reader to feed it no red meat (which is bad for its digestive system) and no foods high in sugar (because it will go absolutely coconuts). Above all the scroll advises love, for a space hamster is ultimately a friend waiting to be loved, and with abundant love to give back.]
+[A scroll written by an astral plane zoologist. As to the care of [space hamsters](../../creatures/boo.md) (especially those imbued with the rare feature of being extremely tiny, though no less cosmic and incredible), the scroll advises the reader to feed it no red meat (which is bad for its digestive system) and no foods high in sugar (because it will go absolutely coconuts). Above all the scroll advises love, for a space hamster is ultimately a friend waiting to be loved, and with abundant love to give back.]

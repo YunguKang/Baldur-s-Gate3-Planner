@@ -33,5 +33,5 @@ A mere remnant of a living light source.
 ## Where to find
 
 - Harvested from Nightlight mushrooms in the [Underdark](../../locations/underdark.md) with DC 12 [Nature](../../core-rules/skills/nature.md) [Check](../../core-rules/abilities.md)
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - On a dead [Myconid](../../races/myconid.md) at X: 104 Y: -146

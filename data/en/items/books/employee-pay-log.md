@@ -17,13 +17,13 @@ uids:
 
 # Employee Pay Log
 
-**Employee Pay Log** is a common [Book](https://bg3.wiki/wiki/Books) containing information on the pay slips of the Post-House employees.
+**Employee Pay Log** is a common [Book](../../lore/books.md) containing information on the pay slips of the Post-House employees.
 
 The pay slips of all the employees of the Post-House. Capitalism at its most... capitally.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ The pay slips of all the employees of the Post-House. Capitalism at its most... 
 
 ## Where to find
 
-- In [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 18 Y: 5
+- In [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 18 Y: 5
 
 ## Text
 
-[The pay slips of all the employees of the Post-House. Dringo's pay is marked 'docked two copper pieces at [Mar'hyah's](https://bg3.wiki/wiki/Mar%27hyah) request'.]
+[The pay slips of all the employees of the Post-House. Dringo's pay is marked 'docked two copper pieces at [Mar'hyah's](../../creatures/marhyah.md) request'.]

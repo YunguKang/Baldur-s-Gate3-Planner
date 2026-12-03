@@ -32,4 +32,4 @@ Tiny veins of gemstone marble the gullet - evidence of the [worm's](https://forg
 ## Where to find
 
 - In the backroom of the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon)
-- Sold by [Popper](https://bg3.wiki/wiki/Popper)
+- Sold by [Popper](../../creatures/popper.md)

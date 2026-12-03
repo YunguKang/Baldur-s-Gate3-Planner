@@ -20,19 +20,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Books](../../lore/books.md)
+- Author: [Sarevok Anchev](../../creatures/sarevok-anchev.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In a small gilded chest in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) at X: -1249 Y: 465
+- In a small gilded chest in the [Murder Tribunal](../../locations/murder-tribunal.md) at X: -1249 Y: 465
 
 ## Text
 
-[This is a memoir describing in detail the visions of [Bhaal](https://bg3.wiki/wiki/Bhaal) seen by Sarevok Anchev after his death in the [Bhaal Temple](https://bg3.wiki/wiki/Temple_of_Bhaal), centuries ago.]
+[This is a memoir describing in detail the visions of [Bhaal](../../creatures/bhaal.md) seen by Sarevok Anchev after his death in the [Bhaal Temple](../../locations/bhaal-temple.md), centuries ago.]
 
 The brethren often ask me: what was it like to die? They expect me to present a warring conflict: the humiliation of defeat against the honour of sacrifice. But once dead, it is impossible to think of oneself, of life, for you are in Bhaal's own embrace.
 
@@ -45,6 +45,6 @@ But when I was cruelly resurrected, my faith was bolstered more through my death
 ## Notes
 
 - See also:
-  - [A page from Sarevok's book](https://bg3.wiki/wiki/A_page_from_Sarevok%27s_book)
+  - [A page from Sarevok's book](a-page-from-sarevoks-book.md)
 
 1. ↑ "waste land" should probably read as "wasteland" and is likely a typographical error by the devs.

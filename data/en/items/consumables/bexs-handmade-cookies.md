@@ -20,15 +20,15 @@ Bex's Cookies
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 3
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 3
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Given by [Bex](https://bg3.wiki/wiki/Bex) after rescuing [Danis](https://bg3.wiki/wiki/Danis) from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Given by [Bex](../../creatures/bex.md) after rescuing [Danis](../../creatures/danis.md) from [Moonrise Towers](../../locations/moonrise-towers.md) in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)
 
 ## Notes
 

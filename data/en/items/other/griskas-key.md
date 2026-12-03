@@ -17,7 +17,7 @@ uids:
 
 # Griska's Key
 
-Griska's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Griska's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A flower-shaped key with a '4' scratched into the petals.
 
@@ -31,4 +31,4 @@ A flower-shaped key with a '4' scratched into the petals.
 
 ## Where to find
 
-- Carried by [Griska](https://bg3.wiki/wiki/Griska)
+- Carried by [Griska](../../creatures/griska.md)

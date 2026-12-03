@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Notes](../../lore/notes.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the locked Gilded Chest at X: 19 Y: -163 behind Mystic Carrion in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion).
+- In the locked Gilded Chest at X: 19 Y: -163 behind Mystic Carrion in [Philgrave's Mansion](../../locations/philgraves-mansion.md).
 
 ## Text
 
@@ -44,7 +44,7 @@ A plain, unadorned note.
 
 - Bone of Abyssal Depth: Soul settlement, Fithwyn Kendrick, [Moonshae](https://forgottenrealms.fandom.com/wiki/Moonshae_Isles)
 
-- [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation): Burning of tormented spirit's anchor, [Oskar Fervas](https://bg3.wiki/wiki/Oskar_Fevras), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+- [Torch of Revocation](../../equipment/weapons/torch-of-revocation.md): Burning of tormented spirit's anchor, [Oskar Fervas](../../creatures/oskar-fevras.md), [Baldur's Gate](../../locations/baldurs-gate.md)
 
 ## Notes
 

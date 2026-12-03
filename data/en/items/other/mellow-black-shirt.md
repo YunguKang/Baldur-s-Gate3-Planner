@@ -20,13 +20,13 @@ uids:
 
 # Mellow Black Shirt
 
-**Mellow Black Shirt** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Mellow Black Shirt** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Dark and inexpensive, yet with a very charming cosiness once worn.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -34,7 +34,7 @@ Dark and inexpensive, yet with a very charming cosiness once worn.
 
 ## Where to find
 
-- In the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild)
+- In the [Mason's Guild](../../locations/masons-guild.md)
 
 ## Notes
 

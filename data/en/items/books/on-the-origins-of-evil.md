@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the Second floor of [The Lodge](https://bg3.wiki/wiki/The_Lodge) at X: -208 Y: -76
+- On the Second floor of [The Lodge](../../locations/the-lodge.md) at X: -208 Y: -76
 
 ## Text
 
-[Devils](https://bg3.wiki/wiki/Fiend#Devil), [demons](https://bg3.wiki/wiki/Fiend#Demon), [mind flayers](https://bg3.wiki/wiki/Mind_flayers), [Drow](https://bg3.wiki/wiki/Drow), [Githyanki](https://bg3.wiki/wiki/Githyanki). What do such creatures have in common? Conventional wisdom suggests that it is that quality we call 'evil'. But how wise is this really? After all, scrape one layer beneath the surface, and one finds that there are other common denominators - perhaps far more common to the individual experience than the ill-defined notion of 'evil'.
+[Devils](../../races/fiend.md), [demons](../../races/fiend.md), [mind flayers](https://bg3.wiki/wiki/Mind_flayers), [Drow](../../races/drow.md), [Githyanki](../../races/githyanki.md). What do such creatures have in common? Conventional wisdom suggests that it is that quality we call 'evil'. But how wise is this really? After all, scrape one layer beneath the surface, and one finds that there are other common denominators - perhaps far more common to the individual experience than the ill-defined notion of 'evil'.
 
 [The following pages seem to detail various arguments for the origins of evil finding its root in generational suffering, the gods, the self, and the environment, but settle on no firm conclusions.]

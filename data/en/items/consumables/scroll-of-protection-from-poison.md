@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Scroll of Protection from Poison is single-use scroll that allows the user to cast [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison) as an action.
+Scroll of Protection from Poison is single-use scroll that allows the user to cast [Protection from Poison](../../spells/level-2/protection-from-poison.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)

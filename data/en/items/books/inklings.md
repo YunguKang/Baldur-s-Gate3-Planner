@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Old Garlow](https://bg3.wiki/wiki/Old_Garlow)
+- [Books](../../lore/books.md)
+- Author: [Old Garlow](../../characters/old-garlow.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: 799 Y: 746
+- In the basement of [Old Garlow's Place](../../locations/old-garlows-place.md) at X: 799 Y: 746
 
 ## Text
 
@@ -43,5 +43,5 @@ After all, there's no point in denying the undeniable, which, until that moment,
 ## Notes
 
 - See also:
-  - [A Greeting to this Home's New Occupants](https://bg3.wiki/wiki/A_Greeting_to_this_Home%27s_New_Occupants)
-  - [Garlow's Retirement Plan](https://bg3.wiki/wiki/Garlow%27s_Retirement_Plan)
+  - [A Greeting to this Home's New Occupants](a-greeting-to-this-homes-new-occupants.md)
+  - [Garlow's Retirement Plan](garlows-retirement-plan.md)

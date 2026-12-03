@@ -17,13 +17,13 @@ uids:
 
 # Letter from 'M'
 
-**Letter from 'M'** is addressed to [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel).
+**Letter from 'M'** is addressed to [Auntie Ethel](../../creatures/auntie-ethel.md).
 
 This letter begins in an elegant hand but soon descends into a furious scrawl.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: M.
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ This letter begins in an elegant hand but soon descends into a furious scrawl.
 
 ## Where to find
 
-- On a table in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) at X: -48 Y: 245
+- On a table in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md) at X: -48 Y: 245
 
 ## Text
 
@@ -40,14 +40,14 @@ This letter begins in an elegant hand but soon descends into a furious scrawl.
 
 Ethel,
 
-Forces are at work in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). The mewling wretches are trying to edge me out of my own territory. I've killed at least four of their agents. None have talked. Not yet, at least.
+Forces are at work in [Baldur's Gate](../../locations/baldurs-gate.md). The mewling wretches are trying to edge me out of my own territory. I've killed at least four of their agents. None have talked. Not yet, at least.
 
-I doubt you hear anything beyond the bleating of your ridiculous [sheep](https://bg3.wiki/wiki/Redcap), but if you catch even a whisper, send word. Immediately.
+I doubt you hear anything beyond the bleating of your ridiculous [sheep](../../races/redcap.md), but if you catch even a whisper, send word. Immediately.
 
 M
 
 ## Notes
 
 - See also:
-  - [Letter from Ethel](https://bg3.wiki/wiki/Letter_from_Ethel)
-  - [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel)
+  - [Letter from Ethel](letter-from-ethel.md)
+  - [Letter to Ethel](letter-to-ethel.md)

@@ -17,7 +17,7 @@ uids:
 
 # Tefoco's Basement Chest Key
 
-Tefoco's Basement Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Tefoco's Basement Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,8 +31,8 @@ A small iron key.
 
 ## Where to find
 
-- In the bottle racks inside [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home)
+- In the bottle racks inside [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home)
 
 ## Usage
 
-- This key unlocks a wall safe in the basement of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) at X: -1946 Y: 625.
+- This key unlocks a wall safe in the basement of [Beehive General Goods](../../locations/beehive-general-goods.md) at X: -1946 Y: 625.

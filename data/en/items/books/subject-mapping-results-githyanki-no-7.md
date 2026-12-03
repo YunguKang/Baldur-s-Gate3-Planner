@@ -17,13 +17,13 @@ uids:
 
 # Subject Mapping Results: Githyanki No. 7
 
-This note describes the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart), Shar cultists' interrogation of a githyanki captive who ultimately revealed the location of the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) initially carried by [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+This note describes the [Mapping of the Heart](../../locations/mapping-of-the-heart.md), Shar cultists' interrogation of a githyanki captive who ultimately revealed the location of the [Mysterious Artefact](../other/mysterious-artefact.md) initially carried by [Shadowheart](../../creatures/shadowheart.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a pile of "Conspicuous Rubble" in a prison cell on the north side of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), requires succeeding a DC 15 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check) to notice
+- On a pile of "Conspicuous Rubble" in a prison cell on the north side of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md), requires succeeding a DC 15 [Investigation](../../core-rules/skills/investigation.md) [Check](../../core-rules/abilities.md) to notice
 
 ## Text
 
@@ -40,5 +40,5 @@ A plain, unadorned note.
 
 ## Notes
 
-- According to the book [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar), the githyanki captive was likely named T'reshk Lir
+- According to the book [Captives of Shar](captives-of-shar.md), the githyanki captive was likely named T'reshk Lir
 - Reading this note prompts some dialogue: "They tortured the githyanki to learn about the Astral Prism. Look[sic] like it went on for *days*..."

@@ -17,7 +17,7 @@ uids:
 
 # Brocade Booties
 
-**Brocade Booties** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Brocade Booties** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Intricately embroidered to the highest standards, these booties are the height of current Sword Coast fashion.
 
@@ -31,4 +31,4 @@ Intricately embroidered to the highest standards, these booties are the height o
 
 ## Where to find
 
-- Available only in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only in the [epilogue](../../quests/acts/epilogue.md)

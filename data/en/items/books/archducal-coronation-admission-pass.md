@@ -17,13 +17,13 @@ uids:
 
 # Archducal Coronation - Admission Pass
 
-Archducal Coronation - Admission Pass is a story item, which must be shown to [Elin](https://bg3.wiki/wiki/Elin), who guards the gate at [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). Without the item she does not grant access and lower the gate.
+Archducal Coronation - Admission Pass is a story item, which must be shown to [Elin](../../creatures/elin.md), who guards the gate at [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md). Without the item she does not grant access and lower the gate.
 
 This pass - signed by Gortash himself and scented like vanilla and rosewood - will get you into the Coronation ceremony.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
@@ -32,12 +32,12 @@ This pass - signed by Gortash himself and scented like vanilla and rosewood - wi
 
 ## Where to find
 
-- Given to the party by [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) during [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys), or pickpocketed or looted from him
-- In [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Naoise Nallinto's](https://bg3.wiki/wiki/Naoise_Nallinto) Nymph's [Grotto](https://bg3.wiki/wiki/Sharess%27_Caress#Nymph's_Grotto), near the bath at X: 28 Y: 93
+- Given to the party by [Arfur Gregorio](../../creatures/arfur-gregorio.md) during [Investigate the Suspicious Toys](../../quests/investigate-the-suspicious-toys.md), or pickpocketed or looted from him
+- In [Sharess' Caress](../../locations/sharess-caress.md) in [Naoise Nallinto's](../../creatures/naoise-nallinto.md) Nymph's [Grotto](../../locations/sharess-caress.md), near the bath at X: 28 Y: 93
 
 ## Usage
 
-- This pass provides the party safe passage through [Wyrm's Rock](https://bg3.wiki/wiki/Wyrm%27s_Rock) for [Enver Gortash's](https://bg3.wiki/wiki/Enver_Gortash) coronation as Archduke. Only one is needed.
+- This pass provides the party safe passage through [Wyrm's Rock](../../locations/wyrms-rock-fortress.md) for [Enver Gortash's](../../creatures/enver-gortash.md) coronation as Archduke. Only one is needed.
 
 ## Text
 

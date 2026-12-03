@@ -23,7 +23,7 @@ This is a self published book of poetry. It's extremely horny.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This is a self published book of poetry. It's extremely horny.
 
 ## Where to find
 
-- On the rooftop of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -205 Y: 2
+- On the rooftop of the [House of Healing](../../locations/house-of-healing.md) at X: -205 Y: 2
 
 ## Text
 

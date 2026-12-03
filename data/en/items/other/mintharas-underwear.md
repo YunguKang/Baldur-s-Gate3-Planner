@@ -18,13 +18,13 @@ uids:
 
 # Minthara's Underwear
 
-**Minthara's Underwear** are a common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Minthara's Underwear** are a common [Underwear](../../equipment/other/camp-clothing.md).
 
 Woven with as much toughened cobweb as cloth.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Woven with as much toughened cobweb as cloth.
 
 ## Where to find
 
-- [Minthara's](https://bg3.wiki/wiki/Minthara) starting underwear
+- [Minthara's](../../creatures/minthara.md) starting underwear
 
 ## Notes
 

@@ -19,15 +19,15 @@ uids:
 
 # Flammable Slime Bomb
 
-> Not to be confused with [Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime)
+> Not to be confused with [Ochre Jelly Slime](../other/ochre-jelly-slime.md)
 
-**Flammable Slime Bomb** is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
+**Flammable Slime Bomb** is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) on impact.
 
 A soft ball of orange slime. It burns uncomfortably hot in your hand.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -36,23 +36,23 @@ A soft ball of orange slime. It burns uncomfortably hot in your hand.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a slime-covered bulb that explodes on impact
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a slime-covered bulb that explodes on impact
 
 ## When thrown
 
-[Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb_(action)) (Bonus Action)
+[Flammable Slime Bomb](../../features/actions/flammable-slime-bomb-action.md) (Bonus Action)
 
 - Range: 18 m (60 ft)
 - AoE: 1 m (3 ft) Radius
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 2 turnsAoE: 3 m (10 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 2 turnsAoE: 3 m (10 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## Where to find
 
-- Carried by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- Carried by [Auntie Ethel](../../creatures/auntie-ethel.md)
 
 ## Notes
 
-- This item is unique, and cannot be bought or crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- This item is unique, and cannot be bought or crafted via [Alchemy](../../core-rules/alchemy.md).

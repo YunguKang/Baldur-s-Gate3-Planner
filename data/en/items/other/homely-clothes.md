@@ -21,13 +21,13 @@ uids:
 
 # Homely Clothes
 
-Homely clothes are the player character's starting [camp clothing](https://bg3.wiki/wiki/Camp_Clothing). They are largely identical to the Swarthy Wayfarer outfits (e.g., [Swarthy Wayfarer in Cream](https://bg3.wiki/wiki/Swarthy_Wayfarer_in_Cream)). If the character is [Dragonborn](https://bg3.wiki/wiki/Dragonborn), only the trousers are included.
+Homely clothes are the player character's starting [camp clothing](../../equipment/other/camp-clothing.md). They are largely identical to the Swarthy Wayfarer outfits (e.g., [Swarthy Wayfarer in Cream](swarthy-wayfarer-in-cream.md)). If the character is [Dragonborn](../../races/dragonborn.md), only the trousers are included.
 
 Perfect for ambling around a campsite, enjoying the starlight and good conversation.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -37,4 +37,4 @@ Perfect for ambling around a campsite, enjoying the starlight and good conversat
 
 ## Where to find
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid): [Tav's](https://bg3.wiki/wiki/Tav) and the [Dark Urge's](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) starting equipment.
+- [Nautiloid](../../locations/nautiloid.md): [Tav's](https://bg3.wiki/wiki/Tav) and the [Dark Urge's](../../creatures/the-dark-urge-origin.md) starting equipment.

@@ -17,7 +17,7 @@ uids:
 
 # Gortash's Chest Key
 
-Gortash's Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Gortash's Chest Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,8 +31,8 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Sally Flymm](https://bg3.wiki/wiki/Sally_Flymm)
+- Carried by [Sally Flymm](../../creatures/sally-flymm.md)
 
 ## Usage
 
-- Unlocks the chest on the second floor of [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers) at X: -38 Y: -115
+- Unlocks the chest on the second floor of [Flymm's Cobblers](../../locations/flymms-cobblers.md) at X: -38 Y: -115

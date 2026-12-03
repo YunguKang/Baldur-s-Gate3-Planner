@@ -18,13 +18,13 @@ uids:
 
 # Reflectoguard
 
-**Reflectoguard** is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action.
+**Reflectoguard** is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action.
 
 Gortash's reflectoguard applies a condition that reflects all incoming projectiles back at their source.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,7 +33,7 @@ Gortash's reflectoguard applies a condition that reflects all incoming projectil
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Hurl a bomb that explodes on impact and grants a buff to everyone hit.
   - Range: 18 m (60 ft)
@@ -41,7 +41,7 @@ Gortash's reflectoguard applies a condition that reflects all incoming projectil
 
 ## Condition: Reflectoguard Active
 
-**[Reflectoguard Active](https://bg3.wiki/wiki/Reflectoguard_Active)**
+**[Reflectoguard Active](../../conditions/reflectoguard-active.md)**
 
 Duration: 2 turns
 
@@ -49,9 +49,9 @@ Duration: 2 turns
 
 ## Where to find
 
-- Looted from [Gortash](https://bg3.wiki/wiki/Gortash).
+- Looted from [Gortash](../../creatures/enver-gortash.md).
   - If pickpocketed a total of 2 can be gained.
 
 ## Notes
 
-- For details on Reflectoguard Active, see [Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell).
+- For details on Reflectoguard Active, see [Reflective Shell](../../features/actions/reflective-shell.md).

@@ -14,13 +14,13 @@ wiki_categories:
 
 # Valeria's Snuff
 
-**Valeria's Snuff** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Valeria's Snuff** is a common [Miscellaneous](miscellaneous.md) Item.
 
 This glass phial has been scrubbed clean of its former contents.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

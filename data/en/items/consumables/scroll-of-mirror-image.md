@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Mirror Image
 
-Scroll of Mirror Image is a single-use scroll that allows the user to cast [Mirror Image](https://bg3.wiki/wiki/Mirror_Image) as an action.
+Scroll of Mirror Image is a single-use scroll that allows the user to cast [Mirror Image](../../spells/level-2/mirror-image.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,18 +31,18 @@ Scroll of Mirror Image is a single-use scroll that allows the user to cast [Mirr
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition))
+- Grants [Mirror Image](../../conditions/mirror-image-condition.md)
   - Range: Self
 
 ## Condition: Mirror Image
 
-**[Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition))**
+**[Mirror Image](../../conditions/mirror-image-condition.md)**
 
 Duration: 10 turns
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Where to find
 

@@ -17,13 +17,13 @@ uids:
 
 # Absolute Orders: Newborn
 
-**Absolute Orders: Newborn** are written orders provided to a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who became a [True Soul](https://bg3.wiki/wiki/True_Soul).
+**Absolute Orders: Newborn** are written orders provided to a [Flaming Fist](../../lore/flaming-fist.md) who became a [True Soul](../../unsorted/absolute.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Basement of the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill), on the body of the newborn [Mind Flayer](https://bg3.wiki/wiki/Mind_flayer_(windmill)).
+- Basement of the [Abandoned Windmill](../../locations/abandoned-windmill.md), on the body of the newborn [Mind Flayer](../../creatures/mind-flayer-windmill.md).
 
 ## Text
 

@@ -17,14 +17,14 @@ uids:
 
 # My Dearest Wife
 
-**My Dearest Wife** is a nameday letter written to [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**My Dearest Wife** is a nameday letter written to [Jaheira](../../creatures/jaheira.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Khalid](https://bg3.wiki/wiki/Khalid)
+- [Notes](../../lore/notes.md)
+- Author: [Khalid](../../characters/khalid.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the basement of [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -1554 Y: 981
+- In the basement of [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -1554 Y: 981
 
 ## Text
 
@@ -40,6 +40,6 @@ Since you've forbidden the writing of poems, I had to get creative this year. I 
 
 With all my love, and from a safe distance,
 
-[Khalid](https://bg3.wiki/wiki/Khalid)
+[Khalid](../../characters/khalid.md)
 
 [Beneath the note, a small inked picture of a smiling couple. Their mouths gape far too widely, their joints twisting ever so slightly, but beneath distorted brows you can just about make out a much younger Jaheira and a bearded man wearing a [Harper](https://bg3.wiki/wiki/Harper) pin.]

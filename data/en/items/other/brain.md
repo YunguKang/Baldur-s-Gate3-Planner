@@ -18,13 +18,13 @@ uids:
 
 # Brain
 
-**Brain** is common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game, primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Brain** is common [Miscellaneous](miscellaneous.md) item found throughout the game, primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 This sticky, greying mass exudes a slightly sweet, putrid odour.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

@@ -17,13 +17,13 @@ uids:
 
 # Lo! A Most Joyous Sensation!
 
-**Lo! A Most Joyous Sensation!** is an [ilmatari](https://bg3.wiki/wiki/Ilmater) field report written by Bentan the Devout to Sormal of [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**Lo! A Most Joyous Sensation!** is an [ilmatari](../../creatures/ilmater.md) field report written by Bentan the Devout to Sormal of [Open Hand Temple](../../locations/open-hand-temple.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Bentan the Devout
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -44 Y: 8
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -44 Y: 8
 
 ## Text
 
@@ -40,7 +40,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 *Field Report - [Bentan the Devout](https://baldursgate.fandom.com/wiki/Bentan) - Marpenoth 12 - 1368DR*
 
-Today, a roughshod group of adventuring sorts happened upon my little patch of [Firewine Bridge](https://baldursgate.fandom.com/wiki/Firewine_Bridge), so I naturally espoused the benefits of our shattered saint unto them. Can you conceive of what they said to me, Archsuffer? After I had warned them of the evils of the most perverted of magics, this group of degenerates claimed to house *[sorcerers](https://bg3.wiki/wiki/Sorcerer)*. Sorcerers! They would not heed my warnings about this degenerate magic, nor would they cast off all earthly belongings and join our flock! The feeling in the pit of my stomach as they cast pitying eyes across my pathetic form... What *exquisite*, holy suffering.
+Today, a roughshod group of adventuring sorts happened upon my little patch of [Firewine Bridge](https://baldursgate.fandom.com/wiki/Firewine_Bridge), so I naturally espoused the benefits of our shattered saint unto them. Can you conceive of what they said to me, Archsuffer? After I had warned them of the evils of the most perverted of magics, this group of degenerates claimed to house *[sorcerers](../../classes/sorcerer.md)*. Sorcerers! They would not heed my warnings about this degenerate magic, nor would they cast off all earthly belongings and join our flock! The feeling in the pit of my stomach as they cast pitying eyes across my pathetic form... What *exquisite*, holy suffering.
 
 ## Notes
 

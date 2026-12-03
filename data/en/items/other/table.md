@@ -21,14 +21,14 @@ wiki_categories:
 
 # Table
 
-**Table** is a static clutter container that cannot be picked up or moved. Usually empty. It is identical to the destructible type of [Wooden Desk](https://bg3.wiki/wiki/Wooden_Desk).
+**Table** is a static clutter container that cannot be picked up or moved. Usually empty. It is identical to the destructible type of [Wooden Desk](wooden-desk.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 5
 
 ## Where to find
 
-Next to [Gale](https://bg3.wiki/wiki/Gale) in the Wilderness [Campsite](https://bg3.wiki/wiki/Campsite) during [Act One](https://bg3.wiki/wiki/Act_One)
+Next to [Gale](../../creatures/gale.md) in the Wilderness [Campsite](../../locations/campsite.md) during [Act One](../../quests/acts/act-one.md)

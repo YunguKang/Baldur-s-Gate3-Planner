@@ -17,13 +17,13 @@ uids:
 
 # Always Hungry
 
-**Always Hungry** is a [journal](https://bg3.wiki/wiki/Books) left by an unfortunate soul who was punished for arguing with a [djinni](https://bg3.wiki/wiki/Djinni).
+**Always Hungry** is a [journal](../../lore/books.md) left by an unfortunate soul who was punished for arguing with a [djinni](../../creatures/djinni.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Jungle](https://bg3.wiki/wiki/Jungle) at X: -1571 Y: -1509
+- In the [Jungle](../../locations/jungle.md) at X: -1571 Y: -1509
 
 ## Text
 
 I hear them. Hunting. Hungry. Always hungry. I'm safe for now, but it's only a matter of time before they find me.
 
-Why did I argue with that stupid, loud-mouthed djinni? I thought he was just a showboating idiot. I never imagined he'd send me to [Chult](https://bg3.wiki/wiki/Jungle). I read stories about this place as a child. I thought it was a wondrous land teeming with exotic beasts.
+Why did I argue with that stupid, loud-mouthed djinni? I thought he was just a showboating idiot. I never imagined he'd send me to [Chult](../../locations/jungle.md). I read stories about this place as a child. I thought it was a wondrous land teeming with exotic beasts.
 
 But it's a hellscape of venomous snakes, insects, and scaled monsters that hunt me, day and night. I've kept them at bay with wits and magic, but I can't keep it up.
 
-The monsters guard a portal - where it leads, I don't know, but even if I find myself in the fires of [Avernus](https://bg3.wiki/wiki/Avernus) I will claw my way out of it, find that [circus](https://bg3.wiki/wiki/Circus_of_the_Last_Days), and *burn it to the ground*.
+The monsters guard a portal - where it leads, I don't know, but even if I find myself in the fires of [Avernus](../../locations/avernus.md) I will claw my way out of it, find that [circus](../../locations/circus-of-the-last-days.md), and *burn it to the ground*.

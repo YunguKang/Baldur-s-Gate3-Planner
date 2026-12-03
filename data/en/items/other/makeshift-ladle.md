@@ -14,13 +14,13 @@ wiki_categories:
 
 # Makeshift Ladle
 
-**Makeshift Ladle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item that can be sold for gold or bartered to a merchant.
+**Makeshift Ladle** is a common [Miscellaneous](miscellaneous.md) Item that can be sold for gold or bartered to a merchant.
 
 The eyes of this hollowed-out dwarven skull have been filled with clay, but rivulets of some liquid or another have seeped through the cracks, staining the jaw like tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 1 gp

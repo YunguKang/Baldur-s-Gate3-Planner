@@ -17,14 +17,14 @@ uids:
 
 # Memoir Notes with Recent Addenda
 
-**Memoir Notes with Recent Addenda** is book of memoirs by [Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Memoir Notes with Recent Addenda** is book of memoirs by [Gortash](../../creatures/enver-gortash.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Books](../../lore/books.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,26 +32,26 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In Enver Gortash's Office on the top floor of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) near X: -9 Y: 207
+- In Enver Gortash's Office on the top floor of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) near X: -9 Y: 207
 
 ## Text
 
 Memoirs by Gortash, Outline for Chapter 4.
 
-- I reestablish worship of [Bane](https://bg3.wiki/wiki/Bane_(deity)) in Baldur's Gate as a hidden cult.
+- I reestablish worship of [Bane](../../creatures/bane-deity.md) in Baldur's Gate as a hidden cult.
 
--I realise the secret worship of [Bhaal](https://bg3.wiki/wiki/Bhaal) is also on the resurgence and acquaint myself with the local leader, an actual Bhaalspawn.
+-I realise the secret worship of [Bhaal](../../creatures/bhaal.md) is also on the resurgence and acquaint myself with the local leader, an actual Bhaalspawn.
 
 -The Bhaalspawn and I work together on a heist from the House of Wonders and, discovering common goals, forge an alliance.
 
--In dreams, the Bhaalspawn and I are visited by Bhaal and Bane, who name us their Chosen and command us to seek out and ally with [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), the Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul).
+-In dreams, the Bhaalspawn and I are visited by Bhaal and Bane, who name us their Chosen and command us to seek out and ally with [Ketheric Thorm](../../creatures/ketheric-thorm.md), the Chosen of [Myrkul](../../creatures/myrkul.md).
 
-- Visiting Ketheric at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), I learn of the [mind flayer colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in the [Underdark](https://bg3.wiki/wiki/Underdark) below and conceive a plan to conquer its [elder brain](https://bg3.wiki/wiki/Elder_brain) using the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus).
+- Visiting Ketheric at [Moonrise Towers](../../locations/moonrise-towers.md), I learn of the [mind flayer colony](../../locations/mind-flayer-colony.md) in the [Underdark](../../locations/underdark.md) below and conceive a plan to conquer its [elder brain](https://bg3.wiki/wiki/Elder_brain) using the [Crown of Karsus](../other/crown-of-karsus.md).
 
-The Bhaalspawn and I employ a [diabolist's](https://bg3.wiki/wiki/Helsik) services to gain access to Mephistar and steal the Crown.
+The Bhaalspawn and I employ a [diabolist's](../../creatures/helsik.md) services to gain access to Mephistar and steal the Crown.
 
-- We three Chosen use the Crown to enslave the Colony's elder brain - but during that raid, the Bhaalspawn is betrayed by the Bhaalist second-in-command, [Orin](https://bg3.wiki/wiki/Orin) the Red, who usurps the Bhaalspawn's power and declares herself Bhaal's new Chosen.
+- We three Chosen use the Crown to enslave the Colony's elder brain - but during that raid, the Bhaalspawn is betrayed by the Bhaalist second-in-command, [Orin](../../creatures/orin.md) the Red, who usurps the Bhaalspawn's power and declares herself Bhaal's new Chosen.
 
 - Following my master plan, the new trio brainstorms our grand hoax of the Absolute.
 
-- Note: Where to put in the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact) and the adventurers who took it after its theft from [Vlaakith](https://bg3.wiki/wiki/Vlaakith)? And when to admit considering taking them as my new allies?
+- Note: Where to put in the [Astral Prism](../other/mysterious-artefact.md) and the adventurers who took it after its theft from [Vlaakith](../../creatures/vlaakith.md)? And when to admit considering taking them as my new allies?

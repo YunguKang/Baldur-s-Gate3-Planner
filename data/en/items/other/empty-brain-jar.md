@@ -17,13 +17,13 @@ uids:
 
 # Empty Brain Jar
 
-**Empty Brain Jar** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item, owned by the the Emperor. Interacting with it will provide some dialogue from him discussing eating brains.
+**Empty Brain Jar** is a common [Miscellaneous](miscellaneous.md) item, owned by the the Emperor. Interacting with it will provide some dialogue from him discussing eating brains.
 
 The limp body of a parasite is just visible in the container's murky depths
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -35,4 +35,4 @@ The limp body of a parasite is just visible in the container's murky depths
 
 ## Where to find
 
-- Found in the basement of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), in the Emperor's hidden room behind the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout).
+- Found in the basement of the [Elfsong Tavern](../../locations/elfsong-tavern.md), in the Emperor's hidden room behind the [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md).

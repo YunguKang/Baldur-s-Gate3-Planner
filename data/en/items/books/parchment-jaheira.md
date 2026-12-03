@@ -22,16 +22,16 @@ uids:
 
 # Parchment (Jaheira)
 
-> This article is about the parchment from [Jaheira](https://bg3.wiki/wiki/Jaheira). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
+> This article is about the parchment from [Jaheira](../../creatures/jaheira.md). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
 
-**Parchment** is a letter from [Jaheira](https://bg3.wiki/wiki/Jaheira) when she departs from the party.
+**Parchment** is a letter from [Jaheira](../../creatures/jaheira.md) when she departs from the party.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Notes](../../lore/notes.md)
+- Author: [Jaheira](../../creatures/jaheira.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -40,13 +40,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Inside the [Old Pouch](https://bg3.wiki/wiki/Old_Pouch) in the player character's inventory if [Jaheira](https://bg3.wiki/wiki/Jaheira) departs the party
+- Inside the [Old Pouch](../other/old-pouch.md) in the player character's inventory if [Jaheira](../../creatures/jaheira.md) departs the party
 
 ## Text
 
 I'm not one for goodbyes.
 
-I go in search of my [friend](https://bg3.wiki/wiki/Minsc). Perhaps you will call it selfish and short-sighted to think of one life among the thousands threatened by the cult. Perhaps I would even agree. But go I must.
+I go in search of my [friend](../../creatures/minsc.md). Perhaps you will call it selfish and short-sighted to think of one life among the thousands threatened by the cult. Perhaps I would even agree. But go I must.
 
 Know that we share the same goal, and though our paths part for now, i hope to meet you again at our destination.
 

@@ -23,7 +23,7 @@ An ancient record detailing correspondence between Selûnite priests.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,17 +32,17 @@ An ancient record detailing correspondence between Selûnite priests.
 
 ## Where to find
 
-- In the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) in the [Underdark](https://bg3.wiki/wiki/Underdark) at X: 433 Y: 83
+- In the [Defiled Temple](../../locations/defiled-temple.md) in the [Underdark](../../locations/underdark.md) at X: 433 Y: 83
 
 ## Text
 
 [Marked as reference material for the temple archive, this logbook contains transcripts of magical sendings from the temple to the depths below. This record seems to be an exchange dating from near the temple's foundation.]
 
-Jarrus—enough foolishness. A new temple with settlers to guide, and you'd rather scrabble in the dark below? We're [clerics](https://bg3.wiki/wiki/Cleric) of Selûne - act like it.
+Jarrus—enough foolishness. A new temple with settlers to guide, and you'd rather scrabble in the dark below? We're [clerics](../../classes/cleric.md) of Selûne - act like it.
 
 - M
 
-Morna—the [Lady](https://bg3.wiki/wiki/Sel%C3%BBne) lights the way. What is this [Underdark](https://bg3.wiki/wiki/Underdark) but a path her Light hasn't touched yet? Come: we can debate theology in the new chapel.
+Morna—the [Lady](../../creatures/selune.md) lights the way. What is this [Underdark](../../locations/underdark.md) but a path her Light hasn't touched yet? Come: we can debate theology in the new chapel.
 
 - J
 
@@ -81,5 +81,5 @@ No. No more death. Ordered novices to collapse tunnel. You'd be proud of them. F
 ## Notes
 
 - See also:
-  - [Journal of High Initiate Jarrus](https://bg3.wiki/wiki/Journal_of_High_Initiate_Jarrus)
-  - [Tattered Notes](https://bg3.wiki/wiki/Tattered_Notes)
+  - [Journal of High Initiate Jarrus](journal-of-high-initiate-jarrus.md)
+  - [Tattered Notes](tattered-notes.md)

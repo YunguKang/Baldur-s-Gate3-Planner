@@ -17,14 +17,14 @@ uids:
 
 # Sunmelon Half
 
-**Sunmelon Half** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Sunmelon Half** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Sunmelon vines sprawl across gardens from the [Chionthar](https://forgottenrealms.fandom.com/wiki/River_Chionthar) to the [Delimbiyr](https://forgottenrealms.fandom.com/wiki/River_Delimbiyr). The fruit is served fresh, pickled, or jellied.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 5
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 5
 - Single Use
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,4 +33,4 @@ Sunmelon vines sprawl across gardens from the [Chionthar](https://forgottenrealm
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

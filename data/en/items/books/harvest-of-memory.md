@@ -17,13 +17,13 @@ uids:
 
 # Harvest of Memory
 
-**Harvest of Memory** is a book about the [shadar-kai](https://bg3.wiki/wiki/Shadar-kai).
+**Harvest of Memory** is a book about the [shadar-kai](../../races/shadar-kai.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,11 +31,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) temple under the [Reithwin](https://bg3.wiki/wiki/Reithwin) [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) at X: 90 Y: -729
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- On a bookshelf in the [Selûnite](../../creatures/selune.md) temple under the [Reithwin](https://bg3.wiki/wiki/Reithwin) [Mason's Guild](../../locations/masons-guild.md) at X: 90 Y: -729
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
-Brought to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) (which is a reflection of the world you're in, and a dark reflection too, rife with wickedness and twisted echoes and despair) by their [Raven Queen](https://forgottenrealms.fandom.com/wiki/Raven_Queen), the [shadar-kai](https://forgottenrealms.fandom.com/wiki/Shadar-kai_(elf)) are [elves](https://bg3.wiki/wiki/Elf). Not elves as you might find along the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast), but elves that reflect their home with their physiology and attitude. On the whole they are cruel, nasty-minded people who are nonetheless singularly devoted to their Queen and her domain of power.
+Brought to the [Shadowfell](../../locations/shadowfell.md) (which is a reflection of the world you're in, and a dark reflection too, rife with wickedness and twisted echoes and despair) by their [Raven Queen](https://forgottenrealms.fandom.com/wiki/Raven_Queen), the [shadar-kai](https://forgottenrealms.fandom.com/wiki/Shadar-kai_(elf)) are [elves](../../races/elf.md). Not elves as you might find along the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast), but elves that reflect their home with their physiology and attitude. On the whole they are cruel, nasty-minded people who are nonetheless singularly devoted to their Queen and her domain of power.
 
 That domain is life and death, and in their unwavering fealty to their mistress, the shadar-kai perform the thankless duty of ferrying the memories of the dead for her to admire in a kind of memory-based menagerie.

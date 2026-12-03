@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Olimuncle Shrewsburry
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,18 +32,18 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -20 Y: -36
+- In [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -20 Y: -36
 
 ## Text
 
 [In his debut work *Don't Sniff the Specimen*, Professor Olimuncle Shrewsburry lays out in languid detail his experriences cataloguing the many plants and mushrooms he encountered along the highways and herby woodlands of Faerûn.
 
-He discusses the odd property of [Daggerroot](https://bg3.wiki/wiki/Daggerroot) which grows near dungeon entrances; [Bonecap](https://bg3.wiki/wiki/Bonecap) which blooms near corpses; the rich and dangerous alchemical properties of [Yellow Musk Creeper](https://forgottenrealms.fandom.com/wiki/Yellow_musk_creeper); and much more over... gosh, this book is over two-thousand pages long.
+He discusses the odd property of [Daggerroot](../other/daggerroot.md) which grows near dungeon entrances; [Bonecap](../other/bonecap.md) which blooms near corpses; the rich and dangerous alchemical properties of [Yellow Musk Creeper](https://forgottenrealms.fandom.com/wiki/Yellow_musk_creeper); and much more over... gosh, this book is over two-thousand pages long.
 
 Not including appendices.]
 
 ## Notes
 
 - See also:
-  - [Don't Prod the Specimen](https://bg3.wiki/wiki/Don%27t_Prod_the_Specimen)
-  - [Don't Swallow the Specimen](https://bg3.wiki/wiki/Don%27t_Swallow_the_Specimen)
+  - [Don't Prod the Specimen](dont-prod-the-specimen.md)
+  - [Don't Swallow the Specimen](dont-swallow-the-specimen.md)

@@ -18,7 +18,7 @@ uids:
 
 # Delicate Shoes
 
-**Delicate Shoes** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Delicate Shoes** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Patterned with twists of gold, lilac and sapphire, these delicate shoes are very reasonable for dancing, romancing, perhaps even prancing.
 

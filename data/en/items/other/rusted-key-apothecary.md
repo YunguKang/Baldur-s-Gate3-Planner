@@ -17,7 +17,7 @@ uids:
 
 # Rusted Key (Apothecary)
 
-Rusted Key (Apothecary) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Rusted Key (Apothecary) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 Although it's rusted now, it seems this key was once well maintained. It was precious to someone.
 
@@ -31,7 +31,7 @@ Although it's rusted now, it seems this key was once well maintained. It was pre
 
 ## Where to find
 
-- On a shelf in the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -686 Y: -359
+- On a shelf in the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -686 Y: -359
 
 ## Usage
 

@@ -17,14 +17,14 @@ uids:
 
 # Honeyed Ham
 
-**Honeyed Ham** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Honeyed Ham** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Traditionally served as the first dish at every halfling holiday feast, this large ham is brushed with honey, brown sugar, and pineapple glaze.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 10
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 10
 - Single Use
 - Rarity: Common
 - Weight: 1 kg (2 lb)
@@ -33,4 +33,4 @@ Traditionally served as the first dish at every halfling holiday feast, this lar
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

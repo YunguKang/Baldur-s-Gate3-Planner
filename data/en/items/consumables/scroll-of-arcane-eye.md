@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Scroll of Arcane Eye is a single-use scroll that allows the user to Summon a friendly [Scrying Eye](https://bg3.wiki/wiki/Scrying_Eye_(creature)).
+Scroll of Arcane Eye is a single-use scroll that allows the user to Summon a friendly [Scrying Eye](../../creatures/scrying-eye-creature.md).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -34,6 +34,6 @@ Scroll of Arcane Eye is a single-use scroll that allows the user to Summon a fri
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Summon a friendly [Scrying Eye](https://bg3.wiki/wiki/Scrying_Eye_(creature)) for Duration: 99 turns
+- Summon a friendly [Scrying Eye](../../creatures/scrying-eye-creature.md) for Duration: 99 turns

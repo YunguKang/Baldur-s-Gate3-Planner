@@ -18,7 +18,7 @@ uids:
 
 # Celestial Sandals
 
-**Celestial Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Celestial Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Not only do these sandals allow your feet to breathe on warm summer-scented evenings and leaf-crunchy autumn afternoons, but come the turning of clocks toward colder seasons, the sandal straps emit a faintly magical heat as cosy as any pair of wooly socks.
 
@@ -32,5 +32,5 @@ Not only do these sandals allow your feet to breathe on warm summer-scented even
 
 ## Where to find
 
-- Inside Safe nº7 at the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
-- Sold by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the Lower City
+- Inside Safe nº7 at the [Counting House](../../locations/the-counting-house.md) in the [Lower City](../../locations/lower-city.md)
+- Sold by [Figaro Pennygood](../../creatures/figaro-pennygood.md) at the [Facemaker's Boutique](../../locations/facemakers-boutique.md) in the Lower City

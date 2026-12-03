@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Remove Curse
 
-Scroll of Remove Curse is a single-use scroll that allows the user to cast [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) as an action.
+Scroll of Remove Curse is a single-use scroll that allows the user to cast [Remove Curse](../../spells/level-3/remove-curse.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ Scroll of Remove Curse is a single-use scroll that allows the user to cast [Remo
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Remove any [Cursed](https://bg3.wiki/wiki/Cursed_(status_group)) and [Hex](https://bg3.wiki/wiki/Hex) conditions.
+- Remove any [Cursed](../../conditions/technical/cursed-status-group.md) and [Hex](../../spells/level-1/hex.md) conditions.
 
 ## Where to find
 

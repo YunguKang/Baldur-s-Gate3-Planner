@@ -23,7 +23,7 @@ A book on how to cultivate plants useful for dietary and medicinal purposes.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A book on how to cultivate plants useful for dietary and medicinal purposes.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -85 Y: -4
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -85 Y: -4
 
 ## Text
 
@@ -42,12 +42,12 @@ Whomever you pop your prayers toward, everyone needs healing - and you can't aff
 
 **What to grow: HEALING**
 
-[Rogue's Morsel](https://bg3.wiki/wiki/Rogue%27s_Morsel): *Best grown in the dark and dusk, you can even plant these in cellars! Amazing.*
+[Rogue's Morsel](../other/rogues-morsel.md): *Best grown in the dark and dusk, you can even plant these in cellars! Amazing.*
 
-[Balsam](https://bg3.wiki/wiki/Balsam): *A spindly flower that takes well to tall and chilly climes.*
+[Balsam](../other/balsam.md): *A spindly flower that takes well to tall and chilly climes.*
 
-[Yellow Musk Creeper](https://bg3.wiki/wiki/Yellow_Musk_Creeper_Petals): *Now, these ones are a tad... difficult. They do feed on human corpses, which doesn't fit in with an awful lot of faiths. But think about it - really cuts down on graveyard space!*
+[Yellow Musk Creeper](../other/yellow-musk-creeper-petals.md): *Now, these ones are a tad... difficult. They do feed on human corpses, which doesn't fit in with an awful lot of faiths. But think about it - really cuts down on graveyard space!*
 
 **What to grow: POISONS**
 
-[Mugwort](https://bg3.wiki/wiki/Mugwort): *This stuff cures any poison when refined right - but it does smell awful powerful. Stink out a whole temple, this will.*
+[Mugwort](../other/mugwort.md): *This stuff cures any poison when refined right - but it does smell awful powerful. Stink out a whole temple, this will.*

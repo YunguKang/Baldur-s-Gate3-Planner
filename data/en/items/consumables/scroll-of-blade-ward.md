@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-**Scroll of Blade Ward** is a single-use scroll that allows the user to cast [Blade Ward](https://bg3.wiki/wiki/Blade_Ward) as an action.
+**Scroll of Blade Ward** is a single-use scroll that allows the user to cast [Blade Ward](../../spells/level-0/blade-ward.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)

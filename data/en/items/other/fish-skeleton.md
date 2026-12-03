@@ -14,17 +14,17 @@ wiki_categories:
 
 # Fish Skeleton
 
-**Fish Skeleton** is a common [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Fish Skeleton** is a common [miscellaneous](miscellaneous.md) item.
 
 These bones have been picked clean of every scrap of flesh.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Found near the living Rothé in the [Grymforge](https://bg3.wiki/wiki/Grymforge) in the [Underdark](https://bg3.wiki/wiki/Underdark). X: -646 Y: 418
+- Found near the living Rothé in the [Grymforge](../../locations/grymforge.md) in the [Underdark](../../locations/underdark.md). X: -646 Y: 418

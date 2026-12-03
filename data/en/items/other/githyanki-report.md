@@ -17,14 +17,14 @@ uids:
 
 # Githyanki Report
 
-**Githyanki Report** suggests ignoring the [Kobolds](https://bg3.wiki/wiki/Kobold) entering [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+**Githyanki Report** suggests ignoring the [Kobolds](../../races/kobold.md) entering [Rosymorn Monastery](../../locations/rosymorn-monastery.md).
 
-This [stone disk](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circular runes and pictographs.
+This [stone disk](../../lore/githyanki-slates.md) is carved with circular runes and pictographs.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This [stone disk](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 ## Where to find
 
-- On a table in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), at X: 1354 Y: -830
+- On a table in [Crèche Y'llek](../../locations/creche-yllek.md), at X: 1354 Y: -830
 
 ## Text
 
@@ -40,7 +40,7 @@ This [stone disk](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 Kobolds entering the area.
 
-Pursuing [dragon](https://bg3.wiki/wiki/Dragon).
+Pursuing [dragon](../../races/dragon.md).
 
 Threat posed: minimal.
 

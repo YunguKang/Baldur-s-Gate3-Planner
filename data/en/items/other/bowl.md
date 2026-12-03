@@ -25,13 +25,13 @@ uids:
 
 # Bowl
 
-**Bowl** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Of little value, even for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bowl** is a common [Miscellaneous](miscellaneous.md) Item. Of little value, even for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A modest wooden bowl.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -43,13 +43,13 @@ A modest wooden bowl.
 
 # Variant
 
-**Bowl** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bowl** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Pulverised minerals and gemstones, mined and traded by the dwarves of [Mirabar](https://forgottenrealms.fandom.com/wiki/Mirabar), give this bowl its bright glaze.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp

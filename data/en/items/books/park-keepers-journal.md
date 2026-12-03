@@ -20,15 +20,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In a cupboard in [Lavernica's Home](https://bg3.wiki/wiki/Lavernica%27s_Home) at X: -83 Y: -69
+- In a cupboard in [Lavernica's Home](../../locations/lavernicas-home.md) at X: -83 Y: -69
 
 ## Text
 
-[A park keeper's journal, mostly filled with notes on botany and plant care. One aside in the margin notes that some suspicious characters have been frequenting the park of late. The keeper wonders if perhaps he should report this to the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist).]
+[A park keeper's journal, mostly filled with notes on botany and plant care. One aside in the margin notes that some suspicious characters have been frequenting the park of late. The keeper wonders if perhaps he should report this to the [Flaming Fists](../../lore/flaming-fist.md).]

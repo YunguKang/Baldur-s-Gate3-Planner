@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Dragonborn Prowess: Frost
 
-Elixir of Dragonborn Prowess: Frost is a unique rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of a frost dragonborn's best qualities distilled into a bottle. You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [Checks](https://bg3.wiki/wiki/Ability_Check), [Resistance](https://bg3.wiki/wiki/Resistance) to Cold damage, and can use [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) once until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Elixir of Dragonborn Prowess: Frost is a unique rare [Elixir](elixirs.md) made up of all of a frost dragonborn's best qualities distilled into a bottle. You have [Advantage](../../core-rules/advantage.md) on Intimidation and Persuasion [Checks](../../core-rules/abilities.md), [Resistance](../../core-rules/resistances.md) to Cold damage, and can use [Ice Storm](../../spells/level-4/ice-storm.md) once until your next [Long Rest](../../core-rules/resting.md).
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,24 +33,24 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Upon consumption gain:
   - Advantage on Intimidation and Persuasion Checks
   - Resistance to Cold damage
-  - Can cast [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) once until next [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+  - Can cast [Ice Storm](../../spells/level-4/ice-storm.md) once until next [Long Rest](../../core-rules/resting.md)
 
 ## Condition: Draconic Prowess: Frost
 
-**[Draconic Prowess: Frost](https://bg3.wiki/wiki/Draconic_Prowess:_Frost)**
+**[Draconic Prowess: Frost](../../conditions/draconic-prowess-frost.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [checks](https://bg3.wiki/wiki/Ability_Checks), [resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage, and can use [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../../core-rules/advantage.md) on Intimidation and Persuasion [checks](../../core-rules/abilities.md), [resistance](../../core-rules/resistances.md) to [Cold](../../core-rules/damage-types/cold.md) damage, and can use [Ice Storm](../../spells/level-4/ice-storm.md) once until its next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for [silver](https://bg3.wiki/wiki/Silver_Dragonborn), [white](https://bg3.wiki/wiki/White_Dragonborn) [dragonborn](https://bg3.wiki/wiki/Dragonborn) blood.
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for [silver](https://bg3.wiki/wiki/Silver_Dragonborn), [white](https://bg3.wiki/wiki/White_Dragonborn) [dragonborn](../../races/dragonborn.md) blood.
 
 ## Notes
 

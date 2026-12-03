@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the lowest floor of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) at X: -1961 Y: 614
+- On the lowest floor of [Beehive General Goods](../../locations/beehive-general-goods.md) at X: -1961 Y: 614
 
 ## Text
 

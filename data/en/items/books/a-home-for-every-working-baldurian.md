@@ -18,13 +18,13 @@ uids:
 
 # A Home for Every Working Baldurian!
 
-**A Home for Every Working Baldurian!** is a flyer that can be found in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**A Home for Every Working Baldurian!** is a flyer that can be found in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -33,8 +33,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 63 Y: -62
-- In the [High Hall](https://bg3.wiki/wiki/High_Hall) at X: 329 Y: 89
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 63 Y: -62
+- In the [High Hall](../../locations/high-hall.md) at X: 329 Y: 89
 
 ## Text
 
@@ -42,4 +42,4 @@ A Home for Every Working Baldurian - If you work, you are entitled to a decent l
 
 ## Notes
 
-- Likely the result of [Populism and Propaganda](https://bg3.wiki/wiki/Populism_and_Propaganda)
+- Likely the result of [Populism and Propaganda](populism-and-propaganda.md)

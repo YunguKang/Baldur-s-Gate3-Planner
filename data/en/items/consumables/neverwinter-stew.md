@@ -18,14 +18,14 @@ uids:
 
 # Neverwinter Stew
 
-**Neverwinter Stew** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Neverwinter Stew** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 This stew gets its rich flavour from a combination of human, elven and dwarven beers.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 7
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 7
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -34,4 +34,4 @@ This stew gets its rich flavour from a combination of human, elven and dwarven b
 
 ## Where to find
 
-- In various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

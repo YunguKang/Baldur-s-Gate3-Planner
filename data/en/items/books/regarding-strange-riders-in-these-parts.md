@@ -17,13 +17,13 @@ uids:
 
 # Regarding Strange Riders in These Parts
 
-**Regarding Strange Riders in These Parts** is an old note that may have been printed before Moonhaven became known as the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+**Regarding Strange Riders in These Parts** is an old note that may have been printed before Moonhaven became known as the [Blighted Village](../../meta/blighted-village.md).
 
 A tear near the top of this notice suggests it was once pinned for display – and perhaps torn down.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Damon Briska
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A tear near the top of this notice suggests it was once pinned for display – a
 
 ## Where to find
 
-- In the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 28 Y: 430
+- In the [Blighted Village](../../meta/blighted-village.md) at X: 28 Y: 430
 
 ## Text
 
@@ -42,11 +42,11 @@ My fellow citizens (for fellow citizens we are, like it or not!),
 
 I print and post multiple copies of this notice in the region, at no small expense to myself, because I feel a growing Concern and Alarm at the Presence of Strange Riders in These Parts of late.
 
-Many of you will have seen them – tramping through our forests and towns under the guise of 'patrol'. They claim they are guardians, sent from [Elturel](https://bg3.wiki/wiki/Elturel) to protect the borders of 'the great and holy nation of [Elturgard](https://forgottenrealms.fandom.com/wiki/Elturgard)'. Don't be fooled by shining armour or handsome mounts – I never bent the knee to any Elturgard, and I never asked any metalled jester to come peering over my garden fence.
+Many of you will have seen them – tramping through our forests and towns under the guise of 'patrol'. They claim they are guardians, sent from [Elturel](../../lore/elturel.md) to protect the borders of 'the great and holy nation of [Elturgard](https://forgottenrealms.fandom.com/wiki/Elturgard)'. Don't be fooled by shining armour or handsome mounts – I never bent the knee to any Elturgard, and I never asked any metalled jester to come peering over my garden fence.
 
-As you all know, I'm descended direct from the original [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) settlers along these banks (and I have a [half-elven](https://bg3.wiki/wiki/Half-Elf) great-uncle who'll swear to it!). We're peaceable folk, and we get on with the [druids](https://bg3.wiki/wiki/Druid) well enough, but I pay no fealty or tax to any far-off city I can't even find on a map.
+As you all know, I'm descended direct from the original [Selûnite](../../creatures/selune.md) settlers along these banks (and I have a [half-elven](../../races/half-elf.md) great-uncle who'll swear to it!). We're peaceable folk, and we get on with the [druids](../../classes/druid.md) well enough, but I pay no fealty or tax to any far-off city I can't even find on a map.
 
-I took no small pleasure in telling these thugs just that, and I urge you to do the same. They call themselves [Hellriders](https://bg3.wiki/wiki/Hellriders). I call them interlopers – and they can bugger off to the [hells](https://bg3.wiki/wiki/Nine_Hells), them and their city both.
+I took no small pleasure in telling these thugs just that, and I urge you to do the same. They call themselves [Hellriders](../../lore/hellriders.md). I call them interlopers – and they can bugger off to the [hells](../../locations/nine-hells.md), them and their city both.
 
 With grave concern and serious intent,
 

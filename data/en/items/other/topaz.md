@@ -18,15 +18,15 @@ uids:
 
 # Topaz
 
-> This article is about the common gemstone valuable. For the blue jay named Topaz, see [Topaz (Blue Jay)](https://bg3.wiki/wiki/Topaz_(Blue_Jay)).
+> This article is about the common gemstone valuable. For the blue jay named Topaz, see [Topaz (Blue Jay)](../../creatures/topaz-blue-jay.md).
 
-**Topaz** is a common [Gemstone](https://bg3.wiki/wiki/Valuables#Gemstones) that is primarily sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
+**Topaz** is a common [Gemstone](valuables.md) that is primarily sold for [Gold](gold.md) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
 
 A gem of the desert, birthed in flame.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 60 gp

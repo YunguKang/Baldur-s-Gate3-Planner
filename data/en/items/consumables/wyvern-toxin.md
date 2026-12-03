@@ -54,7 +54,7 @@ Shifting mercurially within its vial, the toxin holds a promise of swift and del
 
 ## Condition: Coated in Wyvern Toxin
 
-**[Coated in Wyvern Toxin](https://bg3.wiki/wiki/Coated_in_Wyvern_Toxin)**
+**[Coated in Wyvern Toxin](../../conditions/coated-in-wyvern-toxin.md)**
 
 Duration: 10 turns
 
@@ -62,22 +62,22 @@ Duration: 10 turns
 
 ## Area: Wyvern Poison
 
-**[Wyvern Poison](https://bg3.wiki/wiki/Wyvern_Poison_(surface))**Duration: PermanentAoE: 1 m (3 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Wyvern Toxin **[Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition))**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) • Affected entity takes 1d8 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
+**[Wyvern Poison](../../core-rules/surfaces/wyvern-poison-surface.md)**Duration: PermanentAoE: 1 m (3 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Wyvern Toxin **[Wyvern Toxin](../../conditions/wyvern-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) • Affected entity takes 1d8 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## Where to find
 
-- Sold by [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- Sold by [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md)
 - Given to the player character by [Nettie](../../creatures/nettie.md) in the [Emerald Grove](../../locations/emerald-grove.md)
 - In a wooden crate in the [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault), accessible through Enclave Library, next to Nettie's laboratory
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Wyvern Stinger](../other/ashes-of-wyvern-stinger.md) (procured from [Wyvern Stinger](../other/wyvern-stinger.md)) and any [Sublimate](../../core-rules/alchemy.md).
 
 ## Notes
 
-- In [Early Access](../../meta/early-access.md), Wyvern Toxin was called [Wyvern Poison](https://bg3.wiki/wiki/Wyvern_Poison) and had far more potent effects.
+- In [Early Access](../../meta/early-access.md), Wyvern Toxin was called [Wyvern Poison](wyvern-poison.md) and had far more potent effects.
 - Crafting this item is substantially more expensive than purchasing the toxin directly from a merchant.
 - When multiple targets are struck at the same time by an AoE attack that uses a weapon coated in this toxin, only a single target can be affected by the toxin at a time.
 
 ## Bugs
 
-- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
+- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](../../conditions/protection-from-poison-condition.md), has no effect on the saving throw against being affected by this toxin.
 - On damaging a target with a weapon coated by this toxin, the description of a hidden technical passive states in the combat log that the affected entity takes half damage if it succeeds a Constitution saving throw. This is not true; on a successful throw, it does not receive the damage-applying condition at all.

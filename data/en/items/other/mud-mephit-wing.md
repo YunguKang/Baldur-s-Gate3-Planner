@@ -31,7 +31,7 @@ Formed out of soft clay and mud, this wing is already starting to fall apart.
 
 ## Where to find
 
-- Sold by various merchants throughout the game, including [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by various merchants throughout the game, including [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 - Dropped by [Mud Mephits](../../creatures/mud-mephit.md)
 
 ## Notes

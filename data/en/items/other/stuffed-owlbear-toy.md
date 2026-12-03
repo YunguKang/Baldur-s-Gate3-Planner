@@ -18,13 +18,13 @@ uids:
 
 # Stuffed Owlbear Toy
 
-A stuffed owlbear toy is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous#Clutter) Item found in various locations in the world.
+A stuffed owlbear toy is a [Miscellaneous](miscellaneous.md) Item found in various locations in the world.
 
 Though threadbare and slightly dirty, this stuffed toy is soft and comforting, like a warm hug.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 2 gp
@@ -32,8 +32,8 @@ Though threadbare and slightly dirty, this stuffed toy is soft and comforting, l
 
 ## Where to find
 
-- Near [Oliver](https://bg3.wiki/wiki/Oliver) in [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows).
-- On the lower floor of the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace), on a bed in the Favoured Spawn room.
+- Near [Oliver](../../creatures/oliver.md) in [House in Deep Shadows](../../locations/house-in-deep-shadows.md).
+- On the lower floor of the [Szarr Palace](../../locations/szarr-palace.md), on a bed in the Favoured Spawn room.
 - In the basement of the mill in Rivington
 - In a pouch on the top floor of Beehive General Goods
-- In Zina's sarcophagus in [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum)
+- In Zina's sarcophagus in [Durinbold Mausoleum](../../locations/durinbold-mausoleum.md)

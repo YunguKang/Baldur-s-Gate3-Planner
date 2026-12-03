@@ -17,14 +17,14 @@ uids:
 
 # Memory Book
 
-**Memory Book** is a diary which might belong to [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco).
+**Memory Book** is a diary which might belong to [Oliver Tefoco](../../creatures/oliver-tefoco.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco)
+- [Books](../../lore/books.md)
+- Author: [Oliver Tefoco](../../creatures/oliver-tefoco.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the lowest floor of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) at X: -1950 Y: 623
+- On the lowest floor of [Beehive General Goods](../../locations/beehive-general-goods.md) at X: -1950 Y: 623
 
 ## Text
 

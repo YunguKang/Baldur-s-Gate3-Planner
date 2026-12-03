@@ -14,15 +14,15 @@ wiki_categories:
 
 # Loose Plank
 
-**Loose Plank** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout [Act Two](https://bg3.wiki/wiki/Act_Two) and [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+**Loose Plank** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout [Act Two](../../quests/acts/act-two.md) and [Act Three](../../quests/acts/act-three.md) of the game.
 
-Usually contains valuable or quest-significant items and requires from DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to find.
+Usually contains valuable or quest-significant items and requires from DC 10 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) to DC 20 [Perception](../../core-rules/skills/perception.md) [Check](../../core-rules/abilities.md) to find.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 
 ## Where to find
 
-Throughout [Act Two](https://bg3.wiki/wiki/Act_Two) and [Act Three](https://bg3.wiki/wiki/Act_Three) of the game
+Throughout [Act Two](../../quests/acts/act-two.md) and [Act Three](../../quests/acts/act-three.md) of the game

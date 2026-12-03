@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Listelia Dryselis](https://bg3.wiki/wiki/Listelia_Dryselis)
+- [Books](../../lore/books.md)
+- Author: [Listelia Dryselis](../../creatures/listelia-dryselis.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- At the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool)
+- At the [Morphic Pool](../../locations/morphic-pool.md)
 
 ## Text
 
-Goods delivered 'upstairs': [Terazul](https://bg3.wiki/wiki/Terazul), 6 pouches; [Dreammist](https://bg3.wiki/wiki/Dream_Mist), 14 vials; [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin), 2 bottles; G-Cube Lube, 2 double bottles; [Basilisk Oil](https://bg3.wiki/wiki/Basilisk_Oil), 3 bottles; [Spectator](https://bg3.wiki/wiki/Spectator) Eye, 1.
+Goods delivered 'upstairs': [Terazul](../consumables/terazul.md), 6 pouches; [Dreammist](../consumables/dream-mist.md), 14 vials; [Wyvern Toxin](../consumables/wyvern-toxin.md), 2 bottles; G-Cube Lube, 2 double bottles; [Basilisk Oil](../consumables/basilisk-oil.md), 3 bottles; [Spectator](../../creatures/spectator.md) Eye, 1.
 
 Negotiations: The talks with those three are going nowhere. I don't know what they want, but I'm close to just cutting contact. No good comes from negotiating with the deranged.
 

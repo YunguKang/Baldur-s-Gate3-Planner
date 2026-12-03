@@ -21,13 +21,13 @@ uids:
 
 # Splendid Outfit
 
-**Splendid Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Splendid Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Keenly administered to by the sort of fingers that were born stitching, crocheting, and generally making nice clothes.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

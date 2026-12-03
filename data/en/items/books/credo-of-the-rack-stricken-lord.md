@@ -17,13 +17,13 @@ uids:
 
 # Credo of the Rack-Stricken Lord
 
-Credo of the Rack-Stricken Lord is a common [Book](https://bg3.wiki/wiki/Books).
+Credo of the Rack-Stricken Lord is a common [Book](../../lore/books.md).
 
-A primer on [Ilmater's](https://bg3.wiki/wiki/Ilmater) teachings and how to follow his word.
+A primer on [Ilmater's](../../creatures/ilmater.md) teachings and how to follow his word.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A primer on [Ilmater's](https://bg3.wiki/wiki/Ilmater) teachings and how to foll
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -38 Y: -17
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -38 Y: -17
 
 ## Text
 

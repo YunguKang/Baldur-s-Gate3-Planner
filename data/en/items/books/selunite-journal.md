@@ -17,13 +17,13 @@ uids:
 
 # Selûnite Journal
 
-**Selûnite Journal** contains a hint for opening [a door](https://bg3.wiki/wiki/Defiled_Temple#Moon_tile_puzzle) to the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Selûnite Journal** contains a hint for opening [a door](../../locations/defiled-temple.md) to the [Underdark](../../locations/underdark.md).
 
 An aged journal.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ An aged journal.
 
 ## Where to find
 
-- In a cabinet in [Gut's](https://bg3.wiki/wiki/Gut) quarters in the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) at X: 386 Y: 8
+- In a cabinet in [Gut's](../../creatures/gut.md) quarters in the [Defiled Temple](../../locations/defiled-temple.md) at X: 386 Y: 8
 
 ## Text
 
@@ -40,4 +40,4 @@ An aged journal.
 
 Thus the interlocking circles will bring the full moons to match the stars, while casting darkness where it belongs at the bottom. That chasm to the Underdark will stay sealed.
 
-I confess the design is not foolproof to outsiders, but I had to sacrifice complexity for material resilience. I've always wondered why [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) took me from the [Hall of Wonders](https://forgottenrealms.fandom.com/wiki/Hall_of_Wonders) to serve at this temple as a priestess. Perhaps this was the reason.
+I confess the design is not foolproof to outsiders, but I had to sacrifice complexity for material resilience. I've always wondered why [Selûne](../../creatures/selune.md) took me from the [Hall of Wonders](https://forgottenrealms.fandom.com/wiki/Hall_of_Wonders) to serve at this temple as a priestess. Perhaps this was the reason.

@@ -58,16 +58,16 @@ Extracted from a basilisk's gullet, this thick, grey oil swirls slowly in its co
 
 - Sold by:
   - [Boney](../../creatures/boney.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md) (2 per long rest)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](../../locations/last-light-inn.md) (1 per long rest)
+  - [Quartermaster Talli](../../creatures/talli.md) at the [Last Light Inn](../../locations/last-light-inn.md) (1 per long rest)
 - In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) in the [Blighted Village](../../meta/blighted-village.md) at X: -667 Y: -355
 - In a heavy chest behind a wall of spiderwebs in the [Underdark](../../locations/underdark.md) at X: 81 Y: -206
-- On a table in the secret basement of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: 146 Y: -421
+- On a table in the secret basement of the [Arcane Tower](../../locations/arcane-tower.md) at X: 146 Y: -421
 
 ## Usage
 
-- This item can be administered to the six Petrified Drow ([Arcagh](https://bg3.wiki/wiki/Arcagh), [Artimezt](https://bg3.wiki/wiki/Artimezt), [Dhourn](https://bg3.wiki/wiki/Dhourn), [Izwae](https://bg3.wiki/wiki/Izwae), [Moy](https://bg3.wiki/wiki/Moy), and [Tecothy](https://bg3.wiki/wiki/Tecothy)) in the [Underdark](../../locations/underdark.md).
+- This item can be administered to the six Petrified Drow ([Arcagh](../../creatures/arcagh.md), [Artimezt](../../creatures/artimezt.md), [Dhourn](../../creatures/dhourn.md), [Izwae](../../creatures/izwae.md), [Moy](../../creatures/moy.md), and [Tecothy](../../creatures/tecothy.md)) in the [Underdark](../../locations/underdark.md).
 - This item can be administered to the three Petrified Debtors in [Hope's Prison](https://bg3.wiki/wiki/Hope's_Prison). Doing so, however, turns them into dust and lets them disappear.
-- This item can be administered to [Efrin Hammerborn](https://bg3.wiki/wiki/Efrin_Hammerborn) in Auntie Ethel's [Overgrown Tunnel](../../locations/overgrown-tunnel.md). However, doing so without killing Ethel first results in him dying from his condition.
+- This item can be administered to [Efrin Hammerborn](../../creatures/efrin-hammerborn.md) in Auntie Ethel's [Overgrown Tunnel](../../locations/overgrown-tunnel.md). However, doing so without killing Ethel first results in him dying from his condition.
 
 ## Notes
 

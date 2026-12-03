@@ -14,13 +14,13 @@ wiki_categories:
 
 # Gondian Research Report
 
-**Gondian Research Report** is a [Gondian](https://bg3.wiki/wiki/Gondians) report concerning the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse).
+**Gondian Research Report** is a [Gondian](https://bg3.wiki/wiki/Gondians) report concerning the [Shadow Curse](../../lore/shadow-curse.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,8 +28,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the basenment of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: -1014 Y: 1018
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the basenment of [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: -1014 Y: 1018
 
 ## Text
 
@@ -40,4 +40,4 @@ It is a geography unsalvageable, High Artificer. The curse's ambiguity makes it 
 ## Notes
 
 - See also:
-  - [Fringe Philosophy, Vol. V](https://bg3.wiki/wiki/Fringe_Philosophy,_Vol._V)
+  - [Fringe Philosophy, Vol. V](fringe-philosophy-vol-v.md)

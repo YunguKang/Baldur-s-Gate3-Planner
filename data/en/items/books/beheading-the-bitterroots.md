@@ -17,14 +17,14 @@ uids:
 
 # Beheading the Bitterroots
 
-**Beheading the Bitterroots** references the Bitterroot Clan in [Grymforge](https://bg3.wiki/wiki/Grymforge).
+**Beheading the Bitterroots** references the Bitterroot Clan in [Grymforge](../../locations/grymforge.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Z'rell](https://bg3.wiki/wiki/Z%27rell)
+- [Books](../../lore/books.md)
+- Author: [Z'rell](../../creatures/zrell.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,20 +32,20 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a bookshelf on the first floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -126 Y: -192
+- In a bookshelf on the first floor of [Moonrise Towers](../../locations/moonrise-towers.md) at X: -126 Y: -192
 
 ## Text
 
-The Grymforge region is an important chokepoint, as it controls access to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) via the Underdark, but Grymforge is occupied by the duergar [Bitterroot Clan](https://forgottenrealms.fandom.com/wiki/Bitterroot_Clan). Though not numerous, these duergar are a band of tough combatants, and could prove inconvenient obstacles should we need to move military assets quickly through the region. These duergar must be neutralised.
+The Grymforge region is an important chokepoint, as it controls access to [Moonrise Towers](../../locations/moonrise-towers.md) via the Underdark, but Grymforge is occupied by the duergar [Bitterroot Clan](https://forgottenrealms.fandom.com/wiki/Bitterroot_Clan). Though not numerous, these duergar are a band of tough combatants, and could prove inconvenient obstacles should we need to move military assets quickly through the region. These duergar must be neutralised.
 
-Accordingly, let a team of [Orin's](https://bg3.wiki/wiki/Orin) crack doppelganger assassins be assigned the task of killing King Guerdon, the monarch of the Bitterroot Clan. After the assassination, the team is to gather Guerdon's head and especially his crown, before ensuring that both are hurled into the Fathomless Depths. The Bitterroots, unable to crown a new king, will fracture into quarrelling subclans, the leaders of which can one by one be tadpoled.
+Accordingly, let a team of [Orin's](../../creatures/orin.md) crack doppelganger assassins be assigned the task of killing King Guerdon, the monarch of the Bitterroot Clan. After the assassination, the team is to gather Guerdon's head and especially his crown, before ensuring that both are hurled into the Fathomless Depths. The Bitterroots, unable to crown a new king, will fracture into quarrelling subclans, the leaders of which can one by one be tadpoled.
 
-- Disciple [Z'rell](https://bg3.wiki/wiki/Z%27rell) on the behalf of General [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm)
+- Disciple [Z'rell](../../creatures/zrell.md) on the behalf of General [Ketheric](../../creatures/ketheric-thorm.md)
 
 ## Notes
 
 - This book is part of a series detailing how the Absolute added various races into their army. The other books are:
-  - [Attracting Drow Exiles](https://bg3.wiki/wiki/Attracting_Drow_Exiles)
-  - [Goblins: The Maglubiyet Gambit](https://bg3.wiki/wiki/Goblins:_The_Maglubiyet_Gambit)
-  - [Orcs of the Trielta Hills](https://bg3.wiki/wiki/Orcs_of_the_Trielta_Hills)
-  - [Recruiting Gnolls](https://bg3.wiki/wiki/Recruiting_Gnolls)
+  - [Attracting Drow Exiles](attracting-drow-exiles.md)
+  - [Goblins: The Maglubiyet Gambit](goblins-the-maglubiyet-gambit.md)
+  - [Orcs of the Trielta Hills](orcs-of-the-trielta-hills.md)
+  - [Recruiting Gnolls](recruiting-gnolls.md)

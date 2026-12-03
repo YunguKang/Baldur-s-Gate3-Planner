@@ -19,11 +19,11 @@ uids:
 
 **Crescent Moon Earring** is a common [Valuable](https://bg3.wiki/wiki/Valuable).
 
-A single bronze earring shaped into the [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) symbol of a crescent moon.
+A single bronze earring shaped into the [Selûnite](../../creatures/selune.md) symbol of a crescent moon.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 3 gp
@@ -31,6 +31,6 @@ A single bronze earring shaped into the [Selûnite](https://bg3.wiki/wiki/Sel%C3
 
 ## Where to find
 
-- Inside a wardrobe in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -70 Y: 155
-- Inside a desk in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -173 Y: -188
-- Inside a grave in the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) at X: -171 Y: 97
+- Inside a wardrobe in the [Last Light Inn](../../locations/last-light-inn.md) at X: -70 Y: 155
+- Inside a desk in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -173 Y: -188
+- Inside a grave in the [Grand Mausoleum](../../locations/grand-mausoleum.md) at X: -171 Y: 97

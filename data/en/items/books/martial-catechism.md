@@ -17,13 +17,13 @@ uids:
 
 # Martial Catechism
 
-**Martial Catechism** is a training schedule for followers of [Shar](https://bg3.wiki/wiki/Shar).
+**Martial Catechism** is a training schedule for followers of [Shar](../../creatures/shar.md).
 
 A mouldering scroll, containing what remains of an ancient ritual.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A mouldering scroll, containing what remains of an ancient ritual.
 
 ## Where to find
 
-- On a table in the main chamber of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+- On a table in the main chamber of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 ## Text
 

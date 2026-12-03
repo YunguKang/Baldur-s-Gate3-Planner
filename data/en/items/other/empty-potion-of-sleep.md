@@ -14,17 +14,17 @@ wiki_categories:
 
 # Empty Potion of Sleep
 
-**Empty Potion of Sleep** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Empty Potion of Sleep** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 This potion of sleep is empty.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found scattered on the ground around [Dairow Vin](https://bg3.wiki/wiki/Dairow_Vin) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). X: -156 Y: 846
+Found scattered on the ground around [Dairow Vin](../../creatures/dairow-vin.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md). X: -156 Y: 846

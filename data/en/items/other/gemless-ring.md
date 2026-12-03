@@ -18,13 +18,13 @@ uids:
 
 # Gemless Ring
 
-The **Gemless Ring** is a common yet one-of-a-kind [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous) that can be combined with the [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+The **Gemless Ring** is a common yet one-of-a-kind [Miscellaneous Item](miscellaneous.md) that can be combined with the [Ringless Gem](ringless-gem.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A ring that looks to have been deprived of its gem.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -32,12 +32,12 @@ A ring that looks to have been deprived of its gem.
 
 ## Where to find
 
-- Looted from the [Refugee Corpse](https://bg3.wiki/wiki/Garrett) on the cliffs of northeastern [Rivington](https://bg3.wiki/wiki/Rivington) at X: 46 Y: 66
+- Looted from the [Refugee Corpse](../../creatures/garrett.md) on the cliffs of northeastern [Rivington](../../locations/rivington.md) at X: 46 Y: 66
 
 ## Notes
 
-- This ring can be [combined](https://bg3.wiki/wiki/Combining) with the [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem) to create the [Tarnished Ring](https://bg3.wiki/wiki/Tarnished_Ring).
-- Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on the corpse holding the ring and learning about the Gemless Ring allows the party to bypass the check to access [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher)'s secret stock.
+- This ring can be [combined](../../core-rules/combining.md) with the [Ringless Gem](ringless-gem.md) to create the [Tarnished Ring](../../equipment/rings/tarnished-ring.md).
+- Using [Speak with Dead](../../spells/level-3/speak-with-dead.md) on the corpse holding the ring and learning about the Gemless Ring allows the party to bypass the check to access [Ferg Drogher](../../creatures/ferg-drogher.md)'s secret stock.
 
 ## Bugs
 

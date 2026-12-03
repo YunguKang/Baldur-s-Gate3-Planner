@@ -23,7 +23,7 @@ This worn, leather-bound journal smells of moisture and rotting vegetation. Only
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,9 +31,9 @@ This worn, leather-bound journal smells of moisture and rotting vegetation. Only
 
 ## Where to find
 
-- In the harpy's nest near the [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove) at X: 327 Y: 492
-- On the second floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) at X: 1 Y: -169
-- In the cupboard behind [Danzo Arkwright](https://bg3.wiki/wiki/Danzo_Arkwright) in [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
+- In the harpy's nest near the [Secluded Cove](../../locations/secluded-cove.md) at X: 327 Y: 492
+- On the second floor of [Philgrave's Mansion](../../locations/philgraves-mansion.md) at X: 1 Y: -169
+- In the cupboard behind [Danzo Arkwright](../../creatures/danzo-arkwright.md) in [Sword Coast Couriers](../../locations/sword-coast-couriers.md)
 
 ## Text
 

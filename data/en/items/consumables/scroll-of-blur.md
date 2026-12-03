@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Blur
 
-Scroll of Blur is a single-use scroll that allows the user to cast [Blur](https://bg3.wiki/wiki/Blur) as an action.
+Scroll of Blur is a single-use scroll that allows the user to cast [Blur](../../spells/level-2/blur.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ Scroll of Blur is a single-use scroll that allows the user to cast [Blur](https:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Blurred](https://bg3.wiki/wiki/Blurred)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Grants [Blurred](../../conditions/blurred.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Range: Self
 
 ## Condition: Blurred
 
-**[Blurred](https://bg3.wiki/wiki/Blurred)**
+**[Blurred](../../conditions/blurred.md)**
 
 Duration: 10 turns
 
-- Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature, unless they do not rely on sight or can see through illusions.
+- Attackers have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature, unless they do not rely on sight or can see through illusions.
 
 ## Where to find
 

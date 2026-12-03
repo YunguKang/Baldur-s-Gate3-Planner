@@ -24,7 +24,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,7 +33,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a row of books in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -267 Y: 11
+- In a row of books in the [House of Grief](../../locations/house-of-grief.md) at X: -267 Y: 11
 
 ## Text
 
@@ -41,4 +41,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Notes
 
-- An identical note version of this book is titled [Speak your Loss (Note)](https://bg3.wiki/wiki/Speak_your_Loss_(Note)).
+- An identical note version of this book is titled [Speak your Loss (Note)](speak-your-loss-note.md).

@@ -38,7 +38,7 @@ Smells of fresh herbs and berries. Some say flowers placed within will bloom ind
 
 ## Condition: Necrotic Resistance
 
-**[Necrotic Resistance](https://bg3.wiki/wiki/Necrotic_Resistance)**
+**[Necrotic Resistance](../../conditions/necrotic-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -47,4 +47,4 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Oleander](../other/vitriol-of-oleander.md) (procured from [Black Oleander](../other/black-oleander.md)) and any [Sublimate](../../core-rules/alchemy.md)
-- Sold by any merchant who has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*
+- Sold by any merchant who has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 6*

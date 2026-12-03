@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,6 +32,6 @@ A plain, unadorned note.
 
 ## Text
 
-[Discoloured with time, the pages detail vast troop numbers moving through [Grymforge](https://bg3.wiki/wiki/Grymforge), along with the inventory required to support them. A cramped annotation mars the orderly columns.]
+[Discoloured with time, the pages detail vast troop numbers moving through [Grymforge](../../locations/grymforge.md), along with the inventory required to support them. A cramped annotation mars the orderly columns.]
 
-The dormitories in the temple below are already full. New arrivals shall have to content themselves with a patch of ground in Grymforge. May the [Lady of Loss](https://bg3.wiki/wiki/Shar) send us against Her enemies soon - else Her legions will have naught but rats to feed on.
+The dormitories in the temple below are already full. New arrivals shall have to content themselves with a patch of ground in Grymforge. May the [Lady of Loss](../../creatures/shar.md) send us against Her enemies soon - else Her legions will have naught but rats to feed on.

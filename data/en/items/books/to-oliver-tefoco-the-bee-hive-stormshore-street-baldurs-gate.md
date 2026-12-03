@@ -17,13 +17,13 @@ uids:
 
 # To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate
 
-**To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate** is a letter to [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco) from his wife asking him to leave [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate** is a letter to [Oliver Tefoco](../../creatures/oliver-tefoco.md) from his wife asking him to leave [Baldur's Gate](../../locations/baldurs-gate.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Kroyce Tefoco
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a locked wooden chest in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home) at X: -70 Y: -112
+- In a locked wooden chest in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home) at X: -70 Y: -112
 
 ## Text
 

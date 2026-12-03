@@ -22,13 +22,13 @@ uids:
 
 # Spring Slimfit Outfit
 
-**Spring Slimfit Outfit** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Spring Slimfit Outfit** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Accentuating all features, turning stockiness into slenderness, turning a beer-belly into... well, an ale gut, but even so! A win overall!
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp

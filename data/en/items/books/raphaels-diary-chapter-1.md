@@ -17,14 +17,14 @@ uids:
 
 # Raphael's Diary - Chapter 1
 
-The first chapter of [Raphael's](https://bg3.wiki/wiki/Raphael) diary.
+The first chapter of [Raphael's](../../creatures/raphael.md) diary.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Books](../../lore/books.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Pick-pocketed or looted from [Raphael](https://bg3.wiki/wiki/Raphael)
+- Pick-pocketed or looted from [Raphael](../../creatures/raphael.md)
 
 ## Text
 
@@ -40,7 +40,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 While I have (over many a sumptuous season) cast the net of my contractual predilections both far and wide, never have I been so attracted to mortals as I am to those infested by the [tadpole](https://bg3.wiki/wiki/Mind_flayer_tadpole).
 
-These particular fish find themselves splashing towards their doom, towards a steel hook unblemished by bait. How they resist the current! How inexorable its whelm, its tug, its dark undertow! At the other end of the fishing pole, the illithid. How their tentacles must quiver like cooled jelly at the prospect of more catches: more and more each day along the troubled riverbank. This process has a name I sample now aloud, to saver its taste: [Ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis).
+These particular fish find themselves splashing towards their doom, towards a steel hook unblemished by bait. How they resist the current! How inexorable its whelm, its tug, its dark undertow! At the other end of the fishing pole, the illithid. How their tentacles must quiver like cooled jelly at the prospect of more catches: more and more each day along the troubled riverbank. This process has a name I sample now aloud, to saver its taste: [Ceremorphosis](../../features/actions/ceremorphosis.md).
 
 I shall make crafty use of this development.
 
@@ -49,5 +49,5 @@ For with the hook glinting, and death so close, what could loom larger in the st
 ## Notes
 
 - See also:
-  - [Raphael's Diary - Chapter 2](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_2)
-  - [Raphael's Diary - Chapter 3](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_3)
+  - [Raphael's Diary - Chapter 2](raphaels-diary-chapter-2.md)
+  - [Raphael's Diary - Chapter 3](raphaels-diary-chapter-3.md)

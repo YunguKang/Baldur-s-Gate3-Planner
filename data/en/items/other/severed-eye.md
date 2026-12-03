@@ -14,17 +14,17 @@ wiki_categories:
 
 # Severed Eye
 
-**Severed Eye** is common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game, primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Eye** is common [Miscellaneous](miscellaneous.md) item found throughout the game, primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Tiny veins and ruptured muscle still cling to the back of this eye.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Dropped by a [Spectator](https://bg3.wiki/wiki/Spectator) during the assult on the [Upper City](https://bg3.wiki/wiki/Upper_City).
+Dropped by a [Spectator](../../creatures/spectator.md) during the assult on the [Upper City](../../locations/upper-city.md).

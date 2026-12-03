@@ -17,13 +17,13 @@ uids:
 
 # His Holy Blood, Vol. 1, Dawnmaster Dovaer
 
-His Holy Blood, Vol. 1, Dawnmaster Dovaer records a search for the [Blood of Lathander](https://bg3.wiki/wiki/Blood_of_Lathander).
+His Holy Blood, Vol. 1, Dawnmaster Dovaer records a search for the [Blood of Lathander](../../equipment/weapons/the-blood-of-lathander.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Behind a locked door near the main entrance of the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 66 Y: 50
+- Behind a locked door near the main entrance of the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 66 Y: 50
 
 ## Text
 
-[This missal describing a holy artefact of [Lathander](https://bg3.wiki/wiki/Lathander) is penned in a particulary fevered hand.]
+[This missal describing a holy artefact of [Lathander](../../creatures/lathander.md) is penned in a particulary fevered hand.]
 
 His radiance has FADED from our UNWORTHY GAZES, o ye lightless wretches! We have failed the Morninglord - and I record that failing in the pages of this tome!
 
@@ -47,5 +47,5 @@ I pass the keeping of this record along to Paladin Vaseid, CHOSEN in light to fi
 ## Notes
 
 - See also:
-  - [His Holy Blood, Vol. 2, Paladin Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._2,_Paladin_Vaseid)
-  - [His Holy Blood, Vol. 3, Dawnmaster Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._3,_Dawnmaster_Vaseid)
+  - [His Holy Blood, Vol. 2, Paladin Vaseid](his-holy-blood-vol-2-paladin-vaseid.md)
+  - [His Holy Blood, Vol. 3, Dawnmaster Vaseid](his-holy-blood-vol-3-dawnmaster-vaseid.md)

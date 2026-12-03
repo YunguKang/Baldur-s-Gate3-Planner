@@ -18,13 +18,13 @@ uids:
 
 # Arrow of Construct Slaying
 
-Arrow of Construct Slaying is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+Arrow of Construct Slaying is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Only a few fragile threads hold an artificial life together. Sever them with this.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -33,20 +33,20 @@ Only a few fragile threads hold an artificial life together. Sever them with thi
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage.
   - Range: 18 m (60 ft)
-  - Damage is doubled against [Constructs](https://bg3.wiki/wiki/List_of_Creature_Types).
-  - Can **ONLY** be used against [Constructs](https://bg3.wiki/wiki/List_of_Creature_Types).
+  - Damage is doubled against [Constructs](../../lists/list-of-creature-types.md).
+  - Can **ONLY** be used against [Constructs](../../lists/list-of-creature-types.md).
 
 ## Where to find
 
-- Once party members reach character level 6, this item is often sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House)
-  - [Dammon](https://bg3.wiki/wiki/Dammon) and [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz) in the [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury)
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) in [Rivington](https://bg3.wiki/wiki/Rivington)
+- Once party members reach character level 6, this item is often sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [A'jak'nir Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - [Cyrel](../../creatures/cyrel.md) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+  - [Dammon](../../creatures/dammon.md) and [Barcus Wroot](../../creatures/barcus-wroot.md) at the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Fytz the Firecracker](../../creatures/fytz.md) in the [Stormshore Armoury](../../locations/stormshore-armoury.md)
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) at [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Bumpnagel](../../creatures/bumpnagel.md) in [Angleiron's Cellar](../../locations/rivington-general.md) in [Rivington](../../locations/rivington.md)
 - Occasionally carried by enemies who use ranged weapons

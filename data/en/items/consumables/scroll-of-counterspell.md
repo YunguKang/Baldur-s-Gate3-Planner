@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Scroll of Counterspell is a single-use scroll that allows the user to cast [Counterspell](https://bg3.wiki/wiki/Counterspell) as an action.
+Scroll of Counterspell is a single-use scroll that allows the user to cast [Counterspell](../../spells/level-3/counterspell.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
 - Price: 100 gp

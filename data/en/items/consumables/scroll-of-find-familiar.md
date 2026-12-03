@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Scroll of Find Familiar** is a is a single-use scroll that allows the user to cast [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) as an action.
+**Scroll of Find Familiar** is a is a single-use scroll that allows the user to cast [Find Familiar](../../spells/level-1/find-familiar.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -34,6 +34,6 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Summons a chosen familiar from the same pool of creatures as the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar).
+- Summons a chosen familiar from the same pool of creatures as the spell [Find Familiar](../../spells/level-1/find-familiar.md).

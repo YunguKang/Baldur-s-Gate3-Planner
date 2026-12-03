@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Sunbeam
 
-A Scroll of Sunbeam is a single-use scroll that allows the user to cast [Sunbeam](https://bg3.wiki/wiki/Sunbeam) as an action.
+A Scroll of Sunbeam is a single-use scroll that allows the user to cast [Sunbeam](../../spells/level-6/sunbeam.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -32,4 +32,4 @@ A Scroll of Sunbeam is a single-use scroll that allows the user to cast [Sunbeam
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- Given by [Omeluum](https://bg3.wiki/wiki/Omeluum) for completing [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)
+- Given by [Omeluum](../../creatures/omeluum.md) for completing [Retrieve Omeluum](../../quests/retrieve-omeluum.md)

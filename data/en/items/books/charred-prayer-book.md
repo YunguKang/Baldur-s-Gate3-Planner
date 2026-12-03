@@ -17,14 +17,14 @@ uids:
 
 # Charred Prayer Book
 
-**Charred Prayer Book** is written by an unknown author. However, based on the text and location of the book, the writer might be [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+**Charred Prayer Book** is written by an unknown author. However, based on the text and location of the book, the writer might be [Ketheric Thorm](../../creatures/ketheric-thorm.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -152 Y: -149
+- In [Balthazar's Chambers](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -152 Y: -149
 
 ## Text
 
 MY DARK GODDESS.
 
-when i lost my [daughter](https://bg3.wiki/wiki/Isobel), i learned my purpose
+when i lost my [daughter](../../creatures/isobel.md), i learned my purpose
 
-MY [DARK GODDESS](https://bg3.wiki/wiki/Shar)
+MY [DARK GODDESS](../../creatures/shar.md)
 
 when i learned my purpose, i gathered the flock
 
@@ -62,4 +62,4 @@ i am yours
 
 ## Notes
 
-- If this is written by Ketheric, then the daughter referred to is [Isobel](https://bg3.wiki/wiki/Isobel), and the "dark goddess" is [Shar](https://bg3.wiki/wiki/Shar).
+- If this is written by Ketheric, then the daughter referred to is [Isobel](../../creatures/isobel.md), and the "dark goddess" is [Shar](../../creatures/shar.md).

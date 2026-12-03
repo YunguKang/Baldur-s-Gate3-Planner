@@ -22,13 +22,13 @@ uids:
 
 # Snug Purple Shirt
 
-**Snug Purple Shirt** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Snug Purple Shirt** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Purple as tasty plums shared by a camp tent.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -38,4 +38,4 @@ Purple as tasty plums shared by a camp tent.
 
 ## Where to find
 
-- In the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- In the [Last Light Inn](../../locations/last-light-inn.md)

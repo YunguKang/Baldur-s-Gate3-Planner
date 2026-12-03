@@ -17,14 +17,14 @@ uids:
 
 # Moonrise Towers Prisoner Log
 
-**Moonrise Towers Prisoner Log** contains a list of captives held in [Moonrise](https://bg3.wiki/wiki/Moonrise_Towers_Prison).
+**Moonrise Towers Prisoner Log** contains a list of captives held in [Moonrise](../../locations/moonrise-towers-prison.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [The Warden](https://bg3.wiki/wiki/The_Warden)
+- [Notes](../../lore/notes.md)
+- Author: [The Warden](../../creatures/the-warden.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On [The Warden's](https://bg3.wiki/wiki/The_Warden) desk in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) at X: 572 Y: -655
+- On [The Warden's](../../creatures/the-warden.md) desk in [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) at X: 572 Y: -655
 
 ## Text
 
 [A list of prisoners who have passed through the dungeons of Moonrise Towers. The page opens on the following entry.]
 
-Fionn Featherlight: Transferred to Disciple [Balthazar's](https://bg3.wiki/wiki/Balthazar) care.
+Fionn Featherlight: Transferred to Disciple [Balthazar's](../../creatures/balthazar.md) care.
 
 Yusuf Furaha: Found dead in cell. Remains sent to kitchen.
 
@@ -46,8 +46,8 @@ Anouska Tarasova: Swore allegiance to the Absolute - sent for subjugation.
 
 Note: Disciple Balthazar's experiments now take priority. All prisoners are to be sent to his lab on his return, including:
 
-[Nimble Panternon](https://bg3.wiki/wiki/Nimble)
+[Nimble Panternon](../../creatures/nimble.md)
 
-[Nickels Zeltron](https://bg3.wiki/wiki/Nickels)
+[Nickels Zeltron](../../creatures/nickels.md)
 
-[Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle)
+[Wulbren Bongle](../../creatures/wulbren-bongle.md)

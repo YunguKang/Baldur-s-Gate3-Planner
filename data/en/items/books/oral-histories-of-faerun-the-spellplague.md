@@ -17,13 +17,13 @@ uids:
 
 # Oral Histories of Faerûn: The Spellplague
 
-**Oral Histories of Faerûn: The Spellplague** contains transcribed stories about the [Spellplague](https://bg3.wiki/wiki/Spellplague_(Aberration)). The author is an unknown [Dragonborn](https://bg3.wiki/wiki/Dragonborn).
+**Oral Histories of Faerûn: The Spellplague** contains transcribed stories about the [Spellplague](https://bg3.wiki/wiki/Spellplague_(Aberration)). The author is an unknown [Dragonborn](../../races/dragonborn.md).
 
 A cracked and well-worn volume, showing passage through many hands.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A cracked and well-worn volume, showing passage through many hands.
 
 ## Where to find
 
-- In the Druids' Chambers of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at X: -429 Y: -3
+- In the Druids' Chambers of the [Emerald Grove](../../locations/emerald-grove.md) at X: -429 Y: -3
 
 ## Text
 
@@ -60,7 +60,7 @@ T: I remember you crying - maybe it was you that sank the place. Going back to f
 
 C: Watch that lip lest I fatten it. Only a fool speaks ill of his homeland.
 
-Their brows were bristling dangerously, and so I diverted hostilities by speaking of my own people's ancestral home; the blighted world of [Abeir](https://bg3.wiki/wiki/Abeir), and the thousand-year tyranny of dragons we lived under - until the blue fire of the Spellplague brought us to this world.
+Their brows were bristling dangerously, and so I diverted hostilities by speaking of my own people's ancestral home; the blighted world of [Abeir](../../lore/abeir.md), and the thousand-year tyranny of dragons we lived under - until the blue fire of the Spellplague brought us to this world.
 
 C:... right. Ah...
 
@@ -69,5 +69,5 @@ T: Another potato?
 ## Notes
 
 - See also:
-  - [Oral Histories of Faerûn: Gith and Mind Flayers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Gith_and_Mind_Flayers)
-  - [Oral Histories of Faerûn: Paladin Oathbreakers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Paladin_Oathbreakers)
+  - [Oral Histories of Faerûn: Gith and Mind Flayers](oral-histories-of-faerun-gith-and-mind-flayers.md)
+  - [Oral Histories of Faerûn: Paladin Oathbreakers](oral-histories-of-faerun-paladin-oathbreakers.md)

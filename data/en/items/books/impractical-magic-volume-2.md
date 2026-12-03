@@ -17,13 +17,13 @@ uids:
 
 # Impractical Magic, Volume 2
 
-A wizard's observation of the phenomenon of [wild magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)).
+A wizard's observation of the phenomenon of [wild magic](../../features/passive/wild-magic-passive-feature.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Bigby
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
@@ -44,4 +44,4 @@ During an era called the [Time of Troubles](https://forgottenrealms.fandom.com/w
 
 - The sites "scourged of magical power" mentioned in the text are known as [dead-magic zones](https://forgottenrealms.fandom.com/wiki/Dead-magic_zone).
 - See Also:
-  - [Impractical Magic, Volume 1](https://bg3.wiki/wiki/Impractical_Magic,_Volume_1)
+  - [Impractical Magic, Volume 1](impractical-magic-volume-1.md)

@@ -17,13 +17,13 @@ uids:
 
 # A is for Azuth, and other Gods XI
 
-**A is for Azuth, and other Gods XI** is part of a series of books about [deities](https://bg3.wiki/wiki/Deities).
+**A is for Azuth, and other Gods XI** is part of a series of books about [deities](../../lore/deities.md).
 
 A collection of children's rhymes about the gods Selûne, Shar, and Silvanus.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ A collection of children's rhymes about the gods Selûne, Shar, and Silvanus.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 1 Y: 358
-- In the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) at X: 392 Y: 2
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Blighted Village](../../meta/blighted-village.md) at X: 1 Y: 358
+- In the [Defiled Temple](../../locations/defiled-temple.md) at X: 392 Y: 2
 
 ## Text
 
-[Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) guides us through the night.
+[Selûne](../../creatures/selune.md) guides us through the night.
 
 She is the moon, the stars her tears.
 
@@ -46,7 +46,7 @@ Her sister tries to douse her light,
 
 But she protects us from our fears.
 
-[Shar](https://bg3.wiki/wiki/Shar) will take your sorrow from you
+[Shar](../../creatures/shar.md) will take your sorrow from you
 
 But beware: her night is dark.
 
@@ -54,7 +54,7 @@ She'll hide your pain, and secrets too.
 
 And all your joy, and all your spark.
 
-[Silvanus](https://bg3.wiki/wiki/Silvanus), god of all that's wild,
+[Silvanus](../../creatures/silvanus.md), god of all that's wild,
 
 Of nature's danger and its charm.
 
@@ -66,9 +66,9 @@ Or you yourself will come to harm.
 
 The other books of this series are:
 
-- [A is for Azuth, and other Gods I](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_I)
-- [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A is for Azuth, and other Gods VII](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VII)
-- [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
+- [A is for Azuth, and other Gods I](a-is-for-azuth-and-other-gods-i.md)
+- [A is for Azuth, and other Gods II](a-is-for-azuth-and-other-gods-ii.md)
+- [A is for Azuth, and other Gods III](a-is-for-azuth-and-other-gods-iii.md)
+- [A is for Azuth, and other Gods VI](a-is-for-azuth-and-other-gods-vi.md)
+- [A is for Azuth, and other Gods VII](a-is-for-azuth-and-other-gods-vii.md)
+- [A is for Azuth, and other Gods IX](a-is-for-azuth-and-other-gods-ix.md)

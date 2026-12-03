@@ -20,13 +20,13 @@ uids:
 
 # Barbed Arrow
 
-**Barbed Arrow** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+**Barbed Arrow** is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 The top of this arrow is wickedly sharp and designed to lodge in the flesh.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -35,27 +35,27 @@ The top of this arrow is wickedly sharp and designed to lodge in the flesh.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage
   - Range: 18 m (60 ft)
-  - Inflicts [Ruptured](https://bg3.wiki/wiki/Ruptured)
+  - Inflicts [Ruptured](../../conditions/ruptured.md)
 
 ## Condition: Ruptured
 
-**[Ruptured](https://bg3.wiki/wiki/Ruptured)**
+**[Ruptured](../../conditions/ruptured.md)**
 
 Duration: 5 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Take 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) for each 1 m (3 ft) movement. Each time the damage is triggered, reduce the condition duration by 1.
+- Take 1d4 [Piercing](../../core-rules/damage-types/piercing.md) for each 1 m (3 ft) movement. Each time the damage is triggered, reduce the condition duration by 1.
 
 ## Where to find
 
 - Carried by:
-  - ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27) and ['Tomelia'](https://bg3.wiki/wiki/%27Tomelia%27) on the main floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [The Warden](https://bg3.wiki/wiki/The_Warden) in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
+  - ['Timothy'](../../creatures/timothy.md) and ['Tomelia'](../../creatures/tomelia.md) on the main floor of [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [The Warden](../../creatures/the-warden.md) in [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md)
 
 ## Notes
 
@@ -63,4 +63,4 @@ Duration: 5 turns
 
 ## Bugs
 
-- If this arrow misses, the target still makes a saving throw against [Ruptured](https://bg3.wiki/wiki/Ruptured), and becomes Ruptured if the save failed.
+- If this arrow misses, the target still makes a saving throw against [Ruptured](../../conditions/ruptured.md), and becomes Ruptured if the save failed.

@@ -17,14 +17,14 @@ uids:
 
 # Upper City Access Orders
 
-**Upper City Access Orders** is a common [Note](https://bg3.wiki/wiki/Note). It is a set of orders given to the Flaming Fists to close the [Upper City](https://bg3.wiki/wiki/Upper_City) off from the rest of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Upper City Access Orders** is a common [Note](../../disambiguation/note.md). It is a set of orders given to the Flaming Fists to close the [Upper City](../../locations/upper-city.md) off from the rest of [Baldur's Gate](../../locations/baldurs-gate.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Notes](../../lore/notes.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On [Fist Healer Darbonna](https://bg3.wiki/wiki/Darbonna).
+- On [Fist Healer Darbonna](../../creatures/darbonna.md).
 
 ## Text
 

@@ -23,8 +23,8 @@ A list of recent donations to the refugee camp in Wyrm's Crossing.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Books](../../lore/books.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,26 +32,26 @@ A list of recent donations to the refugee camp in Wyrm's Crossing.
 
 ## Where to find
 
-- On a table in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 62 Y: -110
+- On a table in [Rivington](../../locations/rivington.md) at X: 62 Y: -110
 
 ## Text
 
-[The [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist), tasked by the city's Parliament with oversight of the gathering and distribution of donations to the refugees in Rivington, responded with what appears to be a half-hearted attempt to list donations and donors. The list, much amended, possibly to conceal peculation by the Fists, includes the following entries.]
+[The [Flaming Fist](../../lore/flaming-fist.md), tasked by the city's Parliament with oversight of the gathering and distribution of donations to the refugees in Rivington, responded with what appears to be a half-hearted attempt to list donations and donors. The list, much amended, possibly to conceal peculation by the Fists, includes the following entries.]
 
-- [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth), nine (9) worn blankets of indifferent cleanliness
+- [Alan Alyth](../../creatures/alan-alyth.md), nine (9) worn blankets of indifferent cleanliness
 
-- [Lord Whitburn](https://bg3.wiki/wiki/Lord_Whitburn), twenty-three (23) male shoes, mid-size, suitable for urban wear only
+- [Lord Whitburn](../../creatures/lord-whitburn.md), twenty-three (23) male shoes, mid-size, suitable for urban wear only
 
-- [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon), three (3) sets of worn travel cookware and utensils
+- [Entharl Danthelon](../../creatures/entharl-danthelon.md), three (3) sets of worn travel cookware and utensils
 
-- [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood), six (6) muslin pillows stuffed with human/humanoid hair
+- [Figaro Pennygood](../../creatures/figaro-pennygood.md), six (6) muslin pillows stuffed with human/humanoid hair
 
-- [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio), twenty-one (21) stuffed toy bears, unusually weighty
+- [Arfur Gregorio](../../creatures/arfur-gregorio.md), twenty-one (21) stuffed toy bears, unusually weighty
 
-- [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta), sixteen (16) books, all copies of Lord Gortash's memoirs
+- [Nansi Gretta](../../creatures/nansi-gretta.md), sixteen (16) books, all copies of Lord Gortash's memoirs
 
 - Astele Sharpe, three jars of preserved fish, six canisters of dried beans, small crate of rothé jerky, first aid supplies, blankets, cookware - this is a jumble, I'm not sorting through all this!
 
 ## Notes
 
-- "Astele Sharpe" is possibly a pseudonym of [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene)
+- "Astele Sharpe" is possibly a pseudonym of [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md)

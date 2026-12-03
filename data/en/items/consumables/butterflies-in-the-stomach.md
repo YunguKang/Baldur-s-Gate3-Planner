@@ -18,13 +18,13 @@ uids:
 
 # Butterflies in the Stomach
 
-**Butterflies in the Stomach** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Butterflies in the Stomach** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 A traditional brew of ergot and nutmeg, meant to recapture the fluttering thrill of first love.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,23 +33,23 @@ A traditional brew of ergot and nutmeg, meant to recapture the fluttering thrill
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Haemorrhaged](https://bg3.wiki/wiki/Haemorrhaged).
+- Consume the potion to inflict [Haemorrhaged](../../conditions/haemorrhaged.md).
 
 ## Condition: Haemorrhaged
 
-**[Haemorrhaged](https://bg3.wiki/wiki/Haemorrhaged)**
+**[Haemorrhaged](../../conditions/haemorrhaged.md)**
 
 Duration: 5 turns
 
-- The target takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at end of turn.
+- The target takes 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage at end of turn.
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop
-- Underneath the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), in the Hag's Basement
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop
+- Underneath the [Blushing Mermaid](../../locations/the-blushing-mermaid.md), in the Hag's Basement
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

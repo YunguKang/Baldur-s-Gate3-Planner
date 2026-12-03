@@ -17,7 +17,7 @@ uids:
 
 # Crimson Draughts' Hatch Key
 
-Crimson Draughts' Hatch Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Crimson Draughts' Hatch Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,7 +31,7 @@ A small iron key.
 
 ## Where to find
 
-- On a shelf in the upper level of [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) X: -92 Y: -78. If the explosion destroys the interior, the key can still be found via a Perception check in the debris.
+- On a shelf in the upper level of [Crimson Draughts](../../locations/crimson-draughts.md) X: -92 Y: -78. If the explosion destroys the interior, the key can still be found via a Perception check in the debris.
 
 ## Usage
 

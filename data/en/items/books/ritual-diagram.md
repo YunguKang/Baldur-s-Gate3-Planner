@@ -17,14 +17,14 @@ uids:
 
 # Ritual Diagram
 
-**Ritual Diagram** is likely a reference to [Lolth](https://bg3.wiki/wiki/Lolth).
+**Ritual Diagram** is likely a reference to [Lolth](../../creatures/lolth.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Eliette](https://bg3.wiki/wiki/Eliette)
+- [Notes](../../lore/notes.md)
+- Author: [Eliette](../../characters/eliette.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) at X: -516 Y: -408
+- In the [Whispering Depths](../../locations/whispering-depths.md) at X: -516 Y: -408
 
 ## Text
 

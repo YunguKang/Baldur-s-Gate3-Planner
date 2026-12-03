@@ -23,13 +23,13 @@ uids:
 
 # Moss-Covered Chest
 
-**Moss-Covered Chest** is a sturdy container found in [Act One](https://bg3.wiki/wiki/Act_One).
+**Moss-Covered Chest** is a sturdy container found in [Act One](../../quests/acts/act-one.md).
 
 Though most of the wood is covered with green moss, this chest is still remarkably sturdy.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -38,10 +38,10 @@ Though most of the wood is covered with green moss, this chest is still remarkab
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 29 Y: 405
+- [Blighted Village](../../meta/blighted-village.md) X: 29 Y: 405

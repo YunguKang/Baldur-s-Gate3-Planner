@@ -18,13 +18,13 @@ uids:
 
 # Embroidered Ensemble
 
-**Embroidered Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Embroidered Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A delicately-embroidered outfit inspired by the decorative spine of Sharro's 'A Sommelier's Guide to the Forgotten Realms.'
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ A delicately-embroidered outfit inspired by the decorative spine of Sharro's 'A 
 
 ## Where to find
 
-- Available only to [Gale](https://bg3.wiki/wiki/Gale) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he does not become the God of Ambitions
+- Available only to [Gale](../../creatures/gale.md) in the [epilogue](../../quests/acts/epilogue.md) if he does not become the God of Ambitions

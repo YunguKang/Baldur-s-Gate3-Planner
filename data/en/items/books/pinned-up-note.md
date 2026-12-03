@@ -17,14 +17,14 @@ uids:
 
 # Pinned-up Note
 
-**Pinned-up Note** is a common [note](https://bg3.wiki/wiki/Notes).
+**Pinned-up Note** is a common [note](../../lore/notes.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak)
+- [Notes](../../lore/notes.md)
+- Author: [Baelen Bonecloak](../../creatures/baelen-bonecloak.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Posted next to the locked door of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -23 Y: -43 in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three), if [Baelen](https://bg3.wiki/wiki/Baelen_Bonecloak) survives Act One while [Derryth](https://bg3.wiki/wiki/Derryth_Bonecloak) does not
+- Posted next to the locked door of [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -23 Y: -43 in the [Lower City](../../locations/lower-city.md) in [Act Three](../../quests/acts/act-three.md), if [Baelen](../../creatures/baelen-bonecloak.md) survives Act One while [Derryth](../../creatures/derryth-bonecloak.md) does not
 
 ## Text
 

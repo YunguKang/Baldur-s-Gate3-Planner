@@ -17,7 +17,7 @@ uids:
 
 # Altar Key
 
-Altar Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Altar Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -31,8 +31,8 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by [Orin](https://bg3.wiki/wiki/Orin)
+- Carried by [Orin](../../creatures/orin.md)
 
 ## Usage
 
-- Unlocks the [Altar of Bhaal](https://bg3.wiki/wiki/Bhaal_Temple)
+- Unlocks the [Altar of Bhaal](../../locations/bhaal-temple.md)

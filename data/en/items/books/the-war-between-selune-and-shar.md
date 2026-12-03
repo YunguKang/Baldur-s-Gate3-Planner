@@ -24,7 +24,7 @@ A book of religious lore.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,13 +33,13 @@ A book of religious lore.
 
 ## Where to find
 
-- In the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) at X: -327 Y: -136
+- In the [Owlbear Nest](../../locations/owlbear-nest.md) at X: -327 Y: -136
 
 ## Text
 
-[A dusty volume that speaks of the conflict between the sibling goddesses [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) and [Shar](https://bg3.wiki/wiki/Shar), after Selûne ignited the sun and brought life-sustaining light and warmth to the universe.]
+[A dusty volume that speaks of the conflict between the sibling goddesses [Selûne](../../creatures/selune.md) and [Shar](../../creatures/shar.md), after Selûne ignited the sun and brought life-sustaining light and warmth to the universe.]
 
 ## Notes
 
 - See also:
-  - [The Genesis of Selûne and Shar](https://bg3.wiki/wiki/The_Genesis_of_Sel%C3%BBne_and_Shar)
+  - [The Genesis of Selûne and Shar](the-genesis-of-selune-and-shar.md)

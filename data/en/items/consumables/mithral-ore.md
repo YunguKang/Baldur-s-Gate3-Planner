@@ -17,13 +17,13 @@ uids:
 
 # Mithral Ore
 
-**Mithral Ore** is listed as a "common" [Consumable](https://bg3.wiki/wiki/Consumables) item, but only two exist in any playthrough. It is used for crafting adamantine armour or weapons, all of which have the [Reeling](https://bg3.wiki/wiki/Reeling_(condition)) effect. Instructions and recipes are found in the book [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge). The crafting process is done at [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)).
+**Mithral Ore** is listed as a "common" [Consumable](consumables.md) item, but only two exist in any playthrough. It is used for crafting adamantine armour or weapons, all of which have the [Reeling](../../conditions/reeling.md) effect. Instructions and recipes are found in the book [The Great Furnace of Grymforge](../books/the-great-furnace-of-grymforge.md). The crafting process is done at [The Adamantine Forge](../../locations/adamantine-forge-location.md).
 
 Rough, unprocessed and raw - this mithral ore is ready to be fed into the forge.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 100 gp
@@ -31,18 +31,18 @@ Rough, unprocessed and raw - this mithral ore is ready to be fed into the forge.
 
 ## Where to find
 
-- In two ore veins in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge)
+- In two ore veins in the [Abandoned Refuge](../../locations/abandoned-refuge.md)
   - One is northeast of the Adamantine Forge, across some lava, against the cavern wall at X: -556 Y: 277
   - The other is northwest of Abandoned Refuge, across some lava, next to a cliff at X: -642 Y: 253
 
 ## Usage
 
 - The six items which can be crafted using this ore are:
-  - [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword)
-  - [Adamantine Mace](https://bg3.wiki/wiki/Adamantine_Mace)
-  - [Adamantine Scimitar](https://bg3.wiki/wiki/Adamantine_Scimitar)
-  - [Adamantine Shield](https://bg3.wiki/wiki/Adamantine_Shield)
-  - [Adamantine Scale Mail](https://bg3.wiki/wiki/Adamantine_Scale_Mail)
-  - [Adamantine Splint Armour](https://bg3.wiki/wiki/Adamantine_Splint_Armour)
-- See also: the [Adamantine set](https://bg3.wiki/wiki/Adamantine_set#Craftable)
+  - [Adamantine Longsword](../../equipment/weapons/adamantine-longsword.md)
+  - [Adamantine Mace](../../equipment/weapons/adamantine-mace.md)
+  - [Adamantine Scimitar](../../equipment/weapons/adamantine-scimitar.md)
+  - [Adamantine Shield](../../equipment/shields/adamantine-shield.md)
+  - [Adamantine Scale Mail](../../equipment/armour/adamantine-scale-mail.md)
+  - [Adamantine Splint Armour](../../equipment/armour/adamantine-splint-armour.md)
+- See also: the [Adamantine set](../../equipment/sets/adamantine-set.md)
 - Crafting one item uses up one Mithral Ore and only one ore can be obtained from each vein, meaning only two adamantine items can be crafted in any one game.

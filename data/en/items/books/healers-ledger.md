@@ -17,13 +17,13 @@ uids:
 
 # Healers' Ledger
 
-**Healers' Ledger** tracks the diminishing medical supplies in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing).
+**Healers' Ledger** tracks the diminishing medical supplies in the [House of Healing](../../locations/house-of-healing.md).
 
 An inventory of various poultices, tonics, and potions.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ An inventory of various poultices, tonics, and potions.
 
 ## Where to find
 
-- On a desk in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -175 Y: 14
+- On a desk in the [House of Healing](../../locations/house-of-healing.md) at X: -175 Y: 14
 
 ## Text
 
-[The [Reithwin](https://bg3.wiki/wiki/Reithwin) House of Healing's inventory of various poultices, tonics, and [potions](https://bg3.wiki/wiki/Potions). Supplies appear to have dwindled dramatically in its final days, and upon the book's front cover is scrawled a message in black ink: '[Justiciars](https://bg3.wiki/wiki/Justiciar) only. NO EXCEPTIONS.']
+[The [Reithwin](https://bg3.wiki/wiki/Reithwin) House of Healing's inventory of various poultices, tonics, and [potions](../consumables/potions.md). Supplies appear to have dwindled dramatically in its final days, and upon the book's front cover is scrawled a message in black ink: '[Justiciars](https://bg3.wiki/wiki/Justiciar) only. NO EXCEPTIONS.']

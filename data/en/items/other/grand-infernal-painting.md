@@ -17,13 +17,13 @@ uids:
 
 # Grand Infernal Painting
 
-**Grand Infernal Painting** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Grand Infernal Painting** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 Rendered with sumptuous skill, great gouting bleed seeming to squirt and dribble and spill like wine from drunk lips, the violence impeccable, the tangled quality sublime.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 35 gp
@@ -31,7 +31,7 @@ Rendered with sumptuous skill, great gouting bleed seeming to squirt and dribble
 
 ## Where to find
 
-Found displayed behind [Zevlor](https://bg3.wiki/wiki/Zevlor)'s corpse in the party camp. This item can only appear at the start [Act 3](https://bg3.wiki/wiki/Act_3) after a long rest, provided that the party did the following specific actions through the game:
+Found displayed behind [Zevlor](../../creatures/zevlor.md)'s corpse in the party camp. This item can only appear at the start [Act 3](https://bg3.wiki/wiki/Act_3) after a long rest, provided that the party did the following specific actions through the game:
 
-- The tieflings must be saved in [Act 1](https://bg3.wiki/wiki/Act_1), and ensure Zevlor survived.
-- The party must find and interact with the pod containing Zevlor in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act 2](https://bg3.wiki/wiki/Act_2), but choose to not free him.
+- The tieflings must be saved in [Act 1](../../quests/acts/act-one.md), and ensure Zevlor survived.
+- The party must find and interact with the pod containing Zevlor in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Act 2](https://bg3.wiki/wiki/Act_2), but choose to not free him.

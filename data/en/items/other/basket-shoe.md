@@ -17,7 +17,7 @@ uids:
 
 # Basket Shoe
 
-**Basket Shoe** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Basket Shoe** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 This shoe sacrifices style for sturdiness, for the wearer who may wish to beat a hasty retreat from a fancy party.
 
@@ -31,4 +31,4 @@ This shoe sacrifices style for sturdiness, for the wearer who may wish to beat a
 
 ## Where to find
 
-- Available only in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only in the [epilogue](../../quests/acts/epilogue.md)

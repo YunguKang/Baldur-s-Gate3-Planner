@@ -17,13 +17,13 @@ uids:
 
 # Ongoing Murder Investigations
 
-**Ongoing Murder Investigations** contains reports on an open investigation in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Ongoing Murder Investigations** contains reports on an open investigation in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)

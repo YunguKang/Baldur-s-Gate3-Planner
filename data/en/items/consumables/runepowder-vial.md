@@ -20,15 +20,15 @@ uids:
 
 # Runepowder Vial
 
-> Not to be confused with [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel) and [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb)
+> Not to be confused with [Runepowder Barrel](runepowder-barrel.md) and [Runepowder Bomb](runepowder-bomb.md)
 
-Runepowder Vial is a rare [Consumable](https://bg3.wiki/wiki/Consumables). It can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) when broken.
+Runepowder Vial is a rare [Consumable](consumables.md). It can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) when broken.
 
-[Runepowder](https://bg3.wiki/wiki/Runepowder) was said to be invented by [Gaerdal Ironhand](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand), the protector god of [gnomes](https://bg3.wiki/wiki/Gnome). A mere 23 vials were needed to repel an assault led by [Kurtulmak](https://forgottenrealms.fandom.com/wiki/Kurtulmak) and his [Kobold](https://bg3.wiki/wiki/Kobold) Delvers.
+[Runepowder](runepowder.md) was said to be invented by [Gaerdal Ironhand](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand), the protector god of [gnomes](../../races/gnome.md). A mere 23 vials were needed to repel an assault led by [Kurtulmak](https://forgottenrealms.fandom.com/wiki/Kurtulmak) and his [Kobold](../../races/kobold.md) Delvers.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.2 kg (0.4 lb)
@@ -37,35 +37,35 @@ Runepowder Vial is a rare [Consumable](https://bg3.wiki/wiki/Consumables). It ca
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) the vial
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) the vial
 
 - If broken, the vial explodes
 
 ## When ignited
 
-[Runepowder Vial Explosion](https://bg3.wiki/wiki/Runepowder_Vial_Explosion)
+[Runepowder Vial Explosion](../../features/actions/runepowder-vial-explosion.md)
 
 The runepowder inside explodes when ignited, damaging everything in the vicinity.
 
-Automatically [Critically Hits](https://bg3.wiki/wiki/Critical_hit) objects and environments.
+Automatically [Critically Hits](../../core-rules/critical-hit.md) objects and environments.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - AoE: 18 m (60 ft) Radius
 - Pushes: 6 m (20 ft)
 
 ## Where to find
 
-- Given by [Philomeen](https://bg3.wiki/wiki/Philomeen) in [Grymforge](https://bg3.wiki/wiki/Grymforge) during quest [Find the Explosives](https://bg3.wiki/wiki/Find_the_Explosives)
-- Unique - cannot be bought or crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy)
+- Given by [Philomeen](../../creatures/philomeen.md) in [Grymforge](../../locations/grymforge.md) during quest [Find the Explosives](https://bg3.wiki/wiki/Find_the_Explosives)
+- Unique - cannot be bought or crafted via [Alchemy](../../core-rules/alchemy.md)
 
 ## Notes
 
 - The vial is inert unless destroyed.
   - Unless its hp are exhausted, the vial can be thrown from a certain height without exploding.
     - It can also be placed on a fire surface, though it may explode immediately upon doing so.
-  - Given its mass, it only takes 1 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage from being [thrown](https://bg3.wiki/wiki/Throw).
-  - For [Falling damage](https://bg3.wiki/wiki/Falling_damage) to deal the remaining 3 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, a height of roughly 13 m (43 ft) is required.
+  - Given its mass, it only takes 1 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage from being [thrown](../../features/actions/throw.md).
+  - For [Falling damage](../../core-rules/falling-damage.md) to deal the remaining 3 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, a height of roughly 13 m (43 ft) is required.
 
 ## Bugs
 
-- Damage rolls are not actually doubled (critical hit) against objects and environments. Instead, an additional 23 [Force](https://bg3.wiki/wiki/Force) is dealt.
+- Damage rolls are not actually doubled (critical hit) against objects and environments. Instead, an additional 23 [Force](../../core-rules/damage-types/force.md) is dealt.

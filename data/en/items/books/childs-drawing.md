@@ -23,7 +23,7 @@ A child's depiction of a happy sunlit scene.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,6 +32,6 @@ A child's depiction of a happy sunlit scene.
 
 ## Where to find
 
-- In a backpack on the second floor of [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel) X: 96 Y: -61
+- In a backpack on the second floor of [Nortale's Hostel](../../locations/nortales-hostel.md) X: 96 Y: -61
 - Under floorboards in the [Moonhaven](https://bg3.wiki/wiki/Moonhaven) X: 15 Y: 360 schoolroom.
-- Near the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) X: 94 Y: 14
+- Near the [Gur Camp](../../locations/gur-camp.md) X: 94 Y: 14

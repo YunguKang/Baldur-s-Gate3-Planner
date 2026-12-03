@@ -23,7 +23,7 @@ The nurses of Reithwin made wagers of a... personal nature.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,11 +32,11 @@ The nurses of Reithwin made wagers of a... personal nature.
 
 ## Where to find
 
-- On a wooden crate in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -193 Y: 11
+- On a wooden crate in the [House of Healing](../../locations/house-of-healing.md) at X: -193 Y: 11
 
 ## Text
 
-**[House of Healing](https://bg3.wiki/wiki/House_of_Healing) Staff Pool**
+**[House of Healing](../../locations/house-of-healing.md) Staff Pool**
 
 Rules
 
@@ -52,13 +52,13 @@ Pool: 11gp
 
 [Lidwin](https://bg3.wiki/wiki/Lidwin): Chicken egg
 
-[Sinda](https://bg3.wiki/wiki/Sinda): Wine bottle
+[Sinda](../../creatures/sinda.md): Wine bottle
 
-[Hunna](https://bg3.wiki/wiki/Hunna): Carrot
+[Hunna](../../creatures/hunna.md): Carrot
 
-[Vanessa](https://bg3.wiki/wiki/Vanessa): Candlestick - Winner!
+[Vanessa](../../creatures/vanessa.md): Candlestick - Winner!
 
-[Anya](https://bg3.wiki/wiki/Anya): Ogre's finger
+[Anya](../../creatures/anya.md): Ogre's finger
 
 Round Two Bets
 
@@ -70,7 +70,7 @@ Sinda: Children's doll
 
 Hunna: Pearl necklace
 
-[Geanne](https://bg3.wiki/wiki/Geanne): Marbles
+[Geanne](../../creatures/geanne.md): Marbles
 
 Vanessa: Potato
 

@@ -29,21 +29,21 @@ If a character is proficient with musical instruments, but does not have one equ
 
 ### Starting instruments
 
-- [Lute](https://bg3.wiki/wiki/Lute)
-- [Flute](https://bg3.wiki/wiki/Flute)
-- [Hand Drum](https://bg3.wiki/wiki/Hand_Drum)
-- [Lyre](https://bg3.wiki/wiki/Lyre)
-- [Violin](https://bg3.wiki/wiki/Violin)
+- [Lute](lute.md)
+- [Flute](flute.md)
+- [Hand Drum](hand-drum.md)
+- [Lyre](lyre.md)
+- [Violin](violin.md)
 
 ### Unique instruments
 
-- [Alfira's Lute](https://bg3.wiki/wiki/Alfira's_Lute)
-- [Battered Lute](https://bg3.wiki/wiki/Battered_Lute)
-- [Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute)
-- [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre)
-- [Dostrealt's Piccolo](https://bg3.wiki/wiki/Dostrealt's_Piccolo)
-- [Falataeric Cli Lyre](https://bg3.wiki/wiki/Falataeric_Cli_Lyre)
-- [Glimmergad's Selgaunt Fiddle](https://bg3.wiki/wiki/Glimmergad's_Selgaunt_Fiddle)
-- [Kiam Goda's Kilat Drum](https://bg3.wiki/wiki/Kiam_Goda's_Kilat_Drum)
-- [Stolyarof's Table Lute](https://bg3.wiki/wiki/Stolyarof's_Table_Lute)
-- [Lute of the Merryweather Bard](https://bg3.wiki/wiki/Lute_of_the_Merryweather_Bard)
+- [Alfira's Lute](alfiras-lute.md)
+- [Battered Lute](battered-lute.md)
+- [Lihala's Lute](lihalas-lute.md)
+- [Spider's Lyre](spiders-lyre.md)
+- [Dostrealt's Piccolo](../../equipment/other/dostrealts-piccolo.md)
+- [Falataeric Cli Lyre](../../equipment/other/falataeric-cli-lyre.md)
+- [Glimmergad's Selgaunt Fiddle](../../equipment/other/glimmergads-selgaunt-fiddle.md)
+- [Kiam Goda's Kilat Drum](../../equipment/other/kiam-godas-kilat-drum.md)
+- [Stolyarof's Table Lute](../../equipment/other/stolyarofs-table-lute.md)
+- [Lute of the Merryweather Bard](lute-of-the-merryweather-bard.md)

@@ -17,13 +17,13 @@ uids:
 
 # Ethical Review of the Flaming Fist
 
-**Ethical Review of the Flaming Fist** concludes that the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) utterly lacks ethics.
+**Ethical Review of the Flaming Fist** concludes that the [Flaming Fist](../../lore/flaming-fist.md) utterly lacks ethics.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Qesenya Cestor
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at X: -24 Y: 191
+- In [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) at X: -24 Y: 191
 
 ## Text
 

@@ -23,13 +23,13 @@ uids:
 
 # Absolute Outfit
 
-Absolute Outfit is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+Absolute Outfit is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
-Adorned with the tripartite symbol of the [Absolute](https://bg3.wiki/wiki/Absolute), this ensemble of black and green presents the wearer as either a mocker or a devotee of the cult. Or someone who likes the cut and colour. Or someone who is cold.
+Adorned with the tripartite symbol of the [Absolute](../../unsorted/absolute.md), this ensemble of black and green presents the wearer as either a mocker or a devotee of the cult. Or someone who likes the cut and colour. Or someone who is cold.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp

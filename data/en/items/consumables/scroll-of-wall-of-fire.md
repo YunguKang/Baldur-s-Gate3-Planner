@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Wall of Fire
 
-A Scroll of Wall of Fire is a single-use scroll that allows the user to cast [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) as an action.
+A Scroll of Wall of Fire is a single-use scroll that allows the user to cast [Wall of Fire](../../spells/level-4/wall-of-fire.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

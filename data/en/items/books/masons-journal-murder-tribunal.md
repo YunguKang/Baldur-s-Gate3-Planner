@@ -17,7 +17,7 @@ uids:
 
 # Mason's Journal (Murder Tribunal)
 
-> Not to be confused with [Mason's Journal (Reithwin Tollhouse)](https://bg3.wiki/wiki/Mason%27s_Journal_(Reithwin_Tollhouse))
+> Not to be confused with [Mason's Journal (Reithwin Tollhouse)](masons-journal-reithwin-tollhouse.md)
 
 **Mason's Journal** is likely the personal notebook of the structural designer of the Murder Tribunal.
 
@@ -25,7 +25,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -34,8 +34,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest) at the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) at X: -1258 Y: 521
+- In a [Wooden Chest](../other/wooden-chest.md) at the [Murder Tribunal](../../locations/murder-tribunal.md) at X: -1258 Y: 521
 
 ## Text
 
-Never in all the years of my craft have I felt I was carving my own tomb. This armoured husk I once thought a man... He has trapped me here during the renovations. While he says I'm free to leave after the work is done... [Ilmater](https://bg3.wiki/wiki/Ilmater), this Godsawful smell. I'm no fool.
+Never in all the years of my craft have I felt I was carving my own tomb. This armoured husk I once thought a man... He has trapped me here during the renovations. While he says I'm free to leave after the work is done... [Ilmater](../../creatures/ilmater.md), this Godsawful smell. I'm no fool.

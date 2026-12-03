@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Scroll of Silence is single-use scroll which allows the user to cast [Silence](https://bg3.wiki/wiki/Silence) as an [Action](https://bg3.wiki/wiki/Resources#Action).
+Scroll of Silence is single-use scroll which allows the user to cast [Silence](../../spells/level-2/silence.md) as an [Action](../../core-rules/resources.md).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)

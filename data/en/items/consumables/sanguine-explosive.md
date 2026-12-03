@@ -21,13 +21,13 @@ uids:
 
 # Sanguine Explosive
 
-**Sanguine Explosive** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) which can be [thrown](https://bg3.wiki/wiki/Throw) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
+**Sanguine Explosive** is a [Consumable](consumables.md) ([Grenade](grenades.md)) which can be [thrown](../../features/actions/throw.md) and [explodes](explosives.md) on impact.
 
 Create a surface of blood.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -36,28 +36,28 @@ Create a surface of blood.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a vial that explodes on impact
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a vial that explodes on impact
 
 ## When thrown
 
-[Fiendish Flameblast](https://bg3.wiki/wiki/Fiendish_Flameblast) (Bonus Action)
+[Fiendish Flameblast](../../features/actions/fiendish-flameblast.md) (Bonus Action)
 
-Explode in a powerful blast that ignites creatures with [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)).
+Explode in a powerful blast that ignites creatures with [Burning](../../conditions/burning-orthonic.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - AoE: 2 m (7 ft) Radius
 
 ## Where to find
 
-- Sold by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in the [Lower City](https://bg3.wiki/wiki/Lower_City) if a character allows her to take their blood after drinking the [Mysterious Potion](https://bg3.wiki/wiki/Mysterious_Potion)
+- Sold by [Araj Oblodra](../../creatures/araj-oblodra.md) in the [Lower City](../../locations/lower-city.md) if a character allows her to take their blood after drinking the [Mysterious Potion](mysterious-potion.md)
 
 ## Notes
 
 - It is possible to donate blood to Araj Oblodra once per long rest. Although Araj does not mention this, upon each occasion of donating she gains two Sanguine Explosives to sell; the explosives are in her trade list after donating.
-- This item is functionally similar to the [Orthonic Handbomb](https://bg3.wiki/wiki/Orthonic_Handbomb), though it lacks the [Quickly Ticking Mine](https://bg3.wiki/wiki/Quickly_Ticking_Mine) condition.
+- This item is functionally similar to the [Orthonic Handbomb](orthonic-handbomb.md), though it lacks the [Quickly Ticking Mine](../../conditions/quickly-ticking-mine.md) condition.
 
 ## Bugs
 
-- Due to a script used in the `Item Template`, kills with this grenade *do not* reward [experience](https://bg3.wiki/wiki/Experience).
-- When using [Throw](https://bg3.wiki/wiki/Throw), the radius appears to be 4 m / 13 ft, but the actual radius is only 2 m / 7 ft.
+- Due to a script used in the `Item Template`, kills with this grenade *do not* reward [experience](../../core-rules/experience.md).
+- When using [Throw](../../features/actions/throw.md), the radius appears to be 4 m / 13 ft, but the actual radius is only 2 m / 7 ft.
 - Most characters do not respond or turn hostile when their allies are damaged or even killed by this item's explosion, including the chain explosions caused by it.

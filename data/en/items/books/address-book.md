@@ -23,7 +23,7 @@ A large book containing the addresses of important people and buisinesses in the
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,56 +32,56 @@ A large book containing the addresses of important people and buisinesses in the
 
 ## Where to find
 
-- On a cupboard in a corner of the main room in the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) Post House in [Rivington](https://bg3.wiki/wiki/Rivington)
+- On a cupboard in a corner of the main room in the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) Post House in [Rivington](../../locations/rivington.md)
 
 ## Text
 
 [A collection of postal addresses for notable cityfolk.]
 
-**[Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth):** Elfsong Tavern, Eastway
+**[Alan Alyth](../../creatures/alan-alyth.md):** Elfsong Tavern, Eastway
 
-**[Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey):** Water Queen's House, The Steeps (note: ONLY send couriers with Water Breathing potions to hand)
+**[Allandra Grey](../../creatures/allandra-grey.md):** Water Queen's House, The Steeps (note: ONLY send couriers with Water Breathing potions to hand)
 
-**[Bloris Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney):** Counting House, The Steeps
+**[Bloris Meadhoney](../../creatures/bloris-meadhoney.md):** Counting House, The Steeps
 
 **[Captain Grisly](https://bg3.wiki/wiki/Captain_Grisly):** (real name? unlikely): Blushing Mermaid (note: warn couriers - armed postfolk don't often return)
 
-**[Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry):** Large abode opposite Baldur's Mouth, Heapside
+**[Cora Highberry](../../creatures/cora-highberry.md):** Large abode opposite Baldur's Mouth, Heapside
 
-**[Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle):** Baldur's Mouth, Heapside (note: has requested full time courier for Mouth shipping)
+**[Ettvard Needle](../../creatures/ettvard-needle.md):** Baldur's Mouth, Heapside (note: has requested full time courier for Mouth shipping)
 
-**[Father Lorgan](https://bg3.wiki/wiki/Lorgan):** (note: Deceased, address post to Rector Yannis): Open Hand Temple, Rivington
+**[Father Lorgan](../../creatures/lorgan.md):** (note: Deceased, address post to Rector Yannis): Open Hand Temple, Rivington
 
-**[Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood):** Facemaker's Fashion, near Upper City Gates
+**[Figaro Pennygood](../../creatures/figaro-pennygood.md):** Facemaker's Fashion, near Upper City Gates
 
-**[Havkelaag](https://bg3.wiki/wiki/Havkelaag):** (note: has 'philosophical objection' to postal service, address to Golbraith to get anything done): The Society of Brilliance Lodge, The Steeps
+**[Havkelaag](../../creatures/havkelaag.md):** (note: has 'philosophical objection' to postal service, address to Golbraith to get anything done): The Society of Brilliance Lodge, The Steeps
 
-**[Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath):** Jannath Estate Mansion, near Upper City Gates
+**[Lady Jannath](../../creatures/fireliia-jannath.md):** Jannath Estate Mansion, near Upper City Gates
 
-**[Lorroakan](https://bg3.wiki/wiki/Lorroakan):** Ramazith's Tower, The Wide (note: ALL post to be directed via Sorcerous Sundries, Heapside)
+**[Lorroakan](../../creatures/lorroakan.md):** Ramazith's Tower, The Wide (note: ALL post to be directed via Sorcerous Sundries, Heapside)
 
 **[Mamzell Amira](https://bg3.wiki/wiki/Mamzell_Amira):** Sharess' Caress, Wyrm's Crossing
 
-**[Manip Nestor](https://bg3.wiki/wiki/Nestor):** Flaming Fist Barracks, Basilisk Gate (note: recent reassignment to Rivington)
+**[Manip Nestor](../../creatures/nestor.md):** Flaming Fist Barracks, Basilisk Gate (note: recent reassignment to Rivington)
 
-**[Vicar Humbletoes](https://bg3.wiki/wiki/Vicar_Humbletoes):** Stormshore Tabernacle, Eastway
+**[Vicar Humbletoes](../../creatures/humbletoes.md):** Stormshore Tabernacle, Eastway
 
 ## Notes
 
 - All the characters mentioned can be found in game:
-  - [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth): owner/bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
-  - [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey): the Flood Tide Wavemistress of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House)
-  - [Bloris Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney): the head clerk of [the Counting House](https://bg3.wiki/wiki/The_Counting_House)
-  - [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly): the owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid).
-  - [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry): a citizen hosting a wine festival at her home
-  - [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle): editor in chief for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette)*
-  - [Father Lorgan](https://bg3.wiki/wiki/Lorgan): the deceased cleric of [Ilmater](https://bg3.wiki/wiki/Ilmater) and a priest of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple)
-  - [Rector Yannis](https://bg3.wiki/wiki/Yannis): follower of [Ilmater](https://bg3.wiki/wiki/Deities#Ilmater) in the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple)
-  - [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood): merchant owner of the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique)
-  - [Havkelaag](https://bg3.wiki/wiki/Havkelaag): member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
-  - [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas): a retired [mind flayer](https://bg3.wiki/wiki/Mind_flayer) hunter
-  - [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath): fiancé of [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras)
-  - [Lorroakan](https://bg3.wiki/wiki/Lorroakan): powerful wizard proprietor of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
-  - [Mamzell Amira](https://bg3.wiki/wiki/Amira): proprietor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
-  - [Manip Nestor](https://bg3.wiki/wiki/Nestor): [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) guarding the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn)
-  - [Vicar Humbletoes](https://bg3.wiki/wiki/Humbletoes): merchant and guardian of the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)
+  - [Alan Alyth](../../creatures/alan-alyth.md): owner/bartender of the [Elfsong Tavern](../../locations/elfsong-tavern.md)
+  - [Allandra Grey](../../creatures/allandra-grey.md): the Flood Tide Wavemistress of the [Water Queen's House](../../locations/water-queens-house.md)
+  - [Bloris Meadhoney](../../creatures/bloris-meadhoney.md): the head clerk of [the Counting House](../../locations/the-counting-house.md)
+  - [Captain Grisly](../../creatures/quenora-grisly.md): the owner of [The Blushing Mermaid](../../locations/the-blushing-mermaid.md).
+  - [Cora Highberry](../../creatures/cora-highberry.md): a citizen hosting a wine festival at her home
+  - [Ettvard Needle](../../creatures/ettvard-needle.md): editor in chief for the *[Baldur's Mouth Gazette](../other/baldurs-mouth-gazette.md)*
+  - [Father Lorgan](../../creatures/lorgan.md): the deceased cleric of [Ilmater](../../creatures/ilmater.md) and a priest of the [Open Hand Temple](../../locations/open-hand-temple.md)
+  - [Rector Yannis](../../creatures/yannis.md): follower of [Ilmater](../../lore/deities.md) in the [Open Hand Temple](../../locations/open-hand-temple.md)
+  - [Figaro Pennygood](../../creatures/figaro-pennygood.md): merchant owner of the [Facemaker's Boutique](../../locations/facemakers-boutique.md)
+  - [Havkelaag](../../creatures/havkelaag.md): member of the [Society of Brilliance](../../lore/society-of-brilliance.md)
+  - [Golbraith Stredivas](../../creatures/golbraith-stredivas.md): a retired [mind flayer](../../races/mind-flayer.md) hunter
+  - [Lady Jannath](../../creatures/fireliia-jannath.md): fiancé of [Oskar Fevras](../../creatures/oskar-fevras.md)
+  - [Lorroakan](../../creatures/lorroakan.md): powerful wizard proprietor of [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
+  - [Mamzell Amira](../../creatures/amira.md): proprietor of [Sharess' Caress](../../locations/sharess-caress.md)
+  - [Manip Nestor](../../creatures/nestor.md): [Flaming Fist](../../lore/flaming-fist.md) guarding the [Requisitioned Barn](../../locations/requisitioned-barn.md)
+  - [Vicar Humbletoes](../../creatures/humbletoes.md): merchant and guardian of the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md)

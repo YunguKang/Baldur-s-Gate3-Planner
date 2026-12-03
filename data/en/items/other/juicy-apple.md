@@ -17,13 +17,13 @@ uids:
 
 # Juicy Apple
 
-**Juicy Apple** is a [consumable](https://bg3.wiki/wiki/Consumables) item.
+**Juicy Apple** is a [consumable](../consumables/consumables.md) item.
 
 A succulent, red apple that almost begs to be bitten into.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -32,11 +32,11 @@ A succulent, red apple that almost begs to be bitten into.
 
 ## Condition: Upset Stomach
 
-**[Upset Stomach](https://bg3.wiki/wiki/Upset_Stomach)**
+**[Upset Stomach](../../conditions/upset-stomach.md)**
 
 - Something was off about that apple.
-- When the duration ends, make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). Failing will inflict the condition [Feverish](https://bg3.wiki/wiki/Feverish).
+- When the duration ends, make a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). Failing will inflict the condition [Feverish](../../conditions/feverish.md).
 
 ## Where to find
 
-Found in various locations in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands).
+Found in various locations in the [Sunlit Wetlands](../../locations/sunlit-wetlands.md).

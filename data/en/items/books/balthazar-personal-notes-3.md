@@ -17,14 +17,14 @@ uids:
 
 # Balthazar Personal Notes: 3
 
-**Balthazar Personal Notes: 3** contains a list of requests made by [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Balthazar Personal Notes: 3** contains a list of requests made by [Balthazar](../../creatures/balthazar.md).
 
 A collection of notes written by Balthazar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A collection of notes written by Balthazar.
 
 ## Where to find
 
-- In [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_chambers) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -144 Y: -161
+- In [Balthazar's Chambers](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -144 Y: -161
 
 ## Text
 
 **Requests from the next caravan:**
 
-- Any works by [Mordenkainen](https://forgottenrealms.fandom.com/wiki/Mordenkainen): must catch up on current events *(**NO** [Volo](https://bg3.wiki/wiki/Volo) - better a century of ignorance)*
+- Any works by [Mordenkainen](https://forgottenrealms.fandom.com/wiki/Mordenkainen): must catch up on current events *(**NO** [Volo](../../creatures/volo.md) - better a century of ignorance)*
 
 - hin vellum: holds ink like no other *(could harvest from an acolyte?)*
 
@@ -47,5 +47,5 @@ A collection of notes written by Balthazar.
 ## Notes
 
 - See also:
-  - [Balthazar's Notes](https://bg3.wiki/wiki/Balthazar%27s_Notes)
-  - [Balthazar Personal Notes: 2](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_2)
+  - [Balthazar's Notes](balthazars-notes.md)
+  - [Balthazar Personal Notes: 2](balthazar-personal-notes-2.md)

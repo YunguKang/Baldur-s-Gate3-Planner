@@ -17,15 +17,15 @@ uids:
 
 # Pilgrim's Prayer (Woman)
 
-> Not to be confused with [Pilgrim's Prayer (Harrison)](https://bg3.wiki/wiki/Pilgrim%27s_Prayer_(Harrison))
+> Not to be confused with [Pilgrim's Prayer (Harrison)](pilgrims-prayer-harrison.md)
 
-**Pilgrim's Prayer (Woman)** is a friendly letter written to [Lathander](https://bg3.wiki/wiki/Lathander).
+**Pilgrim's Prayer (Woman)** is a friendly letter written to [Lathander](../../creatures/lathander.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On an altar in the wilderness of [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) X: -17 Y: 24
+- On an altar in the wilderness of [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: -17 Y: 24
 
 ## Text
 

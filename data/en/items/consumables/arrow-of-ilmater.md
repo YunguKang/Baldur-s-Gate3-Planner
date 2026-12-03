@@ -24,13 +24,13 @@ uids:
 
 # Arrow of Ilmater
 
-Arrow of Ilmater is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+Arrow of Ilmater is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Named by a cleric of Loviatar for her own amusement.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.1 kg (0.2 lb)
@@ -40,31 +40,31 @@ Named by a cleric of Loviatar for her own amusement.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deals Weapon Damage + 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- Deals Weapon Damage + 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md)
   - Range: 18 m (60 ft)
-  - Inflicts [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater_(condition))
+  - Inflicts [Arrow of Ilmater](../../conditions/arrow-of-ilmater-condition.md)
     - Duration: 1 turn
 
 ## Condition: Arrow of Ilmater
 
-**[Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater_(condition))**
+**[Arrow of Ilmater](../../conditions/arrow-of-ilmater-condition.md)**
 
 Duration: 1 turn
 
-- Cannot regain [Hit Points](https://bg3.wiki/wiki/Hit_Points)
+- Cannot regain [Hit Points](../../core-rules/hit-points.md)
 
 ## Where to find
 
-- Sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-  - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Dammon](https://bg3.wiki/wiki/Dammon) in the Emerald Grove
-  - [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz) in the [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury)
-  - [Mattis](https://bg3.wiki/wiki/Mattis) in the Emerald Grove / in the Last Light Inn
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) in the Last Light Inn
-  - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+- Sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [Arron](../../creatures/arron.md) in the [Emerald Grove](../../locations/emerald-grove.md)
+  - [Barcus Wroot](../../creatures/barcus-wroot.md) in the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Dammon](../../creatures/dammon.md) in the Emerald Grove
+  - [Fytz the Firecracker](../../creatures/fytz.md) in the [Stormshore Armoury](../../locations/stormshore-armoury.md)
+  - [Mattis](../../creatures/mattis.md) in the Emerald Grove / in the Last Light Inn
+  - [Quartermaster Talli](../../creatures/talli.md) in the Last Light Inn
+  - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 - Occasionally carried by enemies who use ranged weapons
 
 ## Notes

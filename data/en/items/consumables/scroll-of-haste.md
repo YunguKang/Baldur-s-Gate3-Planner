@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Haste
 
-Scroll of Haste is a single-use scroll that allows the user to cast [Haste](https://bg3.wiki/wiki/Haste) as an action.
+Scroll of Haste is a single-use scroll that allows the user to cast [Haste](../../spells/level-3/haste.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,20 +31,20 @@ Scroll of Haste is a single-use scroll that allows the user to cast [Haste](http
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Hastened](https://bg3.wiki/wiki/Hastened_(condition))
+- Grants [Hastened](../../conditions/hastened-condition.md)
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Condition: Hastened
 
-**[Hastened](https://bg3.wiki/wiki/Hastened_(condition))**
+**[Hastened](../../conditions/hastened-condition.md)**
 
 Duration: 10 turns
 
-- Creature has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Hastened_(condition)#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
-- When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- Creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/hastened-condition.md)]* and it can take one additional [Action](../../core-rules/resources.md) per turn.
+- When the condition ends, the creature becomes [Lethargic](../../conditions/lethargic.md).
 
 ## Where to find
 

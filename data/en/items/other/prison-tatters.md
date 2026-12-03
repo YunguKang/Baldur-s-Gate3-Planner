@@ -18,13 +18,13 @@ uids:
 
 # Prison Tatters
 
-**Prison Tatters** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Prison Tatters** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Infested with vermin and stiff with dirt, this garb - if you can call it such - reeks to high heaven.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Infested with vermin and stiff with dirt, this garb - if you can call it such - 
 
 ## Where to find
 
-- Available only to [Minsc](https://bg3.wiki/wiki/Minsc) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) take over the [Guild](https://bg3.wiki/wiki/Guild)
+- Available only to [Minsc](../../creatures/minsc.md) in the [epilogue](../../quests/acts/epilogue.md) if the [Zhentarim](../../lore/zhentarim.md) take over the [Guild](../../lore/the-guild.md)

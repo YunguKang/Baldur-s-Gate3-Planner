@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Artistry of War
 
-Scroll of Artistry of War is a single-use scroll which can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) or used to cast [Artistry of War](https://bg3.wiki/wiki/Artistry_of_War).
+Scroll of Artistry of War is a single-use scroll which can be [transcribed](../../core-rules/transcribing-scrolls.md) or used to cast [Artistry of War](https://bg3.wiki/wiki/Artistry_of_War).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,15 +31,15 @@ Scroll of Artistry of War is a single-use scroll which can be [transcribed](http
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Cast [Curriculum of Strategy: Artistry of War](https://bg3.wiki/wiki/Curriculum_of_Strategy:_Artistry_of_War).
+- Cast [Curriculum of Strategy: Artistry of War](../../spells/level-5/curriculum-of-strategy-artistry-of-war.md).
   - Range: 18 m (60 ft)
 
 ## Where to find
 
-- Obtained by reading [The Red Knight's Final Strategem](https://bg3.wiki/wiki/The_Red_Knight%27s_Final_Strategem), found in the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) at X: 368 Y: 1057
+- Obtained by reading [The Red Knight's Final Strategem](../books/the-red-knights-final-strategem.md), found in the [Sorcerous Vault](../../locations/sorcerous-vault.md) at X: 368 Y: 1057
 
 ## Notes
 
-- This scroll can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a [wizard's](https://bg3.wiki/wiki/Wizard) spellbook, which allows [Curriculum of Strategy: Artistry of War](https://bg3.wiki/wiki/Curriculum_of_Strategy:_Artistry_of_War) to be cast using a [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) once per [short rest](https://bg3.wiki/wiki/Short_rest).
+- This scroll can be [transcribed](../../core-rules/transcribing-scrolls.md) into a [wizard's](../../classes/wizard.md) spellbook, which allows [Curriculum of Strategy: Artistry of War](../../spells/level-5/curriculum-of-strategy-artistry-of-war.md) to be cast using a [Level 5 Spell Slot](../../spells/spells.md) once per [short rest](../../core-rules/resting.md).

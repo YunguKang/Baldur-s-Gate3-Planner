@@ -21,13 +21,13 @@ uids:
 
 # Shadowheart's Clothes
 
-**Shadowheart's Clothes** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Shadowheart's Clothes** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A little bar of standard-issue cloister soap is tucked into this outfit. It smells like lime and religious fervour.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -37,4 +37,4 @@ A little bar of standard-issue cloister soap is tucked into this outfit. It smel
 
 ## Where to find
 
-- [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) starting camp clothing
+- [Shadowheart's](../../creatures/shadowheart.md) starting camp clothing

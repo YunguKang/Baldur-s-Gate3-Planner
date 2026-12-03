@@ -20,11 +20,11 @@ uids:
 
 # Underwear (Elf)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Elf](https://bg3.wiki/wiki/Elf) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Elf](../../races/elf.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,11 +32,11 @@ uids:
 
 # Variant
 
-**Underwear** is the blue recolour of the [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Elf](https://bg3.wiki/wiki/Elf) race.
+**Underwear** is the blue recolour of the [Underwear](../../equipment/other/camp-clothing.md) of the [Elf](../../races/elf.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

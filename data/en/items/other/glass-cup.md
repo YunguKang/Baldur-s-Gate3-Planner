@@ -18,13 +18,13 @@ wiki_categories:
 
 # Glass Cup
 
-**Glass Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Glass Cup** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Gnomes are known to melt and reshape their glass shards, resulting in this cup's distinct green tint.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

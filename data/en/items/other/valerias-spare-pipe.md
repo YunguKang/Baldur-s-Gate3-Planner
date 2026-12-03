@@ -14,13 +14,13 @@ wiki_categories:
 
 # Valeria's Spare Pipe
 
-**Valeria's Spare Pipe** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Valeria's Spare Pipe** is a common [Miscellaneous](miscellaneous.md) Item.
 
 Tusk-chewed and bent slightly to sit neatly under a trunk, this pipe has seen a great deal of the city's craven underbelly.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

@@ -18,7 +18,7 @@ uids:
 
 # Gladitorial Sandals
 
-**Gladitorial Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Gladitorial Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Worn by warriors upon the bloodiest sands.
 

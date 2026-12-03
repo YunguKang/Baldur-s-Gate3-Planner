@@ -17,14 +17,14 @@ uids:
 
 # BE WARNED
 
-**BE WARNED** is a warning to not touch the magic buttons in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower).
+**BE WARNED** is a warning to not touch the magic buttons in [Ramazith's Tower](../../locations/ramaziths-tower.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Miklaur](https://bg3.wiki/wiki/Miklaur)
+- [Notes](../../lore/notes.md)
+- Author: [Miklaur](../../creatures/miklaur.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a window ledge in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) X: 4983 Y: 689.
+- On a window ledge in [Ramazith's Tower](../../locations/ramaziths-tower.md) X: 4983 Y: 689.
 
 ## Text
 
 Dear staff,
 
-Following from our meeting, be warned - officially - never to touch [Lorroakan's](https://bg3.wiki/wiki/Lorroakan) magic buttons within the tower. He alone knows which is where and why and any mistake could prove quite deadly. May Vompter rest in peace.
+Following from our meeting, be warned - officially - never to touch [Lorroakan's](../../creatures/lorroakan.md) magic buttons within the tower. He alone knows which is where and why and any mistake could prove quite deadly. May Vompter rest in peace.
 
 Miklaur

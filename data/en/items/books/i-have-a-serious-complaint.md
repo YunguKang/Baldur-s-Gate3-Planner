@@ -17,14 +17,14 @@ uids:
 
 # I Have a Serious Complaint!
 
-**I Have a Serious Complaint!** is a note from Lady Madeline Whitburn complaining to [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) that the potion they purchased to cure Lord Whitburn's stiffness problem didn't work.
+**I Have a Serious Complaint!** is a note from Lady Madeline Whitburn complaining to [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) that the potion they purchased to cure Lord Whitburn's stiffness problem didn't work.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Madeline Whitburn](https://bg3.wiki/wiki/Madeline_Whitburn)
+- [Notes](../../lore/notes.md)
+- Author: [Madeline Whitburn](../../creatures/madeline-whitburn.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -20 Y: -33
+- In [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) in the [Lower City](../../locations/lower-city.md) at X: -20 Y: -33
 
 ## Text
 
@@ -46,4 +46,4 @@ I want my money back, and immediately!...Unless, maybe, you have an alternative 
 
 ## Notes
 
-- It is not clear if the mentioned *Lord Whitburn* is the same as [Lord Whitburn](https://bg3.wiki/wiki/Lord_Whitburn), who can be found near the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) in the [Lower City](https://bg3.wiki/wiki/Lower_City), together with a noble woman named [Lady Whitburn](https://bg3.wiki/wiki/Lady_Whitburn). The relationship between [Lady Madeline Whitburn](https://bg3.wiki/wiki/Madeline_Whitburn) and the other two Whitburns is unclear.
+- It is not clear if the mentioned *Lord Whitburn* is the same as [Lord Whitburn](../../creatures/lord-whitburn.md), who can be found near the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) in the [Lower City](../../locations/lower-city.md), together with a noble woman named [Lady Whitburn](../../creatures/lady-whitburn.md). The relationship between [Lady Madeline Whitburn](../../creatures/madeline-whitburn.md) and the other two Whitburns is unclear.

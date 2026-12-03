@@ -17,13 +17,13 @@ uids:
 
 # Mistress of the Night and Friends
 
-**Mistress of the Night and Friends** is a story about a Priestess of [Shar](https://bg3.wiki/wiki/Shar). It is written by an unknown author.
+**Mistress of the Night and Friends** is a story about a Priestess of [Shar](../../creatures/shar.md). It is written by an unknown author.
 
 A series of stories distributed among children to encourage the worship of the goddess Shar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ A series of stories distributed among children to encourage the worship of the g
 
 ## Where to find
 
-- On a table in the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) of the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) at X: 69 Y: 261
-- On a bookshelf in the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 119 Y: -12
+- On a table in the [Riverside Teahouse](../../locations/sunlit-wetlands.md) of the [Sunlit Wetlands](../../locations/sunlit-wetlands.md) at X: 69 Y: 261
+- On a bookshelf in the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 119 Y: -12
 
 ## Text
 

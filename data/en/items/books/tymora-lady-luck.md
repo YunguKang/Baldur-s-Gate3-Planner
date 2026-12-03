@@ -18,13 +18,13 @@ uids:
 
 # Tymora, Lady Luck
 
-**Tymora, Lady Luck** contains a list of oaths to invoke [Tymora](https://bg3.wiki/wiki/Deities#Tymora), the goddess of good fortune.
+**Tymora, Lady Luck** contains a list of oaths to invoke [Tymora](../../lore/deities.md), the goddess of good fortune.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,7 +33,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 113 Y: -28
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 113 Y: -28
 
 ## Text
 

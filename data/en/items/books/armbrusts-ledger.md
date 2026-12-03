@@ -24,8 +24,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Tym Armbrust](https://bg3.wiki/wiki/Tym_Armbrust)
+- [Books](../../lore/books.md)
+- Author: [Tym Armbrust](../../creatures/tym-armbrust.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Armbrust's Home](https://bg3.wiki/wiki/Armbrust%27s_Home) at X: 19 Y: -10
+- In [Armbrust's Home](../../locations/armbrusts-home.md) at X: 19 Y: -10
 
 ## Text
 
@@ -42,4 +42,4 @@ This book is redolent with the enticing smell of paper and ink.
 ## Notes
 
 - See also:
-  - [Missed Payment](https://bg3.wiki/wiki/Missed_Payment)
+  - [Missed Payment](missed-payment.md)

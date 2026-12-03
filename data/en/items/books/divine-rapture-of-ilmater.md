@@ -17,13 +17,13 @@ uids:
 
 # Divine Rapture of Ilmater
 
-**Divine Rapture of Ilmater** describes the death of an avatar of [Ilmater](https://bg3.wiki/wiki/Ilmater). The Broken God carried a follower of [Bhaal](https://bg3.wiki/wiki/Bhaal), God of Murder, into the Sea of Fallen Stars, leaving behind only an iron helm that washed ashore.
+**Divine Rapture of Ilmater** describes the death of an avatar of [Ilmater](../../creatures/ilmater.md). The Broken God carried a follower of [Bhaal](../../creatures/bhaal.md), God of Murder, into the Sea of Fallen Stars, leaving behind only an iron helm that washed ashore.
 
 A religious text detailing the trials of the Broken God.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A religious text detailing the trials of the Broken God.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -95 Y: 3
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -95 Y: 3
 
 ## Text
 

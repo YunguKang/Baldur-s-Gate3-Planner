@@ -22,11 +22,11 @@ uids:
 
 # Underwear (Incubus A)
 
-**Underwear** is a set of [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) designed for the [Succubus/Incubus](https://bg3.wiki/wiki/Succubus) race.
+**Underwear** is a set of [Underwear](../../equipment/other/camp-clothing.md) designed for the [Succubus/Incubus](https://bg3.wiki/wiki/Succubus) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -34,15 +34,15 @@ uids:
 
 ## Notes
 
-- Unlike other underwear, this version of Incubus underwear cannot be [dyed](https://bg3.wiki/wiki/Dye).
+- Unlike other underwear, this version of Incubus underwear cannot be [dyed](../../core-rules/dyes.md).
 
 # Underwear (Incubus B)
 
-**Underwear** is a set of [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) designed for the [Succubus/Incubus](https://bg3.wiki/wiki/Succubus) race.
+**Underwear** is a set of [Underwear](../../equipment/other/camp-clothing.md) designed for the [Succubus/Incubus](https://bg3.wiki/wiki/Succubus) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -50,4 +50,4 @@ uids:
 
 ## Notes
 
-- This version of Incubus underwear can be [dyed](https://bg3.wiki/wiki/Dye) like other underwear.
+- This version of Incubus underwear can be [dyed](../../core-rules/dyes.md) like other underwear.

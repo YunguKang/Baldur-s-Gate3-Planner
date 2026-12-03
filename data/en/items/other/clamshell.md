@@ -17,13 +17,13 @@ uids:
 
 # Clamshell
 
-**Clamshells** are [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items that have no purpose except for sale.
+**Clamshells** are [miscellaneous](miscellaneous.md) items that have no purpose except for sale.
 
 A quick shake sends this mollusc's imperfect pearl rattling around within its hinged shell.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

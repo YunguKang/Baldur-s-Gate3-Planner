@@ -17,14 +17,14 @@ uids:
 
 # Druids' Ledger
 
-**Druids' Ledger** keeps track of the supplies in [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Druids' Ledger** keeps track of the supplies in [Emerald Grove](../../locations/emerald-grove.md).
 
 A detailed records of the druids' food and medical supplies.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+- [Books](../../lore/books.md)
+- Author: [Circle of the Emerald Grove](../../lore/circle-of-the-emerald-grove.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A detailed records of the druids' food and medical supplies.
 
 ## Where to find
 
-- In the storage room in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at X: 206 Y: 584
+- In the storage room in the [Emerald Grove](../../locations/emerald-grove.md) at X: 206 Y: 584
 
 ## Text
 

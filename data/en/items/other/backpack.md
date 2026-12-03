@@ -23,13 +23,13 @@ uids:
 
 # Backpack
 
-**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [equipment](https://bg3.wiki/wiki/Equipment), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot. There are multiple color variants of this item.
+**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](../consumables/consumables.md), [equipment](../../equipment/equipment.md), [miscellaneous](miscellaneous.md) items and other randomized loot. There are multiple color variants of this item.
 
 A durable bag of thick canvas and leather, adorned with numerous straps and heavy buckles.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -38,13 +38,13 @@ A durable bag of thick canvas and leather, adorned with numerous straps and heav
 
 # Variant
 
-**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [equipment](https://bg3.wiki/wiki/Equipment), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot.
+**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](../consumables/consumables.md), [equipment](../../equipment/equipment.md), [miscellaneous](miscellaneous.md) items and other randomized loot.
 
 A simple canvas bag, perfect for carrying almost anything.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -52,13 +52,13 @@ A simple canvas bag, perfect for carrying almost anything.
 
 # Variant
 
-**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [equipment](https://bg3.wiki/wiki/Equipment), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot.
+**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](../consumables/consumables.md), [equipment](../../equipment/equipment.md), [miscellaneous](miscellaneous.md) items and other randomized loot.
 
 The decorative stitches on this bag's left strap are starting to come loose.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -70,13 +70,13 @@ Throughout the game as set-dressing and random loot
 
 # Variant
 
-**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [equipment](https://bg3.wiki/wiki/Equipment), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot.
+**Backpack** is a container that can be picked up or thrown. Usually contains [consumables](../consumables/consumables.md), [equipment](../../equipment/equipment.md), [miscellaneous](miscellaneous.md) items and other randomized loot.
 
 A dark stain mars the underside of this otherwise clean backpack.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -84,4 +84,4 @@ A dark stain mars the underside of this otherwise clean backpack.
 
 ## Where to find
 
-Can be found inside a burrow under a tree in the [Forest](https://bg3.wiki/wiki/Forest) X: 74 Y: 357
+Can be found inside a burrow under a tree in the [Forest](../../locations/forest.md) X: 74 Y: 357

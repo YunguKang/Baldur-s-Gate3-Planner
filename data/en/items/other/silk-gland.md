@@ -32,5 +32,5 @@ Thick and bloodied, this fleshy sack is plump and fresh.
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-- Carried by [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) and the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Carried by [Phase Spiders](../../creatures/phase-spider-creature.md) and the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md)

@@ -24,14 +24,14 @@ uids:
 
 # Letter from Ulder Ravengard
 
-**Letter from Ulder Ravengard** is a farewell letter from [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard).
+**Letter from Ulder Ravengard** is a farewell letter from [Ulder Ravengard](../../creatures/ulder-ravengard.md).
 
 A good-bye missive from Baldur's Gate's beloved Grand Duke.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Notes](../../lore/notes.md)
+- Author: [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -40,17 +40,17 @@ A good-bye missive from Baldur's Gate's beloved Grand Duke.
 
 ## Where to find
 
-- Left by [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) in camp if [Wyll](https://bg3.wiki/wiki/Wyll) leaves or is killed permanently
+- Left by [Ulder Ravengard](../../creatures/ulder-ravengard.md) in camp if [Wyll](../../creatures/wyll.md) leaves or is killed permanently
 
 ## Text
 
-- *If [Wyll](https://bg3.wiki/wiki/Wyll) left the party alive* (UID `S_ORI_Wyll_WyllLeavesTeam_RavengardLetterWyllAlive` / UUID `0c07c8d3-3b26-44ad-bd04-22d85e6b936a`):
+- *If [Wyll](../../creatures/wyll.md) left the party alive* (UID `S_ORI_Wyll_WyllLeavesTeam_RavengardLetterWyllAlive` / UUID `0c07c8d3-3b26-44ad-bd04-22d85e6b936a`):
 
 My friend, my confidante, my rescuer:
 
-None of us lives a life without regret, and mine is no exception. I thought I'd lost my [son](https://bg3.wiki/wiki/Wyll) to a [devil](https://bg3.wiki/wiki/Mizora) - but it was my own hubris that drove him away. And then, a miracle: you brought him back to me. And for that, you have my eternal thanks.
+None of us lives a life without regret, and mine is no exception. I thought I'd lost my [son](../../creatures/wyll.md) to a [devil](../../creatures/mizora.md) - but it was my own hubris that drove him away. And then, a miracle: you brought him back to me. And for that, you have my eternal thanks.
 
-It's with a heavy heart, then, that I bid you farewell. Wyll has chosen a new path, and I mean to follow. What our futures hold, I can't say - the [Absolute's](https://bg3.wiki/wiki/Absolute) parasites are still lodged in our heads, after all. But I will approach my destiny with my son at my side.
+It's with a heavy heart, then, that I bid you farewell. Wyll has chosen a new path, and I mean to follow. What our futures hold, I can't say - the [Absolute's](../../unsorted/absolute.md) parasites are still lodged in our heads, after all. But I will approach my destiny with my son at my side.
 
 Regards,
 
@@ -62,9 +62,9 @@ Greetings.
 
 What a cruelty, that I be reunited with my only son, only for him to be slaughtered. Have my sins against Wyll been so horrid that I must lose him just as I celebrated the man he'd become? Is this the fate I sealed seven long years ago when I cast him away?
 
-It wasn't so long ago that I suffered the heat of the [Hells](https://bg3.wiki/wiki/Avernus) and the wrath of [The Horned King](https://forgottenrealms.fandom.com/wiki/Baphomet). But I have never known pain like this, the anguish of the black void appearing where my heart once beat.
+It wasn't so long ago that I suffered the heat of the [Hells](../../locations/avernus.md) and the wrath of [The Horned King](https://forgottenrealms.fandom.com/wiki/Baphomet). But I have never known pain like this, the anguish of the black void appearing where my heart once beat.
 
-I'm leaving. If the parasite takes me, so be it. Better to be a [mind flayer](https://bg3.wiki/wiki/Mind_flayer) than a mere shadow in duke's clothing.
+I'm leaving. If the parasite takes me, so be it. Better to be a [mind flayer](../../races/mind-flayer.md) than a mere shadow in duke's clothing.
 
 Ulder Ravengard, Grand Duke of Baldur's Gate
 

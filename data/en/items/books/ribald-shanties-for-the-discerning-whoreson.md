@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) at X: -132 Y: -78
+- In the [The Blushing Mermaid](../../locations/the-blushing-mermaid.md) at X: -132 Y: -78
 
 ## Text
 

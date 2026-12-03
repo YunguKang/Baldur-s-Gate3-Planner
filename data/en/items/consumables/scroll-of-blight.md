@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Blight
 
-A Scroll of Blight is a single-use scroll that allows the user to cast [Blight](https://bg3.wiki/wiki/Blight) as an action.
+A Scroll of Blight is a single-use scroll that allows the user to cast [Blight](../../spells/level-4/blight.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

@@ -22,13 +22,13 @@ uids:
 
 # Delicately Constructed Outfit
 
-**Delicately Constructed Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Delicately Constructed Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Capably crafted, giving the impression of affirming wealth,
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

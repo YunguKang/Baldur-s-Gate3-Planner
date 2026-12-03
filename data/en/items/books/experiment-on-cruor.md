@@ -17,14 +17,14 @@ uids:
 
 # Experiment on Cruor
 
-**Experiment on Cruor** is a log of murder techniques conducted on Orin's [imp](https://bg3.wiki/wiki/Imp) butler, [Cruor](https://bg3.wiki/wiki/Cruor).
+**Experiment on Cruor** is a log of murder techniques conducted on Orin's [imp](../../races/imp.md) butler, [Cruor](../../creatures/cruor.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Books](../../lore/books.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [The Chosen's Room](https://bg3.wiki/wiki/Bhaal_Temple#The_Chosen's_Room) at X: 103 Y: 1013
+- In the [The Chosen's Room](../../locations/bhaal-temple.md) at X: 103 Y: 1013
 
 ## Text
 
 NIGHTAL 3
 
-[Father](https://bg3.wiki/wiki/Bhaal) sent a [butler](https://bg3.wiki/wiki/Cruor) to fawn over me. I'm not my [mind-mangled bloodkin](https://bg3.wiki/wiki/The_Dark_Urge). I need no coddling. I will send it back to Him, entrails and all.
+[Father](../../creatures/bhaal.md) sent a [butler](../../creatures/cruor.md) to fawn over me. I'm not my [mind-mangled bloodkin](../../creatures/the-dark-urge-origin.md). I need no coddling. I will send it back to Him, entrails and all.
 
 NIGHTAL 4
 

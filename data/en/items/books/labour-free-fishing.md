@@ -20,7 +20,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Pilos Lafrett
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -28,7 +28,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Attached to a training dummy at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), at X: -190 Y: -102
+- Attached to a training dummy at the [Grey Harbour Docks](../../locations/grey-harbour-docks.md), at X: -190 Y: -102
 
 ## Text
 

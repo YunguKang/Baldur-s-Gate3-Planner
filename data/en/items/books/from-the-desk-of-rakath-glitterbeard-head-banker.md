@@ -18,14 +18,14 @@ uids:
 
 # From the Desk of Rakath Glitterbeard, Head Banker
 
-**From the Desk of Rakath Glitterbeard, Head Banker** is a [note](https://bg3.wiki/wiki/Note) confirming delivery of an unusual item.
+**From the Desk of Rakath Glitterbeard, Head Banker** is a [note](../../disambiguation/note.md) confirming delivery of an unusual item.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)
+- [Notes](../../lore/notes.md)
+- Author: [Rakath Glitterbeard](../../creatures/rakath-glitterbeard.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -33,13 +33,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Guildhall](https://bg3.wiki/wiki/Guildhall) at X: -37 Y: 762
+- In the [Guildhall](../../locations/guildhall.md) at X: -37 Y: 762
 
 ## Text
 
 [A scented letter on the ornate stationary of Baldur's Gate's premier bank, the Counting House.]
 
-[Guildmaster](https://bg3.wiki/wiki/Nine-Fingers_Keene),
+[Guildmaster](../../creatures/nine-fingers-keene.md),
 
 We are delighted to inform you that we have just taken delivery of a special deposit box, constructed and charmed exactly to your specifications. We eagerly await the arrival of the promised goods into our vault and the fulfillment of your order.
 
@@ -49,9 +49,9 @@ Rakath Glitterbeard, Fellowship of Financiers
 
 [A hasty note slashes across the bottom of the page in a different hand, marked for return delivery.]
 
-Shite code, Glitterbeard. Don't bother - when we kill the [Stone Lord](https://bg3.wiki/wiki/Minsc), I want the whole damn city to know who did it.
+Shite code, Glitterbeard. Don't bother - when we kill the [Stone Lord](../../creatures/minsc.md), I want the whole damn city to know who did it.
 
 ## Notes
 
-- Reading this note progresses [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke), the party now knows about the ambush at the [Counting House](https://bg3.wiki/wiki/Counting_House).
-- Together with [Big Delivery](https://bg3.wiki/wiki/Big_Delivery), [Instructions for Receipt of Chest](https://bg3.wiki/wiki/Instructions_for_Receipt_of_Chest) and [Private Shipment](https://bg3.wiki/wiki/Private_Shipment), this note likely refers to the delivery of a [mimic](https://bg3.wiki/wiki/Mimic) to the High Security Vaults as a trap for the Stone Lord.
+- Reading this note progresses [Aid the Underduke](../../quests/aid-the-underduke.md), the party now knows about the ambush at the [Counting House](../../locations/the-counting-house.md).
+- Together with [Big Delivery](big-delivery.md), [Instructions for Receipt of Chest](instructions-for-receipt-of-chest.md) and [Private Shipment](private-shipment.md), this note likely refers to the delivery of a [mimic](../../creatures/mimic.md) to the High Security Vaults as a trap for the Stone Lord.

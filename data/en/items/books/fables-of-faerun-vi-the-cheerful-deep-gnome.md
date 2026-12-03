@@ -17,13 +17,13 @@ uids:
 
 # Fables of Faerûn VI: The Cheerful Deep Gnome
 
-**Fables of Faerûn VI: The Cheerful Deep Gnome** describes a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) uprising against [duergar](https://bg3.wiki/wiki/Duergar) slavers.
+**Fables of Faerûn VI: The Cheerful Deep Gnome** describes a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) uprising against [duergar](../../races/dwarf.md) slavers.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the floor in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -610 Y: 410
+- On the floor in [Grymforge](../../locations/grymforge.md) at X: -610 Y: 410
 
 ## Text
 
-Deep in the [Underdark](https://bg3.wiki/wiki/Underdark) lived Doyle, a plucky deep gnome slave. Day and night, he and his brother toiled for five duergar smiths, mining iron and [mithral](https://bg3.wiki/wiki/Mithral_Ore) until their arms ached and their eyes burned. 'Faster', cried the duergar. And faster Doyle would dig, even into the night while his masters slept, smiling all the while. 'How can you smile while we slave?' asked the brother. 'Because I wish our masters much success!' was Doyle's reply.
+Deep in the [Underdark](../../locations/underdark.md) lived Doyle, a plucky deep gnome slave. Day and night, he and his brother toiled for five duergar smiths, mining iron and [mithral](../consumables/mithral-ore.md) until their arms ached and their eyes burned. 'Faster', cried the duergar. And faster Doyle would dig, even into the night while his masters slept, smiling all the while. 'How can you smile while we slave?' asked the brother. 'Because I wish our masters much success!' was Doyle's reply.
 
 Words of the duergar's quality weapons and armour quickly spread. To meet demand, the duergar brought in more slaves, and began to forge and stockpile their wares at the dig site. Yet Doyle dug harder than ever, his wide grin never faltering. Soon, the duergar's operation grew so great that they commanded twenty deep gnome slaves. The day the twenty-first came, Doyle laughed and whooped so loud, his duergar captors sought silence in a nearby grotto.
 
@@ -51,8 +51,8 @@ ANYHOW I DON'T GET IT. THE LESSON MAKES NO DAMN SENSE!
 ## Notes
 
 - See also:
-  - [Fables of Faerûn I: The Dimwitted Drow](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_I:_The_Dimwitted_Drow)
-  - [Fables of Faerûn II: The Daring Duergar](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_II:_The_Daring_Duergar)
-  - [Fables of Faerûn III: The Enticing Elder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_III:_The_Enticing_Elder)
-  - [Fables of Faerûn IV: The Magnanimous Miner](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_IV:_The_Magnanimous_Miner)
-  - [Fables of Faerûn V: The Boy and the Beholder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_V:_The_Boy_and_the_Beholder)
+  - [Fables of Faerûn I: The Dimwitted Drow](fables-of-faerun-i-the-dimwitted-drow.md)
+  - [Fables of Faerûn II: The Daring Duergar](fables-of-faerun-ii-the-daring-duergar.md)
+  - [Fables of Faerûn III: The Enticing Elder](fables-of-faerun-iii-the-enticing-elder.md)
+  - [Fables of Faerûn IV: The Magnanimous Miner](fables-of-faerun-iv-the-magnanimous-miner.md)
+  - [Fables of Faerûn V: The Boy and the Beholder](fables-of-faerun-v-the-boy-and-the-beholder.md)

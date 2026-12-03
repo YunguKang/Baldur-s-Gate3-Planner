@@ -14,13 +14,13 @@ wiki_categories:
 
 # Note to Caïros
 
-A note addressed to [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros) written by someone informing him that the items found next to the note were stolen from a stranger, and not their stash.
+A note addressed to [Caïros](../../creatures/cairos.md) written by someone informing him that the items found next to the note were stolen from a stranger, and not their stash.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -28,7 +28,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the entrance of the [Western Beach](https://bg3.wiki/wiki/Western_Beach) Passageway at X: -1363 Y: -853
+- In the entrance of the [Western Beach](../../locations/western-beach.md) Passageway at X: -1363 Y: -853
 
 ## Text
 

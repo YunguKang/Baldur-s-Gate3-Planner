@@ -17,13 +17,13 @@ uids:
 
 # Map of Moonhaven
 
-**Map of Moonhaven** is a war map of [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), formerly known as Moonhaven.
+**Map of Moonhaven** is a war map of [Blighted Village](../../meta/blighted-village.md), formerly known as Moonhaven.
 
 This ancient map is faded, but the detailed outline of Moonhaven is still clearly visible.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This ancient map is faded, but the detailed outline of Moonhaven is still clearl
 
 ## Where to find
 
-- [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -611 Y: 344
+- [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -611 Y: 344
 
 ## Text
 

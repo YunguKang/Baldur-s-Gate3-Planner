@@ -29,7 +29,7 @@ Simply constructed and weatherworn, but it seems sturdy enough.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -38,6 +38,6 @@ Simply constructed and weatherworn, but it seems sturdy enough.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.

@@ -18,16 +18,16 @@ uids:
 
 # Parchment (Last Light Inn)
 
-> This article is about the parchment in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
+> This article is about the parchment in the [Last Light Inn](../../locations/last-light-inn.md). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
 
-**Parchment (Last Light Inn)** contains scouting orders from [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Parchment (Last Light Inn)** contains scouting orders from [Jaheira](../../creatures/jaheira.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Notes](../../lore/notes.md)
+- Author: [Jaheira](../../creatures/jaheira.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,14 +35,14 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Harper Lassandra](https://bg3.wiki/wiki/Lassandra) in [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) and [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- Carried by [Harper Lassandra](../../creatures/lassandra.md) in [Ruined Battlefield](../../locations/ruined-battlefield.md) and [Last Light Inn](../../locations/last-light-inn.md)
 
 ## Text
 
-We've received reports of increased [cult](https://bg3.wiki/wiki/Absolute) activity near [Last Light](https://bg3.wiki/wiki/Last_Light_Inn) - there are larger groups than ever moving through the area. If they're gathering strength, we need to know.
+We've received reports of increased [cult](../../unsorted/absolute.md) activity near [Last Light](../../locations/last-light-inn.md) - there are larger groups than ever moving through the area. If they're gathering strength, we need to know.
 
 Take your unit and patrol the hills to the east. Observe and report back only - do not engage *unless you have no other choice*.
 
 Watch yourself out there. Watch the shadows.
 
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Jaheira](../../creatures/jaheira.md)

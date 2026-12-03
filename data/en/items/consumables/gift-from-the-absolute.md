@@ -38,5 +38,5 @@ Grants a tadpole to use in the [Illithid Powers](../../features/illithid-powers/
 
 - Reward for siding with [Minthara](../../creatures/minthara.md) in [Raid the Emerald Grove](../../quests/raid-the-emerald-grove.md)
 - Reward for freeing and siding with [Nere](../../creatures/nere.md), if he remains loyal to the Absolute in [Free True Soul Nere](../../quests/free-true-soul-nere.md)
-- Reward from [Z'rell](../../creatures/zrell.md) for letting [Isobel](../../creatures/isobel.md) be kidnapped in [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- Reward from [Ketheric Thorm](../../creatures/ketheric-thorm.md) for delivering the Nightsong [Dame Aylin](../../creatures/aylin.md) to him by siding with [Balthazar](../../creatures/balthazar.md) in [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+- Reward from [Z'rell](../../creatures/zrell.md) for letting [Isobel](../../creatures/isobel.md) be kidnapped in [Resolve the Abduction](../../quests/resolve-the-abduction.md)
+- Reward from [Ketheric Thorm](../../creatures/ketheric-thorm.md) for delivering the Nightsong [Dame Aylin](../../creatures/aylin.md) to him by siding with [Balthazar](../../creatures/balthazar.md) in [Find the Nightsong](../../quests/find-the-nightsong.md)

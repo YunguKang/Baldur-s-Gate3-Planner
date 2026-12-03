@@ -17,7 +17,7 @@ uids:
 
 # Harper Boots
 
-**Harper Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Harper Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Standard issue boots that may or may be modified depending on the wearer's needs. Examples include hidden knives, poison darts, and so on.
 
@@ -31,4 +31,4 @@ Standard issue boots that may or may be modified depending on the wearer's needs
 
 ## Where to find
 
-- Available only to [Jaheira](https://bg3.wiki/wiki/Jaheira) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she remains a member of the [Harpers](https://bg3.wiki/wiki/Harpers)
+- Available only to [Jaheira](../../creatures/jaheira.md) in the [epilogue](../../quests/acts/epilogue.md) if she remains a member of the [Harpers](../../lore/harpers.md)

@@ -23,7 +23,7 @@ The private thoughts of an ambitious apprentice.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Umberlee](https://bg3.wiki/wiki/Church_of_Umberlee)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ The private thoughts of an ambitious apprentice.
 
 ## Where to find
 
-- On a shelf in the kitchen of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) at X: -247 Y: -250
-- On a crate on the north side of the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -194 Y: -91
+- On a shelf in the kitchen of the [Water Queen's House](../../locations/water-queens-house.md) at X: -247 Y: -250
+- On a crate on the north side of the [Grey Harbour Docks](../../locations/grey-harbour-docks.md) at X: -194 Y: -91
 
 ## Text
 
 It is now and ever a virtue to consume of the sea that which consumes in the sea.
 
-Shark, barracuda, moray eel, and [kuo-toa](https://bg3.wiki/wiki/Kuo-toa) - all are blessed by the [Sea Queen](https://bg3.wiki/wiki/Umberlee) to feed her faithful and blessed.
+Shark, barracuda, moray eel, and [kuo-toa](../../races/kuo-toa.md) - all are blessed by the [Sea Queen](../../creatures/umberlee.md) to feed her faithful and blessed.
 
 Find below, organised by primary ingredient, a variety of simple but refreshing recipes to be eaten on any of Her holy days and beyond.

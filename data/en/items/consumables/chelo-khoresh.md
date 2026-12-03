@@ -18,14 +18,14 @@ uids:
 
 # Chelo Khoresh
 
-**Chelo Khoresh** is a [consumable](https://bg3.wiki/wiki/Consumables) item and type of [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) that can be used to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Chelo Khoresh** is a [consumable](consumables.md) item and type of [Camp Supplies](camp-supplies.md) that can be used to initiate [Long Rests](../../core-rules/resting.md).
 
 A feast dish, stewed from the moment dawn breaks until night swallows the sun. Favoured among [Calimshite](https://forgottenrealms.fandom.com/wiki/Calimshan) sultans - and their would-be poisoners.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 20
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 20
 - Single Use
 - Rarity: Common
 - Weight: 0.25 kg (0.5 lb)
@@ -34,4 +34,4 @@ A feast dish, stewed from the moment dawn breaks until night swallows the sun. F
 
 ## Where to find
 
-- In various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

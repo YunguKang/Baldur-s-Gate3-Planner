@@ -17,9 +17,9 @@ uids:
 
 # Counting House Vault nº5 Key
 
-> Not to be confused with [High Security Vault nº5 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA5_Key) and [Counting House Safe nº5 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA5_Key)
+> Not to be confused with [High Security Vault nº5 Key](high-security-vault-no5-key.md) and [Counting House Safe nº5 Key](counting-house-safe-no5-key.md)
 
-Counting House Vault nº5 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Counting House Vault nº5 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -33,12 +33,12 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) in [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Carried by [Avery Sonshal](../../creatures/avery-sonshal.md) in [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) in the [Lower City](../../locations/lower-city.md)
 
 ## Usage
 
-- Opens the corresponding vault in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- Opens the corresponding vault in [The Counting House](../../locations/the-counting-house.md)
 
 ## Notes
 
-- See [The Counting House](https://bg3.wiki/wiki/The_Counting_House#Loot) for a list of key locations
+- See [The Counting House](../../locations/the-counting-house.md) for a list of key locations

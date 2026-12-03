@@ -14,7 +14,7 @@ wiki_categories:
 
 # Beast Cage Key
 
-Beast Cage Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Beast Cage Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key from the circus beast cage.
 
@@ -27,8 +27,8 @@ A small iron key from the circus beast cage.
 
 ## Where to find
 
-- Carried by [Keren](https://bg3.wiki/wiki/Keren) and [Ryland](https://bg3.wiki/wiki/Ryland) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington)
+- Carried by [Keren](../../creatures/keren.md) and [Ryland](../../creatures/ryland.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) in [Rivington](../../locations/rivington.md)
 
 ## Usage
 
-- Unlocks the cages containing [Crimson](https://bg3.wiki/wiki/Crimson) and [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers)
+- Unlocks the cages containing [Crimson](../../creatures/crimson.md) and [Shadow-Whiskers](../../creatures/shadow-whiskers.md)

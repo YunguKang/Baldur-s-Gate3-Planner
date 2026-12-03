@@ -17,13 +17,13 @@ uids:
 
 # Court Register
 
-Court Register is a common [Book](https://bg3.wiki/wiki/Books).
+Court Register is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Immediately after the courtyard in the [Upper City](https://bg3.wiki/wiki/Upper_City), on a small table during the finale
+- Immediately after the courtyard in the [Upper City](../../locations/upper-city.md), on a small table during the finale
 
 ## Text
 

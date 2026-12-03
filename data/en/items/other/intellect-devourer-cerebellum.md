@@ -32,5 +32,5 @@ Intellect Devourers are born of the brains of humanoid mind flayer thralls. So w
 
 ## Where to find
 
-- Sold by [Omeluum](../../creatures/omeluum.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-- On [Intellect Devourers](../../creatures/intellect-devourer.md) and [Intellect Gluttons](https://bg3.wiki/wiki/Intellect_Glutton)
+- Sold by [Omeluum](../../creatures/omeluum.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- On [Intellect Devourers](../../creatures/intellect-devourer.md) and [Intellect Gluttons](../../creatures/intellect-glutton.md)

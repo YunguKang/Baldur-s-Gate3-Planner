@@ -17,13 +17,13 @@ uids:
 
 # Oil Lamp
 
-**Oil Lamp** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Oil Lamp** is a common [Miscellaneous](miscellaneous.md) item.
 
 The sides of this brass lamp are shinier than the rest, as if they've been repeatedly rubbed.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,9 +31,9 @@ The sides of this brass lamp are shinier than the rest, as if they've been repea
 
 ## Where to find
 
-- In the vaults behind [Nine-Fingers Keene's](https://bg3.wiki/wiki/Nine-Fingers_Keene) room in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers)
-- In the mysterious hole against the northern side of the wall just north of the windmill in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
-- In the office locked behind an iron gate that has an unlocked chest in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement)
+- In the vaults behind [Nine-Fingers Keene's](../../creatures/nine-fingers-keene.md) room in the [Lower City Sewers](../../locations/lower-city-sewers.md)
+- In the mysterious hole against the northern side of the wall just north of the windmill in the [Blighted Village](../../meta/blighted-village.md)
+- In the office locked behind an iron gate that has an unlocked chest in the [Zhentarim Basement](../../locations/zhentarim-basement.md)
 
 ## Notes
 

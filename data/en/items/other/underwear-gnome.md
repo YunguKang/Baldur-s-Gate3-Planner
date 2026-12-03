@@ -20,11 +20,11 @@ uids:
 
 # Underwear (Gnome)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Gnome](https://bg3.wiki/wiki/Gnome) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Gnome](../../races/gnome.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,11 +32,11 @@ uids:
 
 # Underwear (Gnome Blue)
 
-**Underwear** is the blue recolour of the [Gnome](https://bg3.wiki/wiki/Gnome)'s starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Underwear** is the blue recolour of the [Gnome](../../races/gnome.md)'s starting [Underwear](../../equipment/other/camp-clothing.md).
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

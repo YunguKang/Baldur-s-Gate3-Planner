@@ -17,9 +17,9 @@ uids:
 
 # Heavy Key (Blighted Village)
 
-Heavy Key (Blighted Village) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Heavy Key (Blighted Village) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
-Though made of crude metal, the key's bow is expertly shaped into the letter '[S](https://bg3.wiki/wiki/Sampson)'.
+Though made of crude metal, the key's bow is expertly shaped into the letter '[S](../../characters/sampson.md)'.
 
 ## Properties
 
@@ -31,8 +31,8 @@ Though made of crude metal, the key's bow is expertly shaped into the letter '[S
 
 ## Where to find
 
-- On the ground in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 58 Y: 429
+- On the ground in [Blighted Village](../../meta/blighted-village.md) at X: 58 Y: 429
 
 ## Usage
 
-- Unlocks Sampson's wooden chest in the [Blacksmith's Forge](https://bg3.wiki/wiki/Blighted_Village#Blacksmith's_Forge) in Blighted Village X: -435 Y: -371
+- Unlocks Sampson's wooden chest in the [Blacksmith's Forge](../../meta/blighted-village.md) in Blighted Village X: -435 Y: -371

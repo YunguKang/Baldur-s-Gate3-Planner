@@ -17,13 +17,13 @@ uids:
 
 # The Screed of the Willing
 
-**The Screed of the Willing** was written in the name of [Loviatar](https://bg3.wiki/wiki/Deities#Loviatar).
+**The Screed of the Willing** was written in the name of [Loviatar](../../lore/deities.md).
 
 The spine of this ancient book is cracked and broken, but its pages have kept a sharp, cutting edge.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ The spine of this ancient book is cracked and broken, but its pages have kept a 
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a shelf in the [Bloodied Shrine](https://bg3.wiki/wiki/Bloodied_Shrine) of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 335 Y: -23
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a shelf in the [Bloodied Shrine](../../locations/bloodied-shrine.md) of the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 335 Y: -23
 
 ## Text
 
@@ -50,4 +50,4 @@ And she loves you for it.
 ## Notes
 
 - See also:
-  - [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace)
+  - [On Receiving Her Grace](on-receiving-her-grace.md)

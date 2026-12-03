@@ -20,7 +20,7 @@ uids:
 
 Arsonist's Oil is a [Consumable](consumables.md) ([Coating](coatings.md)). It can be applied to a weapon to give it special properties for ten turns.
 
-'It was then that [Swires](https://bg3.wiki/wiki/Lupperdiddle_Swires) tossed the oil. It splattered the [cambion](../../races/cambion.md), and all at once its skin of brilliant carmine dulled to dark, a red like cheap wine, and the fiend vented this sound of anguish I almost pitied, for its very affinity to fire was now undone.'
+'It was then that [Swires](../../characters/lupperdiddle-swires.md) tossed the oil. It splattered the [cambion](../../races/cambion.md), and all at once its skin of brilliant carmine dulled to dark, a red like cheap wine, and the fiend vented this sound of anguish I almost pitied, for its very affinity to fire was now undone.'
 
 ## Properties
 
@@ -39,7 +39,7 @@ Arsonist's Oil is a [Consumable](consumables.md) ([Coating](coatings.md)). It ca
 
 ## Condition: Coated in Arsonist's Oil
 
-**[Coated in Arsonist's Oil](https://bg3.wiki/wiki/Coated_in_Arsonist's_Oil)**
+**[Coated in Arsonist's Oil](../../conditions/coated-in-arsonists-oil.md)**
 
 Duration: 10 turns
 
@@ -48,7 +48,7 @@ Duration: 10 turns
 
 ## Condition: Arsonist's Oil
 
-**[Arsonist's Oil](https://bg3.wiki/wiki/Arsonist's_Oil_(condition))**
+**[Arsonist's Oil](../../conditions/arsonists-oil-condition.md)**
 
 Duration: 2 turns
 
@@ -61,5 +61,5 @@ Duration: 2 turns
 ## Notes
 
 - Fire vulnerability against a target can still be achieved by first making it fire resistant, then applying Arsonist's Oil and then removing its fire resistance. This can be done by first throwing a [Elixir of Fire Resistance](elixir-of-fire-resistance.md), and then some other elixir at it (thus overwriting the prior elixir's effects) or by applying Arsonist's oil on a target which has 1 turn of [Wet](../../conditions/wet.md) left and no native fire resistance.
-- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](potion-of-glorious-vaulting.md), the [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md) and [Swires' Sledboard](https://bg3.wiki/wiki/Swires'_Sledboard). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_References) to the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) books.
+- One of several references to the gnome adventurer Lupperdiddle Swires. Others appear in the descriptions of the [Potion of Glorious Vaulting](potion-of-glorious-vaulting.md), the [Swiresy Shoes](../../equipment/footwear/swiresy-shoes.md) and [Swires' Sledboard](../../equipment/shields/swires-sledboard.md). "Swires" is a [reference](https://bg3.wiki/wiki/Cultural_References) to the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) books.
 - This coating can be used by wild shapes but it does nothing on attack.

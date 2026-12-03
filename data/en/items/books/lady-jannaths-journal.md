@@ -17,12 +17,12 @@ uids:
 
 # Lady Jannath's Journal
 
-**Lady Jannath's Journal** is a [book](https://bg3.wiki/wiki/Books) containing the journal of [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath). It details the timeline of [Oskar](https://bg3.wiki/wiki/Oskar_Fevras)'s disappearance.
+**Lady Jannath's Journal** is a [book](../../lore/books.md) containing the journal of [Lady Jannath](../../creatures/fireliia-jannath.md). It details the timeline of [Oskar](../../creatures/oskar-fevras.md)'s disappearance.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Fireliia Jannath](https://bg3.wiki/wiki/Fireliia_Jannath)
+- [Books](../../lore/books.md)
+- Author: [Fireliia Jannath](../../creatures/fireliia-jannath.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -30,7 +30,7 @@ uids:
 
 ## Where to find
 
-- Inside a wooden chest in [Lady Jannath's](https://bg3.wiki/wiki/Fireliia_Jannath) bedroom in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -241 Y: -49
+- Inside a wooden chest in [Lady Jannath's](../../creatures/fireliia-jannath.md) bedroom in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) at X: -241 Y: -49
 
 ## Text
 
@@ -38,7 +38,7 @@ Kythorn 13
 
 Where is Oskar? He promised to be gone no more than an hour, yet gateclose has come and gone and still he hasn't returned.
 
-I shouldn't fret. No doubt he's caught up in sketching in the eventide light. I'll make sure [Mnemonis](https://bg3.wiki/wiki/Tarhun_Mnemonis) has the candles lit for his return.
+I shouldn't fret. No doubt he's caught up in sketching in the eventide light. I'll make sure [Mnemonis](../../creatures/tarhun-mnemonis.md) has the candles lit for his return.
 
 Kythorn 14
 

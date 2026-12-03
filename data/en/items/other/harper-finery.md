@@ -17,13 +17,13 @@ uids:
 
 # Harper Finery
 
-**Harper Finery** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Harper Finery** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Scrubbed to an inch of its life, the barely visible bloodstains on this Harper garb suggest it has seen more than a few 'parties'.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,4 +31,4 @@ Scrubbed to an inch of its life, the barely visible bloodstains on this Harper g
 
 ## Where to find
 
-- Available only to [Jaheira](https://bg3.wiki/wiki/Jaheira) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she remains a member of the [Harpers](https://bg3.wiki/wiki/Harpers)
+- Available only to [Jaheira](../../creatures/jaheira.md) in the [epilogue](../../quests/acts/epilogue.md) if she remains a member of the [Harpers](../../lore/harpers.md)

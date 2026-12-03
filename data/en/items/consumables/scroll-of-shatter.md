@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Shatter
 
-Scroll of Shatter is a single-use scroll that allows the user to cast [Shatter](https://bg3.wiki/wiki/Shatter) as an action.
+Scroll of Shatter is a single-use scroll that allows the user to cast [Shatter](../../spells/level-2/shatter.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,10 +31,10 @@ Scroll of Shatter is a single-use scroll that allows the user to cast [Shatter](
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) ([Constitution Save](https://bg3.wiki/wiki/Saving_Throw) to halve)
-  - Things made out of inorganic material have [Disadvantage](https://bg3.wiki/wiki/Disadvantage)
+- Deal 3d8 [Thunder](../../core-rules/damage-types/thunder.md) ([Constitution Save](../../core-rules/saving-throws.md) to halve)
+  - Things made out of inorganic material have [Disadvantage](../../core-rules/advantage.md)
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
 

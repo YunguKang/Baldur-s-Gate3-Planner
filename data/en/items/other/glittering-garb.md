@@ -17,13 +17,13 @@ uids:
 
 # Glittering Garb
 
-**Glittering Garb** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Glittering Garb** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Gold, gold, gold, from sternum to thigh - that's how you make an entrance.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,4 +31,4 @@ Gold, gold, gold, from sternum to thigh - that's how you make an entrance.
 
 ## Where to find
 
-- Available in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available in the [epilogue](../../quests/acts/epilogue.md)

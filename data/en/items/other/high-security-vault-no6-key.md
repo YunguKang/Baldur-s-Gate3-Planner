@@ -17,9 +17,9 @@ uids:
 
 # High Security Vault nº6 Key
 
-> Not to be confused with [Counting House Vault nº6 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA6_Key) and [Counting House Safe nº6 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA6_Key)
+> Not to be confused with [Counting House Vault nº6 Key](counting-house-vault-no6-key.md) and [Counting House Safe nº6 Key](counting-house-safe-no6-key.md)
 
-High Security Vault nº6 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+High Security Vault nº6 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 This key's owner seems to have adorned it with extra, superflous filigree that wasn't part of the original design.
 
@@ -33,12 +33,12 @@ This key's owner seems to have adorned it with extra, superflous filigree that w
 
 ## Where to find
 
-- In an [Opulent Chest](https://bg3.wiki/wiki/Opulent_Chest) in the northwestern section of the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) X: -48 Y: 98
+- In an [Opulent Chest](opulent-chest.md) in the northwestern section of the [Iron Throne](../../locations/iron-throne.md) X: -48 Y: 98
 
 ## Usage
 
-- Unlocks **High Security Vault nº6** in [The Counting House](https://bg3.wiki/wiki/The_Counting_House) - High Security Vaults, which contains [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen)
+- Unlocks **High Security Vault nº6** in [The Counting House](../../locations/the-counting-house.md) - High Security Vaults, which contains [Mind Flayer Parasite Specimen](../consumables/mind-flayer-parasite-specimen.md)
 
 ## Notes
 
-- See [The Counting House](https://bg3.wiki/wiki/The_Counting_House#Loot) for a list of key locations
+- See [The Counting House](../../locations/the-counting-house.md) for a list of key locations

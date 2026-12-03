@@ -24,7 +24,7 @@ Rust and dirt coat this fine-tipped needle.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.4 kg (0.8 lb)
 - Price: 1 gp
@@ -32,5 +32,5 @@ Rust and dirt coat this fine-tipped needle.
 
 ## Where to find
 
-- Carried by [Talli Armbrust](https://bg3.wiki/wiki/Talli_Armbrust)
-- Carried by random civilians in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+- Carried by [Talli Armbrust](../../creatures/talli-armbrust.md)
+- Carried by random civilians in [Baldur's Gate](../../locations/baldurs-gate.md)

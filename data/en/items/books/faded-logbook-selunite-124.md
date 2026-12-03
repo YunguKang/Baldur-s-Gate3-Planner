@@ -17,15 +17,15 @@ uids:
 
 # Faded Logbook (Selûnite, 124)
 
-> Not to be confused with [Faded Logbook (Selûnite, 182)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_182))
+> Not to be confused with [Faded Logbook (Selûnite, 182)](faded-logbook-selunite-182.md)
 
-**Faded Logbook (Selûnite, 124)** contains observations recorded by priests of [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost).
+**Faded Logbook (Selûnite, 124)** contains observations recorded by priests of [Selûnite Outpost](../../locations/selunite-outpost.md).
 
 A faded logbook. Only the first few pages are filled in.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -34,7 +34,7 @@ A faded logbook. Only the first few pages are filled in.
 
 ## Where to find
 
-- At the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) at X: 176 Y: -238
+- At the [Selûnite Outpost](../../locations/selunite-outpost.md) at X: 176 Y: -238
 
 ## Text
 
@@ -44,13 +44,13 @@ Signs of life near the outpost. Intelligent. Clearly trying to hide.
 
 Log 125.
 
-Still can't find the mysterious shapes. They know how to cover their tracks. Possibly [drow](https://bg3.wiki/wiki/Drow).
+Still can't find the mysterious shapes. They know how to cover their tracks. Possibly [drow](../../races/drow.md).
 
 [The next few entries are too faded to read.]
 
 Log 129.
 
-Led them south. Rumours of a spectator there. Let the [Underdark](https://bg3.wiki/wiki/Underdark) solve its own problems.
+Led them south. Rumours of a spectator there. Let the [Underdark](../../locations/underdark.md) solve its own problems.
 
 Log 130.
 
@@ -62,4 +62,4 @@ No sightings.
 
 Log 132.
 
-Mythe saw statues down south, shaped like drow. [Spectators](https://bg3.wiki/wiki/Spectator) shouldn't do that. Either way, that's one less problem to worry about.
+Mythe saw statues down south, shaped like drow. [Spectators](../../creatures/spectator.md) shouldn't do that. Either way, that's one less problem to worry about.

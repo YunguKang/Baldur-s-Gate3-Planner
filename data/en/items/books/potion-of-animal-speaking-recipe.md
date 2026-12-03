@@ -17,14 +17,14 @@ uids:
 
 # Potion of Animal Speaking Recipe
 
-**Potion of Animal Speaking Recipe** is likely written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**Potion of Animal Speaking Recipe** is likely written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 49 Y: 49
+- In the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 49 Y: 49
 
 ## Text
 
@@ -42,17 +42,17 @@ The scale itself is one of the most powerful objects I have ever seen. I suspect
 
 Meanwhile here is the recipe that brought all this on!
 
-RECIPE for 1 [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking)
+RECIPE for 1 [Potion of Animal Speaking](../consumables/potion-of-animal-speaking.md)
 
 Extracts needed:
 
----- [Essence of Acorn Truffle](https://bg3.wiki/wiki/Essence_of_Acorn_Truffle)
+---- [Essence of Acorn Truffle](../other/essence-of-acorn-truffle.md)
 
----- [Salts of Rogue's Morsel](https://bg3.wiki/wiki/Salts_of_Rogue%27s_Morsel)
+---- [Salts of Rogue's Morsel](../other/salts-of-rogues-morsel.md)
 
 Method:
 
-Carefully sprinkle your [salts](https://bg3.wiki/wiki/Salt) through your [essence](https://bg3.wiki/wiki/Essence), making sure none of the latter escapes. Cork the bottle and gently swirl in a pattern eight.
+Carefully sprinkle your [salts](../../core-rules/alchemy.md) through your [essence](../../core-rules/alchemy.md), making sure none of the latter escapes. Cork the bottle and gently swirl in a pattern eight.
 
 And always, remember:
 

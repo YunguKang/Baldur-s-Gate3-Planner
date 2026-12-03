@@ -18,14 +18,14 @@ uids:
 
 # Oliver's Diary
 
-The personal diary of [Oliver](https://bg3.wiki/wiki/Oliver). In it he speaks of a mysterious Gate that he wishes to see even if his mother will not allow him.
+The personal diary of [Oliver](../../creatures/oliver.md). In it he speaks of a mysterious Gate that he wishes to see even if his mother will not allow him.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Oliver](https://bg3.wiki/wiki/Oliver)
+- [Books](../../lore/books.md)
+- Author: [Oliver](../../creatures/oliver.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside a locked wooden desk in [Oliver's House](https://bg3.wiki/wiki/House_in_Deep_Shadows)
+- Inside a locked wooden desk in [Oliver's House](../../locations/house-in-deep-shadows.md)
 
 ## Text
 
@@ -41,7 +41,7 @@ Dear Diary,
 
 Day 1:
 
-Nothing ever happens in this town. I'm ready to go to the Gate. If [Mother](https://bg3.wiki/wiki/Mummy_(wraith)) won't let me, I'll run away myself. She says my lungs are too weak for the smoke. But how am I living at all, when all I do is milk the [rothe](https://bg3.wiki/wiki/Deep_Roth%C3%A9)?
+Nothing ever happens in this town. I'm ready to go to the Gate. If [Mother](../../creatures/mummy-wraith.md) won't let me, I'll run away myself. She says my lungs are too weak for the smoke. But how am I living at all, when all I do is milk the [rothe](../../creatures/deep-rothe.md)?
 
 Day 7:
 

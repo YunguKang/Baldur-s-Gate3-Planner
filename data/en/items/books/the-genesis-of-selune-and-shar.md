@@ -18,13 +18,13 @@ uids:
 
 # The Genesis of Selûne and Shar
 
-**The Genesis of Selûne and Shar** covers the origin of the two [goddesses](https://bg3.wiki/wiki/Deities).
+**The Genesis of Selûne and Shar** covers the origin of the two [goddesses](../../lore/deities.md).
 
 A book of religious lore.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -33,13 +33,13 @@ A book of religious lore.
 
 ## Where to find
 
-- In the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) at X: -327 Y: 142
+- In the [Owlbear Nest](../../locations/owlbear-nest.md) at X: -327 Y: 142
 
 ## Text
 
-[An ancient tome detailing how [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) came into being with her sister, [Shar](https://bg3.wiki/wiki/Shar). The silver, radiant Selûne and the dark, alluring Shar complemented each other and brought an orderly distinction between light and dark in the universe.]
+[An ancient tome detailing how [Selûne](../../creatures/selune.md) came into being with her sister, [Shar](../../creatures/shar.md). The silver, radiant Selûne and the dark, alluring Shar complemented each other and brought an orderly distinction between light and dark in the universe.]
 
 ## Notes
 
 - See also:
-  - [The War between Selûne and Shar](https://bg3.wiki/wiki/The_War_between_Sel%C3%BBne_and_Shar)
+  - [The War between Selûne and Shar](the-war-between-selune-and-shar.md)

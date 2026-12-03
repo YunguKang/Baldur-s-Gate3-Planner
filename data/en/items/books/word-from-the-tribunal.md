@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Dribbles](https://bg3.wiki/wiki/Dribbles) in [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+- Carried by [Dribbles](../../creatures/dribbles.md) in [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
 
 ## Text
 
@@ -40,4 +40,4 @@ Fumm,
 
 We see it in you: the thirst. The art. The *passion*. The trail of cold, bloody murder you have left in your track needs only the finishing touches to grant you a place among His favoured. But He requires something truly magnificent.
 
-A 'circus' has appeared, boasting a collection of misfits and ragtags. But more importantly? A *stage*. Now comes the performance of your lifetime, and when the curtain falls, the [Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) will be watching.
+A 'circus' has appeared, boasting a collection of misfits and ragtags. But more importantly? A *stage*. Now comes the performance of your lifetime, and when the curtain falls, the [Tribunal](../../locations/murder-tribunal.md) will be watching.

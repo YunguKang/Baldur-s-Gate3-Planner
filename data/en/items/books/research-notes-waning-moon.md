@@ -25,8 +25,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Behind a locked door in [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) at X: -257 Y: -83
+- Behind a locked door in [The Waning Moon](../../locations/the-waning-moon.md) at X: -257 Y: -83
 
 ## Text
 
@@ -46,20 +46,20 @@ This book is redolent with the enticing smell of paper and ink.
 
 *After exhaustive experimentation, he was able to make a near-deadly extract from the glands. But to complete his poison, Thisobald required one last ingredient:*
 
-*The petals of a [corpse rose](https://bg3.wiki/wiki/Corpse_Rose).*
+*The petals of a [corpse rose](../other/corpse-rose.md).*
 
 *The book's index reveals corpse roses may grow near tombs, mausoleums, and particularly redolent cadavers.*
 
-*Thisobald enlisted a courier from [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) to obtain corpse rose petals and other ingredients and deliver them to a covert location.*
+*Thisobald enlisted a courier from [Baldur's Gate](../../locations/baldurs-gate.md) to obtain corpse rose petals and other ingredients and deliver them to a covert location.*
 
 *Unfortunately, a deep purple stain darkens the final page, obscuring the parcel's destination.*
 
-[*If a DC 14 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Check](https://bg3.wiki/wiki/Ability_check) is passed to discern the location, the [Narrator](https://bg3.wiki/wiki/Narrator) continues:*]
+[*If a DC 14 [Intelligence](../../core-rules/abilities/intelligence.md) [Check](../../core-rules/abilities.md) is passed to discern the location, the [Narrator](../../characters/credits-cast.md) continues:*]
 
 *Your mind separates the black from the blue, revealing the stash's location. You mark your map as a reminder.*
 
-*With the corpse rose petals the package contains, you might create [Thisobald's purple worm poison](https://bg3.wiki/wiki/Thisobald%27s_Brewed-Up_Bellyglummer).*
+*With the corpse rose petals the package contains, you might create [Thisobald's purple worm poison](../consumables/thisobalds-brewed-up-bellyglummer.md).*
 
 ## Notes
 
-- As indicated above, as the [Narrator](https://bg3.wiki/wiki/Narrator) expounds on the text of this book, a DC 14 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Check](https://bg3.wiki/wiki/Ability_check) is required to discern the location of the [petals](https://bg3.wiki/wiki/Corpse_Rose).
+- As indicated above, as the [Narrator](../../characters/credits-cast.md) expounds on the text of this book, a DC 14 [Intelligence](../../core-rules/abilities/intelligence.md) [Check](../../core-rules/abilities.md) is required to discern the location of the [petals](../other/corpse-rose.md).

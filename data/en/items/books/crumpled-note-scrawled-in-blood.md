@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,21 +32,21 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Left in the [Campsite](https://bg3.wiki/wiki/Campsite) by Orin
+- Left in the [Campsite](../../locations/campsite.md) by Orin
 
 ## Text
 
-[Gortash's](https://bg3.wiki/wiki/Enver_Gortash) metal [mannequins](https://bg3.wiki/wiki/Steel_Watcher) will not dance to your tune - they only dance to his. To set yourself against their steel is to invite domination.
+[Gortash's](../../creatures/enver-gortash.md) metal [mannequins](../../races/steel-watcher.md) will not dance to your tune - they only dance to his. To set yourself against their steel is to invite domination.
 
 So, why slice the strings of one, when you might make one cut to sever them *all*?
 
-Seek the blackened heart of their [Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), and *tear it out*. Then the lordling will play puppet master no more.
+Seek the blackened heart of their [Foundry](../../locations/steel-watch-foundry.md), and *tear it out*. Then the lordling will play puppet master no more.
 
 Orin
 
 ## Notes
 
 - See also:
-  - [Letter with Sticky Red Blots](https://bg3.wiki/wiki/Letter_with_Sticky_Red_Blots)
-  - [Kudos on the Murder of Gortash!](https://bg3.wiki/wiki/Kudos_on_the_Murder_of_Gortash!)
-  - [Kudos on the Murder of Gortash! (no tribunal)](https://bg3.wiki/wiki/Kudos_on_the_Murder_of_Gortash!_(no_tribunal))
+  - [Letter with Sticky Red Blots](letter-with-sticky-red-blots.md)
+  - [Kudos on the Murder of Gortash!](kudos-on-the-murder-of-gortash.md)
+  - [Kudos on the Murder of Gortash! (no tribunal)](kudos-on-the-murder-of-gortash-no-tribunal.md)

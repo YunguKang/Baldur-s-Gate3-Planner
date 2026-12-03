@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Books](../../lore/books.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) Security Room
-- At the [Morphic Pool Dock](https://bg3.wiki/wiki/Undercity_Ruins#Morphic_Pool_Docks) at X: -82 Y: 1148
+- In the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) Security Room
+- At the [Morphic Pool Dock](../../locations/undercity-ruins.md) at X: -82 Y: 1148
 
 ## Text
 
-The ['Emperor'](https://bg3.wiki/wiki/The_Emperor) as interrogated by [Gortash](https://bg3.wiki/wiki/Enver_Gortash), Part 3
+The ['Emperor'](../../creatures/the-emperor.md) as interrogated by [Gortash](../../creatures/enver-gortash.md), Part 3
 
 Gortash: When we captured you, you were a rogue, an autonomous illithid beyond the power of the elder brain that transformed you.
 

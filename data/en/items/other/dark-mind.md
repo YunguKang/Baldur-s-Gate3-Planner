@@ -25,7 +25,7 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,11 +33,11 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Where to find
 
-- [Prologue](https://bg3.wiki/wiki/Prologue): Near [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) pod in the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) at X: 4 Y: -363
+- [Prologue](../../quests/escape-the-nautiloid.md): Near [Shadowheart's](../../creatures/shadowheart.md) pod in the [Nautiloid](../../locations/nautiloid.md) at X: 4 Y: -363
 
 ## Usage
 
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) sings the following song:
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) sings the following song:
   - *Oh, my darling Carolina<br>how I'd love to wine and dine ya<br>but you chose my foolish brother over me...*
   - *And when you two are wed<br>Well, my heart will be but dead<br>For my sister you will sadly, surely be.*
   - *But my brother, he's a loser<br>And I take you for a chooser<br>So perhaps one day you'll leave him high and dry.*

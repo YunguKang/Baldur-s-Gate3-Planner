@@ -17,13 +17,13 @@ uids:
 
 # Silver Ingot
 
-**Silver ingot** is a common [Valuable](https://bg3.wiki/wiki/Valuables) that is primarily sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver ingot** is a common [Valuable](valuables.md) that is primarily sold for [Gold](gold.md) or bartered to [Traders](../../core-rules/traders.md).
 
 A small but heavy bar of untempered silver, manufactured at the High House of Gond.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 50 gp

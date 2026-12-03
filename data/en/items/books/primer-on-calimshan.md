@@ -23,7 +23,7 @@ A primer on Calimshan language. Covered in notes and clumsy attempts at the fore
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A primer on Calimshan language. Covered in notes and clumsy attempts at the fore
 
 ## Where to find
 
-- In the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 10 Y: 8
+- In the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 10 Y: 8
 
 ## Text
 

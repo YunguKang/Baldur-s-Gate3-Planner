@@ -17,13 +17,13 @@ uids:
 
 # Fuzzy
 
-**Fuzzy** is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous#Clutter) Item and a unique variant of the [Stuffed Bear (Faded)](https://bg3.wiki/wiki/Stuffed_Bear_(Faded)) found in the House of Healing alongside its counterpart [Lukasz](https://bg3.wiki/wiki/Lukasz).
+**Fuzzy** is a [Miscellaneous](miscellaneous.md) Item and a unique variant of the [Stuffed Bear (Faded)](stuffed-bear-faded.md) found in the House of Healing alongside its counterpart [Lukasz](lukasz.md).
 
 This bear - oft-torn and repaired - seems one good squeeze away from crumbling into mouldered stuffing and threadbare patchwork.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This bear - oft-torn and repaired - seems one good squeeze away from crumbling i
 
 ## Where to find
 
-- In the room with [Arabella's](https://bg3.wiki/wiki/Arabella) dead parents, in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), within the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), at X: -174 Y: 13
+- In the room with [Arabella's](../../creatures/arabella.md) dead parents, in the [House of Healing](../../locations/house-of-healing.md), within the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md), at X: -174 Y: 13

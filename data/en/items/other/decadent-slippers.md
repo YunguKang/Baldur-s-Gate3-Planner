@@ -17,7 +17,7 @@ uids:
 
 # Decadent Slippers
 
-**Decadent Slippers** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Decadent Slippers** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 These slippers are as expensive as they are impractical.
 
@@ -31,4 +31,4 @@ These slippers are as expensive as they are impractical.
 
 ## Where to find
 
-- Available only to [Astarion](https://bg3.wiki/wiki/Astarion) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he becomes a [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant)
+- Available only to [Astarion](../../creatures/astarion.md) in the [epilogue](../../quests/acts/epilogue.md) if he becomes a [Vampire Ascendant](../../features/passive/vampire-ascendant.md)

@@ -20,7 +20,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,4 +36,4 @@ This book has all but crumbled to dust, making it impossible to read.
 ## Notes
 
 - See also:
-  - [Clasped Book (The Glitter Gala)](https://bg3.wiki/wiki/Clasped_Book_(The_Glitter_Gala))
+  - [Clasped Book (The Glitter Gala)](clasped-book-the-glitter-gala.md)

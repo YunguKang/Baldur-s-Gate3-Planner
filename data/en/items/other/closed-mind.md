@@ -19,13 +19,13 @@ uids:
 
 # Closed Mind
 
-The **Closed Mind** is a unique item found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Closed Mind** is a unique item found in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Act Two](../../quests/acts/act-two.md).
 
 A humanoid brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,11 +33,11 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Where to find
 
-- On a shelf in [Ironfinger's](https://bg3.wiki/wiki/Ironfinger) room, in the north-western part of the Barracks in the Mind Flayer Colony
+- On a shelf in [Ironfinger's](../../creatures/ironfinger.md) room, in the north-western part of the Barracks in the Mind Flayer Colony
 
 ## Usage
 
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks:
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) speaks:
   - They won't be laughing much longer. Won't be any more of this 'No gnomes in the City Watch, Brevin'.
   - This Gortash fella's got an idea. Kind of a training camp. Don't know how it gets me into the watch, but he seems the smart sort...
 - When interacted with again, the Head says:

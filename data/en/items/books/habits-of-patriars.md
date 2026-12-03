@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 500 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
-- In the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -267 Y: 11
+- In the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
+- In the [House of Grief](../../locations/house-of-grief.md) at X: -267 Y: 11
 
 ## Text
 

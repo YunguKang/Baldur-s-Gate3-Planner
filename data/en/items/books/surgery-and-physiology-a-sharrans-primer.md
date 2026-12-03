@@ -17,14 +17,14 @@ uids:
 
 # Surgery and Physiology: A Sharran's Primer
 
-**Surgery and Physiology: A Sharran's Primer** is a guide for the [Sharran](https://bg3.wiki/wiki/Shar) medic.
+**Surgery and Physiology: A Sharran's Primer** is a guide for the [Sharran](../../creatures/shar.md) medic.
 
 A detailed primer for practitioners of the surgical arts.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A detailed primer for practitioners of the surgical arts.
 
 ## Where to find
 
-- In [Malus Thorm's](https://bg3.wiki/wiki/Malus_Thorm) office in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -199 Y: 77
+- In [Malus Thorm's](../../creatures/malus-thorm.md) office in the [House of Healing](../../locations/house-of-healing.md) at X: -199 Y: 77
 
 ## Text
 

@@ -20,15 +20,15 @@ uids:
 
 # Bundle of Letters (envelope)
 
-> See also: [Bundle of Letters (book)](https://bg3.wiki/wiki/Bundle_of_Letters_(book))
+> See also: [Bundle of Letters (book)](bundle-of-letters-book.md)
 
-**Bundle of Letters** is a special envelope found on the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) as part of the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters).
+**Bundle of Letters** is a special envelope found on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) as part of the quest [Find the Missing Letters](../../quests/find-the-missing-letters.md).
 
 A letter marked for 'your eyes only', but lacking a name.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -38,18 +38,18 @@ A letter marked for 'your eyes only', but lacking a name.
 
 ## Where to find
 
-- On the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -45 Y: -4, guarded by [Tara](https://bg3.wiki/wiki/Tara)
+- On the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -45 Y: -4, guarded by [Tara](../../creatures/tara.md)
 
 ## Usage
 
 Clicking on it and selecting "open" grants the following:
 
-- [Anonymous letter](https://bg3.wiki/wiki/Anonymous_letter_(Sword_Coast_Couriers))
-- [Letter about Taxes](https://bg3.wiki/wiki/Letter_about_Taxes)
-- [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
+- [Anonymous letter](anonymous-letter-sword-coast-couriers.md)
+- [Letter about Taxes](letter-about-taxes.md)
+- [Postmaster Shipment Enquiry](postmaster-shipment-enquiry.md)
 
 ## Notes
 
 - Gaining the letters by any means may grant one or both the following inspiration:
-- [Cat's Got Your Tongue?](https://bg3.wiki/wiki/Outlander#Cat's_Got_Your_Tongue?) ([Outlander](https://bg3.wiki/wiki/Outlander) background)
-- [Interrupted Communications](https://bg3.wiki/wiki/Noble#Interrupted_Communications) ([Noble](https://bg3.wiki/wiki/Noble) background)
+- [Cat's Got Your Tongue?](../../backgrounds/outlander.md) ([Outlander](../../backgrounds/outlander.md) background)
+- [Interrupted Communications](../../backgrounds/noble.md) ([Noble](../../backgrounds/noble.md) background)

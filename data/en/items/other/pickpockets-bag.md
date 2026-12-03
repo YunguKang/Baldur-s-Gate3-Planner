@@ -23,7 +23,7 @@ A warning is embroidered in shaky letters on the inside flap - 'HANDS OFF'.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ A warning is embroidered in shaky letters on the inside flap - 'HANDS OFF'.
 
 ## Where to find
 
-- Given to the player character by [Mol](https://bg3.wiki/wiki/Mol), if they ask her to return their belonging taken by [Silfy](https://bg3.wiki/wiki/Silfy)
+- Given to the player character by [Mol](../../creatures/mol.md), if they ask her to return their belonging taken by [Silfy](../../creatures/silfy.md)

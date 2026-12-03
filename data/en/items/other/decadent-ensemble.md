@@ -18,13 +18,13 @@ uids:
 
 # Decadent Ensemble
 
-**Decadent Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Decadent Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Spun from gold and inlaid with real rubies, this outfit costs more than the contents of most patriars Counting House vaults.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Spun from gold and inlaid with real rubies, this outfit costs more than the cont
 
 ## Where to find
 
-- Available only to [Astarion](https://bg3.wiki/wiki/Astarion) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he becomes a [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant)
+- Available only to [Astarion](../../creatures/astarion.md) in the [epilogue](../../quests/acts/epilogue.md) if he becomes a [Vampire Ascendant](../../features/passive/vampire-ascendant.md)

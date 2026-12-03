@@ -17,14 +17,14 @@ uids:
 
 # Healer's Log
 
-**Healer's Log** details some small-town ailments and cures. Reading this book allows to respond to one of the questions asked by the [Ornate Mirror](https://bg3.wiki/wiki/Ornate_Mirror) in the quest [Search the Cellar](https://bg3.wiki/wiki/Search_the_Cellar).
+**Healer's Log** details some small-town ailments and cures. Reading this book allows to respond to one of the questions asked by the [Ornate Mirror](../../meta/ornate-mirror.md) in the quest [Search the Cellar](../../quests/search-the-cellar.md).
 
 The forgotten journal of a small-town healer.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth)
+- [Books](../../lore/books.md)
+- Author: [Ilyn Toth](../../characters/ilyn-toth.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,17 +32,17 @@ The forgotten journal of a small-town healer.
 
 ## Where to find
 
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -714 Y: -360
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -714 Y: -360
 
 ## Text
 
-Patient - [Sampson](https://bg3.wiki/wiki/Sampson)
+Patient - [Sampson](../../characters/sampson.md)
 
 Occupation - Blacksmith
 
 Malady - [gout](https://forgottenrealms.fandom.com/wiki/gout)
 
-Comments - Sampson's become accustomed to the good life since he acquired that new apprentice. I gave him a [tincture](https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus) of [autumn crocus](https://bg3.wiki/wiki/Autumncrocus) and told him to avoid red meat and ale.
+Comments - Sampson's become accustomed to the good life since he acquired that new apprentice. I gave him a [tincture](../other/sublimate-of-autumn-crocus.md) of [autumn crocus](../other/autumncrocus.md) and told him to avoid red meat and ale.
 
 Patient - Branley
 
@@ -50,7 +50,7 @@ Occupation - Cooper
 
 Malady - large wood splinter in hand
 
-Comments - Splinter removed. Wound cleaned, doused in [balsam](https://bg3.wiki/wiki/Balsam) ointment and bandaged.
+Comments - Splinter removed. Wound cleaned, doused in [balsam](../other/balsam.md) ointment and bandaged.
 
 Patient - Timmick
 

@@ -23,7 +23,7 @@ A bloody ledger, filled with records of precious gems.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ A bloody ledger, filled with records of precious gems.
 
 ## Where to find
 
-- On the ground in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) at X: 7 Y: -196
+- On the ground in the [Decrepit Village](../../locations/decrepit-village.md) at X: 7 Y: -196
 
 ## Text
 
-[A ledger detailing the appearance and quality of numerous [gemstones](https://bg3.wiki/wiki/Valuables#Gemstones) that had been mined from rock. Weight, colour, clarity and more are noted next to a sketch of each stone. An underlined entry for a sizeable [ruby](https://bg3.wiki/wiki/Ruby) is written in shaky, excited quill strokes.]
+[A ledger detailing the appearance and quality of numerous [gemstones](../other/valuables.md) that had been mined from rock. Weight, colour, clarity and more are noted next to a sketch of each stone. An underlined entry for a sizeable [ruby](../other/ruby.md) is written in shaky, excited quill strokes.]

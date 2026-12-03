@@ -17,13 +17,13 @@ uids:
 
 # Merregon Potion
 
-Merregon Potion is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action.
+Merregon Potion is a [Consumable](consumables.md) ([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action.
 
 A potion brewed by the merregons to charm a displacer beast. This batch seems weaker and might only addle the mind.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.3 kg (0.6 lb)
@@ -32,7 +32,7 @@ A potion brewed by the merregons to charm a displacer beast. This batch seems we
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Lob this vaporous decoction to Befuddle nearby foes
 
@@ -40,7 +40,7 @@ A potion brewed by the merregons to charm a displacer beast. This batch seems we
 
 ## Condition: Befuddled (Timmask Spores)
 
-**[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**
+**[Befuddled](../../conditions/befuddled-timmask-spores.md)**
 
 Duration: 1 turn
 
@@ -48,15 +48,15 @@ Duration: 1 turn
 
 ## Area: Timmask Spores
 
-**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Befuddled (Timmask Spores) **[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10) • Affected entity can't control its actions and wanders around without direction.
+**[Timmask Spores](../../core-rules/surfaces/timmask-spores-cloud.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 10) • Affected entity can't control its actions and wanders around without direction.
 
 ## Where to find
 
-- Obtained by passing a DC 11 [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) [Check](https://bg3.wiki/wiki/Ability_check) on the [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon) and telling it that you're in charge of feeding the [displacer beast](https://bg3.wiki/wiki/Nessa).
+- Obtained by passing a DC 11 [Detect Thoughts](../../spells/level-2/detect-thoughts.md) [Check](../../core-rules/abilities.md) on the [Hoarding Merregon](../../creatures/hoarding-merregon.md) and telling it that you're in charge of feeding the [displacer beast](../../creatures/nessa.md).
 
 ## Notes
 
 - The ingame tooltip states that the duration is 2 turns, but it is actually 1 turn.
-- When the grenade explodes, there is also a blast which can do 2d4 + 1 [Poison](https://bg3.wiki/wiki/Poison) damage. This attack is spell attack.
+- When the grenade explodes, there is also a blast which can do 2d4 + 1 [Poison](../../core-rules/damage-types/poison.md) damage. This attack is spell attack.
 - Characters already in Tinmask Spore cloud are not affected by Befuddled from another grenade. The blast damage will still affect them. However, if they move away from the cloud, they can be affected by Befuddled from another grenade.
 - Save is made both at the end and at the beginning of the turn, and either roll can cause Befuddled.

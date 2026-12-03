@@ -17,15 +17,15 @@ uids:
 
 # Skull
 
-> Not to be confused with [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull)
+> Not to be confused with [Cursed Skull](../../world/cursed-skull.md)
 
-**Skulls** are common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items that can be sold for gold or bartered to a merchant.
+**Skulls** are common [Miscellaneous](miscellaneous.md) items that can be sold for gold or bartered to a merchant.
 
 The top of this skull is cracked with a lattice of shallow fractures.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -37,4 +37,4 @@ The top of this skull is cracked with a lattice of shallow fractures.
 
 ## Usage
 
-- A skull is one of five items needed for the ritual inside the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee#Upper_floor) to open the portal to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- A skull is one of five items needed for the ritual inside the [Devil's Fee](../../locations/devils-fee.md) to open the portal to the [House of Hope](../../locations/house-of-hope.md)

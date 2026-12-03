@@ -25,13 +25,13 @@ uids:
 
 # Bank Pass
 
-**Bank Pass** is a miscellaneous item found in multiple places in the [Counting House](https://bg3.wiki/wiki/The_Counting_House). Carrying this item permits access to the lower levels of the bank.
+**Bank Pass** is a miscellaneous item found in multiple places in the [Counting House](../../locations/the-counting-house.md). Carrying this item permits access to the lower levels of the bank.
 
 Grants access to the vaults below the Counting House.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -45,9 +45,9 @@ Grants access to the vaults below the Counting House.
 
 ## Where to find
 
-- Obtained through dialogue from [Head Clerk Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney), using multiple possible [ability checks](https://bg3.wiki/wiki/Ability_check), bribing him, or pickpocketing the pass from him.
+- Obtained through dialogue from [Head Clerk Meadhoney](../../creatures/bloris-meadhoney.md), using multiple possible [ability checks](../../core-rules/abilities.md), bribing him, or pickpocketing the pass from him.
 - On a cabinet in the Head Clerk's office on the top floor of the Counting House at X: -102 Y: -180
 
 ## Notes
 
-- Obtaining a bank pass from Meadhoney (regardless of the way) grants the inspiration [Key to the Vault](https://bg3.wiki/wiki/Criminal#Key_to_the_Vault) for party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background. Stealing the pass from his office does not grant it.
+- Obtaining a bank pass from Meadhoney (regardless of the way) grants the inspiration [Key to the Vault](../../backgrounds/criminal.md) for party members with the [Criminal](../../backgrounds/criminal.md) background. Stealing the pass from his office does not grant it.

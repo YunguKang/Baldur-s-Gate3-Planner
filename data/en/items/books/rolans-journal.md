@@ -24,14 +24,14 @@ uids:
 
 # Rolan's Journal
 
-**Rolan's Journal** is a diary kept by [Rolan](https://bg3.wiki/wiki/Rolan). The contents change depending on if his siblings are alive or not.
+**Rolan's Journal** is a diary kept by [Rolan](../../creatures/rolan.md). The contents change depending on if his siblings are alive or not.
 
 A school notebook filled with scribblings ranging from a youth's fanciful musings to an adult's disciplined records.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Rolan](https://bg3.wiki/wiki/Rolan)
+- [Books](../../lore/books.md)
+- Author: [Rolan](../../creatures/rolan.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -40,13 +40,13 @@ A school notebook filled with scribblings ranging from a youth's fanciful musing
 
 ## Where to find
 
-- In the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), in the personal bedroom, inside the cabinet beside the bed at X: -15 Y: -93
+- In the [Sorcerous Sundries](../../locations/sorcerous-sundries.md), in the personal bedroom, inside the cabinet beside the bed at X: -15 Y: -93
 
 ## Text
 
-- *If [Rolan's](https://bg3.wiki/wiki/Rolan) siblings [Cal](https://bg3.wiki/wiki/Cal) and [Lia](https://bg3.wiki/wiki/Lia) survived* (UID `BOOK_LOW_SorcerousSundries_RolanJournalSiblingsSaved` / UUID `fe8c0c14-7484-4562-94b9-e99b0301867e`):
+- *If [Rolan's](../../creatures/rolan.md) siblings [Cal](../../creatures/cal.md) and [Lia](../../creatures/lia.md) survived* (UID `BOOK_LOW_SorcerousSundries_RolanJournalSiblingsSaved` / UUID `fe8c0c14-7484-4562-94b9-e99b0301867e`):
 
-All has happened according to my plan. The way was rough - too rough - but we've arrived exactly where we're meant to be - where I am meant to be. Master [Lorroakan](https://bg3.wiki/wiki/Lorroakan) is a braggart and a hypocrite, but he has what I need: resources. Knowledge. The ability to become who I truly am. Cal and Lia roll their eyes, but they least of anyone can deny my potential. They know what I could become - if only I endure a little longer.
+All has happened according to my plan. The way was rough - too rough - but we've arrived exactly where we're meant to be - where I am meant to be. Master [Lorroakan](../../creatures/lorroakan.md) is a braggart and a hypocrite, but he has what I need: resources. Knowledge. The ability to become who I truly am. Cal and Lia roll their eyes, but they least of anyone can deny my potential. They know what I could become - if only I endure a little longer.
 
 - *If Rolan's siblings Cal and Lia did not survive* (UID `BOOK_LOW_SorcerousSundries_RolanJournalSiblingsFailed` / UUID `7e91fa6a-dee7-4ed2-876f-a0081b8e5c33`):
 

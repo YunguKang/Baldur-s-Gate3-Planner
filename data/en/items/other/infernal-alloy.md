@@ -18,13 +18,13 @@ uids:
 
 # Infernal Alloy
 
-**Infernal Alloy** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Infernal Alloy** is a common [Miscellaneous](miscellaneous.md) item.
 
 The ridges in this metal glow faintly, drawing your gaze. The longer you watch its hellish pulsations, the harder it is to remember who and where you are.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 100 gp
@@ -32,16 +32,16 @@ The ridges in this metal glow faintly, drawing your gaze. The longer you watch i
 
 ## Where to find
 
-- Obtained from [Stonemason Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- Obtained from [Stonemason Kith](../../creatures/kith.md) in [Grymforge](../../locations/grymforge.md)
 
 ## Usage
 
-- Infernal Alloy can be used in place of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) to craft [Flawed Helldusk Armour](https://bg3.wiki/wiki/Flawed_Helldusk_Armour), [Flawed Helldusk Helmet](https://bg3.wiki/wiki/Flawed_Helldusk_Helmet) and [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves). To do so, the party can give Infernal Alloy to [Dammon](https://bg3.wiki/wiki/Dammon) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in [Act Two](https://bg3.wiki/wiki/Act_Two) and select the dialogue option *"I found this metal in a place called Grymforge - what do you make of it?"*. By prompting this three times the entire set is crafted for the party, freeing up the Infernal Iron required for [Karlach's](https://bg3.wiki/wiki/Karlach) questline [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion%27s_Heart).
+- Infernal Alloy can be used in place of [Infernal Iron](infernal-iron.md) to craft [Flawed Helldusk Armour](../../equipment/armour/flawed-helldusk-armour.md), [Flawed Helldusk Helmet](../../equipment/headwear/flawed-helldusk-helmet.md) and [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md). To do so, the party can give Infernal Alloy to [Dammon](../../creatures/dammon.md) at the [Last Light Inn](../../locations/last-light-inn.md) in [Act Two](../../quests/acts/act-two.md) and select the dialogue option *"I found this metal in a place called Grymforge - what do you make of it?"*. By prompting this three times the entire set is crafted for the party, freeing up the Infernal Iron required for [Karlach's](../../creatures/karlach.md) questline [The Hellion's Heart](../../quests/the-hellions-heart.md).
 
 ## Notes
 
-- Kith rewards the party with the alloy if they help him investigate the area, by succeeding on all three [History](https://bg3.wiki/wiki/History), [Investigation](https://bg3.wiki/wiki/Investigation), and [Perception](https://bg3.wiki/wiki/Perception) checks while talking to him. If the three checks are not succeeded, the Infernal Alloy can still be obtained by purchasing it from him or by looting it from his corpse.
+- Kith rewards the party with the alloy if they help him investigate the area, by succeeding on all three [History](../../core-rules/skills/history.md), [Investigation](../../core-rules/skills/investigation.md), and [Perception](../../core-rules/skills/perception.md) checks while talking to him. If the three checks are not succeeded, the Infernal Alloy can still be obtained by purchasing it from him or by looting it from his corpse.
 - See also:
-  - [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron)
-  - [Infernal Metal](https://bg3.wiki/wiki/Infernal_Metal)
-  - [Enriched Infernal Iron](https://bg3.wiki/wiki/Enriched_Infernal_Iron)
+  - [Infernal Iron](infernal-iron.md)
+  - [Infernal Metal](infernal-metal.md)
+  - [Enriched Infernal Iron](enriched-infernal-iron.md)

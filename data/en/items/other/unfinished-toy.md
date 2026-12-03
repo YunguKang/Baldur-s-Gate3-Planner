@@ -17,13 +17,13 @@ uids:
 
 # Unfinished Toy
 
-The unfinished stuffed bear is a headless variant of the [Stuffed Bear](https://bg3.wiki/wiki/Stuffed_Bear) that is related to the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+The unfinished stuffed bear is a headless variant of the [Stuffed Bear](stuffed-bear.md) that is related to the quest [Investigate the Suspicious Toys](../../quests/investigate-the-suspicious-toys.md).
 
 This teddy bear toy has been decapitated. Inside some mechanical parts are visible. How joyous.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This teddy bear toy has been decapitated. Inside some mechanical parts are visib
 
 ## Where to find
 
-Found in the basement of [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion), on the table in the centre of the raised platform. X: 362 Y: -991
+Found in the basement of [Arfur's Mansion](../../locations/arfurs-mansion.md), on the table in the centre of the raised platform. X: 362 Y: -991

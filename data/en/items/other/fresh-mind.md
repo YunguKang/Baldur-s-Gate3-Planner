@@ -19,13 +19,13 @@ uids:
 
 # Fresh Mind
 
-The **Fresh Mind** is a unique item found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Fresh Mind** is a unique item found in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Act Two](../../quests/acts/act-two.md).
 
 A humanoid brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,11 +33,11 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Where to find
 
-- In the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), on-top of a stack of mucilaginous boxes beside the elevator leading to the final area
+- In the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), on-top of a stack of mucilaginous boxes beside the elevator leading to the final area
 
 ## Usage
 
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks. Its dialogue implies that it is the mind of a child:
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) speaks. Its dialogue implies that it is the mind of a child:
   - My head hurts...
   - Can I go back to bed, mummy?
     - Reply: How did you get here?

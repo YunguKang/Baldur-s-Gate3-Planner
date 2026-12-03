@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Expeditious Retreat
 
-**Scroll of Expeditious Retreat** is a single-use scroll that allows the user to cast [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat) as an action.
+**Scroll of Expeditious Retreat** is a single-use scroll that allows the user to cast [Expeditious Retreat](../../spells/level-1/expeditious-retreat.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,18 +31,18 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition))
+- Grants [Expeditious Retreat](../../conditions/expeditious-retreat-condition.md)
   - Range: Self
 
 ## Condition: Expeditious Retreat
 
-**[Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition))**
+**[Expeditious Retreat](../../conditions/expeditious-retreat-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Dash](https://bg3.wiki/wiki/Dash) available as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action).
+- [Dash](../../features/actions/dash.md) available as a [Bonus Action](../../core-rules/resources.md).
 
 ## Where to find
 

@@ -14,23 +14,23 @@ wiki_categories:
 
 # How to Track an Illithid
 
-'**How to Track an Illithid'** is a guide on finding [illithid](https://bg3.wiki/wiki/Illithid).
+'**How to Track an Illithid'** is a guide on finding [illithid](../../races/mind-flayer.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Books](../../lore/books.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- On a table in [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) at X: 1366 Y: -831
-- In [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar) at X: -2345 Y: 828
+- On a table in [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) at X: 1366 Y: -831
+- In [Golbraith's Cellar](../../locations/golbraiths-cellar.md) at X: -2345 Y: 828
 
 ## Text
 
-[A handwritten tome documenting various tried and tested ways to track [mind flayers](https://bg3.wiki/wiki/Mind_flayer), and the results of each endeavour.]
+[A handwritten tome documenting various tried and tested ways to track [mind flayers](../../races/mind-flayer.md), and the results of each endeavour.]

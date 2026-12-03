@@ -18,11 +18,11 @@ uids:
 
 # Scroll of See Invisibility
 
-Scroll of See Invisibility is a single-use scroll that allows the user to cast [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) as an action.
+Scroll of See Invisibility is a single-use scroll that allows the user to cast [See Invisibility](../../spells/level-2/see-invisibility.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,20 +31,20 @@ Scroll of See Invisibility is a single-use scroll that allows the user to cast [
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))
+- Grants [See Invisibility](../../conditions/see-invisibility-condition.md)
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
 ## Condition: See Invisibility
 
-**[See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition))**
+**[See Invisibility](../../conditions/see-invisibility-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](../../conditions/invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Where to find
 

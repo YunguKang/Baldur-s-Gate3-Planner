@@ -18,14 +18,14 @@ uids:
 
 # Bluecap
 
-**Bluecaps** are [consumable](https://bg3.wiki/wiki/Consumables) mushrooms that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Bluecaps** are [consumable](consumables.md) mushrooms that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 While bland and tasteless, bluecap spores are your best bet at finding something edible in the Underdark.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)

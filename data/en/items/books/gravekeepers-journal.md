@@ -17,14 +17,14 @@ uids:
 
 # Gravekeeper's Journal
 
-**Gravekeeper's Journal** is a diary kept by [Valmorba](https://bg3.wiki/wiki/Valmorba).
+**Gravekeeper's Journal** is a diary kept by [Valmorba](../../creatures/valmorba.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Valmorba](https://bg3.wiki/wiki/Valmorba)
+- [Books](../../lore/books.md)
+- Author: [Valmorba](../../creatures/valmorba.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a shelf on the second floor of the [Mortuary](https://bg3.wiki/wiki/Mortuary) in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- On a shelf on the second floor of the [Mortuary](https://bg3.wiki/wiki/Mortuary) in the [Lower City](../../locations/lower-city.md)
 
 ## Text
 

@@ -17,13 +17,13 @@ uids:
 
 # Record of Shipment
 
-**Record of Shipment** can be found with the stash of [Corpse Rose](https://bg3.wiki/wiki/Corpse_Rose) referenced by [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) as an ingredient for [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald%27s_Brewed-Up_Bellyglummer).
+**Record of Shipment** can be found with the stash of [Corpse Rose](../other/corpse-rose.md) referenced by [Thisobald Thorm](../../creatures/thisobald-thorm.md) as an ingredient for [Thisobald's Brewed-Up Bellyglummer](../consumables/thisobalds-brewed-up-bellyglummer.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a buried wooden chest in the cemetery west of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -249 Y: -4
+- In a buried wooden chest in the cemetery west of the [House of Healing](../../locations/house-of-healing.md) at X: -249 Y: -4
 
 ## Text
 

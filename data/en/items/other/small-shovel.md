@@ -18,13 +18,13 @@ uids:
 
 # Small Shovel
 
-**Small Shovel** is a common miscellaneous item, functionally identical to an ordinary [shovel](https://bg3.wiki/wiki/Shovel_(item)).
+**Small Shovel** is a common miscellaneous item, functionally identical to an ordinary [shovel](shovel-item.md).
 
 Easy to transport - or hide.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.6 kg (1.2 lb)
 - Price: 1 gp
@@ -32,5 +32,5 @@ Easy to transport - or hide.
 
 ## Where to find
 
-- In the sandpit of a playground in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -262 Y: -92
-- In an inserted storage behind the [Map of the Shadow-Cursed Lands](https://bg3.wiki/wiki/Map_of_the_Shadow-Cursed_Lands) within the Captain's Quarters of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+- In the sandpit of a playground in the [Lower City](../../locations/lower-city.md) at X: -262 Y: -92
+- In an inserted storage behind the [Map of the Shadow-Cursed Lands](../books/map-of-the-shadow-cursed-lands.md) within the Captain's Quarters of [Crèche Y'llek](../../locations/creche-yllek.md)

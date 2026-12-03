@@ -21,13 +21,13 @@ uids:
 
 # Splendid Green Outfit
 
-**Splendid Green Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Splendid Green Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 This outfit makes the wearer feel like a brilliant green turaco bird.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

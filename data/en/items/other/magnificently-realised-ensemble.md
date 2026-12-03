@@ -21,13 +21,13 @@ uids:
 
 # Magnificently Realised Ensemble
 
-**Magnificently Realised Ensemble** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Magnificently Realised Ensemble** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Some craftsperson of the highest caliber envisioned and created this, and anyone who wears it shall be the envy of not only their friends, but their enemies too.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 30 gp

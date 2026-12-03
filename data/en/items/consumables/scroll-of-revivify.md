@@ -49,4 +49,4 @@ uids:
 - Because [Revivify](../../spells/level-3/revivify.md) is not a [wizard](../../classes/wizard.md) spell, this scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.
 - Resurrecting any party member with the scroll grants the inspiration [Fate Must Wait](../../backgrounds/acolyte.md) ([Acolyte](../../backgrounds/acolyte.md) background), but only if this is *the first resurrection in a playthrough*.
 - See also:
-  - [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
+  - [Scroll of True Resurrection](scroll-of-true-resurrection.md)

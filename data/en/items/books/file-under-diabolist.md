@@ -17,13 +17,13 @@ uids:
 
 # File Under Diabolist
 
-**File Under Diabolist** identifies [Helsik](https://bg3.wiki/wiki/Helsik) as a key source for information.
+**File Under Diabolist** identifies [Helsik](../../creatures/helsik.md) as a key source for information.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the basement of [Bruc and Pishe's Emporium](https://bg3.wiki/wiki/Bruc_and_Pishe%27s_Emporium) at X: -2341 Y: 1054
-- On a [Wooden Desk](https://bg3.wiki/wiki/Wooden_Desk) in [Nine-Fingers'](https://bg3.wiki/wiki/Nine-Fingers) [office](https://bg3.wiki/wiki/Guildhall#Nine-Fingers'_Office) at X: -40 Y: 775
+- In the basement of [Bruc and Pishe's Emporium](../../locations/bruc-and-pishes-emporium.md) at X: -2341 Y: 1054
+- On a [Wooden Desk](../other/wooden-desk.md) in [Nine-Fingers'](../../creatures/nine-fingers-keene.md) [office](../../locations/guildhall.md) at X: -40 Y: 775
 
 ## Text
 
 Kingpins:
 
-Take note of the 'diabolist', [Helsik](https://bg3.wiki/wiki/Helsik), at the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee), a person valuable to know if you need information on infernal matters - for example, when blackmailing a target with a fear of devils and the diabolic.
+Take note of the 'diabolist', [Helsik](../../creatures/helsik.md), at the [Devil's Fee](../../locations/devils-fee.md), a person valuable to know if you need information on infernal matters - for example, when blackmailing a target with a fear of devils and the diabolic.
 
-The rumour is that this diabolist has even opened a transplanar portal to the Hells for [Gortash](https://bg3.wiki/wiki/Enver_Gortash) back in his organised crime days - useful knowledge if you want to terrorise someone by threatening to send them to [Avernus](https://bg3.wiki/wiki/Avernus).
+The rumour is that this diabolist has even opened a transplanar portal to the Hells for [Gortash](../../creatures/enver-gortash.md) back in his organised crime days - useful knowledge if you want to terrorise someone by threatening to send them to [Avernus](../../locations/avernus.md).

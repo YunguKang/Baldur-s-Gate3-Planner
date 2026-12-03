@@ -17,13 +17,13 @@ uids:
 
 # Minsc's Underwear
 
-**Minsc's Underwear** is common [underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Minsc's Underwear** is common [underwear](../../equipment/other/camp-clothing.md).
 
 Tight, aerodynamic, and built for maximum breathability. Humidity is no friend to hamsters.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,7 +31,7 @@ Tight, aerodynamic, and built for maximum breathability. Humidity is no friend t
 
 ## Where to find
 
-- [Minsc's](https://bg3.wiki/wiki/Minsc) starting underwear
+- [Minsc's](../../creatures/minsc.md) starting underwear
 
 ## Notes
 

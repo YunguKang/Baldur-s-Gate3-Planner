@@ -25,8 +25,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Notes](../../lore/notes.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp
@@ -34,12 +34,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a locked room within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) behind a wall protected by an Inert Infernal Gem at X: 6481 Y: 2944
+- In a locked room within the [House of Hope](../../locations/house-of-hope.md) behind a wall protected by an Inert Infernal Gem at X: 6481 Y: 2944
 
 ## Notes
 
-- A party member must pass a DC 10 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) to activate the Inert Infernal Gem and then a DC 20 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) to use the Infernal Control Gem to open the door. Outside of feats and similar abilities, each party member has only one chance at each check
-- The contract can be taken and shown to [Mol](https://bg3.wiki/wiki/Mol) in the [Guildhall](https://bg3.wiki/wiki/Guildhall).
+- A party member must pass a DC 10 [Wisdom](../../core-rules/abilities/wisdom.md) [Check](../../core-rules/abilities.md) to activate the Inert Infernal Gem and then a DC 20 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md) to use the Infernal Control Gem to open the door. Outside of feats and similar abilities, each party member has only one chance at each check
+- The contract can be taken and shown to [Mol](../../creatures/mol.md) in the [Guildhall](../../locations/guildhall.md).
 
 ## Bugs
 

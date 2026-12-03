@@ -17,14 +17,14 @@ uids:
 
 # Loving Note
 
-**Loving Note** is a letter left at the entrance of the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) by [Ethel](https://bg3.wiki/wiki/Ethel).
+**Loving Note** is a letter left at the entrance of the [Sunlit Wetlands](../../locations/sunlit-wetlands.md) by [Ethel](https://bg3.wiki/wiki/Ethel).
 
 This note is written in a cheerful scrawl, complete with love hearts.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Notes](../../lore/notes.md)
+- Author: [Auntie Ethel](../../creatures/auntie-ethel.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This note is written in a cheerful scrawl, complete with love hearts.
 
 ## Where to find
 
-- [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) at X: 46 Y: 279
+- [Sunlit Wetlands](../../locations/sunlit-wetlands.md) at X: 46 Y: 279
 
 ## Text
 

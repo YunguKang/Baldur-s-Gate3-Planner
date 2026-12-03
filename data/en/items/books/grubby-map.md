@@ -17,13 +17,13 @@ uids:
 
 # Grubby Map
 
-**Grubby Map** contains sketches of the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) and its surrounding regions.
+**Grubby Map** contains sketches of the [Ebonlake Grotto](../../locations/ebonlake-grotto.md) and its surrounding regions.
 
 A crudely drawn map marred by annotations and personal notes.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A crudely drawn map marred by annotations and personal notes.
 
 ## Where to find
 
-- On a wooden crate in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -641 Y: 414
+- On a wooden crate in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -641 Y: 414
 
 ## Text
 
@@ -40,4 +40,4 @@ A crudely drawn map marred by annotations and personal notes.
 
 One of the drugning shrooms sensed us and split. Chunky one, too. Month's worth of soup, at least. The rest were too busy droning to put up a fuss.
 
-[Nere](https://bg3.wiki/wiki/Nere) pays us, and I'm bolting for [Mantol-Derith](https://forgottenrealms.fandom.com/wiki/Mantol-Derith), [Thrinn's](https://bg3.wiki/wiki/Elenna_Thrinn) orders be damned. They got eelsteak, mineral mead, and top-land food of all sort. Clan can't live on fungus alone.
+[Nere](../../creatures/nere.md) pays us, and I'm bolting for [Mantol-Derith](https://forgottenrealms.fandom.com/wiki/Mantol-Derith), [Thrinn's](../../creatures/elenna-thrinn.md) orders be damned. They got eelsteak, mineral mead, and top-land food of all sort. Clan can't live on fungus alone.

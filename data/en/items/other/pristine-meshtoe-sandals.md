@@ -18,7 +18,7 @@ uids:
 
 # Pristine Meshtoe Sandals
 
-**Pristine Meshtoe Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Pristine Meshtoe Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 A mesh of webbed material protects the toes from errant spiders - these seem brand new, and never worn.
 
@@ -32,4 +32,4 @@ A mesh of webbed material protects the toes from errant spiders - these seem bra
 
 ## Where to find
 
-- Can be received as a gift from [Scratch](https://bg3.wiki/wiki/Scratch)
+- Can be received as a gift from [Scratch](../../creatures/scratch.md)

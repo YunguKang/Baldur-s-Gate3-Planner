@@ -17,15 +17,15 @@ uids:
 
 # Faded Logbook (Selûnite, 182)
 
-> Not to be confused with [Faded Logbook (Selûnite, 124)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_124))
+> Not to be confused with [Faded Logbook (Selûnite, 124)](faded-logbook-selunite-124.md)
 
-**Faded Logbook (Selûnite, 182)** suggests that [drow](https://bg3.wiki/wiki/Drow) caused the fall of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost).
+**Faded Logbook (Selûnite, 182)** suggests that [drow](../../races/drow.md) caused the fall of the [Selûnite Outpost](../../locations/selunite-outpost.md).
 
 More a collection of sewn-together pages than a book, the paper almost too faded to read.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -34,7 +34,7 @@ More a collection of sewn-together pages than a book, the paper almost too faded
 
 ## Where to find
 
-- At the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) at X: 176 Y: -238
+- At the [Selûnite Outpost](../../locations/selunite-outpost.md) at X: 176 Y: -238
 
 ## Text
 

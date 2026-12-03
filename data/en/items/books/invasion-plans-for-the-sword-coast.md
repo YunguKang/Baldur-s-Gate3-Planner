@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- At the Wilderness [Campsite](https://bg3.wiki/wiki/Campsite)
+- At the Wilderness [Campsite](../../locations/campsite.md)
 
 ## Text
 

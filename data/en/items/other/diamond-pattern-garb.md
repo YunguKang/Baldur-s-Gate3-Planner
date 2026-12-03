@@ -22,13 +22,13 @@ uids:
 
 # Diamond Pattern Garb
 
-**Diamond Pattern Garb** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Diamond Pattern Garb** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Diamonds are like the colour black - they simply go with everything.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

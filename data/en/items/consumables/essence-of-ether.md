@@ -18,13 +18,13 @@ uids:
 
 # Essence of Ether
 
-**Essence of Ether** is a single-use [Consumable](https://bg3.wiki/wiki/Consumables) classified as a drug meant to incapacitate the user.
+**Essence of Ether** is a single-use [Consumable](consumables.md) classified as a drug meant to incapacitate the user.
 
 Soporific drug. Can be inhaled to induce sleep.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,21 +33,21 @@ Soporific drug. Can be inhaled to induce sleep.
 
 ### Effect
 
-- Consume to inflict [Ether-Essence Slumber](https://bg3.wiki/wiki/Ether-Essence_Slumber) on yourself
+- Consume to inflict [Ether-Essence Slumber](../../conditions/ether-essence-slumber.md) on yourself
 
 ## Condition: Ether-Essence Slumber
 
-**[Ether-Essence Slumber](https://bg3.wiki/wiki/Ether-Essence_Slumber)**
+**[Ether-Essence Slumber](../../conditions/ether-essence-slumber.md)**
 
 Duration: 2 turns
 
 - A deep, dream-ridden sleep has overcome the creature, induced by judicious ingesting of Ether.
 - The creature cannot move or act.
-- The creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage)
-- Removed by taking damage or being [Shoved](https://bg3.wiki/wiki/Shove).
+- The creature automatically fails [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md)
+- Removed by taking damage or being [Shoved](../../features/actions/shove.md).
 
 ## Where to find
 
-- Sold by [Severn](https://bg3.wiki/wiki/Severn) in the [Guildhall](https://bg3.wiki/wiki/Guildhall)
-- In the wooden crate near [Huido](https://bg3.wiki/wiki/Huido) at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -212 Y: -100
+- Sold by [Severn](../../creatures/severn.md) in the [Guildhall](../../locations/guildhall.md)
+- In the wooden crate near [Huido](../../creatures/huido.md) at the [Grey Harbour Docks](../../locations/grey-harbour-docks.md) at X: -212 Y: -100

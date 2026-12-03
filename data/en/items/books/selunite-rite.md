@@ -17,13 +17,13 @@ uids:
 
 # Selûnite Rite
 
-**Selûnite Rite** describes ancient initiation rites for followers of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+**Selûnite Rite** describes ancient initiation rites for followers of [Selûne](../../creatures/selune.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a Gilded Chest protected by Selûne in [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) X: -327 Y: -135
+- In a Gilded Chest protected by Selûne in [Owlbear Nest](../../locations/owlbear-nest.md) X: -327 Y: -135
 
 ## Text
 
@@ -42,4 +42,4 @@ A plain, unadorned note.
 
 See also:
 
-- [Selûnite Prayer Sheet](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Sheet)
+- [Selûnite Prayer Sheet](selunite-prayer-sheet.md)

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Darkvision
 
-Scroll of Darkvision is a single-use [scroll](https://bg3.wiki/wiki/Scrolls) that allows the user to cast [Darkvision](https://bg3.wiki/wiki/Darkvision_(spell)) as an action.
+Scroll of Darkvision is a single-use [scroll](scrolls.md) that allows the user to cast [Darkvision](../../spells/level-2/darkvision-spell.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,16 +31,16 @@ Scroll of Darkvision is a single-use [scroll](https://bg3.wiki/wiki/Scrolls) tha
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Darkvision](https://bg3.wiki/wiki/Darkvision_(condition))
+- Grants [Darkvision](../../conditions/darkvision-condition.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Darkvision
 
-**[Darkvision](https://bg3.wiki/wiki/Darkvision_(condition))**
+**[Darkvision](../../conditions/darkvision-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Can see in the dark out to the range of 12 m (40 ft).
 

@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the Interrogation Training room of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+- On a table in the Interrogation Training room of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 ## Text
 
-[A manual for [Sharran](https://bg3.wiki/wiki/Shar) interrogators describing three levels of induced stress, Emotional, Physical, and Lethal. It emphasises eliciting information over punishment, and cautions the interrogator against becoming emotionally involved in the process, either sympathetically or sadistically.]
+[A manual for [Sharran](../../creatures/shar.md) interrogators describing three levels of induced stress, Emotional, Physical, and Lethal. It emphasises eliciting information over punishment, and cautions the interrogator against becoming emotionally involved in the process, either sympathetically or sadistically.]

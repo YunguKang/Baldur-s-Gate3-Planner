@@ -17,13 +17,13 @@ uids:
 
 # Old Maintenance Records
 
-**Old Maintenance Records** contains instructions for oiling a [certain machine](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander#The_Githyanki_Crèche).
+**Old Maintenance Records** contains instructions for oiling a [certain machine](../../quests/find-the-blood-of-lathander.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 102 Y: 27
+- In the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 102 Y: 27
 
 ## Text
 

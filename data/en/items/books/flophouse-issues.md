@@ -23,7 +23,7 @@ A book on the many issues and repairs needed in the flophouse.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A book on the many issues and repairs needed in the flophouse.
 
 ## Where to find
 
-- In [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) at X: -23 Y: 79
+- In [Fraygo's Flophouse](../../locations/fraygos-flophouse.md) at X: -23 Y: 79
 
 ## Text
 

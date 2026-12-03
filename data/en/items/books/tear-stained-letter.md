@@ -17,14 +17,14 @@ uids:
 
 # Tear-stained letter
 
-**Tear-stained Letter** is a sombre leter from Ephren telling [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry) that [Jacek](https://bg3.wiki/wiki/Jacek) is dead.
+**Tear-stained Letter** is a sombre leter from Ephren telling [Cora Highberry](../../creatures/cora-highberry.md) that [Jacek](../../creatures/jacek.md) is dead.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ephren](https://bg3.wiki/wiki/Ephren)
+- [Notes](../../lore/notes.md)
+- Author: [Ephren](../../creatures/ephren.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,16 +32,16 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the first floor of [Highberrys' Home](https://bg3.wiki/wiki/Highberry%27s_Home) at X: -4 Y: -32
+- On the first floor of [Highberrys' Home](../../locations/highberrys-home.md) at X: -4 Y: -32
 
 ## Text
 
-[A letter penned on official [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) parchment. Tear stains lightly blot its ink.]
+[A letter penned on official [Flaming Fist](../../lore/flaming-fist.md) parchment. Tear stains lightly blot its ink.]
 
 Dear Cora,
 
-I've tried to write this twice now, and I think it's best be plain. Jacek is dead. [Drow](https://bg3.wiki/wiki/Drow) and [hobgoblins](https://bg3.wiki/wiki/Hobgoblin) tore through our ranks, burnt [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) to ash. Whatever you tell [Molly](https://bg3.wiki/wiki/Molly), just make sure she knows her daddy's the bravest man who ever lived.
+I've tried to write this twice now, and I think it's best be plain. Jacek is dead. [Drow](../../races/drow.md) and [hobgoblins](../../races/hobgoblin.md) tore through our ranks, burnt [Waukeen's Rest](../../locations/waukeens-rest.md) to ash. Whatever you tell [Molly](../../creatures/molly.md), just make sure she knows her daddy's the bravest man who ever lived.
 
-May [Helm](https://bg3.wiki/wiki/Helm_(deity)) watch your hearth and home,
+May [Helm](../../creatures/helm-deity.md) watch your hearth and home,
 
 Fist Ephren

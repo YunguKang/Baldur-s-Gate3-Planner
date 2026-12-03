@@ -14,15 +14,15 @@ wiki_categories:
 
 # Ribcage (Clutter)
 
-> For Ribcages that can be used as a container see [Ribcage](https://bg3.wiki/wiki/Ribcage).
+> For Ribcages that can be used as a container see [Ribcage](ribcage.md).
 
-**Ribcage** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ribcage** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Though separated from the hips and skull, this ribcage is still in pristine condition.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

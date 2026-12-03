@@ -17,14 +17,14 @@ uids:
 
 # Taming Hope: Part Three
 
-A plain, unadorned [note](https://bg3.wiki/wiki/Note). Contains Korrilla's transcript of a conversation between [Raphael](https://bg3.wiki/wiki/Raphael) and her sister, [Hope](https://bg3.wiki/wiki/Hope).
+A plain, unadorned [note](../../disambiguation/note.md). Contains Korrilla's transcript of a conversation between [Raphael](../../creatures/raphael.md) and her sister, [Hope](../../creatures/hope.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
+- [Notes](../../lore/notes.md)
+- Author: [Korrilla](../../creatures/korrilla-hearthflame.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the Boudoir at the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6476 Y: 2997
+- In the Boudoir at the [House of Hope](../../locations/house-of-hope.md) at X: -6476 Y: 2997
 
 ## Text
 
@@ -56,5 +56,5 @@ Hope: I-I-I... You'll what, Raphael? Kill a child in front of me? Torture a fami
 
 - Raphael's sentence about "two roads in a yellow wood" might be a reference to Robert Frost's poem *[The Road Not Taken](https://en.wikipedia.org/wiki/The_Road_Not_Taken)*.
 - See also:
-  - [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-  - [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)
+  - [Taming Hope: Part One](taming-hope-part-one.md)
+  - [Taming Hope: Part Two](taming-hope-part-two.md)

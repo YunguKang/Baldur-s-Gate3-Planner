@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a chest in [Old Jol's](https://bg3.wiki/wiki/Old_Jol%27s) at X: 52 Y: -82
+- In a chest in [Old Jol's](../../locations/old-jols.md) at X: 52 Y: -82
 
 ## Text
 

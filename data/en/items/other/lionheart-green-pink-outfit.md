@@ -22,13 +22,13 @@ uids:
 
 # Lionheart Green-Pink Outfit
 
-**Lionheart Green-Pink Outfit** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Lionheart Green-Pink Outfit** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Robust, sleek, and flattering, this ensemble presents a very fetching figure for the wearer.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

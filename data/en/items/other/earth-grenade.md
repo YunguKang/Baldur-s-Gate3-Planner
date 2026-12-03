@@ -14,18 +14,18 @@ wiki_categories:
 
 # Earth Grenade
 
-**Earth Grenade** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Earth Grenade** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In a wooden crate in Bonecloak's Basement in the [Lower City](https://bg3.wiki/wiki/Lower_City).X: 1418 Y: 844
+- In a wooden crate in Bonecloak's Basement in the [Lower City](../../locations/lower-city.md).X: 1418 Y: 844
 
 ## Notes
 

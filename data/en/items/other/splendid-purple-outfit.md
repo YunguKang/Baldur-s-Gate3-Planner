@@ -22,13 +22,13 @@ uids:
 
 # Splendid Purple Outfit
 
-**Splendid Purple Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Splendid Purple Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Tailored with immaculate skill, this outfit makes you feel like a Luskan noble walking their manor instead of a wilderland camp.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

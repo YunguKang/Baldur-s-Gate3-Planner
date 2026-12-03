@@ -17,14 +17,14 @@ uids:
 
 # Tattered Journal
 
-**Tattered Journal** belonged to a devotee of [Lolth](https://bg3.wiki/wiki/Lolth). The author was likely once a surface dweller named [Eliette](https://bg3.wiki/wiki/Eliette).
+**Tattered Journal** belonged to a devotee of [Lolth](../../creatures/lolth.md). The author was likely once a surface dweller named [Eliette](../../characters/eliette.md).
 
 Use to read.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Eliette](https://bg3.wiki/wiki/Eliette)
+- [Books](../../lore/books.md)
+- Author: [Eliette](../../characters/eliette.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ Use to read.
 
 ## Where to find
 
-- On a table in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) at X: -513 Y: -408
+- On a table in the [Whispering Depths](../../locations/whispering-depths.md) at X: -513 Y: -408
 
 ## Text
 
@@ -42,16 +42,16 @@ They can sense my devotion. It draws them. I hear them in the shadows, whispers 
 
 ...
 
-I woke to a gift wrapped in spider's silk: a pair of [boots](https://bg3.wiki/wiki/Spiderstep_Boots), taken from a heretic's corpse. [Lolth](https://forgottenrealms.fandom.com/wiki/Lolth) sends her daughters to reward my faith, to let me know I am on the right path.
+I woke to a gift wrapped in spider's silk: a pair of [boots](../../equipment/footwear/spiderstep-boots.md), taken from a heretic's corpse. [Lolth](https://forgottenrealms.fandom.com/wiki/Lolth) sends her daughters to reward my faith, to let me know I am on the right path.
 
 ...
 
-Another gift: the corpse of a [drow](https://bg3.wiki/wiki/Drow), sigils scarred upon his face. An arachnomancer - one with the power to inhabit the spider's form. It is a message, a calling. My blood already dries upon the dagger, her blessed image carved into my skin.
+Another gift: the corpse of a [drow](../../races/drow.md), sigils scarred upon his face. An arachnomancer - one with the power to inhabit the spider's form. It is a message, a calling. My blood already dries upon the dagger, her blessed image carved into my skin.
 
 ## Notes
 
 - See also:
-  - [Bloody Journal](https://bg3.wiki/wiki/Bloody_Journal)
-  - [Burnt Journal](https://bg3.wiki/wiki/Burnt_Journal)
-  - [Web-Covered Journal](https://bg3.wiki/wiki/Web-Covered_Journal)
-- Reading all four books grants the [A Solitary Spider](https://bg3.wiki/wiki/Sage#A_Solitary_Spider) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+  - [Bloody Journal](bloody-journal.md)
+  - [Burnt Journal](burnt-journal.md)
+  - [Web-Covered Journal](web-covered-journal.md)
+- Reading all four books grants the [A Solitary Spider](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background.

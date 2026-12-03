@@ -17,13 +17,13 @@ uids:
 
 # Tome of the Self-Same Trial
 
-**Tome of the Self-Same Trial** warns against striking others' images in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar).
+**Tome of the Self-Same Trial** warns against striking others' images in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) at X: -782 Y: -743
+- In the [Silent Library](../../locations/gauntlet-of-shar.md) at X: -782 Y: -743
 
 ## Text
 
-[A dusty tome advising [Sharran](https://bg3.wiki/wiki/Shar) initiates on how to please the [Nightsinger](https://bg3.wiki/wiki/Shar) by succeeding the Self-Same trial. Initiates must ensure they defeat their mirror image. Any violence meted out to others will be penalised.]
+[A dusty tome advising [Sharran](../../creatures/shar.md) initiates on how to please the [Nightsinger](../../creatures/shar.md) by succeeding the Self-Same trial. Initiates must ensure they defeat their mirror image. Any violence meted out to others will be penalised.]
 
 ## Notes
 
 - See also:
-  - [Tome of the Faith-leap Trial](https://bg3.wiki/wiki/Tome_of_the_Faith-leap_Trial)
-  - [Tome of the Soft-Step Trial](https://bg3.wiki/wiki/Tome_of_the_Soft-Step_Trial)
+  - [Tome of the Faith-leap Trial](tome-of-the-faith-leap-trial.md)
+  - [Tome of the Soft-Step Trial](tome-of-the-soft-step-trial.md)

@@ -17,7 +17,7 @@ uids:
 
 # Old Key
 
-Old Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Old Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 Though this key is half-eaten by rust, its bit remains intact. Found in an abandoned village.
 
@@ -31,7 +31,7 @@ Though this key is half-eaten by rust, its bit remains intact. Found in an aband
 
 ## Where to find
 
-- On a crate in the blacksmith building of [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 52 Y: 420
+- On a crate in the blacksmith building of [Blighted Village](../../meta/blighted-village.md) X: 52 Y: 420
 
 ## Usage
 

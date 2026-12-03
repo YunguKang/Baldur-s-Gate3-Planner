@@ -17,13 +17,13 @@ uids:
 
 # Grymforge: A History
 
-**Grymforge: A History** describes the little that is known of [Grymforge](https://bg3.wiki/wiki/Grymforge) before [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) arrived.
+**Grymforge: A History** describes the little that is known of [Grymforge](../../locations/grymforge.md) before [Ketheric Thorm](../../creatures/ketheric-thorm.md) arrived.
 
 A layer of soot coats this tome's thick hide binding.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,20 +32,20 @@ A layer of soot coats this tome's thick hide binding.
 
 ## Where to find
 
-- In a bookshelf next to a [Mithral](https://bg3.wiki/wiki/Mithral) vein in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -560 Y: 282
+- In a bookshelf next to a [Mithral](https://bg3.wiki/wiki/Mithral) vein in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -560 Y: 282
 
 ## Text
 
 [The binding of this book is thicker than its combined pages, which are surprisingly devoid of detail.]
 
-We know little of the ones that came before, but we know they worshipped the [Lady of Loss](https://bg3.wiki/wiki/Shar). We know they constructed the great fortress, and named... [The next few words are smeared and illegible.] But from whence they came, and why they departed - this is a mystery even to Ketheric Thorm himself.
+We know little of the ones that came before, but we know they worshipped the [Lady of Loss](../../creatures/shar.md). We know they constructed the great fortress, and named... [The next few words are smeared and illegible.] But from whence they came, and why they departed - this is a mystery even to Ketheric Thorm himself.
 
 What we do know is that Shar's Chosen has heard Her call. Just as Grymforge served our Mistress eight hundred years nigh, so it would again.
 
-Here, Thorm's [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) shall rise.
+Here, Thorm's [Dark Justiciars](../../races/dark-justiciar.md) shall rise.
 
 Here, we will fulfil our Goddess’ pact.
 
 Here, we will rebuild the lost city of Grymforge.
 
-So far will our shadows spread, and so dark will they be, that [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) light may be forever extinguished.
+So far will our shadows spread, and so dark will they be, that [Selûne's](../../creatures/selune.md) light may be forever extinguished.

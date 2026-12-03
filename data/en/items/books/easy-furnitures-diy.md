@@ -23,7 +23,7 @@ A book on how to make table, chairs and chests.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A book on how to make table, chairs and chests.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -85 Y: -3
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -85 Y: -3
 
 ## Text
 

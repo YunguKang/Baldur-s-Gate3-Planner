@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (Reithwin Tollhouse)
 
-Key (Reithwin Tollhouse) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (Reithwin Tollhouse) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -27,8 +27,8 @@ A small iron key.
 
 ## Where to find
 
-- In a wooden barrel at X: -92 Y: -74, on the top floor of the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse).
+- In a wooden barrel at X: -92 Y: -74, on the top floor of the [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md).
 
 ## Usage
 
-- Opens the larger traveller's chest at X: -60 Y: -114 with the [Gloomstrand Shield](https://bg3.wiki/wiki/Gloomstrand_Shield) inside.
+- Opens the larger traveller's chest at X: -60 Y: -114 with the [Gloomstrand Shield](../../equipment/shields/gloomstrand-shield.md) inside.

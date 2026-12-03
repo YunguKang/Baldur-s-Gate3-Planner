@@ -17,14 +17,14 @@ uids:
 
 # I Can Save Your Child
 
-**I Can Save Your Child** is a note from [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel).
+**I Can Save Your Child** is a note from [Auntie Ethel](../../creatures/auntie-ethel.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Notes](../../lore/notes.md)
+- Author: [Auntie Ethel](../../creatures/auntie-ethel.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)) in [The Blushing Mermaid Basement](https://bg3.wiki/wiki/The_Blushing_Mermaid#Involvement)
+- Carried by [Mask of Vengeance](../../creatures/mask-of-vengeance-the-blushing-mermaid.md) in [The Blushing Mermaid Basement](../../locations/the-blushing-mermaid.md)
 
 ## Text
 

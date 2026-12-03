@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
-Hailed by [Volo](https://bg3.wiki/wiki/Volo) as the Sage Extraordinaire, and by many grumbling parents of impressionable young women as a bloody nuisance, Ramazith Flamesinger was a wizard of great renown. Living in [Baldur's Gate](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate), this figure went missing some time ago. It was rumoured that he grew romantically involved with a [nymph](https://forgottenrealms.fandom.com/wiki/nymph), and idle gossip tells that they ran off together to live in some strange peaceful place, but gossip is not so reliable, and no one really knows what became of him.
+Hailed by [Volo](../../creatures/volo.md) as the Sage Extraordinaire, and by many grumbling parents of impressionable young women as a bloody nuisance, Ramazith Flamesinger was a wizard of great renown. Living in [Baldur's Gate](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate), this figure went missing some time ago. It was rumoured that he grew romantically involved with a [nymph](https://forgottenrealms.fandom.com/wiki/nymph), and idle gossip tells that they ran off together to live in some strange peaceful place, but gossip is not so reliable, and no one really knows what became of him.

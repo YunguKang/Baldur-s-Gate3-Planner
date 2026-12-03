@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Fear
 
-Scroll of Fear is a single-use scroll that allows the user to cast [Fear](https://bg3.wiki/wiki/Fear) as an action.
+Scroll of Fear is a single-use scroll that allows the user to cast [Fear](../../spells/level-3/fear.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,23 +31,23 @@ Scroll of Fear is a single-use scroll that allows the user to cast [Fear](https:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Fearful](https://bg3.wiki/wiki/Fearful) and makes the target drop their weapon
+- Inflicts [Fearful](../../conditions/fearful.md) and makes the target drop their weapon
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Condition: Fearful
 
-**[Fearful](https://bg3.wiki/wiki/Fearful)**
+**[Fearful](../../conditions/fearful.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 - It must run from the source of its fear and cannot take any additional actions.
-- Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
+- Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
 ## Where to find
 

@@ -17,13 +17,13 @@ uids:
 
 # Impractical Magic, Volume 1
 
-A wizard's observation of the phenomenon of [wild magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)).
+A wizard's observation of the phenomenon of [wild magic](../../features/passive/wild-magic-passive-feature.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Bigby
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,19 +32,19 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in the [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
 [Extract from a book about the phenomenon of wild magic, related by the wizard [Bigby](https://forgottenrealms.fandom.com/wiki/Bigby) to his finest friend and equally accomplished sage, [Otiluke](https://forgottenrealms.fandom.com/wiki/Otiluke)]:
 
-Now look, old boy, I’m not saying that it isn’t terribly funny. Hearing about a [sorcerer](https://bg3.wiki/wiki/Sorcerer) casting the fly spell only to have his underpants turn into butterflies and his shoes into curry-flavoured jelly – that is immensely good fun and ought to be celebrated. However, what gives me the heebie-jeebies is the notion of origin.
+Now look, old boy, I’m not saying that it isn’t terribly funny. Hearing about a [sorcerer](../../classes/sorcerer.md) casting the fly spell only to have his underpants turn into butterflies and his shoes into curry-flavoured jelly – that is immensely good fun and ought to be celebrated. However, what gives me the heebie-jeebies is the notion of origin.
 
 Where does [wild magic](https://forgottenrealms.fandom.com/wiki/wild_magic) come from? We know that sorcery and the like is genetic, that you’re born gifted with magic. Does that imply some dominant allele in the sorcerer has overcome the recessive element, the chaotic curl of organic evolution, the *wild* factor?
 
-Worries me awfully, because if it isn’t genetic, then what could it be? If magic is inherently insane, then that is a very big problem. That would imply [wizards](https://bg3.wiki/wiki/Wizard) are wrangling something they could turn around and bite us, and that sorcerers are inherently at risk. Troubling, old boy. Troubling stuff.
+Worries me awfully, because if it isn’t genetic, then what could it be? If magic is inherently insane, then that is a very big problem. That would imply [wizards](../../classes/wizard.md) are wrangling something they could turn around and bite us, and that sorcerers are inherently at risk. Troubling, old boy. Troubling stuff.
 
 ## Notes
 
 - See Also:
-  - [Impractical Magic, Volume 2](https://bg3.wiki/wiki/Impractical_Magic,_Volume_2)
+  - [Impractical Magic, Volume 2](impractical-magic-volume-2.md)

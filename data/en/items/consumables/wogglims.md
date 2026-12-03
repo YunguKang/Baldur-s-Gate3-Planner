@@ -20,13 +20,13 @@ uids:
 
 # Wogglims
 
-**Wogglims** are a common [Consumable](https://bg3.wiki/wiki/Consumables) item that can be thrown.
+**Wogglims** are a common [Consumable](consumables.md) item that can be thrown.
 
 One of Oddfire's better inventions, this firework bursts with a gorgeous crackle.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 2.4 kg (4.8 lb)
@@ -35,28 +35,28 @@ One of Oddfire's better inventions, this firework bursts with a gorgeous crackle
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Send a small rocket at a foe, blasting the target and inflicting [Colour Spray](https://bg3.wiki/wiki/Colour_Spray).
-  - 3d6 (3~18) [Fire](https://bg3.wiki/wiki/Fire)
+- Send a small rocket at a foe, blasting the target and inflicting [Colour Spray](../../spells/level-1/colour-spray.md).
+  - 3d6 (3~18) [Fire](../../core-rules/damage-types/fire.md)
 
 ## Condition: Colour Spray
 
-**[Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition))**
+**[Colour Spray](../../conditions/colour-spray-condition.md)**
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
 
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## Where to find
 
-- In [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks)
+- In [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md)
 
 ## Bugs
 
 - The fire damage dealt is multiplied based on the number of [damage rider sources](https://bg3.wiki/wiki/DRS) when this item is struck by an attack.
 - When right-clicked in the inventory, this item has two menu options labeled "Throw", with the first option also including the name of the character in parenthesis. Using this option will ignite the firework and allow the character to "throw" it seemingly without a range limitation due to a missing `TargetRadius` field in the spell data.
-  - When thrown via this method, Wogglims incorrectly uses the item model of [Popdrakes](https://bg3.wiki/wiki/Popdrakes).
+  - When thrown via this method, Wogglims incorrectly uses the item model of [Popdrakes](popdrakes.md).
   - The second option has a range limit of 18 m (60 ft).

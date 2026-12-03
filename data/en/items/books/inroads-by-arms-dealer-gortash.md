@@ -17,14 +17,14 @@ uids:
 
 # Inroads by Arms Dealer Gortash
 
-**Inroads by Arms Dealer Gortash** describes [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) rise to power. The book is addressed to [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), written by her associate [Uktar](https://bg3.wiki/wiki/Uktar).
+**Inroads by Arms Dealer Gortash** describes [Gortash's](../../creatures/enver-gortash.md) rise to power. The book is addressed to [Nine-Fingers Keene](../../creatures/nine-fingers-keene.md), written by her associate [Uktar](../../creatures/uktar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Uktar](https://bg3.wiki/wiki/Uktar)
+- [Books](../../lore/books.md)
+- Author: [Uktar](../../creatures/uktar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,16 +32,16 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) at X: 383 Y: -268
-- In the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) at X: -727 Y: 541
-- In the basement of [Bruc and Pishe's Emporium](https://bg3.wiki/wiki/Bruc_and_Pishe%27s_Emporium) at X: -2341 Y: 1054
+- In the [Zhentarim Basement](../../locations/zhentarim-basement.md) at X: 383 Y: -268
+- In the [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md) at X: -727 Y: 541
+- In the basement of [Bruc and Pishe's Emporium](../../locations/bruc-and-pishes-emporium.md) at X: -2341 Y: 1054
 
 ## Text
 
 Nine-Fingers -
 
-Here follows a report on the inroads upstart smuggler Enver Gortash has been making on the illicit arms trade in the [Chionthar](https://bg3.wiki/wiki/Chionthar) Valley, though 'inroads' badly understates the case - 'annexation' would be more apt. The former black market leaders, the [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield) and (outside the city) the [Zhentarim](https://bg3.wiki/wiki/Zhentarim), have largely been supplanted by Gortash's operation.
+Here follows a report on the inroads upstart smuggler Enver Gortash has been making on the illicit arms trade in the [Chionthar](https://bg3.wiki/wiki/Chionthar) Valley, though 'inroads' badly understates the case - 'annexation' would be more apt. The former black market leaders, the [Knights of the Shield](../../lore/knights-of-the-shield.md) and (outside the city) the [Zhentarim](../../lore/zhentarim.md), have largely been supplanted by Gortash's operation.
 
-Illegal arms have never been a major component of the [Guild's](https://bg3.wiki/wiki/Guild) business, but given his apparent ambitions it would be unwise to assume that Gortash will stop there. He bears watching - closely.
+Illegal arms have never been a major component of the [Guild's](../../lore/the-guild.md) business, but given his apparent ambitions it would be unwise to assume that Gortash will stop there. He bears watching - closely.
 
 - Bursar Uktar

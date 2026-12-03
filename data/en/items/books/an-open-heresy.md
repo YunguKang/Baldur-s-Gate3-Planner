@@ -17,13 +17,13 @@ uids:
 
 # An Open Heresy
 
-**An Open Heresy** declares support for [Shar](https://bg3.wiki/wiki/Shar).
+**An Open Heresy** declares support for [Shar](../../creatures/shar.md).
 
 This pamphlet is written in simple, bold script for ease of reading, and has no signature save a black circle at the bottom.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This pamphlet is written in simple, bold script for ease of reading, and has no 
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) X: 24 Y: 642
-- In a bedroom on the second floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -175 Y: -197
-- Northern part of the atrium in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -194 Y: 66
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- [The Risen Road](../../locations/the-risen-road.md) X: 24 Y: 642
+- In a bedroom on the second floor of [Moonrise Towers](../../locations/moonrise-towers.md) at X: -175 Y: -197
+- Northern part of the atrium in the [House of Healing](../../locations/house-of-healing.md) at X: -194 Y: 66
 
 ## Text
 
-Few recognise [Shar](https://bg3.wiki/wiki/Shar) as a goddess of creation or [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) as a goddess of destruction, yet both are true.
+Few recognise [Shar](../../creatures/shar.md) as a goddess of creation or [Selûne](../../creatures/selune.md) as a goddess of destruction, yet both are true.
 
 Born in the primordial ebb and flow of time, they forged [Abeir-Toril](https://forgottenrealms.fandom.com/wiki/Abeir-Toril) together and [Chauntea](https://forgottenrealms.fandom.com/wiki/Chauntea), Mother of Life, sprung into existence. Light and dark hung in perfect balance, embraced by Shar, enlightened by Selûne.
 

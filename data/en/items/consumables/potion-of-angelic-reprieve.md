@@ -37,11 +37,11 @@ The motion of the shimmering liquid going back and forth in its vial is somnambu
 
 [Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to apply [Potion of Angelic Relief](https://bg3.wiki/wiki/Potion_of_Angelic_Relief) on yourself.
+- Consume the potion to apply [Potion of Angelic Relief](../../conditions/potion-of-angelic-relief.md) on yourself.
 
 ## Condition: Potion of Angelic Relief
 
-**[Potion of Angelic Relief](https://bg3.wiki/wiki/Potion_of_Angelic_Relief)**
+**[Potion of Angelic Relief](../../conditions/potion-of-angelic-relief.md)**
 
 Duration: 2 turns
 
@@ -51,14 +51,14 @@ Duration: 2 turns
 ## Where to find
 
 - Sold by:
-  - [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) at [Moonrise Towers](../../locations/moonrise-towers.md) ([Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
-  - [Lucretious](https://bg3.wiki/wiki/Lucretious) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) ([Rivington](../../locations/rivington.md))
+  - [Lann Tarv](../../creatures/lann-tarv.md) at [Moonrise Towers](../../locations/moonrise-towers.md) ([Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md))
+  - [Lucretious](../../creatures/lucretious.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) ([Rivington](../../locations/rivington.md))
 
 ## Notes
 
 - This item can only be purchased, not crafted. Although this item should be able to be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Unicorn Horn](../other/essence-of-unicorn-horn.md) (procured from [Unicorn Horn](../other/unicorn-horn.md)) and any [Salt](../../core-rules/alchemy.md), Unicorn Horns are (perhaps somewhat ironically) not to be found in the game.
 - This potion is particularly useful for a [Warlock](../../classes/warlock.md), due to the class regaining all spell slots after a [Short Rest](../../core-rules/resting.md).
-- Unlike [Potions of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep), this potion works on characters with [Fey Ancestry](../../features/passive/fey-ancestry.md)
+- Unlike [Potions of Sleep](potion-of-sleep.md), this potion works on characters with [Fey Ancestry](../../features/passive/fey-ancestry.md)
 - This potion allows [Sorcerers](../../classes/sorcerer.md) to transform their level 1 and 2 spell slots into sorcery points to be used later - for creating more spell slots or metamagic - with the following procedure. The exact number of sorcery points gained varies depending on the number of spell slots spent.
 
 1. Repeatedly [Create Sorcery Points](../../features/actions/create-sorcery-points.md) using [Level 1 Spell Slots](../../spells/spells.md) and [Level 2 Spell Slots](../../spells/spells.md) until all are spent.
@@ -68,5 +68,5 @@ Duration: 2 turns
 
 ## Bugs
 
-- The potion is not programmed to restore Divination Wizard [prophecies](https://bg3.wiki/wiki/Prophecy), likely an oversight.
+- The potion is not programmed to restore Divination Wizard [prophecies](../../features/other/prophecy.md), likely an oversight.
 - This potion does not restore abilities granted by items which use the `OncePerShortRestPerItem` cooldown type, but *does* restore abilities granted by items which use the `OncePerShortRest` cooldown type, contrary to [Potion of Angelic Slumber](potion-of-angelic-slumber.md) which restores both types of Long and Short Rest-cooldown abilities on items.

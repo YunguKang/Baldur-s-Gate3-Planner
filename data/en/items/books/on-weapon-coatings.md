@@ -17,14 +17,14 @@ uids:
 
 # On Weapon Coatings
 
-**On Weapon Coatings** defines the effects of various [coatings](https://bg3.wiki/wiki/Coatings). It is written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**On Weapon Coatings** defines the effects of various [coatings](../consumables/coatings.md). It is written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 Part 10 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ Part 10 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled drago
 
 ## Where to find
 
-- In [Araj Oblodra's](https://bg3.wiki/wiki/Araj_Oblodra) lab in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -125 Y: -192
-- Inside a [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest) in the basement of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: 393 Y: 773
+- In [Araj Oblodra's](../../creatures/araj-oblodra.md) lab in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -125 Y: -192
+- Inside a [Wooden Chest](../other/wooden-chest.md) in the basement of the [Devil's Fee](../../locations/devils-fee.md) at X: 393 Y: 773
 
 ## Text
 
@@ -47,7 +47,7 @@ Toxins - deal damage over time
 
 Oils - these inflict conditions and can harm creatures that are immune to poisons and toxins.
 
-When in doubt with [alchemy](https://bg3.wiki/wiki/Alchemy)
+When in doubt with [alchemy](../../core-rules/alchemy.md)
 
 Just recall the rule of three
 

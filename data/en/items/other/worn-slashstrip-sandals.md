@@ -18,7 +18,7 @@ uids:
 
 # Worn Slashstrip Sandals
 
-**Worn Slashstrip Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Worn Slashstrip Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Slashes of leather gird the feet. A bright silvery button gleams.
 

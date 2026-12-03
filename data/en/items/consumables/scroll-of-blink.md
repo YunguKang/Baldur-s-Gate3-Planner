@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Blink
 
-Scroll of Blink is a single-use scroll that allows the user to cast [Blink](https://bg3.wiki/wiki/Blink) as an action.
+Scroll of Blink is a single-use scroll that allows the user to cast [Blink](../../spells/level-3/blink.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,18 +31,18 @@ Scroll of Blink is a single-use scroll that allows the user to cast [Blink](http
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Blink](https://bg3.wiki/wiki/Blink_(condition))
+- Grants [Blink](../../conditions/blink-condition.md)
   - Range: Self
 
 ## Condition: Blink
 
-**[Blink](https://bg3.wiki/wiki/Blink_(condition))**
+**[Blink](../../conditions/blink-condition.md)**
 
 Duration: 10 turns
 
-- At the end of each turn, there is a chance the affected entity gets [Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane), where it can't be harmed, seen or affected.
+- At the end of each turn, there is a chance the affected entity gets [Blinked to the Ethereal Plane](../../conditions/blinked-to-the-ethereal-plane.md), where it can't be harmed, seen or affected.
 
 - While in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), the entity can't move or interact with anything in the world. It can only choose to teleport up to 6 m (20 ft). When combat ends, so does this effect.
 

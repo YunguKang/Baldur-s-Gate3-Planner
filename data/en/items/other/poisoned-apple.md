@@ -17,13 +17,13 @@ uids:
 
 # Poisoned Apple
 
-**Poisoned Apple** is a [consumable](https://bg3.wiki/wiki/Consumables) item.
+**Poisoned Apple** is a [consumable](../consumables/consumables.md) item.
 
 With the forest's illusion dispelled, this apple's lethal nature has become readily apparent.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -32,11 +32,11 @@ With the forest's illusion dispelled, this apple's lethal nature has become read
 
 ## Condition: Upset Stomach
 
-**[Upset Stomach](https://bg3.wiki/wiki/Upset_Stomach)**
+**[Upset Stomach](../../conditions/upset-stomach.md)**
 
 - Something was off about that apple.
-- When the duration ends, make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). Failing will inflict the condition [Feverish](https://bg3.wiki/wiki/Feverish).
+- When the duration ends, make a [DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md). Failing will inflict the condition [Feverish](../../conditions/feverish.md).
 
 ## Where to find
 
-Found in various locations in the [Putrid Bog](https://bg3.wiki/wiki/Putrid_Bog).
+Found in various locations in the [Putrid Bog](../../locations/sunlit-wetlands.md).

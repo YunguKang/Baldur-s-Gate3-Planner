@@ -14,13 +14,13 @@ wiki_categories:
 
 # Reconciling the Jealous Heart
 
-Reconciling the Jealous Heart is a common [Book](https://bg3.wiki/wiki/Books).
+Reconciling the Jealous Heart is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Looted from or pickpocketed from [Mirie](https://bg3.wiki/wiki/Mirie) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief)
+- Looted from or pickpocketed from [Mirie](../../creatures/mirie.md) in the [House of Grief](../../locations/house-of-grief.md)
 
 ## Text
 
@@ -36,4 +36,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 Do you covet what others have, while neglecting what you already lay claim to? Does your desire for more curdle into a mire of self-pity? You must prise yourself from the fetid swamp of jealousy, before it drowns you. Think not of what others have, but what they do not have. There is joy to be found in helping others. Joy - and perhaps salvation also.
 
-[The book continues on at great length, suggesting treatments pioneered by the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) may help, should self-improvement fail.]
+[The book continues on at great length, suggesting treatments pioneered by the [House of Grief](../../locations/house-of-grief.md) may help, should self-improvement fail.]

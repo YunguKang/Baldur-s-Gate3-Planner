@@ -40,7 +40,7 @@ Flasks filled with this potion are often passed around by soldiers at first ligh
 
 ## Condition: Heroic
 
-**[Heroic](https://bg3.wiki/wiki/Heroic)**
+**[Heroic](../../conditions/heroic.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -48,7 +48,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Elixir of Heroism
 
-**[Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism_(condition))**
+**[Elixir of Heroism](../../conditions/elixir-of-heroism-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -58,8 +58,8 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 - Sold by various merchants throughout the game
 - Some examples of merchants selling this item include:
-  - [Mol](https://bg3.wiki/wiki/Mol) in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) in the [Last Light Inn](../../locations/last-light-inn.md) courtyard
+  - [Mol](../../creatures/mol.md) in the [Tiefling Hideout](../../locations/tiefling-hideout.md)
+  - [Quartermaster Talli](../../creatures/talli.md) in the [Last Light Inn](../../locations/last-light-inn.md) courtyard
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Sublimate of Pegasus Feathers](../other/sublimate-of-pegasus-feathers.md) (procured from [Pegasus Feather](../other/pegasus-feather.md)) and any [Ashes](../../core-rules/alchemy.md)
 
 ## Notes

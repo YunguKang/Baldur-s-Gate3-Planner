@@ -17,11 +17,11 @@ uids:
 
 # Steel Watcher Arm
 
-**Steel Watcher Arm** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily used to craft the [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow)
+**Steel Watcher Arm** is a common [Miscellaneous](miscellaneous.md) item. Primarily used to craft the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md)
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -29,9 +29,9 @@ uids:
 
 ## Where to find
 
-Found on a table in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) on the main floor next to the plaque labeled "Steel Watcher Arm Unit". X: -280 Y: -165
+Found on a table in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) on the main floor next to the plaque labeled "Steel Watcher Arm Unit". X: -280 Y: -165
 
 ## Notes
 
-- One of three components used to [craft](https://bg3.wiki/wiki/Combining) the [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow), alongside the [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint) and [Targeting Module](https://bg3.wiki/wiki/Targeting_Module).
-- The plaque next to this item states "The arm component wields the mighty [Watcher Sword](https://bg3.wiki/wiki/Watcher_Greatsword), but is also fitted with a foldout [Harpoon Bow](https://bg3.wiki/wiki/Watcher_Crossbow) for ranged combat".
+- One of three components used to [craft](../../core-rules/combining.md) the [Hellfire Engine Crossbow](../../equipment/weapons/hellfire-engine-crossbow.md), alongside the [Watcher Crossbow Blueprint](../books/watcher-crossbow-blueprint.md) and [Targeting Module](targeting-module.md).
+- The plaque next to this item states "The arm component wields the mighty [Watcher Sword](../../equipment/weapons/watcher-greatsword.md), but is also fitted with a foldout [Harpoon Bow](../../equipment/weapons/watcher-crossbow.md) for ranged combat".

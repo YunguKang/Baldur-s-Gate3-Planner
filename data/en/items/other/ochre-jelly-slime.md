@@ -18,9 +18,9 @@ uids:
 
 # Ochre Jelly Slime
 
-> Not to be confused with [Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb)
+> Not to be confused with [Flammable Slime Bomb](../consumables/flammable-slime-bomb.md)
 
-**Ochre Jelly Slime** is an [Alchemical Ingredient](../../core-rules/alchemy.md) and a [Consumable](../consumables/consumables.md) ([Grenade](../consumables/grenades.md)). It can be [thrown](../../features/actions/throw.md) and [explodes](https://bg3.wiki/wiki/Explosives) on impact.
+**Ochre Jelly Slime** is an [Alchemical Ingredient](../../core-rules/alchemy.md) and a [Consumable](../consumables/consumables.md) ([Grenade](../consumables/grenades.md)). It can be [thrown](../../features/actions/throw.md) and [explodes](../consumables/explosives.md) on impact.
 
 Undulations throb through this ooze, giving it the look of a larval sack imbued with hideous animation.
 
@@ -39,7 +39,7 @@ Undulations throb through this ooze, giving it the look of a larval sack imbued 
 
 ## When thrown
 
-[Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb_(action)) (Bonus Action)
+[Flammable Slime Bomb](../../features/actions/flammable-slime-bomb-action.md) (Bonus Action)
 
 - Range: 18 m (60 ft)
 - AoE: 1 m (3 ft) Radius

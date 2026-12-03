@@ -18,13 +18,13 @@ uids:
 
 # Lacey Garb
 
-**Lacey Garb** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Lacey Garb** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Do not be fooled by this ensemble. While delicately made, it will not impede you in a fight - should the need arise.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Do not be fooled by this ensemble. While delicately made, it will not impede you
 
 ## Where to find
 
-- Available only to [Jaheira](https://bg3.wiki/wiki/Jaheira) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she leaves the [Harpers](https://bg3.wiki/wiki/Harpers)
+- Available only to [Jaheira](../../creatures/jaheira.md) in the [epilogue](../../quests/acts/epilogue.md) if she leaves the [Harpers](../../lore/harpers.md)

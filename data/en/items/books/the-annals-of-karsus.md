@@ -17,13 +17,13 @@ uids:
 
 # The Annals of Karsus
 
-The Annals of Karsus is a legendary [Book](https://bg3.wiki/wiki/Books) which grants the reader the powerful [Scroll of Dethrone](https://bg3.wiki/wiki/Scroll_of_Dethrone). It contains notes on a certain crown, named after its creator and used to unmake magic at its very arcane foundations.
+The Annals of Karsus is a legendary [Book](../../lore/books.md) which grants the reader the powerful [Scroll of Dethrone](../consumables/scroll-of-dethrone.md). It contains notes on a certain crown, named after its creator and used to unmake magic at its very arcane foundations.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Karsus](https://bg3.wiki/wiki/Karsus)
 - Rarity: Legendary
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the Karsus section of the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) at X: 319 Y: 1000
+- In the Karsus section of the [Sorcerous Vault](../../locations/sorcerous-vault.md) at X: 319 Y: 1000
 
 ## Usage
 
-- Reading the book produces a [Scroll of Dethrone](https://bg3.wiki/wiki/Scroll_of_Dethrone) and advances [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep).
+- Reading the book produces a [Scroll of Dethrone](../consumables/scroll-of-dethrone.md) and advances [The Wizard of Waterdeep](../../quests/the-wizard-of-waterdeep.md).
 
 ## Text
 
@@ -46,7 +46,7 @@ My great spell of transcendence is mine alone, not to be committed to ink and pa
 
 There is a Crown, an Orb, and a Sceptre, each night-alive and with its own power and purpose, and these I call the Regalia of Karsus.
 
-The [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus): to attract and absorb magical knowledge, and give the wearer dominion over himself so that he remains his own entity apart from the Weave.
+The [Crown of Karsus](../other/crown-of-karsus.md): to attract and absorb magical knowledge, and give the wearer dominion over himself so that he remains his own entity apart from the Weave.
 
 The Orb of Karsus: a storage device or battery that condenses mystic power, ever-gathering so that it must be syphoned at intervals of its excess.
 
@@ -56,4 +56,4 @@ Know of these items you must, for if I fail to achieve immortality, they will pe
 
 ## Notes
 
-- The Karsus section is unlocked by opening doors in this order: Silverhand, Abjuration, Silver. The party must pull the lever at the end and return to the beginning of the door puzzle to enter the Karsus door. Alternatively, it is possible to unlock the Karsus door using the [Knock](https://bg3.wiki/wiki/Knock) spell.
+- The Karsus section is unlocked by opening doors in this order: Silverhand, Abjuration, Silver. The party must pull the lever at the end and return to the beginning of the door puzzle to enter the Karsus door. Alternatively, it is possible to unlock the Karsus door using the [Knock](../../spells/level-2/knock.md) spell.

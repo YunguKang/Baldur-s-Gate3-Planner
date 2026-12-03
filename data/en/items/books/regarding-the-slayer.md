@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ### Effect
 
-- Grants all characters the [Slayer Knowledge](https://bg3.wiki/wiki/Slayer_Knowledge) passive when read.
+- Grants all characters the [Slayer Knowledge](../../features/passive/slayer-knowledge.md) passive when read.
 - Grants [Piercing Growl](../../features/actions/piercing-growl.md) to the [the Dark Urge](../../creatures/the-dark-urge-origin.md), if they have gained the Slayer form.
 
 ## Where to find
@@ -43,7 +43,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 Even though this child of [Bhaal](../../creatures/bhaal.md) has thus far been squandering the gift of their unholy blood, it seems that Bhaal's lash is inescapable. The graven God now has besiged them with the [Slayer](../../creatures/slayer.md), the beast and prophet. And when they turn, their mind is broken, more broken than all my torments could ever rend it to. I spent all this while testing the captive Spawn with my experiments, trying to extract more of Bhaal's gifts from them, but they have brought the Slayer upon themselves.
 
-It seems that it manifests in moments of pure hatred, a divine hatred those of mortal blood cannot fathom. When the child of Bhaal hates in a way that pleases their Lord, Bhaal himself descends upon them as his own avatar. Despite all the [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn) of [Candlekeep](https://baldursgate.fandom.com/wiki/Candlekeep) has done to prevent [Sarevok's](../../creatures/sarevok-anchev.md) uprising, it seems Father must love them dearly indeed to intervene personally on their behalf.
+It seems that it manifests in moments of pure hatred, a divine hatred those of mortal blood cannot fathom. When the child of Bhaal hates in a way that pleases their Lord, Bhaal himself descends upon them as his own avatar. Despite all the [Bhaalspawn](../../unsorted/bhaalspawn.md) of [Candlekeep](https://baldursgate.fandom.com/wiki/Candlekeep) has done to prevent [Sarevok's](../../creatures/sarevok-anchev.md) uprising, it seems Father must love them dearly indeed to intervene personally on their behalf.
 
 Perhaps if I continue my routine of absorbing all of the Divine Essence I extracted while the Spawn was my captive, I can force Bhaal's magics to quicken in my own blood, trick the fool God into thinking I'm one of his own children. Thus may I tame the beast for myself.
 

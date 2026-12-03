@@ -17,13 +17,13 @@ uids:
 
 # Surveillance Notes
 
-**Surveillance Notes** contains observations about [Harpers](https://bg3.wiki/wiki/Harper) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Surveillance Notes** contains observations about [Harpers](https://bg3.wiki/wiki/Harper) in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 In this journal, a member of the Harpers organisation details a period of observation in cold, clinical language. She and her fellows were observing a captive infested with a tadpole - some tattooed hulk of a man who said little and who would sometimes smile at his observers with a strange gleam in his eye.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ In this journal, a member of the Harpers organisation details a period of observ
 
 ## Where to find
 
-- On a table in the basement of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) at X: -12 Y: 151
+- On a table in the basement of [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) at X: -12 Y: 151
 
 ## Text
 
 The city's Harpers appear to operate independently, each separate cell feeding into a ranking member who oversees the larger network. It's an effective method, distributing their efforts and ensuring that each unit is safe-guarded against the infiltration of the others. But once already compromised, this structure is their greatest weakness - with no individual Harper being able to tell where the contamination began, and how far it has spread.
 
-And so while they scramble to rebuild themselves, we carry on with the [Chosen's](https://bg3.wiki/wiki/Orin) work.
+And so while they scramble to rebuild themselves, we carry on with the [Chosen's](../../creatures/orin.md) work.

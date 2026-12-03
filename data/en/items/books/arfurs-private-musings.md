@@ -17,14 +17,14 @@ uids:
 
 # Arfur's Private Musings
 
-**Arfur's Private Musings** is the private journal of [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio).
+**Arfur's Private Musings** is the private journal of [Arfur Gregorio](../../creatures/arfur-gregorio.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio)
+- [Books](../../lore/books.md)
+- Author: [Arfur Gregorio](../../creatures/arfur-gregorio.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the second floor of [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) at X: 27 Y: -87
+- On the second floor of [Arfur's Mansion](../../locations/arfurs-mansion.md) at X: 27 Y: -87
 
 ## Text
 

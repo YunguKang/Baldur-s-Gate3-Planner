@@ -17,14 +17,14 @@ uids:
 
 # Curfew (Confidential Orders)
 
-**Curfew (Confidential Orders)** is a book about creating a curfew in order to [tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole) all the residents of Baldur's Gate.
+**Curfew (Confidential Orders)** is a book about creating a curfew in order to [tadpole](../../creatures/mind-flayer-tadpole.md) all the residents of Baldur's Gate.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- [Books](../../lore/books.md)
+- Author: [Enver Gortash](../../creatures/enver-gortash.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a safe in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), at X: -254 Y: -130
+- In a safe in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), at X: -254 Y: -130
 
 ## Text
 
 SECRET: BANE HIERARCHY ONLY.
 
-When [Steel Watch](https://bg3.wiki/wiki/Steel_watch) placement in the city reaches the agreed threshold, Steel Watchers and co-opted [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) will institute the 'curfew'. Each night a different Baldur's Gate neighbourhood will be surrounded, conversion teams will be deployed, and all residents will be tadpoled by dawn.
+When [Steel Watch](https://bg3.wiki/wiki/Steel_watch) placement in the city reaches the agreed threshold, Steel Watchers and co-opted [Flaming Fists](../../lore/flaming-fist.md) will institute the 'curfew'. Each night a different Baldur's Gate neighbourhood will be surrounded, conversion teams will be deployed, and all residents will be tadpoled by dawn.
 
 By Order of Lord Gortash

@@ -14,13 +14,13 @@ wiki_categories:
 
 # The Many Faces of Gond
 
-**The Many Faces of Gond** extolls upon the many names by which [Gond](https://bg3.wiki/wiki/Gond) is known.
+**The Many Faces of Gond** extolls upon the many names by which [Gond](../../creatures/gond.md) is known.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,16 +28,16 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) Lab Level at X: -1933 Y: 441.
+- On a bookshelf in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) Lab Level at X: -1933 Y: 441.
 
 ## Text
 
 [An excerpt from a history of Gond - the Lord of All Smiths.]
 
-What is in a name? Many things, in fact - especially when it comes to [Gond](https://bg3.wiki/wiki/Gond). While the gods are no strangers to changing their titles ([Mystra](https://bg3.wiki/wiki/Mystra), make up your mind!), few can compete with the Lord of All Smiths. Boasting no less than six secret names (Aranlaerus, Balateng, Daerosdaeros, Klannauda, Mrangor, and Tattaba - covered in chapter eighty-five), the gnomes were not content with this. Instead, they chose their own name for Gond.
+What is in a name? Many things, in fact - especially when it comes to [Gond](../../creatures/gond.md). While the gods are no strangers to changing their titles ([Mystra](../../creatures/mystra.md), make up your mind!), few can compete with the Lord of All Smiths. Boasting no less than six secret names (Aranlaerus, Balateng, Daerosdaeros, Klannauda, Mrangor, and Tattaba - covered in chapter eighty-five), the gnomes were not content with this. Instead, they chose their own name for Gond.
 
 Nebelun.
 
 ## Notes
 
-- Reading this book is the only way to learn the password (Nebelun) necessary to destroy the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) if the party does not have a [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) and [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin) died without providing the code.
+- Reading this book is the only way to learn the password (Nebelun) necessary to destroy the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) if the party does not have a [Runepowder Bomb](../consumables/runepowder-bomb.md) and [Zanner Toobin](../../creatures/zanner-toobin.md) died without providing the code.

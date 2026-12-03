@@ -17,14 +17,14 @@ uids:
 
 # Rancid Note
 
-Rancid Note is a memo written by [Priestess Gut](https://bg3.wiki/wiki/Gut) on [Halsin](https://bg3.wiki/wiki/Halsin).
+Rancid Note is a memo written by [Priestess Gut](../../creatures/gut.md) on [Halsin](../../creatures/halsin.md).
 
 Stiff and crinkled, this paper carries a powerful stench.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Gut](https://bg3.wiki/wiki/Gut)
+- [Notes](../../lore/notes.md)
+- Author: [Gut](../../creatures/gut.md)
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,14 +32,14 @@ Stiff and crinkled, this paper carries a powerful stench.
 
 ## Where to find
 
-- Carried by [Priestess Gut](https://bg3.wiki/wiki/Gut)
+- Carried by [Priestess Gut](../../creatures/gut.md)
 
 ## Text
 
-That slobberchops druid who was nosing around ain't just some tomb-robbin' adventurer type. Calls hisself Halsin - ugly name for an ugly bastard. I had a little word or two with him before the lashers put his hairy arse in the pens. Said he thinks there's somethin' rotten inside us. Inside me. Reckons he can help get rid of the rot. I told him we don't need any help from nobody. Never did. And especially not now the [Absolute's](https://bg3.wiki/wiki/Absolute) taken a shine to us.
+That slobberchops druid who was nosing around ain't just some tomb-robbin' adventurer type. Calls hisself Halsin - ugly name for an ugly bastard. I had a little word or two with him before the lashers put his hairy arse in the pens. Said he thinks there's somethin' rotten inside us. Inside me. Reckons he can help get rid of the rot. I told him we don't need any help from nobody. Never did. And especially not now the [Absolute's](../../unsorted/absolute.md) taken a shine to us.
 
-I says there'll be somethin' rotten inside him soon enough. There's a lot of rancid meat down in the [pens](https://bg3.wiki/wiki/Worg_Pens) and when we cut him open, I'll make sure he stays alive long enough for the maggots to make a nest of him.
+I says there'll be somethin' rotten inside him soon enough. There's a lot of rancid meat down in the [pens](../../locations/worg-pens.md) and when we cut him open, I'll make sure he stays alive long enough for the maggots to make a nest of him.
 
 ## Notes
 
-- Reading the note advances the quest [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin).
+- Reading the note advances the quest [Rescue the Druid Halsin](../../quests/rescue-the-druid-halsin.md).

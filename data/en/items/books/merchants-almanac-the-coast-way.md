@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry)
+- [Books](../../lore/books.md)
+- Author: [Roger Highberry](../../creatures/roger-highberry.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of [Highberrys' Home](https://bg3.wiki/wiki/Highberry%27s_Home) at X: -591 Y: 764
+- In the basement of [Highberrys' Home](../../locations/highberrys-home.md) at X: -591 Y: 764
 
 ## Text
 
@@ -45,4 +45,4 @@ Now, you'd be forgiven for thinking "I've made it on the [Coast Way](https://for
 ## Notes
 
 - See also:
-  - [Merchant's Almanac: The Trade Way](https://bg3.wiki/wiki/Merchant%27s_Almanac:_The_Trade_Way)
+  - [Merchant's Almanac: The Trade Way](merchants-almanac-the-trade-way.md)

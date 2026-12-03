@@ -19,12 +19,12 @@ uids:
 
 **Fiendish Alchemy** is part of a larger collection of alchemical works.
 
-Part 14 of the Basics of Alchemy series by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin), a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
+Part 14 of the Basics of Alchemy series by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md), a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ Part 14 of the Basics of Alchemy series by [Haskinn Xhesilaphin](https://bg3.wik
 
 ## Where to find
 
-- On a bookshelf in [Arfur's Basement](https://bg3.wiki/wiki/Arfur%27s_Basement)
-- In a bookshelf in [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar) at X: -2337 Y: 837
-- On a bookshelf in [Helsik's Room](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -32 Y: 11
+- On a bookshelf in [Arfur's Basement](https://bg3.wiki/wiki/Arfur's_Basement)
+- In a bookshelf in [Golbraith's Cellar](../../locations/golbraiths-cellar.md) at X: -2337 Y: 837
+- On a bookshelf in [Helsik's Room](../../locations/devils-fee.md) at X: -32 Y: 11
 
 ## Text
 
-['Fiendish Flora': This tome lists the few forms of plant life known to grow in [Avernus](https://bg3.wiki/wiki/Avernus). Most are thought to sprout from the vital fluids of the countless devils and demons regularly slaughtered on the Blood War's battlefields.]
+['Fiendish Flora': This tome lists the few forms of plant life known to grow in [Avernus](../../locations/avernus.md). Most are thought to sprout from the vital fluids of the countless devils and demons regularly slaughtered on the Blood War's battlefields.]

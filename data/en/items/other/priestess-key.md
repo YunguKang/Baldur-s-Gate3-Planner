@@ -17,7 +17,7 @@ uids:
 
 # Priestess' Key
 
-Priestess' Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Priestess' Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 The star-like symbol etched into the handle of this key is nearly worn away.
 
@@ -31,7 +31,7 @@ The star-like symbol etched into the handle of this key is nearly worn away.
 
 ## Where to find
 
-- Carried by [Priestess Gut](https://bg3.wiki/wiki/Gut) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+- Carried by [Priestess Gut](../../creatures/gut.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 
 ## Usage
 

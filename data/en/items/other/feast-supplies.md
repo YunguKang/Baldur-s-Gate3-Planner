@@ -17,13 +17,13 @@ uids:
 
 # Feast Supplies
 
-**Feast Supplies** is a [Container](https://bg3.wiki/wiki/Miscellaneous#Containers) that is summoned with the lvl 6 [Cleric](https://bg3.wiki/wiki/Cleric) spell: [Heroes' Feast](https://bg3.wiki/wiki/Heroes%27_Feast).
+**Feast Supplies** is a [Container](miscellaneous.md) that is summoned with the lvl 6 [Cleric](../../classes/cleric.md) spell: [Heroes' Feast](../../spells/level-6/heroes-feast.md).
 
 A delectable feast perfuming the air with the comfortable aromatic smell of herbs and spices.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 2.5 kg (5 lb)
 - Price: 22 gp
@@ -31,21 +31,21 @@ A delectable feast perfuming the air with the comfortable aromatic smell of herb
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Notes
 
-- The container lasts for 10 turns and contains 46-58 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) and a bottle of [Water](https://bg3.wiki/wiki/Water):
+- The container lasts for 10 turns and contains 46-58 [Camp Supplies](../consumables/camp-supplies.md) and a bottle of [Water](water.md):
 
 *The chest always contains these items.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Esmeltar Red](https://bg3.wiki/wiki/Esmeltar_Red) | [Esmeltar Red](https://bg3.wiki/wiki/Esmeltar_Red) | 1 | Always |
-| [Water](https://bg3.wiki/wiki/Water) | [Water](https://bg3.wiki/wiki/Water) | 1 | Always |
-| [Haggis](https://bg3.wiki/wiki/Haggis) | [Haggis](https://bg3.wiki/wiki/Haggis) | 1 | Always |
+| [Esmeltar Red](../consumables/esmeltar-red.md) | [Esmeltar Red](../consumables/esmeltar-red.md) | 1 | Always |
+| [Water](water.md) | [Water](water.md) | 1 | Always |
+| [Haggis](../consumables/haggis.md) | [Haggis](../consumables/haggis.md) | 1 | Always |
 
 #### Food table 1
 
@@ -53,9 +53,9 @@ A delectable feast perfuming the air with the comfortable aromatic smell of herb
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Berry Tart](https://bg3.wiki/wiki/Berry_Tart) | [Berry Tart](https://bg3.wiki/wiki/Berry_Tart) | 1 | 1/3 |
-| [Pizza](https://bg3.wiki/wiki/Pizza) | [Pizza](https://bg3.wiki/wiki/Pizza) | 1 | 1/3 |
-| [Fruit Porridge](https://bg3.wiki/wiki/Fruit_Porridge) | [Fruit Porridge](https://bg3.wiki/wiki/Fruit_Porridge) | 1 | 1/3 |
+| [Berry Tart](../consumables/berry-tart.md) | [Berry Tart](../consumables/berry-tart.md) | 1 | 1/3 |
+| [Pizza](../consumables/pizza.md) | [Pizza](../consumables/pizza.md) | 1 | 1/3 |
+| [Fruit Porridge](../consumables/fruit-porridge.md) | [Fruit Porridge](../consumables/fruit-porridge.md) | 1 | 1/3 |
 
 #### Food table 2
 
@@ -63,12 +63,12 @@ A delectable feast perfuming the air with the comfortable aromatic smell of herb
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Baldurian Mash](https://bg3.wiki/wiki/Baldurian_Mash) | [Baldurian Mash](https://bg3.wiki/wiki/Baldurian_Mash) | 1 | 1/6 |
-| [Baldurian Seafood Stew](https://bg3.wiki/wiki/Baldurian_Seafood_Stew) | [Baldurian Seafood Stew](https://bg3.wiki/wiki/Baldurian_Seafood_Stew) | 1 | 1/6 |
-| [Chelo Khoresh](https://bg3.wiki/wiki/Chelo_Khoresh) | [Chelo Khoresh](https://bg3.wiki/wiki/Chelo_Khoresh) | 1 | 1/6 |
-| [Poutine](https://bg3.wiki/wiki/Poutine) | [Poutine](https://bg3.wiki/wiki/Poutine) | 1 | 1/6 |
-| [Hearty Dinner](https://bg3.wiki/wiki/Hearty_Dinner) | [Hearty Dinner](https://bg3.wiki/wiki/Hearty_Dinner) | 1 | 1/6 |
-| [Roast Turkey](https://bg3.wiki/wiki/Roast_Turkey) | [Roast Turkey](https://bg3.wiki/wiki/Roast_Turkey) | 1 | 1/6 |
+| [Baldurian Mash](../consumables/baldurian-mash.md) | [Baldurian Mash](../consumables/baldurian-mash.md) | 1 | 1/6 |
+| [Baldurian Seafood Stew](../consumables/baldurian-seafood-stew.md) | [Baldurian Seafood Stew](../consumables/baldurian-seafood-stew.md) | 1 | 1/6 |
+| [Chelo Khoresh](../consumables/chelo-khoresh.md) | [Chelo Khoresh](../consumables/chelo-khoresh.md) | 1 | 1/6 |
+| [Poutine](../consumables/poutine.md) | [Poutine](../consumables/poutine.md) | 1 | 1/6 |
+| [Hearty Dinner](../consumables/hearty-dinner.md) | [Hearty Dinner](../consumables/hearty-dinner.md) | 1 | 1/6 |
+| [Roast Turkey](../consumables/roast-turkey.md) | [Roast Turkey](../consumables/roast-turkey.md) | 1 | 1/6 |
 
 #### Dessert table
 
@@ -76,11 +76,11 @@ A delectable feast perfuming the air with the comfortable aromatic smell of herb
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Sunmelon Piece](https://bg3.wiki/wiki/Sunmelon_Piece) | [Sunmelon Piece](https://bg3.wiki/wiki/Sunmelon_Piece) | 1 | 1/6 |
-| [Purple Grapes](https://bg3.wiki/wiki/Purple_Grapes) | [Purple Grapes](https://bg3.wiki/wiki/Purple_Grapes) | 1 | 1/6 |
-| [Green Grapes](https://bg3.wiki/wiki/Green_Grapes) | [Green Grapes](https://bg3.wiki/wiki/Green_Grapes) | 1 | 1/6 |
-| [Durinbold Cheese Wedge](https://bg3.wiki/wiki/Durinbold_Cheese_Wedge) | [Durinbold Cheese Wedge](https://bg3.wiki/wiki/Durinbold_Cheese_Wedge) | 1 | 1/6 |
-| [Coffee](https://bg3.wiki/wiki/Coffee) | [Coffee](https://bg3.wiki/wiki/Coffee) | 1 | 1/6 |
-| [Cinnamon Roll](https://bg3.wiki/wiki/Cinnamon_Roll) | [Cinnamon Roll](https://bg3.wiki/wiki/Cinnamon_Roll) | 1 | 1/6 |
+| [Sunmelon Piece](../consumables/sunmelon-piece.md) | [Sunmelon Piece](../consumables/sunmelon-piece.md) | 1 | 1/6 |
+| [Purple Grapes](../consumables/purple-grapes.md) | [Purple Grapes](../consumables/purple-grapes.md) | 1 | 1/6 |
+| [Green Grapes](../consumables/green-grapes.md) | [Green Grapes](../consumables/green-grapes.md) | 1 | 1/6 |
+| [Durinbold Cheese Wedge](../consumables/durinbold-cheese-wedge.md) | [Durinbold Cheese Wedge](../consumables/durinbold-cheese-wedge.md) | 1 | 1/6 |
+| [Coffee](../consumables/coffee.md) | [Coffee](../consumables/coffee.md) | 1 | 1/6 |
+| [Cinnamon Roll](../consumables/cinnamon-roll.md) | [Cinnamon Roll](../consumables/cinnamon-roll.md) | 1 | 1/6 |
 
 - Items will drop on the floor when the container expires, if not taken before.

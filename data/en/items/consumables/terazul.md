@@ -18,13 +18,13 @@ uids:
 
 # Terazul
 
-**Terazul** is a single-use [Consumable](https://bg3.wiki/wiki/Consumables) drug. It works as a powerful stimulant, granting an effect equivalent to [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) for 2 turns.
+**Terazul** is a single-use [Consumable](consumables.md) drug. It works as a powerful stimulant, granting an effect equivalent to [Hastened](../../conditions/hastened-condition.md) for 2 turns.
 
 A powdery narcotic that gives you a tingly feeling and turns your synapses to paste.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -33,28 +33,28 @@ A powdery narcotic that gives you a tingly feeling and turns your synapses to pa
 
 ### Effect
 
-- When consumed, apply [The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters) (Duration: 2 turns)
+- When consumed, apply [The Terazul Jitters](../../conditions/the-terazul-jitters.md) (Duration: 2 turns)
 
 ## Condition: The Terazul Jitters
 
-**[The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters)**
+**[The Terazul Jitters](../../conditions/the-terazul-jitters.md)**
 
 Duration: 2 turns
 
 - You move faster but become exhausted after moving while under the frenetic influence of Terazul.
-- Creature has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft), and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
-- When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- Creature has a +2 bonus to [Armour Class](../../core-rules/armour-class.md), [Advantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md), its [Movement Speed](../../core-rules/resources.md) increases by 9 m (30 ft), and it can take one additional [Action](../../core-rules/resources.md) per turn.
+- When the condition ends, the creature becomes [Lethargic](../../conditions/lethargic.md).
 
 ## Where to find
 
-- Sold by [Severn](https://bg3.wiki/wiki/Severn) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in stacks of 1 to 3
-- In the immediate rustic chest atop the stairs at [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel)
-- Carried by [Vin Dorgo](https://bg3.wiki/wiki/Vin_Dorgo) at the [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
-- In a viscera on the first floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion)
-- In the wooden crate near [Huido](https://bg3.wiki/wiki/Huido) at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -212 Y: -100
+- Sold by [Severn](../../creatures/severn.md) in the [Guildhall](../../locations/guildhall.md) in stacks of 1 to 3
+- In the immediate rustic chest atop the stairs at [Nortale's Hostel](../../locations/nortales-hostel.md)
+- Carried by [Vin Dorgo](../../creatures/vin-dorgo.md) at the [The Blushing Mermaid](../../locations/the-blushing-mermaid.md)
+- In a viscera on the first floor of [Philgrave's Mansion](../../locations/philgraves-mansion.md)
+- In the wooden crate near [Huido](../../creatures/huido.md) at the [Grey Harbour Docks](../../locations/grey-harbour-docks.md) at X: -212 Y: -100
 
 ## Notes
 
-- The effect of the drug is equivalent to [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) and can even stack with it. This quality makes it is useful at any difficulty level, and [Honour mode](https://bg3.wiki/wiki/Honour_mode) in particular.
-- Consuming the drug does not require a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) unlike most other consumables.
-- Consuming the drug when [The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters) reaches one stack and all actions are depleted, similarly to [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed), allows for effective permanent effect. However, since it loses one stack at the beginning of a turn and gets two stacks total, it must be consumed every turn to keep this effect. Incidentally, stacking this condition with [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) means the character always ends up spending a turn with both conditions at one stack, only able to refresh one of them, and thus cannot avoid skipping a turn due to [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- The effect of the drug is equivalent to [Hastened](../../conditions/hastened-condition.md) and can even stack with it. This quality makes it is useful at any difficulty level, and [Honour mode](../../core-rules/difficulty.md) in particular.
+- Consuming the drug does not require a [Bonus Action](../../core-rules/resources.md) unlike most other consumables.
+- Consuming the drug when [The Terazul Jitters](../../conditions/the-terazul-jitters.md) reaches one stack and all actions are depleted, similarly to [Potion of Speed](potion-of-speed.md), allows for effective permanent effect. However, since it loses one stack at the beginning of a turn and gets two stacks total, it must be consumed every turn to keep this effect. Incidentally, stacking this condition with [Hastened](../../conditions/hastened-condition.md) means the character always ends up spending a turn with both conditions at one stack, only able to refresh one of them, and thus cannot avoid skipping a turn due to [Lethargic](../../conditions/lethargic.md).

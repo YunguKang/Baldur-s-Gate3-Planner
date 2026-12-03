@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Hand
 
-Clown's Severed Hand is a [quest](https://bg3.wiki/wiki/Quest) item.
+Clown's Severed Hand is a [quest](../../quests/quests.md) item.
 
 A severed hand with a ring on a finger. The ring was smelted with a grinning face on the band.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 8 kg (16 lb)
 - Price: 1 gp
@@ -30,9 +30,9 @@ A severed hand with a ring on a finger. The ring was smelted with a grinning fac
 
 ## Where to find
 
-- On a plate at [Popper's](https://bg3.wiki/wiki/Popper) store in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) at X: -89 Y: -52
+- On a plate at [Popper's](../../creatures/popper.md) store in the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) at X: -89 Y: -52
 
 ## Notes
 
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
-- The possession of [Note from BUSINESSLORD POPPER](https://bg3.wiki/wiki/Note_from_BUSINESSLORD_POPPER) makes acquiring the hand easier.
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).
+- The possession of [Note from BUSINESSLORD POPPER](../books/note-from-businesslord-popper.md) makes acquiring the hand easier.

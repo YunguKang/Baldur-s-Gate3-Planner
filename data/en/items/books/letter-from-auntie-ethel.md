@@ -24,16 +24,16 @@ uids:
 
 # Letter from Auntie Ethel
 
-> Not to be confused with [Letter from Ethel](https://bg3.wiki/wiki/Letter_from_Ethel) and [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel)
+> Not to be confused with [Letter from Ethel](letter-from-ethel.md) and [Letter to Ethel](letter-to-ethel.md)
 
-**Letter from Auntie Ethel** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue). It has two variations depending on whether Ethel got [Mayrina's](https://bg3.wiki/wiki/Mayrina) son in addition to [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz).
+**Letter from Auntie Ethel** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md). It has two variations depending on whether Ethel got [Mayrina's](../../creatures/mayrina.md) son in addition to [Vanra](../../creatures/vanra-bergauz.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Notes](../../lore/notes.md)
+- Author: [Auntie Ethel](../../creatures/auntie-ethel.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -42,7 +42,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
@@ -86,4 +86,4 @@ Auntie Ethel
 
 ## Notes
 
-- Contingent on if and how [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina) and [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors) were completed
+- Contingent on if and how [Save Mayrina](../../quests/save-mayrina.md) and [Help the Hag Survivors](../../quests/help-the-hag-survivors.md) were completed

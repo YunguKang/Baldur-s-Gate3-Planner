@@ -18,14 +18,14 @@ uids:
 
 # Alfira's Lute
 
-**Alfira's Lute** is a unique [instrument](https://bg3.wiki/wiki/Instrument). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Alfira's Lute** is a unique [instrument](musical-instruments.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 Though the wood is old and worn, a loving hand has polished this lute to a shine. Its frets are slick with blood.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -33,12 +33,12 @@ Though the wood is old and worn, a loving hand has polished this lute to a shine
 
 ## Grants:
 
-- [Perform (lute)](https://bg3.wiki/wiki/Perform_(lute))
+- [Perform (lute)](../../features/actions/perform-lute.md)
 
 ## Where to find
 
-- Carried by [Alfira](https://bg3.wiki/wiki/Alfira)
+- Carried by [Alfira](../../creatures/alfira.md)
 
 ## Notes
 
-- If not acquired earlier, this item is gifted by [Ripper](https://bg3.wiki/wiki/Ripper) during the [goblin celebration](https://bg3.wiki/wiki/Goblin_Celebration) in camp after raiding the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+- If not acquired earlier, this item is gifted by [Ripper](../../creatures/ripper.md) during the [goblin celebration](../../locations/goblin-celebration.md) in camp after raiding the [Emerald Grove](../../locations/emerald-grove.md).

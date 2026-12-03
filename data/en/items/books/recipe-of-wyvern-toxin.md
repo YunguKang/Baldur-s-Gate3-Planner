@@ -17,14 +17,14 @@ uids:
 
 # Recipe of Wyvern Toxin
 
-**Recipe of Wyvern Toxin** describes a poisonous [concoction](https://bg3.wiki/wiki/Wyvern_Toxin).
+**Recipe of Wyvern Toxin** describes a poisonous [concoction](../consumables/wyvern-toxin.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Text
 
-[This Alchemical Recipe book from the unfortunate scaleless [dragonborn](https://bg3.wiki/wiki/Dragonborn) Haskinn Xhesilaphin is written with a messy and grotesquely gleeful scrawl. In this edited edition punctuation has been inserted out of respect for the master of Alchemy. To the reader, we the editors wish to communicate that he was not at all in his right mind, and ask for your clemency on his behalf]
+[This Alchemical Recipe book from the unfortunate scaleless [dragonborn](../../races/dragonborn.md) Haskinn Xhesilaphin is written with a messy and grotesquely gleeful scrawl. In this edited edition punctuation has been inserted out of respect for the master of Alchemy. To the reader, we the editors wish to communicate that he was not at all in his right mind, and ask for your clemency on his behalf]
 
-He sits in my little kitchen now. Nikros, my old friend, bold friend, brave and naughty yes very naughty. He'd like to wipe me away, I know it. Kill me with [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus) or [Drow Poison](https://bg3.wiki/wiki/Drow_Poison), slip it in my hot chocolate cup, give me my final medicine. His mind full of pity? Ah, selfpity, must have been. Will wipe him out instead. Wipe his mind clean of pity, regret, smiles, removal of the electrical currents working the brain, boil up the fluids, the synapses, everything, everything Nikros excised from Nikros, only a small dose of this will do will do will do-oo-ooooooo
+He sits in my little kitchen now. Nikros, my old friend, bold friend, brave and naughty yes very naughty. He'd like to wipe me away, I know it. Kill me with [Crawler Mucus](../consumables/crawler-mucus.md) or [Drow Poison](../consumables/drow-poison.md), slip it in my hot chocolate cup, give me my final medicine. His mind full of pity? Ah, selfpity, must have been. Will wipe him out instead. Wipe his mind clean of pity, regret, smiles, removal of the electrical currents working the brain, boil up the fluids, the synapses, everything, everything Nikros excised from Nikros, only a small dose of this will do will do will do-oo-ooooooo
 
-[Ashes of Wyvern Stinger](https://bg3.wiki/wiki/Ashes_of_Wyvern_Stinger) added to Salts creates deadly-deadly-scrumptiously-deadly Wyvern Poison.
+[Ashes of Wyvern Stinger](../other/ashes-of-wyvern-stinger.md) added to Salts creates deadly-deadly-scrumptiously-deadly Wyvern Poison.
 
 the world is a red blister swelling up behind my eyes and my flesh is afire feels like bugs are biting me itchy itchy
 

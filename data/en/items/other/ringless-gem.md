@@ -18,13 +18,13 @@ uids:
 
 # Ringless Gem
 
-The **Ringless Gem** is a common yet one-of-a-kind [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous) that can be combined with the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring). Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+The **Ringless Gem** is a common yet one-of-a-kind [Miscellaneous Item](miscellaneous.md) that can be combined with the [Gemless Ring](gemless-ring.md). Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 A gem that was cut to sit neatly in a ring.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -32,11 +32,11 @@ A gem that was cut to sit neatly in a ring.
 
 ## Where to find
 
-Sold by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher) in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp at X: 45 Y: -98
+Sold by [Ferg Drogher](../../creatures/ferg-drogher.md) in the [Rivington](../../locations/rivington.md) refugee camp at X: 45 Y: -98
 
 ## Notes
 
-- This gem can be [combined](https://bg3.wiki/wiki/Combining) with the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) to create the [Tarnished Ring](https://bg3.wiki/wiki/Tarnished_Ring).
+- This gem can be [combined](../../core-rules/combining.md) with the [Gemless Ring](gemless-ring.md) to create the [Tarnished Ring](../../equipment/rings/tarnished-ring.md).
 
 ## Bugs
 

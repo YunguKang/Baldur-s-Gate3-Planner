@@ -17,14 +17,14 @@ uids:
 
 # Scroll of Evidence
 
-**Scroll of Evidence** contains the results of [Harper](https://bg3.wiki/wiki/Harper) investigations into [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), as well as a request to form an alliance with the [Emerald Enclave](https://forgottenrealms.fandom.com/wiki/Emerald_Enclave).
+**Scroll of Evidence** contains the results of [Harper](https://bg3.wiki/wiki/Harper) investigations into [Ketheric Thorm](../../creatures/ketheric-thorm.md), as well as a request to form an alliance with the [Emerald Enclave](https://forgottenrealms.fandom.com/wiki/Emerald_Enclave).
 
 A snug tube, designed to protect its contents from wind, weather and time.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Harpers](https://bg3.wiki/wiki/Harpers)
+- [Notes](../../lore/notes.md)
+- Author: [Harpers](../../lore/harpers.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A snug tube, designed to protect its contents from wind, weather and time.
 
 ## Where to find
 
-- In the trapped [Harper Stash](https://bg3.wiki/wiki/Harper_Stash) on the cliffs in [Grymforge](https://bg3.wiki/wiki/Grymforge) at [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -697 Y: 373
+- In the trapped [Harper Stash](../other/harper-stash.md) on the cliffs in [Grymforge](../../locations/grymforge.md) at [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -697 Y: 373
 
 ## Text
 
 [The first few inches of this scroll are written in formal, elaborate script.]
 
-To the Emerald Enclave, and those deemed worthy to see this record, greetings from Those Who Harp. Know ye that the one known as Ketheric Thorm, a paladin of [Shar](https://bg3.wiki/wiki/Shar), is guilty of crimes against body and spirit. They include, but are not limited to Murder, Slavery, and Desecration of Temples Most Holy.
+To the Emerald Enclave, and those deemed worthy to see this record, greetings from Those Who Harp. Know ye that the one known as Ketheric Thorm, a paladin of [Shar](../../creatures/shar.md), is guilty of crimes against body and spirit. They include, but are not limited to Murder, Slavery, and Desecration of Temples Most Holy.
 
 Let our intent be known: an alliance between the Harpers and the Emerald Enclave. United, we may end Thorm's reign of terror.
 

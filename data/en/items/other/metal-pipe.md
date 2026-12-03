@@ -14,22 +14,22 @@ wiki_categories:
 
 # Metal Pipe
 
-**Metal Pipe** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Metal Pipe** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
 
 # Variant
 
-**Metal Pipe** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Metal Pipe** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp

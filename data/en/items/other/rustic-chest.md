@@ -25,13 +25,13 @@ uids:
 
 # Rustic Chest
 
-**Rustic Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Rustic Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Though simple and weatherworn, this chest seems sturdy enough.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -40,7 +40,7 @@ Though simple and weatherworn, this chest seems sturdy enough.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
@@ -50,13 +50,13 @@ Found throughout the game as set dressing and containers for loot.
 
 # Variant
 
-**Rustic Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Rustic Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Simply constructed and weatherworn, but it seems sturdy enough.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -65,7 +65,7 @@ Simply constructed and weatherworn, but it seems sturdy enough.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 

@@ -17,13 +17,13 @@ uids:
 
 # Note to the Kitchen Staff
 
-**Note to the Kitchen Staff** is a [Note](https://bg3.wiki/wiki/Note) that can be found in [Upper City](https://bg3.wiki/wiki/Upper_City).
+**Note to the Kitchen Staff** is a [Note](../../disambiguation/note.md) that can be found in [Upper City](../../locations/upper-city.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Can be found at [High Hall](https://bg3.wiki/wiki/High_Hall) at X: 342 Y: 121 behind a locked door
+- Can be found at [High Hall](../../locations/high-hall.md) at X: 342 Y: 121 behind a locked door
 
 ## Text
 

@@ -17,14 +17,14 @@ uids:
 
 # Instructions from B
 
-**Instructions from B** is a note written by [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Instructions from B** is a note written by [Balthazar](../../creatures/balthazar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Notes](../../lore/notes.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the bloody remains of a Zealot of the Absolute in the [Chamber of Command](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -652 Y: -755
+- On the bloody remains of a Zealot of the Absolute in the [Chamber of Command](../../locations/gauntlet-of-shar.md) at X: -652 Y: -755
 
 ## Text
 

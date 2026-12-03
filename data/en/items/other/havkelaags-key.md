@@ -17,7 +17,7 @@ uids:
 
 # Havkelaag's Key
 
-Havkelaag's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) found in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Havkelaag's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) found in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,4 +31,4 @@ A small iron key.
 
 ## Where to find
 
-- Carried by [Havkelaag](https://bg3.wiki/wiki/Havkelaag) in [The Lodge](https://bg3.wiki/wiki/The_Lodge)
+- Carried by [Havkelaag](../../creatures/havkelaag.md) in [The Lodge](../../locations/the-lodge.md)

@@ -17,14 +17,14 @@ uids:
 
 # Note from BUSINESSLORD POPPER
 
-Note from BUSINESSLORD POPPER is a quest-related [Note](https://bg3.wiki/wiki/Notes).
+Note from BUSINESSLORD POPPER is a quest-related [Note](../../lore/notes.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Popper](https://bg3.wiki/wiki/Popper)
+- [Notes](../../lore/notes.md)
+- Author: [Popper](../../creatures/popper.md)
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a buried chest at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) at X: -28 Y: -31
+- In a buried chest at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md) at X: -28 Y: -31
 
 ## Text
 

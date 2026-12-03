@@ -44,7 +44,7 @@ Symbols for the eight schools of magic fluctuate in this oil - one by one appear
 
 ## Condition: Coated in Wizardsbane Oil
 
-**[Coated in Wizardsbane Oil](https://bg3.wiki/wiki/Coated_in_Wizardsbane_Oil)**
+**[Coated in Wizardsbane Oil](../../conditions/coated-in-wizardsbane-oil.md)**
 
 Duration: 10 turns
 
@@ -53,7 +53,7 @@ Duration: 10 turns
 
 ## Condition: Wizardsbane Oil
 
-**[Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil_(condition))**
+**[Wizardsbane Oil](../../conditions/wizardsbane-oil-condition.md)**
 
 Duration: 2 turns
 
@@ -62,7 +62,7 @@ Duration: 2 turns
 
 ## Where to find
 
-- Sold by various merchants throughout the game once the party has reached sufficient level, such as [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Basement](../../locations/zhentarim-basement.md)
+- Sold by various merchants throughout the game once the party has reached sufficient level, such as [Brem](../../creatures/brem.md) in the [Zhentarim Basement](../../locations/zhentarim-basement.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Essence of Gremishka Tail](../other/essence-of-gremishka-tail.md) (procured from [Gremishka Tail](../other/gremishka-tail.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes

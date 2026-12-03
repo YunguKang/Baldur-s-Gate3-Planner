@@ -17,14 +17,14 @@ uids:
 
 # Enhanced' Weapons - Sales Ledger
 
-**Enhanced' Weapons - Sales Ledger** is a record of certain arms trades by one of the victims of the [Bhaalist murders](https://bg3.wiki/wiki/Investigate_the_Murders).
+**Enhanced' Weapons - Sales Ledger** is a record of certain arms trades by one of the victims of the [Bhaalist murders](../../quests/investigate-the-murders.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Franc Peartree](https://bg3.wiki/wiki/Franc_Peartree)
+- [Books](../../lore/books.md)
+- Author: [Franc Peartree](../../creatures/franc-peartree.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House) at X: 577 Y: 763
+- On a table in the basement of [Peartree House](../../locations/peartree-house.md) at X: 577 Y: 763
 
 ## Text
 
-[This ledger records acquisitions and sales in [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) infernal weapons trade - [infernal iron](https://bg3.wiki/wiki/Infernal_Iron) acquired from diabolic sources, use thereof in forging 'enhanced' arms and armour, and sales and distribution through Gortash's network and to other wholesalers such as the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) and the [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield). The final entry is as follows.]
+[This ledger records acquisitions and sales in [Gortash's](../../creatures/enver-gortash.md) infernal weapons trade - [infernal iron](../other/infernal-iron.md) acquired from diabolic sources, use thereof in forging 'enhanced' arms and armour, and sales and distribution through Gortash's network and to other wholesalers such as the [Zhentarim](../../lore/zhentarim.md) and the [Knights of the Shield](../../lore/knights-of-the-shield.md). The final entry is as follows.]
 
 Note for Lord Gortash - The Knights organisation appears to be collapsing, and sales to them are in steep decline. However, this is more than made up for by shipments to our new contacts in [Amn](https://forgottenrealms.fandom.com/wiki/Amn), and the [Athkatla](https://forgottenrealms.fandom.com/wiki/Athkatla) receipts next month should make everyone happy. - Peartree

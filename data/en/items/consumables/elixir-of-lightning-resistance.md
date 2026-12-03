@@ -40,21 +40,21 @@ This potion causes a tingling sensation in the extremities when consumed.
 
 [Action](../../core-rules/resources.md)
 
-- [Throw](../../features/actions/throw.md) the potion to grant [Resistance](../../core-rules/damage.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage for all creatures in a small radius. Affected creatures can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning AoE: 1 m (3 ft) Radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [Resistance](../../core-rules/damage.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage for all creatures in a small radius. Affected creatures can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](../../conditions/jolted.md), or otherwise affected by lightning AoE: 1 m (3 ft) Radius.
 
 ## Condition: Lightning Resistance
 
-**[Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance)**
+**[Lightning Resistance](../../conditions/lightning-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage. Can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning.
+- [Resistant](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) damage. Can no longer be [Shocked](../../conditions/shocked.md), [Electrocuted](../../conditions/electrocuted.md), [Jolted](../../conditions/jolted.md), or otherwise affected by lightning.
 
 ## Where to find
 
-- Sold by [Arron](https://bg3.wiki/wiki/Arron) in the [Druid Grove](../../locations/emerald-grove.md)
+- Sold by [Arron](../../creatures/arron.md) in the [Druid Grove](../../locations/emerald-grove.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Copper Shavings](../other/salts-of-copper-shavings.md) (procured from [Broken Machinery](../other/broken-machinery.md)) and any [Suspension](../../core-rules/alchemy.md)
 
 ## Notes
 
-- This elixir also grants immunity to [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura).
+- This elixir also grants immunity to [Static Discharge Aura](../../conditions/static-discharge-aura.md).

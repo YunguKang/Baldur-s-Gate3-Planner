@@ -28,14 +28,14 @@ uids:
 
 # Letter from Alfira
 
-**Letter from Alfira** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue). It has three variations depending on whether [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) was selected and if not, whether [Lakrissa](https://bg3.wiki/wiki/Lakrissa) survived.
+**Letter from Alfira** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md). It has three variations depending on whether [The Dark Urge](../../creatures/the-dark-urge-origin.md) was selected and if not, whether [Lakrissa](../../creatures/lakrissa.md) survived.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Alfira](https://bg3.wiki/wiki/Alfira)
+- [Notes](../../lore/notes.md)
+- Author: [Alfira](../../creatures/alfira.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -45,7 +45,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
@@ -111,4 +111,4 @@ Alfira
 
 ## Notes
 
-- Contingent on Alfira surviving [Act Three](https://bg3.wiki/wiki/Act_Three).
+- Contingent on Alfira surviving [Act Three](../../quests/acts/act-three.md).

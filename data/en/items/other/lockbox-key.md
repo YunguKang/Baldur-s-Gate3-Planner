@@ -17,7 +17,7 @@ uids:
 
 # Lockbox Key
 
-Lockbox Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Lockbox Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -31,7 +31,7 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by [Mirie](https://bg3.wiki/wiki/Mirie) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief)
+- Carried by [Mirie](../../creatures/mirie.md) in the [House of Grief](../../locations/house-of-grief.md)
 
 ## Usage
 

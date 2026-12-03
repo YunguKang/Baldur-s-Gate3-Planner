@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Scorching Ray
 
-**Scroll of Scorching Ray** is a single-use scroll that allows the user to cast [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) as an action.
+**Scroll of Scorching Ray** is a single-use scroll that allows the user to cast [Scorching Ray](../../spells/level-2/scorching-ray.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3x2d6 [Fire](https://bg3.wiki/wiki/Fire)
+- Deal 3x2d6 [Fire](../../core-rules/damage-types/fire.md)
   - Range: 18 m (60 ft)
 
 ## Where to find

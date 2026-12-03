@@ -23,13 +23,13 @@ uids:
 
 # Opulent Chest
 
-**Opulent Chest** is a container that can be picked up or thrown. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [equipment](https://bg3.wiki/wiki/Equipment), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot.
+**Opulent Chest** is a container that can be picked up or thrown. Usually contains [consumables](../consumables/consumables.md), [equipment](../../equipment/equipment.md), [miscellaneous](miscellaneous.md) items and other randomized loot.
 
 This exquisitely-crafted chest, ornamented with gems and lined with cushioned velvet, is fit for storing the finest treasures.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -38,7 +38,7 @@ This exquisitely-crafted chest, ornamented with gems and lined with cushioned ve
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
@@ -48,13 +48,13 @@ Throughout the game as set-dressing and random loot
 
 # Variant
 
-**Opulent Chest** is a container that can be picked up or thrown. Usually contains [consumables](https://bg3.wiki/wiki/Consumables), [equipment](https://bg3.wiki/wiki/Equipment), [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot.
+**Opulent Chest** is a container that can be picked up or thrown. Usually contains [consumables](../consumables/consumables.md), [equipment](../../equipment/equipment.md), [miscellaneous](miscellaneous.md) items and other randomized loot.
 
 This exquisitely-crafted chest, ornamented with gems and lined with cushioned velvet, is fit for storing the finest treasures.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -63,7 +63,7 @@ This exquisitely-crafted chest, ornamented with gems and lined with cushioned ve
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 

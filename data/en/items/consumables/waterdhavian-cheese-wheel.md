@@ -17,14 +17,14 @@ uids:
 
 # Waterdhavian Cheese Wheel
 
-**Waterdhavian Cheese Wheel** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Waterdhavian Cheese Wheel** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Popular among travellers for its robust and sharp flavour, to say nothing of its peculiarly long shelf life.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 5
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 5
 - Single Use
 - Rarity: Common
 - Weight: 0.4 kg (0.8 lb)
@@ -33,4 +33,4 @@ Popular among travellers for its robust and sharp flavour, to say nothing of its
 
 ## Where to find
 
-- In various locations throughout the game either as set loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the game either as set loot or sold by [Traders](../../core-rules/traders.md)

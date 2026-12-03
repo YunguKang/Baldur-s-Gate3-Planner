@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Shocking Grasp
 
-**Scroll of Shocking Grasp** is a single-use scroll that allows the user to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) as an action.
+**Scroll of Shocking Grasp** is a single-use scroll that allows the user to cast [Shocking Grasp](../../spells/level-0/shocking-grasp.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,12 +31,12 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 2d8 [Lightning](https://bg3.wiki/wiki/Lightning)
+- Deal 2d8 [Lightning](../../core-rules/damage-types/lightning.md)
   - Melee: 1.5 m (5 ft)
-  - The target cannot use [reactions](https://bg3.wiki/wiki/Reactions).
-  - This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal armour.
+  - The target cannot use [reactions](../../core-rules/reactions.md).
+  - This spell has [Advantage](../../core-rules/advantage.md) on creatures with metal armour.
 
 ## Where to find
 

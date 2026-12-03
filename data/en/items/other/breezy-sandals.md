@@ -18,7 +18,7 @@ uids:
 
 # Breezy Sandals
 
-**Breezy Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Breezy Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Strapped and lined in an either piscine or arboteal motif, these sandals are perfect for a warm morning stroll.
 

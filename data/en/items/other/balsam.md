@@ -32,11 +32,11 @@ Since balsam thrives on high mountaintops, the petals of this spindly flower can
 ## Where to find
 
 - Growing in the wild
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 
 ## Related literature
 
-- [Healer's Log](https://bg3.wiki/wiki/Healer's_Log)
+- [Healer's Log](../books/healers-log.md)
 
 ## Related quests
 

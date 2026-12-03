@@ -17,13 +17,13 @@ uids:
 
 # Sharran Initiate's Notes
 
-**Sharran Initiate's Notes** belonged to an aspiring [Sharran](https://bg3.wiki/wiki/Shar).
+**Sharran Initiate's Notes** belonged to an aspiring [Sharran](../../creatures/shar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by a skeleton in the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) X: -792 Y: -752
+- Carried by a skeleton in the [Silent Library](../../locations/gauntlet-of-shar.md) X: -792 Y: -752
 
 ## Text
 

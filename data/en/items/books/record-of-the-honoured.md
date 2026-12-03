@@ -17,13 +17,13 @@ uids:
 
 # Record of the Honoured
 
-**Record of the Hounoured** lists the names of the most generous donors to [The Counting House](https://bg3.wiki/wiki/The_Counting_House).
+**Record of the Hounoured** lists the names of the most generous donors to [The Counting House](../../locations/the-counting-house.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [The Counting House](https://bg3.wiki/wiki/The_Counting_House) at X: -121 Y: -170
-- In a [Row of Books](https://bg3.wiki/wiki/Row_of_Books) in [The Counting House High Security Vaults](https://bg3.wiki/wiki/The_Counting_House#The_Counting_House_-_High_Security_Vaults) at X: -711 Y: 853
+- In the [The Counting House](../../locations/the-counting-house.md) at X: -121 Y: -170
+- In a [Row of Books](../other/row-of-books.md) in [The Counting House High Security Vaults](../../locations/the-counting-house.md) at X: -711 Y: 853
 
 ## Text
 
-Since its inception, the Counting House has been at the heard of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) economic success.
+Since its inception, the Counting House has been at the heard of [Baldur's Gate](../../locations/baldurs-gate.md) economic success.
 
 Our founder, Magnate Carric Ilphescient, may have been our first patron, but over the years many others have generously contributed to our institution.
 

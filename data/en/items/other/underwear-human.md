@@ -22,11 +22,11 @@ uids:
 
 # Underwear (Human A)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Human](https://bg3.wiki/wiki/Human) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Human](../../races/human.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -34,11 +34,11 @@ uids:
 
 # Underwear (Human B)
 
-**Underwear** is the red recolour of the [Human](https://bg3.wiki/wiki/Human)'s starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Underwear** is the red recolour of the [Human](../../races/human.md)'s starting [Underwear](../../equipment/other/camp-clothing.md).
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -46,11 +46,11 @@ uids:
 
 # Underwear (Human C)
 
-**Underwear** is an alternative model of [Human](https://bg3.wiki/wiki/Human)'s [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Underwear** is an alternative model of [Human](../../races/human.md)'s [Underwear](../../equipment/other/camp-clothing.md).
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

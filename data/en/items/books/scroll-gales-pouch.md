@@ -18,16 +18,16 @@ uids:
 
 # Scroll (Gale's Pouch)
 
-> See also: [Scroll (disambiguation)](https://bg3.wiki/wiki/Scroll_(disambiguation))
+> See also: [Scroll (disambiguation)](../../disambiguation/scroll.md)
 
-**[Scroll](https://bg3.wiki/wiki/Scroll)** is a note with instructions to ressurrect [Gale](https://bg3.wiki/wiki/Gale).
+**[Scroll](../../disambiguation/scroll.md)** is a note with instructions to ressurrect [Gale](../../creatures/gale.md).
 
 A deceptively plain scroll, filled with only four letters - one in every corner.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Gale](https://bg3.wiki/wiki/Gale)
+- [Notes](../../lore/notes.md)
+- Author: [Gale](../../creatures/gale.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,7 +35,7 @@ A deceptively plain scroll, filled with only four letters - one in every corner.
 
 ## Where to find
 
-- Inside [Gale's Pouch](https://bg3.wiki/wiki/Gale%27s_Pouch)
+- Inside [Gale's Pouch](../other/gales-pouch.md)
 
 ## Text
 
@@ -43,4 +43,4 @@ A deceptively plain scroll, filled with only four letters - one in every corner.
 
 ## Notes
 
-- Related to [In Case of Death...](https://bg3.wiki/wiki/In_Case_of_Death...)
+- Related to [In Case of Death...](../../quests/in-case-of-death.md)

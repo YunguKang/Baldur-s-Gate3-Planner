@@ -18,13 +18,13 @@ uids:
 
 # Sapphire
 
-**Sapphire** is a common [Gemstone](https://bg3.wiki/wiki/Valuables#Gemstones) that is primarily sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
+**Sapphire** is a common [Gemstone](valuables.md) that is primarily sold for [Gold](gold.md) or bartered to [Merchants](https://bg3.wiki/wiki/Merchants).
 
 It is said kissing a sapphire will help you keep any secret - no matter how grave the sin.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 70 gp

@@ -18,7 +18,7 @@ uids:
 
 # Tanner's Delight
 
-**Tanner's Delight** is a common [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Tanner's Delight** is a common [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 The tanners had an excellent time producing this leather - they actually got to use real animal flesh. Usually they work with much grosser stuff.
 

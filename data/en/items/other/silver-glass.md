@@ -31,13 +31,13 @@ uids:
 
 # Silver Glass
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -45,13 +45,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -59,13 +59,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -73,13 +73,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -87,13 +87,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -101,13 +101,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -115,13 +115,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp
@@ -129,13 +129,13 @@ Silver cups are the favoured vessel when making offers of milk to [Selûne](http
 
 # Variant
 
-**Silver Glass** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Silver Glass** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
-Silver cups are the favoured vessel when making offers of milk to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - some folk even believing the metal to be the Moonmaiden's hardened tears.
+Silver cups are the favoured vessel when making offers of milk to [Selûne](../../creatures/selune.md) - some folk even believing the metal to be the Moonmaiden's hardened tears.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 20 gp

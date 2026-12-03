@@ -17,14 +17,14 @@ uids:
 
 # Journal of Magthew Budj
 
-**Journal of Magthew Budj** reveals [Maghtew Budj's](https://bg3.wiki/wiki/Maghtew_Budj) frustrations with his partner [Kressa](https://bg3.wiki/wiki/Kressa_Bonedaughter).
+**Journal of Magthew Budj** reveals [Maghtew Budj's](../../creatures/maghtew-budj.md) frustrations with his partner [Kressa](../../creatures/kressa-bonedaughter.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj)
+- [Books](../../lore/books.md)
+- Author: [Maghtew Budj](../../creatures/maghtew-budj.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Maghtew's](https://bg3.wiki/wiki/Maghtew_Budj) room in the north-eastern part of the [Barracks](https://bg3.wiki/wiki/Mind_Flayer_Colony#Barracks) at X: 744 Y: 32
+- In [Maghtew's](../../creatures/maghtew-budj.md) room in the north-eastern part of the [Barracks](../../locations/mind-flayer-colony.md) at X: 744 Y: 32
 
 ## Text
 
 I remember our life as country surgeons back in [Nashkel](https://forgottenrealms.fandom.com/wiki/Nashkel)—we only ever wanted to be the best. To learn how to staunch any mortal wound. How did we get here?
 
-Kressa hasn't been herself since her pet [True Soul](https://bg3.wiki/wiki/True_Soul) was shipped out on that [Nautiloid](https://bg3.wiki/wiki/Nautiloid). I haven't been able to so much as touch her, I find myself growing green at the thought. My own wife revolts me with those experiments. Not really my wife any longer.
+Kressa hasn't been herself since her pet [True Soul](../../unsorted/absolute.md) was shipped out on that [Nautiloid](../../locations/nautiloid.md). I haven't been able to so much as touch her, I find myself growing green at the thought. My own wife revolts me with those experiments. Not really my wife any longer.
 
-I thought that getting that [favourite creature](https://bg3.wiki/wiki/The_Dark_Urge) dispatched would bring her back to herself, but she pines for that damned feral corpse with aching need. If she finds out I ratted out to Balthazar that she was keeping it, and got it sent away, she might kill me.
+I thought that getting that [favourite creature](../../creatures/the-dark-urge-origin.md) dispatched would bring her back to herself, but she pines for that damned feral corpse with aching need. If she finds out I ratted out to Balthazar that she was keeping it, and got it sent away, she might kill me.
 
 ## Notes
 

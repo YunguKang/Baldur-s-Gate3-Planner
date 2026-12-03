@@ -21,13 +21,13 @@ uids:
 
 # Comfortable Red Shirt
 
-**Comfortable Red Shirt** is a common set of [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Comfortable Red Shirt** is a common set of [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 As red as campfire flame.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -36,5 +36,5 @@ As red as campfire flame.
 
 ## Where to find
 
-- In the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
+- In the [House of Healing](../../locations/house-of-healing.md)
 - At several locations as as set-dressing and random loot later in the game

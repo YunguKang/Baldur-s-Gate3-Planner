@@ -17,13 +17,13 @@ uids:
 
 # Camp Supply Sack
 
-**Camp Supply Sack** automatically adds most [Camp Supply items](https://bg3.wiki/wiki/Camp_Supplies) into this bag, rather than the main inventory.
+**Camp Supply Sack** automatically adds most [Camp Supply items](../consumables/camp-supplies.md) into this bag, rather than the main inventory.
 
 Small compartments line the sack: a compass-sized furrow; a pocket packed with storing salts; and an area for stiff tent legs, fixing pegs, and folded canvas.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -36,4 +36,4 @@ Small compartments line the sack: a compass-sized furrow; a pocket packed with s
 
 ## Notes
 
-- When placed in the world, the camp supply pack is visually identical to a regular [backpack](https://bg3.wiki/wiki/Backpack).
+- When placed in the world, the camp supply pack is visually identical to a regular [backpack](backpack.md).

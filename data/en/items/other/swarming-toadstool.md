@@ -32,5 +32,5 @@ Often found swarming around larger fungi, the [Swarming Toadstool](https://forgo
 ## Where to find
 
 - Throughout the game, most commonly in the [Underdark](../../locations/underdark.md)
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md).
-- In the Brewer's Alchemist stash in a [dirt mound](https://bg3.wiki/wiki/Dirt_Mound) in a patch underneath a house between the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and the road to Baldur's Gate entrance to the south of [Reithwin](https://bg3.wiki/wiki/Reithwin)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md).
+- In the Brewer's Alchemist stash in a [dirt mound](../../core-rules/dirt-mound.md) in a patch underneath a house between the [House of Healing](../../locations/house-of-healing.md) and the road to Baldur's Gate entrance to the south of [Reithwin](https://bg3.wiki/wiki/Reithwin)

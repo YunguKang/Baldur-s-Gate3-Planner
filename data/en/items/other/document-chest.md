@@ -26,7 +26,7 @@ This chest's fire-hardened wood and thick iron reinforcements offer exceptional 
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -34,10 +34,10 @@ This chest's fire-hardened wood and thick iron reinforcements offer exceptional 
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
 ## Where to find
 
-- Inside the [private office](https://bg3.wiki/wiki/Baldur%27s_Mouth#Private_office) of [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle) inside the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth)
+- Inside the [private office](../../locations/baldurs-mouth.md) of [Ettvard Needle](../../creatures/ettvard-needle.md) inside the [Baldur's Mouth](../../locations/baldurs-mouth.md)

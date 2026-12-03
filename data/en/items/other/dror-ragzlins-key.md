@@ -17,7 +17,7 @@ uids:
 
 # Dror Ragzlin's Key
 
-Dror Ragzlin's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Dror Ragzlin's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 Though made of silver and lavishly embellished, this aged key is black with grime and neglect.
 
@@ -31,7 +31,7 @@ Though made of silver and lavishly embellished, this aged key is black with grim
 
 ## Where to find
 
-- Carried by [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
+- Carried by [Dror Ragzlin](../../creatures/dror-ragzlin.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md)
 
 ## Usage
 

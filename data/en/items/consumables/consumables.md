@@ -71,14 +71,14 @@ wiki_categories:
 
 These items are (usually) found in the environment, rather than as loot, and cannot be consumed, but must be damaged to activate any effects.
 
-- [Acid Barrel](https://bg3.wiki/wiki/Acid_Barrel)
-- [Brine Barrel](https://bg3.wiki/wiki/Brine_Barrel)
-- [Water Barrel](https://bg3.wiki/wiki/Water_Barrel)
-- [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel)
-- [Nautiloid Tank](https://bg3.wiki/wiki/Nautiloid_Tank)
-- [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel)
-- [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel)
-- [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel)
+- [Acid Barrel](acid-barrel.md)
+- [Brine Barrel](brine-barrel.md)
+- [Water Barrel](water-barrel.md)
+- [Firewine Barrel](firewine-barrel.md)
+- [Nautiloid Tank](nautiloid-tank.md)
+- [Oil Barrel](oil-barrel.md)
+- [Runepowder Barrel](runepowder-barrel.md)
+- [Smokepowder Barrel](smokepowder-barrel.md)
 
 ### Tools
 

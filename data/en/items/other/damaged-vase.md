@@ -26,7 +26,7 @@ This once-fine vase has been cracked by either time or neglect.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
@@ -40,7 +40,7 @@ This once-fine vase has been cracked by either time or neglect.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp

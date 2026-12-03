@@ -17,14 +17,14 @@ uids:
 
 # Potion of Mind Reading Recipe
 
-**Potion of Mind Reading Recipe** describes a [concoction](https://bg3.wiki/wiki/Potion_of_Mind_Reading) to [detect thoughts](https://bg3.wiki/wiki/Detect_Thoughts).
+**Potion of Mind Reading Recipe** describes a [concoction](../consumables/potion-of-mind-reading.md) to [detect thoughts](../../spells/level-2/detect-thoughts.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,6 +34,6 @@ This book is redolent with the enticing smell of paper and ink.
 
 I've only just come back to myself. The pain radiating from my jaw, scaleless body to my very bones left me entirely unable to sleep. By night five of ineffective treatment and total consciousness I began to grow very... I feel the word 'paranoid' doesn't quite cover the depths of that sensation. It was encompassing, sheathing me as if I were a sword and it my scabbard. I was positive that Nikros, my old friend, meant to kill me. As if the severity of my condition had become too much for him to bear witness to. As if poisoning me would end my suffering. Most compelling was the fact that I have myself considered the possibility. Of... ending things. Using this decoction I made a potion that could reveal his thoughts:
 
-Mingle a [Suspension of Mergrass](https://bg3.wiki/wiki/Suspension_of_Mergrass) with any [Sublimate](https://bg3.wiki/wiki/Sublimate), and produce a [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading).
+Mingle a [Suspension of Mergrass](../other/suspension-of-mergrass.md) with any [Sublimate](../../core-rules/alchemy.md), and produce a [Potion of Mind Reading](../consumables/potion-of-mind-reading.md).
 
 Most horrifying of all, I found no murderous impulse in my friend's head. Only pity.

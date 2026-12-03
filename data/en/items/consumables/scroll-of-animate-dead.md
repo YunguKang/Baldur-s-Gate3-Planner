@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Animate Dead
 
-**Scroll of Animate Dead** is a single-use scroll that allows the user to cast [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) as an action.
+**Scroll of Animate Dead** is a single-use scroll that allows the user to cast [Animate Dead](../../spells/level-3/animate-dead.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,9 +31,9 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Creates a level 3 [Skeleton](https://bg3.wiki/wiki/Skeleton) or a [Zombie](https://bg3.wiki/wiki/Zombie) out of a corpse.
+- Creates a level 3 [Skeleton](../../races/skeleton.md) or a [Zombie](../../races/zombie.md) out of a corpse.
 
 ## Where to find
 

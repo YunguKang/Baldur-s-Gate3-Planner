@@ -18,13 +18,13 @@ uids:
 
 # Heroic Portrait of Gortash
 
-**Heroic Portrait of Gortash** is a common [Valuable](https://bg3.wiki/wiki/Miscellaneous#Valuable), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Heroic Portrait of Gortash** is a common [Valuable](miscellaneous.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 An admittedly flattering painting of Lord Enver Gortash, whose face here has a kind of simeon cunning silhouetted by light.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 35 gp
@@ -32,9 +32,9 @@ An admittedly flattering painting of Lord Enver Gortash, whose face here has a k
 
 ## Where to find
 
-- In the basement of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth), and as decoration in multiple places of the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- In the basement of [Baldur's Mouth](../../locations/baldurs-mouth.md), and as decoration in multiple places of the [Lower City](../../locations/lower-city.md)
 
 ## Notes
 
 - On use, the narrator reads *"Lord Enver Gortash: the people's man, the Gate's protector."*
-- This portrait was painted by [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) according to [Regarding Portrait Production](https://bg3.wiki/wiki/Regarding_Portrait_Production).
+- This portrait was painted by [Oskar Fevras](../../creatures/oskar-fevras.md) according to [Regarding Portrait Production](../books/regarding-portrait-production.md).

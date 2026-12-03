@@ -23,7 +23,7 @@ The exterior of this toy ball is rough with tooth marks.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.15 kg (0.3 lb)
 - Price: 1 gp
@@ -32,9 +32,9 @@ The exterior of this toy ball is rough with tooth marks.
 ## Where to find
 
 - Various locations throughout Faerûn
-- On a pillow in [Gale's](https://bg3.wiki/wiki/Gale) tent at the [Campsite](https://bg3.wiki/wiki/Campsite)
+- On a pillow in [Gale's](../../creatures/gale.md) tent at the [Campsite](../../locations/campsite.md)
 
 ## Notes
 
 - Makes a distinctive 'squeaky toy' sound when picked up or interacted with.
-- See also [Scratch's Ball](https://bg3.wiki/wiki/Scratch%27s_Ball).
+- See also [Scratch's Ball](scratchs-ball.md).

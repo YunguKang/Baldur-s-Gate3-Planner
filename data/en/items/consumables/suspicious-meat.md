@@ -20,14 +20,14 @@ uids:
 
 # Suspicious Meat
 
-**Suspicious Meat** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Suspicious Meat** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 It would be best to believe that this is just a very tall, very skinny pig.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 5
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 5
 - Single Use
 - Rarity: Common
 - Weight: 2 kg (4 lb)
@@ -36,17 +36,17 @@ It would be best to believe that this is just a very tall, very skinny pig.
 
 ### Effect
 
-- Restores 4d4 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- Restores 4d4 [Hit Points](../../core-rules/hit-points.md)
 - Has no resource cost when used in combat
 
 ## Where to find
 
-- 4x - on a table and bench in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens), being chopped up by [Beastmaster Zurk](https://bg3.wiki/wiki/Zurk) for food for the worgs
+- 4x - on a table and bench in the [Worg Pens](../../locations/worg-pens.md), being chopped up by [Beastmaster Zurk](../../creatures/zurk.md) for food for the worgs
 
 ## Notes
 
-- Based on a question asked by Zurk, the description, the [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue with the deceased elf in the goblin prison, and various other severed body parts, the meat likely comes from the body of a deceased unnamed elf.
+- Based on a question asked by Zurk, the description, the [Speak with Dead](../../spells/level-3/speak-with-dead.md) dialogue with the deceased elf in the goblin prison, and various other severed body parts, the meat likely comes from the body of a deceased unnamed elf.
 
 ## Bugs
 
-- This item does not cost any [action](https://bg3.wiki/wiki/Action) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](https://bg3.wiki/wiki/Healing) for a full list of such items.
+- This item does not cost any [action](../../core-rules/resources.md) to consume in combat, but triggers on-heal effects, which can be very useful. See [healing](../../core-rules/healing.md) for a full list of such items.

@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Acid Resistance
 
-Elixir of Acid Resistance is an uncommon [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Acid](https://bg3.wiki/wiki/Acid) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Acid Resistance is an uncommon [Elixir](elixirs.md) that grants [Acid](../../core-rules/damage-types/acid.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 Despite its reputation as a chalky and unappetising brew, a pleasing effervescence makes this potion easy to drink.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,28 +33,28 @@ Despite its reputation as a chalky and unappetising brew, a pleasing effervescen
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- Consume the elixir to gain [resistance](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage for all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [resistance](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage for all creatures in a small 1 m (3 ft) radius.
 - Replaces effects of other elixirs when applied this way as well.
 
 ## Condition: Acid Resistance
 
-**[Acid Resistance](https://bg3.wiki/wiki/Acid_Resistance)**
+**[Acid Resistance](../../conditions/acid-resistance.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [Resistant](../../core-rules/resistances.md) to [Acid](../../core-rules/damage-types/acid.md) damage.
 
 ## Where to find
 
-- Carried by [Vu'un](https://bg3.wiki/wiki/Vu%27un) and [Zar'an](https://bg3.wiki/wiki/Zar%27an) in the [Crèche Y'llek Hatchery](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Hatchery).
+- Carried by [Vu'un](../../creatures/vuun.md) and [Zar'an](../../creatures/zaran.md) in the [Crèche Y'llek Hatchery](../../locations/creche-yllek.md).
 
 ## Notes
 
-- This item cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy)
+- This item cannot be crafted via [Alchemy](../../core-rules/alchemy.md)

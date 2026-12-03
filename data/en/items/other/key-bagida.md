@@ -14,7 +14,7 @@ wiki_categories:
 
 # Key (Bagida)
 
-Key (Bagida) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Key (Bagida) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 A small iron key.
 
@@ -27,7 +27,7 @@ A small iron key.
 
 ## Where to find
 
-- Carried by a skeleton at X: 91 Y: 82 in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+- Carried by a skeleton at X: 91 Y: 82 in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md)
 
 ## Usage
 

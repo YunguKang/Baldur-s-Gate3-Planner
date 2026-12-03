@@ -18,14 +18,14 @@ uids:
 
 # Transcribed Sending
 
-**Transcribed Sending** is a brief note of [Jaheira](https://bg3.wiki/wiki/Jaheira) to [Rion](https://bg3.wiki/wiki/Rion).
+**Transcribed Sending** is a brief note of [Jaheira](../../creatures/jaheira.md) to [Rion](../../creatures/rion.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Notes](../../lore/notes.md)
+- Author: [Jaheira](../../creatures/jaheira.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -231 Y: -41
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -231 Y: -41
 
 ## Text
 
@@ -41,4 +41,4 @@ I'm sorry. You know what to do.
 
 ## Notes
 
-- [Rion](https://bg3.wiki/wiki/Rion) authored, but did not send a response, see [Unsent Sending](https://bg3.wiki/wiki/Unsent_Sending).
+- [Rion](../../creatures/rion.md) authored, but did not send a response, see [Unsent Sending](unsent-sending.md).

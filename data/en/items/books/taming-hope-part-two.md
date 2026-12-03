@@ -17,14 +17,14 @@ uids:
 
 # Taming Hope: Part Two
 
-A plain, unadorned [note](https://bg3.wiki/wiki/Note). It contains Korrilla's transcript of a conversation between [Raphael](https://bg3.wiki/wiki/Raphael) and her sister, [Hope](https://bg3.wiki/wiki/Hope).
+A plain, unadorned [note](../../disambiguation/note.md). It contains Korrilla's transcript of a conversation between [Raphael](../../creatures/raphael.md) and her sister, [Hope](../../creatures/hope.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
+- [Notes](../../lore/notes.md)
+- Author: [Korrilla](../../creatures/korrilla-hearthflame.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the western balcony overlooking the Feast Hall of the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6495 Y: 2934
+- On the western balcony overlooking the Feast Hall of the [House of Hope](../../locations/house-of-hope.md) at X: -6495 Y: 2934
 
 ## Text
 
@@ -41,5 +41,5 @@ A plain, unadorned note.
 ## Notes
 
 - See also:
-  - [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-  - [Taming Hope: Part Three](https://bg3.wiki/wiki/Taming_Hope:_Part_Three)
+  - [Taming Hope: Part One](taming-hope-part-one.md)
+  - [Taming Hope: Part Three](taming-hope-part-three.md)

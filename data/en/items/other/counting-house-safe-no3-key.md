@@ -17,9 +17,9 @@ uids:
 
 # Counting House Safe nº3 Key
 
-> Not to be confused with [Counting House Vault nº3 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA3_Key) and [High Security Vault nº3 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA3_Key)
+> Not to be confused with [Counting House Vault nº3 Key](counting-house-vault-no3-key.md) and [High Security Vault nº3 Key](high-security-vault-no3-key.md)
 
-Counting House Safe nº3 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Counting House Safe nº3 Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -33,12 +33,12 @@ An elaborately gilded key.
 
 ## Where to find
 
-- In a locked [Heavy Chest](https://bg3.wiki/wiki/Heavy_Chest) in [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement) X: 1459 Y: 841, requiring DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)
+- In a locked [Heavy Chest](heavy-chest.md) in [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement) X: 1459 Y: 841, requiring DC 10 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)
 
 ## Usage
 
-- Opens the corresponding safe in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- Opens the corresponding safe in [The Counting House](../../locations/the-counting-house.md)
 
 ## Notes
 
-- See [The Counting House](https://bg3.wiki/wiki/The_Counting_House#Loot) for a list of key locations
+- See [The Counting House](../../locations/the-counting-house.md) for a list of key locations

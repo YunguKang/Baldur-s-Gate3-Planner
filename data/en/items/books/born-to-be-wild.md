@@ -17,13 +17,13 @@ uids:
 
 # Born to be Wild
 
-**Born to be Wild** is a pamphlet mentioning [Elminster](https://bg3.wiki/wiki/Elminster) and [Volo](https://bg3.wiki/wiki/Volo).
+**Born to be Wild** is a pamphlet mentioning [Elminster](../../creatures/elminster.md) and [Volo](../../creatures/volo.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,9 +31,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Randomly spawned as part of the [Treasure Table](https://bg3.wiki/wiki/Smut_Books_Table) `GEN_Book_Smut`. Potential spawning locations include:
-  - [Nansi Gretta's](https://bg3.wiki/wiki/Nansi_Gretta) trading interface
-  - A row of books in [Elminster's Library](https://bg3.wiki/wiki/Elminster%27s_Library) at X: 9 Y: 102, X: 4 Y: 100, or X: -6 Y: 110
+- Randomly spawned as part of the [Treasure Table](../tables/smut-books-table.md) `GEN_Book_Smut`. Potential spawning locations include:
+  - [Nansi Gretta's](../../creatures/nansi-gretta.md) trading interface
+  - A row of books in [Elminster's Library](../../locations/elminsters-library.md) at X: 9 Y: 102, X: 4 Y: 100, or X: -6 Y: 110
 
 ## Text
 

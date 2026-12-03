@@ -17,13 +17,13 @@ uids:
 
 # Volo's Jar of Moustache Wax
 
-**Volo's jar of Moustache Wax** is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action, it is a unique variant of [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle).
+**Volo's jar of Moustache Wax** is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action, it is a unique variant of [Grease Bottle](grease-bottle.md).
 
 The pale sludge within this bottle doesn't pour easily, oozing out in fatty clumps instead.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -32,7 +32,7 @@ The pale sludge within this bottle doesn't pour easily, oozing out in fatty clum
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Throw this bottle to create a flammable grease surface.
   - Range: 18 m (60 ft)
@@ -40,12 +40,12 @@ The pale sludge within this bottle doesn't pour easily, oozing out in fatty clum
 
 ## Area: Grease
 
-**[Grease](https://bg3.wiki/wiki/Grease_(surface))**AoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Prone **[Prone](https://bg3.wiki/wiki/Prone)**Duration: 1 turn[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) • Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.<br>• Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**Duration: Whilst on surface • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+**[Grease](../../core-rules/surfaces/grease-surface.md)**AoE: 3 m (10 ft) Radius Difficult terrain - [movement speed](../../core-rules/resources.md) is halved and creatures may fall Prone. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Prone **[Prone](../../conditions/prone.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) • Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).<br>• Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.<br>• A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.<br>• Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).<br>• If a creatures falls Prone on its turn, the turn immediately ends. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## Where to find
 
-- Found in wooden chest behind [Uktar](https://bg3.wiki/wiki/Uktar) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). X: -31 Y: 756
+- Found in wooden chest behind [Uktar](../../creatures/uktar.md) in the [Guildhall](../../locations/guildhall.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md). X: -31 Y: 756
 
 ## Notes
 
-- Taking this item to [Volo](https://bg3.wiki/wiki/Volo) does not provide any unique dialogue or interactions.
+- Taking this item to [Volo](../../creatures/volo.md) does not provide any unique dialogue or interactions.

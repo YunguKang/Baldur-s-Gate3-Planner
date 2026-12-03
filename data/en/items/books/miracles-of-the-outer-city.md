@@ -17,13 +17,13 @@ uids:
 
 # 'Miracles' of the Outer City
 
-A record of alleged miraculous phenomena in the outskirts of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) attributed to [Ilmater](https://bg3.wiki/wiki/Ilmater).
+A record of alleged miraculous phenomena in the outskirts of [Baldur's Gate](../../locations/baldurs-gate.md) attributed to [Ilmater](../../creatures/ilmater.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a bookshelf in the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) X: 13 Y: -1020
+- On a bookshelf in the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) X: 13 Y: -1020
 
 ## Text
 
@@ -40,9 +40,9 @@ A plain, unadorned note.
 
 […]
 
-- Customer of [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron) reckons he healed up ‘mighty quick’ from painful forge-burn
+- Customer of [Gyldro Angleiron](../../creatures/gyldro-angleiron.md) reckons he healed up ‘mighty quick’ from painful forge-burn
 
-- Asked if Ilmater had ‘something to do with’ the irksome talkative gent outside [Carmen’s](https://bg3.wiki/wiki/Carm%27s_Garms), powerful agent of suffering
+- Asked if Ilmater had ‘something to do with’ the irksome talkative gent outside [Carmen’s](../../locations/carms-garms.md), powerful agent of suffering
 
 - Soup still showing up at refugee camp even after temple closed kitchen (curious)
 

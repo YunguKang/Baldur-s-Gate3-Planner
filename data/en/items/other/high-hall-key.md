@@ -17,7 +17,7 @@ uids:
 
 # High Hall Key
 
-High Hall Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+High Hall Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,8 +31,8 @@ A small iron key.
 
 ## Where to find
 
-- On the corpse of [Merug 'Curly' Dugald](https://bg3.wiki/wiki/Merug_%27Curly%27_Dugald) in the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers)
+- On the corpse of [Merug 'Curly' Dugald](../../creatures/merug-curly-dugald.md) in the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers)
 
 ## Usage
 
-- Opens the locked Heavy Oak Doors on the northern route up at [High Hall](https://bg3.wiki/wiki/High_Hall#High_Hall) proper
+- Opens the locked Heavy Oak Doors on the northern route up at [High Hall](../../locations/high-hall.md) proper

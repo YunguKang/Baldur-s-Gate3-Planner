@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -39 Y: 5
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -39 Y: 5
 
 ## Text
 

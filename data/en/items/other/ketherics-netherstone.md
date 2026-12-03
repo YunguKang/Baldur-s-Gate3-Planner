@@ -20,11 +20,11 @@ uids:
 
 Ketheric's Netherstone is a quest item.
 
-This stone once belonged to Ketheric Thorm, and is one of three [controllers](https://bg3.wiki/wiki/Netherstone) of the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus).
+This stone once belonged to Ketheric Thorm, and is one of three [controllers](https://bg3.wiki/wiki/Netherstone) of the [Crown of Karsus](crown-of-karsus.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -32,12 +32,12 @@ This stone once belonged to Ketheric Thorm, and is one of three [controllers](ht
 
 ## Where to find
 
-- Attached to [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) armour, the [Reaper's Embrace](https://bg3.wiki/wiki/Reaper%27s_Embrace), until picked up
+- Attached to [Ketheric Thorm's](../../creatures/ketheric-thorm.md) armour, the [Reaper's Embrace](../../equipment/armour/reapers-embrace.md), until picked up
 
 ## Notes
 
 See also:
 
-- [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash%27s_Netherstone)
-- [Orin's Netherstone](https://bg3.wiki/wiki/Orin%27s_Netherstone)
-- [Triune Netherstone](https://bg3.wiki/wiki/Triune_Netherstone)
+- [Gortash's Netherstone](gortashs-netherstone.md)
+- [Orin's Netherstone](orins-netherstone.md)
+- [Triune Netherstone](triune-netherstone.md)

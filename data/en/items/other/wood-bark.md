@@ -32,7 +32,7 @@ Twisted and knobbled in nodes of hardened sap, the grain of this bark manages to
 ## Where to find
 
 - Sold by:
-  - [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+  - [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
   - Other [merchants](../../core-rules/traders.md) throughout the game
 - Carried by:
   - [Blights](../../spells/level-4/blight.md)

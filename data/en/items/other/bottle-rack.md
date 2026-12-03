@@ -26,7 +26,7 @@ A small collection of various tinctures and tonics.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 

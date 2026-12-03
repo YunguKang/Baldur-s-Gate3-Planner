@@ -23,7 +23,7 @@ An insightful reflection on becoming someone new.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ An insightful reflection on becoming someone new.
 
 ## Where to find
 
-- In the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) at X: -56 Y: 71
+- In the [Secluded Chamber](../../locations/the-hollow.md) at X: -56 Y: 71
 
 ## Text
 

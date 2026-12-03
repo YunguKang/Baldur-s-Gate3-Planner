@@ -17,13 +17,13 @@ uids:
 
 # Shipment Ledger
 
-**Shipment Ledger** is a log of shipments received at the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+**Shipment Ledger** is a log of shipments received at the [Steel Watch Foundry](../../locations/steel-watch-foundry.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -298 Y: -158
+- In the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -298 Y: -158
 
 ## Text
 
 Firstday: Received from House of Wonders - machined arm pistons, six (6)
 
-Twosday: Shipped to [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) - pump valve fittings, three (3), via [Submersible](https://bg3.wiki/wiki/Submersible) from private dock
+Twosday: Shipped to [Iron Throne](../../locations/iron-throne.md) - pump valve fittings, three (3), via [Submersible](../../locations/submersible.md) from private dock
 
-Fourthday: Received from [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) - refined smokepowder casks, seven (7)
+Fourthday: Received from [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) - refined smokepowder casks, seven (7)
 
 Sevenday: Received from Hall of Wonders - G-cube lubricant, tenweight, two (2) carboys

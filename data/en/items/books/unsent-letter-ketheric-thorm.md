@@ -17,14 +17,14 @@ uids:
 
 # Unsent Letter (Ketheric Thorm)
 
-**Unsent Letter** is addressed to [Balthazar](https://bg3.wiki/wiki/Balthazar) from [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+**Unsent Letter** is addressed to [Balthazar](../../creatures/balthazar.md) from [Ketheric Thorm](../../creatures/ketheric-thorm.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- [Ketheric's Room](https://bg3.wiki/wiki/Moonrise_Towers#Ketheric's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -168 Y: -177
+- [Ketheric's Room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -168 Y: -177
 
 ## Text
 

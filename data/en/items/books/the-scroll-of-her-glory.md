@@ -17,14 +17,14 @@ uids:
 
 # The Scroll of Her Glory
 
-**The Scroll of Her Glory** is dedicated to the [Absolute](https://bg3.wiki/wiki/Absolute).
+**The Scroll of Her Glory** is dedicated to the [Absolute](../../unsorted/absolute.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+- [Notes](../../lore/notes.md)
+- Author: [Cult of the Absolute](../../unsorted/absolute.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- [Moonrise Towers Rooftop](https://bg3.wiki/wiki/Moonrise_Towers_Rooftop) X: -153 Y: -179
+- [Moonrise Towers Rooftop](../../locations/moonrise-towers-rooftop.md) X: -153 Y: -179
 
 ## Text
 

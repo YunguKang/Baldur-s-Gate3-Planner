@@ -18,13 +18,13 @@ uids:
 
 # Poisonous Slime Bomb
 
-**Poisonous Slime Bomb** is a [Consumable](https://bg3.wiki/wiki/Consumables)([Grenade](https://bg3.wiki/wiki/Grenades)) item that can be thrown using the [Throw](https://bg3.wiki/wiki/Throw) action.
+**Poisonous Slime Bomb** is a [Consumable](consumables.md)([Grenade](grenades.md)) item that can be thrown using the [Throw](../../features/actions/throw.md) action.
 
 A soft ball of green slime. Thick drops slide down your fingers, stinging your skin.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -33,17 +33,17 @@ A soft ball of green slime. Thick drops slide down your fingers, stinging your s
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Throw this slime-covered bulb to deal 1d4+1 [Poison](https://bg3.wiki/wiki/Poison) damage to all creatures in a small radius and create a Poison Cloud.
+- Throw this slime-covered bulb to deal 1d4+1 [Poison](../../core-rules/damage-types/poison.md) damage to all creatures in a small radius and create a Poison Cloud.
   - Range: 18 m (60 ft)
   - Creates area: Poison Cloud
 
 ## Area: Poison Cloud
 
-**[Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Chance to set Poisoned. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Poisoned **[Poisoned](https://bg3.wiki/wiki/Poisoned)**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11) • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+**[Poison Cloud](../../core-rules/surfaces/poison-cloud.md)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Chance to set Poisoned. Type: [Cloud](../../core-rules/areas.md) Condition: Poisoned **[Poisoned](../../conditions/poisoned.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11) • Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
-- Dropped by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel).
-- Unique, can’t be bought or crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- Dropped by [Auntie Ethel](../../creatures/auntie-ethel.md).
+- Unique, can’t be bought or crafted via [Alchemy](../../core-rules/alchemy.md).

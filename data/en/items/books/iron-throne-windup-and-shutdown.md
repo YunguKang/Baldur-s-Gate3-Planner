@@ -14,29 +14,29 @@ wiki_categories:
 
 # Iron Throne - Windup and Shutdown
 
-**Iron Throne - Windup and Shutdown** is a book written by [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives), containing orders from [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Iron Throne - Windup and Shutdown** is a book written by [Hahns Rives](../../creatures/hahns-rives.md), containing orders from [Enver Gortash](../../creatures/enver-gortash.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives)
+- [Books](../../lore/books.md)
+- Author: [Hahns Rives](../../creatures/hahns-rives.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry)
+- In the [Steel Watch Foundry](../../locations/steel-watch-foundry.md)
 
 ## Text
 
 Orders from Lord Gortash
 
-As the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) project approaches quota fulfilment and completion, preparations should be started for expected retooling of the [Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) and complete shutdown of the Iron Throne.
+As the [Steel Watch](../../races/steel-watcher.md) project approaches quota fulfilment and completion, preparations should be started for expected retooling of the [Foundry](../../locations/steel-watch-foundry.md) and complete shutdown of the Iron Throne.
 
-Conversion of the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) from research facility to prison was hastily executed, and substantial material in the form of technical prototypes and experiment logs remains in the side chambers. Schedule a sweep to collect or dispose of this material to be completed by the end of the next tenday.
+Conversion of the [Iron Throne](../../locations/iron-throne.md) from research facility to prison was hastily executed, and substantial material in the form of technical prototypes and experiment logs remains in the side chambers. Schedule a sweep to collect or dispose of this material to be completed by the end of the next tenday.
 
 Shortly thereafter the [Gondian](https://forgottenrealms.fandom.com/wiki/Church_of_Gond%23Etymology) hostages will have reached the end of their usefulness, so prepare to dispose of them as well.
 

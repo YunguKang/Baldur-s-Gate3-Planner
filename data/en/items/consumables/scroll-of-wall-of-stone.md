@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Wall of Stone
 
-A Scroll of Wall of Stone is a single-use scroll that allows the user to cast [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone) as an action.
+A Scroll of Wall of Stone is a single-use scroll that allows the user to cast [Wall of Stone](../../spells/level-5/wall-of-stone.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

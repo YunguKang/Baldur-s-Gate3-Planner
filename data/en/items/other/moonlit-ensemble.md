@@ -18,13 +18,13 @@ uids:
 
 # Moonlit Ensemble
 
-**Moonlit Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Moonlit Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Embroidered with pure silver, this garment fits the body like a glove, while allowing complete ease of movement.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Embroidered with pure silver, this garment fits the body like a glove, while all
 
 ## Where to find
 
-- Available only to [Minthara](https://bg3.wiki/wiki/Minthara) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if the player romanced her, and agreed to seize and rule Baldur's Gate.
+- Available only to [Minthara](../../creatures/minthara.md) in the [epilogue](../../quests/acts/epilogue.md) if the player romanced her, and agreed to seize and rule Baldur's Gate.

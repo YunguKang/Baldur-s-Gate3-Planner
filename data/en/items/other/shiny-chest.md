@@ -23,13 +23,13 @@ uids:
 
 # Shiny Chest
 
-**Shiny Chest** is a container found in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Shiny Chest** is a container found in the [Emerald Grove](../../locations/emerald-grove.md).
 
 This chest's brass and silver inlays still gleam beneath a coating of rain-speckled grime.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 20 gp
@@ -38,14 +38,14 @@ This chest's brass and silver inlays still gleam beneath a coating of rain-speck
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
 ## Where to find
 
-- On a stone pillar in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) at X: 221 Y: 497
+- On a stone pillar in the [Sacred Pool](../../locations/sacred-pool.md) at X: 221 Y: 497
 
 ## Notes
 
-- Opened with a [Shiny Key](https://bg3.wiki/wiki/Shiny_Key) or by passing a DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)
+- Opened with a [Shiny Key](shiny-key.md) or by passing a DC 15 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md)

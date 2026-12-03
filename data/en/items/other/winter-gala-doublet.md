@@ -21,13 +21,13 @@ uids:
 
 # Winter Gala Doublet
 
-**Winter Gala Doublet** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Winter Gala Doublet** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Crisply white with snatches of blue, this garment would not be out of place at a winter festival gala celebrating the wearer's sense of style.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp
@@ -36,4 +36,4 @@ Crisply white with snatches of blue, this garment would not be out of place at a
 
 ## Notes
 
-- This item is visually the same as [Sweetly Tailored Outfit](https://bg3.wiki/wiki/Sweetly_Tailored_Outfit).
+- This item is visually the same as [Sweetly Tailored Outfit](sweetly-tailored-outfit.md).

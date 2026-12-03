@@ -17,13 +17,13 @@ uids:
 
 # Heavy Book
 
-**Heavy Book** is a journal written by a [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) teller about their boss, [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm).
+**Heavy Book** is a journal written by a [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) teller about their boss, [Gerringothe Thorm](../../creatures/gerringothe-thorm.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by a teller's skeleton in the office of [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -120 Y: -95
+- Carried by a teller's skeleton in the office of [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) at X: -120 Y: -95
 
 ## Text
 

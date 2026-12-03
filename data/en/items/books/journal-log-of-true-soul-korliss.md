@@ -17,14 +17,14 @@ uids:
 
 # Journal Log of True Soul Korliss
 
-**Journal Log of True Soul Korliss** describes an [Absolute](https://bg3.wiki/wiki/Absolute) member's final expedition.
+**Journal Log of True Soul Korliss** describes an [Absolute](../../unsorted/absolute.md) member's final expedition.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Korliss](https://bg3.wiki/wiki/Korliss)
+- [Books](../../lore/books.md)
+- Author: [Korliss](../../creatures/korliss.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a lost backpack on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) near the body of [True Soul Korliss](https://bg3.wiki/wiki/Korliss) at X: -45 Y: 33
+- In a lost backpack on the [Ruined Battlefield](../../locations/ruined-battlefield.md) near the body of [True Soul Korliss](../../creatures/korliss.md) at X: -45 Y: 33
 
 ## Text
 
@@ -40,7 +40,7 @@ Journal Log of True Soul Korliss:
 
 Day Four.
 
-Scouting mission dispatched by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) to [Shadowlands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). Objective: Locate nest of [Absolute](https://bg3.wiki/wiki/Absolute) [non-believers](https://bg3.wiki/wiki/Harpers).
+Scouting mission dispatched by [Ketheric Thorm](../../creatures/ketheric-thorm.md) to [Shadowlands](../../locations/shadow-cursed-lands.md). Objective: Locate nest of [Absolute](../../unsorted/absolute.md) [non-believers](../../lore/harpers.md).
 
 Reached outskirts of village. Disturbing sounds echo throughout the shadows. Must evade pursuit.
 

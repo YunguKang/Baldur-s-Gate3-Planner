@@ -17,12 +17,12 @@ uids:
 
 # Grimoire Bound in Imp Skin
 
-Grimoire Bound in Imp Skin is a book of the Spells to Hell. Opens the way to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+Grimoire Bound in Imp Skin is a book of the Spells to Hell. Opens the way to the [House of Hope](../../locations/house-of-hope.md).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Helsik](https://bg3.wiki/wiki/Helsik)
+- [Books](../../lore/books.md)
+- Author: [Helsik](../../creatures/helsik.md)
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -30,13 +30,13 @@ Grimoire Bound in Imp Skin is a book of the Spells to Hell. Opens the way to the
 
 ## Where to find
 
-- Given by [Helsik](https://bg3.wiki/wiki/Helsik) in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee)
+- Given by [Helsik](../../creatures/helsik.md) in the [Devil's Fee](../../locations/devils-fee.md)
 
 ## Text
 
 INFERNAL TRANSPOSITION RITUAL
 
-LAYER: [Avernus](https://bg3.wiki/wiki/Avernus)
+LAYER: [Avernus](../../locations/avernus.md)
 
 BLOOD CIRCLE CONFIGURATION
 

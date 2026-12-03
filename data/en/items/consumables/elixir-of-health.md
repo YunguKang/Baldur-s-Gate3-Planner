@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Health
 
-**Elixir of Health** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)) that removes any disease and clears conditions such as Blinded, Paralysed, and Poisoned.
+**Elixir of Health** is a [Consumable](consumables.md) ([Potion](potions.md)) that removes any disease and clears conditions such as Blinded, Paralysed, and Poisoned.
 
 An effective cure-all for physical ailments.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -34,18 +34,18 @@ An effective cure-all for physical ailments.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Consume the potion:
-  - Neutralize all [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)).
-  - Cures [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
-  - Cures [Petrified](https://bg3.wiki/wiki/Petrified_(status_group)).
-  - Cures [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)).
+  - Neutralize all [Poisoned](../../conditions/technical/poisoned-status-group.md).
+  - Cures [Blinded](../../conditions/technical/blinded-status-group.md).
+  - Cures [Petrified](../../conditions/technical/petrified-status-group.md).
+  - Cures [Diseased](../../conditions/technical/diseased-status-group.md).
 
 ## Where to find
 
-- In [Gortash's](https://bg3.wiki/wiki/Gortash) safe at his office at [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) top floor at X: -34 Y: 203
+- In [Gortash's](../../creatures/enver-gortash.md) safe at his office at [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) top floor at X: -34 Y: 203
 
 ## Bugs
 
-- The potion erroneously cures any [Petrified](https://bg3.wiki/wiki/Petrified_(status_group)) condition rather than any [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) as mentioned on the tooltip. This is likely a bug as it differs from the standard Elixir of Health found in *Dungeons & Dragons 5th Edition*.
+- The potion erroneously cures any [Petrified](../../conditions/technical/petrified-status-group.md) condition rather than any [Paralyzed](../../conditions/technical/paralyzed-status-group.md) as mentioned on the tooltip. This is likely a bug as it differs from the standard Elixir of Health found in *Dungeons & Dragons 5th Edition*.

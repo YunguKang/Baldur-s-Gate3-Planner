@@ -17,7 +17,7 @@ uids:
 
 # Bloodied Note
 
-> Not to be confused with [Bloodied Note (Lower City)](https://bg3.wiki/wiki/Bloodied_Note_(Lower_City))
+> Not to be confused with [Bloodied Note (Lower City)](bloodied-note-lower-city.md)
 
 **Bloodied Note** was written by a tortured monk.
 
@@ -25,7 +25,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -34,10 +34,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the cell room of [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) at X: 1346 Y: -836
+- In the cell room of [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) at X: 1346 Y: -836
 
 ## Text
 
-[In blood-splattered capitals, a dying monk tortured by the [githyanki](https://bg3.wiki/wiki/Githyanki) begs [Lathander](https://bg3.wiki/wiki/Lathander) to turn his dawn-bright face to her, to dull her pain and kill her escort her on golden stairs to a place where her pain might seem worth it. She admits that she kept the secret of the [Blood of Lathander](https://bg3.wiki/wiki/Blood_of_Lathander) to herself despite her torment.]
+[In blood-splattered capitals, a dying monk tortured by the [githyanki](../../races/githyanki.md) begs [Lathander](../../creatures/lathander.md) to turn his dawn-bright face to her, to dull her pain and kill her escort her on golden stairs to a place where her pain might seem worth it. She admits that she kept the secret of the [Blood of Lathander](../../equipment/weapons/the-blood-of-lathander.md) to herself despite her torment.]
 
 LORD I HOPE I SERVED YOU WELL I HOPE THAT I DO I

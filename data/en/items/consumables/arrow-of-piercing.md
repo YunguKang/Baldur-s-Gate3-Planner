@@ -19,13 +19,13 @@ uids:
 
 # Arrow of Piercing
 
-**Arrow of Piercing** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+**Arrow of Piercing** is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Particularly handy when you're outnumbered, with your back against a wall.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -34,7 +34,7 @@ Particularly handy when you're outnumbered, with your back against a wall.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage
   - Range: 18 m (60 ft)
@@ -42,7 +42,7 @@ Particularly handy when you're outnumbered, with your back against a wall.
 
 ## Where to find
 
-- Carried by [Woyy](https://bg3.wiki/wiki/Woyy) at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -164 Y: -45
+- Carried by [Woyy](../../creatures/woyy.md) at the [Facemaker's Boutique](../../locations/facemakers-boutique.md) in the [Lower City](../../locations/lower-city.md) at X: -164 Y: -45
 
 ## Notes
 

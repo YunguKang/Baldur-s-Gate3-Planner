@@ -18,13 +18,13 @@ uids:
 
 # Netherese Briefs
 
-**Netherese Briefs** are common [underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Netherese Briefs** are common [underwear](../../equipment/other/camp-clothing.md).
 
 Energy crackles around these. Gale wouldn't... Surely he didn't enchant his...
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Energy crackles around these. Gale wouldn't... Surely he didn't enchant his...
 
 ## Where to find
 
-- [Gale's](https://bg3.wiki/wiki/Gale) starting underwear
+- [Gale's](../../creatures/gale.md) starting underwear
 
 ## Notes
 

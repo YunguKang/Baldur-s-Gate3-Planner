@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by a [Shadow-Cursed Pilgrim](https://bg3.wiki/wiki/Shadow-Cursed_Pilgrim) summoned while defending the [Shadow Crossing](https://bg3.wiki/wiki/Shadow_Crossing) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+- Carried by a [Shadow-Cursed Pilgrim](../../creatures/shadow-cursed-pilgrim.md) summoned while defending the [Shadow Crossing](../../world/shadow-crossing.md) during [Lift the Shadow Curse](../../quests/lift-the-shadow-curse.md)
 
 ## Text
 
@@ -52,7 +52,7 @@ Oh it could strip the body bare
 
 So filled the people with despair
 
-A [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) without a light
+A [Shadow Curse](../../lore/shadow-curse.md) without a light
 
 Yet she would kindle romance bright
 

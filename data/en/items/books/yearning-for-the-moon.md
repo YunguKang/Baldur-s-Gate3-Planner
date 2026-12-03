@@ -17,13 +17,13 @@ uids:
 
 # Yearning for the Moon
 
-Yearning for the Moon is a common [Book](https://bg3.wiki/wiki/Books).
+Yearning for the Moon is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside a Wooden Chest in a dilapidated hut in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield). X: 32 Y: -6
+- Inside a Wooden Chest in a dilapidated hut in the [Ruined Battlefield](../../locations/ruined-battlefield.md). X: 32 Y: -6
 
 ## Text
 
-So much has changed in our fair town. The moon used to shine so brightly here. We'd all stand out, our shoulders bared, our faces upturned, drinking in [her blessings](https://bg3.wiki/wiki/Sel%C3%BBne) like milk.
+So much has changed in our fair town. The moon used to shine so brightly here. We'd all stand out, our shoulders bared, our faces upturned, drinking in [her blessings](../../creatures/selune.md) like milk.
 
 Such darkness now. I must watch the moon in secret, from my window or late at night when the town's asleep. Sometimes I wonder if I'm the last sane person left in [Reithwin](https://bg3.wiki/wiki/Reithwin).

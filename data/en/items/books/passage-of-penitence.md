@@ -17,13 +17,13 @@ uids:
 
 # Passage of Penitence
 
-**Passage of Penitence** is a variation of [Household Prayer](https://bg3.wiki/wiki/Household_Prayer) with a second, darker verse.
+**Passage of Penitence** is a variation of [Household Prayer](household-prayer.md) with a second, darker verse.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,17 +31,17 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the stairs behind [Bareki](https://bg3.wiki/wiki/Bareki), near the Undercity Ruins [Waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) at X: -157 Y: 947
+- On the stairs behind [Bareki](../../creatures/bareki.md), near the Undercity Ruins [Waypoint](../../core-rules/ancient-sigil-circle.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md) at X: -157 Y: 947
 
 ## Text
 
 [A common religious passage often recited as a funeral blessing.]
 
-*[Lathander](https://bg3.wiki/wiki/Lathander) to light,*
+*[Lathander](../../creatures/lathander.md) to light,*
 
-*[Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) to guide,*
+*[Selûne](../../creatures/selune.md) to guide,*
 
-*[Kelemvor](https://bg3.wiki/wiki/Kelemvor) to judge,*
+*[Kelemvor](../../lore/deities.md) to judge,*
 
 *and passage provide.*
 

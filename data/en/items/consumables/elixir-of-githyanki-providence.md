@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Githyanki Providence
 
-Elixir of Githyanki Providence is a rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of an githyankis best qualities distilled into a bottle.
+Elixir of Githyanki Providence is a rare [Elixir](elixirs.md) made up of all of an githyankis best qualities distilled into a bottle.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,24 +33,24 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Upon consumption gain each only once until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest):
-  - [Misty Step](https://bg3.wiki/wiki/Misty_Step)
-  - [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
-  - [Blur](https://bg3.wiki/wiki/Blur)
+- Upon consumption gain each only once until your next [Long Rest](../../core-rules/resting.md):
+  - [Misty Step](../../spells/level-2/misty-step.md)
+  - [Enhance Leap](../../spells/level-1/enhance-leap.md)
+  - [Blur](../../spells/level-2/blur.md)
 
 ## Condition: Githyanki Providence
 
-**[Githyanki Providence](https://bg3.wiki/wiki/Githyanki_Providence)**
+**[Githyanki Providence](../../conditions/githyanki-providence.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- A mote of githyanki psionics allows the affected entity to cast [Misty Step](https://bg3.wiki/wiki/Misty_Step), [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap), and [Blur](https://bg3.wiki/wiki/Blur) once each until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- A mote of githyanki psionics allows the affected entity to cast [Misty Step](../../spells/level-2/misty-step.md), [Enhance Leap](../../spells/level-1/enhance-leap.md), and [Blur](../../spells/level-2/blur.md) once each until its next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for githyanki blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for githyanki blood
 
 ## Notes
 

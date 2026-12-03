@@ -49,16 +49,16 @@ Many [drow](../../races/drow.md) cultivate poisons with religious fervour. After
 
 ## Condition: Coated in Drow Poison
 
-**[Coated in Drow Poison](https://bg3.wiki/wiki/Coated_in_Drow_Poison)**
+**[Coated in Drow Poison](../../conditions/coated-in-drow-poison.md)**
 
 Duration: 10 turns
 
 - Targets must succeed a [DC](../../core-rules/dice-rolls.md) 13 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or become [Poisoned](../../conditions/poisoned.md) and fall [Asleep](../../conditions/sleeping.md).
-- On a successful save, targets receive [Inoculated: Drow Poison](https://bg3.wiki/wiki/Inoculated:_Drow_Poison) for 2 turns.
+- On a successful save, targets receive [Inoculated: Drow Poison](../../conditions/inoculated-drow-poison.md) for 2 turns.
 
 ## Area: Drow Poison Cloud
 
-**[Drow Poison Cloud](https://bg3.wiki/wiki/Drow_Poison_Cloud)**Duration: 1 turnAoE: 1 m (3 ft) Radius Chance to set Poisoned. Type: [Cloud](../../core-rules/areas.md) Condition: Stricken with Drow Poison **[Stricken with Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) • Affected entity is [Poisoned](../../conditions/poisoned.md) and has fallen [Asleep](../../conditions/sleeping.md).<br>• Lasts until affected entity has made a successful [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or takes damage.
+**[Drow Poison Cloud](../../core-rules/surfaces/drow-poison-cloud.md)**Duration: 1 turnAoE: 1 m (3 ft) Radius Chance to set Poisoned. Type: [Cloud](../../core-rules/areas.md) Condition: Stricken with Drow Poison **[Stricken with Drow Poison](../../conditions/stricken-with-drow-poison.md)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) • Affected entity is [Poisoned](../../conditions/poisoned.md) and has fallen [Asleep](../../conditions/sleeping.md).<br>• Lasts until affected entity has made a successful [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) or takes damage.
 
 ## Where to find
 

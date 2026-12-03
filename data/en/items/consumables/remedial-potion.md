@@ -53,4 +53,4 @@ A coveted restorative for the adventurer on their last legs.
 ## Notes
 
 - If the affected creature is in an area which causes one of the relevant conditions, the condition will be removed but then immediately re-applied, even in turn-based mode.
-- This potion removes any condition within the [Blinded](../../conditions/technical/blinded-status-group.md), [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Paralyzed](../../conditions/technical/paralyzed-status-group.md) status groups as well as [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition)).
+- This potion removes any condition within the [Blinded](../../conditions/technical/blinded-status-group.md), [Diseased](../../conditions/technical/diseased-status-group.md), [Poisoned](../../conditions/technical/poisoned-status-group.md), [Paralyzed](../../conditions/technical/paralyzed-status-group.md) status groups as well as [Colour Spray](../../conditions/colour-spray-condition.md).

@@ -17,13 +17,13 @@ uids:
 
 # A is for Azuth, and other Gods IX
 
-**A is for Azuth and other Gods IX** is part of a series of books about [deities](https://bg3.wiki/wiki/Deities).
+**A is for Azuth and other Gods IX** is part of a series of books about [deities](../../lore/deities.md).
 
 A collection of children's rhymes about the gods Milil, Myrkul, and Mystra.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ A collection of children's rhymes about the gods Milil, Myrkul, and Mystra.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 15 Y: 362
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Blighted Village](../../meta/blighted-village.md) at X: 15 Y: 362
 
 ## Text
 
@@ -45,7 +45,7 @@ Hear His call and sing along.
 
 Let His art be your salvation.
 
-[Myrkul](https://bg3.wiki/wiki/Myrkul) is the lord of death
+[Myrkul](../../creatures/myrkul.md) is the lord of death
 
 Of hopelessness and ending things
 
@@ -53,7 +53,7 @@ He'll come for all at their last breath
 
 Lords and peasants, crooks and kings
 
-[Mystra](https://bg3.wiki/wiki/Mystra), goddess of all mages--
+[Mystra](../../creatures/mystra.md), goddess of all mages--
 
 She provides and tends the weave.
 
@@ -65,9 +65,9 @@ All magic we from her receive.
 
 The other books of this series are:
 
-- [A is for Azuth, and other Gods I](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_I)
-- [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A is for Azuth, and other Gods VII](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VII)
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
+- [A is for Azuth, and other Gods I](a-is-for-azuth-and-other-gods-i.md)
+- [A is for Azuth, and other Gods II](a-is-for-azuth-and-other-gods-ii.md)
+- [A is for Azuth, and other Gods III](a-is-for-azuth-and-other-gods-iii.md)
+- [A is for Azuth, and other Gods VI](a-is-for-azuth-and-other-gods-vi.md)
+- [A is for Azuth, and other Gods VII](a-is-for-azuth-and-other-gods-vii.md)
+- [A is for Azuth, and other Gods XI](a-is-for-azuth-and-other-gods-xi.md)

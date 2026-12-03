@@ -18,13 +18,13 @@ uids:
 
 # The Path to Karsus
 
-A [note](https://bg3.wiki/wiki/Notes) used for the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault).
+A [note](../../lore/notes.md) used for the [Sorcerous Vault](../../locations/sorcerous-vault.md).
 
 A hand-written note, mysterious in its intention.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -33,7 +33,7 @@ A hand-written note, mysterious in its intention.
 
 ## Where to find
 
-- On a rosewood desk in the western room on the first floor of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) at X: -11 Y: -95
+- On a rosewood desk in the western room on the first floor of [Sorcerous Sundries](../../locations/sorcerous-sundries.md) at X: -11 Y: -95
 
 ## Text
 

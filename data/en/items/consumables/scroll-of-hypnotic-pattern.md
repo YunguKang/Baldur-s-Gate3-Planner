@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Hypnotic Pattern
 
-Scroll of Hypnotic Pattern is a single-use scroll that allows the user to cast [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) as an action.
+Scroll of Hypnotic Pattern is a single-use scroll that allows the user to cast [Hypnotic Pattern](../../spells/level-3/hypnotic-pattern.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,22 +31,22 @@ Scroll of Hypnotic Pattern is a single-use scroll that allows the user to cast [
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Hypnotised](https://bg3.wiki/wiki/Hypnotised)
+- Inflicts [Hypnotised](../../conditions/hypnotised.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Condition: Hypnotised
 
-**[Hypnotised](https://bg3.wiki/wiki/Hypnotised)**
+**[Hypnotised](../../conditions/hypnotised.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Removed by taking damage, being [Shoved](https://bg3.wiki/wiki/Shove), or [Helped](https://bg3.wiki/wiki/Help).
+- Can't [Move](../../core-rules/resources.md) or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
+- Removed by taking damage, being [Shoved](../../features/actions/shove.md), or [Helped](../../features/actions/help.md).
 
 ## Where to find
 

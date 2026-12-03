@@ -17,14 +17,14 @@ uids:
 
 # Control Centre Guards
 
-**Control Centre Guards** is a log book written by [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives).
+**Control Centre Guards** is a log book written by [Hahns Rives](../../creatures/hahns-rives.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives)
+- [Books](../../lore/books.md)
+- Author: [Hahns Rives](../../creatures/hahns-rives.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the Control Centre of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), on a table to the north at X: -1950 Y: 227
+- In the Control Centre of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), on a table to the north at X: -1950 Y: 227
 
 ## Text
 
-Now that the [Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) is operational, there is no more reason to maintain [Banite](https://bg3.wiki/wiki/Bane_(deity)) guards in the Control Centre - in fact, it would be needlessly dangerous. The [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) will handle guard duty in the Centre henceforth. Stay out.
+Now that the [Titan](../../creatures/steel-watcher-titan.md) is operational, there is no more reason to maintain [Banite](../../creatures/bane-deity.md) guards in the Control Centre - in fact, it would be needlessly dangerous. The [Steel Watchers](../../races/steel-watcher.md) will handle guard duty in the Centre henceforth. Stay out.
 
 Black Gauntlet Rives

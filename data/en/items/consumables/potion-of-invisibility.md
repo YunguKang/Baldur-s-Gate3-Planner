@@ -57,7 +57,7 @@ Invisibility ends early if the invisible entity attacks, casts another spell, in
 
 - Sold by various [merchants](../../core-rules/traders.md) throughout the game (provided the player character is of high enough level, often 6+), including:
   - [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Druid Grove](../../locations/emerald-grove.md) or the [Riverside Teahouse](../../locations/sunlit-wetlands.md)
-  - [Brem](https://bg3.wiki/wiki/Brem) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
-  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../unsorted/ebonlake-grotto.md)
+  - [Brem](../../creatures/brem.md) in the [Zhentarim Hideout](../../locations/zhentarim-basement.md)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) in the [Myconid Colony](../../locations/ebonlake-grotto.md)
   - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) or on the main floor or [Moonrise Towers](../../locations/moonrise-towers.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Imp Patagium](../other/ashes-of-imp-patagium.md) (procured from [Imp Patagium](../other/imp-patagium.md)) and any [Essence](../../core-rules/alchemy.md)

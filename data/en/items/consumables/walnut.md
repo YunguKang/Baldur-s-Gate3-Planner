@@ -17,14 +17,14 @@ uids:
 
 # Walnut
 
-**Walnut** is a common [Food](https://bg3.wiki/wiki/Camp_Supplies#Food) item.
+**Walnut** is a common [Food](camp-supplies.md) item.
 
 The cautionary tale of [Dennon Nosmile](https://forgottenrealms.fandom.com/wiki/Dennon_Nosmile) warns every eager young halfing on the Sword Coast against cracking walnut shells with their teeth.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 2
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 2
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -33,4 +33,4 @@ The cautionary tale of [Dennon Nosmile](https://forgottenrealms.fandom.com/wiki/
 
 ## Where to find
 
-In various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+In various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

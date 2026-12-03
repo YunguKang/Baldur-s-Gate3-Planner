@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Radiant Resistance
 
-Elixir of Radiant Resistance is a common [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Radiant](https://bg3.wiki/wiki/Radiant) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Radiant Resistance is a common [Elixir](elixirs.md) that grants [Radiant](../../core-rules/damage-types/radiant.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 There's a hint of brimstone to this bubbling brew.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -34,27 +34,27 @@ There's a hint of brimstone to this bubbling brew.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Consume the elixir to gain [resistance](../../core-rules/resistances.md) to [Radiant](../../core-rules/damage-types/radiant.md) damage.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [resistance](https://bg3.wiki/wiki/Resistance) to [Radiant](https://bg3.wiki/wiki/Radiant) damage for all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [resistance](../../core-rules/resistances.md) to [Radiant](../../core-rules/damage-types/radiant.md) damage for all creatures in a small 1 m (3 ft) radius.
 - Replaces effects of other elixirs when applied this way as well.
 
 ## Condition: Radiant Resistance
 
-**[Radiant Resistance](https://bg3.wiki/wiki/Radiant_Resistance)**
+**[Radiant Resistance](../../conditions/radiant-resistance.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [Resistant](../../core-rules/resistances.md) to [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Where to find
 
-- Sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 9*
+- Sold by any merchant that has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 9*
 - Sold by:
-  - [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
-  - [Griska](https://bg3.wiki/wiki/Griska)
+  - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
+  - [Griska](../../creatures/griska.md)

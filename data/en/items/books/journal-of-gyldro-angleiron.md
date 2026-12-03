@@ -17,14 +17,14 @@ uids:
 
 # Journal of Gyldro Angleiron
 
-[Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron) describes his encounters with infernal weapons.
+[Gyldro Angleiron](../../creatures/gyldro-angleiron.md) describes his encounters with infernal weapons.
 
 Gyldro Angleiron's journal.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron)
+- [Books](../../lore/books.md)
+- Author: [Gyldro Angleiron](../../creatures/gyldro-angleiron.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ Gyldro Angleiron's journal.
 
 ## Where to find
 
-- In the [The Rivington General](https://bg3.wiki/wiki/Rivington_General) at X: 7 Y: -60
+- In the [The Rivington General](../../locations/rivington-general.md) at X: 7 Y: -60
 
 ## Text
 
-It's been almost fifteen years since I bought this forge from old Gossoon, and in that time I thought I'd seen everything, but I was wrong. The scimitar that [Rivington](https://bg3.wiki/wiki/Rivington) Rat brought in yesterday is the third weapon made of [infernal iron](https://bg3.wiki/wiki/Infernal_Iron) I've purchased in the last month - the only infernal weapons I've seen since I've been here! Of course, I sold them all pronto, probably getting less than I might have if I was willing to sit on them for a while, but that's something I am NOT willing to do. Mama Angleiron didn't raise any fools.
+It's been almost fifteen years since I bought this forge from old Gossoon, and in that time I thought I'd seen everything, but I was wrong. The scimitar that [Rivington](../../locations/rivington.md) Rat brought in yesterday is the third weapon made of [infernal iron](../other/infernal-iron.md) I've purchased in the last month - the only infernal weapons I've seen since I've been here! Of course, I sold them all pronto, probably getting less than I might have if I was willing to sit on them for a while, but that's something I am NOT willing to do. Mama Angleiron didn't raise any fools.
 
 But still, I have to wonder: Where are these diabolic weapons coming from?

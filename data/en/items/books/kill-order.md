@@ -17,14 +17,14 @@ uids:
 
 # Kill Order
 
-**Kill Order** is an order from [Orin](https://bg3.wiki/wiki/Orin) to kill [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Kill Order** is an order from [Orin](../../creatures/orin.md) to kill [Jaheira](../../creatures/jaheira.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Harper Chelvin](https://bg3.wiki/wiki/Chelvin) at [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe)
+- Carried by [Harper Chelvin](../../creatures/chelvin.md) at [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md)
 
 ## Text
 

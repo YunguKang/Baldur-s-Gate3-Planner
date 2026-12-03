@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Dragonborn Prowess: Fire
 
-Elixir of Dragonborn Prowess: Fire is a unique rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of a fire dragonborn's best qualities distilled into a bottle.
+Elixir of Dragonborn Prowess: Fire is a unique rare [Elixir](elixirs.md) made up of all of a fire dragonborn's best qualities distilled into a bottle.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,24 +33,24 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Upon consumption gain:
   - Advantage on Intimidation and Persuasion Checks
   - Resistance to Fire damage
-  - Can cast [Fireball](https://bg3.wiki/wiki/Fireball) once until next [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+  - Can cast [Fireball](../../spells/level-3/fireball.md) once until next [Long Rest](../../core-rules/resting.md)
 
 ## Condition: Draconic Prowess: Fire
 
-**[Draconic Prowess: Fire](https://bg3.wiki/wiki/Draconic_Prowess:_Fire)**
+**[Draconic Prowess: Fire](../../conditions/draconic-prowess-fire.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [checks](https://bg3.wiki/wiki/Ability_Check), [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage, and can use [Fireball](https://bg3.wiki/wiki/Fireball) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../../core-rules/advantage.md) on Intimidation and Persuasion [checks](../../core-rules/abilities.md), [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage, and can use [Fireball](../../spells/level-3/fireball.md) once until its next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for [brass](https://bg3.wiki/wiki/Brass_Dragonborn), [gold](https://bg3.wiki/wiki/Gold_Dragonborn) or [red](https://bg3.wiki/wiki/Red_Dragonborn) [dragonborn](https://bg3.wiki/wiki/Dragonborn) blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for [brass](https://bg3.wiki/wiki/Brass_Dragonborn), [gold](https://bg3.wiki/wiki/Gold_Dragonborn) or [red](https://bg3.wiki/wiki/Red_Dragonborn) [dragonborn](../../races/dragonborn.md) blood
 
 ## Notes
 

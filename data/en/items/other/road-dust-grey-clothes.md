@@ -20,13 +20,13 @@ uids:
 
 # Road-Dust Grey Clothes
 
-**Road-Dust Grey Clothes** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Road-Dust Grey Clothes** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Grey with accumulated road dust, these clothes are nothing special.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 8 gp
@@ -38,4 +38,4 @@ Grey with accumulated road dust, these clothes are nothing special.
 
 ## Notes
 
-- This item is visually identical to [Rustic Dark Outfit](https://bg3.wiki/wiki/Rustic_Dark_Outfit).
+- This item is visually identical to [Rustic Dark Outfit](rustic-dark-outfit.md).

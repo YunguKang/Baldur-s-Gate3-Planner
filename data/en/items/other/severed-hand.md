@@ -14,13 +14,13 @@ wiki_categories:
 
 # Severed Hand
 
-**Severed Hand** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Hand** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The few remaining fingers on this hand have grown pallid, cold, and stiff.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -28,4 +28,4 @@ The few remaining fingers on this hand have grown pallid, cold, and stiff.
 ## Where to find
 
 - Found throughout the game as set-dressing and random loot.
-- In [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) on the table.
+- In [Worg Pens](../../locations/worg-pens.md) on the table.

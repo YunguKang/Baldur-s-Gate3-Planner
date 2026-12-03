@@ -17,14 +17,14 @@ uids:
 
 # SOUPS OF THE REALMS BY BROTHER DONNICK
 
-**SOUPS OF THE REALMS BY BROTHER DONNICK** contains recipes for dippin' soup and potato chowder. This book was written by [Donnick](https://bg3.wiki/wiki/Donnick), a cook who works in [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**SOUPS OF THE REALMS BY BROTHER DONNICK** contains recipes for dippin' soup and potato chowder. This book was written by [Donnick](../../creatures/donnick.md), a cook who works in [Open Hand Temple](../../locations/open-hand-temple.md).
 
 Oil stained pages and the musty smell of kitchen-damp mark this frequently consulted recipe book.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Donnick](https://bg3.wiki/wiki/Donnick)
+- [Books](../../lore/books.md)
+- Author: [Donnick](../../creatures/donnick.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ Oil stained pages and the musty smell of kitchen-damp mark this frequently consu
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -43 Y: 6
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -43 Y: 6
 
 ## Text
 

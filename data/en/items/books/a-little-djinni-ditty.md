@@ -17,14 +17,14 @@ uids:
 
 # A Little Djinni Ditty
 
-**A Little Djinni Ditty** is a poem written by the djinni, [Yafeu](https://bg3.wiki/wiki/Yafeu).
+**A Little Djinni Ditty** is a poem written by the djinni, [Yafeu](../../creatures/yafeu.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Yafeu](https://bg3.wiki/wiki/Yafeu)
+- [Books](../../lore/books.md)
+- Author: [Yafeu](../../creatures/yafeu.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault), inside the djinni's lamp
+- In the [Sorcerous Vault](../../locations/sorcerous-vault.md), inside the djinni's lamp
 
 ## Text
 

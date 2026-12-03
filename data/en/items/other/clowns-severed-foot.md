@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Foot
 
-Clown's Severed Foot is a [quest](https://bg3.wiki/wiki/Quest) item
+Clown's Severed Foot is a [quest](../../quests/quests.md) item
 
 A foot, bruised and bloody, flaked with clown makeup and garbed in the pastels of the circus.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -30,9 +30,9 @@ A foot, bruised and bloody, flaked with clown makeup and garbed in the pastels o
 
 ## Where to find
 
-- On the corpse of [Winslow Reginol](https://bg3.wiki/wiki/Winslow_Reginol) in the basement of [Rainforest's Home](https://bg3.wiki/wiki/Rainforest%27s_Home) at X: -93 Y: -109
+- On the corpse of [Winslow Reginol](../../creatures/winslow-reginol.md) in the basement of [Rainforest's Home](../../locations/rainforests-home.md) at X: -93 Y: -109
 
 ## Notes
 
 - Rainforest's Home is located west of Beehive General Goods and South East of The Blushing Mermaid.
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).

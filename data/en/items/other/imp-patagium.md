@@ -33,8 +33,8 @@ A red membrance that once spanned an imp's wings. Up close, you can see tiny bla
 
 Sold by:[1]
 
-- [Sticky Dondo](https://bg3.wiki/wiki/Sticky_Dondo) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) at X: -18 Y: 755
-- [Voiceless Penitent Bareki](https://bg3.wiki/wiki/Bareki) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -150 Y: 936
+- [Sticky Dondo](../../creatures/sticky-dondo.md) in the [Guildhall](../../locations/guildhall.md) at X: -18 Y: 755
+- [Voiceless Penitent Bareki](../../creatures/bareki.md) in the [Undercity Ruins](../../locations/undercity-ruins.md) at X: -150 Y: 936
 
 ## Notes and references
 

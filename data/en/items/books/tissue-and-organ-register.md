@@ -17,14 +17,14 @@ uids:
 
 # Tissue and Organ Register
 
-**Tissue and Organ Register** is a mundane, nonmagical [Note](https://bg3.wiki/wiki/Notes).
+**Tissue and Organ Register** is a mundane, nonmagical [Note](../../lore/notes.md).
 
 A surgeon's list of donor materials, and a personal lament.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp

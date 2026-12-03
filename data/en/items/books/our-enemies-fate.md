@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by a skeleton in [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) at X: 61 Y: 1044
+- Carried by a skeleton in [Bhaal Temple](../../locations/bhaal-temple.md) at X: 61 Y: 1044
 
 ## Text
 
-Here lies [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) Manip Antyra Thorpe, who thought to interfere with an unholy ritual murder in Harbourview Park. Her body will lie here until every scrap of flesh has been picked clean by corpse beetles. Thus shall we serve all who meddle in the bloody business of [Bhaal](https://bg3.wiki/wiki/Bhaal).
+Here lies [Flaming Fist](../../lore/flaming-fist.md) Manip Antyra Thorpe, who thought to interfere with an unholy ritual murder in Harbourview Park. Her body will lie here until every scrap of flesh has been picked clean by corpse beetles. Thus shall we serve all who meddle in the bloody business of [Bhaal](../../creatures/bhaal.md).

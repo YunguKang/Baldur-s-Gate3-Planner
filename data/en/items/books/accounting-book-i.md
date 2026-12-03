@@ -17,14 +17,14 @@ uids:
 
 # Accounting Book - I
 
-**Accounting Book - I** is the log that [Cashier Stivvo](https://bg3.wiki/wiki/Stivvo) is writing into.
+**Accounting Book - I** is the log that [Cashier Stivvo](../../creatures/stivvo.md) is writing into.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Stivvo](https://bg3.wiki/wiki/Stivvo)
+- [Books](../../lore/books.md)
+- Author: [Stivvo](../../creatures/stivvo.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the desk in front of Cashier Stivvo in the [Counting House](https://bg3.wiki/wiki/Counting_House) at X: -107 Y: -181
+- On the desk in front of Cashier Stivvo in the [Counting House](../../locations/the-counting-house.md) at X: -107 Y: -181
 
 ## Text
 
@@ -40,12 +40,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 - Gorus Elgin - Safe 2 - Twice visited
 
-- [Derryth](https://bg3.wiki/wiki/Derryth_Bonecloak) & [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) - Safe 3 - Once visited
+- [Derryth](../../creatures/derryth-bonecloak.md) & [Baelen Bonecloak](../../creatures/baelen-bonecloak.md) - Safe 3 - Once visited
 
 - Safe 4 - Empty -
 
 ## Notes
 
 - See also:
-  - [Accounting Book - II](https://bg3.wiki/wiki/Accounting_Book_-_II)
-  - [Accounting Book - III](https://bg3.wiki/wiki/Accounting_Book_-_III)
+  - [Accounting Book - II](accounting-book-ii.md)
+  - [Accounting Book - III](accounting-book-iii.md)

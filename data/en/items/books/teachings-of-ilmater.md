@@ -16,13 +16,13 @@ uids:
 
 # Teachings of Ilmater
 
-This text contains additional information on [Ilmater](https://bg3.wiki/wiki/Ilmater).
+This text contains additional information on [Ilmater](../../creatures/ilmater.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -30,8 +30,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) at X: 8 Y: -1019
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- On a bookshelf in the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) at X: 8 Y: -1019
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 

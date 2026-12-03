@@ -17,13 +17,13 @@ uids:
 
 # Selûnite Prayer Book
 
-**Selûnite Prayer Book** is a book of psalms and prayers dedicated to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+**Selûnite Prayer Book** is a book of psalms and prayers dedicated to [Selûne](../../creatures/selune.md).
 
 Pages of worshipful psalms and prayers dedicated to the Lady of Silver.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Selûne](https://bg3.wiki/wiki/Church_of_Sel%C3%BBne)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ Pages of worshipful psalms and prayers dedicated to the Lady of Silver.
 
 ## Where to find
 
-- Next to the Selûnite shrine under [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-- On a shelf in the Seized Goods section upstairs of [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) X: -127 Y: -77
+- Next to the Selûnite shrine under [Last Light Inn](../../locations/last-light-inn.md)
+- On a shelf in the Seized Goods section upstairs of [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) X: -127 Y: -77
 
 ## Text
 
@@ -63,4 +63,4 @@ And sooth our souls with softest starglow.
 
 ## Notes
 
-- Upon reading this book, [Shadowheart](https://bg3.wiki/wiki/Shadowheart) sarcastically comments, *"Moonlight, guidance, "tides"... how fascinating. consider me converted, Selûne."*
+- Upon reading this book, [Shadowheart](../../creatures/shadowheart.md) sarcastically comments, *"Moonlight, guidance, "tides"... how fascinating. consider me converted, Selûne."*

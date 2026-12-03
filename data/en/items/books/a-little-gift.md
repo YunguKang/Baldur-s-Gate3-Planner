@@ -17,14 +17,14 @@ uids:
 
 # A Little Gift
 
-**A Little Gift** is a note which encourages [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) to make good use of an opportunity.
+**A Little Gift** is a note which encourages [Flaming Fist](../../lore/flaming-fist.md) [Marcus](../../creatures/marcus-falgor.md) to make good use of an opportunity.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Notes](../../lore/notes.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the first floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -126 Y: -195
+- On the first floor of [Moonrise Towers](../../locations/moonrise-towers.md) at X: -126 Y: -195
 
 ## Text
 
-Marcus - I assume no explanation is needed for just how rare these appendages are, and I trust you shall make good use of them. You have a golden opportunity to please the [General](https://bg3.wiki/wiki/Ketheric_Thorm). **Do not squander it.** Access to the unwilling donor has proven difficult since the harvesting, but if I am afforded the opportunity, I shall pass along your gratitude.
+Marcus - I assume no explanation is needed for just how rare these appendages are, and I trust you shall make good use of them. You have a golden opportunity to please the [General](../../creatures/ketheric-thorm.md). **Do not squander it.** Access to the unwilling donor has proven difficult since the harvesting, but if I am afforded the opportunity, I shall pass along your gratitude.
 
 B.

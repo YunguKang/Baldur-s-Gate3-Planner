@@ -18,13 +18,13 @@ uids:
 
 # Moonrise Diagram
 
-**Moonrise Diagram** is a carefully-drawn diagram of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+**Moonrise Diagram** is a carefully-drawn diagram of [Moonrise Towers](../../locations/moonrise-towers.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a table in the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason%27s_Guild#Mason's_Guild_Basement) at X: 122 Y: -737
+- On a table in the [Mason's Guild Basement](../../locations/masons-guild.md) at X: 122 Y: -737
 
 ## Text
 

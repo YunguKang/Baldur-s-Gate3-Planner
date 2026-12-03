@@ -18,13 +18,13 @@ uids:
 
 # Dye Remover
 
-**Dye Remover** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be combined with an equipment item that was dyed to restore its original colours.
+**Dye Remover** is a [consumable](../consumables/consumables.md) item that can be combined with an equipment item that was dyed to restore its original colours.
 
 Using a universal solvent and a secret recipe coined by a hedge witch long ago, this dye remover just wipes those pesky colours right out.
 
 ## Properties
 
-- [Dyes](https://bg3.wiki/wiki/Dyes)
+- [Dyes](../../core-rules/dyes.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -34,11 +34,11 @@ Using a universal solvent and a secret recipe coined by a hedge witch long ago, 
 
 ## Where to find
 
-- Sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
-  - [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-  - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-  - [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) on the ground floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique)
+- Sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
+  - [Arron](../../creatures/arron.md) in the [Emerald Grove](../../locations/emerald-grove.md)
+  - [Barcus Wroot](../../creatures/barcus-wroot.md) in the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Araj Oblodra](../../creatures/araj-oblodra.md) on the ground floor of [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Figaro Pennygood](../../creatures/figaro-pennygood.md) at the [Facemaker's Boutique](../../locations/facemakers-boutique.md)
 
 ## 3D Preview
 

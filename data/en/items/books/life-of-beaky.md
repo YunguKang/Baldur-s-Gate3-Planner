@@ -17,14 +17,14 @@ uids:
 
 # Life of Beaky
 
-**Life of Beaky** is a [Book](https://bg3.wiki/wiki/Books) praising Beaky, the oldest pigeon in the [Post House](https://bg3.wiki/wiki/Sword_Coast_Couriers).
+**Life of Beaky** is a [Book](../../lore/books.md) praising Beaky, the oldest pigeon in the [Post House](../../locations/sword-coast-couriers.md).
 
 An account of the life of Beaky, the oldest pigeon on the Post House.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Danzo Arkwright](https://bg3.wiki/wiki/Danzo_Arkwright)
+- [Books](../../lore/books.md)
+- Author: [Danzo Arkwright](../../creatures/danzo-arkwright.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ An account of the life of Beaky, the oldest pigeon on the Post House.
 
 ## Where to find
 
-- In the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 26 Y: 16
+- In the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 26 Y: 16
 
 ## Text
 

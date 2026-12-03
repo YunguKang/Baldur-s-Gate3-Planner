@@ -17,13 +17,13 @@ uids:
 
 # Legal Notes
 
-**Legal Notes** is a book found in [High Hall](https://bg3.wiki/wiki/High_Hall).
+**Legal Notes** is a book found in [High Hall](../../locations/high-hall.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Near a dead noble in the [High Hall](https://bg3.wiki/wiki/High_Hall) courtyard at X: 324 Y: 84
+- Near a dead noble in the [High Hall](../../locations/high-hall.md) courtyard at X: 324 Y: 84
 
 ## Text
 
 Case 18352
 
-Case Summary Issue: Whether firework-seller [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) is permitted to obtain an official smokepowder license per order 14(a)(iii) in Part 7 of the Dangereous Goods Act.
+Case Summary Issue: Whether firework-seller [Avery Sonshal](../../creatures/avery-sonshal.md) is permitted to obtain an official smokepowder license per order 14(a)(iii) in Part 7 of the Dangereous Goods Act.
 
 Ruling: Pending official review

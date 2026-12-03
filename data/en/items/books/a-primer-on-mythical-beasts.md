@@ -23,7 +23,7 @@ This thick, gold-trimmed tome is embossed with decorative outlines of fantastica
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This thick, gold-trimmed tome is embossed with decorative outlines of fantastica
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On a stone bench in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) at X: 263 Y: 503
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On a stone bench in the [Sacred Pool](../../locations/sacred-pool.md) at X: 263 Y: 503
 
 ## Text
 

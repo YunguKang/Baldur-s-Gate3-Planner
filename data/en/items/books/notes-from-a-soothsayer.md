@@ -23,7 +23,7 @@ Embossed with a unique personal seal in the Waterdhavian style, this book's auth
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Jeraldine Haverlowe
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ Embossed with a unique personal seal in the Waterdhavian style, this book's auth
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple) at X: 399 Y: 31
-- In a bookshelf in the back office of the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) at X: 310 Y: -171
-- In a row of books in the [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) at X: -95 Y: -80
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Defiled Temple](../../locations/defiled-temple.md) at X: 399 Y: 31
+- In a bookshelf in the back office of the [Zhentarim Basement](../../locations/zhentarim-basement.md) at X: 310 Y: -171
+- In a row of books in the [Crimson Draughts](../../locations/crimson-draughts.md) at X: -95 Y: -80
 
 ## Text
 
@@ -75,4 +75,4 @@ And I tell you, it was so.
 
 ## Notes
 
-- The creature encountered by the young nobleman was a [githyanki](https://bg3.wiki/wiki/Githyanki) wielding a [silver sword](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane).
+- The creature encountered by the young nobleman was a [githyanki](../../races/githyanki.md) wielding a [silver sword](../../equipment/weapons/silver-sword-of-the-astral-plane.md).

@@ -17,13 +17,13 @@ uids:
 
 # Adamantine Slag
 
-An **Adamantine Slag** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous#Clutter) Item. Not to be confused with [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore), which is used by the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) to create weapons and armour.
+An **Adamantine Slag** is a common [Miscellaneous](miscellaneous.md) Item. Not to be confused with [Mithral Ore](../consumables/mithral-ore.md), which is used by the [Adamantine Forge](../../locations/adamantine-forge-location.md) to create weapons and armour.
 
 A remnant of adamantine - a metal of old used to make legendary weapons and armour. It is too small and damaged to be of any kind of use.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0 kg (0 lb)
 - Price: 1 gp
@@ -31,5 +31,5 @@ A remnant of adamantine - a metal of old used to make legendary weapons and armo
 
 ## Where to find
 
-- In [Grymforge](https://bg3.wiki/wiki/Grymforge), obtained from [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall) abusing [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) to break a wall to [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)
+- In [Grymforge](../../locations/grymforge.md), obtained from [Herdmaster Skarjall](../../creatures/skarjall.md) abusing [Deep Rothé](../../creatures/deep-rothe.md) to break a wall to [Get Past the Rubble](../../quests/get-past-the-rubble.md)
 - In a pouch near the entrance of the wall

@@ -34,7 +34,7 @@ This sticky, greying mass exudes a slightly sweet, putrid odor.
 
 The wearer of this item gains:
 
-- **[Conjure Us](https://bg3.wiki/wiki/Conjure_Us) (Action)**: Conjure [Us](../../creatures/us.md) to fight by your side. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Conjure Us](../../spells/level-0/conjure-us.md) (Action)**: Conjure [Us](../../creatures/us.md) to fight by your side. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Where to find
 
@@ -42,5 +42,5 @@ The wearer of this item gains:
 
 ## Notes
 
-- If freed during the [Prologue](../../quests/escape-the-nautiloid.md), Us can be found locked in a cage by [Chop](https://bg3.wiki/wiki/Chop), in the Mind Flayer Colony. If freed from the cage, this item is spawned into the inventory of the interacting party member.
+- If freed during the [Prologue](../../quests/escape-the-nautiloid.md), Us can be found locked in a cage by [Chop](../../creatures/chop.md), in the Mind Flayer Colony. If freed from the cage, this item is spawned into the inventory of the interacting party member.
 - This item can only be used once per [Short Rest](../../core-rules/resting.md).

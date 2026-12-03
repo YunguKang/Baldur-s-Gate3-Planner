@@ -22,13 +22,13 @@ uids:
 
 # Transport Barrel
 
-A **Transport Barrel** is a special type of [container](https://bg3.wiki/wiki/Container) that can be thrown by an [Ogre Brute](https://bg3.wiki/wiki/Ogre_Brute) to transport a goblin past defences.
+A **Transport Barrel** is a special type of [container](https://bg3.wiki/wiki/Container) that can be thrown by an [Ogre Brute](../../creatures/ogre-brute.md) to transport a goblin past defences.
 
 Unusually heavy. It seems to creak of its own accord.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 41 kg (82 lb)
 - Price: 1 gp

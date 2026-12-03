@@ -24,13 +24,13 @@ uids:
 
 # Travel-Worn Chest
 
-**Travel-Worn Chest** is a container that can be found during [Act One](https://bg3.wiki/wiki/Act_One).
+**Travel-Worn Chest** is a container that can be found during [Act One](../../quests/acts/act-one.md).
 
 One side of this wooden chest is buckled and cracked from rain.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -39,4 +39,4 @@ One side of this wooden chest is buckled and cracked from rain.
 
 ## Where to find
 
-- In the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at X: 233 Y: 549
+- In the [Emerald Grove](../../locations/emerald-grove.md) at X: 233 Y: 549

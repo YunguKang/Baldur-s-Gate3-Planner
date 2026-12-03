@@ -18,16 +18,16 @@ uids:
 
 # Parchment (Lower City)
 
-> This article is about the parchment in the [Lower City](https://bg3.wiki/wiki/Lower_City). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
+> This article is about the parchment in the [Lower City](../../locations/lower-city.md). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
 
-**Parchment (Lower City)** is an offer letter from [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion).
+**Parchment (Lower City)** is an offer letter from [Mystic Carrion](../../creatures/mystic-carrion.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Notes](../../lore/notes.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,7 +35,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a crate in the alley near the secret entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: 73 Y: -107
+- On a crate in the alley near the secret entrance to the [Guildhall](../../locations/guildhall.md) in the [Lower City](../../locations/lower-city.md) at X: 73 Y: -107
 
 ## Text
 
@@ -57,5 +57,5 @@ P.S. I'm sure one of your ilk will be familiar with the security measures I am r
 
 ## Notes
 
-- The note is aimed at Malghar Caldwel, whoms burned corpse can be found behind [Bruc and Pishe's Emporium](https://bg3.wiki/wiki/Bruc_and_Pishe%27s_Emporium)
-- The phrase 'Secreta Mortuorum' will allow access to [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion)
+- The note is aimed at Malghar Caldwel, whoms burned corpse can be found behind [Bruc and Pishe's Emporium](../../locations/bruc-and-pishes-emporium.md)
+- The phrase 'Secreta Mortuorum' will allow access to [Philgrave's Mansion](../../locations/philgraves-mansion.md)

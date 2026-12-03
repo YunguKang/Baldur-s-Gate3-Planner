@@ -20,13 +20,13 @@ uids:
 
 # Portrait of Ifan ben-Mezd
 
-**Portrait of Ifan ben-Mezd** is a [painting](https://bg3.wiki/wiki/Painting), and a [reference](https://bg3.wiki/wiki/Cultural_references) to one of the playable characters from the Larian Studios game *Divinity: Original Sin II*, a former mercenary known as [Ifan ben-Mezd](https://dos2.wiki/wiki/Ifan_ben-Mezd).
+**Portrait of Ifan ben-Mezd** is a [painting](https://bg3.wiki/wiki/Painting), and a [reference](../../lore/cultural-references.md) to one of the playable characters from the Larian Studios game *Divinity: Original Sin II*, a former mercenary known as [Ifan ben-Mezd](https://dos2.wiki/wiki/Ifan_ben-Mezd).
 
 A glowering mercenary occupies this portrait - the artist has rendered his pained yet compassionate gaze in devastating detail.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1.05 kg (2.1 lb)
 - Price: 35 gp
@@ -34,14 +34,14 @@ A glowering mercenary occupies this portrait - the artist has rendered his paine
 
 ## Where to find
 
-- On the rooftop above [Lump the Enlightened](https://bg3.wiki/wiki/Lump) in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: 19 Y: 362
+- On the rooftop above [Lump the Enlightened](../../creatures/lump.md) in the [Blighted Village](../../meta/blighted-village.md) at X: 19 Y: 362
 
 ## Notes
 
-- This item is only available if the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade) was purchased.
+- This item is only available if the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md) was purchased.
 - This item is part of series of paintings which depict characters of *Divinity: Original Sin II*:
-  - [Portrait of Fane](https://bg3.wiki/wiki/Portrait_of_Fane)
-  - [Portrait of Lohse](https://bg3.wiki/wiki/Portrait_of_Lohse)
-  - [Portrait of Marcus Miles](https://bg3.wiki/wiki/Portrait_of_Marcus_Miles)
-  - [Portrait of Sebille Kaleran](https://bg3.wiki/wiki/Portrait_of_Sebille_Kaleran)
-  - [Portrait of the Red Prince](https://bg3.wiki/wiki/Portrait_of_the_Red_Prince)
+  - [Portrait of Fane](portrait-of-fane.md)
+  - [Portrait of Lohse](portrait-of-lohse.md)
+  - [Portrait of Marcus Miles](portrait-of-marcus-miles.md)
+  - [Portrait of Sebille Kaleran](portrait-of-sebille-kaleran.md)
+  - [Portrait of the Red Prince](portrait-of-the-red-prince.md)

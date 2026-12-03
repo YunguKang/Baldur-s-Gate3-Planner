@@ -18,7 +18,7 @@ uids:
 
 # Tadpole Elixir
 
-Tadpole Elixir is a rare [Elixir](elixirs.md) that grants [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) and [Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment).
+Tadpole Elixir is a rare [Elixir](elixirs.md) that grants [Psionic Weakening](../../conditions/psionic-weakening.md) and [Psionic Enrichment](../../conditions/psionic-enrichment.md).
 
 Stimulates the pineal gland in the brain, unlocking malevolent power.
 
@@ -33,11 +33,11 @@ Stimulates the pineal gland in the brain, unlocking malevolent power.
 
 ### Effect
 
-[Bonus Action](../../core-rules/resources.md) Grants [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) and [Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment) (after using an [Illithid power](../../features/illithid-powers/illithid-powers.md)).
+[Bonus Action](../../core-rules/resources.md) Grants [Psionic Weakening](../../conditions/psionic-weakening.md) and [Psionic Enrichment](../../conditions/psionic-enrichment.md) (after using an [Illithid power](../../features/illithid-powers/illithid-powers.md)).
 
 ## Condition: Psionic Weakening
 
-**[Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening)**
+**[Psionic Weakening](../../conditions/psionic-weakening.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -45,7 +45,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Psionic Enrichment
 
-**[Psionic Enrichment](https://bg3.wiki/wiki/Psionic_Enrichment)**
+**[Psionic Enrichment](../../conditions/psionic-enrichment.md)**
 
 Duration: 3 turns
 

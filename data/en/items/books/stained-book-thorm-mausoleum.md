@@ -17,14 +17,14 @@ uids:
 
 # Stained Book (Thorm Mausoleum)
 
-**Stained Book (Thorm Mausoleum)** contains a note from an unknown writer. However, based on the initial, the author may be [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Stained Book (Thorm Mausoleum)** contains a note from an unknown writer. However, based on the initial, the author may be [Balthazar](../../creatures/balthazar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the eastern chamber of the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) at X: -249 Y: -874
+- In the eastern chamber of the [Grand Mausoleum](../../locations/grand-mausoleum.md) at X: -249 Y: -874
 
 ## Text
 
 [A small note is squeezed onto the margins of a tome detailing necromantic rites.]
 
-General [Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) orders were clear: in order to find what lies beyond this mausoleum, one must walk in his own footsteps, deed by deed. 'From splendour, to tragedy, to infamy', as he put it.
+General [Thorm's](../../creatures/ketheric-thorm.md) orders were clear: in order to find what lies beyond this mausoleum, one must walk in his own footsteps, deed by deed. 'From splendour, to tragedy, to infamy', as he put it.
 
 B.

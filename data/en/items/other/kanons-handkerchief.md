@@ -14,17 +14,17 @@ wiki_categories:
 
 # Kanon's Handkerchief
 
-Kanon's Handkerchief is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+Kanon's Handkerchief is a common [Miscellaneous](miscellaneous.md) item in [Baldur's Gate 3](../../meta/baldurs-gate-3.md).
 
 Its owner frequently insisted he didn't need this hand-cut linen square, but his sister kept it to hand in case his allergies kicked up.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0 kg (0 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found on [Arka](https://bg3.wiki/wiki/Arka) in [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+Found on [Arka](../../creatures/arka.md) in [Emerald Grove](../../locations/emerald-grove.md)

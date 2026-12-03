@@ -18,7 +18,7 @@ uids:
 
 # Streamhopper Loafers
 
-**Streamhopper Loafers** are common [shoes](https://bg3.wiki/wiki/Camp_Clothing#Shoes).
+**Streamhopper Loafers** are common [shoes](../../equipment/other/camp-clothing.md).
 
 Traversing fast-paced bodies of water is a chore for all - apart from the fashionable folk clad in this footwear.
 

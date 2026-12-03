@@ -20,11 +20,11 @@ uids:
 
 # Infernal Marble
 
-Infernal Marble is a Story Item, used to access the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+Infernal Marble is a Story Item, used to access the [House of Hope](../../locations/house-of-hope.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -33,16 +33,16 @@ Infernal Marble is a Story Item, used to access the [House of Hope](https://bg3.
 
 ## Where to find
 
-- In the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee):
-  - Bought from or given by [Helsik](https://bg3.wiki/wiki/Helsik)
+- In the [Devil's Fee](../../locations/devils-fee.md):
+  - Bought from or given by [Helsik](../../creatures/helsik.md)
   - In an Opulent Chest upstairs in Helsik's room
   - In a Big Pot in the basement at X: 381 Y: 769
-- In a chest in [Orin's](https://bg3.wiki/wiki/Orin) room in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple)
+- In a chest in [Orin's](../../creatures/orin.md) room in the [Bhaal Temple](../../locations/bhaal-temple.md)
 
 ## Usage
 
-- One piece of Infernal Marble is needed for the ritual inside the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee#Upper_floor) to open the portal to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- One piece of Infernal Marble is needed for the ritual inside the [Devil's Fee](../../locations/devils-fee.md) to open the portal to the [House of Hope](../../locations/house-of-hope.md).
 
 ## Notes
 
-- The Infernal Marble in Orin's room is only obtainable when playing as the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge).[*verify*]
+- The Infernal Marble in Orin's room is only obtainable when playing as the [Dark Urge](../../creatures/the-dark-urge-origin.md).[*verify*]

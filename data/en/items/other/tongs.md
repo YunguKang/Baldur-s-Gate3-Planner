@@ -14,13 +14,13 @@ wiki_categories:
 
 # Tongs
 
-**Tongs** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item that can be sold for gold or bartered to a merchant.
+**Tongs** is a common [Miscellaneous](miscellaneous.md) Item that can be sold for gold or bartered to a merchant.
 
 These tongs are fire-scorched and pitted with rust.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp

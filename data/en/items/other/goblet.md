@@ -14,13 +14,13 @@ wiki_categories:
 
 # Goblet
 
-**Goblet** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item that can be sold for gold or bartered to a merchant.
+**Goblet** is a common [Miscellaneous](miscellaneous.md) Item that can be sold for gold or bartered to a merchant.
 
 Artlessly made from cheap materials, this goblet has likely held more grog than expensive wines.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 1 gp

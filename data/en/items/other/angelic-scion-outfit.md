@@ -20,13 +20,13 @@ uids:
 
 # Angelic Scion Outfit
 
-Angelic Scion Outfit is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing).
+Angelic Scion Outfit is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Golden vambraces and arm rings surmount this divine set
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 135 gp
@@ -34,4 +34,4 @@ Golden vambraces and arm rings surmount this divine set
 
 ## Where to find
 
-- Sold by [Figaro 'Facemaker' Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood), at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique), in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), close to the Baldur's Gate [waypoint](https://bg3.wiki/wiki/Waypoint)
+- Sold by [Figaro 'Facemaker' Pennygood](../../creatures/figaro-pennygood.md), at the [Facemaker's Boutique](../../locations/facemakers-boutique.md), in the [Lower City](../../locations/lower-city.md) of [Baldur's Gate](../../locations/baldurs-gate.md), close to the Baldur's Gate [waypoint](https://bg3.wiki/wiki/Waypoint)

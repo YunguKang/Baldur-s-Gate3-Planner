@@ -19,14 +19,14 @@ uids:
 
 # Unfinished Love Letter
 
-An unpleasantly-perfumed love letter to [Minthara](https://bg3.wiki/wiki/Minthara), written by a [goblin](https://bg3.wiki/wiki/Goblin). Named **Smelly Letter** before being read.
+An unpleasantly-perfumed love letter to [Minthara](../../creatures/minthara.md), written by a [goblin](../../races/goblin.md). Named **Smelly Letter** before being read.
 
 An unpleasantly-perfumed letter.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Klagga](https://bg3.wiki/wiki/Klagga)
+- [Notes](../../lore/notes.md)
+- Author: [Klagga](../../creatures/klagga.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,20 +35,20 @@ An unpleasantly-perfumed letter.
 
 ## Where to find
 
-- In the shrine behind the waterfall under the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) at X: -133 Y: 398
+- In the shrine behind the waterfall under the [Goblin Camp](../../locations/goblin-camp.md) at X: -133 Y: 398
 
 ## Text
 
-[This scrap of paper smells like [worg](https://bg3.wiki/wiki/Worg) piss. Most of the words are struck-through.]
+[This scrap of paper smells like [worg](../../creatures/worg.md) piss. Most of the words are struck-through.]
 
 Lovely Minthara,
 
-I ain't never been to the [Underdark](https://bg3.wiki/wiki/Underdark). [Grikka](https://bg3.wiki/wiki/Grikka) says there's beasties down there that make an [ogre](https://bg3.wiki/wiki/Ogre) look like a baby [gnome](https://bg3.wiki/wiki/Gnome), but I says if anythin' as lovely as you grows among all the tasty mushrooms down there it's the best place there ever was.
+I ain't never been to the [Underdark](../../locations/underdark.md). [Grikka](../../creatures/grikka.md) says there's beasties down there that make an [ogre](../../races/ogre.md) look like a baby [gnome](../../races/gnome.md), but I says if anythin' as lovely as you grows among all the tasty mushrooms down there it's the best place there ever was.
 
-[In larger text, the writer has scribbled across his own work: 'Do [drow](https://bg3.wiki/wiki/Drow) like being compared to mushrooms? Probably.']
+[In larger text, the writer has scribbled across his own work: 'Do [drow](../../races/drow.md) like being compared to mushrooms? Probably.']
 
 ## Notes
 
 - See also:
-  - [Love Letter Notes](https://bg3.wiki/wiki/Love_Letter_Notes)
-  - [Parchment (Goblin Camp)](https://bg3.wiki/wiki/Parchment_(Goblin_Camp))
+  - [Love Letter Notes](love-letter-notes.md)
+  - [Parchment (Goblin Camp)](parchment-goblin-camp.md)

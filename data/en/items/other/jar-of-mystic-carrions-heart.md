@@ -30,22 +30,22 @@ A canopic jar containing Mystic Carrion's unbeating heart. It radiates a powerfu
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 2 kg (4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Inside of [Thrumbo](https://bg3.wiki/wiki/Thrumbo)
-- In the basement of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion), if killing [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) and then long resting before destroying the heart
+- Inside of [Thrumbo](../../creatures/thrumbo.md)
+- In the basement of [Philgrave's Mansion](../../locations/philgraves-mansion.md), if killing [Mystic Carrion](../../creatures/mystic-carrion.md) and then long resting before destroying the heart
 
 ## Notes
 
-- After reading the book [Funerary Jar Form and Function](https://bg3.wiki/wiki/Funerary_Jar_Form_and_Function) found in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair), it can be expelled from [Thrumbo](https://bg3.wiki/wiki/Thrumbo) through a new dialogue option.
-- When destroyed, the jar explodes and deals 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), [DC](https://bg3.wiki/wiki/Difficulty_Class) 10, to halve) on 4 m (13 ft) radius.
-- If directly attacked and the attacker fails to destroy the jar, they take 5 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- After reading the book [Funerary Jar Form and Function](funerary-jar-form-and-function.md) found in the [Ancient Lair](../../locations/ancient-lair.md), it can be expelled from [Thrumbo](../../creatures/thrumbo.md) through a new dialogue option.
+- When destroyed, the jar explodes and deals 8d6 [Fire](../../core-rules/damage-types/fire.md) damage ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md), [DC](../../core-rules/dice-rolls.md) 10, to halve) on 4 m (13 ft) radius.
+- If directly attacked and the attacker fails to destroy the jar, they take 5 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 - See also:
-  - [Jar of Mystic Carrion's Brain](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Brain)
-  - [Jar of Mystic Carrion's Liver](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Liver)
-  - [Jar of Mystic Carrion's Lungs](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Lungs)
+  - [Jar of Mystic Carrion's Brain](jar-of-mystic-carrions-brain.md)
+  - [Jar of Mystic Carrion's Liver](jar-of-mystic-carrions-liver.md)
+  - [Jar of Mystic Carrion's Lungs](jar-of-mystic-carrions-lungs.md)

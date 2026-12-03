@@ -17,13 +17,13 @@ uids:
 
 # Plea of Rest
 
-**Plea of Rest** was written by a follower of [Ilmater](https://bg3.wiki/wiki/Ilmater) requesting a tenday to mourn.
+**Plea of Rest** was written by a follower of [Ilmater](../../creatures/ilmater.md) requesting a tenday to mourn.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Open Hand Temple Cellar](https://bg3.wiki/wiki/Open_Hand_Temple_Cellar) at X: 11 Y: -1006
+- In the [Open Hand Temple Cellar](../../locations/open-hand-temple-underground-area.md) at X: 11 Y: -1006
 
 ## Text
 
-[An hastily scrawled and slightly damp Plea of Rest, requesting to be freed of Ilmater's service for the duration of a tenday, as the writer mourns [Father Lorgan](https://bg3.wiki/wiki/Lorgan).]
+[An hastily scrawled and slightly damp Plea of Rest, requesting to be freed of Ilmater's service for the duration of a tenday, as the writer mourns [Father Lorgan](../../creatures/lorgan.md).]
 
 ## Notes
 

@@ -29,7 +29,7 @@ A chest suitable for lashing to carts and wagons.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 20 gp
@@ -38,10 +38,10 @@ A chest suitable for lashing to carts and wagons.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- Next to [Gale](https://bg3.wiki/wiki/Gale) in the Wilderness [Campsite](https://bg3.wiki/wiki/Campsite) during [Act One](https://bg3.wiki/wiki/Act_One)
+- Next to [Gale](../../creatures/gale.md) in the Wilderness [Campsite](../../locations/campsite.md) during [Act One](../../quests/acts/act-one.md)

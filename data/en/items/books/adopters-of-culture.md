@@ -17,13 +17,13 @@ uids:
 
 # Adopters of Culture
 
-**Adopters of Culture** is an excerpt of a book written by Penelope Ringwarble that comments on the culture of [Half-Orcs](https://bg3.wiki/wiki/Half-Orc).
+**Adopters of Culture** is an excerpt of a book written by Penelope Ringwarble that comments on the culture of [Half-Orcs](../../races/half-orc.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Penelope Ringwarble
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In a [Stack of Books](https://bg3.wiki/wiki/Stack_of_Books) in the [Singing Lute](https://bg3.wiki/wiki/Singing_Lute) at X: -120 Y: -131
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In a [Stack of Books](../other/stack-of-books.md) in the [Singing Lute](../../locations/the-singing-lute.md) at X: -120 Y: -131
 
 ## Text
 
@@ -50,4 +50,4 @@ How will it grow in the garden of their hearts, unearthed and replanted, changed
 ## Notes
 
 - See also:
-  - [Tusky Grins](https://bg3.wiki/wiki/Tusky_Grins)
+  - [Tusky Grins](tusky-grins.md)

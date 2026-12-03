@@ -23,7 +23,7 @@ A durable backpack, made for someone of small stature. Acrid black powder stains
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,8 +31,8 @@ A durable backpack, made for someone of small stature. Acrid black powder stains
 
 ## Where to find
 
-- In the basement under the windmill in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+- In the basement under the windmill in the [Blighted Village](../../meta/blighted-village.md).
 
 ## Notes
 
-- Always contains one [Smokepowder Satchel](https://bg3.wiki/wiki/Smokepowder_Satchel).
+- Always contains one [Smokepowder Satchel](../consumables/smokepowder-satchel.md).

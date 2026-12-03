@@ -17,13 +17,13 @@ uids:
 
 # Vampiric Duality
 
-**Vampiric Duality** is a book written by Telshum Ver Condle on [vampires](https://bg3.wiki/wiki/Vampire).
+**Vampiric Duality** is a book written by Telshum Ver Condle on [vampires](../../races/vampire.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Telshum Ver Condle
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta) in [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
+- Potentially sold by [Nansi Gretta](../../creatures/nansi-gretta.md) in [The Bibliophile](../../locations/the-bibliophile.md)
 
 ## Text
 
 [Excerpt from Telshum Ver Condle's *Vampiric Duality*]
 
-Now look, the thing is: your basic [vampire](https://bg3.wiki/wiki/Vampire) has two instincts, right? Feed and make little vampires. Nonsense. Utter crap. No such thing as a *basic* anything. The personality of a vampire has as many facets as a schizophrenic diamond.
+Now look, the thing is: your basic [vampire](../../races/vampire.md) has two instincts, right? Feed and make little vampires. Nonsense. Utter crap. No such thing as a *basic* anything. The personality of a vampire has as many facets as a schizophrenic diamond.
 
 [This statement seems contradicted only a few paragraphs later] Naturally, when you come down to it, the unidimensional qualities inherent to the vampire make them ideal predators. Their minds are narrow scarlet threads of cruelty spooled over a yarnball of ravenous hunger.
 

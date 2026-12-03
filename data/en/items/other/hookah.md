@@ -14,15 +14,15 @@ wiki_categories:
 
 # Hookah
 
-**Hookah** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Hookah** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Found inside the Djinni Lamp in the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault).
+- Found inside the Djinni Lamp in the [Sorcerous Vault](../../locations/sorcerous-vault.md).

@@ -17,7 +17,7 @@ uids:
 
 # Worn Key (Waning Moon)
 
-[Worn Key](https://bg3.wiki/wiki/Worn_Key) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+[Worn Key](../../disambiguation/worn-key.md) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 This small key has been singed by chemicals and smells faintly of alcohol.
 
@@ -31,7 +31,7 @@ This small key has been singed by chemicals and smells faintly of alcohol.
 
 ## Where to find
 
-- Carried by [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- Carried by [Thisobald Thorm](../../creatures/thisobald-thorm.md)
 
 ## Usage
 

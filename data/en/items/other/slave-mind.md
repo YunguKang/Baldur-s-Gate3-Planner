@@ -21,11 +21,11 @@ uids:
 
 **Slave Mind** can be used at the Mind-Archive Interface in [Act 2](https://bg3.wiki/wiki/Act_2).
 
-A [humanoid](https://bg3.wiki/wiki/Humanoid) brain - alive and in perfect condition - suspended in cerebrospinal fluid.
+A [humanoid](../../races/humanoid.md) brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,11 +33,11 @@ A [humanoid](https://bg3.wiki/wiki/Humanoid) brain - alive and in perfect condit
 
 ## Where to find
 
-- [Prologue](https://bg3.wiki/wiki/Prologue): In the [Nautiloid Ceremorphosis Chamber](https://bg3.wiki/wiki/Nautiloid#Ceremorphosis_chambers) at X: 62 Y: -359
+- [Prologue](../../quests/escape-the-nautiloid.md): In the [Nautiloid Ceremorphosis Chamber](../../locations/nautiloid.md) at X: 62 Y: -359
 
 ## Usage
 
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) speaks the following words:
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) speaks the following words:
   - They're in my head — THEY'RE IN MY HEAD.
   - They're... in yours too. It won't be long now. Until we're *changed*.
   - Am I dead? I don't want to die. But I don't want to live. Not like this.

@@ -19,14 +19,14 @@ uids:
 
 > See also: [Scribbled Note (disambiguation)](https://bg3.wiki/wiki/Scribbled_Note_(disambiguation))
 
-**Scribbled Note** is hanging above a bucket of fish, warning readers to keep them away from [Tuffet](https://bg3.wiki/wiki/Tuffet).
+**Scribbled Note** is hanging above a bucket of fish, warning readers to keep them away from [Tuffet](../../creatures/tuffet.md).
 
 A warning note, urging people not to feed Tuffet.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Halsin](https://bg3.wiki/wiki/Halsin)
+- [Notes](../../lore/notes.md)
+- Author: [Halsin](../../creatures/halsin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ A warning note, urging people not to feed Tuffet.
 
 ## Where to find
 
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) X: 268 Y: 513
+- [Sacred Pool](../../locations/sacred-pool.md) X: 268 Y: 513
 
 ## Text
 

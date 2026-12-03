@@ -28,13 +28,13 @@ uids:
 
 # Wooden Barrel
 
-**Wooden Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Splinter-free and watertight, this barrel is the work of a skilled cooper.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -43,13 +43,13 @@ Splinter-free and watertight, this barrel is the work of a skilled cooper.
 
 # Variant
 
-**Wooden Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 A standard cask, suitable for storage or maturing wines and spirits.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -68,7 +68,7 @@ This barrel's careful varnish and sharp smell suggests it's used for more than w
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -77,17 +77,17 @@ This barrel's careful varnish and sharp smell suggests it's used for more than w
 
 ## Where to find
 
-- Inside Apothecary's house in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) and in [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) used as set-dressing and containers for loot
+- Inside Apothecary's house in [Blighted Village](../../meta/blighted-village.md) and in [Apothecary's Cellar](../../locations/apothecarys-cellar.md) used as set-dressing and containers for loot
 
 # Variant
 
-**Wooden Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Wooden Barrel** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 Though the wood is worn with age, the hoops holding it together are polished and free from rust.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -96,4 +96,4 @@ Though the wood is worn with age, the hoops holding it together are polished and
 
 ## Where to find
 
-- Scattered around inside the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) and [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) in [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) used as set-dressing and containers for loot
+- Scattered around inside the [Inner Sanctum](../../locations/inner-sanctum.md) and [Secluded Chamber](../../locations/the-hollow.md) in [Emerald Grove](../../locations/emerald-grove.md) used as set-dressing and containers for loot

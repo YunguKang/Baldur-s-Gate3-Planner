@@ -17,7 +17,7 @@ uids:
 
 # Abandoned Journal (Lower City)
 
-> Not to be confused with [Abandoned Journal (Gauntlet of Shar)](https://bg3.wiki/wiki/Abandoned_Journal_(Gauntlet_of_Shar))
+> Not to be confused with [Abandoned Journal (Gauntlet of Shar)](abandoned-journal-gauntlet-of-shar.md)
 
 A journal written by a [Gondian](https://bg3.wiki/wiki/Gondians) steel worker.
 
@@ -25,8 +25,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Marlono Rhandle](https://bg3.wiki/wiki/Marlono_Rhandle)
+- [Books](../../lore/books.md)
+- Author: [Marlono Rhandle](../../creatures/marlono-rhandle.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,10 +34,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by [Marlono Rhandle](https://bg3.wiki/wiki/Marlono_Rhandle)
+- Carried by [Marlono Rhandle](../../creatures/marlono-rhandle.md)
 
 ## Text
 
 [The journal of a Gondian worker]
 
-' 'artifice can outdo magic, given the right smith and a good set of raw materials' - I've carried these words with me all my life, but now I'm beginning to question whether it's really true. Whatever they're doing here with [all the steel](https://bg3.wiki/wiki/Steel_Watcher) - it's not for good. Forgive me, [Gond](https://bg3.wiki/wiki/Gondians), but if we get out of here alive, I don't think I'll ever touch an anvil again.
+' 'artifice can outdo magic, given the right smith and a good set of raw materials' - I've carried these words with me all my life, but now I'm beginning to question whether it's really true. Whatever they're doing here with [all the steel](../../races/steel-watcher.md) - it's not for good. Forgive me, [Gond](https://bg3.wiki/wiki/Gondians), but if we get out of here alive, I don't think I'll ever touch an anvil again.

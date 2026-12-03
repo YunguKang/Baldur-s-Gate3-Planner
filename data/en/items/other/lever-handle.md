@@ -17,11 +17,11 @@ uids:
 
 # Lever Handle
 
-**Lever Handle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item used to repair an elevator in the Gauntlet of Shar.
+**Lever Handle** is a common [Miscellaneous](miscellaneous.md) item used to repair an elevator in the Gauntlet of Shar.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
 - Price: 1 gp
@@ -33,8 +33,8 @@ Can be inserted into a Lever Base at the top of the nearby elevator to allow it 
 
 ## Where to find
 
-Found on the ground at the bottom of the elevator near the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) waypoint. X: -742 Y: -768
+Found on the ground at the bottom of the elevator near the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) waypoint. X: -742 Y: -768
 
 ## Notes
 
-In early versions of the game, more of these handles, and more lever bases, could be found in the hidden basement area of the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) leading to speculation about an unsolved puzzle in that location. In patch 5 the lever handles and bases were removed from the area and the patch notes mentioned the puzzle being 'fixed'.
+In early versions of the game, more of these handles, and more lever bases, could be found in the hidden basement area of the [Szarr Palace](../../locations/szarr-palace.md) leading to speculation about an unsolved puzzle in that location. In patch 5 the lever handles and bases were removed from the area and the patch notes mentioned the puzzle being 'fixed'.

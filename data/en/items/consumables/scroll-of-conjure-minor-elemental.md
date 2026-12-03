@@ -18,13 +18,13 @@ uids:
 
 # Scroll of Conjure Minor Elemental
 
-A Scroll of Conjure Minor Elemental is a single-use scroll that allows the user to cast [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) as an action.
+A Scroll of Conjure Minor Elemental is a single-use scroll that allows the user to cast [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md) as an action.
 
 Conjure a minor elemental to fight alongside you.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -33,9 +33,9 @@ Conjure a minor elemental to fight alongside you.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Casts [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) on use.
+- Casts [Conjure Minor Elemental](../../spells/level-4/conjure-minor-elemental.md) on use.
 
 Range: 18 m (60 ft)
 

@@ -54,7 +54,7 @@ The emerald hue of this toxin is vivid and baleful as a sunrise over a swamp.
 
 ## Condition: Coated in Toxin
 
-**[Coated in Toxin](https://bg3.wiki/wiki/Coated_in_Toxin)**
+**[Coated in Toxin](../../conditions/coated-in-toxin.md)**
 
 Duration: 10 turns
 
@@ -62,7 +62,7 @@ Duration: 10 turns
 
 ## Area: Simple Toxin
 
-**[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface))**Duration: 1 turnAoE: 1 m (3 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Simple Toxin **[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition))**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11) • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
+**[Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md)**Duration: 1 turnAoE: 1 m (3 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Simple Toxin **[Simple Toxin](../../conditions/simple-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 11) • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## Where to find
 
@@ -76,4 +76,4 @@ Duration: 10 turns
 
 ## Bugs
 
-- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
+- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](../../conditions/protection-from-poison-condition.md), has no effect on the saving throw against being affected by this toxin.

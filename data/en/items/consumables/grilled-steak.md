@@ -17,14 +17,14 @@ uids:
 
 # Grilled Steak
 
-**Grilled Steak** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Grilled Steak** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 Crisp but juicy, and sprinkled with just the right amount of salt and spices to bring about the beef's natural flavour.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 8
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 8
 - Single Use
 - Rarity: Common
 - Weight: 3 kg (6 lb)
@@ -33,4 +33,4 @@ Crisp but juicy, and sprinkled with just the right amount of salt and spices to 
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

@@ -17,13 +17,13 @@ uids:
 
 # Register of Temple Deadspeakers
 
-**Register of Temple Deadspeakers** contains a list of past deadspeakers in [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**Register of Temple Deadspeakers** contains a list of past deadspeakers in [Open Hand Temple](../../locations/open-hand-temple.md).
 
-A retelling of the Initiation process in temples of [Ilmater](https://bg3.wiki/wiki/Ilmater)
+A retelling of the Initiation process in temples of [Ilmater](../../creatures/ilmater.md)
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A retelling of the Initiation process in temples of [Ilmater](https://bg3.wiki/w
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -86 Y: -1
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -86 Y: -1
 
 ## Text
 
@@ -42,9 +42,9 @@ DEADSPEAKERS OF THE OPEN HAND TEMPLE
 
 - Lashbearer Catrine (left temple)
 
-- [Sister Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen) (deceased)
+- [Sister Clarwen](../../creatures/shirra-clarwen.md) (deceased)
 
-- [Father Lorgan](https://bg3.wiki/wiki/Lorgan) (deceased)
+- [Father Lorgan](../../creatures/lorgan.md) (deceased)
 
 [At the bottom of the page there is a handwritten annotation.]
 
@@ -52,4 +52,4 @@ DEADSPEAKERS OF THE OPEN HAND TEMPLE
 
 ## Notes
 
-- The author of the handwritten part might be [Sister Yannis](https://bg3.wiki/wiki/Yannis).
+- The author of the handwritten part might be [Sister Yannis](../../creatures/yannis.md).

@@ -17,13 +17,13 @@ uids:
 
 # Prisoner's Journal
 
-**Prisoner's Journal** contains the whisperings of captives in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison).
+**Prisoner's Journal** contains the whisperings of captives in [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md).
 
 The mouldering journal reeks of damp and is slightly soft to the touch.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ The mouldering journal reeks of damp and is slightly soft to the touch.
 
 ## Where to find
 
-- In the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) at X: 582 Y: -616
+- In the [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) at X: 582 Y: -616
 
 ## Text
 
-You hear things down here. Things from people with nothing left to lose. No more secrets to keep. You hear that [Ketheric's](https://bg3.wiki/wiki/Ketheric_Thorm) untouchable - except he isn't really. That he's got some relic or other in the [mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum). A link - that's what you hear. And you hear that the link can be severed. You hear things like that. But you mostly hear them from people who are already out of their minds.
+You hear things down here. Things from people with nothing left to lose. No more secrets to keep. You hear that [Ketheric's](../../creatures/ketheric-thorm.md) untouchable - except he isn't really. That he's got some relic or other in the [mausoleum](../../locations/grand-mausoleum.md). A link - that's what you hear. And you hear that the link can be severed. You hear things like that. But you mostly hear them from people who are already out of their minds.

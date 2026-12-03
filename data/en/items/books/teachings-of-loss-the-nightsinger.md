@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,21 +32,21 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) at X: -772 Y: -743
+- On a bookshelf in the [Silent Library](../../locations/gauntlet-of-shar.md) at X: -772 Y: -743
 
 ## Text
 
-What can silence the [Nightsong](https://bg3.wiki/wiki/Aylin)? Only the Nightsinger herself - [Shar](https://bg3.wiki/wiki/Shar). Mistress of the Night. Lady of Loss. Her names are many, but her purpose is simplicity itself: light was a mistake, and life is an illusion - a discordant song composed of lies, breaking the peace of oblivion. Put your faith in Shar as your champion; allow her to silence the false song in your heart and return you to her embrace. Nothingness is all you need. The eternal womb, where you are safe in the darkness, with Mother Shar.
+What can silence the [Nightsong](../../creatures/aylin.md)? Only the Nightsinger herself - [Shar](../../creatures/shar.md). Mistress of the Night. Lady of Loss. Her names are many, but her purpose is simplicity itself: light was a mistake, and life is an illusion - a discordant song composed of lies, breaking the peace of oblivion. Put your faith in Shar as your champion; allow her to silence the false song in your heart and return you to her embrace. Nothingness is all you need. The eternal womb, where you are safe in the darkness, with Mother Shar.
 
 ## Notes
 
-- This book is needed to unlock the chamber containing the [Spear of Night](https://bg3.wiki/wiki/Spear_of_Night) to progress [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness) questline. If destroyed, her quest cannot be completed and she cannot remain in the party after entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell), whether it be by attempting to enter without the spear or going in without her in the party.
+- This book is needed to unlock the chamber containing the [Spear of Night](../../equipment/weapons/spear-of-night.md) to progress [Shadowheart's](../../creatures/shadowheart.md) [Daughter of Darkness](../../quests/daughter-of-darkness.md) questline. If destroyed, her quest cannot be completed and she cannot remain in the party after entering [Shadowfell](../../locations/shadowfell.md), whether it be by attempting to enter without the spear or going in without her in the party.
 
 See also:
 
-- [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-- [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-- [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light%27s_Love)
-- [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-- [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
+- [Teachings of Loss: Dark Justiciar](teachings-of-loss-dark-justiciar.md)
+- [Teachings of Loss: Endless Dark](teachings-of-loss-endless-dark.md)
+- [Teachings of Loss: Forgetting and Loss](teachings-of-loss-forgetting-and-loss.md)
+- [Teachings of Loss: Light's Love](teachings-of-loss-lights-love.md)
+- [Teachings of Loss: Oblivion](teachings-of-loss-oblivion.md)
+- [Teachings of Loss: Own Secret](teachings-of-loss-own-secret.md)

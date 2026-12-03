@@ -17,13 +17,13 @@ uids:
 
 # On Receiving Her Grace
 
-**On Receiving Her Grace** provides instruction and warning for adherents of [Loviatar](https://bg3.wiki/wiki/Loviatar).
+**On Receiving Her Grace** provides instruction and warning for adherents of [Loviatar](../../lore/deities.md).
 
 A book of worship to the goddess Loviatar. There are bloody fingerprints on several pages.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A book of worship to the goddess Loviatar. There are bloody fingerprints on seve
 
 ## Where to find
 
-- On a table in the [Bloodied Shrine](https://bg3.wiki/wiki/Bloodied_Shrine) of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 334 Y: -21
+- On a table in the [Bloodied Shrine](../../locations/bloodied-shrine.md) of the [Shattered Sanctum](../../locations/shattered-sanctum.md) at X: 334 Y: -21
 
 ## Text
 
@@ -42,6 +42,6 @@ Be wary of your mortal limitations. While it is tempting to allow pain's ecstasi
 
 ## Notes
 
-- If reading this book before enduring [Abdirak's](https://bg3.wiki/wiki/Abdirak) punishment, the player character can select which damage type is inflicted.
+- If reading this book before enduring [Abdirak's](../../creatures/abdirak.md) punishment, the player character can select which damage type is inflicted.
 - See also:
-  - [The Screed of the Willing](https://bg3.wiki/wiki/The_Screed_of_the_Willing)
+  - [The Screed of the Willing](the-screed-of-the-willing.md)

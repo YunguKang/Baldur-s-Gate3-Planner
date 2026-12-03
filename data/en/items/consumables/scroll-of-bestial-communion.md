@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Bestial Communion
 
-Scroll of Bestial Communion is a single-use scroll which can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) or used to cast [Sights of the Seelie: Summon Deva](https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva).
+Scroll of Bestial Communion is a single-use scroll which can be [transcribed](../../core-rules/transcribing-scrolls.md) or used to cast [Sights of the Seelie: Summon Deva](../../spells/level-6/sights-of-the-seelie-summon-deva.md).
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,14 +31,14 @@ Scroll of Bestial Communion is a single-use scroll which can be [transcribed](ht
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Cast [Sights of the Seelie: Summon Deva](https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva).
+- Cast [Sights of the Seelie: Summon Deva](../../spells/level-6/sights-of-the-seelie-summon-deva.md).
 
 ## Where to find
 
-- Obtained by reading [Caution Before the Seelie](https://bg3.wiki/wiki/Caution_Before_the_Seelie), found in the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) at X: 350 Y: 1010
+- Obtained by reading [Caution Before the Seelie](../books/caution-before-the-seelie.md), found in the [Sorcerous Vault](../../locations/sorcerous-vault.md) at X: 350 Y: 1010
 
 ## Notes
 
-- This scroll can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) to a [wizard's](https://bg3.wiki/wiki/Wizard) spellbook, which allows [Sights of the Seelie: Summon Deva](https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva) to be cast using a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) once per [short rest](https://bg3.wiki/wiki/Short_rest).
+- This scroll can be [transcribed](../../core-rules/transcribing-scrolls.md) to a [wizard's](../../classes/wizard.md) spellbook, which allows [Sights of the Seelie: Summon Deva](../../spells/level-6/sights-of-the-seelie-summon-deva.md) to be cast using a [Level 6 Spell Slot](../../spells/spells.md) once per [short rest](../../core-rules/resting.md).

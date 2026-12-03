@@ -18,7 +18,7 @@ uids:
 
 # Meshtoe Sandals
 
-**Meshtoe Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Meshtoe Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 A mesh of webbed material protects the toes from errant spiders.
 

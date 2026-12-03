@@ -17,14 +17,14 @@ uids:
 
 # Security Guidelines
 
-**Security Guidelines** is a book about maintaining security in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace).
+**Security Guidelines** is a book about maintaining security in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Books](../../lore/books.md)
+- Author: [Viconia DeVir](../../creatures/viconia-devir.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the desk in front of [Mirie](https://bg3.wiki/wiki/Mirie) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -270 Y: -2
+- On the desk in front of [Mirie](../../creatures/mirie.md) in the [House of Grief](../../locations/house-of-grief.md) at X: -270 Y: -2
 
 ## Text
 
 From the quill of the Mother Superior,
 
-Lady [Shar's](https://bg3.wiki/wiki/Shar) sacred halls must be defended at all costs. Ensure that all who are assigned to guard duty or service in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) are aware of correct protocol:
+Lady [Shar's](../../creatures/shar.md) sacred halls must be defended at all costs. Ensure that all who are assigned to guard duty or service in the [House of Grief](../../locations/house-of-grief.md) are aware of correct protocol:
 
 1. Secrecy is our first - and best - defence. The House of Grief is more than a facade - it is a shield. Maintain it as if your life depends on it, for it does.
 

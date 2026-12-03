@@ -14,13 +14,13 @@ wiki_categories:
 
 # Daggerroot Bundle
 
-**Daggerroot Bundles** are found in random loot. It is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. As of Early Access v4.1 they have no implemented use.
+**Daggerroot Bundles** are found in random loot. It is a [Miscellaneous](miscellaneous.md) Item. As of Early Access v4.1 they have no implemented use.
 
 Known as 'the executioner's garnish', this herb flourishes in blood-fed soil and has flavoured countless final meals.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

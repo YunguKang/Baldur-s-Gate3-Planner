@@ -24,8 +24,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Grimlark](https://bg3.wiki/wiki/Grimlark)
+- [Notes](../../lore/notes.md)
+- Author: [Grimlark](../../creatures/grimlark.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,15 +33,15 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -178 Y: 933
+- In the [Undercity Ruins](../../locations/undercity-ruins.md) at X: -178 Y: 933
 
 ## Text
 
 A is for [Abazigal](https://bg3.wiki/wiki/Abazigal), blue Bhaalspawn thrown down
 
-B is for Bone Throne, [Bhaal](https://bg3.wiki/wiki/Bhaal) diced there for a crown
+B is for Bone Throne, [Bhaal](../../creatures/bhaal.md) diced there for a crown
 
 ## Notes
 
 - See also:
-  - [Grimlark Verses](https://bg3.wiki/wiki/Grimlark_Verses)
+  - [Grimlark Verses](../../unsorted/grimlark-verses.md)

@@ -21,13 +21,13 @@ uids:
 
 # Gale's Austere Clothes
 
-**Gale's Austere Clothes** are a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Gale's Austere Clothes** are a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Somehow, Gale has managed to make his clothes smell like a library. To inhale their aroma is to feel a sudden urge to speak more quietly. Or pay a fine.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -36,4 +36,4 @@ Somehow, Gale has managed to make his clothes smell like a library. To inhale th
 
 ## Where to find
 
-- [Gale's](https://bg3.wiki/wiki/Gale) starting camp clothing
+- [Gale's](../../creatures/gale.md) starting camp clothing

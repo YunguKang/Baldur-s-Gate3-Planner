@@ -17,14 +17,14 @@ uids:
 
 # Ledger of Production: Explosives
 
-**Ledger of Production: Explosives** lists the delivery locations for [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks).
+**Ledger of Production: Explosives** lists the delivery locations for [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md).
 
 A shopkeeper's ledger of products, clients, and quantities. It smells pleasantly of explosive powder.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal)
+- [Books](../../lore/books.md)
+- Author: [Avery Sonshal](../../creatures/avery-sonshal.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,17 +32,17 @@ A shopkeeper's ledger of products, clients, and quantities. It smells pleasantly
 
 ## Where to find
 
-- On the second floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) at X: -1 Y: -113
+- On the second floor of [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) at X: -1 Y: -113
 
 ## Text
 
 GOODS DELIVERED:
 
-- [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry)
+- [Steel Watch Foundry](../../locations/steel-watch-foundry.md)
 
-- [Rivington's Toymaker](https://bg3.wiki/wiki/Arfur_Gregorio)
+- [Rivington's Toymaker](../../creatures/arfur-gregorio.md)
 
-- [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress)
+- [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md)
 
 Payment on delivery.
 

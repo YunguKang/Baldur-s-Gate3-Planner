@@ -17,13 +17,13 @@ uids:
 
 # Flow of the Chionthar
 
-**Flow of the Chionthar** covers the history of the [Chionthar River](https://bg3.wiki/wiki/River_Chionthar).
+**Flow of the Chionthar** covers the history of the [Chionthar River](../../locations/river-chionthar.md).
 
 This book is redolent with the enticing small of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing small of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -54 Y: 154
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -231 Y: -41
+- On a bookshelf in the [Last Light Inn](../../locations/last-light-inn.md) at X: -54 Y: 154
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -231 Y: -41
 
 ## Text
 

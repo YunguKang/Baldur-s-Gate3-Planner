@@ -14,24 +14,24 @@ wiki_categories:
 
 # Snake Fang
 
-> Not to be confused with [Venomous Fang](https://bg3.wiki/wiki/Venomous_Fang)
+> Not to be confused with [Venomous Fang](venomous-fang.md)
 
-**Snake Fang** is a [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. It is useful only to sell or barter to [traders](https://bg3.wiki/wiki/Traders).
+**Snake Fang** is a [miscellaneous](miscellaneous.md) item. It is useful only to sell or barter to [traders](../../core-rules/traders.md).
 
 Bloodied and still sharp.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 2 gp
 
 ## Where to find
 
-- On a tiered shelf in [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) on [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing). X: -18 Y: 147
+- On a tiered shelf in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) on [Wyrm's Crossing](../../locations/wyrms-crossing.md). X: -18 Y: 147
 
 ## Notes
 
-- Despite not having an associated recipe, this Snake Fang will be automatically sorted into the [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch) when looted.
-- This item is identical to the [Venomous Fang](https://bg3.wiki/wiki/Venomous_Fang) alchemy ingredient except that it cannot be used to craft [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin).
+- Despite not having an associated recipe, this Snake Fang will be automatically sorted into the [Alchemy Pouch](alchemy-pouch.md) when looted.
+- This item is identical to the [Venomous Fang](venomous-fang.md) alchemy ingredient except that it cannot be used to craft [Serpent Fang Toxin](../consumables/serpent-fang-toxin.md).

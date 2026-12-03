@@ -17,13 +17,13 @@ uids:
 
 # The Glories of the Nightsinger
 
-**The Glories of the Nightsinger** is a book containing hymns and songs relating to [Lady Shar](https://bg3.wiki/wiki/Shar).
+**The Glories of the Nightsinger** is a book containing hymns and songs relating to [Lady Shar](../../creatures/shar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the main chamber of the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace)
+- On a table in the main chamber of the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md)
 
 ## Text
 

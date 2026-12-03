@@ -17,14 +17,14 @@ uids:
 
 # Violin
 
-**Violin** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Violin** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 A violin of cedar and burled walnut. The pegs are a little scuffed, the strings thin and worn, but the song from this instrument would still ring clear and true.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 0.55 kg (1.1 lb)
 - Price: 14 gp
@@ -32,9 +32,9 @@ A violin of cedar and burled walnut. The pegs are a little scuffed, the strings 
 
 ## Grants:
 
-- [Perform (violin)](https://bg3.wiki/wiki/Perform_(violin))
+- [Perform (violin)](../../features/actions/perform-violin.md)
 
 ## Where to find
 
-- * Starting Instrument for [Bard](https://bg3.wiki/wiki/Bard)
+- * Starting Instrument for [Bard](../../classes/bard.md)
 - Random loot

@@ -18,13 +18,13 @@ uids:
 
 # Jaheira's Underwear
 
-**Jaheira's Underwear** are common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Jaheira's Underwear** are common [Underwear](../../equipment/other/camp-clothing.md).
 
 Embroidered with little ducks.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Embroidered with little ducks.
 
 ## Where to find
 
-- [Jaheira's](https://bg3.wiki/wiki/Jaheira) starting underwear
+- [Jaheira's](../../creatures/jaheira.md) starting underwear
 
 ## Notes
 

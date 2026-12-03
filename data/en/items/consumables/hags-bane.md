@@ -37,11 +37,11 @@ In the land of [Prismeer](https://forgottenrealms.fandom.com/wiki/Prismeer), whe
 
 [Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) the potion at a hag
 
-- • Range: 18 m (60 ft)<br>• Forces a hag that has consumed a child to disgorge it instantly<br>• Inflicts [Nauseous](https://bg3.wiki/wiki/Nauseous)
+- • Range: 18 m (60 ft)<br>• Forces a hag that has consumed a child to disgorge it instantly<br>• Inflicts [Nauseous](../../conditions/nauseous.md)
 
 ## Condition: Nauseous
 
-**[Nauseous](https://bg3.wiki/wiki/Nauseous)**
+**[Nauseous](../../conditions/nauseous.md)**
 
 Duration: 3 turns
 

@@ -22,8 +22,8 @@ uids:
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry)
+- [Books](../../lore/books.md)
+- Author: [Roger Highberry](../../creatures/roger-highberry.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,17 +31,17 @@ uids:
 
 ## Where to find
 
-- On the first floor of the [Highberrys' Home](https://bg3.wiki/wiki/Highberry%27s_Home) at X: 12 Y: -32
+- On the first floor of the [Highberrys' Home](../../locations/highberrys-home.md) at X: 12 Y: -32
 
 ## Text
 
 [A book advising merchants on trade routes by one Roger Highberry.]
 
-The Trade Way. So named for the rather fortuitous offerings it has in store for folk of our vocational breed. My first piece of advice - rest not on the mountaintops. This will be tempting, as the path up them will be arduous, and the path down will look steep, and the views are oh-so-stunning, but it's a fool's mistake. [Rocs](https://forgottenrealms.fandom.com/wiki/Roc), [bulettes](https://bg3.wiki/wiki/Bulette), and all manner of other nasties roam these fickle peaks, and a midnight bandit ambush atop a tall drop is a terrible way to wake up.
+The Trade Way. So named for the rather fortuitous offerings it has in store for folk of our vocational breed. My first piece of advice - rest not on the mountaintops. This will be tempting, as the path up them will be arduous, and the path down will look steep, and the views are oh-so-stunning, but it's a fool's mistake. [Rocs](https://forgottenrealms.fandom.com/wiki/Roc), [bulettes](../../races/bulette.md), and all manner of other nasties roam these fickle peaks, and a midnight bandit ambush atop a tall drop is a terrible way to wake up.
 
 [The rest of the writing continues in a similarly ambling, but ultimately helpful manner.]
 
 ## Notes
 
 - See also:
-  - [Merchant's Almanac: The Coast Way](https://bg3.wiki/wiki/Merchant%27s_Almanac:_The_Coast_Way)
+  - [Merchant's Almanac: The Coast Way](merchants-almanac-the-coast-way.md)

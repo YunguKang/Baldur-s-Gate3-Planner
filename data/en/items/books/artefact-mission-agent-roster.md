@@ -17,13 +17,13 @@ uids:
 
 # Artefact Mission: Agent Roster
 
-Artefact Mission: Agent Roster is a common [Book](https://bg3.wiki/wiki/Books).
+Artefact Mission: Agent Roster is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -378 Y: -1678
+- On a table in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -378 Y: -1678
 
 ## Text
 
@@ -46,9 +46,9 @@ Kurk Deepcroft - Lockpicking
 
 Dreena Covely - Languages
 
-[Shadowheart](https://bg3.wiki/wiki/Shadowheart) - Healer
+[Shadowheart](../../creatures/shadowheart.md) - Healer
 
 ## Notes
 
-- Another copy of this text exists, in a red book, using the same icon, simply labeled "Book", in a stack of books on a table in the Infiltration Training room in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -331 Y: -1594.
-- [Nocturne](https://bg3.wiki/wiki/Nocturne) tells a story about [Shadowheart](https://bg3.wiki/wiki/Shadowheart) receiving a scar on her elbow from a collision with Buddug Vriss' teeth.
+- Another copy of this text exists, in a red book, using the same icon, simply labeled "Book", in a stack of books on a table in the Infiltration Training room in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -331 Y: -1594.
+- [Nocturne](../../creatures/nocturne.md) tells a story about [Shadowheart](../../creatures/shadowheart.md) receiving a scar on her elbow from a collision with Buddug Vriss' teeth.

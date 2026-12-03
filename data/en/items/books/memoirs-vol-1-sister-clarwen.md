@@ -17,14 +17,14 @@ uids:
 
 # Memoirs, Vol 1, Sister Clarwen
 
-**Memoirs, Vol 1, Sister Clarwen** is a book detailing the path in faith of [Shirra Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen).
+**Memoirs, Vol 1, Sister Clarwen** is a book detailing the path in faith of [Shirra Clarwen](../../creatures/shirra-clarwen.md).
 
 A simple, plain tome detailing the daily routines and meditations of a monastic novice.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Shirra Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen)
+- [Books](../../lore/books.md)
+- Author: [Shirra Clarwen](../../creatures/shirra-clarwen.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A simple, plain tome detailing the daily routines and meditations of a monastic 
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -82 Y: -14
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -82 Y: -14
 
 ## Text
 
 [This book details the path in faith of one Shirra Clarwen.]
 
-"Moving from the light" is how he always phrased it, which I thought was a bit much. "A ray of morning light dims this day," he would insist. I just can't really see it the same way. I can comfort, I can listen, I can *heal* – of course my talents are best suited in worship of [Ilmater](https://bg3.wiki/wiki/Ilmater). I have no ill will towards the [Morninglord](https://bg3.wiki/wiki/Lathander), indeed, I think a shaft of his light will always shine in my heart.
+"Moving from the light" is how he always phrased it, which I thought was a bit much. "A ray of morning light dims this day," he would insist. I just can't really see it the same way. I can comfort, I can listen, I can *heal* – of course my talents are best suited in worship of [Ilmater](../../creatures/ilmater.md). I have no ill will towards the [Morninglord](../../creatures/lathander.md), indeed, I think a shaft of his light will always shine in my heart.
 
-I worry, too. There's something that glimmers in Pa's eyes when he talks about the light – and it's not something I like. I alight to Baldur's Gate next tenday – to the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple). Maybe they'll know what ails him.
+I worry, too. There's something that glimmers in Pa's eyes when he talks about the light – and it's not something I like. I alight to Baldur's Gate next tenday – to the [Open Hand Temple](../../locations/open-hand-temple.md). Maybe they'll know what ails him.

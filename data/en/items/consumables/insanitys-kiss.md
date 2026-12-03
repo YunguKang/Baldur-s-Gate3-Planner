@@ -18,13 +18,13 @@ uids:
 
 # Insanity's Kiss
 
-**Insanity's Kiss** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Insanity's Kiss** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 Something thrashes in this heavy gourd, consumed by rage.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -33,23 +33,23 @@ Something thrashes in this heavy gourd, consumed by rage.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Insanity's Kiss](https://bg3.wiki/wiki/Insanity%27s_Kiss_(condition)).
+- Consume the potion to inflict [Insanity's Kiss](../../conditions/insanitys-kiss-condition.md).
 
 ## Condition: Insanity's Kiss
 
-**[Insanity's Kiss](https://bg3.wiki/wiki/Insanity%27s_Kiss_(condition))**
+**[Insanity's Kiss](../../conditions/insanitys-kiss-condition.md)**
 
 Duration: 5 turns
 
-- [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration.
+- [Hostile](../../core-rules/hostile.md) to all other creatures for the condition's duration.
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop[*verify*]
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop[*verify*]
 
 ## Notes
 
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
 - Throwing the potion has no effect and destroys the potion.

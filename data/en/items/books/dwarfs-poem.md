@@ -17,14 +17,14 @@ uids:
 
 # Dwarf's Poem
 
-**Dwarf's Poem** is a poem written by [Brian](https://bg3.wiki/wiki/Brian) mentioning the entry to the hidden temple under the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp).
+**Dwarf's Poem** is a poem written by [Brian](../../characters/brian.md) mentioning the entry to the hidden temple under the [Goblin Camp](../../locations/goblin-camp.md).
 
-A eulogy for a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) who died in the dark below. Notes about a door under the [temple](https://bg3.wiki/wiki/Shattered_Sanctum) are written in the margins.
+A eulogy for a [Selûnite](../../creatures/selune.md) who died in the dark below. Notes about a door under the [temple](../../locations/shattered-sanctum.md) are written in the margins.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Brian](https://bg3.wiki/wiki/Brian)
+- [Notes](../../lore/notes.md)
+- Author: [Brian](../../characters/brian.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 100 gp
@@ -32,11 +32,11 @@ A eulogy for a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) who died in the da
 
 ## Where to find
 
-- Carried by [Klagga](https://bg3.wiki/wiki/Klagga) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+- Carried by [Klagga](../../creatures/klagga.md) in the [Goblin Camp](../../locations/goblin-camp.md)
 
 ## Usage
 
-- Once read, the journal entry '[Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)' is updated to say: 'Open the Door. We discovered a clue about the [Nightsong](https://bg3.wiki/wiki/Aylin): a poem about Selûne that mentions a door under the temple. What is hidden beneath the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)?
+- Once read, the journal entry '[Find the Nightsong](../../quests/find-the-nightsong.md)' is updated to say: 'Open the Door. We discovered a clue about the [Nightsong](../../creatures/aylin.md): a poem about Selûne that mentions a door under the temple. What is hidden beneath the [Goblin Camp](../../locations/goblin-camp.md)?
 
 ## Text
 
@@ -46,6 +46,6 @@ And we sealed his grave in her holy glow
 
 May the full moon never touch the stars once more,
 
-May darkness never conquer the [Moonmaiden's](https://bg3.wiki/wiki/Sel%C3%BBne) door
+May darkness never conquer the [Moonmaiden's](../../creatures/selune.md) door
 
 [A note is scrawled in the margins: 'Found the door under the temple. Think the moon turns, but which way?' A cluster of stars and lunar phases are sketched beneath.]

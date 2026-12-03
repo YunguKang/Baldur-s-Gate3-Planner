@@ -17,13 +17,13 @@ uids:
 
 # Tasteful Suit
 
-**Tasteful Suit** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Tasteful Suit** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Restrained but finely-made, this simply elegant suit appeals to a variety of tastes.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,4 +31,4 @@ Restrained but finely-made, this simply elegant suit appeals to a variety of tas
 
 ## Where to find
 
-- Available in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available in the [epilogue](../../quests/acts/epilogue.md)

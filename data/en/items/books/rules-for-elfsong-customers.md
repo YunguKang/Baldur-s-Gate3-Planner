@@ -17,14 +17,14 @@ uids:
 
 # Rules for Elfsong Customers
 
-Rules for Elfsong Customers is a common [Book](https://bg3.wiki/wiki/Books).
+Rules for Elfsong Customers is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth)
+- [Books](../../lore/books.md)
+- Author: [Alan Alyth](../../creatures/alan-alyth.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) at X: 50 Y: 5
-- Carried by [Truffles Smythe](https://bg3.wiki/wiki/Truffles_Smythe)
+- In the [Elfsong Tavern](../../locations/elfsong-tavern.md) at X: 50 Y: 5
+- Carried by [Truffles Smythe](../../creatures/truffles-smythe.md)
 
 ## Text
 
@@ -49,4 +49,4 @@ Tavern Rules
 
 - No Fighting in the [Elfsong](https://bg3.wiki/wiki/Elfsong) - Take it Outside
 
-- No [Undead](https://bg3.wiki/wiki/Undead) or [Ghosts](https://bg3.wiki/wiki/Ghost) - We Have Our Own
+- No [Undead](../../races/undead.md) or [Ghosts](../../races/ghost.md) - We Have Our Own

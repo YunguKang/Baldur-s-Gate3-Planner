@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unkown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -38,6 +38,6 @@ This book is redolent with the enticing smell of paper and ink.
 
 REPORT: Unknown actor influencing city politics.
 
-It has come to our attention that an individual calling themselves ['the Emperor'](https://bg3.wiki/wiki/The_Emperor) a suspected [REDACTED], has been exerting an undue amount of power over influential actors within the city, including members of the ducal council.
+It has come to our attention that an individual calling themselves ['the Emperor'](../../creatures/the-emperor.md) a suspected [REDACTED], has been exerting an undue amount of power over influential actors within the city, including members of the ducal council.
 
 Where there has been no report of nefarious intent, the unofficial and secretive nature of this individual's doings has raised the alarm amongst several sources. If this 'Emperor' really is a [REDACTED] we must take swift action to ensure [REDACTED] has not become [REDACTED].

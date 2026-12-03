@@ -17,14 +17,14 @@ uids:
 
 # URGENT - Bhaalist Resurgence
 
-**URGENT - Bhaalist Resurgence** is a note written from [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead) to [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr).
+**URGENT - Bhaalist Resurgence** is a note written from [Devella Fountainhead](../../creatures/devella-fountainhead.md) to [Liara Portyr](../../creatures/liara-portyr.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead)
+- [Notes](../../lore/notes.md)
+- Author: [Devella Fountainhead](../../creatures/devella-fountainhead.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp

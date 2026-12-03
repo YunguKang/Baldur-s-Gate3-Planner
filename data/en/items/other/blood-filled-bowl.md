@@ -14,17 +14,17 @@ wiki_categories:
 
 # Blood-Filled Bowl
 
-**Blood-Filled Bowl** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Blood-Filled Bowl** is a common [Miscellaneous](miscellaneous.md) Item.
 
 Someone has used this bowl to store a disembowelled frog, bathing in its own blood and intestines.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Can be found in the basement of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+Can be found in the basement of [Philgrave's Mansion](../../locations/philgraves-mansion.md) in the [Lower City](../../locations/lower-city.md).

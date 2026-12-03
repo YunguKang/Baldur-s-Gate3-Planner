@@ -51,11 +51,11 @@ A draught for curing serious injuries.
 
 ## Area: Potion of Superior Healing
 
-**[Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing_(cloud))**AoE: 1 m (3 ft) Radius Recover 8d4+8 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
+**[Potion of Superior Healing](../../core-rules/surfaces/potion-of-superior-healing-cloud.md)**AoE: 1 m (3 ft) Radius Recover 8d4+8 [Hit Points](../../core-rules/hit-points.md) and stop [Burning](../../conditions/burning.md). Type: [Cloud](../../core-rules/areas.md)
 
 ## Where to find
 
 - Obtainable from various merchants, enemies, and locations throughout the game (will be included randomly at vendors starting at level 8)
-  - Examples of merchants typically offering this item include [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - Examples of merchants typically offering this item include [Sister Lidwin](../../creatures/anna-lidwin.md) in the [House of Healing](../../locations/house-of-healing.md) and [A'jak'nir Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Salts of Musk Creeper](../other/salts-of-musk-creeper.md) (procured from [Yellow Musk Creeper Petals](../other/yellow-musk-creeper-petals.md)) and any [Suspension](../../core-rules/alchemy.md)
 - Under most circumstances, purchasing the ingredients will be substantially more expensive than purchasing the potion directly from a merchant

@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Cult of Bane](https://bg3.wiki/wiki/Cult_of_Bane)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the south-east of the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), inside a crate at X: 27 Y: 57
+- In the south-east of the [Iron Throne](../../locations/iron-throne.md), inside a crate at X: 27 Y: 57
 
 ## Text
 
@@ -41,5 +41,5 @@ How far might one individual go to save another? Where is the threshold of sacri
 ## Notes
 
 - See also:
-  - [Manipulations and Motivations: Amputation](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Amputation)
-  - [Manipulations and Motivations: Illusion](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Illusion)
+  - [Manipulations and Motivations: Amputation](manipulations-and-motivations-amputation.md)
+  - [Manipulations and Motivations: Illusion](manipulations-and-motivations-illusion.md)

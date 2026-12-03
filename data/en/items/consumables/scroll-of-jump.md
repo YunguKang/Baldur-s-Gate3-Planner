@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Scroll of Jump** is a single-use [scroll](https://bg3.wiki/wiki/Scrolls) that allows the user to cast [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap) as an action.
+**Scroll of Jump** is a single-use [scroll](scrolls.md) that allows the user to cast [Enhance Leap](../../spells/level-1/enhance-leap.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -34,15 +34,15 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Jump](https://bg3.wiki/wiki/Jump_(condition))
+- Grants [Jump](../../conditions/jump-condition.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Jump
 
-**[Jump](https://bg3.wiki/wiki/Jump_(condition))**
+**[Jump](../../conditions/jump-condition.md)**
 
 Duration: 10 turns
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
+- [Jump](../../features/actions/jump.md) distance is tripled.

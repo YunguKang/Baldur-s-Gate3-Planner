@@ -17,13 +17,13 @@ uids:
 
 # Gortash Coronation Poster
 
-The **Gortash Coronation Poster** is a poster advertising the promotion of [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) from Lord to Archduke.
+The **Gortash Coronation Poster** is a poster advertising the promotion of [Enver Gortash](../../creatures/enver-gortash.md) from Lord to Archduke.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,8 +32,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a notice board in [Rivington](https://bg3.wiki/wiki/Rivington), just outside the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 5 Y: 0
+- On a notice board in [Rivington](../../locations/rivington.md), just outside the [Sword Coast Couriers](../../locations/sword-coast-couriers.md) at X: 5 Y: 0
 
 ## Text
 
-Lord Gortash to be elevated to Archduke. Grand ceremony to be held in [Wyrm's Rock Audience Hall](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress).
+Lord Gortash to be elevated to Archduke. Grand ceremony to be held in [Wyrm's Rock Audience Hall](../../locations/wyrms-rock-fortress.md).

@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bane](https://bg3.wiki/wiki/Cult_of_Bane)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,16 +32,16 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the northwestern section of the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) at X: -46 Y: 97, the room with [High Security Vault nº6 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA6_Key)
+- In the northwestern section of the [Iron Throne](../../locations/iron-throne.md) at X: -46 Y: 97, the room with [High Security Vault nº6 Key](../other/high-security-vault-no6-key.md)
   - One copy lies on the floor
   - One can be found in the wardrobe
 
 ## Text
 
-How many amputations can an individual survive? For this experiment, we tested a [Drider](https://bg3.wiki/wiki/Drider), a [Human](https://bg3.wiki/wiki/Human), a [Gnome](https://bg3.wiki/wiki/Gnome), and a [Displacer beast](https://bg3.wiki/wiki/Displacer_beast). As expected, the Drider lasted the longest - at point of death, it was a mere torso. The Displacer beast fared second best, its tentacles seeming to be relatively easy to lose. The Human and the Gnome were in agony after the removal of one limb apiece, and bled out not long after the removal of the second, with the Gnome barely beating the Human.
+How many amputations can an individual survive? For this experiment, we tested a [Drider](../../races/drider.md), a [Human](../../races/human.md), a [Gnome](../../races/gnome.md), and a [Displacer beast](../../races/displacer-beast.md). As expected, the Drider lasted the longest - at point of death, it was a mere torso. The Displacer beast fared second best, its tentacles seeming to be relatively easy to lose. The Human and the Gnome were in agony after the removal of one limb apiece, and bled out not long after the removal of the second, with the Gnome barely beating the Human.
 
 ## Notes
 
 - See also:
-  - [Manipulations and Motivations: Illusion](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Illusion)
-  - [Manipulations and Motivations: Sacrifice](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Sacrifice)
+  - [Manipulations and Motivations: Illusion](manipulations-and-motivations-illusion.md)
+  - [Manipulations and Motivations: Sacrifice](manipulations-and-motivations-sacrifice.md)

@@ -23,7 +23,7 @@ This play is well-worn and tattered. It has clearly been read many, many times.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Kingsley Harp
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ This play is well-worn and tattered. It has clearly been read many, many times.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the storage room of the [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road_Toll_House) at X: -673 Y: -407
-- At the [Risen Road](https://bg3.wiki/wiki/Risen_Road) at X: 106 Y: 553
-- On the First floor of the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -13 Y: -3
-- On a bookshelf in [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -20 Y: 3
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the storage room of the [Risen Road Toll House](../../locations/the-risen-road.md) at X: -673 Y: -407
+- At the [Risen Road](../../locations/the-risen-road.md) at X: 106 Y: 553
+- On the First floor of the [Forge of the Nine](../../locations/forge-of-the-nine.md) in the [Lower City](../../locations/lower-city.md) at X: -13 Y: -3
+- On a bookshelf in [Devil's Fee](../../locations/devils-fee.md) at X: -20 Y: 3
 
 ## Text
 
@@ -95,4 +95,4 @@ With which to guide a maid to bed and fast.
 ## Notes
 
 - See also:
-  - [A Pleasurable Deal: The Shocking Truth](https://bg3.wiki/wiki/A_Pleasurable_Deal:_The_Shocking_Truth)
+  - [A Pleasurable Deal: The Shocking Truth](a-pleasurable-deal-the-shocking-truth.md)

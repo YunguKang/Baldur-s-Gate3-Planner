@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Reaper of Bhaal Clotilde](https://bg3.wiki/wiki/Clotilde)
+- Carried by [Reaper of Bhaal Clotilde](../../creatures/clotilde.md)
 
 ## Text
 
@@ -40,8 +40,8 @@ O Devotees of Untimely Death!
 
 It's time to skin, to flay, to make our presence felt! The terror must not wane.
 
-Those arrogant adventurers - make a bloody example of them! Tear them to gobbets! I will ensure that the hapless [Fists](https://bg3.wiki/wiki/Flaming_Fist) stay out of it.
+Those arrogant adventurers - make a bloody example of them! Tear them to gobbets! I will ensure that the hapless [Fists](../../lore/flaming-fist.md) stay out of it.
 
-And if any bystanders suffer unintended maiming or death, well - that's simply more offerings to all-mighty [Bhaal](https://bg3.wiki/wiki/Bhaal)!
+And if any bystanders suffer unintended maiming or death, well - that's simply more offerings to all-mighty [Bhaal](../../creatures/bhaal.md)!
 
 O.

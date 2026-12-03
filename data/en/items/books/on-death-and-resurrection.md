@@ -23,7 +23,7 @@ A thin and pliable volume, smelling faintly of dust.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Iosefa Elgin
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ A thin and pliable volume, smelling faintly of dust.
 
 ## Where to find
 
-- Found by reading [Stone Tablets](https://bg3.wiki/wiki/The_Emerald_Enclave:_Tenets) in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) at X: -457 Y: 25 and X: -445 Y: 37
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) at X: -284 Y: -304
+- Found by reading [Stone Tablets](../other/the-emerald-enclave-tenets.md) in the [Enclave Library](../../locations/inner-sanctum.md) at X: -457 Y: 25 and X: -445 Y: 37
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Dank Crypt](../../locations/overgrown-ruins.md) at X: -284 Y: -304
 
 ## Text
 
@@ -44,9 +44,9 @@ Of what value is a life? Far too esoteric a topic to warrant any serious critica
 
 But once we push aside the mysticism and dewy-eyed sentiment so often clouding our assessment, it is clear that across all the [spinning planes](https://forgottenrealms.fandom.com/wiki/Cosmology), each and every life does indeed have a quantifiable value. It is simply that not all are equally valuable.
 
-Consider: we already know that the destruction of our material form is not the end. If anything, our souls are more free after death, transcending planar barriers in search of a resting place that best befits our deeds, beliefs, and station in life. But even this assessment is subject to market forces: Lord [Kelemvor](https://bg3.wiki/wiki/Kelemvor) weighing our souls against how thoroughly we have given them over to other gods, empowering them in turn.
+Consider: we already know that the destruction of our material form is not the end. If anything, our souls are more free after death, transcending planar barriers in search of a resting place that best befits our deeds, beliefs, and station in life. But even this assessment is subject to market forces: Lord [Kelemvor](../../lore/deities.md) weighing our souls against how thoroughly we have given them over to other gods, empowering them in turn.
 
-There is, of course, an alternate route: not the end of the path, but the chance to retread it. [Clerics](https://bg3.wiki/wiki/Cleric) across the Realms wield the power to return life to any soul deemed worthy or willing enough. It is strange, then, that these so frequently intersect with those deemed wealthy enough, for the components for such a spell are beyond the means of most mortals.
+There is, of course, an alternate route: not the end of the path, but the chance to retread it. [Clerics](../../classes/cleric.md) across the Realms wield the power to return life to any soul deemed worthy or willing enough. It is strange, then, that these so frequently intersect with those deemed wealthy enough, for the components for such a spell are beyond the means of most mortals.
 
 I have interviewed those who have made such a return, and in truth have found them to be of the most dull and unimaginative sort that I cannot possibly imagine what it is they were so eager to return to.
 

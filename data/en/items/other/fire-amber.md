@@ -31,5 +31,5 @@ Lambent from within, these [crystals](https://forgottenrealms.fandom.com/wiki/Fi
 
 ## Where to find
 
-- Sold by various [merchants](../../core-rules/traders.md) after the party has sufficiently progressed throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
-- In the basement and third floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks)
+- Sold by various [merchants](../../core-rules/traders.md) after the party has sufficiently progressed throughout the game, such as [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- In the basement and third floor of [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md)

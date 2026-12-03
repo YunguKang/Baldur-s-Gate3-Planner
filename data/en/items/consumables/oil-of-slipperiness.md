@@ -25,13 +25,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Oil of Slipperiness** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Oil of Slipperiness** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 This sticky black unguent is thick and heavy in the container, but flows quickly when poured.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -40,9 +40,9 @@ This sticky black unguent is thick and heavy in the container, but flows quickly
 
 ## Condition: Freedom of Movement
 
-**[Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))**
+**[Freedom of Movement](../../conditions/freedom-of-movement-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)), spells or magical effects.
-- The affected creature cannot be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- The affected creature's [Movement Speed](../../core-rules/resources.md) cannot be reduced by [Difficult Terrain](../../conditions/technical/difficult-terrain-status-group.md), spells or magical effects.
+- The affected creature cannot be [Paralyzed](../../conditions/technical/paralyzed-status-group.md) or [Restrained](../../conditions/technical/restrained-status-group.md).

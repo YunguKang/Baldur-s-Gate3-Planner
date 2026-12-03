@@ -14,19 +14,19 @@ wiki_categories:
 
 # Bulbous Fungus
 
-**Bulbous Fungus** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bulbous Fungus** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In a chest in Bonecloak's Basement in the [Lower City](https://bg3.wiki/wiki/Lower_City).X: 1413 Y: 843
+- In a chest in Bonecloak's Basement in the [Lower City](../../locations/lower-city.md).X: 1413 Y: 843
 
 ## Notes
 
-- Despite not having an associated recipe, these Crystals will be automatically sorted into the [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch) when looted.
+- Despite not having an associated recipe, these Crystals will be automatically sorted into the [Alchemy Pouch](alchemy-pouch.md) when looted.

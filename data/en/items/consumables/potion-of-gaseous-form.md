@@ -19,13 +19,13 @@ uids:
 
 # Potion of Gaseous Form
 
-**Potion of Gaseous Form** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Potion](https://bg3.wiki/wiki/Potions)). It has a beneficial utility effect.
+**Potion of Gaseous Form** is a [Consumable](consumables.md) ([Potion](potions.md)). It has a beneficial utility effect.
 
 Consuming this potion feels more like swallowing vapour than liquid.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -34,44 +34,44 @@ Consuming this potion feels more like swallowing vapour than liquid.
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to grant yourself [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition)).
+- Consume the potion to grant yourself [Gaseous Form](../../conditions/gaseous-form-condition.md).
 
 ## Condition: Gaseous Form
 
-**[Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition))**
+**[Gaseous Form](../../conditions/gaseous-form-condition.md)**
 
 Duration: 10 turns
 
 - Transformed into a cloud of mist.
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all non-magical damage.
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Resistant](../../core-rules/damage.md) to all non-magical damage.
+- Has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
 - Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.
 - Cannot attack, cast spells, or speak.
 - The target's Strength and Dexterity scores are set to 10 while in this form.
-- Immune to [Bleeding](https://bg3.wiki/wiki/Bleeding).
+- Immune to [Bleeding](../../conditions/bleeding.md).
 
 ### Creature: Gaseous Form (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
-- **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
+- **[Dismiss Gaseous Form](../../features/actions/dismiss-gaseous-form.md)**: Dismiss your gaseous shape and turn back into your original form.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](https://bg3.wiki/wiki/Shove), [Thrown](https://bg3.wiki/wiki/Throw), or used as an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon)
+- **[Ethereal](../../features/passive/ethereal.md)**: Affected entity is incorporeal and can't be [Shoved](../../features/actions/shove.md), [Thrown](../../features/actions/throw.md), or used as an [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon.md)
 
 ## Where to find
 
 - Sold by various merchants throughout the game (provided the player character is of high enough level, often 9+)
 - Examples of merchants selling this item include:
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), prior to the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) on the main floor [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), after [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated
+  - [Quartermaster Talli](../../creatures/talli.md) at the [Last Light Inn](../../locations/last-light-inn.md), prior to the assault on [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Quartermaster Talli](../../creatures/talli.md) on the main floor [Moonrise Towers](../../locations/moonrise-towers.md), after [Ketheric Thorm](../../creatures/ketheric-thorm.md) is defeated
 
 ## Notes
 
-- This potion cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- This potion cannot be crafted via [Alchemy](../../core-rules/alchemy.md).

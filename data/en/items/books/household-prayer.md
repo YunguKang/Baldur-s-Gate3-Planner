@@ -17,13 +17,13 @@ uids:
 
 # Household Prayer
 
-**Household Prayer** seeks the grace of [Lathander](https://bg3.wiki/wiki/Deities#Lathander), [Selûne](https://bg3.wiki/wiki/Deities#Selûne), and [Kelemvor](https://bg3.wiki/wiki/Deities#Kelemvor).
+**Household Prayer** seeks the grace of [Lathander](../../lore/deities.md), [Selûne](../../lore/deities.md), and [Kelemvor](../../lore/deities.md).
 
 A common prayer, often hand-written and placed to bring the grace of the gods upon a household.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,10 +32,10 @@ A common prayer, often hand-written and placed to bring the grace of the gods up
 
 ## Where to find
 
-- [Apothecary](https://bg3.wiki/wiki/Blighted_Village#Apothecary) in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) X: 45 Y: 379
+- [Apothecary](../../meta/blighted-village.md) in [Blighted Village](../../meta/blighted-village.md) X: 45 Y: 379
 - Found throughout the game as set-dressing and random loot.
-- Commonly found all throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn)
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- Commonly found all throughout [Faerûn](../../locations/faerun.md)
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 

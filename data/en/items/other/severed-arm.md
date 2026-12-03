@@ -14,26 +14,26 @@ wiki_categories:
 
 # Severed Arm
 
-**Severed Arm** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Arm** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Heavy and slick with sweat and blood, this arm has a tendency to slip out of your hands.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 8 kg (16 lb)
 - Price: 1 gp
 
 # Variant
 
-**Severed Arm** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Arm** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Blood is still slowly trickling down this arm's serverd fingers.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 8 kg (16 lb)
 - Price: 1 gp
@@ -41,4 +41,4 @@ Blood is still slowly trickling down this arm's serverd fingers.
 ## Where to find
 
 - Throughout the game as set-dressing and random loot
-- Received from [Linsella](https://bg3.wiki/wiki/Linsella) if the party help her quell [Barnabus](https://bg3.wiki/wiki/Barnabus)
+- Received from [Linsella](../../creatures/linsella.md) if the party help her quell [Barnabus](../../creatures/barnabus.md)

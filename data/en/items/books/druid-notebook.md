@@ -17,14 +17,14 @@ uids:
 
 # Druid Notebook
 
-**Druid Notebook** recounts the story of a battle against [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), which also references the glaive [Sorrow](https://bg3.wiki/wiki/Sorrow). This text is written by an unknown Druid of [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Druid Notebook** recounts the story of a battle against [Ketheric Thorm](../../creatures/ketheric-thorm.md), which also references the glaive [Sorrow](../../equipment/weapons/sorrow.md). This text is written by an unknown Druid of [Emerald Grove](../../locations/emerald-grove.md).
 
 An ageing notebook telling the fragmented story of an accidental death and a cursed blade.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+- [Books](../../lore/books.md)
+- Author: [Circle of the Emerald Grove](../../lore/circle-of-the-emerald-grove.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,17 +32,17 @@ An ageing notebook telling the fragmented story of an accidental death and a cur
 
 ## Where to find
 
-- In the [Druids' Chambers](https://bg3.wiki/wiki/Druids%27_Chambers) at X: -435 Y: 3
+- In the [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) at X: -435 Y: 3
 
 ## Text
 
 [This is an ancient notebook, whose ink is faded and pages are starting to crumble. It's not easy, but some words can still be made out.]
 
-Ketheric is finished, but it cost us the [land](https://bg3.wiki/wiki/Shadow-Cursed_Lands). Darkness has fallen, corruption is everywhere.
+Ketheric is finished, but it cost us the [land](../../locations/shadow-cursed-lands.md). Darkness has fallen, corruption is everywhere.
 
 [...]
 
-...chased by shadows, picking us off, [druids](https://bg3.wiki/wiki/Druid) and [Harpers](https://bg3.wiki/wiki/Harpers) alike.
+...chased by shadows, picking us off, [druids](../../classes/druid.md) and [Harpers](../../lore/harpers.md) alike.
 
 [...]
 
@@ -58,6 +58,6 @@ Ketheric is finished, but it cost us the [land](https://bg3.wiki/wiki/Shadow-Cur
 
 ## Notes
 
-- Given the location of his journal, and what is known about his backstory, [Halsin](https://bg3.wiki/wiki/Halsin) may be the author of this notebook.
+- Given the location of his journal, and what is known about his backstory, [Halsin](../../creatures/halsin.md) may be the author of this notebook.
 - See also:
-  - [Personal Account](https://bg3.wiki/wiki/Personal_Account)
+  - [Personal Account](../other/personal-account.md)

@@ -17,14 +17,14 @@ uids:
 
 # On The Greater Healing Potion
 
-**On The Greater Healing Potion** is a recipe for [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**On The Greater Healing Potion** is a recipe for [Potion of Greater Healing](../consumables/potion-of-greater-healing.md) written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 Part 11 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,9 +32,9 @@ Part 11 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled drago
 
 ## Where to find
 
-- In the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -63 Y: 138
-- In the [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at X: -23 Y: 141
-- In [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -39 Y: -27
+- In the [Last Light Inn](../../locations/last-light-inn.md) at X: -63 Y: 138
+- In the [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) at X: -23 Y: 141
+- In [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -39 Y: -27
 
 ## Text
 
@@ -44,9 +44,9 @@ RECIPE for 1 Greater Healing
 
 Extracts Needed:
 
-- [Ashes of Balsam](https://bg3.wiki/wiki/Ashes_of_Balsam)
+- [Ashes of Balsam](../other/ashes-of-balsam.md)
 
-- [Salts of Chasm Creeper](https://bg3.wiki/wiki/Salts_of_Chasm_Creeper) or of Gnarled Tree Bark or of anything, really
+- [Salts of Chasm Creeper](../other/salts-of-chasm-creeper.md) or of Gnarled Tree Bark or of anything, really
 
 Method: Oh, just mix them together in a big bowl, who gives a damn...
 

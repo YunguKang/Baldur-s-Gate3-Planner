@@ -18,14 +18,14 @@ uids:
 
 # Flaming Fist New Recruit Booklet
 
-**Flaming Fist New Recruit Booklet** relates a certain [Flaming Fist's](https://bg3.wiki/wiki/Flaming_Fist) cynisicm regarding her duties.
+**Flaming Fist New Recruit Booklet** relates a certain [Flaming Fist's](../../lore/flaming-fist.md) cynisicm regarding her duties.
 
 A brief survival guide for new Flaming Fist recruits.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Edwynna](https://bg3.wiki/wiki/Edwynna)
+- [Books](../../lore/books.md)
+- Author: [Edwynna](../../creatures/edwynna.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ A brief survival guide for new Flaming Fist recruits.
 
 ## Where to find
 
-- On a table in the barracks of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at X: -13 Y: 225
+- On a table in the barracks of [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) at X: -13 Y: 225
 
 ## Text
 
@@ -47,4 +47,4 @@ Forget all of it. Every damned word.
 
 [Baldurians](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate%23Inhabitants) are not 'meek and innocent', and the only justice most of them deserve is the blunt end of a club. Every last one is either a criminal already or one theft away from becoming one. Don't trust a soul, because they sure as the Hells don't trust you. And to that, I say 'good'. They shouldn't. They should shiver when they see you coming, keep their eyes on the ground when you pass.
 
-Fear leads to order. Order leads to peace. This is your duty, no matter what [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr), or any other supposed 'bastion of justice' might tell you.
+Fear leads to order. Order leads to peace. This is your duty, no matter what [Ulder Ravengard](../../creatures/ulder-ravengard.md), [Liara Portyr](../../creatures/liara-portyr.md), or any other supposed 'bastion of justice' might tell you.

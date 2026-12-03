@@ -17,13 +17,13 @@ uids:
 
 # Wine Goblet
 
-**Wine Goblet** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Wine Goblet** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 This dwarven-crafted goblet may be empty of wine, but it's full of promise.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,17 +32,17 @@ This dwarven-crafted goblet may be empty of wine, but it's full of promise.
 
 ## Condition: Alcohol
 
-**[Alcohol](https://bg3.wiki/wiki/Alcohol_(condition))**
+**[Alcohol](../../conditions/alcohol-condition.md)**
 
 Duration: 2 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) checks.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) and [Charisma](../../core-rules/abilities/charisma.md) checks.
 
 ## Where to find
 
-- In [Worg Pens](https://bg3.wiki/wiki/Worg_Pens). [*verify*]
+- In [Worg Pens](../../locations/worg-pens.md). [*verify*]
 - Found as random loot throughout the game.
 
 ## Notes
 
-- Unlike other sources of the Alcohol condition, Wine Goblets do not cost a bonus action, making them useful for [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master) monks and users of the [Drunk set](https://bg3.wiki/wiki/Drunk_set).
+- Unlike other sources of the Alcohol condition, Wine Goblets do not cost a bonus action, making them useful for [Way of the Drunken Master](../../classes/subclasses/way-of-the-drunken-master.md) monks and users of the [Drunk set](../../equipment/sets/drunk-set.md).

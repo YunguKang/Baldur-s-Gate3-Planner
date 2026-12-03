@@ -31,4 +31,4 @@ One of thousands of feathers adorning a giant eagle, you can only hope this grac
 
 ## Where to find
 
-- Carried by [Giant Eagles](https://bg3.wiki/wiki/Giant_Eagle_(creature)) and [Ancient Giant Eagles](https://bg3.wiki/wiki/Ancient_Giant_Eagle)
+- Carried by [Giant Eagles](../../creatures/giant-eagle-creature.md) and [Ancient Giant Eagles](../../creatures/ancient-giant-eagle.md)

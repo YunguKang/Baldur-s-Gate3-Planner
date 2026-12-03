@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Leg
 
-Clown's Severed Leg is a [quest](https://bg3.wiki/wiki/Quest) item for [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+Clown's Severed Leg is a [quest](../../quests/quests.md) item for [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).
 
 A leg, slit and sundered, flaked with clown makeup and garbed in the pastels of the circus.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 8 kg (16 lb)
 - Price: 1 gp
@@ -30,9 +30,9 @@ A leg, slit and sundered, flaked with clown makeup and garbed in the pastels of 
 
 ## Where to find
 
-- On the corpse of [Incontinentia Figgin](https://bg3.wiki/wiki/Incontinentia_Figgin) at X: 793 Y: 980 in the basement of [Lavernica's Home](https://bg3.wiki/wiki/Lavernica%27s_Home)
+- On the corpse of [Incontinentia Figgin](../../creatures/incontinentia-figgin.md) at X: 793 Y: 980 in the basement of [Lavernica's Home](../../locations/lavernicas-home.md)
 
 ## Notes
 
-- Lavernica's Home is located at X: -76 Y: -70, west of the Lower City Central Wall Waypoint and south east of Bloomridge Park in the [Lower City](https://bg3.wiki/wiki/Lower_City)
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+- Lavernica's Home is located at X: -76 Y: -70, west of the Lower City Central Wall Waypoint and south east of Bloomridge Park in the [Lower City](../../locations/lower-city.md)
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).

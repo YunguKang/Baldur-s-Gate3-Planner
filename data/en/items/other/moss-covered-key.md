@@ -17,7 +17,7 @@ uids:
 
 # Moss-Covered Key
 
-Moss-Covered Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Moss-Covered Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 A simple key carried by a goblin in Moonhaven. Moss sticks stubbornly to the many nooks and crannies.
 
@@ -31,8 +31,8 @@ A simple key carried by a goblin in Moonhaven. Moss sticks stubbornly to the man
 
 ## Where to find
 
-- Carried by the Goblin Booyahg on the roof of the Apothecary in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
+- Carried by the Goblin Booyahg on the roof of the Apothecary in the [Blighted Village](../../meta/blighted-village.md)
 
 ## Usage
 
-- Opens the [Moss-Covered Chest](https://bg3.wiki/wiki/Moss-Covered_Chest) in Blighted Village at X: 29 Y: 405
+- Opens the [Moss-Covered Chest](moss-covered-chest.md) in Blighted Village at X: 29 Y: 405

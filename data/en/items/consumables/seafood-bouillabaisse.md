@@ -18,14 +18,14 @@ uids:
 
 # Seafood Bouillabaisse
 
-**Seafood Bouillabaisse** is a [consumable](https://bg3.wiki/wiki/Consumables) item and type of [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) that can be used to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Seafood Bouillabaisse** is a [consumable](consumables.md) item and type of [Camp Supplies](camp-supplies.md) that can be used to initiate [Long Rests](../../core-rules/resting.md).
 
 A visit to any of the Sword Coast's major ports isn't complete until you've tasted this popular stew of haddock, cod, clams and mussels, sprinkled with a pinch of fennel.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 15
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 15
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -34,7 +34,7 @@ A visit to any of the Sword Coast's major ports isn't complete until you've tast
 
 ## Where to find
 
-- In various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+- In various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)
 
 ## Notes
 

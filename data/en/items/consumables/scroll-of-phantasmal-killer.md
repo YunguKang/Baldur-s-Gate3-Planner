@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Phantasmal Killer
 
-Scroll of Phantasmal Killer is a single-use scroll that allows the user to cast [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer) as an action.
+Scroll of Phantasmal Killer is a single-use scroll that allows the user to cast [Phantasmal Killer](../../spells/level-4/phantasmal-killer.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,11 +31,11 @@ Scroll of Phantasmal Killer is a single-use scroll that allows the user to cast 
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Casts [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer)
+- Casts [Phantasmal Killer](../../spells/level-4/phantasmal-killer.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 10 turns
 
 ## Where to find

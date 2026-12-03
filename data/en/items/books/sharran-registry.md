@@ -17,13 +17,13 @@ uids:
 
 # Sharran Registry
 
-**Sharran Registry** contains a list of [Sharran](https://bg3.wiki/wiki/Shar) followers.
+**Sharran Registry** contains a list of [Sharran](../../creatures/shar.md) followers.
 
 A scuffed and battered tome, clearly passed through many hands down the years.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ A scuffed and battered tome, clearly passed through many hands down the years.
 
 ## Where to find
 
-- On a table next to a [Mithral](https://bg3.wiki/wiki/Mithral) vein in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -558 Y: 277
+- On a table next to a [Mithral](https://bg3.wiki/wiki/Mithral) vein in the [Abandoned Refuge](../../locations/abandoned-refuge.md) X: -558 Y: 277
 
 ## Text
 
 **THE LADY'S WORSHIPPERS**
 
-A registry of proud followers, recruited by Her loyal [paladin](https://bg3.wiki/wiki/Oathbreaker), [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+A registry of proud followers, recruited by Her loyal [paladin](../../classes/subclasses/oathbreaker.md), [Ketheric Thorm](../../creatures/ketheric-thorm.md).
 
-[Pages upon pages of names fill this book. Some are only nicknames; others consist of multiple noble titles; all of them are scratched out and annotated with ['no longer'](https://bg3.wiki/wiki/Ketheric_Thorm#Conversion_to_Shar).]
+[Pages upon pages of names fill this book. Some are only nicknames; others consist of multiple noble titles; all of them are scratched out and annotated with ['no longer'](../../creatures/ketheric-thorm.md).]

@@ -22,13 +22,13 @@ uids:
 
 # Fastidiously Perfect Outfit
 
-**Fastidiously Perfect Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Fastidiously Perfect Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Nimble fingers designed and created this outfit.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

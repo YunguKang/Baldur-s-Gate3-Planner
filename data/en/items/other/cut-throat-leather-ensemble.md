@@ -18,13 +18,13 @@ uids:
 
 # Cut-Throat Leather Ensemble
 
-**Cut-Throat Leather Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Cut-Throat Leather Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 With sharpened edges, this ensemble is not to be worn by the fainthearted... or by those who bleed easily.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ With sharpened edges, this ensemble is not to be worn by the fainthearted... or 
 
 ## Where to find
 
-- Available only to [Minthara](https://bg3.wiki/wiki/Minthara) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if the player did not romance her and agree to seize Baldur's Gate.
+- Available only to [Minthara](../../creatures/minthara.md) in the [epilogue](../../quests/acts/epilogue.md) if the player did not romance her and agree to seize Baldur's Gate.

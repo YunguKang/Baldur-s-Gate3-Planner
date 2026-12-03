@@ -14,13 +14,13 @@ wiki_categories:
 
 # Rotting Basket
 
-**Rotting Basket** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Rotting Basket** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Rugged, moist, and split in places, this basket seems about ready to fall apart.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 4 kg (8 lb)
 - Price: 1 gp

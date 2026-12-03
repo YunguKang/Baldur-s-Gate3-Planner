@@ -23,7 +23,7 @@ Militaristic script adorns the bone-white parchment of this personal missive.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,11 +32,11 @@ Militaristic script adorns the bone-white parchment of this personal missive.
 
 ## Where to find
 
-- In [Ketheric's Room](https://bg3.wiki/wiki/Moonrise_Towers#Ketheric's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -178 Y: -179
+- In [Ketheric's Room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -178 Y: -179
 
 ## Usage
 
-- A DC 15 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) happens when reading, succeeding it is required to decipher its meaning.
+- A DC 15 [Religion](../../core-rules/skills/religion.md) [Check](../../core-rules/abilities.md) happens when reading, succeeding it is required to decipher its meaning.
 
 ## Text
 
@@ -46,6 +46,6 @@ Militaristic script adorns the bone-white parchment of this personal missive.
 
 *<br>Your bleached skull the dome*
 
-*<br>Take on [Apostle's](https://bg3.wiki/wiki/Apostle_of_Myrkul) final form*
+*<br>Take on [Apostle's](../../creatures/apostle-of-myrkul.md) final form*
 
 *<br>Cathedral wrought of blessed bone*

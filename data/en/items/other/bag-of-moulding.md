@@ -17,13 +17,13 @@ uids:
 
 # Bag of Moulding
 
-**Bag of Moulding** is a [Container](https://bg3.wiki/wiki/Miscellaneous#Containers) that will rot any food that is put inside of it.
+**Bag of Moulding** is a [Container](miscellaneous.md) that will rot any food that is put inside of it.
 
 All food that is put into this bag immediately grows mould and spoils.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,26 +31,26 @@ All food that is put into this bag immediately grows mould and spoils.
 
 ## Where to find
 
-- Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+- Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 
 - This item is a reference to the tabletop D&D magic item *[Bag of holding](https://forgottenrealms.fandom.com/wiki/Bag_of_holding)*, which grants access to an extradimensional space capable of storing a limited volume and weight of materials.
 - This bag rots all [Food](https://bg3.wiki/wiki/Food) tagged items that are put inside it. However it does not affect drinks or supply packs. The conversions are listed as follows:
-  - [Fish](https://bg3.wiki/wiki/Fish) → [Rotten Fish](https://bg3.wiki/wiki/Rotten_Fish)
-  - [Banana](https://bg3.wiki/wiki/Banana) → [Rotten Banana](https://bg3.wiki/wiki/Rotten_Banana)
-  - [Lemon](https://bg3.wiki/wiki/Lemon) → [Rotten Lemon](https://bg3.wiki/wiki/Rotten_Lemon)
-  - [Carrot](https://bg3.wiki/wiki/Carrot) → [Rotten Carrot](https://bg3.wiki/wiki/Rotten_Carrot)
-  - [Tomato](https://bg3.wiki/wiki/Tomato) → [Rotten Tomato](https://bg3.wiki/wiki/Rotten_Tomato)
-  - [Blushcap Mushroom](https://bg3.wiki/wiki/Blushcap_Mushroom) → [Rotten Mushroom](https://bg3.wiki/wiki/Rotten_Mushroom)
-  - [Moulded Cheese Wedge](https://bg3.wiki/wiki/Moulded_Cheese_Wedge) → [Rotten Beregost Blue Wedge](https://bg3.wiki/wiki/Rotten_Beregost_Blue_Wedge)
-  - [Beregost Blue Wedge](https://bg3.wiki/wiki/Beregost_Blue_Wedge) → [Rotten Beregost Blue Wedge](https://bg3.wiki/wiki/Rotten_Beregost_Blue_Wedge)
-  - [Beregost Blue Wheel](https://bg3.wiki/wiki/Beregost_Blue_Wheel) → [Rotten Beregost Blue Wheel](https://bg3.wiki/wiki/Rotten_Beregost_Blue_Wheel)
-  - [Waterdhavian Cheese Wedge](https://bg3.wiki/wiki/Waterdhavian_Cheese_Wedge) → [Rotten Waterdhavian Cheese Wedge](https://bg3.wiki/wiki/Rotten_Waterdhavian_Cheese_Wedge)
-  - [Waterdhavian Cheese Wheel](https://bg3.wiki/wiki/Waterdhavian_Cheese_Wheel) → [Rotten Waterdhavian Cheese Wheel](https://bg3.wiki/wiki/Rotten_Waterdhavian_Cheese_Wheel)
-  - [Durinbold Cheese Wedge](https://bg3.wiki/wiki/Durinbold_Cheese_Wedge) → [Rotten Durinbold Cheese Wedge](https://bg3.wiki/wiki/Rotten_Durinbold_Cheese_Wedge)
-  - [Chicken Egg](https://bg3.wiki/wiki/Chicken_Egg) → [Rotten Chicken Eggs](https://bg3.wiki/wiki/Rotten_Chicken_Eggs)
-  - [Charming Little Egg](https://bg3.wiki/wiki/Charming_Little_Egg) → [Rotten Chicken Eggs](https://bg3.wiki/wiki/Rotten_Chicken_Eggs)
-  - [Treacle Tart](https://bg3.wiki/wiki/Treacle_Tart) → [Spoiled Treacle Tart](https://bg3.wiki/wiki/Spoiled_Treacle_Tart)
+  - [Fish](../consumables/fish.md) → [Rotten Fish](rotten-fish.md)
+  - [Banana](../consumables/banana.md) → [Rotten Banana](rotten-banana.md)
+  - [Lemon](../consumables/lemon.md) → [Rotten Lemon](rotten-lemon.md)
+  - [Carrot](../consumables/carrot.md) → [Rotten Carrot](rotten-carrot.md)
+  - [Tomato](../consumables/tomato.md) → [Rotten Tomato](rotten-tomato.md)
+  - [Blushcap Mushroom](../consumables/blushcap-mushroom.md) → [Rotten Mushroom](rotten-mushroom.md)
+  - [Moulded Cheese Wedge](../consumables/moulded-cheese-wedge.md) → [Rotten Beregost Blue Wedge](rotten-beregost-blue-wedge.md)
+  - [Beregost Blue Wedge](../consumables/beregost-blue-wedge.md) → [Rotten Beregost Blue Wedge](rotten-beregost-blue-wedge.md)
+  - [Beregost Blue Wheel](../consumables/beregost-blue-wheel.md) → [Rotten Beregost Blue Wheel](rotten-beregost-blue-wheel.md)
+  - [Waterdhavian Cheese Wedge](../consumables/waterdhavian-cheese-wedge.md) → [Rotten Waterdhavian Cheese Wedge](rotten-waterdhavian-cheese-wedge.md)
+  - [Waterdhavian Cheese Wheel](../consumables/waterdhavian-cheese-wheel.md) → [Rotten Waterdhavian Cheese Wheel](rotten-waterdhavian-cheese-wheel.md)
+  - [Durinbold Cheese Wedge](../consumables/durinbold-cheese-wedge.md) → [Rotten Durinbold Cheese Wedge](rotten-durinbold-cheese-wedge.md)
+  - [Chicken Egg](../consumables/chicken-egg.md) → [Rotten Chicken Eggs](rotten-chicken-eggs.md)
+  - [Charming Little Egg](../consumables/charming-little-egg.md) → [Rotten Chicken Eggs](rotten-chicken-eggs.md)
+  - [Treacle Tart](../consumables/treacle-tart.md) → [Spoiled Treacle Tart](../consumables/spoiled-treacle-tart.md)
 
-- Food items not on this list are converted instead to [Mouldy Food](https://bg3.wiki/wiki/Mouldy_Food), and interestingly keep their [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) value.
+- Food items not on this list are converted instead to [Mouldy Food](mouldy-food.md), and interestingly keep their [Camp Supplies](../consumables/camp-supplies.md) value.

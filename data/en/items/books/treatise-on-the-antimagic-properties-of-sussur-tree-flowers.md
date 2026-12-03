@@ -18,14 +18,14 @@ uids:
 
 # Treatise on the Antimagic Properties of Sussur Tree Flowers
 
-**Treatise on the Antimagic Properties of Sussur Tree Flowers** is written by [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst).
+**Treatise on the Antimagic Properties of Sussur Tree Flowers** is written by [Lenore De Hurst](../../characters/lenore-de-hurst.md).
 
-A research paper on [sussur tree flowers](https://bg3.wiki/wiki/Sussur_Bloom). Only the first paragraph is finished.
+A research paper on [sussur tree flowers](../other/sussur-bloom.md). Only the first paragraph is finished.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst)
+- [Books](../../lore/books.md)
+- Author: [Lenore De Hurst](../../characters/lenore-de-hurst.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ A research paper on [sussur tree flowers](https://bg3.wiki/wiki/Sussur_Bloom). O
 
 ## Where to find
 
-- Near the entrance to the backyard of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -27 Y: -292
+- Near the entrance to the backyard of the [Arcane Tower](../../locations/arcane-tower.md) at X: -27 Y: -292
 
 ## Text
 
@@ -41,6 +41,6 @@ THE ANTIMAGIC PROPERTIES OF SUSSUR TREE FLOWERS
 
 By L. De Hurst
 
-For those knowing about [sussur trees](https://bg3.wiki/wiki/Sussur_Tree_Bark), their magical properties have always been a topic of debate; not only their ability to create an antimagic aura, which is complete enough that even those unattuned to the [Weave](https://bg3.wiki/wiki/Weave) can feel its effect, but also - and most interestingly to those living in the World Above - the ways its roots, bark, and flowers can be harnessed to make magic items. Rumours of such items are rare, but spread in settlements bordering the [Underdark](https://bg3.wiki/wiki/Underdark). Their existence, however, has never been confirmed by any of our [clerics](https://bg3.wiki/wiki/Cleric), nor by any other reputable scholars. I hypothesised that these items are no mere legends, and indeed, in this treatise I will endeavour to explain how I myself created items that have antimagic properties, and that use the magical absorption of [sussur tree flowers](https://bg3.wiki/wiki/Sussur_Bloom) as a power source.
+For those knowing about [sussur trees](../other/sussur-tree-bark.md), their magical properties have always been a topic of debate; not only their ability to create an antimagic aura, which is complete enough that even those unattuned to the [Weave](../../lore/weave.md) can feel its effect, but also - and most interestingly to those living in the World Above - the ways its roots, bark, and flowers can be harnessed to make magic items. Rumours of such items are rare, but spread in settlements bordering the [Underdark](../../locations/underdark.md). Their existence, however, has never been confirmed by any of our [clerics](../../classes/cleric.md), nor by any other reputable scholars. I hypothesised that these items are no mere legends, and indeed, in this treatise I will endeavour to explain how I myself created items that have antimagic properties, and that use the magical absorption of [sussur tree flowers](../other/sussur-bloom.md) as a power source.
 
 [Lines have been drawn on the following pages, as if the author intended to fill them with writing, but the remainder of the thin book is blank.]

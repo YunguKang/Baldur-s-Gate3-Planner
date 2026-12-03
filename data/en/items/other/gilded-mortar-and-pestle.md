@@ -17,13 +17,13 @@ uids:
 
 # Gilded Mortar and Pestle
 
-**Gilded Mortar and Pestle** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item that can be sold for gold or bartered to a merchant.
+**Gilded Mortar and Pestle** is a common [Miscellaneous](miscellaneous.md) Item that can be sold for gold or bartered to a merchant.
 
 Gilded tools are no luxury for any serious alchemist. While wood is hard to clean, metal often binds to its contents, sometimes with disastrous consequences. A thin layer of gold solves both of these problems.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

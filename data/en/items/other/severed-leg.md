@@ -14,13 +14,13 @@ wiki_categories:
 
 # Severed Leg
 
-**Severed Leg** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Severed Leg** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Deep, purple bruises bloom on the putrid flesh wherever you touch this leg.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 8 kg (16 lb)
 - Price: 1 gp

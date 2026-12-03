@@ -15,73 +15,73 @@ wiki_categories:
 
 # Explosives
 
-**Explosives** are a kind of rapidly combustible [consumables](https://bg3.wiki/wiki/Consumables) in Baldur's Gate 3.
+**Explosives** are a kind of rapidly combustible [consumables](consumables.md) in Baldur's Gate 3.
 
 > “ Hah! Enough warriors to make this a fair fight. Failing that, we've got the means to make it unfair. That's why our every ounce of anything that goes boom is buried out in front of that gate. „
 
-— [Asharak](https://bg3.wiki/wiki/Asharak), on the virtues of strategically placed munitions
+— [Asharak](../../creatures/asharak.md), on the virtues of strategically placed munitions
 
 ## Overview
 
 Explosives cause one or more of the following effects:
 
-- [Fire](https://bg3.wiki/wiki/Fire) Area of Effect (AOE) damage
-- [Force](https://bg3.wiki/wiki/Force) AoE damage
+- [Fire](../../core-rules/damage-types/fire.md) Area of Effect (AOE) damage
+- [Force](../../core-rules/damage-types/force.md) AoE damage
 - Forcible displacement *(knockback)* of creatures.
 
-The listings provided below should be seen as non-exhaustive. For details about some saving throw effects, see [CanAreaDamageEvade (spell flag)](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)).
+The listings provided below should be seen as non-exhaustive. For details about some saving throw effects, see [CanAreaDamageEvade (spell flag)](../../spells/technical/canareadamageevade-spell-flag.md).
 
 ## Arrows
 
-> Main article: [Arrows](https://bg3.wiki/wiki/Arrows)
+> Main article: [Arrows](arrows.md)
 
 | Name | AOE Radius | Damage | Knockback | Save DC | On Save |
 |---|---|---|---|---|---|
-| <br>[Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder) | 2 m<br>7 ft | Weapon damage | 2 m<br>7 ft | DC 12 STR | halve damage<br>negate knockback |
-| <br>[Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow) | 5 m<br>17 ft | 4d6 [Fire](https://bg3.wiki/wiki/Fire)<br>4d6 [Force](https://bg3.wiki/wiki/Force) | 3 m<br>10 ft | DC 12 DEX | halve damage<br>negate knockback |
+| <br>[Arrow of Roaring Thunder](arrow-of-roaring-thunder.md) | 2 m<br>7 ft | Weapon damage | 2 m<br>7 ft | DC 12 STR | halve damage<br>negate knockback |
+| <br>[Smokepowder Arrow](smokepowder-arrow.md) | 5 m<br>17 ft | 4d6 [Fire](../../core-rules/damage-types/fire.md)<br>4d6 [Force](../../core-rules/damage-types/force.md) | 3 m<br>10 ft | DC 12 DEX | halve damage<br>negate knockback |
 
 ## Grenades
 
 ### Regular Grenades
 
-> See also: [Grenades#Regular Grenades](https://bg3.wiki/wiki/Grenades#Regular_Grenades)
+> See also: [Grenades#Regular Grenades](grenades.md)
 
 | Name | AOE Radius | Damage | Area/Condition | Knockback | Other |
 |---|---|---|---|---|---|
-| <br>[Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) | 3 m<br>10 ft | - | [Fire](https://bg3.wiki/wiki/Fire_(surface)) | - | - |
-| <br>[Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime) | 1 m<br>3 ft | 1d4+2 [Fire](https://bg3.wiki/wiki/Fire) | [Burning](https://bg3.wiki/wiki/Burning) (5 turns) | - | - |
-| <br>[Sanguine Explosive](https://bg3.wiki/wiki/Sanguine_Explosive) | 2 m<br>7 ft | 4d8 [Fire](https://bg3.wiki/wiki/Fire)<br>4d8 [Force](https://bg3.wiki/wiki/Force) | [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) (2 turns) | - | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17) to halve damage, negate Burning |
-| <br>[Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) | 4 m<br>13 ft | 3d4+9 [Force](https://bg3.wiki/wiki/Force)[1] | - | - | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage |
+| <br>[Alchemist's Fire](alchemists-fire.md) | 3 m<br>10 ft | - | [Fire](../../core-rules/surfaces/fire-surface.md) | - | - |
+| <br>[Ochre Jelly Slime](../other/ochre-jelly-slime.md) | 1 m<br>3 ft | 1d4+2 [Fire](../../core-rules/damage-types/fire.md) | [Burning](../../conditions/burning.md) (5 turns) | - | - |
+| <br>[Sanguine Explosive](sanguine-explosive.md) | 2 m<br>7 ft | 4d8 [Fire](../../core-rules/damage-types/fire.md)<br>4d8 [Force](../../core-rules/damage-types/force.md) | [Burning](../../conditions/burning-orthonic.md) (2 turns) | - | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17) to halve damage, negate Burning |
+| <br>[Smokepowder Bomb](smokepowder-bomb.md) | 4 m<br>13 ft | 3d4+9 [Force](../../core-rules/damage-types/force.md)[1] | - | - | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage |
 
 ### Special Grenades
 
-> See also: [Grenades#Special Grenades](https://bg3.wiki/wiki/Grenades#Special_Grenades)
+> See also: [Grenades#Special Grenades](grenades.md)
 
 | Name | AOE Radius | Damage | Area/Condition | Knockback | Other |
 |---|---|---|---|---|---|
-| <br>[Brilliant Retort](https://bg3.wiki/wiki/Brilliant_Retort) | 4 m<br>13 ft | 3d4+9 [Force](https://bg3.wiki/wiki/Force)[1] | [Silenced](https://bg3.wiki/wiki/Silenced) (2 turns) | - | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage, negate Silenced |
-| <br>[Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb) | 1 m<br>3 ft | 1d4+2 [Fire](https://bg3.wiki/wiki/Fire) | [Burning](https://bg3.wiki/wiki/Burning) (5 turns) | - | Identical to [Ochre Jelly Slime](https://bg3.wiki/wiki/Ochre_Jelly_Slime) |
-| <br>[Orthon Explosive](https://bg3.wiki/wiki/Orthon_Explosive) | 4 m<br>13 ft | 3d6 [Fire](https://bg3.wiki/wiki/Fire) | [Infernal Burning](https://bg3.wiki/wiki/Infernal_Burning) (3 turns) | - | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13) to halve damage, negate Infernal Burning |
-| <br>[Orthonic Handbomb](https://bg3.wiki/wiki/Orthonic_Handbomb) | 2 m<br>7 ft | 4d8 [Fire](https://bg3.wiki/wiki/Fire)<br>4d8 [Force](https://bg3.wiki/wiki/Force) | [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) (2 turns) | - | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 17) to halve damage, negate Burning |
-| <br>[Surprise-Based Teddy Bear](https://bg3.wiki/wiki/Surprise-Based_Teddy_Bear) | 4 m<br>13 ft | 6d6 [Fire](https://bg3.wiki/wiki/Fire) | - | 2 m<br>7 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) to halve damage |
+| <br>[Brilliant Retort](brilliant-retort.md) | 4 m<br>13 ft | 3d4+9 [Force](../../core-rules/damage-types/force.md)[1] | [Silenced](../../conditions/silenced.md) (2 turns) | - | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage, negate Silenced |
+| <br>[Flammable Slime Bomb](flammable-slime-bomb.md) | 1 m<br>3 ft | 1d4+2 [Fire](../../core-rules/damage-types/fire.md) | [Burning](../../conditions/burning.md) (5 turns) | - | Identical to [Ochre Jelly Slime](../other/ochre-jelly-slime.md) |
+| <br>[Orthon Explosive](orthon-explosive.md) | 4 m<br>13 ft | 3d6 [Fire](../../core-rules/damage-types/fire.md) | [Infernal Burning](../../conditions/infernal-burning.md) (3 turns) | - | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) to halve damage, negate Infernal Burning |
+| <br>[Orthonic Handbomb](orthonic-handbomb.md) | 2 m<br>7 ft | 4d8 [Fire](../../core-rules/damage-types/fire.md)<br>4d8 [Force](../../core-rules/damage-types/force.md) | [Burning](../../conditions/burning-orthonic.md) (2 turns) | - | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 17) to halve damage, negate Burning |
+| <br>[Surprise-Based Teddy Bear](surprise-based-teddy-bear.md) | 4 m<br>13 ft | 6d6 [Fire](../../core-rules/damage-types/fire.md) | - | 2 m<br>7 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) to halve damage |
 
 ## Satchels and Barrels
 
-> See also: [Grenades#Satchels and Barrels](https://bg3.wiki/wiki/Grenades#Satchels_and_Barrels)
+> See also: [Grenades#Satchels and Barrels](grenades.md)
 
 | Name | AOE Radius | Damage | Area | Knockback | Other |
 |---|---|---|---|---|---|
-| <br>[Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel) | 6 m<br>20 ft | 4d6 [Fire](https://bg3.wiki/wiki/Fire)[2] | [Fire](https://bg3.wiki/wiki/Fire_(surface)) (ignited)<br> [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)) (destroyed) | 3 m<br>10 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14) to halve damage |
-| <br>[Nautiloid Tank](https://bg3.wiki/wiki/Nautiloid_Tank) | 6 m<br>20 ft | 6d6 [Fire](https://bg3.wiki/wiki/Fire)[2] | [Fire](https://bg3.wiki/wiki/Fire_(surface)) (ignited)<br> [Mysterious Liquid](https://bg3.wiki/wiki/Mysterious_Liquid) (destroyed) | 3 m<br>10 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage |
-| <br>[Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel) | 6 m<br>20 ft | 6d6 [Fire](https://bg3.wiki/wiki/Fire)[2] | [Fire](https://bg3.wiki/wiki/Fire_(surface)) (ignited)<br> [Oil](https://bg3.wiki/wiki/Oil) (destroyed) | 3 m<br>10 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage |
-| <br>[Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel) | 18 m<br>60 ft | 10d8+40 [Force](https://bg3.wiki/wiki/Force) | - | 6 m<br>20 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage |
-| <br>[Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb) | 18 m<br>60 ft | 10d8+40 [Force](https://bg3.wiki/wiki/Force) | - | 6 m<br>20 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage |
-| <br>[Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial) | 6 m<br>20 ft | 5d4+18 [Force](https://bg3.wiki/wiki/Force) | - | 6 m<br>20 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve damage |
-| <br>[Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) | 6 m<br>20 ft | 4d4+18 [Force](https://bg3.wiki/wiki/Force)[2][3]<br>2d6 [Fire](https://bg3.wiki/wiki/Fire)<br>2d6 [Force](https://bg3.wiki/wiki/Force) | [Fire](https://bg3.wiki/wiki/Fire_(surface)) (ignited)<br> [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) (destroyed) | 6 m<br>20 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve initial Force damage and negate Fire damage. |
-| <br>[Smokepowder Satchel](https://bg3.wiki/wiki/Smokepowder_Satchel) | 3 m<br>10 ft | 3d4+9 [Force](https://bg3.wiki/wiki/Force)[2][3]<br>2d6 [Fire](https://bg3.wiki/wiki/Fire)<br>2d6 [Force](https://bg3.wiki/wiki/Force) | [Fire](https://bg3.wiki/wiki/Fire_(surface)) (ignited)<br> [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) (destroyed) | 3 m<br>10 ft | [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) to halve initial Force damage and negate Fire damage. |
+| <br>[Firewine Barrel](firewine-barrel.md) | 6 m<br>20 ft | 4d6 [Fire](../../core-rules/damage-types/fire.md)[2] | [Fire](../../core-rules/surfaces/fire-surface.md) (ignited)<br> [Alcohol](../../core-rules/surfaces/alcohol-surface.md) (destroyed) | 3 m<br>10 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14) to halve damage |
+| <br>[Nautiloid Tank](nautiloid-tank.md) | 6 m<br>20 ft | 6d6 [Fire](../../core-rules/damage-types/fire.md)[2] | [Fire](../../core-rules/surfaces/fire-surface.md) (ignited)<br> [Mysterious Liquid](../../core-rules/surfaces/mysterious-liquid.md) (destroyed) | 3 m<br>10 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage |
+| <br>[Oil Barrel](oil-barrel.md) | 6 m<br>20 ft | 6d6 [Fire](../../core-rules/damage-types/fire.md)[2] | [Fire](../../core-rules/surfaces/fire-surface.md) (ignited)<br> [Oil](../../core-rules/surfaces/oil.md) (destroyed) | 3 m<br>10 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage |
+| <br>[Runepowder Barrel](runepowder-barrel.md) | 18 m<br>60 ft | 10d8+40 [Force](../../core-rules/damage-types/force.md) | - | 6 m<br>20 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage |
+| <br>[Runepowder Bomb](runepowder-bomb.md) | 18 m<br>60 ft | 10d8+40 [Force](../../core-rules/damage-types/force.md) | - | 6 m<br>20 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage |
+| <br>[Runepowder Vial](runepowder-vial.md) | 6 m<br>20 ft | 5d4+18 [Force](../../core-rules/damage-types/force.md) | - | 6 m<br>20 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve damage |
+| <br>[Smokepowder Barrel](smokepowder-barrel.md) | 6 m<br>20 ft | 4d4+18 [Force](../../core-rules/damage-types/force.md)[2][3]<br>2d6 [Fire](../../core-rules/damage-types/fire.md)<br>2d6 [Force](../../core-rules/damage-types/force.md) | [Fire](../../core-rules/surfaces/fire-surface.md) (ignited)<br> [Smokepowder](../../core-rules/surfaces/smokepowder-surface.md) (destroyed) | 6 m<br>20 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve initial Force damage and negate Fire damage. |
+| <br>[Smokepowder Satchel](smokepowder-satchel.md) | 3 m<br>10 ft | 3d4+9 [Force](../../core-rules/damage-types/force.md)[2][3]<br>2d6 [Fire](../../core-rules/damage-types/fire.md)<br>2d6 [Force](../../core-rules/damage-types/force.md) | [Fire](../../core-rules/surfaces/fire-surface.md) (ignited)<br> [Smokepowder](../../core-rules/surfaces/smokepowder-surface.md) (destroyed) | 3 m<br>10 ft | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) to halve initial Force damage and negate Fire damage. |
 
 ## Notes and references
 
-1. ↑ 1.0 1.1 There is a bug common to [Brilliant Retort](https://bg3.wiki/wiki/Brilliant_Retort) and [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) (of which the former is a variant) that applies multiple instances of damage to each creature in the blast range. Each instance of damage triggers its own saving throw.
-2. ↑ 2.0 2.1 2.2 2.3 2.4 This item ignites if thrown or placed onto a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface
-3. ↑ 3.0 3.1 There are edge cases specific to [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel) and [Smokepowder Satchels](https://bg3.wiki/wiki/Smokepowder_Satchel) listed on their respective pages.
+1. ↑ 1.0 1.1 There is a bug common to [Brilliant Retort](brilliant-retort.md) and [Smokepowder Bomb](smokepowder-bomb.md) (of which the former is a variant) that applies multiple instances of damage to each creature in the blast range. Each instance of damage triggers its own saving throw.
+2. ↑ 2.0 2.1 2.2 2.3 2.4 This item ignites if thrown or placed onto a [Fire](../../core-rules/surfaces/fire-surface.md) surface
+3. ↑ 3.0 3.1 There are edge cases specific to [Smokepowder Barrels](smokepowder-barrel.md) and [Smokepowder Satchels](smokepowder-satchel.md) listed on their respective pages.

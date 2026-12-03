@@ -20,13 +20,13 @@ uids:
 
 # Rotten Mushroom
 
-**Rotten Mushroom** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Rotten Mushroom** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 Slimy and mouldy, this mushroom smells strongly of rotting leaves.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -35,17 +35,17 @@ Slimy and mouldy, this mushroom smells strongly of rotting leaves.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 # Variant
 
-**Rotten Mushroom** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Rotten Mushroom** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 Though tall and red, this mushroom is covered in fuzzy mould.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.09 kg (0.18 lb)
@@ -54,7 +54,7 @@ Though tall and red, this mushroom is covered in fuzzy mould.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Where to find
 

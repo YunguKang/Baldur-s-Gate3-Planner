@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Oliver Tefoco](https://bg3.wiki/wiki/Oliver_Tefoco)
+- [Notes](../../lore/notes.md)
+- Author: [Oliver Tefoco](../../creatures/oliver-tefoco.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Sitting on a cupboard in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home) at X: -69 Y: -106
+- Sitting on a cupboard in [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home) at X: -69 Y: -106
 
 ## Text
 
 Dear Bubbles,
 
-I can't believe my oldest baby girl just had her own baby girl! I'll come out to [Stonyeyes](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate/Stonyeyes) for a visit as soon as I'm sure the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) will let me back in through [Basilisk Gate](https://forgottenrealms.fandom.com/wiki/Basilisk_Gate) afterward - I'm sure you don't want me stuck hanging out in your rooms with a newborn to tend to! Were you surprised to hear the envelope jingle a bit when you picked it up! Buy little Dorimara a cute little hat with a doober on it, and tell her it's from Pop-pop!
+I can't believe my oldest baby girl just had her own baby girl! I'll come out to [Stonyeyes](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate/Stonyeyes) for a visit as soon as I'm sure the [Flaming Fist](../../lore/flaming-fist.md) will let me back in through [Basilisk Gate](https://forgottenrealms.fandom.com/wiki/Basilisk_Gate) afterward - I'm sure you don't want me stuck hanging out in your rooms with a newborn to tend to! Were you surprised to hear the envelope jingle a bit when you picked it up! Buy little Dorimara a cute little hat with a doober on it, and tell her it's from Pop-pop!

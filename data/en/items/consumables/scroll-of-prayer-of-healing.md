@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Scroll of Prayer of Healing is single-use scroll that allows the user to cast [Prayer of Healing](https://bg3.wiki/wiki/Prayer_of_Healing) as an action.
+Scroll of Prayer of Healing is single-use scroll that allows the user to cast [Prayer of Healing](../../spells/level-2/prayer-of-healing.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)

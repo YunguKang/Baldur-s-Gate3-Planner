@@ -18,13 +18,13 @@ uids:
 
 # Shadowheart's Underwear
 
-**Shadowheart's Underwear** is a common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Shadowheart's Underwear** is a common [Underwear](../../equipment/other/camp-clothing.md).
 
 If pants could brood...
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ If pants could brood...
 
 ## Where to find
 
-- [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) starting underwear
+- [Shadowheart's](../../creatures/shadowheart.md) starting underwear
 
 ## Notes
 

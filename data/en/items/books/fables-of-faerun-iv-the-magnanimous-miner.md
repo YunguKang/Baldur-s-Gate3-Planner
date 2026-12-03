@@ -17,13 +17,13 @@ uids:
 
 # Fables of Faerûn IV: The Magnanimous Miner
 
-**Fables of Faerûn IV: The Magnanimous Miner** is a part of a collection of fables on [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn).
+**Fables of Faerûn IV: The Magnanimous Miner** is a part of a collection of fables on [Faerûn](../../locations/faerun.md).
 
 One of a series of thin tomes illustrating simple lessons to readers of all ages.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,9 +32,9 @@ One of a series of thin tomes illustrating simple lessons to readers of all ages
 
 ## Where to find
 
-- Carried by the [Bugbear Assassin](https://bg3.wiki/wiki/Bugbear_Assassin) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-- In a Wardrobe near [Lump the Enlightened](https://bg3.wiki/wiki/Lump) in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
-- On the floor in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), in one of the ruined buildings on the upper floors at X: 8 Y: -178
+- Carried by the [Bugbear Assassin](../../creatures/bugbear-assassin.md) in the [Emerald Grove](../../locations/emerald-grove.md)
+- In a Wardrobe near [Lump the Enlightened](../../creatures/lump.md) in the [Blighted Village](../../meta/blighted-village.md)
+- On the floor in the [Decrepit Village](../../locations/decrepit-village.md), in one of the ruined buildings on the upper floors at X: 8 Y: -178
 
 ## Text
 
@@ -59,8 +59,8 @@ Sadie found no pity in her heart, and walked away.
 ## Notes
 
 - See also:
-  - [Fables of Faerûn I: The Dimwitted Drow](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_I:_The_Dimwitted_Drow)
-  - [Fables of Faerûn II: The Daring Duergar](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_II:_The_Daring_Duergar)
-  - [Fables of Faerûn III: The Enticing Elder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_III:_The_Enticing_Elder)
-  - [Fables of Faerûn V: The Boy and the Beholder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_V:_The_Boy_and_the_Beholder)
-  - [Fables of Faerûn VI: The Cheerful Deep Gnome](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_VI:_The_Cheerful_Deep_Gnome)
+  - [Fables of Faerûn I: The Dimwitted Drow](fables-of-faerun-i-the-dimwitted-drow.md)
+  - [Fables of Faerûn II: The Daring Duergar](fables-of-faerun-ii-the-daring-duergar.md)
+  - [Fables of Faerûn III: The Enticing Elder](fables-of-faerun-iii-the-enticing-elder.md)
+  - [Fables of Faerûn V: The Boy and the Beholder](fables-of-faerun-v-the-boy-and-the-beholder.md)
+  - [Fables of Faerûn VI: The Cheerful Deep Gnome](fables-of-faerun-vi-the-cheerful-deep-gnome.md)

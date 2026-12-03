@@ -17,7 +17,7 @@ uids:
 
 # Well-Worn Dress Shoes
 
-**Well-Worn Dress Shoes** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Well-Worn Dress Shoes** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 All the polish in the world can't hide the grass stains on these shoes.
 
@@ -31,4 +31,4 @@ All the polish in the world can't hide the grass stains on these shoes.
 
 ## Where to find
 
-- Available only to [Halsin](https://bg3.wiki/wiki/Halsin) in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only to [Halsin](../../creatures/halsin.md) in the [epilogue](../../quests/acts/epilogue.md)

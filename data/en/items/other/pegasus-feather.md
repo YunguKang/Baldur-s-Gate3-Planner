@@ -31,4 +31,4 @@ This feather would make the softest duck down feel like hedgehog quills.
 
 ## Where to find
 
-- Sold by various [merchants](../../core-rules/traders.md) once the party has sufficiently progressed in [level](../../core-rules/character-level.md) in the game, including [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by various [merchants](../../core-rules/traders.md) once the party has sufficiently progressed in [level](../../core-rules/character-level.md) in the game, including [Blurg](../../creatures/blurg.md) and [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)

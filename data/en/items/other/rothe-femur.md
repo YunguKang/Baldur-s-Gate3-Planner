@@ -18,13 +18,13 @@ uids:
 
 # Rothé Femur
 
-**Rothé Femur** is a common [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Rothé Femur** is a common [miscellaneous](miscellaneous.md) item.
 
 Tiny hairline fractures spread across this giant bone.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.4 kg (0.8 lb)
 - Price: 1 gp
@@ -32,18 +32,18 @@ Tiny hairline fractures spread across this giant bone.
 
 ## Where to find
 
-- Found in the [Jungle](https://bg3.wiki/wiki/Jungle) at X: -1529 Y: -1466
-- Found near the living Rothé in the [Grymforge](https://bg3.wiki/wiki/Grymforge) in the underdark. X: -646 Y: 418
+- Found in the [Jungle](../../locations/jungle.md) at X: -1529 Y: -1466
+- Found near the living Rothé in the [Grymforge](../../locations/grymforge.md) in the underdark. X: -646 Y: 418
 
 # Variant
 
-**Rothé Femur** is a common [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Rothé Femur** is a common [miscellaneous](miscellaneous.md) item.
 
 A heavy bone, stripped of all flesh.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.4 kg (0.8 lb)
 - Price: 1 gp
@@ -51,4 +51,4 @@ A heavy bone, stripped of all flesh.
 
 ## Where to find
 
-- Found near the living Rothé in the [Grymforge](https://bg3.wiki/wiki/Grymforge) in the [Underdark](https://bg3.wiki/wiki/Underdark). X: -646 Y: 418
+- Found near the living Rothé in the [Grymforge](../../locations/grymforge.md) in the [Underdark](../../locations/underdark.md). X: -646 Y: 418

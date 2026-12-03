@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Tiefling Vice
 
-Elixir of Tiefling Vice is a rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of a tieflings best qualities distilled into a bottle.
+Elixir of Tiefling Vice is a rare [Elixir](elixirs.md) made up of all of a tieflings best qualities distilled into a bottle.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,25 +33,25 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Upon consumption gain each only once until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest):
-  - [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy)
-  - [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)
-  - [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)
-  - [Flame Blade](https://bg3.wiki/wiki/Flame_Blade)
+- Upon consumption gain each only once until your next [Long Rest](../../core-rules/resting.md):
+  - [Thaumaturgy](../../spells/level-0/thaumaturgy.md)
+  - [Hellish Rebuke](../../spells/level-1/hellish-rebuke.md)
+  - [Burning Hands](../../spells/level-1/burning-hands.md)
+  - [Flame Blade](../../spells/level-2/flame-blade.md)
 
 ## Condition: Fiendish Vice
 
-**[Fiendish Vice](https://bg3.wiki/wiki/Fiendish_Vice)**
+**[Fiendish Vice](../../conditions/fiendish-vice.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity can call on diabolic arcana to cast [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy), [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke), [Burning Hands](https://bg3.wiki/wiki/Burning_Hands), and [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) once each until the next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity can call on diabolic arcana to cast [Thaumaturgy](../../spells/level-0/thaumaturgy.md), [Hellish Rebuke](../../spells/level-1/hellish-rebuke.md), [Burning Hands](../../spells/level-1/burning-hands.md), and [Flame Blade](../../spells/level-2/flame-blade.md) once each until the next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for a tiefling's blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for a tiefling's blood
 
 ## Notes
 

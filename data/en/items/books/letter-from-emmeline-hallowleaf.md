@@ -17,14 +17,14 @@ uids:
 
 # Letter from Emmeline Hallowleaf
 
-**Letter from Emmeline Hallowleaf** is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+**Letter from Emmeline Hallowleaf** is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
+- [Notes](../../lore/notes.md)
+- Author: [Emmeline Hallowleaf](../../creatures/emmeline-hallowleaf.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
-My dear [Shadowheart](https://bg3.wiki/wiki/Shadowheart),
+My dear [Shadowheart](../../creatures/shadowheart.md),
 
 Here's the recipe I mentioned the other day. I wanted to write it down for you just in case it slipped my mind again. I can show you myself once you're home. Enjoy your party, and pass on my best to all your friends.
 
@@ -87,6 +87,6 @@ PS - if you do not salt the pasta water, you can save it to feed to the plants i
 ## Notes
 
 - Contingent on:
-  - [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf) and Emmeline surviving [Act Three](https://bg3.wiki/wiki/Act_Three)
-  - Shadowheart as [Origin](https://bg3.wiki/wiki/Origin) - she has to decide to live with her parents during scene were she is the lying on the bed and contemplating the future right before the epilogue.
-  - Shadowheart as [Companion](https://bg3.wiki/wiki/Companion) - if she is romanced, it is necessary to break off the relationship during the romance resolution scene before the epilogue.
+  - [Arnell Hallowleaf](../../creatures/arnell-hallowleaf.md) and Emmeline surviving [Act Three](../../quests/acts/act-three.md)
+  - Shadowheart as [Origin](../../character-creation/origins.md) - she has to decide to live with her parents during scene were she is the lying on the bed and contemplating the future right before the epilogue.
+  - Shadowheart as [Companion](../../characters/companions.md) - if she is romanced, it is necessary to break off the relationship during the romance resolution scene before the epilogue.

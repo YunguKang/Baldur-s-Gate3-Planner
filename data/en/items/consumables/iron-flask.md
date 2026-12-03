@@ -18,13 +18,13 @@ uids:
 
 # Iron Flask
 
-Iron Flask is a story item which can be [thrown](https://bg3.wiki/wiki/Throw).
+Iron Flask is a story item which can be [thrown](../../features/actions/throw.md).
 
 A flask that can hold friends and foes. Likely to make the former the latter.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Story Item
 - Weight: 1 kg (2 lb)
@@ -33,24 +33,24 @@ A flask that can hold friends and foes. Likely to make the former the latter.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Investigate the Iron Flask (starts a dialogue).
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the flask.
+- [Throw](../../features/actions/throw.md) the flask.
   - Range: 18 m (60 ft)
-  - Releases a [Spectator](https://bg3.wiki/wiki/Spectator) which is hostile to all nearby creatures (including you).
+  - Releases a [Spectator](../../creatures/spectator.md) which is hostile to all nearby creatures (including you).
 
 ## Where to find
 
-- Inside the locked [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox) in the [Risen Road Cave](https://bg3.wiki/wiki/The_Risen_Road#Cave) at X: 39 Y: 628
+- Inside the locked [Caravan Strongbox](../other/caravan-strongbox.md) in the [Risen Road Cave](../../locations/the-risen-road.md) at X: 39 Y: 628
 
 ## Notes
 
-- If the Caravan Strongbox is delivered to [Zarys](https://bg3.wiki/wiki/Zarys), it can be stolen back immediately or looted from [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra); the Iron Flask will still be inside.
-  - Multiple players have reported being unable to steal the strongbox back from Zarys once it is delivered to her, but the ability to steal it back from Zarys before the next long rest or area transition does not manifest in an unmodified version of the game at any [difficulty](https://bg3.wiki/wiki/Difficulty) level.
-- If not obtained in Act One, the Iron Flask can be looted from the corpse of [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) at the conclusion of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and [The High Harper](https://bg3.wiki/wiki/The_High_Harper).
-- The Iron Flask can be used for [early acquisition](https://bg3.wiki/wiki/Guide:Early_Silver_Sword) of the [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane).
-- Taking the flask from the Caravan Strongbox grants the inspiration [Open for a Surprise](https://bg3.wiki/wiki/Criminal#Open_for_a_Surprise) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+- If the Caravan Strongbox is delivered to [Zarys](../../creatures/zarys.md), it can be stolen back immediately or looted from [Slick Inatra](../../creatures/slick-inatra.md); the Iron Flask will still be inside.
+  - Multiple players have reported being unable to steal the strongbox back from Zarys once it is delivered to her, but the ability to steal it back from Zarys before the next long rest or area transition does not manifest in an unmodified version of the game at any [difficulty](../../core-rules/difficulty.md) level.
+- If not obtained in Act One, the Iron Flask can be looted from the corpse of [Roah Moonglow](../../creatures/roah-moonglow.md) at the conclusion of [Aid the Underduke](../../quests/aid-the-underduke.md) and [The High Harper](../../quests/the-high-harper.md).
+- The Iron Flask can be used for [early acquisition](https://bg3.wiki/wiki/Guide:Early_Silver_Sword) of the [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md).
+- Taking the flask from the Caravan Strongbox grants the inspiration [Open for a Surprise](../../backgrounds/criminal.md) to party members with the [Criminal](../../backgrounds/criminal.md) background.

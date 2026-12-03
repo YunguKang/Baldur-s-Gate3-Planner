@@ -17,11 +17,11 @@ uids:
 
 # In-progress Essay
 
-**In-progress Essay** is a piece of writing by an unknown author on the [Dead Three](https://bg3.wiki/wiki/Dead_Three).
+**In-progress Essay** is a piece of writing by an unknown author on the [Dead Three](../../lore/deities/dead-three.md).
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -30,8 +30,8 @@ uids:
 
 ## Where to find
 
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 115 Y: -30
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 115 Y: -30
 
 ## Text
 
-...thus I wonder whether the following thesis might hold water: That as city life becomes more precarious, as the marching armies menace the borders, that people will turn not to the gods who allowed this to happen, but to the dark entities who might have the power to stop it. I speak of the Dead Three: [Bane](https://bg3.wiki/wiki/Bane_(deity)), [Bhaal](https://bg3.wiki/wiki/Bhaal), and [Myrkul](https://bg3.wiki/wiki/Myrkul). For when death threatens your door, who better than the god of living death to protect you? Is it not better to murder than be murdered? And through domination in its purest form, is not the dominator protected? I predict, then, that the coming days will see a wave of conversion such as we have never seen before.
+...thus I wonder whether the following thesis might hold water: That as city life becomes more precarious, as the marching armies menace the borders, that people will turn not to the gods who allowed this to happen, but to the dark entities who might have the power to stop it. I speak of the Dead Three: [Bane](../../creatures/bane-deity.md), [Bhaal](../../creatures/bhaal.md), and [Myrkul](../../creatures/myrkul.md). For when death threatens your door, who better than the god of living death to protect you? Is it not better to murder than be murdered? And through domination in its purest form, is not the dominator protected? I predict, then, that the coming days will see a wave of conversion such as we have never seen before.

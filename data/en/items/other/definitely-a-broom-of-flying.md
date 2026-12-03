@@ -17,13 +17,13 @@ uids:
 
 # Definitely a Broom of Flying
 
-**Definitely a Broom of Flying** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Definitely a Broom of Flying** is a common [Miscellaneous](miscellaneous.md) item.
 
 This magical broom bestows the power of flight to winged beings. Warning: chickens not included.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,10 +31,10 @@ This magical broom bestows the power of flight to winged beings. Warning: chicke
 
 ## Where to find
 
-Given as a consolation prize by [Akabi](https://bg3.wiki/wiki/Akabi) after failing to win the jackpot at the [Wheel of Fortune](https://bg3.wiki/wiki/Circus_of_the_Last_Days#Layout)
+Given as a consolation prize by [Akabi](../../creatures/akabi.md) after failing to win the jackpot at the [Wheel of Fortune](../../locations/circus-of-the-last-days.md)
 
 ## Notes
 
-- Cannot be equipped and does **not**, in fact, grant [Flight](https://bg3.wiki/wiki/Flight).
+- Cannot be equipped and does **not**, in fact, grant [Flight](../../conditions/flight.md).
 - This item is a reference to the tabletop D&D magic item *[Broom of flying](https://forgottenrealms.fandom.com/wiki/Broom_of_flying)*.
 - This item may also be a reference to Critical Role Campaign 1 in which Vex gets a [flying broom](https://criticalrole.fandom.com/wiki/Death_from_Above) and, while practicing with it trying to shoot chickens, manages instead to shoot Scanlan.

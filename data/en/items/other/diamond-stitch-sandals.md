@@ -18,7 +18,7 @@ uids:
 
 # Diamond-Stitch Sandals
 
-**Firm-Heeled Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Firm-Heeled Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Cobblers have worked a diamond pattern into the sandals.
 

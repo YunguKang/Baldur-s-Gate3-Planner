@@ -18,13 +18,13 @@ uids:
 
 # Scroll of Planar Binding
 
-A Scroll of Planar Binding is a single-use scroll which allows the user to cast [Planar Binding](https://bg3.wiki/wiki/Planar_Binding) as an [Action](https://bg3.wiki/wiki/Resources#Action).
+A Scroll of Planar Binding is a single-use scroll which allows the user to cast [Planar Binding](../../spells/level-5/planar-binding.md) as an [Action](../../core-rules/resources.md).
 
 Target an otherworldly creature and attach its consciousness to your own. It will follow you and fight for you as an ally.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -33,14 +33,14 @@ Target an otherworldly creature and attach its consciousness to your own. It wil
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Seized By Planar Binding](https://bg3.wiki/wiki/Seized_By_Planar_Binding).
-- [Concentration](https://bg3.wiki/wiki/Concentration)
+- Inflicts [Seized By Planar Binding](../../conditions/seized-by-planar-binding.md).
+- [Concentration](../../core-rules/concentration.md)
 - Range: 18 m (60 ft)
 
 ## Where to find
 
-- Sold by various [merchants](https://bg3.wiki/wiki/Trader) later throughout the game, such as:
-  - [Esther](https://bg3.wiki/wiki/Esther) after agreeing to help getting the [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) within the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- Sold by various [merchants](../../core-rules/traders.md) later throughout the game, such as:
+  - [Esther](../../creatures/esther.md) after agreeing to help getting the [Githyanki Egg](../other/githyanki-egg.md)
+  - [Quartermaster Talli](../../creatures/talli.md) within the [Last Light Inn](../../locations/last-light-inn.md)

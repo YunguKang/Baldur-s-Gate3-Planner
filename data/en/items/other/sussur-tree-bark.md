@@ -23,7 +23,7 @@ A piece of tough bark from a Sussur Tree. Holding it leaves a dull tingling in y
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0 kg (0 lb)
 - Price: 10 gp
@@ -31,16 +31,16 @@ A piece of tough bark from a Sussur Tree. Holding it leaves a dull tingling in y
 
 ## Where to find
 
-- On the large Sussur Tree in the [Dread Hollow](https://bg3.wiki/wiki/Underdark#Dread_Hollow) of the [Underdark](https://bg3.wiki/wiki/Underdark) at X: -14 Y: -138
+- On the large Sussur Tree in the [Dread Hollow](../../locations/underdark.md) of the [Underdark](../../locations/underdark.md) at X: -14 Y: -138
 
 ## Notes
 
-- This item can be used to complete [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon) and [craft](https://bg3.wiki/wiki/Combining) a sussur weapon:
-  - [Sussur Dagger](https://bg3.wiki/wiki/Sussur_Dagger)
-  - [Sussur Sickle](https://bg3.wiki/wiki/Sussur_Sickle)
-  - [Sussur Greatsword](https://bg3.wiki/wiki/Sussur_Greatsword)
-- Completing the weapon grants the [The Finest Ingredients](https://bg3.wiki/wiki/Guild_Artisan#The_Finest_Ingredients) inspiration to characters with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- This item can be used to complete [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md) and [craft](../../core-rules/combining.md) a sussur weapon:
+  - [Sussur Dagger](../../equipment/weapons/sussur-dagger.md)
+  - [Sussur Sickle](../../equipment/weapons/sussur-sickle.md)
+  - [Sussur Greatsword](../../equipment/weapons/sussur-greatsword.md)
+- Completing the weapon grants the [The Finest Ingredients](../../backgrounds/guild-artisan.md) inspiration to characters with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.
 
 ## Related quests
 
-- [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon)
+- [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md)

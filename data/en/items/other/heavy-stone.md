@@ -17,13 +17,13 @@ uids:
 
 # Heavy Stone
 
-**Heavy Stone** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Heavy Stone** is a common [Miscellaneous](miscellaneous.md) Item.
 
 Despite fitting easily in your hand, this rough stone has a good weight to it.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,6 +31,6 @@ Despite fitting easily in your hand, this rough stone has a good weight to it.
 
 ## Where to find
 
-- In [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) prison cell
-- In the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest)
-- Carried by the [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude) in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel)
+- In [Worg Pens](../../locations/worg-pens.md) prison cell
+- In the [Owlbear Nest](../../locations/owlbear-nest.md)
+- Carried by the [Mask of Servitude](../../disambiguation/mask-of-servitude.md) in the [Overgrown Tunnel](../../locations/overgrown-tunnel.md)

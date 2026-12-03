@@ -23,7 +23,7 @@ The bottom half of this musty-smelling bag is mildewed and dirt-stained.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -31,8 +31,8 @@ The bottom half of this musty-smelling bag is mildewed and dirt-stained.
 
 ## Where to find
 
-- Near [Baelen](https://bg3.wiki/wiki/Baelen) in the forest of bibberbangs during [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker).
+- Near [Baelen](../../creatures/baelen-bonecloak.md) in the forest of bibberbangs during [Find the Mushroom Picker](../../quests/find-the-mushroom-picker.md).
 
 ## Notes
 
-- Contains 2 [Scroll of Misty Step](https://bg3.wiki/wiki/Scroll_of_Misty_Step), 1 [Scroll of Feather Fall](https://bg3.wiki/wiki/Scroll_of_Feather_Fall) and other assorted loot when first picked up.
+- Contains 2 [Scroll of Misty Step](../consumables/scroll-of-misty-step.md), 1 [Scroll of Feather Fall](../consumables/scroll-of-feather-fall.md) and other assorted loot when first picked up.

@@ -25,13 +25,13 @@ uids:
 
 # Rotten Durinbold Cheese Wedge
 
-**Rotten Durinbold Cheese Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Rotten Durinbold Cheese Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 Dozens of minuscule worms cover the surface of this cheese wedge
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -40,25 +40,25 @@ Dozens of minuscule worms cover the surface of this cheese wedge
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 # Variant
 
-**Rotten Durinbold Cheese Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Rotten Durinbold Cheese Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 Green slime coats the leaf wrapper that once protected this cheese.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -67,25 +67,25 @@ Green slime coats the leaf wrapper that once protected this cheese.
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 # Variant
 
-**Rotten Durinbold Cheese Wedge** is a common [Miscellaneous Consumable](https://bg3.wiki/wiki/Miscellaneous#Consumables) that can be consumed to inflict a negative [Condition](https://bg3.wiki/wiki/Conditions).
+**Rotten Durinbold Cheese Wedge** is a common [Miscellaneous Consumable](miscellaneous.md) that can be consumed to inflict a negative [Condition](../../core-rules/conditions.md).
 
 A soft layer of white mould covers the entire surface of this cheese and part of its leaf wrapper.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -94,15 +94,15 @@ A soft layer of white mould covers the entire surface of this cheese and part of
 
 ### Effect
 
-- When consumed, inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned) for 10 turns.
+- When consumed, inflicts [Poisoned](../../conditions/poisoned.md) for 10 turns.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 10 turns
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 
@@ -110,6 +110,6 @@ Duration: 10 turns
 
 ## Notes
 
-- Named after the [Durinbold](https://bg3.wiki/wiki/Durinbold) patriar family
+- Named after the [Durinbold](../../disambiguation/durinbold.md) patriar family
 - See also:
-  - [Durinbold Cheese Wedge](https://bg3.wiki/wiki/Durinbold_Cheese_Wedge)
+  - [Durinbold Cheese Wedge](../consumables/durinbold-cheese-wedge.md)

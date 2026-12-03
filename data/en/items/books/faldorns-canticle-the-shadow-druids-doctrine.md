@@ -20,14 +20,14 @@ uids:
 
 # Faldorn's Canticle: The Shadow Druids' Doctrine
 
-**Faldorn's Canticle: The Shadow Druids' Doctrine** summarizes the core beliefs of the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids).
+**Faldorn's Canticle: The Shadow Druids' Doctrine** summarizes the core beliefs of the [Shadow Druids](../../lore/shadow-druids.md).
 
 This aged tome's corners are mossy and alive with tiny insects.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids)
+- [Books](../../lore/books.md)
+- Author: [Shadow Druids](../../lore/shadow-druids.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,11 +36,11 @@ This aged tome's corners are mossy and alive with tiny insects.
 
 ## Where to find
 
-- In Kagha's chest in the [Servant's Quarters](https://bg3.wiki/wiki/Servant%27s_Quarters) at X: -489 Y: -7
+- In Kagha's chest in the [Servant's Quarters](https://bg3.wiki/wiki/Servant's_Quarters) at X: -489 Y: -7
 
 ## Usage
 
-- Reading the book awards the [Secrets of the Shadow Druids](https://bg3.wiki/wiki/Sage#Secrets_of_the_Shadow_Druids) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+- Reading the book awards the [Secrets of the Shadow Druids](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background.
 
 ## Text
 

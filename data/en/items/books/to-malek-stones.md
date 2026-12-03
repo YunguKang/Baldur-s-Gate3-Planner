@@ -18,14 +18,14 @@ uids:
 
 # To Malek Stones
 
-**To Malek Stones** is a fan letter addressed to the columnist [Malek Stones](https://bg3.wiki/wiki/Malek_Stones).
+**To Malek Stones** is a fan letter addressed to the columnist [Malek Stones](../../creatures/malek-stones.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
+- [Notes](../../lore/notes.md)
+- Author: [Churg Elvek](../../creatures/churg-elvek.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,13 +33,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Malek Stones](https://bg3.wiki/wiki/Malek_Stones), a columnist at [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth)
+- Carried by [Malek Stones](../../creatures/malek-stones.md), a columnist at [Baldur's Mouth](../../locations/baldurs-mouth.md)
 
 ## Text
 
 I'm writing to you, the magnificent Malek Stones, because I want you to know that your readers are behind you all the way!
 
-We're behind you because you tell us the stories behind the stories, the truths that 'they' want covered up and hidden! (You know [who](https://bg3.wiki/wiki/Volo) I mean.)
+We're behind you because you tell us the stories behind the stories, the truths that 'they' want covered up and hidden! (You know [who](../../creatures/volo.md) I mean.)
 
 So keep doing it, Saer Stones, keep digging up the facts no matter how deep in the dung they're buried, and don't let anyone stop you from speaking the TRUTH.
 

@@ -17,13 +17,13 @@ uids:
 
 # The Triad for Children
 
-The Triad for Children is a common [Book](https://bg3.wiki/wiki/Books).
+The Triad for Children is a common [Book](../../lore/books.md).
 
 A picture book for children. It's got pictures of demonic scorpions in it.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ A picture book for children. It's got pictures of demonic scorpions in it.
 
 ## Where to find
 
-- [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) X: -26 Y: -14
+- [Open Hand Temple](../../locations/open-hand-temple.md) X: -26 Y: -14
 
 ## Text
 
 [This light read for younger worshippers opens on the following adage.]
 
-On the First Day, [Tyr](https://bg3.wiki/wiki/Tyr) saw the world's injustice, though his eyes were blind.
+On the First Day, [Tyr](../../creatures/tyr.md) saw the world's injustice, though his eyes were blind.
 
 On the Second Day, Torm was slain and returned to serve the truth.
 
-On the Third Day, [Ilmater](https://bg3.wiki/wiki/Ilmater) wept for all that came before - and all that was to come.
+On the Third Day, [Ilmater](../../creatures/ilmater.md) wept for all that came before - and all that was to come.

@@ -17,14 +17,14 @@ uids:
 
 # Glory to the House of Oblodra
 
-**Glory to the House of Oblodra** was likely written by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra).
+**Glory to the House of Oblodra** was likely written by [Araj Oblodra](../../creatures/araj-oblodra.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra)
+- [Books](../../lore/books.md)
+- Author: [Araj Oblodra](../../creatures/araj-oblodra.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) at X: -91 Y: -85
+- On a table in [Crimson Draughts](../../locations/crimson-draughts.md) at X: -91 Y: -85
 
 ## Text
 

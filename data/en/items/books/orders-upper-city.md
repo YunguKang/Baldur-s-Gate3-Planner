@@ -17,7 +17,7 @@ uids:
 
 # Orders (Upper City)
 
-> Not to be confused with [Orders (Shadow-Cursed Lands)](https://bg3.wiki/wiki/Orders_(Shadow-Cursed_Lands))
+> Not to be confused with [Orders (Shadow-Cursed Lands)](orders-shadow-cursed-lands.md)
 
 **Orders (Upper City)** contains orders from Whitburn's.
 
@@ -25,7 +25,7 @@ A note outlining the tasks from the Whitburn's to their servants.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,7 +33,7 @@ A note outlining the tasks from the Whitburn's to their servants.
 
 ## Where to find
 
-- Carried by [Dead Whitburn Servant](https://bg3.wiki/wiki/Dead_Whitburn_Servant) in [Upper City](https://bg3.wiki/wiki/Upper_City) X: 245 Y: 42.
+- Carried by [Dead Whitburn Servant](../../creatures/dead-whitburn-servant.md) in [Upper City](../../locations/upper-city.md) X: 245 Y: 42.
 
 ## Text
 

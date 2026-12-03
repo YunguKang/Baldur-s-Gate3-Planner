@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the Control Centre of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), on a table to the north
+- In the Control Centre of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md), on a table to the north
 
 ## Text
 
-A personal journal written in square, technical printing. The final entry is slanted, the letters almost carved into the paper - 'I must find a way to avoid Overnight Control Centre Monitor duty in the future - I must! There are no problems with the mechanisms, the hybrid [Gondian](https://bg3.wiki/wiki/Gondian) / [illithid](https://bg3.wiki/wiki/Mind_flayer) devices work flawlessly. But at night, when the Watchers are largely disengaged from complex duties, their brains - dear Gond, the brains! The brains begin to whisper psionically, their whispers join and harmonise, and then THE BRAINS SING. And it's a song of such unutterable sadness, such deadly melancholy, that if I heard it again, I don't think I could survive the experience. I must find a way to avoid monitor duty if I'm assigned again! Maybe if I came down sick... or I could cut off a finger. Would that be enough?
+A personal journal written in square, technical printing. The final entry is slanted, the letters almost carved into the paper - 'I must find a way to avoid Overnight Control Centre Monitor duty in the future - I must! There are no problems with the mechanisms, the hybrid [Gondian](https://bg3.wiki/wiki/Gondian) / [illithid](../../races/mind-flayer.md) devices work flawlessly. But at night, when the Watchers are largely disengaged from complex duties, their brains - dear Gond, the brains! The brains begin to whisper psionically, their whispers join and harmonise, and then THE BRAINS SING. And it's a song of such unutterable sadness, such deadly melancholy, that if I heard it again, I don't think I could survive the experience. I must find a way to avoid monitor duty if I'm assigned again! Maybe if I came down sick... or I could cut off a finger. Would that be enough?

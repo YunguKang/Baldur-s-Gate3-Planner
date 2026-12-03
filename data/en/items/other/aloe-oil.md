@@ -17,13 +17,13 @@ uids:
 
 # Aloe Oil
 
-**Aloe Oil** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Aloe Oil** is a common [Miscellaneous](miscellaneous.md) Item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 Made from the succulent flowering plant, this oil is about as useful on your journey as a false nose to a clown protest group.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 15 gp
@@ -31,4 +31,4 @@ Made from the succulent flowering plant, this oil is about as useful on your jou
 
 ## Notes
 
-- When [thrown](https://bg3.wiki/wiki/Throw), this item inherits properties from [Basilisk Oil](https://bg3.wiki/wiki/Basilisk_Oil), which means it can be used to remove the [Petrified](https://bg3.wiki/wiki/Petrified) condition.[*verify*]
+- When [thrown](../../features/actions/throw.md), this item inherits properties from [Basilisk Oil](../consumables/basilisk-oil.md), which means it can be used to remove the [Petrified](../../conditions/petrified.md) condition.[*verify*]

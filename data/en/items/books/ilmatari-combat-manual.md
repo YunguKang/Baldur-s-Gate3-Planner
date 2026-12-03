@@ -17,13 +17,13 @@ uids:
 
 # Ilmatari Combat Manual
 
-A manual on how followers of [Ilmater](https://bg3.wiki/wiki/Ilmater) should respond to violence against them.
+A manual on how followers of [Ilmater](../../creatures/ilmater.md) should respond to violence against them.
 
-A set of dispatch orders followed by the Ilmatari monks residing in the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+A set of dispatch orders followed by the Ilmatari monks residing in the [Open Hand Temple](../../locations/open-hand-temple.md).
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Ilmater](https://bg3.wiki/wiki/Church_of_Ilmater)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A set of dispatch orders followed by the Ilmatari monks residing in the [Open Ha
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -48 Y: -15
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -48 Y: -15
 
 ## Text
 
@@ -40,4 +40,4 @@ Many would ask how the Open Hand Temple should respond to acts of violence again
 
 Well it is a most sticky conundrum. We must rely on the gifts granted to us by our suffering god: that of curative miracles. As long as you can salve yourself, your fellow congregants, or even the wayward minds of your vicious assailants, that must be your approach. For we are not to inflict suffering, only to alleviate it.
 
-Besides, there's always nearby [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) to handle that sort of distasteful thing. Hopefully.
+Besides, there's always nearby [Flaming Fist](../../lore/flaming-fist.md) to handle that sort of distasteful thing. Hopefully.

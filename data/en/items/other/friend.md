@@ -14,24 +14,24 @@ wiki_categories:
 
 # Friend
 
-> See also: [Friends](https://bg3.wiki/wiki/Friends)
+> See also: [Friends](../../spells/level-0/friends.md)
 
-**Friend** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. It appears to be an ordinary [skull](https://bg3.wiki/wiki/Skull) that was subject to the unwilling companionship and artistic expression of the quasit [Shovel](https://bg3.wiki/wiki/Shovel_(Familiar)). It can be sold for [gold](https://bg3.wiki/wiki/Gold) or bartered to a [trader](https://bg3.wiki/wiki/Trader).
+**Friend** is a common [Miscellaneous](miscellaneous.md) item. It appears to be an ordinary [skull](skull.md) that was subject to the unwilling companionship and artistic expression of the quasit [Shovel](https://bg3.wiki/wiki/Shovel_(Familiar)). It can be sold for [gold](gold.md) or bartered to a [trader](../../core-rules/traders.md).
 
 Everybrows, horns, and rosy cheeks have been drawn upon this skull in a number of bodily fluids.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- In the Mouldering Casket in the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: 666 Y: -333
+- In the Mouldering Casket in the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: 666 Y: -333
 
 ## Notes
 
-- This item can be found alongside [Poo-Scraper](https://bg3.wiki/wiki/Poo-Scraper) and several of [Shovel's](https://bg3.wiki/wiki/Shovel_(familiar)) other personal possessions.
-- Presumably acquired through the use of [Shovel's Friend-Finder](https://bg3.wiki/wiki/Shovel%27s_Friend-Finder).
+- This item can be found alongside [Poo-Scraper](../../equipment/weapons/poo-scraper.md) and several of [Shovel's](../../creatures/shovel-familiar.md) other personal possessions.
+- Presumably acquired through the use of [Shovel's Friend-Finder](shovels-friend-finder.md).

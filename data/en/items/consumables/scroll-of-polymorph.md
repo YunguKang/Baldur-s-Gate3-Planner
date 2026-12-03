@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Polymorph
 
-A **Scroll of Polymorph** is a single-use scroll that allows the user to cast [Polymorph](https://bg3.wiki/wiki/Polymorph) as an action.
+A **Scroll of Polymorph** is a single-use scroll that allows the user to cast [Polymorph](../../spells/level-4/polymorph.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

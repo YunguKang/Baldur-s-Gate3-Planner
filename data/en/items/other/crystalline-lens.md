@@ -31,6 +31,6 @@ When Held up to moonlight the lens seems to shift, as if its glass core reacts t
 
 ## Where to find
 
-- Carried by [Scrying Eyes](https://bg3.wiki/wiki/Scrying_Eye_(creature))
-- At several points in the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
+- Carried by [Scrying Eyes](../../creatures/scrying-eye-creature.md)
+- At several points in the [Arcane Tower](../../locations/arcane-tower.md)
 - Sold by some [merchants](../../core-rules/traders.md) in [Act Three](../../quests/acts/act-three.md)

@@ -17,13 +17,13 @@ uids:
 
 # Kanon's Belongings
 
-**Kanon's Belongings** is a [Container](https://bg3.wiki/wiki/Container) that can be found in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Kanon's Belongings** is a [Container](https://bg3.wiki/wiki/Container) that can be found in the [Emerald Grove](../../locations/emerald-grove.md).
 
-The name '[Kanon](https://bg3.wiki/wiki/Kanon)' is sewn into the side of this canvas pouch.
+The name '[Kanon](../../creatures/kanon.md)' is sewn into the side of this canvas pouch.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ The name '[Kanon](https://bg3.wiki/wiki/Kanon)' is sewn into the side of this ca
 
 ## Where to find
 
-- Next to a pile of [Wooden Crates](https://bg3.wiki/wiki/Wooden_Crate_(Emerald_Enclave)) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at X: 181 Y: 441
+- Next to a pile of [Wooden Crates](wooden-crate-emerald-enclave.md) in the [Emerald Grove](../../locations/emerald-grove.md) at X: 181 Y: 441

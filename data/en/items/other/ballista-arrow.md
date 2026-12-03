@@ -17,13 +17,13 @@ uids:
 
 # Ballista Arrow
 
-**Ballista Arrow** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item, primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Ballista Arrow** is a common [Miscellaneous](miscellaneous.md) item, primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 The product of a fletcher's fine work, meant to be fired from a bow.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 100 kg (200 lb)
 - Price: 1 gp

@@ -17,13 +17,13 @@ uids:
 
 # Exile
 
-**Exile** is a bleak book on [Laduguer](https://bg3.wiki/wiki/Deities#Laduguer), god of the [Duergar](https://bg3.wiki/wiki/Dwarf#Duergar).
+**Exile** is a bleak book on [Laduguer](../../lore/deities.md), god of the [Duergar](../../races/dwarf.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 112 Y: -12
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 112 Y: -12
 
 ## Text
 
@@ -46,4 +46,4 @@ And with his stony features wrinkling in a snarl, Laduguer, god of the Duergar g
 ## Notes
 
 - Other works by this author:
-  - [Gnomefather](https://bg3.wiki/wiki/Gnomefather)
+  - [Gnomefather](gnomefather.md)

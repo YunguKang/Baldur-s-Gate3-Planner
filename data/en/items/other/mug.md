@@ -14,39 +14,39 @@ wiki_categories:
 
 # Mug
 
-**Mug** is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Mug** is a [Miscellaneous](miscellaneous.md) item that can be sold for [Gold](gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 Worn smooth by warmed hands.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 1 gp
 
 # Variant
 
-**Mug** is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Mug** is a [Miscellaneous](miscellaneous.md) item that can be sold for [Gold](gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 A tome's worth of tales have undoubtedly been varefully whispered - or dunkenly shouted - over this humble mug.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 1 gp
 
 # Variant
 
-**Mug** is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that can be sold for [Gold](https://bg3.wiki/wiki/Gold) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
+**Mug** is a [Miscellaneous](miscellaneous.md) item that can be sold for [Gold](gold.md) or bartered to a [Merchant](https://bg3.wiki/wiki/Merchant).
 
 A handleless mug, often used to serve warmed spirits and cordials.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 1 gp

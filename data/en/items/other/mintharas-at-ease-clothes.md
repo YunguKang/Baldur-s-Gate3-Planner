@@ -21,13 +21,13 @@ uids:
 
 # Minthara's At-Ease Clothes
 
-**Minthara's At-Ease Clothes** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing) item.
+**Minthara's At-Ease Clothes** is a common [Camp Clothing](../../equipment/other/camp-clothing.md) item.
 
 While there is little of the spidery Goddess Lolth's influence in this outfit, there is something of a spiney inflexible culture of the drow in it.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -36,8 +36,8 @@ While there is little of the spidery Goddess Lolth's influence in this outfit, t
 
 ## Where to find
 
-- [Minthara's](https://bg3.wiki/wiki/Minthara) starting camp clothing
+- [Minthara's](../../creatures/minthara.md) starting camp clothing
 
 ## Notes
 
-- If [knocked unconscious](https://bg3.wiki/wiki/Knocked_Out_(Temporary)), looted, and later recruited, her At-Ease Clothes and Underwear are duplicated.
+- If [knocked unconscious](../../conditions/knocked-out-temporary.md), looted, and later recruited, her At-Ease Clothes and Underwear are duplicated.

@@ -17,13 +17,13 @@ uids:
 
 # Memory Shard
 
-The Memory Shard is a crystal containing memories of [Dhourn](https://bg3.wiki/wiki/Dhourn). It can be used to initiate the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) quest by passing a DC 10 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check).
+The Memory Shard is a crystal containing memories of [Dhourn](../../creatures/dhourn.md). It can be used to initiate the [Adamantine Forge](../../quests/adamantine-forge-quest.md) quest by passing a DC 10 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md).
 
 Coiled shadows move within this crystal - as if something were trapped within..
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Story Item
 - Weight: 0.1 kg (0.2 lb)
@@ -32,15 +32,15 @@ Coiled shadows move within this crystal - as if something were trapped within..
 
 ### Effect
 
-Starting dialog and cutscenes on a successful DC 10 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check)
+Starting dialog and cutscenes on a successful DC 10 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md)
 
 ## Where to find
 
-- Carried by [Dhourn](https://bg3.wiki/wiki/Dhourn), one of the petrified drow to the west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the [Underdark](https://bg3.wiki/wiki/Underdark) at X: 121 Y: -245
+- Carried by [Dhourn](../../creatures/dhourn.md), one of the petrified drow to the west of the [Selûnite Outpost](../../locations/selunite-outpost.md) in the [Underdark](../../locations/underdark.md) at X: 121 Y: -245
 
 ## Notes
 
-- There are three items that contain hints about the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) and advance the corresponding [quest](https://bg3.wiki/wiki/Adamantine_Forge_(quest)). Passing ability checks on all these three items grants the [If I Can't Have It...](https://bg3.wiki/wiki/Sage#If_I_Can't_Have_It...) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background. The other two items are:
-  - [Scribbled Notes](https://bg3.wiki/wiki/Scribbled_Notes)
-  - [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge)
+- There are three items that contain hints about the [Adamantine Forge](../../locations/adamantine-forge-location.md) and advance the corresponding [quest](../../quests/adamantine-forge-quest.md). Passing ability checks on all these three items grants the [If I Can't Have It...](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background. The other two items are:
+  - [Scribbled Notes](../books/scribbled-notes.md)
+  - [The Great Furnace of Grymforge](../books/the-great-furnace-of-grymforge.md)
 - Choosing to focus on the glow of the crystal results in the character taking minor damage.

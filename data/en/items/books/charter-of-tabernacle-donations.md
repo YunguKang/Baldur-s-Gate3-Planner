@@ -17,11 +17,11 @@ uids:
 
 # Charter of Tabernacle Donations
 
-**Charter of Tabernacle Donations** is a record of donations made to [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle).
+**Charter of Tabernacle Donations** is a record of donations made to [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md).
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -30,7 +30,7 @@ uids:
 
 ## Where to find
 
-- On the floor of [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 116 Y: -16
+- On the floor of [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 116 Y: -16
 
 ## Text
 
@@ -38,8 +38,8 @@ We wish not to hide the generosity of the Gate's gathered faithful. All donation
 
 This wonderful season:
 
-**[HELM](https://bg3.wiki/wiki/Helm_(deity))** - 50,000 GP, nine cattle flock, a selection of precious gemstones, sixteen severed eyes (please note: offerings of viscera are highly discouraged at on Tabernacle premises.
+**[HELM](../../creatures/helm-deity.md)** - 50,000 GP, nine cattle flock, a selection of precious gemstones, sixteen severed eyes (please note: offerings of viscera are highly discouraged at on Tabernacle premises.
 
-**[SELÛNE](https://bg3.wiki/wiki/Sel%C3%BBne)** - 47,000 GP, a shipment of magic lamps, three parlour mirrors (alabaster, wrought iron, and silver), more candles than we've been able to count
+**[SELÛNE](../../creatures/selune.md)** - 47,000 GP, a shipment of magic lamps, three parlour mirrors (alabaster, wrought iron, and silver), more candles than we've been able to count
 
 Thanks to her flock's generous donations to the Tabernacle's coffers, we are proud to announce a newly commissioned statue of the bountiful Tymora. May her luck by with you.

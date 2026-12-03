@@ -17,7 +17,7 @@ uids:
 
 # Venomous Fang
 
-> Not to be confused with [Snake Fang](https://bg3.wiki/wiki/Snake_Fang)
+> Not to be confused with [Snake Fang](snake-fang.md)
 
 **Venomous Fang** is an [Alchemical Ingredient](../../core-rules/alchemy.md). Combine 3 of these to create a [Suspension of Snake Venom](suspension-of-snake-venom.md), which is used to make [Serpent Fang Toxin](../consumables/serpent-fang-toxin.md).
 
@@ -33,7 +33,7 @@ A sheen of clear poison coats this fang, like a wasp's autumnal stinger.
 
 ## Where to find
 
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md)
 
 ## Notes
 

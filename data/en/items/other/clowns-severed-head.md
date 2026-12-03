@@ -16,13 +16,13 @@ uids:
 
 # Clown's Severed Head
 
-Clown's Severed Head is a [quest](https://bg3.wiki/wiki/Quest) item
+Clown's Severed Head is a [quest](../../quests/quests.md) item
 
 Someone cut the poor clown's head off. Tendons sweep from the ragged throat like circus wire.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -30,8 +30,8 @@ Someone cut the poor clown's head off. Tendons sweep from the ragged throat like
 
 ## Where to find
 
-- On the corpse of [Wilting Alex](https://bg3.wiki/wiki/Wilting_Alex) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -65 Y: 1041, north of the Temple of Bhaal waypoint
+- On the corpse of [Wilting Alex](../../creatures/wilting-alex.md) in the [Undercity Ruins](../../locations/undercity-ruins.md) at X: -65 Y: 1041, north of the Temple of Bhaal waypoint
 
 ## Notes
 
-- For the other body parts, see [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown).
+- For the other body parts, see [Find Dribbles the Clown](../../quests/find-dribbles-the-clown.md).

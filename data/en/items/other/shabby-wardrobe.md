@@ -20,11 +20,11 @@ wiki_categories:
 
 # Shabby Wardrobe
 
-**Shabby Wardrobe** is a static clutter container that cannot be picked up or moved. Usually contains random poor [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing) and [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items such as [Rags](https://bg3.wiki/wiki/Rags).
+**Shabby Wardrobe** is a static clutter container that cannot be picked up or moved. Usually contains random poor [Camp Clothing](../../equipment/other/camp-clothing.md) and [Miscellaneous](miscellaneous.md) items such as [Rags](rags.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 

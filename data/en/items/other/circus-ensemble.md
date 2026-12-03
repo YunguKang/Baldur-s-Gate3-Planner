@@ -22,13 +22,13 @@ uids:
 
 # Circus Ensemble
 
-**Circus Ensemble** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Circus Ensemble** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Designed for fun rather than function.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -39,4 +39,4 @@ Designed for fun rather than function.
 
 ## Where to find
 
-- [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) X: -40 Y: -53: in a chest inside a blue tent opposite of the clown stage
+- [Circus of the Last Days](../../locations/circus-of-the-last-days.md) X: -40 Y: -53: in a chest inside a blue tent opposite of the clown stage

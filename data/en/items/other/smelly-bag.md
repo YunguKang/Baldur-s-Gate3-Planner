@@ -14,21 +14,21 @@ wiki_categories:
 
 # Smelly Bag
 
-**Smelly Bag** is a [container](https://bg3.wiki/wiki/Container) found in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Smelly Bag** is a [container](https://bg3.wiki/wiki/Container) found in [Act Three](../../quests/acts/act-three.md).
 
 Yeuch, it reeks of rotten fish.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-- Carried by a [Sahuagin Champion](https://bg3.wiki/wiki/Sahuagin_Champion) who pops out of the water at the docks at X: 62 Y: -149, just east of the Heapside Strand waypoint in the [Lower City](https://bg3.wiki/wiki/Lower_City)
+- Carried by a [Sahuagin Champion](../../creatures/sahuagin-champion.md) who pops out of the water at the docks at X: 62 Y: -149, just east of the Heapside Strand waypoint in the [Lower City](../../locations/lower-city.md)
 
 ## Notes
 
-- The bag contains a [Water-logged Letter](https://bg3.wiki/wiki/Water-logged_Letter).
+- The bag contains a [Water-logged Letter](../books/water-logged-letter.md).

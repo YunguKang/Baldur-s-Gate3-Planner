@@ -47,20 +47,20 @@ The fizzling, soothing balm that coats this arrow is recommended by a majority o
 ## Where to find
 
 - Once party members reach character level 6, this item is often sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
-  - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in [Crèche Y'llek](../../locations/creche-yllek.md)
-  - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](../../locations/last-light-inn.md)
-  - [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel) in [Angleiron's Cellar](../../locations/rivington-general.md) in [Rivington](../../locations/rivington.md)
-  - [Dammon](../../creatures/dammon.md) at the [Last Light Inn](../../locations/last-light-inn.md) in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) and at [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) in the [Lower City](../../locations/lower-city.md)
-  - [Esther](../../creatures/esther.md) on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
-  - [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) in [Rivington General](../../locations/rivington-general.md) in [Rivington](../../locations/rivington.md)
-  - [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz) at the [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) in [Lower City](../../locations/lower-city.md) at X: -38 Y: -83
-  - [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
-  - [Popper](https://bg3.wiki/wiki/Popper) in [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
-  - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) at the [Last Light Inn](../../locations/last-light-inn.md)
+  - [A'jak'nir Jeera](../../creatures/jeera.md) in [Crèche Y'llek](../../locations/creche-yllek.md)
+  - [Barcus Wroot](../../creatures/barcus-wroot.md) in the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Bumpnagel](../../creatures/bumpnagel.md) in [Angleiron's Cellar](../../locations/rivington-general.md) in [Rivington](../../locations/rivington.md)
+  - [Dammon](../../creatures/dammon.md) at the [Last Light Inn](../../locations/last-light-inn.md) in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) and at [Forge of the Nine](../../locations/forge-of-the-nine.md) in the [Lower City](../../locations/lower-city.md)
+  - [Esther](../../creatures/esther.md) on the [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md)
+  - [Exxvikyap](../../creatures/exxvikyap.md) in [Rivington General](../../locations/rivington-general.md) in [Rivington](../../locations/rivington.md)
+  - [Fytz the Firecracker](../../creatures/fytz.md) at the [Stormshore Armoury](../../locations/stormshore-armoury.md) in [Lower City](../../locations/lower-city.md) at X: -38 Y: -83
+  - [Lann Tarv](../../creatures/lann-tarv.md) on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
+  - [Popper](../../creatures/popper.md) in [Circus of the Last Days](../../locations/circus-of-the-last-days.md)
+  - [Quartermaster Talli](../../creatures/talli.md) at the [Last Light Inn](../../locations/last-light-inn.md)
   - [Roah Moonglow](../../creatures/roah-moonglow.md) on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ## Notes
 
 - Using this arrow costs an entire [Action](../../core-rules/resources.md), so it cannot be used as one of the 'attacks' from [Extra Attack](../../features/passive/extra-attack.md) or [Improved Extra Attack](../../features/passive/improved-extra-attack.md).
-- This arrow always hits its target unless some condition prevents that from happening, for example [Reflectoguard Active](https://bg3.wiki/wiki/Reflectoguard_Active) and [Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell_(condition)).
+- This arrow always hits its target unless some condition prevents that from happening, for example [Reflectoguard Active](../../conditions/reflectoguard-active.md) and [Reflective Shell](../../conditions/reflective-shell-condition.md).
 - Shooting this arrow ends [Invisibility](../../conditions/invisible.md) and [Hiding](../../conditions/hiding.md).

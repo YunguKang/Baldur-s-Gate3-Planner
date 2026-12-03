@@ -17,13 +17,13 @@ uids:
 
 # Teachings of Loss: Forgetting and Loss
 
-**Teachings of Loss: Forgetting and Loss** proselytizes on the veracity which may be found in [Shar's](https://bg3.wiki/wiki/Shar) darkness.
+**Teachings of Loss: Forgetting and Loss** proselytizes on the veracity which may be found in [Shar's](../../creatures/shar.md) darkness.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,21 +32,21 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) of the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -767 Y: -743
+- In the [Silent Library](../../locations/gauntlet-of-shar.md) of the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) at X: -767 Y: -743
 
 ## Text
 
 [A dense tome, written in an elegant script, outlining the teachings of Shar.]
 
-Loss teaches us the truth. In its void are we our purest expressions of ourselves. There is nothing nobler than to forget, and to surrender oneself to the darkness. For that little grief that gets us there, the [Dark Lady](https://bg3.wiki/wiki/Shar) rewards us with night's eternal embrace.
+Loss teaches us the truth. In its void are we our purest expressions of ourselves. There is nothing nobler than to forget, and to surrender oneself to the darkness. For that little grief that gets us there, the [Dark Lady](../../creatures/shar.md) rewards us with night's eternal embrace.
 
 ## Notes
 
 See also:
 
-- [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-- [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light%27s_Love)
-- [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-- [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
-- [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
+- [Teachings of Loss: Dark Justiciar](teachings-of-loss-dark-justiciar.md)
+- [Teachings of Loss: Endless Dark](teachings-of-loss-endless-dark.md)
+- [Teachings of Loss: Light's Love](teachings-of-loss-lights-love.md)
+- [Teachings of Loss: Oblivion](teachings-of-loss-oblivion.md)
+- [Teachings of Loss: Own Secret](teachings-of-loss-own-secret.md)
+- [Teachings of Loss: The Nightsinger](teachings-of-loss-the-nightsinger.md)

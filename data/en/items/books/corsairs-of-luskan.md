@@ -22,7 +22,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -30,9 +30,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -80 Y: -13
-- In the [Mason's Guild Basement](https://bg3.wiki/wiki/Mason%27s_Guild#Mason's_Guild_Basement) at X: 90 Y: -733
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -80 Y: -13
+- In the [Mason's Guild Basement](../../locations/masons-guild.md) at X: 90 Y: -733
 
 ## Text
 

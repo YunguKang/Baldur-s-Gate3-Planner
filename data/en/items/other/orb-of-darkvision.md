@@ -15,25 +15,25 @@ wiki_categories:
 
 # Orb of Darkvision
 
-The **Orb of Darkvision** is a unique miscellanous item. It can be found in [Grymforge](https://bg3.wiki/wiki/Grymforge), near the beginning of a trapped gallery available after completing a side quest [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble).
+The **Orb of Darkvision** is a unique miscellanous item. It can be found in [Grymforge](../../locations/grymforge.md), near the beginning of a trapped gallery available after completing a side quest [Get Past the Rubble](../../quests/get-past-the-rubble.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 
 ### Effect
 
-- When used, the Orb of Darkvision casts [Darkvision](https://bg3.wiki/wiki/Darkvision) for 10 turns on the party member who activated it. It can be used multiple times by different party members, as well as by the same party member again.
+- When used, the Orb of Darkvision casts [Darkvision](../../features/passive/darkvision.md) for 10 turns on the party member who activated it. It can be used multiple times by different party members, as well as by the same party member again.
 
 ## Where to find
 
-[Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -635 Y: 432
+[Grymforge](../../locations/grymforge.md) at X: -635 Y: 432
 
 ## Notes
 
-- The Orb of Darkvision is clearly a contraption designed by followers of [Shar](https://bg3.wiki/wiki/Shar). However, it is unclear if it ever had any other purpose apart from described effect.
+- The Orb of Darkvision is clearly a contraption designed by followers of [Shar](../../creatures/shar.md). However, it is unclear if it ever had any other purpose apart from described effect.
 - Though it is an active element of the environment, the Orb cannot be examined and has no options other than "Use".
-- Upon using it, any character, including the player character, utters a phrase describing their feelings, mostly mentioning emptiness or a sense of loss inside. The only exception is [Shadowheart](https://bg3.wiki/wiki/Shadowheart), who recognizes the effect as the sign of presence of her goddess.
-- In [Act Two](https://bg3.wiki/wiki/Act_Two), an immobile object called "Umbral Gem" near the statue of Shar at the entrance to the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) is visually a copy of the Orb of Darkvision. Likewise, it has the only option to "use" it, though its function is different.
+- Upon using it, any character, including the player character, utters a phrase describing their feelings, mostly mentioning emptiness or a sense of loss inside. The only exception is [Shadowheart](../../creatures/shadowheart.md), who recognizes the effect as the sign of presence of her goddess.
+- In [Act Two](../../quests/acts/act-two.md), an immobile object called "Umbral Gem" near the statue of Shar at the entrance to the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) is visually a copy of the Orb of Darkvision. Likewise, it has the only option to "use" it, though its function is different.
 - This effect overwrites the spell Darkvision, which lasts until long rest, so after the 10 turns the character no longer has Darkvision from either source.

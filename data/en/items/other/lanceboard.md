@@ -17,13 +17,13 @@ uids:
 
 # Lanceboard
 
-> See also: [The Wyrmway#Chamber of Strategy](https://bg3.wiki/wiki/The_Wyrmway#Chamber_of_Strategy)
+> See also: [The Wyrmway#Chamber of Strategy](../../locations/the-wyrmway.md)
 
-**Lanceboard** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Lanceboard** is a common [Miscellaneous](miscellaneous.md) item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,10 +31,10 @@ uids:
 
 ## Where to find
 
-- At the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in Act Two
+- At the [Last Light Inn](../../locations/last-light-inn.md) in Act Two
 - Throughout Act Three as set-dressing and random loot
-- Sold by [Mol](https://bg3.wiki/wiki/Mol) during Act Three
+- Sold by [Mol](../../creatures/mol.md) during Act Three
 
 ## Notes
 
-- The Lanceboard that [Raphael](https://bg3.wiki/wiki/Raphael) and [Mol](https://bg3.wiki/wiki/Mol) play on can be looted after their game.
+- The Lanceboard that [Raphael](../../creatures/raphael.md) and [Mol](../../creatures/mol.md) play on can be looted after their game.

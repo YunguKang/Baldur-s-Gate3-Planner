@@ -17,14 +17,14 @@ uids:
 
 # Bounty List - Current Tenday
 
-**Bounty List - Current Tenday** is a bounty list kept by the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).
+**Bounty List - Current Tenday** is a bounty list kept by the [Flaming Fist](../../lore/flaming-fist.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Notes](../../lore/notes.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table inside the barracks of the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) at X: -10 Y: 53.
+- On a table inside the barracks of the [South Span Checkpoint](../../locations/south-span-checkpoint.md) at X: -10 Y: 53.
 
 ## Text
 
@@ -40,7 +40,7 @@ FUGITIVES AND BOUNTIES - Wyrm's Crossing Precinct
 
 Reminder - Unless the Manip says otherwise, he pays only half bounty if the fugitive is brought in dead.
 
-- Tut [Phostlethwaite](https://bg3.wiki/wiki/Phostlethwaite), Breach of Promise - 10 gold
+- Tut [Phostlethwaite](../../creatures/phostlethwaite.md), Breach of Promise - 10 gold
 
 - The Masked Vinegaroon, Armed Robbery - 60 gold
 
@@ -54,5 +54,5 @@ Reminder - Unless the Manip says otherwise, he pays only half bounty if the fugi
 
 ## Notes
 
-- The first bounty, Tut Phostlethwaite, appears to be an inconsistency, as [Phostlethwaite](https://bg3.wiki/wiki/Phostlethwaite) has no known first name in-game, while he does have a drinking companion named [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog).
-- In the setting of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3), a week is ten days long and is referred to as a tenday. This note thus contains this weeks bounties.
+- The first bounty, Tut Phostlethwaite, appears to be an inconsistency, as [Phostlethwaite](../../creatures/phostlethwaite.md) has no known first name in-game, while he does have a drinking companion named [Tut Thistlebog](../../creatures/tut-thistlebog.md).
+- In the setting of [Baldur's Gate 3](../../meta/baldurs-gate-3.md), a week is ten days long and is referred to as a tenday. This note thus contains this weeks bounties.

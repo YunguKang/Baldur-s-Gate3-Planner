@@ -23,13 +23,13 @@ uids:
 
 # Scruffy Vagabond Clothes
 
-**Scruffy Vagabond Clothes** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Scruffy Vagabond Clothes** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Patchwork and threadbare, these clothes practically dangle off their wearer.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 8 gp

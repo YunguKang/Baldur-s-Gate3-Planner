@@ -17,13 +17,13 @@ uids:
 
 # Burlap Sack
 
-**Burlap Sack** (also called [Pouch](https://bg3.wiki/wiki/Pouch)) is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. It usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Burlap Sack** (also called [Pouch](pouch.md)) is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. It usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 A simple bag fashioned from a single piece of rough burlap.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -32,6 +32,6 @@ A simple bag fashioned from a single piece of rough burlap.
 ## Where to find
 
 - Scattered around almost every location in the game as set-dressing and containers for loot, among them:
-  - In front of the Chapel Entrance north of the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins)
-  - On the upper level of [Zevlor's](https://bg3.wiki/wiki/Zevlor) room in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-  - Next to [Apikusis](https://bg3.wiki/wiki/Apikusis) in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool)
+  - In front of the Chapel Entrance north of the [Overgrown Ruins](../../locations/overgrown-ruins.md)
+  - On the upper level of [Zevlor's](../../creatures/zevlor.md) room in the [Emerald Grove](../../locations/emerald-grove.md)
+  - Next to [Apikusis](../../creatures/apikusis.md) in the [Sacred Pool](../../locations/sacred-pool.md)

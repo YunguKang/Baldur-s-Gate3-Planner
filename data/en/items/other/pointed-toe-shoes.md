@@ -20,7 +20,7 @@ uids:
 
 # Pointed-Toe Shoes
 
-**Pointed-Toe Shoes** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Pointed-Toe Shoes** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 The height of modern Sword Coastian fashion, provided you like being targetted by muggers and thugs and other interesting friendly people.
 
@@ -34,4 +34,4 @@ The height of modern Sword Coastian fashion, provided you like being targetted b
 
 ## Bugs
 
-- [Dwarves](https://bg3.wiki/wiki/Dwarf), [gnomes](https://bg3.wiki/wiki/Gnome), and female [halflings](https://bg3.wiki/wiki/Halfling) use the 3D model of [Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots) instead of the correct visual.
+- [Dwarves](../../races/dwarf.md), [gnomes](../../races/gnome.md), and female [halflings](../../races/halfling.md) use the 3D model of [Tasteful Boots](tasteful-boots.md) instead of the correct visual.

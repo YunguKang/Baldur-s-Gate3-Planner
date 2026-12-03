@@ -18,13 +18,13 @@ uids:
 
 # Idol of Selûne
 
-**Idol of Selûne** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that can be sold to a merchant for a modest sum.
+**Idol of Selûne** is a common [Miscellaneous](miscellaneous.md) item that can be sold to a merchant for a modest sum.
 
-A statue of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), our Lady of Silver, the Moonmaiden, gazing quietly at the world.
+A statue of [Selûne](../../creatures/selune.md), our Lady of Silver, the Moonmaiden, gazing quietly at the world.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 60 gp
@@ -32,6 +32,6 @@ A statue of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), our Lady of Silver, th
 
 ## Where to find
 
-- In a magically sealed Selûne chest at the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) at X: 328 Y: -135
-- In the Potter's Chest near [Reithwin](https://bg3.wiki/wiki/Reithwin) guarded by [Meazels](https://bg3.wiki/wiki/Meazel_(creature)) at X: -52 Y: 13
-- On the ground in the [Last Light Inn cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar) at X: 34 Y: -688
+- In a magically sealed Selûne chest at the [Owlbear Nest](../../locations/owlbear-nest.md) at X: 328 Y: -135
+- In the Potter's Chest near [Reithwin](https://bg3.wiki/wiki/Reithwin) guarded by [Meazels](../../creatures/meazel-creature.md) at X: -52 Y: 13
+- On the ground in the [Last Light Inn cellar](../../locations/last-light-inn.md) at X: 34 Y: -688

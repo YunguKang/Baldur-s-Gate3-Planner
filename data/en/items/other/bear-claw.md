@@ -16,13 +16,13 @@ uids:
 
 # Bear Claw
 
-**Bear Claw** is a [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item. It is useful only to sell or barter to [traders](https://bg3.wiki/wiki/Traders).
+**Bear Claw** is a [miscellaneous](miscellaneous.md) item. It is useful only to sell or barter to [traders](../../core-rules/traders.md).
 
 Tough as steel, this bear claw is still deadly.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,9 +31,9 @@ Tough as steel, this bear claw is still deadly.
 ## Where to find
 
 - On a shelf in the [Sanguine Laboratory](https://bg3.wiki/wiki/Sanguine_Laboratory) X: -1875 Y: -424
-- Next to the [Blue Jay](https://bg3.wiki/wiki/Blue_Jay) and bird's nest along the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -54 Y: -17
-- On a display shelf in [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -11 Y: 146
+- Next to the [Blue Jay](../../creatures/blue-jay.md) and bird's nest along the [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -54 Y: -17
+- On a display shelf in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -11 Y: 146
 
 ## Notes
 
-- Despite not having an associated recipe, Bear Claw will be automatically sorted into the [Alchemy Pouch](https://bg3.wiki/wiki/Alchemy_Pouch) when looted.
+- Despite not having an associated recipe, Bear Claw will be automatically sorted into the [Alchemy Pouch](alchemy-pouch.md) when looted.

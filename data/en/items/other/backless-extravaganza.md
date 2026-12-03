@@ -22,13 +22,13 @@ uids:
 
 # Backless Extravaganza
 
-**Backless Extravaganza** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Backless Extravaganza** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Backless so that people can pat you on the back and proclaim, 'I say, lovely outfit.'
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp
@@ -38,4 +38,4 @@ Backless so that people can pat you on the back and proclaim, 'I say, lovely out
 
 ## Where to find
 
-- Sold by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) at the Facemaker's Boutique in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), close to the Baldur's Gate [waypoint](https://bg3.wiki/wiki/Waypoint)
+- Sold by [Figaro Pennygood](../../creatures/figaro-pennygood.md) at the Facemaker's Boutique in the [Lower City](../../locations/lower-city.md) of [Baldur's Gate](../../locations/baldurs-gate.md), close to the Baldur's Gate [waypoint](https://bg3.wiki/wiki/Waypoint)

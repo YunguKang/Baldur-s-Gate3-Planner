@@ -21,14 +21,14 @@ uids:
 
 # Hand Drum
 
-**Hand Drum** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Hand Drum** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 The skin and wood of this drum has been replaced countless times. Is it even the same instrument?
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1.5 kg (3 lb)
 - Price: 14 gp
@@ -36,7 +36,7 @@ The skin and wood of this drum has been replaced countless times. Is it even the
 
 ## Grants:
 
-- [Perform (drum)](https://bg3.wiki/wiki/Perform_(drum))
+- [Perform (drum)](../../features/actions/perform-drum.md)
 
 ## Where to find
 
@@ -44,14 +44,14 @@ The skin and wood of this drum has been replaced countless times. Is it even the
 
 # Variant
 
-**Hand Drum** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Hand Drum** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 Whether sounding war, celebration, or simple rhythm, the drum is a main-stay of any entertainer's arsenal.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1.5 kg (3 lb)
 - Price: 14 gp
@@ -59,9 +59,9 @@ Whether sounding war, celebration, or simple rhythm, the drum is a main-stay of 
 
 ## Grants:
 
-- [Perform (drum)](https://bg3.wiki/wiki/Perform_(drum))
+- [Perform (drum)](../../features/actions/perform-drum.md)
 
 ## Where to find
 
-- Starting Instrument for [bards](https://bg3.wiki/wiki/Bard)
+- Starting Instrument for [bards](../../classes/bard.md)
 - Random loot

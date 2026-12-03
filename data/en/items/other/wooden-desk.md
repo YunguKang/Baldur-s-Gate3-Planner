@@ -21,11 +21,11 @@ wiki_categories:
 
 # Wooden Desk
 
-**Wooden Desk** is a static clutter container that cannot be picked up or moved. Usually contains items such as [Ink Pot](https://bg3.wiki/wiki/Ink_Pot), [Quill](https://bg3.wiki/wiki/Quill) and [Ink Pot and Quill](https://bg3.wiki/wiki/Ink_Pot_and_Quill).
+**Wooden Desk** is a static clutter container that cannot be picked up or moved. Usually contains items such as [Ink Pot](ink-pot.md), [Quill](quill.md) and [Ink Pot and Quill](ink-pot-and-quill.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 5
 

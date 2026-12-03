@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,11 +31,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Potentially sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+- Potentially sold by [Tolna Tome-Monger](../../creatures/tolna-tome-monger.md) in [Sorcerous Sundries](../../locations/sorcerous-sundries.md)
 
 ## Text
 
-According to standard wisdom, the Weave is comprised of the body of [Mystra](https://bg3.wiki/wiki/Mystra), or the domain of Mystryl, the threads connecting all of creation to the source of magic itself.
+According to standard wisdom, the Weave is comprised of the body of [Mystra](../../creatures/mystra.md), or the domain of Mystryl, the threads connecting all of creation to the source of magic itself.
 
 I posit to the intrepid reader that the truth is far more fascinating.
 

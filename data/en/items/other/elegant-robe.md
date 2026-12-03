@@ -22,13 +22,13 @@ uids:
 
 # Elegant Robe
 
-**Elegant Robe** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Elegant Robe** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 A draped robe made with lightweight fabric. Made for seduction rather than battle.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 170 gp
@@ -37,12 +37,12 @@ A draped robe made with lightweight fabric. Made for seduction rather than battl
 
 ## Where to find
 
-- Sold by [Figaro 'Facemaker' Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) at the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique)
-- On the top floor of [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) at X: -1241 Y: 982
+- Sold by [Figaro 'Facemaker' Pennygood](../../creatures/figaro-pennygood.md) at the [Facemaker's Boutique](../../locations/facemakers-boutique.md)
+- On the top floor of [Szarr Palace](../../locations/szarr-palace.md) at X: -1241 Y: 982
 
 ## Notes
 
-- A [Mellow Fruit](https://bg3.wiki/wiki/Mellow_Fruit_Dye)-dyed version of this item is often worn by the [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) prior to being revealed as [The Emperor](https://bg3.wiki/wiki/The_Emperor).
+- A [Mellow Fruit](../dyes/mellow-fruit-dye.md)-dyed version of this item is often worn by the [Dream Guardian](../../creatures/dream-guardian.md) prior to being revealed as [The Emperor](../../creatures/the-emperor.md).
 
 ## Bugs
 

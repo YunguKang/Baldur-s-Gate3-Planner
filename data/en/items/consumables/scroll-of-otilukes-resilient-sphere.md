@@ -21,11 +21,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-A Scroll of Otiluke's Resilient Sphere is a single-use scroll that allows the user to cast [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke%27s_Resilient_Sphere) as an action.
+A Scroll of Otiluke's Resilient Sphere is a single-use scroll that allows the user to cast [Otiluke's Resilient Sphere](../../spells/level-4/otilukes-resilient-sphere.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)

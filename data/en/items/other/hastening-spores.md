@@ -33,7 +33,7 @@ These spores sprint about in lively cyclic patterns, tiny runners on a fungal tr
 
 Sold by:
 
-- [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) upon reaching Level 6
-- [Horst](../../creatures/horst.md) at [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
-- [Mystic Carrion](../../creatures/mystic-carrion.md) and [Thrumbo](https://bg3.wiki/wiki/Thrumbo) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) in the [Lower City](../../locations/lower-city.md)
-- [Sticky Dondo](https://bg3.wiki/wiki/Sticky_Dondo) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Undercity](https://bg3.wiki/wiki/Undercity)
+- [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) and [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) upon reaching Level 6
+- [Horst](../../creatures/horst.md) at [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md)
+- [Mystic Carrion](../../creatures/mystic-carrion.md) and [Thrumbo](../../creatures/thrumbo.md) at [Philgrave's Mansion](../../locations/philgraves-mansion.md) in the [Lower City](../../locations/lower-city.md)
+- [Sticky Dondo](../../creatures/sticky-dondo.md) in the [Guildhall](../../locations/guildhall.md) in the [Undercity](../../locations/undercity.md)

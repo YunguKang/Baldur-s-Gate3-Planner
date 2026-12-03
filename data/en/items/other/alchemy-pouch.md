@@ -33,8 +33,8 @@ A patina of puce alchemical matter coats this pouch - hopefully not the former o
 
 - Starting equipment for player characters
 - In the inventory of characters recruited as [companions](../../characters/companions.md)
-- Next to the Wooden Chest in the storage room of [The Velveteen Elixir](https://bg3.wiki/wiki/The_Velveteen_Elixir) at X: -13 Y: 155
+- Next to the Wooden Chest in the storage room of [The Velveteen Elixir](../../locations/the-velveteen-elixir.md) at X: -13 Y: 155
 
 ## Notes
 
-- When dropped in the world, the alchemy pouch is visually identical to a regular [pouch](https://bg3.wiki/wiki/Pouch).
+- When dropped in the world, the alchemy pouch is visually identical to a regular [pouch](pouch.md).

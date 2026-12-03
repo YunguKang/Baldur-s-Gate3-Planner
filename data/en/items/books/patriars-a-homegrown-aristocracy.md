@@ -20,7 +20,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,10 +28,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) at X: 43 Y: -45
-- In a row of books in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) at X: -267 Y: 11
-- In a row of books in the basement of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: 798 Y: 745
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In [Baldur's Mouth](../../locations/baldurs-mouth.md) at X: 43 Y: -45
+- In a row of books in the [House of Grief](../../locations/house-of-grief.md) at X: -267 Y: 11
+- In a row of books in the basement of [Old Garlow's Place](../../locations/old-garlows-place.md) at X: 798 Y: 745
 - On the top floor of Wrym's Rock Fortress at X: -35 Y: 220
 
 ## Text

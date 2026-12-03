@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -215 Y: -53
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -215 Y: -53
 
 ## Text
 

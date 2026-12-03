@@ -17,13 +17,13 @@ uids:
 
 # Disintegrating Journal
 
-**Disintegrating Journal** describes the location of the [Overgrown Ruins](https://bg3.wiki/wiki/Chapel_Entrance), and is written by an unknown author. It updates [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins).
+**Disintegrating Journal** describes the location of the [Overgrown Ruins](https://bg3.wiki/wiki/Chapel_Entrance), and is written by an unknown author. It updates [Explore the Ruins](../../quests/explore-the-ruins.md).
 
 An old journal, recently updated with details of an investigation into an old and 'grim' place.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ An old journal, recently updated with details of an investigation into an old an
 
 ## Where to find
 
-- In the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) near [Arron](https://bg3.wiki/wiki/Arron), the halfling druid [trader](https://bg3.wiki/wiki/Traders) at X: 205 Y: 516
+- In the [Emerald Grove](../../locations/emerald-grove.md) near [Arron](../../creatures/arron.md), the halfling druid [trader](../../core-rules/traders.md) at X: 205 Y: 516
 
 ## Usage
 
-- Reading the book starts [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins).
+- Reading the book starts [Explore the Ruins](../../quests/explore-the-ruins.md).
 
 ## Text
 
 [The brittle pages of this book have been rendered illegible with age, save for the occasional name written in crimson ink. A newer, sturdier page has been inserted behind the front cover. It reads:]
 
-Found in the riverside structure to the south. Sheds no light on the purpose of that [grim place](https://bg3.wiki/wiki/Overgrown_Ruins), but confirms what we already know - it is very old. All else is speculation.
+Found in the riverside structure to the south. Sheds no light on the purpose of that [grim place](../../locations/overgrown-ruins.md), but confirms what we already know - it is very old. All else is speculation.

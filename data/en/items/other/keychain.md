@@ -17,13 +17,13 @@ uids:
 
 # Keychain
 
-**Keychain** automatically adds most [keys](https://bg3.wiki/wiki/Miscellaneous#Keys) into this container, rather than the main inventory.
+**Keychain** automatically adds most [keys](miscellaneous.md) into this container, rather than the main inventory.
 
 Though the keychain is lightly rusted from use, every new key that jangles on it is a mote of possibility - a frontier to explore.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -32,5 +32,5 @@ Though the keychain is lightly rusted from use, every new key that jangles on it
 ## Where to find
 
 - Starting equpiment for player characters
-- In the inventory of only the [origin](https://bg3.wiki/wiki/Origin) characters, when they are recruited as companions
-- On a wall in [Act Three](https://bg3.wiki/wiki/Act_Three)
+- In the inventory of only the [origin](../../character-creation/origins.md) characters, when they are recruited as companions
+- On a wall in [Act Three](../../quests/acts/act-three.md)

@@ -19,13 +19,13 @@ uids:
 
 # Sussur Bloom
 
-Sussur Bloom is a [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) [Story Item](https://bg3.wiki/wiki/Story_Item) which creates an [antimagic field](https://bg3.wiki/wiki/Sussur_Flower_Antimagic_Field_(condition)) around itself. The bloom wilts and is ruined if brought out of the [Underdark](https://bg3.wiki/wiki/Underdark).
+Sussur Bloom is a [Miscellaneous](miscellaneous.md) [Story Item](https://bg3.wiki/wiki/Story_Item) which creates an [antimagic field](https://bg3.wiki/wiki/Sussur_Flower_Antimagic_Field_(condition)) around itself. The bloom wilts and is ruined if brought out of the [Underdark](../../locations/underdark.md).
 
 This bright blue flower, picked from a budding sussur tree, exudes a honey-sweet aroma, which turns foul and eventually fades away if the bloom is exposed to sunlight.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0 kg (0 lb)
 - Price: 1 gp
@@ -33,29 +33,29 @@ This bright blue flower, picked from a budding sussur tree, exudes a honey-sweet
 
 ## Condition: Sussur Antimagic Field
 
-**[Sussur Antimagic Field](https://bg3.wiki/wiki/Sussur_Antimagic_Field)**
+**[Sussur Antimagic Field](../../conditions/sussur-antimagic-field.md)**
 
 - Sussur blooms nullify nearby magic.
 
 ## Where to find
 
-- 4x - on and around the large Sussur Tree in the [Dread Hollow](https://bg3.wiki/wiki/Underdark#Dread_Hollow) of the [Underdark](https://bg3.wiki/wiki/Underdark) at X: -14 Y: -138
-- 2x - at the Garden just outside the door of the ground floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
+- 4x - on and around the large Sussur Tree in the [Dread Hollow](../../locations/underdark.md) of the [Underdark](../../locations/underdark.md) at X: -14 Y: -138
+- 2x - at the Garden just outside the door of the ground floor of the [Arcane Tower](../../locations/arcane-tower.md)
 
 ## Usage
 
-- One bloom is required to activate the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) and disable some of its defenses. Doing so grants the [Regeneration](https://bg3.wiki/wiki/Guild_Artisan#Regeneration) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background).
-- The antimagic field affects nearby creatures as well as the character holding the item. It prevents the use of spells, but not of magical actions which are not spells, such as [Channel Divinity Charges](https://bg3.wiki/wiki/Channel_Divinity_Charge).
-- Sussur Blooms can be used to disable [Animated Armours](https://bg3.wiki/wiki/Animated_Armour_(creature)) and [Arcane Turrets](https://bg3.wiki/wiki/Arcane_Turret). Doing so grants the inspiration [Secrets of the Sussur Tree](https://bg3.wiki/wiki/Sage#Secrets_of_the_Sussur_Tree) ([Sage](https://bg3.wiki/wiki/Sage) background).
-- [Sorcerers](https://bg3.wiki/wiki/Sorcerer) have a special interaction the first time they are within the range of a Sussur Bloom, as being without their innate magic is unusual and unsettling to them. A companion may notice that the Sorcerer feels uncomfortable and chat briefly with them; companions react differently depending on their approval. [Draconic Sorcerers](https://bg3.wiki/wiki/Draconic_Bloodline) can specifically call out to their ancestor for help, but nothing happens.
+- One bloom is required to activate the [Arcane Tower](../../locations/arcane-tower.md) and disable some of its defenses. Doing so grants the [Regeneration](../../backgrounds/guild-artisan.md) ([Guild Artisan](../../backgrounds/guild-artisan.md) background).
+- The antimagic field affects nearby creatures as well as the character holding the item. It prevents the use of spells, but not of magical actions which are not spells, such as [Channel Divinity Charges](../../features/other/channel-divinity-charge.md).
+- Sussur Blooms can be used to disable [Animated Armours](../../creatures/animated-armour-creature.md) and [Arcane Turrets](../../creatures/arcane-turret.md). Doing so grants the inspiration [Secrets of the Sussur Tree](../../backgrounds/sage.md) ([Sage](../../backgrounds/sage.md) background).
+- [Sorcerers](../../classes/sorcerer.md) have a special interaction the first time they are within the range of a Sussur Bloom, as being without their innate magic is unusual and unsettling to them. A companion may notice that the Sorcerer feels uncomfortable and chat briefly with them; companions react differently depending on their approval. [Draconic Sorcerers](../../classes/subclasses/draconic-bloodline.md) can specifically call out to their ancestor for help, but nothing happens.
 
 ## Notes
 
 - Blooms wither outside the underdark with two exceptions. Both preserve the anti-magic aura:
-  - The [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) in camp
+  - The [Traveller's Chest](travellers-chest.md) in camp
   - Any locked container – It is possible to put items into a locked container without unlocking it by drag and drop.
 - As the antimagic effect is applied via scripting, using cheats to spawn this item via its UUID results in a non-functional version of the item.
 
 ## Bugs
 
-- The antimagic field does not prevent characters from applying the cantrip [Guidance](https://bg3.wiki/wiki/Guidance_(condition)) during dice rolls.
+- The antimagic field does not prevent characters from applying the cantrip [Guidance](../../conditions/guidance-condition.md) during dice rolls.

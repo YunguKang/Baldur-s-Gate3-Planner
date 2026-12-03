@@ -17,13 +17,13 @@ uids:
 
 # Crimes of the Moonmaiden
 
-**Crimes of the Moonmaiden** is a screed against [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+**Crimes of the Moonmaiden** is a screed against [Selûne](../../creatures/selune.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: The Anti-Lunar League
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,14 +32,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -405 Y: -1677
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- On a table in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -405 Y: -1677
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
 *Crimes of the Moonmaiden* by The Anti-Lunar League.
 
-Woe unto any who throws their lot in with [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne)! Four ways she has of pulling the wool over one's eyes.
+Woe unto any who throws their lot in with [Selûne](../../creatures/selune.md)! Four ways she has of pulling the wool over one's eyes.
 
 First — she can make you think your husband is a werewolf when he's only forgotten to shave.
 

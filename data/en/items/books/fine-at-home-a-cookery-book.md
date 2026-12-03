@@ -17,13 +17,13 @@ uids:
 
 # Fine at Home: A Cookery Book
 
-**Fine at Home: A Cookery Book** is a common [Book](https://bg3.wiki/wiki/Books). It contains a recipe for **A Feast for a Tenday**.
+**Fine at Home: A Cookery Book** is a common [Book](../../lore/books.md). It contains a recipe for **A Feast for a Tenday**.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a kitchen table in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -250 Y: -50
+- On a kitchen table in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) at X: -250 Y: -50
 
 ## Text
 

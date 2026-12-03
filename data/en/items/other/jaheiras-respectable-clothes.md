@@ -20,13 +20,13 @@ uids:
 
 # Jaheira's Respectable Clothes
 
-**Jaheira's Respectable Clothes** are a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Jaheira's Respectable Clothes** are a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Though humble in appearance, these clothes bear little hints at Jaheira's fashionability. Minimalism offset by the subtle hues shining brighter at night and softening in sunbeams.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -35,4 +35,4 @@ Though humble in appearance, these clothes bear little hints at Jaheira's fashio
 
 ## Where to find
 
-- [Jaheira's](https://bg3.wiki/wiki/Jaheira) starting camp clothing
+- [Jaheira's](../../creatures/jaheira.md) starting camp clothing

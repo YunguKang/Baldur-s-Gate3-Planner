@@ -22,13 +22,13 @@ uids:
 
 # Teal Slimfit Outfit
 
-**Teal Slimfit Outfit** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Teal Slimfit Outfit** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Accentuating all features, turning stockiness into slenderness, turning a beer-belly into... well, an ale gut, but even so! A win overall!
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp
@@ -38,4 +38,4 @@ Accentuating all features, turning stockiness into slenderness, turning a beer-b
 
 ## Where to find
 
-- In the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) and in a locked chest in the [Zhentarim Hideout](https://bg3.wiki/wiki/Find_the_Missing_Shipment#The_Zhentarim_hideout)
+- In the [Last Light Inn](../../locations/last-light-inn.md) and in a locked chest in the [Zhentarim Hideout](../../quests/find-the-missing-shipment.md)

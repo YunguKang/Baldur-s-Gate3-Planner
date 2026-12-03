@@ -17,14 +17,14 @@ uids:
 
 # Diary of Ketheric Thorm, Vol 3
 
-**Diary of Ketheric Thorm, Vol 3** is the third and final diary written by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+**Diary of Ketheric Thorm, Vol 3** is the third and final diary written by [Ketheric Thorm](../../creatures/ketheric-thorm.md).
 
 A diary with no decoration at all.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,14 +32,14 @@ A diary with no decoration at all.
 
 ## Where to find
 
-- In the eastern chamber of the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) at X: -262 Y: -881
+- In the eastern chamber of the [Grand Mausoleum](../../locations/grand-mausoleum.md) at X: -262 Y: -881
 
 ## Text
 
-[Melodia](https://bg3.wiki/wiki/Melodia_Thorm) would understand, if she knew my aim. She too, I believe, would have turned to [Myrkul](https://bg3.wiki/wiki/Myrkul) under such conditions as these. Our [darling](https://bg3.wiki/wiki/Isobel) will live again. What kind of man would I be if I didn't raze the world entire for her sake?
+[Melodia](../../creatures/melodia-thorm.md) would understand, if she knew my aim. She too, I believe, would have turned to [Myrkul](../../creatures/myrkul.md) under such conditions as these. Our [darling](../../creatures/isobel.md) will live again. What kind of man would I be if I didn't raze the world entire for her sake?
 
 ## Notes
 
 - See also:
-  - [Diary of Ketheric Thorm, Vol 1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1)
-  - [Diary of Ketheric Thorm, Vol 2](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_2)
+  - [Diary of Ketheric Thorm, Vol 1](diary-of-ketheric-thorm-vol-1.md)
+  - [Diary of Ketheric Thorm, Vol 2](diary-of-ketheric-thorm-vol-2.md)

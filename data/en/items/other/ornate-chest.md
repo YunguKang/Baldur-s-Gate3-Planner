@@ -17,13 +17,13 @@ uids:
 
 # Ornate Chest
 
-**Ornate Chest** is a [Container](https://bg3.wiki/wiki/Container) that can be found in [Act One](https://bg3.wiki/wiki/Act_One). It can be picked up or thrown by the player. Always contains [Harper's Notebook](https://bg3.wiki/wiki/Harper%27s_Notebook), [Harper's Map](https://bg3.wiki/wiki/Harper%27s_Map), and a few additional items.
+**Ornate Chest** is a [Container](https://bg3.wiki/wiki/Container) that can be found in [Act One](../../quests/acts/act-one.md). It can be picked up or thrown by the player. Always contains [Harper's Notebook](../books/harpers-notebook.md), [Harper's Map](../books/harpers-map.md), and a few additional items.
 
 Every inch of this small chest is decorated with iron clasps.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ Every inch of this small chest is decorated with iron clasps.
 
 ## Where to find
 
-- South of the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) under a Scuffed Rock at X: 141 Y: 281
+- South of the [Ravaged Beach](../../locations/ravaged-beach.md) under a Scuffed Rock at X: 141 Y: 281

@@ -17,14 +17,14 @@ uids:
 
 # About Creation of Orphic Hammer
 
-**About Creation of Orphic Hammer** is a common [Book](https://bg3.wiki/wiki/Books). It contains detailed history of the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer), its creation and intended purpose.
+**About Creation of Orphic Hammer** is a common [Book](../../lore/books.md). It contains detailed history of the [Orphic Hammer](../../equipment/weapons/orphic-hammer.md), its creation and intended purpose.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Books](../../lore/books.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside a gilded chest in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6495 Y: 2952
+- Inside a gilded chest in the [House of Hope](../../locations/house-of-hope.md) at X: -6495 Y: 2952
 
 ## Text
 
 [A detailed history of the Orphic Hammer, describing the infernal workforce Raphael harnessed to locate and mine the rare materials used in its creation, and its intented purpose.]
 
-The Hammer is not a weapon, it is an insurance policy. Its function is specific, but its utility is boundless. No chains forged by infernal hand can withstand its power, for its core is a metalifferous compound combining the purest of essence of all [Nine hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells). If I should ever need to liberate the prisoners held in the [Iron City of Dis](https://forgottenrealms.fandom.com/wiki/Dis), to shatter the vaults of [Nargus](https://forgottenrealms.fandom.com/wiki/Cania%23Notable_Locations), or even to free the [child of Gith](https://bg3.wiki/wiki/Orpheus), my hammer will be equal to the task.
+The Hammer is not a weapon, it is an insurance policy. Its function is specific, but its utility is boundless. No chains forged by infernal hand can withstand its power, for its core is a metalifferous compound combining the purest of essence of all [Nine hells](https://forgottenrealms.fandom.com/wiki/Nine_Hells). If I should ever need to liberate the prisoners held in the [Iron City of Dis](https://forgottenrealms.fandom.com/wiki/Dis), to shatter the vaults of [Nargus](https://forgottenrealms.fandom.com/wiki/Cania%23Notable_Locations), or even to free the [child of Gith](../../creatures/orpheus.md), my hammer will be equal to the task.

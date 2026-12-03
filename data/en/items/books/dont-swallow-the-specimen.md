@@ -23,7 +23,7 @@ This paper is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Olimuncle Shrewsburry
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,15 +32,15 @@ This paper is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -216 Y: -54
-- In [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -18 Y: -31
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -216 Y: -54
+- In [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -18 Y: -31
 
 ## Text
 
-[In his third work *Don't Swallow the Specimen Even If You Have Just Had An Overspiced Curry And It Looks Like It Might Help*, Professor Olimuncle Shrewsburry lays out in languid detail his experiences cataloguing the many plants and mushrooms he encountered across the mischievous twilit forests of the [Feywild](https://forgottenrealms.fandom.com/wiki/Feywild). He reports the fact that [Weavemoss](https://bg3.wiki/wiki/Weavemoss) common to the Sword Coast has its origins in the Feywild, which explains its tendency to germinate near sources of magic on [Toril](https://forgottenrealms.fandom.com/wiki/Toril); the properties of the [Acorn Truffle](https://bg3.wiki/wiki/Acorn_Truffle) when carefully inculcated into the Alchemy process (i.e., it can be used for a potion that allows the drinkers to speak to animals); and many more things besides over the stretch of... now that's simply ridiculous. *Six-thousand pages?*
+[In his third work *Don't Swallow the Specimen Even If You Have Just Had An Overspiced Curry And It Looks Like It Might Help*, Professor Olimuncle Shrewsburry lays out in languid detail his experiences cataloguing the many plants and mushrooms he encountered across the mischievous twilit forests of the [Feywild](https://forgottenrealms.fandom.com/wiki/Feywild). He reports the fact that [Weavemoss](../other/weavemoss.md) common to the Sword Coast has its origins in the Feywild, which explains its tendency to germinate near sources of magic on [Toril](https://forgottenrealms.fandom.com/wiki/Toril); the properties of the [Acorn Truffle](../other/acorn-truffle.md) when carefully inculcated into the Alchemy process (i.e., it can be used for a potion that allows the drinkers to speak to animals); and many more things besides over the stretch of... now that's simply ridiculous. *Six-thousand pages?*
 
 ## Notes
 
 - See also:
-  - [Don't Sniff the Specimen](https://bg3.wiki/wiki/Don%27t_Sniff_the_Specimen)
-  - [Don't Prod the Specimen](https://bg3.wiki/wiki/Don%27t_Prod_the_Specimen)
+  - [Don't Sniff the Specimen](dont-sniff-the-specimen.md)
+  - [Don't Prod the Specimen](dont-prod-the-specimen.md)

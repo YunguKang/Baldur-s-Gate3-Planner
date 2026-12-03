@@ -18,13 +18,13 @@ uids:
 
 # Arrow of Aberration Slaying
 
-Arrow of Aberration Slaying is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Arrow](https://bg3.wiki/wiki/Arrows)) item that can be fired from a Ranged [Weapon](https://bg3.wiki/wiki/Weapon).
+Arrow of Aberration Slaying is a [Consumable](consumables.md) ([Arrow](arrows.md)) item that can be fired from a Ranged [Weapon](../../equipment/weapons/weapons.md).
 
 Forged from a meteor's alien metals, this arrow resonates with an unsettling hum.
 
 ## Properties
 
-- [Arrows](https://bg3.wiki/wiki/Arrows)
+- [Arrows](arrows.md)
 - Single Use
 - Rarity:
 - Weight: 0.1 kg (0.2 lb)
@@ -33,23 +33,23 @@ Forged from a meteor's alien metals, this arrow resonates with an unsettling hum
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Deals Weapon Damage.
   - Range: 18 m (60 ft)
-  - Damage is doubled against [Aberrations](https://bg3.wiki/wiki/List_of_Creature_Types).
-  - Can **ONLY** be used against [Aberrations](https://bg3.wiki/wiki/List_of_Creature_Types).
+  - Damage is doubled against [Aberrations](../../lists/list-of-creature-types.md).
+  - Can **ONLY** be used against [Aberrations](../../lists/list-of-creature-types.md).
 
 ## Where to find
 
-- Once party members reach character level 6, this item is often sold by many [merchants](https://bg3.wiki/wiki/Traders) throughout the game, including:
+- Once party members reach character level 6, this item is often sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
   - Act I
-    - [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera) in the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
-    - [Esther](https://bg3.wiki/wiki/Esther) near the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery)
+    - [A'jak'nir Jeera](../../creatures/jeera.md) in the [Crèche Y'llek](../../locations/creche-yllek.md)
+    - [Esther](../../creatures/esther.md) near the [Rosymorn Monastery](../../locations/rosymorn-monastery.md)
   - Act II
-    - [Quartermaster Talli](https://bg3.wiki/wiki/Talli) and [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-    - [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+    - [Quartermaster Talli](../../creatures/talli.md) and [Barcus Wroot](../../creatures/barcus-wroot.md) in the [Last Light Inn](../../locations/last-light-inn.md)
+    - [Roah Moonglow](../../creatures/roah-moonglow.md) in [Moonrise Towers](../../locations/moonrise-towers.md)
   - Act III
-    - [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) at [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) (intermittent)
-    - [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap) at [Rivington General](https://bg3.wiki/wiki/Rivington_General) (intermittent)
-    - [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz) in the [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) (intermittent)
+    - [Entharl Danthelon](../../creatures/entharl-danthelon.md) at [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) (intermittent)
+    - [Exxvikyap](../../creatures/exxvikyap.md) at [Rivington General](../../locations/rivington-general.md) (intermittent)
+    - [Fytz the Firecracker](../../creatures/fytz.md) in the [Stormshore Armoury](../../locations/stormshore-armoury.md) (intermittent)

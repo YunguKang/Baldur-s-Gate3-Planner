@@ -31,15 +31,15 @@ uids:
 
 # Water
 
-> See also: [Water (surface)](https://bg3.wiki/wiki/Water_(surface))
+> See also: [Water (surface)](../../core-rules/surfaces/water-surface.md)
 
-**Water** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game. It can be thrown to create a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+**Water** is a common [Miscellaneous](miscellaneous.md) item found throughout the game. It can be thrown to create a [Water](../../core-rules/surfaces/water-surface.md) surface.
 
 The Sword Coast's finest well water, bottled for convenience.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -49,36 +49,36 @@ The Sword Coast's finest well water, bottled for convenience.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) this bottle to create a water surface.
+- [Throw](../../features/actions/throw.md) this bottle to create a water surface.
   - Range: 18 m (60 ft)
   - Creates area: Water
-  - Gives the [Wet](https://bg3.wiki/wiki/Wet) condition on any creatures in the splash zone.
+  - Gives the [Wet](../../conditions/wet.md) condition on any creatures in the splash zone.
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 # Variant
 
-**Water** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game. It can be thrown to create a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+**Water** is a common [Miscellaneous](miscellaneous.md) item found throughout the game. It can be thrown to create a [Water](../../core-rules/surfaces/water-surface.md) surface.
 
 Its brackish taste and slightly verdant tinge suggest this water may have travelled from the coastal marshes.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -88,36 +88,36 @@ Its brackish taste and slightly verdant tinge suggest this water may have travel
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) this bottle to create a water surface.
+- [Throw](../../features/actions/throw.md) this bottle to create a water surface.
   - Range: 18 m (60 ft)
   - Creates area: Water
-  - Gives the [Wet](https://bg3.wiki/wiki/Wet) condition on any creatures in the splash zone.
+  - Gives the [Wet](../../conditions/wet.md) condition on any creatures in the splash zone.
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 # Variant
 
-**Water** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game. It can be thrown to create a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+**Water** is a common [Miscellaneous](miscellaneous.md) item found throughout the game. It can be thrown to create a [Water](../../core-rules/surfaces/water-surface.md) surface.
 
 This bottle has been carefully sealed, ensuring the water within remains untainted.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -127,36 +127,36 @@ This bottle has been carefully sealed, ensuring the water within remains untaint
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) this bottle to create a water surface.
+- [Throw](../../features/actions/throw.md) this bottle to create a water surface.
   - Range: 18 m (60 ft)
   - Creates area: Water
-  - Gives the [Wet](https://bg3.wiki/wiki/Wet) condition on any creatures in the splash zone.
+  - Gives the [Wet](../../conditions/wet.md) condition on any creatures in the splash zone.
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 # Variant
 
-**Water** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game. It can be thrown to create a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+**Water** is a common [Miscellaneous](miscellaneous.md) item found throughout the game. It can be thrown to create a [Water](../../core-rules/surfaces/water-surface.md) surface.
 
 Crystal-clear water gathered from glacial streams in the Spine of the World.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -166,32 +166,32 @@ Crystal-clear water gathered from glacial streams in the Spine of the World.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) this bottle to create a water surface.
+- [Throw](../../features/actions/throw.md) this bottle to create a water surface.
   - Range: 18 m (60 ft)
   - Creates area: Water
-  - Gives the [Wet](https://bg3.wiki/wiki/Wet) condition on any creatures in the splash zone.
+  - Gives the [Wet](../../conditions/wet.md) condition on any creatures in the splash zone.
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Area: Water
 
-**[Water](https://bg3.wiki/wiki/Water_(surface))**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Water](../../core-rules/surfaces/water-surface.md)**Duration: PermanentAoE: 2 m (7 ft) Radius Douses unprotected flames. Can be electrified or frozen. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
 Found throughout the game as set-dressing and random loot
 
-- Sold by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) in [Act One](https://bg3.wiki/wiki/Act_One)
+- Sold by [Auntie Ethel](../../creatures/auntie-ethel.md) in [Act One](../../quests/acts/act-one.md)
 - Sold by many innkeeper characters
 
 ## Notes

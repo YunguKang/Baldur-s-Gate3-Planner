@@ -14,22 +14,22 @@ wiki_categories:
 
 # Property of Zanner Toobin
 
-Property of Zanner Toobin is a quest-related [Book](https://bg3.wiki/wiki/Books).
+Property of Zanner Toobin is a quest-related [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- [Books](../../lore/books.md)
+- Author: [Zanner Toobin](../../creatures/zanner-toobin.md)
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- Carried by [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- Carried by [Zanner Toobin](../../creatures/zanner-toobin.md)
 
 ## Text
 
-[This book contains a dizzying array of mathematical equations and formulae. Scrawled in the margin, however, is a single line: 'Only [Gond's](https://bg3.wiki/wiki/Gond) true name can destroy the Neurocitor.']
+[This book contains a dizzying array of mathematical equations and formulae. Scrawled in the margin, however, is a single line: 'Only [Gond's](../../creatures/gond.md) true name can destroy the Neurocitor.']

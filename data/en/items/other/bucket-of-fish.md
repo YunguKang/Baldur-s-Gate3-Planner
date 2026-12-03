@@ -17,13 +17,13 @@ uids:
 
 # Bucket of Fish
 
-**Bucket of Fish** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Fish](https://bg3.wiki/wiki/Fish).
+**Bucket of Fish** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Fish](../consumables/fish.md).
 
 The day's catch. The smell suggests it's starting to go off.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -32,8 +32,8 @@ The day's catch. The smell suggests it's starting to go off.
 ## Where to find
 
 - Generally found near shores
-- On the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) in [Act One](https://bg3.wiki/wiki/Act_One) at X: 299 Y: 267
-- In the kitchen of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) in [Act Three](https://bg3.wiki/wiki/Act_Three) at X: -245 Y: -258
+- On the [Ravaged Beach](../../locations/ravaged-beach.md) in [Act One](../../quests/acts/act-one.md) at X: 299 Y: 267
+- In the kitchen of the [Water Queen's House](../../locations/water-queens-house.md) in [Act Three](../../quests/acts/act-three.md) at X: -245 Y: -258
 
 ## Notes
 

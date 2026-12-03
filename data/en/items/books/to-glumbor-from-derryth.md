@@ -17,14 +17,14 @@ uids:
 
 # To Glumbor from Derryth
 
-**To Glumbor from Derryth** is a seemingly-unfinished letter written by [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) yearning for an unseen, past suitor named Glumbor. She laments marrying her now-husband, [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak).
+**To Glumbor from Derryth** is a seemingly-unfinished letter written by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) yearning for an unseen, past suitor named Glumbor. She laments marrying her now-husband, [Baelen Bonecloak](../../creatures/baelen-bonecloak.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak)
+- [Notes](../../lore/notes.md)
+- Author: [Derryth Bonecloak](../../creatures/derryth-bonecloak.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a cabinet on the second floor of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -18 Y: -33
+- In a cabinet on the second floor of [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -18 Y: -33
 
 ## Text
 
@@ -51,4 +51,4 @@ I don't know what I'm going to do, Grum. He's...
 ## Notes
 
 - Although the item's tooltip refers to it as a "[book](https://bg3.wiki/wiki/Book)", this item is a note.
-- If Baelen dies in in [Act One](https://bg3.wiki/wiki/Act_One), [Derryth's Journal](https://bg3.wiki/wiki/Derryth%27s_Journal) reveals that Glumbor is twenty years older than Derryth.
+- If Baelen dies in in [Act One](../../quests/acts/act-one.md), [Derryth's Journal](derryths-journal.md) reveals that Glumbor is twenty years older than Derryth.

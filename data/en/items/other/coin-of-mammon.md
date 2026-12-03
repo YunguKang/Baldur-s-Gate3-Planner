@@ -17,13 +17,13 @@ uids:
 
 # Coin of Mammon
 
-**Coin of Mammon** is a Story Item which is used to enter the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+**Coin of Mammon** is a Story Item which is used to enter the [House of Hope](../../locations/house-of-hope.md).
 
 This coin reeks of a strong, metallic stench usually indicating an entire hoard of treasured metal.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,12 +31,12 @@ This coin reeks of a strong, metallic stench usually indicating an entire hoard 
 
 ## Where to find
 
-- Inside a pouch which can be bought, gifted, looted or pick-pocketed from [Helsik](https://bg3.wiki/wiki/Helsik)
-- In a Gilded Chest in Helsik's room in the upper level of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) (along with the [Mask of Soul Perception](https://bg3.wiki/wiki/Mask_of_Soul_Perception)) at X: -33 Y: 20
+- Inside a pouch which can be bought, gifted, looted or pick-pocketed from [Helsik](../../creatures/helsik.md)
+- In a Gilded Chest in Helsik's room in the upper level of the [Devil's Fee](../../locations/devils-fee.md) (along with the [Mask of Soul Perception](../../equipment/headwear/mask-of-soul-perception.md)) at X: -33 Y: 20
 
 ## Usage
 
-- One Coin of Mammon is needed for the ritual inside the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee#Upper_floor) to open the portal to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- One Coin of Mammon is needed for the ritual inside the [Devil's Fee](../../locations/devils-fee.md) to open the portal to the [House of Hope](../../locations/house-of-hope.md).
 
 ## Notes
 

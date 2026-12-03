@@ -19,14 +19,14 @@ uids:
 
 > See also: [Scribbled Note (disambiguation)](https://bg3.wiki/wiki/Scribbled_Note_(disambiguation))
 
-**Scribbled Note** is a letter by [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) to [Tamara](https://bg3.wiki/wiki/Tamara).
+**Scribbled Note** is a letter by [Avery Sonshal](../../creatures/avery-sonshal.md) to [Tamara](../../creatures/tamara.md).
 
 A hastily-scribbled note smudged with smokepowder.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal)
+- [Notes](../../lore/notes.md)
+- Author: [Avery Sonshal](../../creatures/avery-sonshal.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,12 +34,12 @@ A hastily-scribbled note smudged with smokepowder.
 
 ## Where to find
 
-- Carried by [Tamara](https://bg3.wiki/wiki/Tamara) in [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks)
+- Carried by [Tamara](../../creatures/tamara.md) in [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md)
 
 ## Text
 
 Tamara,
 
-I know our [toymaker](https://bg3.wiki/wiki/Arfur_Gregorio) friend is part of the cause, but what I have seen is worryingly unsubtle. The last thing we want is to be held accountable for his activities. If he comes in looking for more stock, tell him we're under-supplied. I'd rather not have the shops good name ruined.
+I know our [toymaker](../../creatures/arfur-gregorio.md) friend is part of the cause, but what I have seen is worryingly unsubtle. The last thing we want is to be held accountable for his activities. If he comes in looking for more stock, tell him we're under-supplied. I'd rather not have the shops good name ruined.
 
 Avery

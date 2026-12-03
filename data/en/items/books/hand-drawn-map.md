@@ -17,14 +17,14 @@ uids:
 
 # Hand-Drawn Map
 
-**Hand-Drawn Map** is a map of [Grymforge](https://bg3.wiki/wiki/Grymforge). Although the author is not stated, the map might be drawn by [Philomeen](https://bg3.wiki/wiki/Philomeen).
+**Hand-Drawn Map** is a map of [Grymforge](../../locations/grymforge.md). Although the author is not stated, the map might be drawn by [Philomeen](../../creatures/philomeen.md).
 
 A map of Grymforge, drafted with a careful hand.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Philomeen](https://bg3.wiki/wiki/Philomeen)
+- [Notes](../../lore/notes.md)
+- Author: [Philomeen](../../creatures/philomeen.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ A map of Grymforge, drafted with a careful hand.
 
 ## Where to find
 
-- In a backpack in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: -537 Y: 463
+- In a backpack in the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: -537 Y: 463
 
 ## Text
 
-[A map of Grymforge, drawn by hand yet highly detailed. Points of interest are marked with black 'X's, aside from two, which are identified by bold red circles, one on each level of the fortress. The words hiding spot' are written within the upper-level circle. The lower-level circle is identified as '[smokepowder](https://bg3.wiki/wiki/Smokepowder) reserve'.]
+[A map of Grymforge, drawn by hand yet highly detailed. Points of interest are marked with black 'X's, aside from two, which are identified by bold red circles, one on each level of the fortress. The words hiding spot' are written within the upper-level circle. The lower-level circle is identified as '[smokepowder](../../disambiguation/smokepowder.md) reserve'.]

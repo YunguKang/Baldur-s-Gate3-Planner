@@ -23,13 +23,13 @@ uids:
 
 # Painted Chest
 
-**Painted Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized loot.
+**Painted Chest** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized loot.
 
 Livelier than your typical chest of wood and metal, thanks to a thick coat of paint.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -38,6 +38,6 @@ Livelier than your typical chest of wood and metal, thanks to a thick coat of pa
 
 ## Condition: sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.

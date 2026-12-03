@@ -17,13 +17,13 @@ uids:
 
 # Harper Stash
 
-**Harper Stash** is a medium-sized container with 25 Hit Points. It contains a [Scroll](https://bg3.wiki/wiki/Single_Scroll_Supply_Table) and [Scroll of Evidence](https://bg3.wiki/wiki/Scroll_of_Evidence).
+**Harper Stash** is a medium-sized container with 25 Hit Points. It contains a [Scroll](../tables/single-scroll-supply-table.md) and [Scroll of Evidence](../books/scroll-of-evidence.md).
 
 A common chest of timber and iron.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -31,15 +31,15 @@ A common chest of timber and iron.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- By using the [Toy Chest](https://bg3.wiki/wiki/Toy_Chest) in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -695 Y: 373
+- By using the [Toy Chest](toy-chest.md) in [Grymforge](../../locations/grymforge.md) at X: -695 Y: 373
 
 ## Notes
 
-- Disarming and unlocking this chest requires passing a DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check). It can also be disarmed by casting [Light](https://bg3.wiki/wiki/Light) on it.
+- Disarming and unlocking this chest requires passing a DC 20 [Sleight of Hand](../../core-rules/skills/sleight-of-hand.md) [Check](../../core-rules/abilities.md). It can also be disarmed by casting [Light](../../spells/level-0/light.md) on it.
 - This chest is initially worth 195 gp. After removing the items, its worth becomes 1 gp.

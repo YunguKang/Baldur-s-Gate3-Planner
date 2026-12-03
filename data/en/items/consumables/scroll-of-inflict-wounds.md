@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Scroll of Inflict Wounds is single-use scroll that allows the user to cast [Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) as an action.
+Scroll of Inflict Wounds is single-use scroll that allows the user to cast [Inflict Wounds](../../spells/level-1/inflict-wounds.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)

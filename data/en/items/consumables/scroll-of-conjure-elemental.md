@@ -18,13 +18,13 @@ uids:
 
 # Scroll of Conjure Elemental
 
-A Scroll of Conjure Elemental is a single-use scroll that allows the user to cast [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) as an action.
+A Scroll of Conjure Elemental is a single-use scroll that allows the user to cast [Conjure Elemental](../../spells/level-5/conjure-elemental.md) as an action.
 
 Bend the barrier between the Planes until they disgorge an elemental ally to follow and fight for you.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)
@@ -33,9 +33,9 @@ Bend the barrier between the Planes until they disgorge an elemental ally to fol
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Casts [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) on use.
+- Casts [Conjure Elemental](../../spells/level-5/conjure-elemental.md) on use.
 
 Range: 18 m (60 ft)
 

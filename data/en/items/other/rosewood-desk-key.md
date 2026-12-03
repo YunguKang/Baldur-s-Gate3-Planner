@@ -17,7 +17,7 @@ uids:
 
 # Rosewood Desk Key
 
-Rosewood Desk Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Rosewood Desk Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 An elaborately gilded key.
 
@@ -31,4 +31,4 @@ An elaborately gilded key.
 
 ## Where to find
 
-- Carried by the [Theologist Eternal Debtor](https://bg3.wiki/wiki/Theologist_Eternal_Debtor)
+- Carried by the [Theologist Eternal Debtor](../../creatures/theologist-eternal-debtor.md)

@@ -20,7 +20,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Cult of Lolth
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,8 +28,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Second floor of [The Lodge](https://bg3.wiki/wiki/The_Lodge) X: -202 Y: -77
+- Second floor of [The Lodge](../../locations/the-lodge.md) X: -202 Y: -77
 
 ## Text
 
-[A detailed history of the Velkynvelve pursuit, led by the [Drow](https://bg3.wiki/wiki/Drow) priestess Ilvara of [Lolth](https://bg3.wiki/wiki/Lolth).]
+[A detailed history of the Velkynvelve pursuit, led by the [Drow](../../races/drow.md) priestess Ilvara of [Lolth](../../creatures/lolth.md).]

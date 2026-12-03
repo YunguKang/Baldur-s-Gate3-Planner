@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Ray of Sickness
 
-**Scroll of Ray of Sickness** is a single-use scroll that allows the user to cast [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) as an action.
+**Scroll of Ray of Sickness** is a single-use scroll that allows the user to cast [Ray of Sickness](../../spells/level-1/ray-of-sickness.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,21 +31,21 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 2d8 [Poison](https://bg3.wiki/wiki/Poison)
-  - Inflicts [Poisoned](https://bg3.wiki/wiki/Poisoned)
+- Deal 2d8 [Poison](../../core-rules/damage-types/poison.md)
+  - Inflicts [Poisoned](../../conditions/poisoned.md)
   - Range: 18 m (60 ft)
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](../../conditions/poisoned.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Where to find
 

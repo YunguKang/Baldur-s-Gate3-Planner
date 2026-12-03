@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Melodia Thorm](https://bg3.wiki/wiki/Melodia_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Melodia Thorm](../../creatures/melodia-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,16 +32,16 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a [Mimic](https://bg3.wiki/wiki/Mimic) in [Isobel's room](https://bg3.wiki/wiki/Moonrise_Towers#Isobel's_Room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -171 Y: -195
+- In a [Mimic](../../creatures/mimic.md) in [Isobel's room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -171 Y: -195
 
 ## Text
 
-My darling [daughter](https://bg3.wiki/wiki/Isobel),
+My darling [daughter](../../creatures/isobel.md),
 
-When you were a little girl, I would often watch you play with your dolls and your cousins and picture myself an enormous, opaque, a silvery shield, surrounding you, protecting you. I knew something, deep within myself, that no harm could ever befall you, because I would not let it. Though the healers say I may pass into the [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement) soon, know this, darling daughter: I am always around you. I am always with you. And the [Moonmaiden](https://bg3.wiki/wiki/Sel%C3%BBne) will never allow you to bear a burden you cannot carry. I love you forever - a love that has no death.
+When you were a little girl, I would often watch you play with your dolls and your cousins and picture myself an enormous, opaque, a silvery shield, surrounding you, protecting you. I knew something, deep within myself, that no harm could ever befall you, because I would not let it. Though the healers say I may pass into the [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement) soon, know this, darling daughter: I am always around you. I am always with you. And the [Moonmaiden](../../creatures/selune.md) will never allow you to bear a burden you cannot carry. I love you forever - a love that has no death.
 
 Mama
 
 ## Notes
 
-- This note appears to be a letter written by Melodia Thorm to her daughter, [Isobel](https://bg3.wiki/wiki/Isobel).
+- This note appears to be a letter written by Melodia Thorm to her daughter, [Isobel](../../creatures/isobel.md).

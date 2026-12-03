@@ -17,13 +17,13 @@ uids:
 
 # Maggie's Recipe for Perfect Cookies
 
-**Maggie's Recipe for Perfect Cookies** is a cookie recipe written by one of [Oliver Tefoco's](https://bg3.wiki/wiki/Oliver_Tefoco) children.
+**Maggie's Recipe for Perfect Cookies** is a cookie recipe written by one of [Oliver Tefoco's](../../creatures/oliver-tefoco.md) children.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Maggie Tefoco
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a shelf inside [Tefoco's Home](https://bg3.wiki/wiki/Tefoco%27s_Home) at X: -70 Y: -116
+- On a shelf inside [Tefoco's Home](https://bg3.wiki/wiki/Tefoco's_Home) at X: -70 Y: -116
 
 ## Text
 

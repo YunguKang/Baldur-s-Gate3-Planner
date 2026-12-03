@@ -17,14 +17,14 @@ uids:
 
 # Yaga-Shura, the Second
 
-**Yaga-Shura, the Second** is a [cryptic note](https://bg3.wiki/wiki/Orin%27s_Ritual_Note) written by [Orin](https://bg3.wiki/wiki/Orin).
+**Yaga-Shura, the Second** is a [cryptic note](orins-ritual-note.md) written by [Orin](../../creatures/orin.md).
 
 A note found on the corpse of a tall man in the Lower City.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A note found on the corpse of a tall man in the Lower City.
 
 ## Where to find
 
-- In the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House)
+- In the basement of [Peartree House](../../locations/peartree-house.md)
 
 ## Text
 

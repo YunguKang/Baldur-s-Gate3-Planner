@@ -17,13 +17,13 @@ uids:
 
 # Longsword Mould
 
-**Longsword Mould** is a common [Miscellaneous Item](https://bg3.wiki/wiki/Miscellaneous#Other_Misc.). It is required to forge an [Adamantine Longsword](https://bg3.wiki/wiki/Adamantine_Longsword) in [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)). It is one of the six [moulds](https://bg3.wiki/wiki/Mould) available in the game.
+**Longsword Mould** is a common [Miscellaneous Item](miscellaneous.md). It is required to forge an [Adamantine Longsword](../../equipment/weapons/adamantine-longsword.md) in [Adamantine Forge](../../locations/adamantine-forge-location.md). It is one of the six [moulds](mould.md) available in the game.
 
 Even in its bare outline, the longsword looks both regal and powerful.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 10 kg (20 lb)
 - Price: 1 gp
@@ -35,7 +35,7 @@ Can be used to shape a unique piece of equipment. The mould seems tailored for u
 
 ## Where to find
 
-In [Grymforge](https://bg3.wiki/wiki/Grymforge), high above the central chamber on an overhanging metal bridge at X: -626 Y: 406
+In [Grymforge](../../locations/grymforge.md), high above the central chamber on an overhanging metal bridge at X: -626 Y: 406
 
 ## Notes
 

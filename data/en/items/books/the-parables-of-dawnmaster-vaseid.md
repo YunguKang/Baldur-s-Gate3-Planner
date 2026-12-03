@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Lathander](https://bg3.wiki/wiki/Church_of_Lathander)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Behind a locked door in the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) at X: 40 Y: 20
+- Behind a locked door in the [Rosymorn Monastery](../../locations/rosymorn-monastery.md) at X: 40 Y: 20
 
 ## Text
 
-[An epic-looking tome that opens with an illustrated panel of Dawnmaster Vaseid riding into battle against an army of [Sharran](https://bg3.wiki/wiki/Shar) clerics. In his raised hand, his trusted battleaxe, its sharp edge glinting in [Lathander's](https://bg3.wiki/wiki/Lathander) light.]
+[An epic-looking tome that opens with an illustrated panel of Dawnmaster Vaseid riding into battle against an army of [Sharran](../../creatures/shar.md) clerics. In his raised hand, his trusted battleaxe, its sharp edge glinting in [Lathander's](../../creatures/lathander.md) light.]
 
 ## Notes
 
 - See also:
-  - [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster%27s_Crest)
+  - [Dawnmaster's Crest](../other/dawnmasters-crest.md)

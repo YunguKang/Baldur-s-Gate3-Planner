@@ -17,14 +17,14 @@ uids:
 
 # Open Investigation
 
-**Open Investigation** is a notice from the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) to investigate [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts).
+**Open Investigation** is a notice from the [Flaming Fist](../../lore/flaming-fist.md) to investigate [Crimson Draughts](../../locations/crimson-draughts.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+- [Notes](../../lore/notes.md)
+- Author: [Flaming Fist](../../lore/flaming-fist.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) at X: -78 Y: -83
+- In the mailbox of [Crimson Draughts](../../locations/crimson-draughts.md) at X: -78 Y: -83
 
 ## Text
 
 Dear citizen,
 
-We have received a number of complaints about your business in recent months, and believe that it is time we open a formal investigation in accordance with the Public Health Act, and Civilian Protection Order. Any attempts on your part to hinder such an investigation or to flee [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during the investigation period will be held in contempt of the Council.
+We have received a number of complaints about your business in recent months, and believe that it is time we open a formal investigation in accordance with the Public Health Act, and Civilian Protection Order. Any attempts on your part to hinder such an investigation or to flee [Baldur's Gate](../../locations/baldurs-gate.md) during the investigation period will be held in contempt of the Council.
 
 Regards,
 
@@ -47,4 +47,4 @@ The Flaming Fist
 ## Notes
 
 - See also:
-  - [HELP](https://bg3.wiki/wiki/HELP)
+  - [HELP](help-2.md)

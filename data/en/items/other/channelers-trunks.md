@@ -18,13 +18,13 @@ uids:
 
 # Channeler's Trunks
 
-**Channeler's Trunks** are common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Channeler's Trunks** are common [Underwear](../../equipment/other/camp-clothing.md).
 
 Underwear of this type was commonly worn by mages powerful enough to broadcast their likeness across the many plances of existence.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

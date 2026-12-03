@@ -42,7 +42,7 @@ The syrupy liquid languidly swirling inside this bottle somehow reminds you of a
 
 ## Condition: Elixir of Viciousness
 
-**[Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness_(condition))**
+**[Elixir of Viciousness](../../conditions/elixir-of-viciousness-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -51,4 +51,4 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Vitriol of Shadowroot Sac](../other/vitriol-of-shadowroot-sac.md) (procured from [Shadowroot Sac](../other/shadowroot-sac.md)) and any [Ashes](../../core-rules/alchemy.md)
-- Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*; as stock is semi-random, merchants may have anywhere from 0 to 2
+- Can be sold by any merchant that has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 6*; as stock is semi-random, merchants may have anywhere from 0 to 2

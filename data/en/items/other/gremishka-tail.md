@@ -31,5 +31,5 @@ When a feckless spellcaster attempts to create life and bungles it, the result i
 
 ## Where to find
 
-- Carried by [Gremishka (creature)](https://bg3.wiki/wiki/Gremishka_(creature))
+- Carried by [Gremishka (creature)](../../creatures/gremishka-creature.md)
 - Sold by [merchants](../../core-rules/traders.md) later in the game

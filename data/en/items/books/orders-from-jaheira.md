@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- [Notes](../../lore/notes.md)
+- Author: [Jaheira](../../creatures/jaheira.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Harper Branthos](https://bg3.wiki/wiki/Branthos) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
+- Carried by [Harper Branthos](../../creatures/branthos.md) at [Last Light Inn](../../locations/last-light-inn.md)
 
 ## Text
 
-One of our scouts, may [Mielikki](https://bg3.wiki/wiki/Mielikki) watch over her soul, spotted the cultists' caravan route from afar, a line of slow lights wavering through the gloom. The cult has some persistent means of traversing even the most blighted regions of the shadow-curse, and I mean for us to have it as well.
+One of our scouts, may [Mielikki](../../lore/deities.md) watch over her soul, spotted the cultists' caravan route from afar, a line of slow lights wavering through the gloom. The cult has some persistent means of traversing even the most blighted regions of the shadow-curse, and I mean for us to have it as well.
 
 Prepare to intercept and seize whatever it is they're using.
 

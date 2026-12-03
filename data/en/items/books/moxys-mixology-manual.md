@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Moxy
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a cupboard in an abandoned house in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 33 Y: -59
-- In the bartender room of the [The Singing Lute](https://bg3.wiki/wiki/The_Singing_Lute) at X: -120 Y: -131
+- In a cupboard in an abandoned house in [Rivington](../../locations/rivington.md) at X: 33 Y: -59
+- In the bartender room of the [The Singing Lute](../../locations/the-singing-lute.md) at X: -120 Y: -131
 
 ## Text
 

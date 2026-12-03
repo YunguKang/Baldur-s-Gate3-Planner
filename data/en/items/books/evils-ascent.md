@@ -23,7 +23,7 @@ An academic print of a literary play, complete with extensive notes and annotati
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Dame Inia
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,11 +32,11 @@ An academic print of a literary play, complete with extensive notes and annotati
 
 ## Where to find
 
-- On the northern lectern of the second floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: -29 Y: -272
+- On the northern lectern of the second floor of the [Arcane Tower](../../locations/arcane-tower.md) at X: -29 Y: -272
 
 ## Usage
 
-- Reading this book unlocks a dialog option with [Bernard](https://bg3.wiki/wiki/Bernard) that turns him and the rest of the [animated armours](https://bg3.wiki/wiki/Animated_armour) hostile.
+- Reading this book unlocks a dialog option with [Bernard](../../creatures/bernard.md) that turns him and the rest of the [animated armours](../../races/animated-armour.md) hostile.
 
 ## Text
 

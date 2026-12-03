@@ -17,13 +17,13 @@ uids:
 
 # Judge of the Damned
 
-**Judge of the Damned** is written by Iphigen Mohgros on [Kelemvor](https://bg3.wiki/wiki/Kelemvor), the god of the dead.
+**Judge of the Damned** is written by Iphigen Mohgros on [Kelemvor](../../lore/deities.md), the god of the dead.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Iphigen Mohgros
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in Malus Thorm's office in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -195 Y: 72
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 108 Y: -7
+- On a bookshelf in Malus Thorm's office in the [House of Healing](../../locations/house-of-healing.md) at X: -195 Y: 72
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 108 Y: -7
 
 ## Text
 

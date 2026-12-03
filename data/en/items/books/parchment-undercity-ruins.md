@@ -18,7 +18,7 @@ uids:
 
 # Parchment (Undercity Ruins)
 
-> This article is about the parchment in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
+> This article is about the parchment in the [Undercity Ruins](../../locations/undercity-ruins.md). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
 
 **Parchment (Undercity Ruins)** is a warning to those who draw near.
 
@@ -26,7 +26,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -35,8 +35,8 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Next to the [Reaper of Bhaal](https://bg3.wiki/wiki/Reaper_of_Bhaal) [Justen](https://bg3.wiki/wiki/Justen) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -121 Y: 935
+- Next to the [Reaper of Bhaal](../../creatures/reaper-of-bhaal.md) [Justen](../../creatures/justen.md) in the [Undercity Ruins](../../locations/undercity-ruins.md) at X: -121 Y: 935
 
 ## Text
 
-To gain admittance to the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), you must cross [Manslaughter Chasm](https://bg3.wiki/wiki/Manslaughter_Chasm). But if you are weak, like this aspirant, the [Farslayer](https://bg3.wiki/wiki/Ghislev) will deny you passage. Defeat him or die.
+To gain admittance to the [Bhaal Temple](../../locations/bhaal-temple.md), you must cross [Manslaughter Chasm](https://bg3.wiki/wiki/Manslaughter_Chasm). But if you are weak, like this aspirant, the [Farslayer](../../creatures/ghislev.md) will deny you passage. Defeat him or die.

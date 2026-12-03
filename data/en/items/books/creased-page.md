@@ -17,13 +17,13 @@ uids:
 
 # Creased Page
 
-**Creased Page** is a letter praising [Lolth](https://bg3.wiki/wiki/Lolth).
+**Creased Page** is a letter praising [Lolth](../../creatures/lolth.md).
 
 A worn scrap of paper, folded tightly.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A worn scrap of paper, folded tightly.
 
 ## Where to find
 
-- In the Heavy Chest at the shrine in [Underdark](https://bg3.wiki/wiki/Underdark) X: 82 Y: -206.
+- In the Heavy Chest at the shrine in [Underdark](../../locations/underdark.md) X: 82 Y: -206.
 
 ## Text
 

@@ -18,7 +18,7 @@ uids:
 
 # Elfin Woodsoles
 
-**Elfin Woodsoles** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Elfin Woodsoles** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 These shoes make light, almost imperceptible clicking noises as they walk on stone, the wood nice and sculpted.
 

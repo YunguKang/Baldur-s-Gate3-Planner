@@ -17,13 +17,13 @@ uids:
 
 # A is for Azuth, and other Gods I
 
-**A is for Azuth and other Gods I** is part of a series of books about [deities](https://bg3.wiki/wiki/Deities).
+**A is for Azuth and other Gods I** is part of a series of books about [deities](../../lore/deities.md).
 
 A collection of children's rhymes about the gods Amaunator, Asmodeus, and Auril.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ A collection of children's rhymes about the gods Amaunator, Asmodeus, and Auril.
 
 ## Where to find
 
-- In [The Hollow](https://bg3.wiki/wiki/The_Hollow) at X: 202 Y: 556
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- In [The Hollow](../../locations/the-hollow.md) at X: 202 Y: 556
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Text
 
@@ -65,9 +65,9 @@ So you won't freeze to death.
 
 The other books of this series are:
 
-- [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A is for Azuth, and other Gods VII](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VII)
-- [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
+- [A is for Azuth, and other Gods II](a-is-for-azuth-and-other-gods-ii.md)
+- [A is for Azuth, and other Gods III](a-is-for-azuth-and-other-gods-iii.md)
+- [A is for Azuth, and other Gods VI](a-is-for-azuth-and-other-gods-vi.md)
+- [A is for Azuth, and other Gods VII](a-is-for-azuth-and-other-gods-vii.md)
+- [A is for Azuth, and other Gods IX](a-is-for-azuth-and-other-gods-ix.md)
+- [A is for Azuth, and other Gods XI](a-is-for-azuth-and-other-gods-xi.md)

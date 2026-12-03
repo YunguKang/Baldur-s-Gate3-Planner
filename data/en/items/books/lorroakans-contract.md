@@ -18,14 +18,14 @@ uids:
 
 # Lorroakan's Contract (Stamped Handbill)
 
-Lorroakan's Contract is a notice requesting the aid of adventurers by the wizard [Lorroakan](https://bg3.wiki/wiki/Lorroakan). Until the party reads it for the first time, the game displays it as **Stamped Handbill**.
+Lorroakan's Contract is a notice requesting the aid of adventurers by the wizard [Lorroakan](../../creatures/lorroakan.md). Until the party reads it for the first time, the game displays it as **Stamped Handbill**.
 
 A tattered, well-handled bill posted to recruit adventurers.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Notes](../../lore/notes.md)
+- Author: [Lorroakan](../../creatures/lorroakan.md)
 - Rarity: Story Item
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,12 +33,12 @@ A tattered, well-handled bill posted to recruit adventurers.
 
 ## Where to find
 
-- Obtained from [Aradin](https://bg3.wiki/wiki/Aradin_Beno) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) or outside the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village)
-- Scattered throughout the city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+- Obtained from [Aradin](../../creatures/aradin-beno.md) in the [Emerald Grove](../../locations/emerald-grove.md) or outside the [Blighted Village](../../meta/blighted-village.md)
+- Scattered throughout the city of [Baldur's Gate](../../locations/baldurs-gate.md)
 
 ## Usage
 
-- Starts the quest [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) when read.
+- Starts the quest [Find the Nightsong](../../quests/find-the-nightsong.md) when read.
 
 ## Text
 
@@ -48,6 +48,6 @@ A tattered, well-handled bill posted to recruit adventurers.
 
 *for perilous and profitable quest*
 
-Master Lorroakan - the Arcanist of [Athkatla](https://forgottenrealms.fandom.com/wiki/Athkatla), the Recluse of [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) - seeks brave and enterprising individuals to delve treachers temple and recover storied artifact **THE [NIGHTSONG](https://bg3.wiki/wiki/Aylin)** for preservation in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Master Lorroakan - the Arcanist of [Athkatla](https://forgottenrealms.fandom.com/wiki/Athkatla), the Recluse of [Ramazith's Tower](../../locations/ramaziths-tower.md) - seeks brave and enterprising individuals to delve treachers temple and recover storied artifact **THE [NIGHTSONG](../../creatures/aylin.md)** for preservation in [Baldur's Gate](../../locations/baldurs-gate.md).
 
 Only stout of heart and keen of mind need apply. Fame, glory, and incredible fortune assured.

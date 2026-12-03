@@ -48,7 +48,7 @@ A reward received from biting Araj Oblodra. Vampirism has sometimes been called 
   - Remains after [death](../../conditions/dead.md)
   - Remains after changing the character's class with [Withers](../../creatures/withers.md), even if modifying their base Strength score
   - Is always applied *after* any [Ability Score Improvements](../../feats/feats.md), but *before* any capped bonuses, such as from [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md)
-  - Will always apply, regardless of how high a character's Strength score is, but does not affect modifiers that set Strength to a fixed score, such as an [Elixir of Hill Giant Strength](elixir-of-hill-giant-strength.md) or the [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
+  - Will always apply, regardless of how high a character's Strength score is, but does not affect modifiers that set Strength to a fixed score, such as an [Elixir of Hill Giant Strength](elixir-of-hill-giant-strength.md) or the [Gauntlets of Hill Giant Strength](../../equipment/handwear/gauntlets-of-hill-giant-strength.md)
 
 ### Related
 

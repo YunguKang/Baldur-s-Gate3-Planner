@@ -32,4 +32,4 @@ Known as 'the [executioner's garnish](https://forgottenrealms.fandom.com/wiki/Da
 ## Where to find
 
 - Found growing in the wild on the [Ravaged Beach](../../locations/ravaged-beach.md), among various other locations.
-- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) and various other [merchants](../../core-rules/traders.md) later throughout the game
+- Sold by [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) in the [Underdark](../../locations/underdark.md) and various other [merchants](../../core-rules/traders.md) later throughout the game

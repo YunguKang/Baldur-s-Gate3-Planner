@@ -17,14 +17,14 @@ uids:
 
 # Baelen's Alchemical Notes
 
-**Baelen's Alchemical Notes** is a book written by [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak). In addition to talking about alchemy, he discusses his wife, [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak).
+**Baelen's Alchemical Notes** is a book written by [Baelen Bonecloak](../../creatures/baelen-bonecloak.md). In addition to talking about alchemy, he discusses his wife, [Derryth Bonecloak](../../creatures/derryth-bonecloak.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak)
+- [Books](../../lore/books.md)
+- Author: [Baelen Bonecloak](../../creatures/baelen-bonecloak.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Found in [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement) at X: 1440 Y: 852
+- Found in [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement) at X: 1440 Y: 852
 
 ## Text
 

@@ -17,13 +17,13 @@ uids:
 
 # Blacksmith's Note
 
-**Blacksmith's Note** describes the properties of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron).
+**Blacksmith's Note** describes the properties of [Infernal Iron](../other/infernal-iron.md).
 
 A blacksmith's brief report on an unusual metal so hot, even a forge's scorching heat couldn't melt or bend it.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A blacksmith's brief report on an unusual metal so hot, even a forge's scorching
 
 ## Where to find
 
-- In the basement of a house in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: -434 Y: -370
+- In the basement of a house in [Blighted Village](../../meta/blighted-village.md) at X: -434 Y: -370
 
 ## Text
 

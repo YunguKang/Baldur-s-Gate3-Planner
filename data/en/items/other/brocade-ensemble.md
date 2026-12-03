@@ -17,13 +17,13 @@ uids:
 
 # Brocade Ensemble
 
-**Brocade Ensemble** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Brocade Ensemble** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 The rich detail on this ornate garb suggest the work of the finest craftspeople Waterdeep's fashion district have to offer.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -31,4 +31,4 @@ The rich detail on this ornate garb suggest the work of the finest craftspeople 
 
 ## Where to find
 
-- Available in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available in the [epilogue](../../quests/acts/epilogue.md)

@@ -17,13 +17,13 @@ uids:
 
 # Highcliff's Blueprints
 
-Highcliff's Blueprints is a [Story-related](https://bg3.wiki/wiki/Story_Item) [Book](https://bg3.wiki/wiki/Books). Reading it will add, or update, a journal entry relating to the [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon) [Quest](https://bg3.wiki/wiki/Quest). Passing a [Nature](https://bg3.wiki/wiki/Nature) [Skill Check](https://bg3.wiki/wiki/Ability_Check) will give further information on where to find [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark).
+Highcliff's Blueprints is a [Story-related](https://bg3.wiki/wiki/Story_Item) [Book](../../lore/books.md). Reading it will add, or update, a journal entry relating to the [Finish the Masterwork Weapon](../../quests/finish-the-masterwork-weapon.md) [Quest](../../quests/quests.md). Passing a [Nature](../../core-rules/skills/nature.md) [Skill Check](../../core-rules/abilities.md) will give further information on where to find [Sussur Tree Bark](../other/sussur-tree-bark.md).
 
 Intricate blueprints for three impressive-sounding weapons.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Highcliff](https://bg3.wiki/wiki/Highcliff)
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ Intricate blueprints for three impressive-sounding weapons.
 
 ## Where to find
 
-- In a wooden chest in the basement of a house in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), around. X: -438 Y: -378. Watch for traps nearby.
+- In a wooden chest in the basement of a house in the [Blighted Village](../../meta/blighted-village.md), around. X: -438 Y: -378. Watch for traps nearby.
 
 ## Text
 

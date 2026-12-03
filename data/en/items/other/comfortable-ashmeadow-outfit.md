@@ -22,13 +22,13 @@ uids:
 
 # Comfortable Ashmeadow Outfit
 
-**Comfortable Ashmeadow Outfit** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Comfortable Ashmeadow Outfit** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Stylish without being altogether noteworthy, though the embroidery is actually very fine in certain lights.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 20 gp

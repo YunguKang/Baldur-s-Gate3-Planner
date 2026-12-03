@@ -17,13 +17,13 @@ uids:
 
 # Boudoir Invitation
 
-**Boudoir Invitation** is a note found in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+**Boudoir Invitation** is a note found in the [House of Hope](../../locations/house-of-hope.md).
 
 The acrid scent of Avernus and elaborate script confirm this invitation as a devil's doing.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.01 kg (0.02 lb)
@@ -32,14 +32,14 @@ The acrid scent of Avernus and elaborate script confirm this invitation as a dev
 
 ## Where to find
 
-- Obtained by convincing the [Archivist](https://bg3.wiki/wiki/Archivist) in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) that the player character is [Verillius Receptor](https://bg3.wiki/wiki/Verillius_Receptor), Zariel's High Inquisitor
+- Obtained by convincing the [Archivist](../../creatures/archivist.md) in the [House of Hope](../../locations/house-of-hope.md) that the player character is [Verillius Receptor](../../creatures/verillius-receptor.md), Zariel's High Inquisitor
 - Can also be pickpocketed from the Archivist
 
 ## Text
 
-This gaudy, gilded invitation admits the bearer to [Raphael's](https://bg3.wiki/wiki/Raphael) [Boudoir](https://bg3.wiki/wiki/House_of_Hope#Boudoir) for a private meeting. It smells overwhelmingly of palmarosa and pepper - Raphael's own perfume.
+This gaudy, gilded invitation admits the bearer to [Raphael's](../../creatures/raphael.md) [Boudoir](../../locations/house-of-hope.md) for a private meeting. It smells overwhelmingly of palmarosa and pepper - Raphael's own perfume.
 
 ## Notes
 
-- To convince the Archivist a DC 15 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) is required, and the must know about Verillius from either [Hope](https://bg3.wiki/wiki/Hope) or [Karlach](https://bg3.wiki/wiki/Karlach)
+- To convince the Archivist a DC 15 [Deception](../../core-rules/skills/deception.md) [Check](../../core-rules/abilities.md) is required, and the must know about Verillius from either [Hope](../../creatures/hope.md) or [Karlach](../../creatures/karlach.md)
 - Holding the Boudoir Invitation allows you to enter the Boudoir via its front door

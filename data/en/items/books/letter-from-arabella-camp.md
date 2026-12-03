@@ -24,16 +24,16 @@ uids:
 
 # Letter from Arabella (Camp)
 
-> Not to be confused with [Letter from Arabella (Epilogue)](https://bg3.wiki/wiki/Letter_from_Arabella_(Epilogue))
+> Not to be confused with [Letter from Arabella (Epilogue)](letter-from-arabella-epilogue.md)
 
-**Letter from Arabella** is a letter written to the player by [Arabella](https://bg3.wiki/wiki/Arabella) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Letter from Arabella** is a letter written to the player by [Arabella](../../creatures/arabella.md) in [Act Three](../../quests/acts/act-three.md).
 
 A note of farewell from a young friend.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Arabella](https://bg3.wiki/wiki/Arabella)
+- [Notes](../../lore/notes.md)
+- Author: [Arabella](../../creatures/arabella.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -42,7 +42,7 @@ A note of farewell from a young friend.
 
 ## Where to find
 
-- Obtained after speaking with [Withers](https://bg3.wiki/wiki/Withers) in camp in Act Three if Arabella was brought to camp in [Act Two](https://bg3.wiki/wiki/Act_Two).
+- Obtained after speaking with [Withers](../../creatures/withers.md) in camp in Act Three if Arabella was brought to camp in [Act Two](../../quests/acts/act-two.md).
 
 ## Text
 

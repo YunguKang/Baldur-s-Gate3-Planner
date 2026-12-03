@@ -14,21 +14,21 @@ wiki_categories:
 
 # A Plan for Chaos
 
-**A Plan for Chaos** details the writer's dream for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**A Plan for Chaos** details the writer's dream for [Baldur's Gate](../../locations/baldurs-gate.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In a Mahogany Wardrobe in the [Chosen's Room](https://bg3.wiki/wiki/Bhaal_Temple#The_Chosen's_Room) at X: 109 Y: 1004
+- In a Mahogany Wardrobe in the [Chosen's Room](../../locations/bhaal-temple.md) at X: 109 Y: 1004
 
 ## Text
 

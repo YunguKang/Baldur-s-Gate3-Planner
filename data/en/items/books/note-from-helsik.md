@@ -17,14 +17,14 @@ uids:
 
 # Note from Helsik
 
-**Note from Helsik** is a note from Helsik to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Note from Helsik** is a note from Helsik to [Enver Gortash](../../creatures/enver-gortash.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Helsik](https://bg3.wiki/wiki/Helsik)
+- [Notes](../../lore/notes.md)
+- Author: [Helsik](../../creatures/helsik.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+- Carried by [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Text
 

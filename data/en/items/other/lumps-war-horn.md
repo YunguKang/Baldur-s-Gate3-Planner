@@ -19,13 +19,13 @@ uids:
 
 # Lump's War Horn
 
-Lump's War Horn is a [Story Item](https://bg3.wiki/wiki/Story_Item) that can be given to the party by [Lump the Enlightened](https://bg3.wiki/wiki/Lump). Sound this horn to call Lump's frenzied band of ogres. They will feast on anyone they can get their hands on, but if you've made a deal with them, they will make an effort to spare your party.
+Lump's War Horn is a [Story Item](https://bg3.wiki/wiki/Story_Item) that can be given to the party by [Lump the Enlightened](../../creatures/lump.md). Sound this horn to call Lump's frenzied band of ogres. They will feast on anyone they can get their hands on, but if you've made a deal with them, they will make an effort to spare your party.
 
 A simple horn belonging to Lump the Enlightened. The mouthpiece is crusty with chunks of dried food.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 2 kg (4 lb)
 - Price: 25 gp
@@ -33,17 +33,17 @@ A simple horn belonging to Lump the Enlightened. The mouthpiece is crusty with c
 
 ### Effect
 
-- Summon [Lump](https://bg3.wiki/wiki/Lump), [Chock](https://bg3.wiki/wiki/Chock), and [Fank](https://bg3.wiki/wiki/Fank) to join the current conflict as neutral combatants who fight for the party.*[See Notes]*
+- Summon [Lump](../../creatures/lump.md), [Chock](../../creatures/chock.md), and [Fank](../../creatures/fank.md) to join the current conflict as neutral combatants who fight for the party.*[See Notes]*
 
 ## Where to find
 
-- Given by Lump - on hiring his Ogres in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+- Given by Lump - on hiring his Ogres in the [Blighted Village](../../meta/blighted-village.md).
 
 ## Notes
 
 - Usage:
-  - The horn only summons Lump and his fellow Ogres in [Act One](https://bg3.wiki/wiki/Act_One).
-    - This includes the [Underdark](https://bg3.wiki/wiki/Underdark), but *not* the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail).
+  - The horn only summons Lump and his fellow Ogres in [Act One](../../quests/acts/act-one.md).
+    - This includes the [Underdark](../../locations/underdark.md), but *not* the [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md).
     - The horn will work if the party returns to Act One after leaving it.
     - If the party is in arrears when they leave Act One, Lump and his associates arrive to collect payment.
   - If the horn is blown and there are none besides the party in the area for Lump and his associates to fight, they will turn on the party.
@@ -53,13 +53,13 @@ A simple horn belonging to Lump the Enlightened. The mouthpiece is crusty with c
 
 - Voice Lines:
   - Blowing the horn outside of Act One prompts the following lines:
-    - [Custom Origin](https://bg3.wiki/wiki/Custom), [Minthara](https://bg3.wiki/wiki/Minthara), [Minsc](https://bg3.wiki/wiki/Minsc), [Jaheira](https://bg3.wiki/wiki/Jaheira), and [Halsin](https://bg3.wiki/wiki/Halsin): "I'm far beyond ogre ears."
-    - [Astarion](https://bg3.wiki/wiki/Astarion): "The ogres can't hear me. And I can't smell them. A fair trade, I say."
-    - [Karlach](https://bg3.wiki/wiki/Karlach): "They can't hear the horn. We'll have to fight our own battles."
-    - [Lae'zel](https://bg3.wiki/wiki/Lae%27zel): "The ogre won't come. I am well out of range."
-    - [Gale](https://bg3.wiki/wiki/Gale): "No ogres. Stands to reason the sound of this primitive tool doesn't carry very far."
-    - [Shadowheart](https://bg3.wiki/wiki/Shadowheart): "No sense in bursting my lungs on this horn. The ogres are too far away to hear it."
-    - [Wyll](https://bg3.wiki/wiki/Wyll): "Yoo-hoo! Hellooooooo? Guess he can't hear me."
+    - [Custom Origin](../../character-creation/origins.md), [Minthara](../../creatures/minthara.md), [Minsc](../../creatures/minsc.md), [Jaheira](../../creatures/jaheira.md), and [Halsin](../../creatures/halsin.md): "I'm far beyond ogre ears."
+    - [Astarion](../../creatures/astarion.md): "The ogres can't hear me. And I can't smell them. A fair trade, I say."
+    - [Karlach](../../creatures/karlach.md): "They can't hear the horn. We'll have to fight our own battles."
+    - [Lae'zel](../../creatures/laezel.md): "The ogre won't come. I am well out of range."
+    - [Gale](../../creatures/gale.md): "No ogres. Stands to reason the sound of this primitive tool doesn't carry very far."
+    - [Shadowheart](../../creatures/shadowheart.md): "No sense in bursting my lungs on this horn. The ogres are too far away to hear it."
+    - [Wyll](../../creatures/wyll.md): "Yoo-hoo! Hellooooooo? Guess he can't hear me."
   - Blowing the horn once the ogres are dead prompts the following lines:
     - Custom Origin: "It's a nice horn - but useless now"
     - Astarion: "Oh well. Worth a toot."

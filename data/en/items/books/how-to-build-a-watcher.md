@@ -17,14 +17,14 @@ uids:
 
 # How to Build a Watcher
 
-How to Build a Watcher is a common [Book](https://bg3.wiki/wiki/Books).
+How to Build a Watcher is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Lu La Forza](https://bg3.wiki/wiki/Lu_La_Forza)
+- [Books](../../lore/books.md)
+- Author: [Lu La Forza](../../creatures/lu-la-forza.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Found on the body of [Lu La Forza](https://bg3.wiki/wiki/Lu_La_Forza) in the control centre of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -1982 Y: 201
+- Found on the body of [Lu La Forza](../../creatures/lu-la-forza.md) in the control centre of the [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -1982 Y: 201
 
 ## Text
 
-How [Gortash](https://bg3.wiki/wiki/Enver_Gortash) hijacked the [Gondian](https://bg3.wiki/wiki/Gond) Auto-Guard project to create his [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) is remarkable and horrible, and somebody ought to tell it. Might as well be me.
+How [Gortash](../../creatures/enver-gortash.md) hijacked the [Gondian](../../creatures/gond.md) Auto-Guard project to create his [Steel Watchers](../../races/steel-watcher.md) is remarkable and horrible, and somebody ought to tell it. Might as well be me.
 
-The original design for the Auto-Guards outwardly resembled the eventual Watchers, but an Auto-Guard was designed to be piloted by a (small) individual in a cockpit in the torso. When Gortash, through some scheme involving fraud and blackmail, took over the [Dock Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), he scrapped those plans and announced that the Steel Watch would be entirely remote-controlled from a central hub.
+The original design for the Auto-Guards outwardly resembled the eventual Watchers, but an Auto-Guard was designed to be piloted by a (small) individual in a cockpit in the torso. When Gortash, through some scheme involving fraud and blackmail, took over the [Dock Foundry](../../locations/steel-watch-foundry.md), he scrapped those plans and announced that the Steel Watch would be entirely remote-controlled from a central hub.
 
-We had no idea that this remote control would involve both Myrkulite necromancy and illithid psionics. As finally worked out (under duress) by [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin), fitting out of a Steel Watcher requires the following steps:
+We had no idea that this remote control would involve both Myrkulite necromancy and illithid psionics. As finally worked out (under duress) by [Zanner Toobin](../../creatures/zanner-toobin.md), fitting out of a Steel Watcher requires the following steps:
 
 - A zombie is decapitated and has its brain removed.
 

@@ -17,13 +17,13 @@ uids:
 
 # Encyclopaedia Apotheca, by Sandre Toliar
 
-Encyclopaedia Apotheca, by Sandre Toliar is a common [Book](https://bg3.wiki/wiki/Books).
+Encyclopaedia Apotheca, by Sandre Toliar is a common [Book](../../lore/books.md).
 
 A treaty on uncommon potions and poisons, how to treat them, or recognize them in a pinch.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Sandre Toliar
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A treaty on uncommon potions and poisons, how to treat them, or recognize them i
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -62 Y: -8
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -62 Y: -8
 
 ## Text
 
@@ -46,14 +46,14 @@ COMMON SOURCES
 
 - Deep monastic meditation
 
-- Curious [meenlocks](https://bg3.wiki/wiki/Meenlock)
+- Curious [meenlocks](../../races/meenlock.md)
 
-- Misc. poisons ([Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift), [chuul](https://forgottenrealms.fandom.com/wiki/chuul) extract, etc.)
+- Misc. poisons ([Karabasan's Gift](../consumables/karabasans-gift.md), [chuul](https://forgottenrealms.fandom.com/wiki/chuul) extract, etc.)
 
 - Incurious meenlocks
 
 CURATIVE SOLUTIONS
 
-- Healing abjurations ([Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration), etc.)
+- Healing abjurations ([Lesser Restoration](../../spells/level-2/lesser-restoration.md), etc.)
 
-- Restorative elixers (general [antidotes](https://bg3.wiki/wiki/Antidote), [remedial potions](https://bg3.wiki/wiki/Remedial_Potion), etc.)
+- Restorative elixers (general [antidotes](../consumables/antidote.md), [remedial potions](../consumables/remedial-potion.md), etc.)

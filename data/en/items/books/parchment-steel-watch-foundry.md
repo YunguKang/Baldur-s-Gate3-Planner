@@ -18,16 +18,16 @@ uids:
 
 # Parchment (Steel Watch Foundry)
 
-> This article is about the parchment in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
+> This article is about the parchment in the [Steel Watch Foundry](../../locations/steel-watch-foundry.md). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
 
-**Parchment** is a note begging for help rescuing his family from the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+**Parchment** is a note begging for help rescuing his family from the [Iron Throne](../../locations/iron-throne.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Lanpos Biggs](https://bg3.wiki/wiki/Lanpos_Biggs)
+- [Notes](../../lore/notes.md)
+- Author: [Lanpos Biggs](../../creatures/lanpos-biggs.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,7 +35,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the corpse of [Lanpos Biggs](https://bg3.wiki/wiki/Lanpos_Biggs), in the lab level of [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -1947 Y: 424
+- On the corpse of [Lanpos Biggs](../../creatures/lanpos-biggs.md), in the lab level of [Steel Watch Foundry](../../locations/steel-watch-foundry.md) at X: -1947 Y: 424
 
 ## Text
 

@@ -17,13 +17,13 @@ uids:
 
 # Captives of Shar
 
-Captives of Shar is a common [Book](https://bg3.wiki/wiki/Books).
+Captives of Shar is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,18 +32,18 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Chamber of Loss](https://bg3.wiki/wiki/Chamber_of_Loss) at X: -432 Y: -1645
+- On a table in the [Chamber of Loss](../../locations/cloister-of-sombre-embrace.md) at X: -432 Y: -1645
 
 ## Text
 
 [A ledger bearing the names of those incarcerated in the Chamber of Loss. Some are noted to have died.]
 
-[T'reshk Lir](https://bg3.wiki/wiki/Subject_Mapping_Results:_Githyanki_No._7) (githyanki - double guard at all times) - deceased
+[T'reshk Lir](subject-mapping-results-githyanki-no-7.md) (githyanki - double guard at all times) - deceased
 
-[Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
+[Arnell Hallowleaf](../../creatures/arnell-hallowleaf.md)
 
-[Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
+[Emmeline Hallowleaf](../../creatures/emmeline-hallowleaf.md)
 
-[Baron Allice Bormul](https://bg3.wiki/wiki/Baron_Bormul%27s_Will) - deceased
+[Baron Allice Bormul](baron-bormuls-will.md) - deceased
 
 Unknown interloper - deceased

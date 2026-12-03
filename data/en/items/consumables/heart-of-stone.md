@@ -17,13 +17,13 @@ uids:
 
 # Heart of Stone
 
-**Heart of Stone** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel%27s_special_potions).
+**Heart of Stone** is one of [Ethel's special potions](https://bg3.wiki/wiki/Ethel's_special_potions).
 
 Fragments of malachite swirl at the bottom of this potion, coalescing and separating rhythmically.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
@@ -32,23 +32,23 @@ Fragments of malachite swirl at the bottom of this potion, coalescing and separa
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to inflict [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone_(condition)) on yourself.
+- Consume the potion to inflict [Heart of Stone](../../conditions/heart-of-stone-condition.md) on yourself.
 
 ## Condition: Heart of Stone
 
-**[Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone_(condition))**
+**[Heart of Stone](../../conditions/heart-of-stone-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) until next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Gain [Resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) until next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-- At the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel), in the Acrid Workshop
+- At the end of the [Overgrown Tunnel](../../locations/overgrown-tunnel.md), in the Acrid Workshop
 
 ## Notes
 
-- One of two potions in Auntie Ethel's workshop with a solely beneficial effect, the other being [A Mother's Loathing](https://bg3.wiki/wiki/A_Mother%27s_Loathing).
-- Drinking the potion grants the [An Acquired Taste](https://bg3.wiki/wiki/Guild_Artisan#An_Acquired_Taste) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+- One of two potions in Auntie Ethel's workshop with a solely beneficial effect, the other being [A Mother's Loathing](a-mothers-loathing.md).
+- Drinking the potion grants the [An Acquired Taste](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

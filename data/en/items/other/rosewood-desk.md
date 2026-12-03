@@ -14,11 +14,11 @@ wiki_categories:
 
 # Rosewood Desk
 
-**Rosewood Desk** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout the game. Usually contains items such as [Ink Pot](https://bg3.wiki/wiki/Ink_Pot), [Quill](https://bg3.wiki/wiki/Quill) and [Ink Pot and Quill](https://bg3.wiki/wiki/Ink_Pot_and_Quill).
+**Rosewood Desk** is a type of Static Clutter [Container](https://bg3.wiki/wiki/Container) that can be found throughout the game. Usually contains items such as [Ink Pot](ink-pot.md), [Quill](quill.md) and [Ink Pot and Quill](ink-pot-and-quill.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 
 ## Where to find

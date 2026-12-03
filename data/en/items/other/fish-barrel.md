@@ -20,7 +20,7 @@ A fisher's cask of some age. The wood itself emits a powerful briny smell.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 18.2 kg (36.4 lb)
 - Price: 1 gp

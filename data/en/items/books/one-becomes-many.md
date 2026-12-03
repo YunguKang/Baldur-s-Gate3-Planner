@@ -17,14 +17,14 @@ uids:
 
 # One Becomes Many
 
-**One Becomes Many** is a book given to [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor), which convinced him to split his body and soul into multiple creatures under the auspices of becoming strong enough to defeat much larger creatures. Yet its true purpose is to have him evade an [Orthon](https://bg3.wiki/wiki/Yurgir).
+**One Becomes Many** is a book given to [Lyrthindor](../../creatures/lyrthindor.md), which convinced him to split his body and soul into multiple creatures under the auspices of becoming strong enough to defeat much larger creatures. Yet its true purpose is to have him evade an [Orthon](../../creatures/yurgir.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Books](../../lore/books.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) near the base of the Shar statue at X: -707 Y: -723
+- In the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md) near the base of the Shar statue at X: -707 Y: -723
 
 ## Text
 

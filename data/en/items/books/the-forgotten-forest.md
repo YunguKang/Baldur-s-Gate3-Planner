@@ -23,7 +23,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the first floor of [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -214 Y: -53
+- On the first floor of [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -214 Y: -53
 
 ## Text
 
-[A dark children's picture-book featuring a host of animal friends helping one another survive a forbidding forest. At just the moments where it seems the villains have the advantage, a childish hand has drawn a [cranky old elven women](https://bg3.wiki/wiki/Jaheira) beating them about the head with a stick.]
+[A dark children's picture-book featuring a host of animal friends helping one another survive a forbidding forest. At just the moments where it seems the villains have the advantage, a childish hand has drawn a [cranky old elven women](../../creatures/jaheira.md) beating them about the head with a stick.]
 
 ## Notes
 
-- The alterations were presumably made by one of [Jaheira's](https://bg3.wiki/wiki/Jaheira) children.
+- The alterations were presumably made by one of [Jaheira's](../../creatures/jaheira.md) children.

@@ -17,13 +17,13 @@ uids:
 
 # A Guide to Avernus - One Hellish Holiday
 
-**A Guide to Avernus - One Hellish Holiday** provides basic information for visitors of [Avernus](https://bg3.wiki/wiki/Avernus), the first of the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells).
+**A Guide to Avernus - One Hellish Holiday** provides basic information for visitors of [Avernus](../../locations/avernus.md), the first of the [Nine Hells](../../locations/nine-hells.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a row of books in [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile) at X: -107 Y: -125
-- On a table in the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House) at X: 567 Y: 749
-- In a bookshelf in [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -54 Y: 6
+- In a row of books in [The Bibliophile](../../locations/the-bibliophile.md) at X: -107 Y: -125
+- On a table in the basement of [Peartree House](../../locations/peartree-house.md) at X: 567 Y: 749
+- In a bookshelf in [Devil's Fee](../../locations/devils-fee.md) at X: -54 Y: 6
 
 ## Text
 
-['A Guide to Avernus': This book provides an overview of Avernus, the first layer of the Nine Hells, for the discerning interplanar traveller. The sections on geography and inhabitants repeat much of the known lore about the [Blood War's](https://forgottenrealms.fandom.com/wiki/Blood_War) battlefield and combatants. The section detailing the politics of the planes is strung with asterisks, qualifiers and addendums – charting the ever-shifting chain of command beneath [Archduke Zariel](https://bg3.wiki/wiki/Zariel), as her many commanders rise meteorically in – and fall equally from – her favour.]
+['A Guide to Avernus': This book provides an overview of Avernus, the first layer of the Nine Hells, for the discerning interplanar traveller. The sections on geography and inhabitants repeat much of the known lore about the [Blood War's](https://forgottenrealms.fandom.com/wiki/Blood_War) battlefield and combatants. The section detailing the politics of the planes is strung with asterisks, qualifiers and addendums – charting the ever-shifting chain of command beneath [Archduke Zariel](../../creatures/zariel.md), as her many commanders rise meteorically in – and fall equally from – her favour.]

@@ -17,14 +17,14 @@ uids:
 
 # Old Letter
 
-**Old Letter** is a note written by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) to a [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar).
+**Old Letter** is a note written by [Ketheric Thorm](../../creatures/ketheric-thorm.md) to a [Dark Justiciar](../../races/dark-justiciar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On an altar in a locked room of the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) at X: 574 Y: 374
+- On an altar in a locked room of the [Abandoned Refuge](../../locations/abandoned-refuge.md) at X: 574 Y: 374
 
 ## Text
 
 Sybil
 
-My scouts bring me troubling word that [Moonhaven](https://bg3.wiki/wiki/Blighted_Village) yet stands. Have you forgotten the Three Laws? Would you turn your back on Mistress [Shar](https://bg3.wiki/wiki/Shar)?
+My scouts bring me troubling word that [Moonhaven](../../meta/blighted-village.md) yet stands. Have you forgotten the Three Laws? Would you turn your back on Mistress [Shar](../../creatures/shar.md)?
 
-Tonight, you will beg Shar's forgiveness. Tomorrow, I depart [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) for [Grymforge](https://bg3.wiki/wiki/Grymforge). A tenday hence, I shall march the Dark Justiciars to Moonhaven myself. By the time the first star trembles that night, the Selûnites shall be slain and their allies routed.
+Tonight, you will beg Shar's forgiveness. Tomorrow, I depart [Moonrise Towers](../../locations/moonrise-towers.md) for [Grymforge](../../locations/grymforge.md). A tenday hence, I shall march the Dark Justiciars to Moonhaven myself. By the time the first star trembles that night, the Selûnites shall be slain and their allies routed.
 
 Speak your prayer thrice nightly, Sybil: once at nightfall, once at moon's zenith, and once before sunrise. I shall remind you the words, lest you've forgotten: 'Mistress Shar. I have glorified Your name! Master Thorm. I have cried out your Word! I am your servant, forevermore!'
 
@@ -53,4 +53,4 @@ Ketheric Thorm
 ## Notes
 
 - See also:
-  - [Undelivered Letter](https://bg3.wiki/wiki/Undelivered_Letter)
+  - [Undelivered Letter](undelivered-letter.md)

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Mage Armour
 
-**Scroll of Mage Armour** is a single-use scroll that allows the user to cast [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) as an action.
+**Scroll of Mage Armour** is a single-use scroll that allows the user to cast [Mage Armour](../../spells/level-1/mage-armour.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,18 +31,18 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)).
+- Grants [Mage Armour](../../conditions/mage-armour-condition.md).
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Mage Armour
 
-**[Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition))**
+**[Mage Armour](../../conditions/mage-armour-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13.
+- Base [Armour Class](../../core-rules/armour-class.md) is 13.
 
 ## Where to find
 

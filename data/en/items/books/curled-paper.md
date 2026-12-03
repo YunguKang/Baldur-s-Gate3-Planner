@@ -17,14 +17,14 @@ uids:
 
 # Curled Paper
 
-A letter written by [Doni](https://bg3.wiki/wiki/Doni) to his father.
+A letter written by [Doni](../../creatures/doni.md) to his father.
 
 A note written in a childish hand.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Doni](https://bg3.wiki/wiki/Doni)
+- [Notes](../../lore/notes.md)
+- Author: [Doni](../../creatures/doni.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,17 +32,17 @@ A note written in a childish hand.
 
 ## Where to find
 
-- In a message in a bottle in the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove) at X: -392 Y: 264
+- In a message in a bottle in the [Festering Cove](../../locations/the-festering-cove.md) at X: -392 Y: 264
 
 ## Text
 
 Dad,
 
-Sorry I stopped writing - we ran out of paper on the road. I got this from the [druids](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove). Maybe that's why they're so mad at us.
+Sorry I stopped writing - we ran out of paper on the road. I got this from the [druids](../../lore/circle-of-the-emerald-grove.md). Maybe that's why they're so mad at us.
 
-I hope this can find you. [Zevlor](https://bg3.wiki/wiki/Zevlor) says you got lost and that our old house is gone, but I read a book that says all rivers find their way into the Styx.
+I hope this can find you. [Zevlor](../../creatures/zevlor.md) says you got lost and that our old house is gone, but I read a book that says all rivers find their way into the Styx.
 
-When you get it, you can write me back in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Or maybe come visit?
+When you get it, you can write me back in [Baldur's Gate](../../locations/baldurs-gate.md). Or maybe come visit?
 
 I'll write again when I can get more paper.
 

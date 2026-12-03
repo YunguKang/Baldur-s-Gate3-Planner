@@ -17,13 +17,13 @@ uids:
 
 # Consolation of the Dark
 
-A scroll arguing for the superiority of [Shar](https://bg3.wiki/wiki/Shar) over other gods.
+A scroll arguing for the superiority of [Shar](../../creatures/shar.md) over other gods.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -403 Y: -1678
+- On a table in the [Cloister of Sombre Embrace](../../locations/cloister-of-sombre-embrace.md) at X: -403 Y: -1678
 
 ## Text
 

@@ -17,14 +17,14 @@ uids:
 
 # Thrumbo's Note
 
-**Thrumbo's Note** will progress the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant).
+**Thrumbo's Note** will progress the quest [Find Mystic Carrion's Servant](../../quests/find-mystic-carrions-servant.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Thrumbo](https://bg3.wiki/wiki/Thrumbo)
+- [Notes](../../lore/notes.md)
+- Author: [Thrumbo](../../creatures/thrumbo.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Passing a DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) on the [Beggar's Portrait](https://bg3.wiki/wiki/Beggar%27s_Portrait) on the top floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) at X: 6 Y: -150
+- Passing a DC 15 [Arcana](../../core-rules/skills/arcana.md) [Check](../../core-rules/abilities.md) on the [Beggar's Portrait](../other/beggars-portrait.md) on the top floor of [Philgrave's Mansion](../../locations/philgraves-mansion.md) at X: 6 Y: -150
 
 ## Text
 
 Today's abuse was the final straw. We are out of here.
 
-[Carrion's](https://bg3.wiki/wiki/Mystic_Carrion) reach extends only so far. Gather whatever money you can scrape together and give it to me. I'm going to buy a small boat and we're going to row to freedom.
+[Carrion's](../../creatures/mystic-carrion.md) reach extends only so far. Gather whatever money you can scrape together and give it to me. I'm going to buy a small boat and we're going to row to freedom.
 
 Spread out and hide until tomorrow night and then meet me at the usual spot on the beach.
 

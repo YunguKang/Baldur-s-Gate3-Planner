@@ -19,14 +19,14 @@ uids:
 
 # Lute
 
-**Lute** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Lute** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 Many a bard's first instrument, the lute is heard in taverns all across Faerûn.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -34,23 +34,23 @@ Many a bard's first instrument, the lute is heard in taverns all across Faerûn.
 
 ## Grants:
 
-- [Perform (lute)](https://bg3.wiki/wiki/Perform_(lute))
+- [Perform (lute)](../../features/actions/perform-lute.md)
 
 ## Where to find
 
-- Starting instrument for [bards](https://bg3.wiki/wiki/Bard)
+- Starting instrument for [bards](../../classes/bard.md)
 - Random loot
 
 # Variant
 
-**Lute** is a starting [instrument](https://bg3.wiki/wiki/Instrument) for the [Bard](https://bg3.wiki/wiki/Bard). It can be played with the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Lute** is a starting [instrument](musical-instruments.md) for the [Bard](../../classes/bard.md). It can be played with the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 Many a bard's first instrument, the lute is heard in taverns all across Faerûn.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 14 gp
@@ -58,7 +58,7 @@ Many a bard's first instrument, the lute is heard in taverns all across Faerûn.
 
 ## Grants:
 
-- [Perform (lute)](https://bg3.wiki/wiki/Perform_(lute))
+- [Perform (lute)](../../features/actions/perform-lute.md)
 
 ## Where to find
 
@@ -66,4 +66,4 @@ Many a bard's first instrument, the lute is heard in taverns all across Faerûn.
 
 ## Notes
 
-- [Broken Lute](https://bg3.wiki/wiki/Broken_Lute) sells for more than one which is intact.
+- [Broken Lute](broken-lute.md) sells for more than one which is intact.

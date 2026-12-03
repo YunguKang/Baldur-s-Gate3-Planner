@@ -17,14 +17,14 @@ uids:
 
 # On Potions and Elixirs
 
-**On Potions and Elixirs** is part of the Basics of Alchemy series. It is written by [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin).
+**On Potions and Elixirs** is part of the Basics of Alchemy series. It is written by [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md).
 
 Part 9 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragonborn who lived a life of difficult pain and commendable selflessness.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Haskinn Xhesilaphin](https://bg3.wiki/wiki/Haskinn_Xhesilaphin)
+- [Books](../../lore/books.md)
+- Author: [Haskinn Xhesilaphin](../../characters/haskinn-xhesilaphin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,14 +32,14 @@ Part 9 of the Basics of Alchemy series by Haskinn Xhesilaphin, a descaled dragon
 
 ## Where to find
 
-- In the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -205 Y: -2
-- In a bookshelf in [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) at X: -23 Y: -27
+- In the [House of Healing](../../locations/house-of-healing.md) at X: -205 Y: -2
+- In a bookshelf in [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: -23 Y: -27
 
 ## Text
 
-Today I snapped at a good friend of mine in the [Elfsong](https://bg3.wiki/wiki/Elfsong_Tavern). I'm embarrassed about it now. Not then. This prickly mood had come over me, because for the first time in ages I was thinking hard about my condition.
+Today I snapped at a good friend of mine in the [Elfsong](../../locations/elfsong-tavern.md). I'm embarrassed about it now. Not then. This prickly mood had come over me, because for the first time in ages I was thinking hard about my condition.
 
-Ideas for elixirs came to me. It would have to be a very powerful [elixir](https://bg3.wiki/wiki/Elixirs), since they usually only last until the drinker sleeps. [Potions](https://bg3.wiki/wiki/Potions) are much more limited in their application, not lasting as long. Though you can combine potions for simultaneous effects, whereas the digestive system can only handle one elixir at a time.
+Ideas for elixirs came to me. It would have to be a very powerful [elixir](../consumables/elixirs.md), since they usually only last until the drinker sleeps. [Potions](../consumables/potions.md) are much more limited in their application, not lasting as long. Though you can combine potions for simultaneous effects, whereas the digestive system can only handle one elixir at a time.
 
 Remember:
 

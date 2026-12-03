@@ -17,14 +17,14 @@ uids:
 
 # Ornate Letter
 
-**Ornate Letter** is a common [note](https://bg3.wiki/wiki/Note) written by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) to [Lorroakan](https://bg3.wiki/wiki/Lorroakan) at the urging of [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Ornate Letter** is a common [note](../../disambiguation/note.md) written by [Ketheric Thorm](../../creatures/ketheric-thorm.md) to [Lorroakan](../../creatures/lorroakan.md) at the urging of [Balthazar](../../creatures/balthazar.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On top of a pillar in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) X: 4977 Y: 714
+- On top of a pillar in [Ramazith's Tower](../../locations/ramaziths-tower.md) X: 4977 Y: 714
 
 ## Text
 

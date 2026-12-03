@@ -26,13 +26,13 @@ uids:
 
 # Acid Vial
 
-**Acid Vial** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) which can be [thrown](https://bg3.wiki/wiki/Throw) to create an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface on impact.
+**Acid Vial** is a [Consumable](consumables.md) ([Grenade](grenades.md)) which can be [thrown](../../features/actions/throw.md) to create an [Acid](../../core-rules/surfaces/acid-surface.md) surface on impact.
 
 The liquid bubbles slightly as it dissolves any impurities on the inner glass.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -42,16 +42,16 @@ The liquid bubbles slightly as it dissolves any impurities on the inner glass.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Hurl an Acid Vial that breaks on impact and deals 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage.
+- Hurl an Acid Vial that breaks on impact and deals 2d6 [Acid](../../core-rules/damage-types/acid.md) damage.
   - Range: 18 m (60 ft)
-  - [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw): [DC](https://bg3.wiki/wiki/Difficulty_Class) 13 to negate the damage.
+  - [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md): [DC](../../core-rules/dice-rolls.md) 13 to negate the damage.
   - Creates area: Acid Surface
 
 ## Area: Acid
 
-**[Acid](https://bg3.wiki/wiki/Acid_(surface))**AoE: 2 m (7 ft) Radius Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Acid **[Acid](https://bg3.wiki/wiki/Acid_(condition))**Duration: Whilst on surface • Reduces [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+**[Acid](../../core-rules/surfaces/acid-surface.md)**AoE: 2 m (7 ft) Radius Reduces [Armour Class](../../core-rules/armour-class.md) by 2. Type: [Surface](../../core-rules/areas.md) Condition: Acid **[Acid](../../conditions/acid-condition.md)**Duration: Whilst on surface • Reduces [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## Where to find
 
@@ -59,4 +59,4 @@ The liquid bubbles slightly as it dissolves any impurities on the inner glass.
 
 ## Notes
 
-- This item cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- This item cannot be crafted via [Alchemy](../../core-rules/alchemy.md).

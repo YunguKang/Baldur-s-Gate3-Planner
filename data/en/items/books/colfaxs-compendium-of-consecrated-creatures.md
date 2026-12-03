@@ -17,13 +17,13 @@ uids:
 
 # Colfax's Compendium of Consecrated Creatures
 
-Colfax's Compendium of Consecrated Creatures is a common [Book](https://bg3.wiki/wiki/Books).
+Colfax's Compendium of Consecrated Creatures is a common [Book](../../lore/books.md).
 
 A chronicle of the various creatures from Mount Celestia's gold-tinged peaks.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ A chronicle of the various creatures from Mount Celestia's gold-tinged peaks.
 
 ## Where to find
 
-- In the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -44 Y: -17
+- In the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -44 Y: -17
 
 ## Text
 
 [An Ilmatari bookmark in this uncharmingly alliterative tome brings attention to one particular page.]
 
-**The [Hollyphant](https://bg3.wiki/wiki/Hollyphant): A Most Mild-Mannered Mastodon**
+**The [Hollyphant](../../races/hollyphant.md): A Most Mild-Mannered Mastodon**
 
 'Tis rare to find, dear reader, a creature of such benevolent countenance as the noble hollyphant. The only wrinkle with the fine beast I have found is 'pon its leathery hide!
 

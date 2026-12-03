@@ -17,13 +17,13 @@ uids:
 
 # Chapel Records
 
-**Chapel Records** is a common [book](https://bg3.wiki/wiki/Books) found in the old chapel near the start of the game.
+**Chapel Records** is a common [book](../../lore/books.md) found in the old chapel near the start of the game.
 
 An annal of the dead, listing hundreds of departed souls.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,10 +31,10 @@ An annal of the dead, listing hundreds of departed souls.
 
 ## Where to find
 
-- In the [Refectory](https://bg3.wiki/wiki/Refectory) X: -174 Y: -349 inside the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) at the start of [Act One](https://bg3.wiki/wiki/Act_One)
+- In the [Refectory](https://bg3.wiki/wiki/Refectory) X: -174 Y: -349 inside the [Overgrown Ruins](../../locations/overgrown-ruins.md) at the start of [Act One](../../quests/acts/act-one.md)
 
 ## Text
 
 [Fine dust coats the pages of this weathered book. Beneath the bone-white powder, hundreds of short obituaries are recorded in tiny script.]
 
-Grobian Tipple, [Ilmater](https://bg3.wiki/wiki/Ilmater) - Drowning.<br>Ivian Arkenson, [Oghma](https://bg3.wiki/wiki/Oghma) - Internal Rot.<br>Devryn Stoutt, [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) - Fever.
+Grobian Tipple, [Ilmater](../../creatures/ilmater.md) - Drowning.<br>Ivian Arkenson, [Oghma](../../lore/deities.md) - Internal Rot.<br>Devryn Stoutt, [Selûne](../../creatures/selune.md) - Fever.

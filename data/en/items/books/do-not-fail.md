@@ -17,13 +17,13 @@ uids:
 
 # Do Not Fail
 
-**Do Not Fail** is a note carried by [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros).
+**Do Not Fail** is a note carried by [Caïros](../../creatures/cairos.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros)
+- Carried by [Caïros](../../creatures/cairos.md)
 
 ## Text
 
-The [Guild](https://bg3.wiki/wiki/The_Guild) has caught wind of our activities down by the river. The [Stone Lord](https://bg3.wiki/wiki/Minsc) has personally requested that you see off any visitors.
+The [Guild](../../lore/the-guild.md) has caught wind of our activities down by the river. The [Stone Lord](../../creatures/minsc.md) has personally requested that you see off any visitors.
 
 I have heard murmurings that your dock-side crew begin to doubt the tales around the Stone Lord's capabilities. Keep our shipment secure, and he will not need to come down in person and make a demonstration.

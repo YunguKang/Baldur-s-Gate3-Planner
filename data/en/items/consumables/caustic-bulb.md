@@ -19,13 +19,13 @@ uids:
 
 # Caustic Bulb
 
-**Caustic Bulb** is a [Consumable](https://bg3.wiki/wiki/Consumables) ([Grenade](https://bg3.wiki/wiki/Grenades)) which can be [thrown](https://bg3.wiki/wiki/Throw) to create a [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine) surface upon impact.
+**Caustic Bulb** is a [Consumable](consumables.md) ([Grenade](grenades.md)) which can be [thrown](../../features/actions/throw.md) to create a [Caustic Brine](../../core-rules/surfaces/caustic-brine.md) surface upon impact.
 
 Soft to the touch and covered with a thin layer of colourless slime.
 
 ## Properties
 
-- [Grenades](https://bg3.wiki/wiki/Grenades)
+- [Grenades](grenades.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.3 kg (0.6 lb)
@@ -34,21 +34,21 @@ Soft to the touch and covered with a thin layer of colourless slime.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Throw this slime-covered bulb at a target to coat it, the ground, and anything nearby in [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine).
+- Throw this slime-covered bulb at a target to coat it, the ground, and anything nearby in [Caustic Brine](../../core-rules/surfaces/caustic-brine.md).
   - Range: 18 m (60 ft)
   - Creates area: Caustic Brine
 
 ## Area: Caustic Brine
 
-**[Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine)**AoE: 3 m (19 ft) Radius A pungent odour and acidic heat rise from this peculiar liquid. Deals 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Caustic Brine **[Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition))**Duration: Whilst on surface • Takes 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.
+**[Caustic Brine](../../core-rules/surfaces/caustic-brine.md)**AoE: 3 m (19 ft) Radius A pungent odour and acidic heat rise from this peculiar liquid. Deals 1d4 [Acid](../../core-rules/damage-types/acid.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Caustic Brine **[Caustic Brine](../../conditions/caustic-brine-condition.md)**Duration: Whilst on surface • Takes 1d4 [Acid](../../core-rules/damage-types/acid.md) damage per turn.
 
 ## Where to find
 
-- Sold by [Omeluum](https://bg3.wiki/wiki/Omeluum) in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto)
-- Scattered throughout the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the [Prologue](https://bg3.wiki/wiki/Prologue)
+- Sold by [Omeluum](../../creatures/omeluum.md) in the [Ebonlake Grotto](../../locations/ebonlake-grotto.md)
+- Scattered throughout the [Nautiloid](../../locations/nautiloid.md) during the [Prologue](../../quests/escape-the-nautiloid.md)
 
 ## Notes
 
-- Caustic Bulbs cannot be crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- Caustic Bulbs cannot be crafted via [Alchemy](../../core-rules/alchemy.md).

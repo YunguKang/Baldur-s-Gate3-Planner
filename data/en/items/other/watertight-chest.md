@@ -23,13 +23,13 @@ uids:
 
 # Watertight Chest
 
-**Watertight Chest** is a static clutter container that cannot be picked up or moved. It contains the [Intransigent Warhammer](https://bg3.wiki/wiki/Intransigent_Warhammer).
+**Watertight Chest** is a static clutter container that cannot be picked up or moved. It contains the [Intransigent Warhammer](../../equipment/weapons/intransigent-warhammer.md).
 
 A tightly bolted chest, waterproofed with a coat of linseed oil.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 20 gp
@@ -38,10 +38,10 @@ A tightly bolted chest, waterproofed with a coat of linseed oil.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- On [Corsair Greymon's](https://bg3.wiki/wiki/Greymon) skiff on the way to [Grymforge](https://bg3.wiki/wiki/Grymforge) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- On [Corsair Greymon's](../../creatures/greymon.md) skiff on the way to [Grymforge](../../locations/grymforge.md) in the [Underdark](../../locations/underdark.md)

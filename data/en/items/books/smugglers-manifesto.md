@@ -23,7 +23,7 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a barrel in the [Smuggler's Cave](https://bg3.wiki/wiki/Western_Beach#Smugglers'_cave) at X: -1340 Y: -826
+- On a barrel in the [Smuggler's Cave](../../locations/western-beach.md) at X: -1340 Y: -826
 
 ## Text
 

@@ -17,7 +17,7 @@ uids:
 
 # Moonlit Slippers
 
-**Moonlit Slippers** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Moonlit Slippers** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Embroidered with pure silver, these slippers are as striking as they are comfortable.
 
@@ -31,4 +31,4 @@ Embroidered with pure silver, these slippers are as striking as they are comfort
 
 ## Where to find
 
-- Available only to [Minthara](https://bg3.wiki/wiki/Minthara) in the [epilogue](https://bg3.wiki/wiki/Epilogue)
+- Available only to [Minthara](../../creatures/minthara.md) in the [epilogue](../../quests/acts/epilogue.md)

@@ -17,14 +17,14 @@ uids:
 
 # Madeline's Ledger
 
-Madeline's Ledger details [Madeline's](https://bg3.wiki/wiki/Madeline) past deeds. The book is used in the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked).
+Madeline's Ledger details [Madeline's](../../creatures/madeline.md) past deeds. The book is used in the quest [Punish the Wicked](../../quests/punish-the-wicked.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Madeline](https://bg3.wiki/wiki/Madeline)
+- [Books](../../lore/books.md)
+- Author: [Madeline](../../creatures/madeline.md)
 - Rarity: Story Item
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -36,11 +36,11 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Text
 
-[The words 'For the Attention of [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) Netasha' are written across the top of every page. This is an excerpt from the last page.]
+[The words 'For the Attention of [Dark Justiciar](../../races/dark-justiciar.md) Netasha' are written across the top of every page. This is an excerpt from the last page.]
 
-Morning, day fifteen: Szymon Nowak. Said [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) wouldn't "hold onto [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) for long at this rate."
+Morning, day fifteen: Szymon Nowak. Said [Ketheric](../../creatures/ketheric-thorm.md) wouldn't "hold onto [Moonrise Towers](../../locations/moonrise-towers.md) for long at this rate."
 
-Evening, day eighteen: Imanni Aatakni. Claimed it was unfair that the [Thorms](https://bg3.wiki/wiki/Thorm) had "the cushiest jobs."
+Evening, day eighteen: Imanni Aatakni. Claimed it was unfair that the [Thorms](../../disambiguation/thorm.md) had "the cushiest jobs."
 
 Night, day twenty-two: Marc Jacobs. Benjamin Blanchet. Made jokes about the Thorms, especially Lord Ketheric. Said he was a "misery guts", a "weeping nutsack", and discussed exactly how his wife would have "liked it."
 
@@ -48,4 +48,4 @@ I know what Marc and Ben said was just plain awful, Lady Netasha, but they're so
 
 [A different, more elegant script appears beneath it.]
 
-Our [Lady of Loss](https://bg3.wiki/wiki/Shar) would be proud of you, Madeline. Do not worry about Marc and Benjamin. Myself, and your two 'gents' are simply going to have a little chat. I promise.
+Our [Lady of Loss](../../creatures/shar.md) would be proud of you, Madeline. Do not worry about Marc and Benjamin. Myself, and your two 'gents' are simply going to have a little chat. I promise.

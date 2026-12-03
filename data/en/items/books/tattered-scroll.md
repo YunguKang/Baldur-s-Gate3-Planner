@@ -17,16 +17,16 @@ uids:
 
 # Tattered Scroll
 
-Tattered Scroll contains vague insights on the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) defenses.
+Tattered Scroll contains vague insights on the [Adamantine Forge](../../locations/adamantine-forge-location.md) defenses.
 
-The scroll does not appear to offer much knowledge or use, simply showing [Filro's](https://bg3.wiki/wiki/Filro) total madness.
+The scroll does not appear to offer much knowledge or use, simply showing [Filro's](../../creatures/filro.md) total madness.
 
 An unfished magical scroll of questionable quality.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Filro](https://bg3.wiki/wiki/Filro)
+- [Notes](../../lore/notes.md)
+- Author: [Filro](../../creatures/filro.md)
 - Rarity: Story Item
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ An unfished magical scroll of questionable quality.
 
 ## Where to find
 
-- In the camp of [Filro](https://bg3.wiki/wiki/Filro) in the [Underdark](https://bg3.wiki/wiki/Underdark) at the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) at X: -56 Y: -161
+- In the camp of [Filro](../../creatures/filro.md) in the [Underdark](../../locations/underdark.md) at the [Dread Hollow](../../locations/dread-hollow.md) at X: -56 Y: -161
 
 ## Text
 
@@ -52,4 +52,4 @@ MAG MAmagma
 
 See also:
 
-- [Scribbled Notes](https://bg3.wiki/wiki/Scribbled_Notes)
+- [Scribbled Notes](scribbled-notes.md)

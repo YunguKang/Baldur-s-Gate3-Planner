@@ -33,16 +33,16 @@ The blood on this finger has clotted in strange swirling patterns - like a grote
 
 - Sold by various [merchants](../../core-rules/traders.md) throughout the game, including (but not limited to):
   - [Act 1](../../quests/acts/act-one.md)
-    - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md)) starting at Level 6 (25% chance)
-    - [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../unsorted/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md)) after reaching Level 6
+    - [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md)) starting at Level 6 (25% chance)
+    - [Blurg](../../creatures/blurg.md) at the [Myconid Colony](../../locations/ebonlake-grotto.md) ([Underdark](../../locations/underdark.md)) after reaching Level 6
   - [Act 2](https://bg3.wiki/wiki/Act_2)
-    - [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon) inside the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
+    - [Hoarding Merregon](../../creatures/hoarding-merregon.md) inside the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
     - In the Brewer's Alchemist stash
   - [Act 3](https://bg3.wiki/wiki/Act_3)
     - [Mystic Carrion](../../creatures/mystic-carrion.md) in the [Lower City](../../locations/lower-city.md)
-    - [Stylin' Horst](../../creatures/horst.md) at his [Potion Shop](https://bg3.wiki/wiki/The_Velveteen_Elixir) in Wyrm's Crossing
-    - [Voiceless Penitent Bareki](https://bg3.wiki/wiki/Bareki), next to the Undercity Ruins [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle)
+    - [Stylin' Horst](../../creatures/horst.md) at his [Potion Shop](../../locations/the-velveteen-elixir.md) in Wyrm's Crossing
+    - [Voiceless Penitent Bareki](../../creatures/bareki.md), next to the Undercity Ruins [waypoint](../../core-rules/ancient-sigil-circle.md)
 
 ## Notes
 
-- The exact location (X: -246 Y: -8) of the Brewer's Alchemist stash is divulged in [Research Notes (Waning Moon)](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)). It is buried under a dirt mound in a patch underneath a house and behind three stacked barrels. This is about halfway between [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and road to Baldur's Gate landmark to the south.
+- The exact location (X: -246 Y: -8) of the Brewer's Alchemist stash is divulged in [Research Notes (Waning Moon)](../books/research-notes-waning-moon.md). It is buried under a dirt mound in a patch underneath a house and behind three stacked barrels. This is about halfway between [House of Healing](../../locations/house-of-healing.md) and road to Baldur's Gate landmark to the south.

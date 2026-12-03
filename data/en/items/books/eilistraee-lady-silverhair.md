@@ -16,13 +16,13 @@ uids:
 
 # Eilistraee: Lady Silverhair
 
-**Eilistraee: Lady Silverhair** is a book providing information on the Goddess [Eilistraee](https://bg3.wiki/wiki/Deities#Eilistraee).
+**Eilistraee: Lady Silverhair** is a book providing information on the Goddess [Eilistraee](../../lore/deities.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -30,12 +30,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 107 Y: -13
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 107 Y: -13
 
 ## Text
 
-[Sparing no detail, no matter how innocuous, this tale grants the reader comprehensive insight into the life, death, and rebirth of the child of [Llolth](https://bg3.wiki/wiki/Lolth) and [Corellon Larethian](https://bg3.wiki/wiki/Corellon_Larethian), the Goddess Eilistraee. One section runs thusly:]
+[Sparing no detail, no matter how innocuous, this tale grants the reader comprehensive insight into the life, death, and rebirth of the child of [Llolth](../../creatures/lolth.md) and [Corellon Larethian](../../creatures/corellon-larethian.md), the Goddess Eilistraee. One section runs thusly:]
 
 An important note; immortals like Eilistraee view relationships differently than we do. The gaze is cold, abstracted even in the most passionate and vivacious of Gods such as she.
 

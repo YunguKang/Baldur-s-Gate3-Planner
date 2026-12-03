@@ -33,7 +33,7 @@ Though noticeably smaller than a beholder's, [gauth's](https://forgottenrealms.f
 
 - Sold by [merchants](../../core-rules/traders.md) later in the game, including:
   - [Blurg](../../creatures/blurg.md) in The Lodge of the [Lower City](../../locations/lower-city.md)
-  - [Popper](https://bg3.wiki/wiki/Popper) the kobold in Rivington
+  - [Popper](../../creatures/popper.md) the kobold in Rivington
   - [Stylin' Horst](../../creatures/horst.md) in Rivington
 - One is located in Balthazar's room in the [Gauntlet of Shar](../../locations/gauntlet-of-shar.md)
-- One is located in a room north of [Stylin' Horst's Potion](https://bg3.wiki/wiki/The_Velveteen_Elixir) Shop in [Rivington](../../locations/rivington.md)
+- One is located in a room north of [Stylin' Horst's Potion](../../locations/the-velveteen-elixir.md) Shop in [Rivington](../../locations/rivington.md)

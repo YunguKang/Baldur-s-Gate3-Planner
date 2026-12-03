@@ -24,8 +24,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Notes](../../lore/notes.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -33,16 +33,16 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Golbraith's Home](https://bg3.wiki/wiki/Golbraith%27s_Cellar) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -151 Y: -55
+- In the mailbox of [Golbraith's Home](../../locations/golbraiths-cellar.md) in the [Lower City](../../locations/lower-city.md) at X: -151 Y: -55
 
 ## Text
 
-Dear Master [Golbraith](https://bg3.wiki/wiki/Golbraith_Stredivas),
+Dear Master [Golbraith](../../creatures/golbraith-stredivas.md),
 
-Word has been brought to [Candlekeep](https://baldursgate.fandom.com/wiki/Candlekeep) that [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) is under threat and there are those who claim that the [mind flayer](https://bg3.wiki/wiki/Mind_flayer) plot is being driven from within the city's own seats of power. As a leading expert in mind flayers and counter-illithid strategies, we would like to consult with you that we may pool our resources to destroy such a plot before it takes root. Leave word for us at [The Lodge](https://bg3.wiki/wiki/The_Lodge), and we will arrange a date and time. -- The First Reader.
+Word has been brought to [Candlekeep](https://baldursgate.fandom.com/wiki/Candlekeep) that [Baldur's Gate](../../locations/baldurs-gate.md) is under threat and there are those who claim that the [mind flayer](../../races/mind-flayer.md) plot is being driven from within the city's own seats of power. As a leading expert in mind flayers and counter-illithid strategies, we would like to consult with you that we may pool our resources to destroy such a plot before it takes root. Leave word for us at [The Lodge](../../locations/the-lodge.md), and we will arrange a date and time. -- The First Reader.
 
 ## Notes
 
-- The First Reader is the person in [Candlekeep](https://bg3.wiki/wiki/Candlekeep) responsible for improving the library-fortress' vast collection of knowledge.
+- The First Reader is the person in [Candlekeep](../../lore/candlekeep.md) responsible for improving the library-fortress' vast collection of knowledge.
 - See also:
-  - [Letter of Thanks](https://bg3.wiki/wiki/Letter_of_Thanks)
+  - [Letter of Thanks](letter-of-thanks.md)

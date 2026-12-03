@@ -17,13 +17,13 @@ uids:
 
 # The Ways of the Heart: An Introduction
 
-This book introduces the concept of "heartforms" determined by the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart), and prefaces related literature dedicated to exploring each in-depth.
+This book introduces the concept of "heartforms" determined by the [Mapping of the Heart](../../locations/mapping-of-the-heart.md), and prefaces related literature dedicated to exploring each in-depth.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Held by [Mirie](https://bg3.wiki/wiki/Mirie) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief)
+- Held by [Mirie](../../creatures/mirie.md) in the [House of Grief](../../locations/house-of-grief.md)
 
 ## Text
 
@@ -40,20 +40,20 @@ This book is redolent with the enticing smell of paper and ink.
 
 But what Heartform afflicts you, dear reader? All of us suffer, but not equally. Consider the most common maladies of the spirit:
 
-[The Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
+[The Violent Heart](soothing-the-violent-heart.md)
 
-[The Melancholy Heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)
+[The Melancholy Heart](warming-the-melancholy-heart.md)
 
-[The Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
+[The Craven Heart](emboldening-the-craven-heart.md)
 
-[The False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
+[The False Heart](confronting-the-false-heart.md)
 
-[The Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
+[The Prying Heart](denying-the-prying-heart.md)
 
-[The Jealous Heart](https://bg3.wiki/wiki/Reconciling_the_Jealous_Heart)
+[The Jealous Heart](reconciling-the-jealous-heart.md)
 
-[The book continues, promising volumes dedicated to exploring each Heartform in-depth, available for purchase at the [House of Grief](https://bg3.wiki/wiki/House_of_Grief).]
+[The book continues, promising volumes dedicated to exploring each Heartform in-depth, available for purchase at the [House of Grief](../../locations/house-of-grief.md).]
 
 ## Notes
 
-- Interestingly, the book does not mention [The Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart) that [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is "diagnosed" with as a common heartform
+- Interestingly, the book does not mention [The Wayward Heart](absolving-the-wayward-heart.md) that [Shadowheart](../../creatures/shadowheart.md) is "diagnosed" with as a common heartform

@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Dragonborn Prowess: Acid
 
-Elixir of Dragonborn Prowess: Acid is a unique rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of an acid dragonborn's best qualities distilled into a bottle.
+Elixir of Dragonborn Prowess: Acid is a unique rare [Elixir](elixirs.md) made up of all of an acid dragonborn's best qualities distilled into a bottle.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,24 +33,24 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
 - Upon consumption gain:
   - Advantage on Intimidation and Persuasion Checks
   - Resistance to Acid damage
-  - Can cast [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) once until next [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+  - Can cast [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md) once until next [Long Rest](../../core-rules/resting.md)
 
 ## Condition: Draconic Prowess: Acid
 
-**[Draconic Prowess: Acid](https://bg3.wiki/wiki/Draconic_Prowess:_Acid)**
+**[Draconic Prowess: Acid](../../conditions/draconic-prowess-acid.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [Checks](https://bg3.wiki/wiki/Ability_Check), [Resistance](https://bg3.wiki/wiki/Resistance) to Acid damage, and can use [Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../../core-rules/advantage.md) on Intimidation and Persuasion [Checks](../../core-rules/abilities.md), [Resistance](../../core-rules/resistances.md) to Acid damage, and can use [Acid Arrow](../../spells/level-2/melfs-acid-arrow.md) once until its next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for [copper](https://bg3.wiki/wiki/Copper_Dragonborn) or [black](https://bg3.wiki/wiki/Black_Dragonborn) [dragonborn](https://bg3.wiki/wiki/Dragonborn) blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for [copper](https://bg3.wiki/wiki/Copper_Dragonborn) or [black](https://bg3.wiki/wiki/Black_Dragonborn) [dragonborn](../../races/dragonborn.md) blood
 
 ## Notes
 

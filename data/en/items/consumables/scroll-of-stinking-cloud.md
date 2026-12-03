@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Stinking Cloud
 
-Scroll of Stinking Cloud is a single-use scroll that allows the user to cast [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud) as an action.
+Scroll of Stinking Cloud is a single-use scroll that allows the user to cast [Stinking Cloud](../../spells/level-3/stinking-cloud.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -32,4 +32,4 @@ Scroll of Stinking Cloud is a single-use scroll that allows the user to cast [St
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- In a buried chest in [Rivington](https://bg3.wiki/wiki/Rivington), inside a barn at X: 37 Y: -149
+- In a buried chest in [Rivington](../../locations/rivington.md), inside a barn at X: 37 Y: -149

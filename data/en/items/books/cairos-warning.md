@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros)
+- [Notes](../../lore/notes.md)
+- Author: [Caïros](../../creatures/cairos.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On a hanging corpse inside [Smuggler's Cave](https://bg3.wiki/wiki/Western_Beach#Smugglers'_cave) on the [Western Beach](https://bg3.wiki/wiki/Western_Beach)
+- On a hanging corpse inside [Smuggler's Cave](../../locations/western-beach.md) on the [Western Beach](../../locations/western-beach.md)
 
 ## Text
 

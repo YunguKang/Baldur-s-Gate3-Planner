@@ -17,7 +17,7 @@ uids:
 
 # Mechanical Key
 
-Mechanical Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Mechanical Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
 This lightweight key's cuts are complex, fit for a mechanism of some kind. Found in a cavern beneath Waukeen's Rest.
 
@@ -31,12 +31,12 @@ This lightweight key's cuts are complex, fit for a mechanism of some kind. Found
 
 ## Where to find
 
-- Carried by [Karad](https://bg3.wiki/wiki/Karad) in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement)
+- Carried by [Karad](../../creatures/karad.md) in the [Zhentarim Basement](../../locations/zhentarim-basement.md)
 
 ## Usage
 
-- Operates the lift to the [Underdark](https://bg3.wiki/wiki/Underdark)
+- Operates the lift to the [Underdark](../../locations/underdark.md)
 
 ## Notes
 
-Unlocking the lift to the Underdark grants the [In Working Order](https://bg3.wiki/wiki/Guild_Artisan#In_Working_Order) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+Unlocking the lift to the Underdark grants the [In Working Order](../../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../../backgrounds/guild-artisan.md) background.

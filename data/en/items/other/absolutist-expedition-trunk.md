@@ -22,13 +22,13 @@ uids:
 
 # Absolutist Expedition Trunk
 
-**Absolutist Expedition Trunk** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Absolutist Expedition Trunk** is a type of [Container](https://bg3.wiki/wiki/Container) that can be picked up or thrown by the player. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
-A hardy trunk reinforced against the dangers of shadow-cursed lands, ready to resupply passing [Absolutist](https://bg3.wiki/wiki/Absolute) convoys.
+A hardy trunk reinforced against the dangers of shadow-cursed lands, ready to resupply passing [Absolutist](../../unsorted/absolute.md) convoys.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 50 kg (100 lb)
 - Price: 1 gp
@@ -37,6 +37,6 @@ A hardy trunk reinforced against the dangers of shadow-cursed lands, ready to re
 
 ## Condition: Medium Toughness
 
-**[Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)**
+**[Medium Toughness](../../conditions/medium-toughness.md)**
 
 - This material is unusually strong. Only a hit that deals at least 22 damage can damage it.

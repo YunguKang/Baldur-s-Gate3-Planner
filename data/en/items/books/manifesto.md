@@ -23,8 +23,8 @@ Frequent exposure to blood and other visceral discharge over decades has imbued 
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Books](../../lore/books.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,14 +32,14 @@ Frequent exposure to blood and other visceral discharge over decades has imbued 
 
 ## Where to find
 
-- In the [Chosen's Room](https://bg3.wiki/wiki/Bhaal_Temple#The_Chosen's_Room) at X: 96 Y: 997
+- In the [Chosen's Room](../../locations/bhaal-temple.md) at X: 96 Y: 997
 
 ## Text
 
 [Written on leathery parchment, the document has a fetid, metallic odour...]
 
-MANIFESTO: 13 Uktar 1482. I, [Orin](https://bg3.wiki/wiki/Orin), called the Red by the [Shallar](https://forgottenrealms.fandom.com/wiki/Doppelganger), daughter of [Helena](https://bg3.wiki/wiki/Helena_Anchev), granddaughter of [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev), do vow in the name of [Bhaal](https://bg3.wiki/wiki/Bhaal) my Lord of Murder to serve his unholy will. I shall become an Incarnation of Slaughter, and the pain and humiliation inflicted upon his temple by the ignorant masses of Baldur's Gate shall be REPAID A THOUSANDFOLD. This do I swear and attest with my own heart's blood.
+MANIFESTO: 13 Uktar 1482. I, [Orin](../../creatures/orin.md), called the Red by the [Shallar](https://forgottenrealms.fandom.com/wiki/Doppelganger), daughter of [Helena](../../creatures/helena-anchev.md), granddaughter of [Sarevok Anchev](../../creatures/sarevok-anchev.md), do vow in the name of [Bhaal](../../creatures/bhaal.md) my Lord of Murder to serve his unholy will. I shall become an Incarnation of Slaughter, and the pain and humiliation inflicted upon his temple by the ignorant masses of Baldur's Gate shall be REPAID A THOUSANDFOLD. This do I swear and attest with my own heart's blood.
 
 ## Notes
 
-- This book's icon and in-game image when examined are mismatched. As of [Patch #7](https://bg3.wiki/wiki/Patch_Notes), the icon is [Lolth](https://bg3.wiki/wiki/Lolth) related, while the image is [Bhaal](https://forgottenrealms.fandom.com/wiki/Bhaal) related, as seen in [this](https://i.imgur.com/4iyhPD4.png) screenshot.
+- This book's icon and in-game image when examined are mismatched. As of [Patch #7](../../meta/patch-notes.md), the icon is [Lolth](../../creatures/lolth.md) related, while the image is [Bhaal](https://forgottenrealms.fandom.com/wiki/Bhaal) related, as seen in [this](https://i.imgur.com/4iyhPD4.png) screenshot.

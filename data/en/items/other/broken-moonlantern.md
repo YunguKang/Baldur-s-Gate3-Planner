@@ -17,7 +17,7 @@ uids:
 
 # Broken Moonlantern
 
-> See also: [Moonlantern](https://bg3.wiki/wiki/Moonlantern)
+> See also: [Moonlantern](../../equipment/weapons/moonlantern.md)
 
 A Broken Moonlantern is a Story Item.
 
@@ -25,7 +25,7 @@ A thick layer of dust coats the bottom of the lantern. Its glass is cracked, its
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.1 kg (0.2 lb)
 - Price: 30 gp
@@ -33,13 +33,13 @@ A thick layer of dust coats the bottom of the lantern. Its glass is cracked, its
 
 ## Where to find
 
-- Carried by [Nere](https://bg3.wiki/wiki/Nere) in [Grymforge](https://bg3.wiki/wiki/Grymforge).
-- At the top of the Grymforge elevator before entering the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: 37 Y: -1165.
-- Inside [Balthazar's](https://bg3.wiki/wiki/Balthazar) hidden room within [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+- Carried by [Nere](../../creatures/nere.md) in [Grymforge](../../locations/grymforge.md).
+- At the top of the Grymforge elevator before entering the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) at X: 37 Y: -1165.
+- Inside [Balthazar's](../../creatures/balthazar.md) hidden room within [Moonrise Towers](../../locations/moonrise-towers.md).
 
 ## Notes
 
-- A broken Moonlantern can be [combined](https://bg3.wiki/wiki/Combining) with a [dead Pixie](https://bg3.wiki/wiki/Dead_Pixie) in Balthazar's lab to create a [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) if [Gale](https://bg3.wiki/wiki/Gale) is in the party.
-- The Broken Lantern carried by Nere can be inspected using [Investigation](https://bg3.wiki/wiki/Investigation) and [Arcana](https://bg3.wiki/wiki/Arcana) to reveal that the lamp is powered by magic from a pixie:
+- A broken Moonlantern can be [combined](../../core-rules/combining.md) with a [dead Pixie](dead-pixie.md) in Balthazar's lab to create a [Shadow Lantern](../../equipment/weapons/shadow-lantern.md) if [Gale](../../creatures/gale.md) is in the party.
+- The Broken Lantern carried by Nere can be inspected using [Investigation](../../core-rules/skills/investigation.md) and [Arcana](../../core-rules/skills/arcana.md) to reveal that the lamp is powered by magic from a pixie:
   - [INVESTIGATION] *Inspect the lantern in more detail.* (DC 10)
   - [ARCANA] *Examine the dust within the lantern.* (DC 10)

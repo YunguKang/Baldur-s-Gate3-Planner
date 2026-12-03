@@ -20,21 +20,21 @@ wiki_categories:
 
 # Shelf
 
-**Shelves** are a a static clutter container that cannot be picked up or moved. Usually contains [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items such as [Cup](https://bg3.wiki/wiki/Cup) or [Knife](https://bg3.wiki/wiki/Knife).
+**Shelves** are a a static clutter container that cannot be picked up or moved. Usually contains [Miscellaneous](miscellaneous.md) items such as [Cup](cup.md) or [Knife](knife.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 
 # Variant
 
-**Shelf** is a a static clutter container that cannot be picked up or moved. Usually contains [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items such as [Cup](https://bg3.wiki/wiki/Cup) or [Knife](https://bg3.wiki/wiki/Knife).
+**Shelf** is a a static clutter container that cannot be picked up or moved. Usually contains [Miscellaneous](miscellaneous.md) items such as [Cup](cup.md) or [Knife](knife.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Hit points: 4
 

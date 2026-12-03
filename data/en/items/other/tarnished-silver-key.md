@@ -17,9 +17,9 @@ uids:
 
 # Tarnished Silver Key
 
-Tarnished Silver Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](https://bg3.wiki/wiki/Act_One).
+Tarnished Silver Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act One](../../quests/acts/act-one.md).
 
-A heavy old key, marked with a purple ring - [Shar's](https://bg3.wiki/wiki/Shar) symbol. Found on a skeleton in Grymforge.
+A heavy old key, marked with a purple ring - [Shar's](../../creatures/shar.md) symbol. Found on a skeleton in Grymforge.
 
 ## Properties
 
@@ -31,7 +31,7 @@ A heavy old key, marked with a purple ring - [Shar's](https://bg3.wiki/wiki/Shar
 
 ## Where to find
 
-- Carried by a hanging skeleton on the upper floor of the building directly east of [Grymforge](https://bg3.wiki/wiki/Grymforge) Docks X: -568 Y: 407
+- Carried by a hanging skeleton on the upper floor of the building directly east of [Grymforge](../../locations/grymforge.md) Docks X: -568 Y: 407
 
 ## Usage
 

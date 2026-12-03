@@ -17,13 +17,13 @@ uids:
 
 # Canticles of the Dark Mistress
 
-**Canticles of the Dark Mistress** is dedicated to [Shar](https://bg3.wiki/wiki/Shar).
+**Canticles of the Dark Mistress** is dedicated to [Shar](../../creatures/shar.md).
 
 A collection of hymns and chants sung in praise of the goddess Shar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A collection of hymns and chants sung in praise of the goddess Shar.
 
 ## Where to find
 
-- On a stone bed at [Grymforge](https://bg3.wiki/wiki/Grymforge) X: -575 Y: 401
+- On a stone bed at [Grymforge](../../locations/grymforge.md) X: -575 Y: 401
 
 ## Text
 

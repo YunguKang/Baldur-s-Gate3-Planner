@@ -17,7 +17,7 @@ uids:
 
 # Moonrise Guard's Key
 
-Moonrise Guard's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+Moonrise Guard's Key is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Two](../../quests/acts/act-two.md).
 
 An elaborate key dovetailed in silver twists. It will open most doors in Moonrise Towers.
 
@@ -31,24 +31,24 @@ An elaborate key dovetailed in silver twists. It will open most doors in Moonris
 
 ## Where to find
 
-Carried by the following guards throughout [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers):
+Carried by the following guards throughout [Moonrise Towers](../../locations/moonrise-towers.md):
 
-- [Acolyte Kimmeral](https://bg3.wiki/wiki/Kimmeral)
-- [Acolyte Daine](https://bg3.wiki/wiki/Daine)
-- [Adept Dorikel](https://bg3.wiki/wiki/Dorikel)
-- [Adept Belub](https://bg3.wiki/wiki/Belub)
-- [Adept Furek](https://bg3.wiki/wiki/Furek)
-- [Adept Ghulen](https://bg3.wiki/wiki/Ghulen)
-- [Adept Keris](https://bg3.wiki/wiki/Keris)
-- [The Warden](https://bg3.wiki/wiki/The_Warden)
-- [Zealot Bennel](https://bg3.wiki/wiki/Bennel)
-- [Zealot Brinn](https://bg3.wiki/wiki/Brinn)
-- [Zealot Iogar](https://bg3.wiki/wiki/Iogar)
-- [Zealot Klen](https://bg3.wiki/wiki/Klen)
-- [Zealot Nadi](https://bg3.wiki/wiki/Nadi)
-- [Zealot Soreni](https://bg3.wiki/wiki/Soreni)
-- [Zealot Zira](https://bg3.wiki/wiki/Zira)
+- [Acolyte Kimmeral](../../creatures/kimmeral.md)
+- [Acolyte Daine](../../creatures/daine.md)
+- [Adept Dorikel](../../creatures/dorikel.md)
+- [Adept Belub](../../creatures/belub.md)
+- [Adept Furek](../../creatures/furek.md)
+- [Adept Ghulen](../../creatures/ghulen.md)
+- [Adept Keris](../../creatures/keris.md)
+- [The Warden](../../creatures/the-warden.md)
+- [Zealot Bennel](../../creatures/bennel.md)
+- [Zealot Brinn](../../creatures/brinn.md)
+- [Zealot Iogar](../../creatures/iogar.md)
+- [Zealot Klen](../../creatures/klen.md)
+- [Zealot Nadi](../../creatures/nadi.md)
+- [Zealot Soreni](../../creatures/soreni.md)
+- [Zealot Zira](../../creatures/zira.md)
 
 ## Usage
 
-- Opens most doors in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)
+- Opens most doors in [Moonrise Towers](../../locations/moonrise-towers.md)

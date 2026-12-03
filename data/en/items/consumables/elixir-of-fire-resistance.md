@@ -53,7 +53,7 @@ Pleasantly cool to the touch. A layer of frost coats the inside of the bottle.
 
 ## Condition: Fire Resistance
 
-**[Fire Resistance](https://bg3.wiki/wiki/Fire_Resistance)**
+**[Fire Resistance](../../conditions/fire-resistance.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -61,5 +61,5 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Where to find
 
-- Sold by [Arron](https://bg3.wiki/wiki/Arron) and [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Emerald Grove](../../locations/emerald-grove.md)
+- Sold by [Arron](../../creatures/arron.md) and [Auntie Ethel](../../creatures/auntie-ethel.md) in the [Emerald Grove](../../locations/emerald-grove.md)
 - Crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Ashes of Dragon Egg Mushroom](../other/ashes-of-dragon-egg-mushroom.md) (procured from [Dragon Egg Mushroom](../other/dragon-egg-mushroom.md)) and any [Salt](../../core-rules/alchemy.md)

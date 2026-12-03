@@ -18,7 +18,7 @@ uids:
 
 # Firm-Heeled Sandals
 
-**Firm-Heeled Sandals** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Firm-Heeled Sandals** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Supported round the heel, these sandals provide good comfort for the unhurried peruser of brooks, streams, and stony woods.
 

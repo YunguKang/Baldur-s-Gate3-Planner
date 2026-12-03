@@ -41,7 +41,7 @@ Derived from the eye of a mage-hunting Nothic, this elixir waxes from within wit
 
 ## Condition: Elixir of Battlemage's Power
 
-**[Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage's_Power_(condition))**
+**[Elixir of Battlemage's Power](../../conditions/elixir-of-battlemages-power-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -52,8 +52,8 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ## Where to find
 
 - Can be crafted via [Alchemy](../../core-rules/alchemy.md) by combining [Suspension of Gauth Eye](../other/suspension-of-gauth-eye.md) (procured from [Gauth Eyestalk](../other/gauth-eyestalk.md)) and any [Sublimate](../../core-rules/alchemy.md).
-- Can be sold by any merchant that has the [Elixir Table](https://bg3.wiki/wiki/Elixir_Table) or [Potion Table](https://bg3.wiki/wiki/Potion_Table) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.
-  - [Popper](https://bg3.wiki/wiki/Popper) in Rivington.
+- Can be sold by any merchant that has the [Elixir Table](../tables/elixir-table.md) or [Potion Table](../tables/potion-table.md) *starting at level 6*. As stock is semi-random, merchants may have anywhere from 0 to 2.
+  - [Popper](../../creatures/popper.md) in Rivington.
 
 ## Bugs
 

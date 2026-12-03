@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Fly
 
-Scroll of Fly is a single-use scroll that allows the user to cast [Grant Flight](https://bg3.wiki/wiki/Grant_Flight) as an action.
+Scroll of Fly is a single-use scroll that allows the user to cast [Grant Flight](../../spells/level-3/grant-flight.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,19 +31,19 @@ Scroll of Fly is a single-use scroll that allows the user to cast [Grant Flight]
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Grants [Flight](https://bg3.wiki/wiki/Flight)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Grants [Flight](../../conditions/flight.md)
+  - [Concentration](../../core-rules/concentration.md)
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Flight
 
-**[Flight](https://bg3.wiki/wiki/Flight)**
+**[Flight](../../conditions/flight.md)**
 
 Duration: 10 turns
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../../core-rules/resources.md).
 
 ## Where to find
 
@@ -51,4 +51,4 @@ Duration: 10 turns
 
 ## Notes
 
-- This scroll can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a wizard's spellbook.
+- This scroll can be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.

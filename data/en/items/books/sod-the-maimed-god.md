@@ -17,13 +17,13 @@ uids:
 
 # Sod The Maimed God
 
-**Sod The Maimed God** is a book written by a paladin of [Tyr](https://bg3.wiki/wiki/Tyr) who [broke his oath](https://bg3.wiki/wiki/Oathbreaker).
+**Sod The Maimed God** is a book written by a paladin of [Tyr](../../creatures/tyr.md) who [broke his oath](../../classes/subclasses/oathbreaker.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,8 +31,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
-- On the first floor of [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -218 Y: -51
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
+- On the first floor of [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -218 Y: -51
 
 ## Text
 

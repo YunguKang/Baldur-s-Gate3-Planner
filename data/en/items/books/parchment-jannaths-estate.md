@@ -18,7 +18,7 @@ uids:
 
 # Parchment (Jannath's Estate)
 
-> This article is about the parchment in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
+> This article is about the parchment in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md). For other uses, see [Parchment (disambiguation)](https://bg3.wiki/wiki/Parchment_(disambiguation)).
 
 **Parchment** is a note from Mystic Carrion attempting to entice another patron.
 
@@ -26,8 +26,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Notes](../../lore/notes.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -35,7 +35,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Impurto Nexim](https://bg3.wiki/wiki/Impurto_Nexim) on the first floor in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -266 Y: -66, if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) is not rescued in [Act One](https://bg3.wiki/wiki/Act_One)
+- Carried by [Impurto Nexim](../../creatures/impurto-nexim.md) on the first floor in [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) at X: -266 Y: -66, if [Oskar Fevras](../../creatures/oskar-fevras.md) is not rescued in [Act One](../../quests/acts/act-one.md)
 
 ## Text
 

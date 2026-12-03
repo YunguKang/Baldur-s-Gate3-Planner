@@ -24,14 +24,14 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Books](../../lore/books.md)
+- Author: [Raphael](../../creatures/raphael.md)
 - Rarity: Common
 - UID `UNI_BOOK_LOW_HouseOfHope_GuestList` UUID `2766a645-74da-4abd-86f1-00432189b4d9` Stats `OBJ_Book`
 
 ## Where to find
 
-- On the stand in the Foyer in [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6478 Y: 2892
+- On the stand in the Foyer in [House of Hope](../../locations/house-of-hope.md) at X: -6478 Y: 2892
 
 ## Text
 
@@ -47,13 +47,13 @@ Invited Guests
 
 - [Halaster Blackcloak](https://forgottenrealms.fandom.com/wiki/Halaster_Blackcloak), social call
 
-- High Inquisitor [Verillius Receptor](https://bg3.wiki/wiki/Verillius_Receptor), diabolic audit
+- High Inquisitor [Verillius Receptor](../../creatures/verillius-receptor.md), diabolic audit
 
 Unvoluntary Guests
 
 (Feast Hall access only, Meal Plan D)
 
-- [Sylvira Savikas](https://bg3.wiki/wiki/As_Per_My_Last_Letter) (return unharmed)
+- [Sylvira Savikas](as-per-my-last-letter.md) (return unharmed)
 
 - [Thavius Kreeg](https://forgottenrealms.fandom.com/wiki/Thavius_Kreeg) (damned)
 

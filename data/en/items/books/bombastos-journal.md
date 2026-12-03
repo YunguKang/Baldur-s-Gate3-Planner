@@ -17,14 +17,14 @@ uids:
 
 # Bombasto's Journal
 
-**Bombasto's Journal** is journal by [Bombasto](https://bg3.wiki/wiki/Bombasto).
+**Bombasto's Journal** is journal by [Bombasto](../../creatures/bombasto.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Bombasto](https://bg3.wiki/wiki/Bombasto)
+- [Books](../../lore/books.md)
+- Author: [Bombasto](../../creatures/bombasto.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Carried by [Bombasto](https://bg3.wiki/wiki/Bombasto), a patron in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+- Carried by [Bombasto](../../creatures/bombasto.md), a patron in the [Elfsong Tavern](../../locations/elfsong-tavern.md)
 
 ## Text
 
 [A rambling journal in large, loose handwriting that describes both heroic exploits and juvenile pranks. Its most recent entry is as follows.]
 
-Now we was thirsty, which almost always leads to either trouble or glory. We knew that the hobgob raiders had a wagonload of beer, while all we had was a cart full of donkey shit, so I proposed that we trade them for it. We was at the top of the hill with our shit cart, and I proposed how I'd sneak down into the ravine, [Dame Guisarme](https://bg3.wiki/wiki/Dame_Guisarme) could roll our cart down the hill into the beer wagon, and the wagon would roll into the ravine where I'd grab and make off with it. Guisarme said the whole idea was crazy, and I said sure, the best ideas always are, and then I said she had pretty eyes and she slapped me and said all right she'd do it....Wait, I need a fresh quill to get this writ out proper.
+Now we was thirsty, which almost always leads to either trouble or glory. We knew that the hobgob raiders had a wagonload of beer, while all we had was a cart full of donkey shit, so I proposed that we trade them for it. We was at the top of the hill with our shit cart, and I proposed how I'd sneak down into the ravine, [Dame Guisarme](../../creatures/dame-guisarme.md) could roll our cart down the hill into the beer wagon, and the wagon would roll into the ravine where I'd grab and make off with it. Guisarme said the whole idea was crazy, and I said sure, the best ideas always are, and then I said she had pretty eyes and she slapped me and said all right she'd do it....Wait, I need a fresh quill to get this writ out proper.

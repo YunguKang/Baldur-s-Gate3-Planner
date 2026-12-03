@@ -23,7 +23,7 @@ A slim ledger packed with rows of text. No matter how many pages are turned, the
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A slim ledger packed with rows of text. No matter how many pages are turned, the
 
 ## Where to find
 
-- Near a bench in the Refectory of the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) at X: -188 Y: -308
+- Near a bench in the Refectory of the [Overgrown Ruins](../../locations/overgrown-ruins.md) at X: -188 Y: -308
 
 ## Text
 

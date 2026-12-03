@@ -19,14 +19,14 @@ uids:
 
 # Heavy Supply Pack
 
-**Heavy Supply Packs** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest). It is a better variant of the [Supply Pack](https://bg3.wiki/wiki/Supply_Pack).
+**Heavy Supply Packs** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md). It is a better variant of the [Supply Pack](supply-pack.md).
 
 A sturdy bag filled to the brim with bread, vegetables, meats, and anything you need for a good night's sleep.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 80
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 80
 - Single Use
 - Rarity: Common
 - Weight: 5 kg (10 lb)
@@ -35,4 +35,4 @@ A sturdy bag filled to the brim with bread, vegetables, meats, and anything you 
 
 ## Where to find
 
-- On a shelf in [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) X: -6 Y: 136
+- On a shelf in [Danthelon's Dancing Axe](../../locations/danthelons-dancing-axe.md) X: -6 Y: 136

@@ -22,11 +22,11 @@ uids:
 
 # Underwear (Half-Orc)
 
-**Underwear** is the starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) of the [Half-Orc](https://bg3.wiki/wiki/Half-Orc) race.
+**Underwear** is the starting [Underwear](../../equipment/other/camp-clothing.md) of the [Half-Orc](../../races/half-orc.md) race.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -34,11 +34,11 @@ uids:
 
 # Underwear (Half-Orc Orange)
 
-**Underwear** is the orange recolour of the [Half-Orc](https://bg3.wiki/wiki/Half-Orc)'s starting [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Underwear** is the orange recolour of the [Half-Orc](../../races/half-orc.md)'s starting [Underwear](../../equipment/other/camp-clothing.md).
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

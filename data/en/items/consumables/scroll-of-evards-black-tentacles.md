@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Evard's Black Tentacles
 
-Scroll of Evard's Black Tentacles is a single-use scroll that allows the user to cast [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles) as an action.
+Scroll of Evard's Black Tentacles is a single-use scroll that allows the user to cast [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,13 +31,13 @@ Scroll of Evard's Black Tentacles is a single-use scroll that allows the user to
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) ([Strength Save](https://bg3.wiki/wiki/Saving_Throw) to negate)
-- [Concentration](https://bg3.wiki/wiki/Concentration)
+- Deal 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) ([Strength Save](../../core-rules/saving-throws.md) to negate)
+- [Concentration](../../core-rules/concentration.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
-- Creates Area: Evard's Black Tentacles that inflicts [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition))
+- Creates Area: Evard's Black Tentacles that inflicts [Difficult Terrain](../../conditions/difficult-terrain.md)
 - Duration: 10 turns
 
 ## Where to find

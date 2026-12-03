@@ -17,14 +17,14 @@ uids:
 
 # Assassin's Instructions
 
-**Assassin's Instructions** is a note from [Orin](https://bg3.wiki/wiki/Orin).
+**Assassin's Instructions** is a note from [Orin](../../creatures/orin.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Notes](../../lore/notes.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Looted from a corpse of [Invoker of Bhaal](https://bg3.wiki/wiki/Invoker_of_Bhaal). Roof of the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at X: -18 Y: 208
+- Looted from a corpse of [Invoker of Bhaal](../../creatures/invoker-of-bhaal.md). Roof of the [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md) at X: -18 Y: 208
 
 ## Text
 

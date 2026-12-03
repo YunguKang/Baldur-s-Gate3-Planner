@@ -17,13 +17,13 @@ uids:
 
 # Investigation Notes
 
-**Investigation Notes** was likely written by Verzen Wranlock, who was investigating [Selûnites](https://bg3.wiki/wiki/Sel%C3%BBne) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). Reading the book initiates the quest [Investigate the Selûnite Resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance).
+**Investigation Notes** was likely written by Verzen Wranlock, who was investigating [Selûnites](../../creatures/selune.md) in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md). Reading the book initiates the quest [Investigate the Selûnite Resistance](../../quests/investigate-the-selunite-resistance.md).
 
 This book is redolent with the enticing smell of paper and ink
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Verzen Wranlock](https://bg3.wiki/wiki/Verzen_Wranlock)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink
 
 ## Where to find
 
-- Carried by what is presumably the corpse of Inquisitor Verzen Wranlock, on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: -35 Y: -88
+- Carried by what is presumably the corpse of Inquisitor Verzen Wranlock, on the [Ruined Battlefield](../../locations/ruined-battlefield.md) at X: -35 Y: -88
 
 ## Text
 
 [The ledger is filled with tight, precise handwriting that seems to suggest a focused, analytical mind.]
 
-A fresh lead has been volunteered by one of the guests in the dungeons - praise Lady [Shar](https://bg3.wiki/wiki/Shar) for inspiring the inventor of thumbscrews.
+A fresh lead has been volunteered by one of the guests in the dungeons - praise Lady [Shar](../../creatures/shar.md) for inspiring the inventor of thumbscrews.
 
 The guest spoke of an abandoned house (see map coordinates included) that was once said to belong to a potter, but is now being used as a clandestine place of worship for Selûnite holdouts and their sympathisers. There is a chance, of course, that the guest offered up false information in a bid to end his suffering, but I suspect not - his confession had the ragged, unpolished air of truth to it.
 

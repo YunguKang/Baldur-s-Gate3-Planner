@@ -17,7 +17,7 @@ uids:
 
 # Scratch's Ball
 
-**Scratch's Ball** can be used to play fetch with [Scratch](../../creatures/scratch.md). Having it in a party member's inventory allows them to summon Scratch as a familiar outside of camp. It is a unique, specially-named variation of the common [Ball](https://bg3.wiki/wiki/Ball).
+**Scratch's Ball** can be used to play fetch with [Scratch](../../creatures/scratch.md). Having it in a party member's inventory allows them to summon Scratch as a familiar outside of camp. It is a unique, specially-named variation of the common [Ball](ball.md).
 
 The exterior of this toy ball is rough with tooth marks.
 

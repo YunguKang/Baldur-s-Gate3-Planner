@@ -17,7 +17,7 @@ uids:
 
 # Bonecloak Apothecary's Chest Key (Basement)
 
-Bonecloak Apothecary's Chest Key (Basement) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Bonecloak Apothecary's Chest Key (Basement) is a miscellaneous [Story Item](https://bg3.wiki/wiki/Story_Item) in [Act Three](../../quests/acts/act-three.md).
 
 A small iron key.
 
@@ -31,12 +31,12 @@ A small iron key.
 
 ## Where to find
 
-- On a [Bottle Rack](https://bg3.wiki/wiki/Bottle_Rack) in [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak%27s_Basement) X: 1412 Y: 843
+- On a [Bottle Rack](bottle-rack.md) in [Bonecloak's Basement](https://bg3.wiki/wiki/Bonecloak's_Basement) X: 1412 Y: 843
 
 ## Usage
 
-- Unlocks the [Heavy Chest](https://bg3.wiki/wiki/Heavy_Chest) in Bonecloak's Basement X: 1459 Y: 841
+- Unlocks the [Heavy Chest](heavy-chest.md) in Bonecloak's Basement X: 1459 Y: 841
 
 ## Notes
 
-Within the game, this key is called the same as [Bonecloak Apothecary's Chest Key (Bookshelf)](https://bg3.wiki/wiki/Bonecloak_Apothecary%27s_Chest_Key_(Bookshelf))
+Within the game, this key is called the same as [Bonecloak Apothecary's Chest Key (Bookshelf)](bonecloak-apothecarys-chest-key-bookshelf.md)

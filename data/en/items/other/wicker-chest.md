@@ -19,13 +19,13 @@ uids:
 
 # Wicker Chest
 
-The **Wicker Chest** is a [container](https://bg3.wiki/wiki/Container) found in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout). It is of Medium size and has 5 Hit Points.
+The **Wicker Chest** is a [container](https://bg3.wiki/wiki/Container) found in the [Tiefling Hideout](../../locations/tiefling-hideout.md). It is of Medium size and has 5 Hit Points.
 
 Far from impregnable, but roomy and lightweight.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 2.5 kg (5 lb)
 - Price: 1 gp
@@ -33,15 +33,15 @@ Far from impregnable, but roomy and lightweight.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) at X: 42 Y: 65
-- [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) two in the first-floor, northwest corner room at X: -120 Y: -95
-- [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) at X: -263 Y: -1083
+- [Druid Grove](../../locations/emerald-grove.md) in the [Tiefling Hideout](../../locations/tiefling-hideout.md) at X: 42 Y: 65
+- [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) two in the first-floor, northwest corner room at X: -120 Y: -95
+- [Angleiron's Cellar](../../locations/rivington-general.md) at X: -263 Y: -1083
 
 # Variant
 
@@ -51,6 +51,6 @@ Far from impregnable, but roomy and lightweight.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - UID `CONT_GEN_Chest_Wicker_A_Small_A` UUID `27876bb2-4de2-4f56-9090-f1cf319e79a4`

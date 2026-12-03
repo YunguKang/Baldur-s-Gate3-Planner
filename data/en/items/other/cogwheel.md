@@ -14,11 +14,11 @@ wiki_categories:
 
 # Cogwheel
 
-**Cogwheel** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Cogwheel** is a common [Miscellaneous](miscellaneous.md) Item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 1 gp

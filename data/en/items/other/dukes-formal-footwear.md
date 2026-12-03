@@ -17,7 +17,7 @@ uids:
 
 # Duke's Formal Footwear
 
-**Duke's Formal Footwear** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Duke's Formal Footwear** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Patterned with twists of gold, lilac, and sapphire, these ornate shoes suggest ducal decorum.
 
@@ -31,4 +31,4 @@ Patterned with twists of gold, lilac, and sapphire, these ornate shoes suggest d
 
 ## Where to find
 
-- Available only to [Wyll](https://bg3.wiki/wiki/Wyll) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if he becomes a Duke of Baldur's Gate
+- Available only to [Wyll](../../creatures/wyll.md) in the [epilogue](../../quests/acts/epilogue.md) if he becomes a Duke of Baldur's Gate

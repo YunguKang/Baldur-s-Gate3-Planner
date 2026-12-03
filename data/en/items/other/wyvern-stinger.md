@@ -35,4 +35,4 @@ Strings of dry gristly sinew cling to the attenuated stump of this stinger.
 
 ## Notes
 
-- The exact location of the stash can be found by reading [Research Notes (Waning Moon)](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)). It is in a [Dirt Mound](https://bg3.wiki/wiki/Dirt_Mound) in a patch underneath a house between the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and the road to Baldur's Gate entrance to the south.
+- The exact location of the stash can be found by reading [Research Notes (Waning Moon)](../books/research-notes-waning-moon.md). It is in a [Dirt Mound](../../core-rules/dirt-mound.md) in a patch underneath a house between the [House of Healing](../../locations/house-of-healing.md) and the road to Baldur's Gate entrance to the south.

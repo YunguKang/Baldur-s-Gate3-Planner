@@ -22,13 +22,13 @@ uids:
 
 # Lionheart Outfit
 
-**Lionheart Outfit** is an article of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Lionheart Outfit** is an article of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Presumably named for a courageous person. Regardless, a marvellously decadent outfit.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

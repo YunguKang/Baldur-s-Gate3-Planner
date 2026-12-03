@@ -17,14 +17,14 @@ uids:
 
 # Reithwin Necrology
 
-**Reithwin Necrology** is a list of corpses recovered by [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) and stripped of their belongings.
+**Reithwin Necrology** is a list of corpses recovered by [Malus Thorm](../../creatures/malus-thorm.md) and stripped of their belongings.
 
 A list of the dead, only slightly tattered.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A list of the dead, only slightly tattered.
 
 ## Where to find
 
-- On a wooden desk, in the atrium of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), at X: -207 Y: 55
+- On a wooden desk, in the atrium of the [House of Healing](../../locations/house-of-healing.md), at X: -207 Y: 55
 
 ## Text
 

@@ -18,7 +18,7 @@ uids:
 
 # Metallic Boots (Epilogue)
 
-**Metallic Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Metallic Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Cold and cruel, these boots would inflict serious damage if used in violence.
 
@@ -32,4 +32,4 @@ Cold and cruel, these boots would inflict serious damage if used in violence.
 
 ## Where to find
 
-- Available only to [Shadowheart](https://bg3.wiki/wiki/Shadowheart) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she embraces [Shar](https://bg3.wiki/wiki/Shar)
+- Available only to [Shadowheart](../../creatures/shadowheart.md) in the [epilogue](../../quests/acts/epilogue.md) if she embraces [Shar](../../creatures/shar.md)

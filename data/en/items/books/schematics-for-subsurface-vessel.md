@@ -14,13 +14,13 @@ wiki_categories:
 
 # Schematics for Subsurface Vessel
 
-A common [book](https://bg3.wiki/wiki/Books) which contains schematics for a [submersible](https://bg3.wiki/wiki/Submersible).
+A common [book](../../lore/books.md) which contains schematics for a [submersible](../../locations/submersible.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Gondians](https://bg3.wiki/wiki/Gondians)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the basement of [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo)
+- In the basement of [Flymm Cargo](../../locations/flymm-cargo.md)
 
 ## Text
 

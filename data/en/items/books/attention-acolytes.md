@@ -17,14 +17,14 @@ uids:
 
 # Attention Acolytes
 
-**Attention Acolytes** is a warning to not tamper with [Balthazar's](https://bg3.wiki/wiki/Balthazar) library.
+**Attention Acolytes** is a warning to not tamper with [Balthazar's](../../creatures/balthazar.md) library.
 
 A collection of notes written by Balthazar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A collection of notes written by Balthazar.
 
 ## Where to find
 
-- On a table in [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -138 Y: -182
+- On a table in [Balthazar's Chambers](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -138 Y: -182
 
 ## Text
 
-A reminder: [Acolytes](https://bg3.wiki/wiki/Acolyte) are permitted entry to my chambers for the SOLE purpose of collecting [Moonlanterns](https://bg3.wiki/wiki/Moonlantern). My library is NOT to be tampered with.
+A reminder: [Acolytes](../../backgrounds/acolyte.md) are permitted entry to my chambers for the SOLE purpose of collecting [Moonlanterns](../../equipment/weapons/moonlantern.md). My library is NOT to be tampered with.
 
-While the [Absolute](https://bg3.wiki/wiki/Absolute) appreciates your eagerness to learn, my bookshelves do not. Any requests to borrow from them must be given to me in advance, and are like to be refused.
+While the [Absolute](../../unsorted/absolute.md) appreciates your eagerness to learn, my bookshelves do not. Any requests to borrow from them must be given to me in advance, and are like to be refused.
 
 Should you desire information on poisons, do NOT think to read any tome on the subject here. They are inclined to grant more knowledge than the written word could provide.
 

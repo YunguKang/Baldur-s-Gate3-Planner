@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Colour Spray
 
-**Scroll of Colour Spray** is a single-use scroll that allows the user to cast [Colour Spray](https://bg3.wiki/wiki/Colour_Spray) as an action.
+**Scroll of Colour Spray** is a single-use scroll that allows the user to cast [Colour Spray](../../spells/level-1/colour-spray.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,20 +31,20 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflict [Blinded](https://bg3.wiki/wiki/Blinded) on creatures up to a combined **33 Hit Points**.
+- Inflict [Blinded](../../conditions/blinded.md) on creatures up to a combined **33 Hit Points**.
   - Range: Self
   - AoE: 5 m (17 ft) Cone
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## Where to find
 

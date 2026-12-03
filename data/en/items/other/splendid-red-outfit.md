@@ -24,13 +24,13 @@ uids:
 
 # Splendid Red Outfit
 
-**Splendid Red Outfit** is a set of common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Splendid Red Outfit** is a set of common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 This outfit makes you feel like a red dragon's fiery breath, only the deadliness lies in sheer aesthetic beauty.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 65 gp

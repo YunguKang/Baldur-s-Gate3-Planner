@@ -18,14 +18,14 @@ uids:
 
 # Lute of the Merryweather Bard
 
-**Lute of the Merryweather Bard** is an [instrument](https://bg3.wiki/wiki/Instrument) that can be played using the [Perform](https://bg3.wiki/wiki/Perform) action.
+**Lute of the Merryweather Bard** is an [instrument](musical-instruments.md) that can be played using the [Perform](../../disambiguation/perform-disambiguation.md) action.
 
 An old lute that hums with the voices of numerous sprites and spirits.
 
 ## Properties
 
-- [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
-- Required Proficiency: [Musical Instruments](https://bg3.wiki/wiki/Musical_Instruments)
+- [Musical Instruments](musical-instruments.md)
+- Required Proficiency: [Musical Instruments](musical-instruments.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 1 gp
@@ -33,13 +33,13 @@ An old lute that hums with the voices of numerous sprites and spirits.
 
 ## Grants:
 
-- [Perform (lute)](https://bg3.wiki/wiki/Perform_(lute))
+- [Perform (lute)](../../features/actions/perform-lute.md)
 
 ## Where to find
 
-- In the [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) in the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the [Campsite](https://bg3.wiki/wiki/Campsite)
+- In the [Peculiar Clothing Chest](peculiar-clothing-chest.md) in the [Traveller's Chest](travellers-chest.md) at the [Campsite](../../locations/campsite.md)
 
 ## Notes
 
 - Lute of the Merryweather Bard is a [reference](https://bg3.wiki/wiki/Cultural_References) to *Divinity: Original Sin II*, inspired by the character Lohse.
-- This item is exclusive to the [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade), alongside other cosmetic items themed around *Divinity: Original Sin II*.
+- This item is exclusive to the [Digital Deluxe Upgrade](../../meta/digital-deluxe-upgrade.md), alongside other cosmetic items themed around *Divinity: Original Sin II*.

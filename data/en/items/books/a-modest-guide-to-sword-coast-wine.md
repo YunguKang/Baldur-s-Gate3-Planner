@@ -21,7 +21,7 @@ uids:
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -30,10 +30,10 @@ uids:
 
 ## Where to find
 
-- In the bartender room of [The Singing Lute](https://bg3.wiki/wiki/The_Singing_Lute) X: -120 Y: -131
-- In the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) X: -6445 Y: 2926
-- In the [Highberrys' Home](https://bg3.wiki/wiki/Highberry%27s_Home) X: 0 Y: -40
+- In the bartender room of [The Singing Lute](../../locations/the-singing-lute.md) X: -120 Y: -131
+- In the [House of Hope](../../locations/house-of-hope.md) X: -6445 Y: 2926
+- In the [Highberrys' Home](../../locations/highberrys-home.md) X: 0 Y: -40
 
 ## Text
 
-[A sommelier's guide to wines found along the Sword Coast. It extols the virtues of [Berduskan Dark](https://forgottenrealms.fandom.com/wiki/Berduskan_Dark) and [Arabellan Dry](https://bg3.wiki/wiki/Arabellan_Dry), the sinuous fruity flavours of ruby-red [Elverquisst](https://forgottenrealms.fandom.com/wiki/Elverquisst), the throat-slamming notes of [Red Dragon Crush](https://forgottenrealms.fandom.com/wiki/Red_Dragon_Crush) snatched from the hands of charming [Vistani](https://forgottenrealms.fandom.com/wiki/Vistani) tradesfolk, [Thayan](https://forgottenrealms.fandom.com/wiki/Thay) vintages as richly hued as the robes of their [Red Wizards](https://forgottenrealms.fandom.com/wiki/Red_Wizards_of_Thay), pale [Saerloonian Glowfire](https://forgottenrealms.fandom.com/wiki/Saerloonian_Glowfire), and it praises these with the same vigour that it declaims the inferior mulled wines such as [Zzar](https://forgottenrealms.fandom.com/wiki/Zzar) and [Daggerford Clarry](https://forgottenrealms.fandom.com/wiki/Daggerford_clarry), which the author claims are as suitably for consumption as 'bugbear taint.']
+[A sommelier's guide to wines found along the Sword Coast. It extols the virtues of [Berduskan Dark](https://forgottenrealms.fandom.com/wiki/Berduskan_Dark) and [Arabellan Dry](../consumables/arabellan-dry.md), the sinuous fruity flavours of ruby-red [Elverquisst](https://forgottenrealms.fandom.com/wiki/Elverquisst), the throat-slamming notes of [Red Dragon Crush](https://forgottenrealms.fandom.com/wiki/Red_Dragon_Crush) snatched from the hands of charming [Vistani](https://forgottenrealms.fandom.com/wiki/Vistani) tradesfolk, [Thayan](https://forgottenrealms.fandom.com/wiki/Thay) vintages as richly hued as the robes of their [Red Wizards](https://forgottenrealms.fandom.com/wiki/Red_Wizards_of_Thay), pale [Saerloonian Glowfire](https://forgottenrealms.fandom.com/wiki/Saerloonian_Glowfire), and it praises these with the same vigour that it declaims the inferior mulled wines such as [Zzar](https://forgottenrealms.fandom.com/wiki/Zzar) and [Daggerford Clarry](https://forgottenrealms.fandom.com/wiki/Daggerford_clarry), which the author claims are as suitably for consumption as 'bugbear taint.']

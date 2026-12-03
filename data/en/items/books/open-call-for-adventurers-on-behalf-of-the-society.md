@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+- [Notes](../../lore/notes.md)
+- Author: [Society of Brilliance](../../lore/society-of-brilliance.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Sold by [Lady Esther](https://bg3.wiki/wiki/Esther) at [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) X: -44 Y: -129
+- Sold by [Lady Esther](../../creatures/esther.md) at [Rosymorn Monastery Trail](../../locations/rosymorn-monastery-trail.md) X: -44 Y: -129
 
 ## Text
 
@@ -44,8 +44,8 @@ Your contribution: We require one githyanki egg, unhatched and in good condition
 
 Generous payment will be provided on successful completion of the task.
 
-Please contact [Havkelaag](https://bg3.wiki/wiki/Havkelaag) at [The Lodge](https://bg3.wiki/wiki/The_Lodge) for further details.
+Please contact [Havkelaag](../../creatures/havkelaag.md) at [The Lodge](../../locations/the-lodge.md) for further details.
 
 ## Notes
 
-See also [Correspondence from Lady Esther](https://bg3.wiki/wiki/Correspondence_from_Lady_Esther).
+See also [Correspondence from Lady Esther](correspondence-from-lady-esther.md).

@@ -14,13 +14,13 @@ wiki_categories:
 
 # Lunar Dark Lies
 
-**Lunar Dark Lies** denounces the lies of the [Moonmaiden](https://bg3.wiki/wiki/Sel%C3%BBne) in favor for the veracity of [Shar](https://bg3.wiki/wiki/Shar).
+**Lunar Dark Lies** denounces the lies of the [Moonmaiden](../../creatures/selune.md) in favor for the veracity of [Shar](../../creatures/shar.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: [Church of Shar](https://bg3.wiki/wiki/Church_of_Shar)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,7 +28,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a bookshelf in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) at X: -218 Y: 51
+- On a bookshelf in the [House of Healing](../../locations/house-of-healing.md) at X: -218 Y: 51
 
 ## Text
 

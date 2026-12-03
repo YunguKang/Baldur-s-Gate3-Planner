@@ -18,13 +18,13 @@ uids:
 
 # Nomad's Garb
 
-**Nomad's Garb** is a common [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing#Camp_Clothing).
+**Nomad's Garb** is a common [Camp Clothing](../../equipment/other/camp-clothing.md).
 
 Form-fitting and highly functional, warming the wearer in chilled deepwinter air, but cooling at summertide's zenith.
 
 ## Properties
 
-- [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing)
+- [Camp Clothing](../../equipment/other/camp-clothing.md)
 - Rarity: Common
 - Weight: 1 kg (2 lb)
 - Price: 11 gp
@@ -32,4 +32,4 @@ Form-fitting and highly functional, warming the wearer in chilled deepwinter air
 
 ## Where to find
 
-- Available only to [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she stays in Faerûn
+- Available only to [Lae'zel](../../creatures/laezel.md) in the [epilogue](../../quests/acts/epilogue.md) if she stays in Faerûn

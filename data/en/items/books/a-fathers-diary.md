@@ -17,14 +17,14 @@ uids:
 
 # A Father's Diary
 
-**A Father's Diary** is a journal by [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) containing his favorite memories of his son [Wyll](https://bg3.wiki/wiki/Wyll).
+**A Father's Diary** is a journal by [Ulder Ravengard](../../creatures/ulder-ravengard.md) containing his favorite memories of his son [Wyll](../../creatures/wyll.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
+- [Books](../../lore/books.md)
+- Author: [Ulder Ravengard](../../creatures/ulder-ravengard.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Inside Ulder Ravengard's vault, [High Security Vault nº5](https://bg3.wiki/wiki/The_Counting_House#The_Counting_House_-_Vaults) inside the [Counting House](https://bg3.wiki/wiki/Counting_House)
+- Inside Ulder Ravengard's vault, [High Security Vault nº5](../../locations/the-counting-house.md) inside the [Counting House](../../locations/the-counting-house.md)
 
 ## Text
 
 [This is a worn and much-handled journal in which Ulder Ravengard recorded his favourite memories of his beloved son Wyll. A typical entry follows]
 
-15 Flamerule – Spent the afternoon with Wyll on the docks down by the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House), relaxing on the planks though the harbour fog swallowed the sun as usual. Wyll asked if the temple waveservants were real [mermaids](https://bg3.wiki/wiki/Mermaid), and I told him they certainly looked the part, but real mermaids could breathe underwater and rarely showed their faces above it. 'Then I'm going to swim down and catch one!' he shouted, and dove off the end of the dock. He kept trying to hold his breath and stay under the surface, but eventually he got exhausted and I had to haul him out – minus his new shoes, alas. But I'll never forget his smile as he said, 'I saw one, father – I saw a mermaid, a real mermaid!' Then his eyes grew misty and he added, 'She was beautiful.'
+15 Flamerule – Spent the afternoon with Wyll on the docks down by the [Water Queen's House](../../locations/water-queens-house.md), relaxing on the planks though the harbour fog swallowed the sun as usual. Wyll asked if the temple waveservants were real [mermaids](../../lore/mermaid.md), and I told him they certainly looked the part, but real mermaids could breathe underwater and rarely showed their faces above it. 'Then I'm going to swim down and catch one!' he shouted, and dove off the end of the dock. He kept trying to hold his breath and stay under the surface, but eventually he got exhausted and I had to haul him out – minus his new shoes, alas. But I'll never forget his smile as he said, 'I saw one, father – I saw a mermaid, a real mermaid!' Then his eyes grew misty and he added, 'She was beautiful.'

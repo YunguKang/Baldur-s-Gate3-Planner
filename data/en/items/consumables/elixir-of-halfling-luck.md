@@ -18,13 +18,13 @@ uids:
 
 # Elixir of Halfling Luck
 
-Elixir of Halfling Luck is a rare [Elixir](https://bg3.wiki/wiki/Elixirs) made up of all of an halfling's best qualities distilled into a bottle.
+Elixir of Halfling Luck is a rare [Elixir](elixirs.md) made up of all of an halfling's best qualities distilled into a bottle.
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -33,21 +33,21 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- The luck of the smallfolk grants you [Advantage](https://bg3.wiki/wiki/Advantage) on Skill [Checks](https://bg3.wiki/wiki/Checks) until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The luck of the smallfolk grants you [Advantage](../../core-rules/advantage.md) on Skill [Checks](../../core-rules/abilities.md) until your next [Long Rest](../../core-rules/resting.md).
 
 ## Condition: Halfling Luck
 
-**[Halfling Luck](https://bg3.wiki/wiki/Halfling_Luck_(condition))**
+**[Halfling Luck](../../conditions/halfling-luck-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- The luck of the smallfolk grants the affected entity [Advantage](https://bg3.wiki/wiki/Advantage) on Skill [Checks](https://bg3.wiki/wiki/Ability_Check) until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The luck of the smallfolk grants the affected entity [Advantage](../../core-rules/advantage.md) on Skill [Checks](../../core-rules/abilities.md) until its next [Long Rest](../../core-rules/resting.md).
 
 ## Where to find
 
-Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for a halfling blood
+Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for a halfling blood
 
 ## Notes
 

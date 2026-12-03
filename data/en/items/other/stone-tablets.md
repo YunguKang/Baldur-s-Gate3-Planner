@@ -14,13 +14,13 @@ wiki_categories:
 
 # Stone Tablets
 
-**Stone Tablets** is a static clutter container that cannot be picked up or moved. Usually empty or containing various [books](https://bg3.wiki/wiki/Books), and [scrolls](https://bg3.wiki/wiki/Scrolls).
+**Stone Tablets** is a static clutter container that cannot be picked up or moved. Usually empty or containing various [books](../../lore/books.md), and [scrolls](../consumables/scrolls.md).
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 
 ## Where to find
 
-- Throughout the game as set-dressing and random loot, a large cluster of them in the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library)
+- Throughout the game as set-dressing and random loot, a large cluster of them in the [Enclave Library](../../locations/inner-sanctum.md)

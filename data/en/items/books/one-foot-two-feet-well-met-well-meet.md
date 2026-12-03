@@ -17,13 +17,13 @@ uids:
 
 # One Foot, Two Feet, Well Met, We'll Meet
 
-**One Foot, Two Feet, Well Met, We'll Meet** is a book of [halfling](https://bg3.wiki/wiki/Halfling) children's rhymes.
+**One Foot, Two Feet, Well Met, We'll Meet** is a book of [halfling](../../races/halfling.md) children's rhymes.
 
 A popular book of halfling children's rhymes and mnemonics compiled and archived by one Euphadora Greatquill
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Euphadora Greatquill
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ A popular book of halfling children's rhymes and mnemonics compiled and archived
 
 ## Where to find
 
-- In [The Hollow](https://bg3.wiki/wiki/The_Hollow) at X: 181 Y: 538
+- In [The Hollow](../../locations/the-hollow.md) at X: 181 Y: 538
 
 ## Text
 
@@ -68,7 +68,7 @@ Who flew in with a cry
 
 to the buttery farl
 
-of [Yondalla](https://bg3.wiki/wiki/Yondalla) and [Garl](https://bg3.wiki/wiki/Garl_Glittergold).
+of [Yondalla](../../lore/deities.md) and [Garl](../../lore/deities.md).
 
 When Garl took a bite,
 

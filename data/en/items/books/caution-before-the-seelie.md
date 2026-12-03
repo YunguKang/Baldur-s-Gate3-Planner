@@ -18,13 +18,13 @@ uids:
 
 # Caution Before the Seelie
 
-Caution Before the Seelie is a Legendary [Book](https://bg3.wiki/wiki/Books) which grants the reader the powerful [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion).
+Caution Before the Seelie is a Legendary [Book](../../lore/books.md) which grants the reader the powerful [Scroll of Bestial Communion](../consumables/scroll-of-bestial-communion.md).
 
 A text dealing with the seelie courts of the fae realms: [summer](https://forgottenrealms.fandom.com/wiki/Seelie_Court), [winter](https://forgottenrealms.fandom.com/wiki/Winter_fey), and sarcastic octopus. This last may not be entirely accurate.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Legendary
 - Weight: 0.5 kg (1 lb)
 - Price: 2000 gp
@@ -32,11 +32,11 @@ A text dealing with the seelie courts of the fae realms: [summer](https://forgot
 
 ## Where to find
 
-- In the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault) beneath the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries), in a hidden library area behind an illusory wall at X: 350 Y: 1010
+- In the [Sorcerous Vault](../../locations/sorcerous-vault.md) beneath the [Sorcerous Sundries](../../locations/sorcerous-sundries.md), in a hidden library area behind an illusory wall at X: 350 Y: 1010
 
 ## Usage
 
-- Reading the book produces a [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion).
+- Reading the book produces a [Scroll of Bestial Communion](../consumables/scroll-of-bestial-communion.md).
 
 ## Text
 
@@ -44,5 +44,5 @@ A text dealing with the seelie courts of the fae realms: [summer](https://forgot
 
 ## Notes
 
-- The [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion) can be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a [wizard's](https://bg3.wiki/wiki/Wizard) spellbook, which allows the spell to be cast using a [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots), once per [short rest](https://bg3.wiki/wiki/Short_rest).
+- The [Scroll of Bestial Communion](../consumables/scroll-of-bestial-communion.md) can be [transcribed](../../core-rules/transcribing-scrolls.md) into a [wizard's](../../classes/wizard.md) spellbook, which allows the spell to be cast using a [Level 6 Spell Slot](../../spells/spells.md), once per [short rest](../../core-rules/resting.md).
 - The word *"seelie"* has a few possible meanings – it may refer to good-aligned fey in general, to a specific type of fey creature, to one of the fey courts, or to the home realm of said courts. Context implies that the latter two meanings are used here.

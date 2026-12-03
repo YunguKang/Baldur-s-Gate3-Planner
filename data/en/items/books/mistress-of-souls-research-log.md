@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter)
+- [Books](../../lore/books.md)
+- Author: [Kressa Bonedaughter](../../creatures/kressa-bonedaughter.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Kressa's](https://bg3.wiki/wiki/Kressa_Bonedaughter) room in the south-eastern part of the [Barracks](https://bg3.wiki/wiki/Mind_Flayer_Colony#Barracks) at X: 739 Y: 3
+- In [Kressa's](../../creatures/kressa-bonedaughter.md) room in the south-eastern part of the [Barracks](../../locations/mind-flayer-colony.md) at X: 739 Y: 3
 
 ## Text
 
 Experiments on the First One - Day Four
 
-Again, I have noted a fluid leakage from the oral cavity and have ascertained the cause. Due to the unusual method of [parasitic](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) insertion, the secretions of the creature within are leaking out, rather than being absorbed by the brain, as we have noted in other thralls. I cannot say why the parasite is evacuating this oil, but it has the scent of garlic we now know indicates it has fed on the host's brain-matter itself. I have collected a sample of ear fluid.
+Again, I have noted a fluid leakage from the oral cavity and have ascertained the cause. Due to the unusual method of [parasitic](../consumables/mind-flayer-parasite-specimen.md) insertion, the secretions of the creature within are leaking out, rather than being absorbed by the brain, as we have noted in other thralls. I cannot say why the parasite is evacuating this oil, but it has the scent of garlic we now know indicates it has fed on the host's brain-matter itself. I have collected a sample of ear fluid.
 
 Day Five
 
@@ -46,4 +46,4 @@ Vivisection day today. Showed no sign of pain as I was unraveling the long intes
 
 ## Notes
 
-- The "First One" in this log is the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), as revealed in dialogue with Kressa herself.
+- The "First One" in this log is the [Dark Urge](../../creatures/the-dark-urge-origin.md), as revealed in dialogue with Kressa herself.

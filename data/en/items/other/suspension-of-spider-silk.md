@@ -19,7 +19,7 @@ uids:
 
 **Suspension of Spider Silk** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Vitriol](../../core-rules/alchemy.md) to create a [Web Grenade](../consumables/web-grenade.md).
 
-Once, there were songs of [Ettercap (creature)s](https://bg3.wiki/wiki/Ettercap_(creature)) and [spiders](../../races/spider.md) that warded children away from dangerous woods - but songs are forgotten, children wander, and when the silken threads turn out to be stickier than first presumed, their small noises of surprise are abruptly silenced.
+Once, there were songs of [Ettercap (creature)s](../../creatures/ettercap-creature.md) and [spiders](../../races/spider.md) that warded children away from dangerous woods - but songs are forgotten, children wander, and when the silken threads turn out to be stickier than first presumed, their small noises of surprise are abruptly silenced.
 
 ## Properties
 

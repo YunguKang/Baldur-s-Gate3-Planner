@@ -16,13 +16,13 @@ uids:
 
 # Hammer
 
-**Hammer** is common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item found throughout the game, primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Hammer** is common [Miscellaneous](miscellaneous.md) item found throughout the game, primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 The varnish of this hammer's handle has been worn dull by callused hands.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp

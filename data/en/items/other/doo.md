@@ -17,13 +17,13 @@ uids:
 
 # Doo
 
-Doo is a unique clutter item belonging to [Karlach](https://bg3.wiki/wiki/Karlach) that can be found during the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+Doo is a unique clutter item belonging to [Karlach](../../creatures/karlach.md) that can be found during the [Epilogue](../../quests/acts/epilogue.md).
 
 A new stuffed friend for Karlach, loved beyond repair.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 2 gp

@@ -17,13 +17,13 @@ uids:
 
 # Provender Ledger
 
-**Provender Ledger** tracks the most frequently needed items in [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace).
+**Provender Ledger** tracks the most frequently needed items in [Szarr Palace](../../locations/szarr-palace.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a [Wooden Desk](https://bg3.wiki/wiki/Wooden_Desk) on the top floor of the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) at X: -1243 Y: 978
+- In a [Wooden Desk](../other/wooden-desk.md) on the top floor of the [Szarr Palace](../../locations/szarr-palace.md) at X: -1243 Y: 978
 
 ## Text
 
-[A ledger listing and tracking inventory of goods in regular use at the Szarr Palace, with categories for food and drink for servants and 'guests'; cleaning supplies, including alchemical bloodstain remover from [Bonecloaks'](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary); opaque heavy curtains; candles of different sizes in yellow tallow and red and black wax; leather straps with buckles; balms and oils; and regular deliveries of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) broadsheets.]
+[A ledger listing and tracking inventory of goods in regular use at the Szarr Palace, with categories for food and drink for servants and 'guests'; cleaning supplies, including alchemical bloodstain remover from [Bonecloaks'](../../locations/bonecloaks-apothecary.md); opaque heavy curtains; candles of different sizes in yellow tallow and red and black wax; leather straps with buckles; balms and oils; and regular deliveries of [Baldur's Mouth](../../locations/baldurs-mouth.md) broadsheets.]

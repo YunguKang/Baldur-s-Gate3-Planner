@@ -17,13 +17,13 @@ uids:
 
 # On Educating the Faithful
 
-**On Educating the Faithful** records a speech by a [Drow](https://bg3.wiki/wiki/Drow) Matron, and is written by a Seldarine spy.
+**On Educating the Faithful** records a speech by a [Drow](../../races/drow.md) Matron, and is written by a Seldarine spy.
 
 This slender, tightly-bound manuscript has had the spider engraved on the front of it scratched into oblivion.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Grand Matron Tarrae
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,18 +32,18 @@ This slender, tightly-bound manuscript has had the spider engraved on the front 
 
 ## Where to find
 
-- On a spider nest in the [Underdark](https://bg3.wiki/wiki/Underdark) at X: 84 Y: -207
-- Sold by [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+- On a spider nest in the [Underdark](../../locations/underdark.md) at X: 84 Y: -207
+- Sold by [Nansi Gretta](../../creatures/nansi-gretta.md)
 
 ## Usage
 
-- Reading the book grants the [Secrets of the Matron](https://bg3.wiki/wiki/Sage#Secrets_of_the_Matron) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background.
+- Reading the book grants the [Secrets of the Matron](../../backgrounds/sage.md) inspiration to party members with the [Sage](../../backgrounds/sage.md) background.
 
 ## Text
 
 [An excerpt from a lengthy speech by Grand Matron Tarrae, first delivered in [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) and recorded by a [Seldarine](https://forgottenrealms.fandom.com/wiki/Seldarine) spy.]
 
-Praise be to [Lolth](https://bg3.wiki/wiki/Lolth), Mother of All Drow. Her web binds us, body and soul, and strangles the unworthy before they can draw breath.
+Praise be to [Lolth](../../creatures/lolth.md), Mother of All Drow. Her web binds us, body and soul, and strangles the unworthy before they can draw breath.
 
 Those who stand before me have proven their worth. You shall educate all new converts to Lolth's laws using any means necessary. Many of them fear the goddess - as they should - but their faith is not yet true.
 

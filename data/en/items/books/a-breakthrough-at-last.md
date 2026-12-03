@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra)
+- [Books](../../lore/books.md)
+- Author: [Araj Oblodra](../../creatures/araj-oblodra.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [Sanguine Laboratory](https://bg3.wiki/wiki/Sanguine_Laboratory) underneath the [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts) in [Act Three](https://bg3.wiki/wiki/Act_Three), if the party gave [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) blood in [Act Two](https://bg3.wiki/wiki/Act_Two)
+- In the [Sanguine Laboratory](https://bg3.wiki/wiki/Sanguine_Laboratory) underneath the [Crimson Draughts](../../locations/crimson-draughts.md) in [Act Three](../../quests/acts/act-three.md), if the party gave [Araj Oblodra](../../creatures/araj-oblodra.md) blood in [Act Two](../../quests/acts/act-two.md)
 
 ## Text
 

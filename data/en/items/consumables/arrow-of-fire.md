@@ -55,9 +55,9 @@ Though it doesn't radiate any heat, this arrow's point will singe any flesh it t
 ## Where to find
 
 - Sold by many [merchants](../../core-rules/traders.md) throughout the game, including:
-  - [Arron](https://bg3.wiki/wiki/Arron) in the [Emerald Grove](../../locations/emerald-grove.md)
-  - [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) in the [Last Light Inn](../../locations/last-light-inn.md)
-  - [Cyrel](https://bg3.wiki/wiki/Cyrel) in the [Risen Road Toll House](../../locations/the-risen-road.md)
+  - [Arron](../../creatures/arron.md) in the [Emerald Grove](../../locations/emerald-grove.md)
+  - [Barcus Wroot](../../creatures/barcus-wroot.md) in the [Last Light Inn](../../locations/last-light-inn.md)
+  - [Cyrel](../../creatures/cyrel.md) in the [Risen Road Toll House](../../locations/the-risen-road.md)
   - [Dammon](../../creatures/dammon.md) in the [Emerald Grove](../../locations/emerald-grove.md) and at the [Last Light Inn](../../locations/last-light-inn.md)
   - [Roah Moonglow](../../creatures/roah-moonglow.md) in the [Shattered Sanctum](../../locations/shattered-sanctum.md) and on the Main Floor of [Moonrise Towers](../../locations/moonrise-towers.md)
 - Occasionally carried by enemies who use ranged weapons

@@ -18,13 +18,13 @@ uids:
 
 # Duergar Antidote
 
-Duergar Antidote is a Utility [Potion](https://bg3.wiki/wiki/Potions). Nullifies the effects of certain duergar poisons, grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being Poisoned, and grants [Resistance](https://bg3.wiki/wiki/Resistance) to Poison damage.
+Duergar Antidote is a Utility [Potion](potions.md). Nullifies the effects of certain duergar poisons, grants [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being Poisoned, and grants [Resistance](../../core-rules/resistances.md) to Poison damage.
 
 Concocted of rare ingredients that hasten the drinker's demise unless mixed correctly.
 
 ## Properties
 
-- [Potions](https://bg3.wiki/wiki/Potions)
+- [Potions](potions.md)
 - Single Use
 - Rarity: Story Item
 - Weight: 0.1 kg (0.2 lb)
@@ -33,30 +33,30 @@ Concocted of rare ingredients that hasten the drinker's demise unless mixed corr
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the potion to nullify the effects of certain [Duergar](https://bg3.wiki/wiki/Duergar) poisons
+- Consume the potion to nullify the effects of certain [Duergar](../../races/dwarf.md) poisons
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion instead to nullify the effects of certain [Duergar](https://bg3.wiki/wiki/Duergar) poisons in a small radius.
+- [Throw](../../features/actions/throw.md) the potion instead to nullify the effects of certain [Duergar](../../races/dwarf.md) poisons in a small radius.
   - AoE: 1 m (3 ft) Radius
   - Duration: 10 turns
 
 ## Condition: Duergar Antidote
 
-**[Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote_(condition))**
+**[Duergar Antidote](../../conditions/duergar-antidote-condition.md)**
 
 Duration: 10 turns
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being Poisoned and [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- Has [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being Poisoned and [Resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
 
 ## Where to find
 
-- Carried by [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal) at the beach in the [Underdark](https://bg3.wiki/wiki/Underdark) and by [Skickpit](https://bg3.wiki/wiki/Skickpit) in [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- Carried by [Gekh Coal](../../creatures/gekh-coal.md) at the beach in the [Underdark](../../locations/underdark.md) and by [Skickpit](../../creatures/skickpit.md) in [Grymforge](../../locations/grymforge.md)
 
 ## Notes
 
-- This potion can be used to cure [Thulla](https://bg3.wiki/wiki/Thulla) for the quest [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome), although a common [Antidote](https://bg3.wiki/wiki/Antidote) also does the trick.
-- Removes all conditions associated with the [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) status group, not just duergar poisons.
-- This potion cannot be bought or crafted via [Alchemy](https://bg3.wiki/wiki/Alchemy).
+- This potion can be used to cure [Thulla](../../creatures/thulla.md) for the quest [Cure the Poisoned Gnome](../../quests/cure-the-poisoned-gnome.md), although a common [Antidote](antidote.md) also does the trick.
+- Removes all conditions associated with the [Poisoned](../../conditions/technical/poisoned-status-group.md) status group, not just duergar poisons.
+- This potion cannot be bought or crafted via [Alchemy](../../core-rules/alchemy.md).

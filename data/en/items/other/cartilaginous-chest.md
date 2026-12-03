@@ -23,13 +23,13 @@ uids:
 
 # Cartilaginous Chest
 
-**Cartilaginous Chest** is a type of [Container](https://bg3.wiki/wiki/Container) found in the areas related to [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)). It can be picked up or thrown. Usually contains [Consumables](https://bg3.wiki/wiki/Consumables), [Equipment](https://bg3.wiki/wiki/Equipment), [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) items and other randomized common loot.
+**Cartilaginous Chest** is a type of [Container](https://bg3.wiki/wiki/Container) found in the areas related to [Mind Flayers](../../creatures/mind-flayer-creature.md). It can be picked up or thrown. Usually contains [Consumables](../consumables/consumables.md), [Equipment](../../equipment/equipment.md), [Miscellaneous](miscellaneous.md) items and other randomized common loot.
 
 The flesh-like lid of this rubbery container seems to quiver when touched.
 
 ## Properties
 
-- [Containers](https://bg3.wiki/wiki/Containers)
+- [Containers](containers.md)
 - Rarity: Common
 - Weight: 20 kg (40 lb)
 - Price: 1 gp
@@ -38,17 +38,17 @@ The flesh-like lid of this rubbery container seems to quiver when touched.
 
 ## Condition: Sturdy
 
-**[Sturdy](https://bg3.wiki/wiki/Sturdy)**
+**[Sturdy](../../conditions/sturdy.md)**
 
 - This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Where to find
 
-- On the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue)
-- At the [Crash Site](https://bg3.wiki/wiki/Ravaged_Beach) in [Act One](https://bg3.wiki/wiki/Act_One)
-- In the [House of Grief](https://bg3.wiki/wiki/House_of_Grief), likely as a training object for lockpicking
-- At [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) in [Act Three](https://bg3.wiki/wiki/Act_Three)
+- On the [Nautiloid](../../locations/nautiloid.md) in the [Prologue](../../quests/escape-the-nautiloid.md)
+- At the [Crash Site](../../locations/ravaged-beach.md) in [Act One](../../quests/acts/act-one.md)
+- In the [House of Grief](../../locations/house-of-grief.md), likely as a training object for lockpicking
+- At [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) in [Act Three](../../quests/acts/act-three.md)
 
 ## Notes
 
-One of the Cartilaginous Chests onboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the room in which the player character awakes is also called the *Tutorial Chest*.
+One of the Cartilaginous Chests onboard the [Nautiloid](../../locations/nautiloid.md) in the room in which the player character awakes is also called the *Tutorial Chest*.

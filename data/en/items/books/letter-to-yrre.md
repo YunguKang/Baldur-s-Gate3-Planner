@@ -19,12 +19,12 @@ uids:
 
 **Letter to Yrre** was written by [Lenore](https://bg3.wiki/wiki/Lenore).
 
-A faded letter, addressed to a certain [Yrre](https://bg3.wiki/wiki/Yrre) the Sparkstruck. It is dated 2 Alturiak, 1481 DR.
+A faded letter, addressed to a certain [Yrre](../../creatures/yrre.md) the Sparkstruck. It is dated 2 Alturiak, 1481 DR.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst)
+- [Notes](../../lore/notes.md)
+- Author: [Lenore De Hurst](../../characters/lenore-de-hurst.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A faded letter, addressed to a certain [Yrre](https://bg3.wiki/wiki/Yrre) the Sp
 
 ## Where to find
 
-- On a table outside of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) at X: 25 Y: -302
+- On a table outside of the [Arcane Tower](../../locations/arcane-tower.md) at X: 25 Y: -302
 
 ## Text
 
-Dearest [Yrre](https://bg3.wiki/wiki/Yrre),
+Dearest [Yrre](../../creatures/yrre.md),
 
-I don't know if you're coming back, if you'll even read this message, but if you do come back, could you wait for me? I'll only be gone a few tendays, but the thought of coming back to this empty tower, with nothing but [Bernard](https://bg3.wiki/wiki/Bernard) to fill these halls... I don't know how much longer I can take this. I miss you. I miss you so much.
+I don't know if you're coming back, if you'll even read this message, but if you do come back, could you wait for me? I'll only be gone a few tendays, but the thought of coming back to this empty tower, with nothing but [Bernard](../../creatures/bernard.md) to fill these halls... I don't know how much longer I can take this. I miss you. I miss you so much.
 
 I can't shake the thought of how different things might have been if only I'd been less stubborn. Working on your lightning inventions, my magic. Eating together. Laughing at your stupid puns. Waking up next to you. Despite everything, I still love you.
 

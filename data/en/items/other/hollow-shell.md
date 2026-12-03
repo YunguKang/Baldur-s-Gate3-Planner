@@ -14,17 +14,17 @@ wiki_categories:
 
 # Hollow Shell
 
-**Hollow Shells** are [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature))-made clutter items.
+**Hollow Shells** are [Mind Flayer](../../creatures/mind-flayer-creature.md)-made clutter items.
 
 The inside of this shell is smooth and hard, like colored glass.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
 
 ## Where to find
 
-Found aboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) during the [Prologue](https://bg3.wiki/wiki/Prologue).
+Found aboard the [Nautiloid](../../locations/nautiloid.md) during the [Prologue](../../quests/escape-the-nautiloid.md).

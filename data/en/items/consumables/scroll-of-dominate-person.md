@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Dominate Person
 
-A **Scroll of Dominate Person** is a single-use scroll that allows the user to cast [Dominate Person](https://bg3.wiki/wiki/Dominate_Person) as an action.
+A **Scroll of Dominate Person** is a single-use scroll that allows the user to cast [Dominate Person](../../spells/level-5/dominate-person.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

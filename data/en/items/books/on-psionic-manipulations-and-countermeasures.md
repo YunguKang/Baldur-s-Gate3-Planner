@@ -17,14 +17,14 @@ uids:
 
 # On Psionic Manipulations and Countermeasures
 
-**On Psionic Manipulations and Countermeasures** is a guide on [illithid](https://bg3.wiki/wiki/Illithid) countermeasures.
+**On Psionic Manipulations and Countermeasures** is a guide on [illithid](../../races/mind-flayer.md) countermeasures.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas)
+- [Books](../../lore/books.md)
+- Author: [Golbraith Stredivas](../../creatures/golbraith-stredivas.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,9 +32,9 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) at X: 1369 Y: -825
-- In a [Stack of Books](https://bg3.wiki/wiki/Stack_of_Books) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) at X: 44 Y: 796
-- In [Golbraith's Cellar](https://bg3.wiki/wiki/Golbraith%27s_Cellar) at X: -2339 Y: 836
+- In [Crèche Y'llek](../../locations/creche-yllek.md) at X: 1369 Y: -825
+- In a [Stack of Books](../other/stack-of-books.md) in the [Lower City Sewers](../../locations/lower-city-sewers.md) at X: 44 Y: 796
+- In [Golbraith's Cellar](../../locations/golbraiths-cellar.md) at X: -2339 Y: 836
 
 ## Text
 
@@ -52,4 +52,4 @@ The best countermeasure you can take against a mind flayer is simply to avoid it
 
 ## Notes
 
-- This book can be read as warning of [The Emperor's](https://bg3.wiki/wiki/The_Emperor) manipulations; particularly the attitude it displays towards the player character if certain [dialogue options](https://bg3.wiki/wiki/The_Emperor#Regarding_Duke_Stelmane) are chosen
+- This book can be read as warning of [The Emperor's](../../creatures/the-emperor.md) manipulations; particularly the attitude it displays towards the player character if certain [dialogue options](../../creatures/the-emperor.md) are chosen

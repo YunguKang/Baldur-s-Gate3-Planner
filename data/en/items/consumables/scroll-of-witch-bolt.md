@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Witch Bolt
 
-A **Scroll of Witch Bolt** is a single-use scroll that allows the user to cast [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) as an action.
+A **Scroll of Witch Bolt** is a single-use scroll that allows the user to cast [Witch Bolt](../../spells/level-1/witch-bolt.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,11 +31,11 @@ A **Scroll of Witch Bolt** is a single-use scroll that allows the user to cast [
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Deal 1d12 [Lightning](https://bg3.wiki/wiki/Lightning)
-  - Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) each turn by activating it.
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+- Deal 1d12 [Lightning](../../core-rules/damage-types/lightning.md)
+  - Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](../../core-rules/damage-types/lightning.md) each turn by activating it.
+  - [Concentration](../../core-rules/concentration.md)
   - Range: 18 m (60 ft)
 
 ## Where to find

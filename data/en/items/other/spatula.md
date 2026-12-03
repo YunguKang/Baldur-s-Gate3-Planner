@@ -14,13 +14,13 @@ wiki_categories:
 
 # Spatula
 
-**Spatula** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Spatula** is a common [Miscellaneous](miscellaneous.md) item.
 
 Numerous burns hint that this spatula's previous owner was a careless cook.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp

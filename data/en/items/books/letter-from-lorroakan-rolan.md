@@ -17,14 +17,14 @@ uids:
 
 # Letter from Lorroakan (Rolan)
 
-Letter from Lorroakan is a [book](https://bg3.wiki/wiki/Books).
+Letter from Lorroakan is a [book](../../lore/books.md).
 
 A letter from Lorroakan offering Rolan an apprenticeship in Baldur's Gate.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Notes](../../lore/notes.md)
+- Author: [Lorroakan](../../creatures/lorroakan.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A letter from Lorroakan offering Rolan an apprenticeship in Baldur's Gate.
 
 ## Where to find
 
-- Carried by [Rolan](https://bg3.wiki/wiki/Rolan)
+- Carried by [Rolan](../../creatures/rolan.md)
 
 ## Text
 

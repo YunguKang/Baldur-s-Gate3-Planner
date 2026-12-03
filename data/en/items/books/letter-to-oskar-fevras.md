@@ -17,14 +17,14 @@ uids:
 
 # Letter to Oskar Fevras
 
-**Letter to Oskar Fervas** is a response from [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) to a request from [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) for help.
+**Letter to Oskar Fervas** is a response from [Mystic Carrion](../../creatures/mystic-carrion.md) to a request from [Oskar Fevras](../../creatures/oskar-fevras.md) for help.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Notes](../../lore/notes.md)
+- Author: [Mystic Carrion](../../creatures/mystic-carrion.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In a Rustic Chest at X: -257 Y: -44 in the atelier of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate)
+- In a Rustic Chest at X: -257 Y: -44 in the atelier of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md)
 
 ## Text
 

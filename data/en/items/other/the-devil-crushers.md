@@ -17,7 +17,7 @@ uids:
 
 # The Devil-Crushers
 
-**The Devil-Crushers** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**The Devil-Crushers** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Stained with imp guts and warmed from within by hot, sweaty toes.
 
@@ -31,8 +31,8 @@ Stained with imp guts and warmed from within by hot, sweaty toes.
 
 ## Where to find
 
-- Available to [Karlach](https://bg3.wiki/wiki/Karlach) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she does not become a mind flayer and goes to Avernus
+- Available to [Karlach](../../creatures/karlach.md) in the [epilogue](../../quests/acts/epilogue.md) if she does not become a mind flayer and goes to Avernus
 
 ## Notes
 
-- This item is also available to the player character if they join Karlach in [Avernus](https://bg3.wiki/wiki/Avernus).
+- This item is also available to the player character if they join Karlach in [Avernus](../../locations/avernus.md).

@@ -19,14 +19,14 @@ uids:
 
 > See also: [Research Notes (disambiguation)](https://bg3.wiki/wiki/Research_Notes_(disambiguation))
 
-**Research Notes** contains the records of a [Harper](https://bg3.wiki/wiki/Harper) present for the siege of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town); it being an attempt to alleviate the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse).
+**Research Notes** contains the records of a [Harper](https://bg3.wiki/wiki/Harper) present for the siege of [Reithwin Town](../../locations/reithwin-town.md); it being an attempt to alleviate the [Shadow Curse](../../lore/shadow-curse.md).
 
 A spellcaster's log of attempts to dispel the shadow curse.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Olam](https://bg3.wiki/wiki/Olam)
+- [Books](../../lore/books.md)
+- Author: [Olam](../../creatures/olam.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -40,7 +40,7 @@ A spellcaster's log of attempts to dispel the shadow curse.
 
 Spell: Remove Shadow Curse - possible?
 
-Variant on [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) / [Dispel Magic](https://bg3.wiki/wiki/Dispel_Magic) / other?
+Variant on [Remove Curse](../../spells/level-3/remove-curse.md) / [Dispel Magic](../../spells/level-3/dispel-magic.md) / other?
 
 Recitation:
 
@@ -63,5 +63,5 @@ Gesture:
 ## Notes
 
 - See also:
-  - [Olam's Journal](https://bg3.wiki/wiki/Olam%27s_Journal)
-  - [Olam](https://bg3.wiki/wiki/Olam)
+  - [Olam's Journal](olams-journal.md)
+  - [Olam](../../creatures/olam.md)

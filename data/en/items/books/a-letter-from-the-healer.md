@@ -17,13 +17,13 @@ uids:
 
 # A letter from the Healer
 
-**A letter from the Healer** is correspondence from Doctor Hagerty to [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) regarding Derryth's husband, [Baelen](https://bg3.wiki/wiki/Baelen_Bonecloak).
+**A letter from the Healer** is correspondence from Doctor Hagerty to [Derryth Bonecloak](../../creatures/derryth-bonecloak.md) regarding Derryth's husband, [Baelen](../../creatures/baelen-bonecloak.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Doctor Hagerty
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the basement of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary#Basement) at X: 1437 Y: 837
+- In the basement of [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) at X: 1437 Y: 837
 
 ## Text
 
 My lady Bonecloak,
 
-After examining your husbands condition, it seems clear that he's suffering from a degeneration of cognitive capacity that is quite treatable with the mushroom [Noblestalk](https://bg3.wiki/wiki/Noblestalk). As I know [your shop](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) to do considerable trade in the fungus, I expect him to be healed imminently. Congratulation on this happy news.
+After examining your husbands condition, it seems clear that he's suffering from a degeneration of cognitive capacity that is quite treatable with the mushroom [Noblestalk](../other/noblestalk.md). As I know [your shop](../../locations/bonecloaks-apothecary.md) to do considerable trade in the fungus, I expect him to be healed imminently. Congratulation on this happy news.
 
 Doctor Hagerty

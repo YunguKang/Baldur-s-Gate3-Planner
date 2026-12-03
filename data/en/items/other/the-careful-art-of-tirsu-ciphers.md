@@ -19,12 +19,12 @@ uids:
 
 **The Careful Art of Tir'su Ciphers** enables the player to read slates enciphered to conceal their heretical contents
 
-This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circular runes and pictographs.
+This [stone disc](../../lore/githyanki-slates.md) is carved with circular runes and pictographs.
 
 ## Properties
 
-- [Slates](https://bg3.wiki/wiki/Slates)
-- Author: [Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+- [Slates](../../lore/slates.md)
+- Author: [Githyanki (faction)](../../lore/githyanki-faction.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,11 +32,11 @@ This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 
 ## Where to find
 
-- On the Third floor (bedroom) of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower), at X: -35 Y: -288
+- On the Third floor (bedroom) of the [Arcane Tower](../../locations/arcane-tower.md), at X: -35 Y: -288
 
 ## Usage
 
-- This book can be used to translate the first and third slates of [Orpheus, Prince of the Comet](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet), each of which advances [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus)
+- This book can be used to translate the first and third slates of [Orpheus, Prince of the Comet](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet), each of which advances [Discover the History of Prince Orpheus](../../quests/discover-the-history-of-prince-orpheus.md)
 
 ## Text
 
@@ -45,6 +45,6 @@ This [stone disc](https://bg3.wiki/wiki/Githyanki_Slates) is carved with circula
 ## Notes
 
 - See also:
-  - [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal)
-  - [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice)
-  - [Orpheus, Prince of the Comet, Part Three: Resurrection](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Three:_Resurrection)
+  - [Orpheus, Prince of the Comet, Part One: Betrayal](orpheus-prince-of-the-comet-part-one-betrayal.md)
+  - [Orpheus, Prince of the Comet, Part Two: Sacrifice](orpheus-prince-of-the-comet-part-two-sacrifice.md)
+  - [Orpheus, Prince of the Comet, Part Three: Resurrection](orpheus-prince-of-the-comet-part-three-resurrection.md)

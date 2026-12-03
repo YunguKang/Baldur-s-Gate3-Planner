@@ -18,13 +18,13 @@ uids:
 
 # Astarion's Underwear
 
-**Astarions's Underwear** is common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Astarions's Underwear** is common [Underwear](../../equipment/other/camp-clothing.md).
 
 Embroidered into the cloth: 'If you're reading this, you managed to bed or behead me. Either way, you got lucky.'
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ Embroidered into the cloth: 'If you're reading this, you managed to bed or behea
 
 ## Where to find
 
-- [Astarion's](https://bg3.wiki/wiki/Astarion) starting underwear
+- [Astarion's](../../creatures/astarion.md) starting underwear
 
 ## Notes
 

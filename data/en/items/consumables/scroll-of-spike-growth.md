@@ -18,11 +18,11 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-Scroll of Spike Growth is single-use scroll that allows the user to cast [Spike Growth](https://bg3.wiki/wiki/Spike_Growth) as an action.
+Scroll of Spike Growth is single-use scroll that allows the user to cast [Spike Growth](../../spells/level-2/spike-growth.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)

@@ -23,7 +23,7 @@ A well-worn collection of drinking songs, with lyrics and chords.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -73,7 +73,7 @@ Hey-eye-didle-eye-aye!
 
 *C*
 
-I met him in the [Elfsong](https://bg3.wiki/wiki/Elfsong_Tavern)
+I met him in the [Elfsong](../../locations/elfsong-tavern.md)
 
 *F | C*
 
@@ -115,7 +115,7 @@ Your eye falls upon one who won't glance back -
 
 *D | D7 | G*
 
-A pretty priest of [Tyr](https://bg3.wiki/wiki/Tyr).
+A pretty priest of [Tyr](../../creatures/tyr.md).
 
 *G | C | G*
 

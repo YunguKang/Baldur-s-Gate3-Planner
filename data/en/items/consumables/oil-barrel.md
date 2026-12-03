@@ -18,13 +18,13 @@ uids:
 
 # Oil Barrel
 
-**Oil Barrel** is a common [Consumable](https://bg3.wiki/wiki/Consumables) that can be [thrown](https://bg3.wiki/wiki/Thrown) and [explodes](https://bg3.wiki/wiki/Explosives) if ignited. It creates a flammable surface when broken.
+**Oil Barrel** is a common [Consumable](consumables.md) that can be [thrown](../../equipment/weapon-properties/thrown.md) and [explodes](explosives.md) if ignited. It creates a flammable surface when broken.
 
 Shiny black oil slowly seeps down the cracks in the wood.
 
 ## Properties
 
-- [Consumables](https://bg3.wiki/wiki/Consumables)
+- [Consumables](consumables.md)
 - Single Use
 - Rarity: Common
 - Weight: 40 kg (80 lb)
@@ -33,31 +33,31 @@ Shiny black oil slowly seeps down the cracks in the wood.
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action) - [Throw](https://bg3.wiki/wiki/Throw) a barrel
+[Action](../../core-rules/resources.md) - [Throw](../../features/actions/throw.md) a barrel
 
-- If broken, Creates area: [Oil](https://bg3.wiki/wiki/Oil)
+- If broken, Creates area: [Oil](../../core-rules/surfaces/oil.md)
 
 ## When ignited
 
-[Explosion](https://bg3.wiki/wiki/Explosion_(Oil_Barrel))
+[Explosion](../../features/actions/explosion-oil-barrel.md)
 
 The oil inside explodes when ignited, damaging everything in the vicinity.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
 - AoE: 6 m (20 ft) Radius
 - Pushes: 3 m (10 ft)
 
 ## Area: Oil
 
-**[Oil](https://bg3.wiki/wiki/Oil)**AoE: 6 m (20 ft) Radius Flammable. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Oil](../../core-rules/surfaces/oil.md)**AoE: 6 m (20 ft) Radius Flammable. Type: [Surface](../../core-rules/areas.md)
 
 ## Where to find
 
 - In various locations throughout the game, including:
-  - The [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
-  - [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), in the barn with [Salazon](https://bg3.wiki/wiki/Salazon)
-  - The [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost)
+  - The [Goblin Camp](../../locations/goblin-camp.md)
+  - [Waukeen's Rest](../../locations/waukeens-rest.md), in the barn with [Salazon](../../creatures/salazon.md)
+  - The [Selûnite Outpost](../../locations/selunite-outpost.md)
 
 ## Notes
 
-- The barrel explodes if broken from being thrown on to a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface, or if placed upon one.
+- The barrel explodes if broken from being thrown on to a [Fire](../../core-rules/surfaces/fire-surface.md) surface, or if placed upon one.

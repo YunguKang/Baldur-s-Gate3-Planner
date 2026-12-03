@@ -17,14 +17,14 @@ uids:
 
 # Battle Plans
 
-**Battle Plans** is a battle manual that has been edited by [Fig](https://bg3.wiki/wiki/Fig).
+**Battle Plans** is a battle manual that has been edited by [Fig](../../creatures/fig.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Fig](https://bg3.wiki/wiki/Fig)
+- [Books](../../lore/books.md)
+- Author: [Fig](../../creatures/fig.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -221 Y: -53
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -221 Y: -53
 
 ## Text
 
-[A yellowed manual outlining stuffy combat forms. Fig has added her own embellishments and looping, colourful drawings of her family members. One last entry stands out, an angry [face](https://bg3.wiki/wiki/Minsc) in a perfect circle shouting:]
+[A yellowed manual outlining stuffy combat forms. Fig has added her own embellishments and looping, colourful drawings of her family members. One last entry stands out, an angry [face](../../creatures/minsc.md) in a perfect circle shouting:]
 
-[GO FOR THE EYES](https://bg3.wiki/wiki/Boo)
+[GO FOR THE EYES](../../creatures/boo.md)

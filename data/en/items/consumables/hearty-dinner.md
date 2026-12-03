@@ -17,14 +17,14 @@ uids:
 
 # Hearty Dinner
 
-**Hearty Dinner** is a [consumable](https://bg3.wiki/wiki/Consumables) item that can be used as [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) to initiate [Long Rests](https://bg3.wiki/wiki/Long_Rest).
+**Hearty Dinner** is a [consumable](consumables.md) item that can be used as [Camp Supplies](camp-supplies.md) to initiate [Long Rests](../../core-rules/resting.md).
 
 A traditional meal: potato, vegetables, and two different meats.
 
 ## Properties
 
-- [Food](https://bg3.wiki/wiki/Camp_Supplies#Food)
-- [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies): 15
+- [Food](camp-supplies.md)
+- [Camp Supplies](camp-supplies.md): 15
 - Single Use
 - Rarity: Common
 - Weight: 1 kg (2 lb)
@@ -33,4 +33,4 @@ A traditional meal: potato, vegetables, and two different meats.
 
 ## Where to find
 
-Found in various locations throughout the world either as loot or sold by [Traders](https://bg3.wiki/wiki/Traders)
+Found in various locations throughout the world either as loot or sold by [Traders](../../core-rules/traders.md)

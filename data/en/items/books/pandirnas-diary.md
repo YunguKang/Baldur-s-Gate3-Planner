@@ -17,14 +17,14 @@ uids:
 
 # Pandirna's Diary
 
-**Pandirna's Diary** is the personal diary of [Pandirna](https://bg3.wiki/wiki/Pandirna), lamenting the death of her wife Almara.
+**Pandirna's Diary** is the personal diary of [Pandirna](../../creatures/pandirna.md), lamenting the death of her wife Almara.
 
 A description of Pandirna's daily life, addressed to her wife.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Pandirna](https://bg3.wiki/wiki/Pandirna)
+- [Books](../../lore/books.md)
+- Author: [Pandirna](../../creatures/pandirna.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ A description of Pandirna's daily life, addressed to her wife.
 
 ## Where to find
 
-- Carried by [Pandirna](https://bg3.wiki/wiki/Pandirna)
+- Carried by [Pandirna](../../creatures/pandirna.md)
 
 ## Text
 

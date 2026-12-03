@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Wall of Ice
 
-A Scroll of Wall of Ice is a single-use scroll that allows the user to cast [Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice) as an action.
+A Scroll of Wall of Ice is a single-use scroll that allows the user to cast [Wall of Ice](../../spells/level-6/wall-of-ice.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Very rare
 - Weight: 0.02 kg (0.04 lb)

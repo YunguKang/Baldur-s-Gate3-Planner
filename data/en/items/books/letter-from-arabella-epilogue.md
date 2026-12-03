@@ -17,16 +17,16 @@ uids:
 
 # Letter from Arabella (Epilogue)
 
-> Not to be confused with [Letter from Arabella (Camp)](https://bg3.wiki/wiki/Letter_from_Arabella_(Camp))
+> Not to be confused with [Letter from Arabella (Camp)](letter-from-arabella-camp.md)
 
-**Letter from Arabella** is is one of the letters the player character can receive in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+**Letter from Arabella** is is one of the letters the player character can receive in the [Epilogue](../../quests/acts/epilogue.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Arabella](https://bg3.wiki/wiki/Arabella)
+- [Notes](../../lore/notes.md)
+- Author: [Arabella](../../creatures/arabella.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -34,7 +34,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Within the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
+- Within the [Chest of Grateful Words](../other/chest-of-grateful-words.md)
 
 ## Text
 
@@ -51,7 +51,7 @@ I'll let you know how it goes.
 ## Notes
 
 - Contingent on Arabella:
-  - being encountered in [Act Three](https://bg3.wiki/wiki/Act_Three)
-  - receiving encouragement from [Withers](https://bg3.wiki/wiki/Withers) to explore the Weave
+  - being encountered in [Act Three](../../quests/acts/act-three.md)
+  - receiving encouragement from [Withers](../../creatures/withers.md) to explore the Weave
   - surviving Act Three
-- The term *"Beard Man"* likely refers to [Elminster](https://bg3.wiki/wiki/Elminster)
+- The term *"Beard Man"* likely refers to [Elminster](../../creatures/elminster.md)

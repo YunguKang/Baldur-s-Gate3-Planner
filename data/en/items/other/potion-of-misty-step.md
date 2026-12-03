@@ -22,11 +22,11 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Potion of Misty Step** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item.
+**Potion of Misty Step** is a common [Miscellaneous](miscellaneous.md) item.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -34,7 +34,7 @@ uids:
 
 ## Where to find
 
-On a table in the main room of [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) at X: -19 Y: -90
+On a table in the main room of [Ramazith's Tower](../../locations/ramaziths-tower.md) at X: -19 Y: -90
 
 ## Notes
 

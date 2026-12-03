@@ -19,14 +19,14 @@ uids:
 
 > See also: [Research Notes (disambiguation)](https://bg3.wiki/wiki/Research_Notes_(disambiguation))
 
-**Research Notes** are the personal ruminations of [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Research Notes** are the personal ruminations of [Balthazar](../../creatures/balthazar.md).
 
 The private research notes of one Disciple Balthazar.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Books](../../lore/books.md)
+- Author: [Balthazar](../../creatures/balthazar.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -34,14 +34,14 @@ The private research notes of one Disciple Balthazar.
 
 ## Where to find
 
-- In [Balthazar's Chambers](https://bg3.wiki/wiki/Moonrise_Towers#Balthazar's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -154 Y: -170
+- In [Balthazar's Chambers](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -154 Y: -170
 
 ## Text
 
-I have redirected some materials from [beneath the tower](https://bg3.wiki/wiki/Oubliette).
+I have redirected some materials from [beneath the tower](../../locations/oubliette.md).
 
-I planned to simply raise what forces I need inside the mausoleum itself, but the [General](https://bg3.wiki/wiki/Ketheric_Thorm) prefers that no more of his family crypts be disturbed.
+I planned to simply raise what forces I need inside the mausoleum itself, but the [General](../../creatures/ketheric-thorm.md) prefers that no more of his family crypts be disturbed.
 
-Even so, I may have no choice. The temple will not surrender the [Nightsong](https://bg3.wiki/wiki/Aylin) easily - and the General's invulnerability depends on it.
+Even so, I may have no choice. The temple will not surrender the [Nightsong](../../creatures/aylin.md) easily - and the General's invulnerability depends on it.
 
-I am sure he will forgive a little transgression if it frees the army to move on [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) at last.
+I am sure he will forgive a little transgression if it frees the army to move on [Baldur's Gate](../../locations/baldurs-gate.md) at last.

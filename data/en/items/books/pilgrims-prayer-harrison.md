@@ -17,15 +17,15 @@ uids:
 
 # Pilgrim's Prayer (Harrison)
 
-> Not to be confused with [Pilgrim's Prayer (Woman)](https://bg3.wiki/wiki/Pilgrim%27s_Prayer_(Woman))
+> Not to be confused with [Pilgrim's Prayer (Woman)](pilgrims-prayer-woman.md)
 
-**Pilgrim's Prayer** is written to [Lathander](https://bg3.wiki/wiki/Lathander) by Harrison Fields.
+**Pilgrim's Prayer** is written to [Lathander](../../creatures/lathander.md) by Harrison Fields.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: Harrison Fields
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -34,7 +34,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On an altar in the wilderness of [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) X: -17 Y: 24
+- On an altar in the wilderness of [Rosymorn Monastery](../../locations/rosymorn-monastery.md) X: -17 Y: 24
 
 ## Text
 

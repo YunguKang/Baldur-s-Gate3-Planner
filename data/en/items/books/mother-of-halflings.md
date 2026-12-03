@@ -14,13 +14,13 @@ wiki_categories:
 
 # Mother of Halflings
 
-**Mother of Halflings** is a book of short stories on the deity [Yondalla](https://bg3.wiki/wiki/Yondalla).
+**Mother of Halflings** is a book of short stories on the deity [Yondalla](../../lore/deities.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -28,8 +28,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a cupboard in an abandoned house in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 33 Y: -59
-- In the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 105 Y: -28
+- In a cupboard in an abandoned house in [Rivington](../../locations/rivington.md) at X: 33 Y: -59
+- In the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) at X: 105 Y: -28
 
 ## Text
 

@@ -17,14 +17,14 @@ uids:
 
 # Isobel's Diary
 
-**Isobel's Diary** belongs to [Isobel](https://bg3.wiki/wiki/Isobel).
+**Isobel's Diary** belongs to [Isobel](../../creatures/isobel.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Isobel](https://bg3.wiki/wiki/Isobel)
+- [Books](../../lore/books.md)
+- Author: [Isobel](../../creatures/isobel.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,8 +32,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a desk in Isobel's room at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -70 Y: 162
+- On a desk in Isobel's room at the [Last Light Inn](../../locations/last-light-inn.md) at X: -70 Y: 162
 
 ## Text
 
-Ever since I returned, there's been a filth in me. I feel it in my very lungs. I cannot get it out - it will never out, this death that reeks within me. There are some things even the [Moonmaiden](https://bg3.wiki/wiki/Sel%C3%BBne) cannot heal. There are some things she would never accept in her devoted. I should never have come back.
+Ever since I returned, there's been a filth in me. I feel it in my very lungs. I cannot get it out - it will never out, this death that reeks within me. There are some things even the [Moonmaiden](../../creatures/selune.md) cannot heal. There are some things she would never accept in her devoted. I should never have come back.

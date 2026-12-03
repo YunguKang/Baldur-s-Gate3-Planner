@@ -17,14 +17,14 @@ uids:
 
 # Harper Report: No Leads
 
-**Harper Report: No Leads** is a letter written to [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Harper Report: No Leads** is a letter written to [Jaheira](../../creatures/jaheira.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Harpers](https://bg3.wiki/wiki/Harpers)
+- [Notes](../../lore/notes.md)
+- Author: [Harpers](../../lore/harpers.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) at X: -208 Y: -50
+- In [Elerrathin's Home](../../locations/elerrathins-home.md) at X: -208 Y: -50
 
 ## Text
 
-[High Harper](https://bg3.wiki/wiki/Jaheira),
+[High Harper](../../creatures/jaheira.md),
 
-I'm sorry to report that we've had no leads on the [boy's](https://bg3.wiki/wiki/Tate) parents. If they were indeed among the first taken by the cult, then their trail has long gone cold. It's a grim thought, but perhaps they were deemed 'unworthy' of ascending, and sent to serve the cult's purpose in some other way.
+I'm sorry to report that we've had no leads on the [boy's](../../creatures/tate.md) parents. If they were indeed among the first taken by the cult, then their trail has long gone cold. It's a grim thought, but perhaps they were deemed 'unworthy' of ascending, and sent to serve the cult's purpose in some other way.
 
 I hope he's settling in there - it may well be he has nowhere else to go.

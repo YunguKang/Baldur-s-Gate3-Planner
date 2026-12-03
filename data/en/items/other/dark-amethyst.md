@@ -33,7 +33,7 @@ You can't shake the feeling that darkness seeps out of this heavy, orb-like ston
 ## Where to find
 
 - On the ground in the [Whispering Depths](../../locations/whispering-depths.md) beneath the [Blighted Village](../../meta/blighted-village.md), at X: -565 Y: -355 (near the [Phase Spider Matriarch](../../creatures/phase-spider-matriarch.md))
-- On a desk at X: -1504 Y: -125 in the basement of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion) in Act Three (if missed in the Whispering Depths)
+- On a desk at X: -1504 Y: -125 in the basement of [Philgrave's Mansion](../../locations/philgraves-mansion.md) in Act Three (if missed in the Whispering Depths)
 
 ## Usage
 

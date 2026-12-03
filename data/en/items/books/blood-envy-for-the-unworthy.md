@@ -17,14 +17,14 @@ uids:
 
 # Blood-Envy for the Unworthy
 
-**Blood-Envy for the Unworthy** contains [Orin's](https://bg3.wiki/wiki/Orin) thoughts on her [sibling](https://bg3.wiki/wiki/The_Dark_Urge).
+**Blood-Envy for the Unworthy** contains [Orin's](../../creatures/orin.md) thoughts on her [sibling](../../creatures/the-dark-urge-origin.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Orin](https://bg3.wiki/wiki/Orin)
+- [Books](../../lore/books.md)
+- Author: [Orin](../../creatures/orin.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,16 +32,16 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In a locked [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest) in [The Chosen's Room](https://bg3.wiki/wiki/Bhaal_Temple#The_Chosen's_Room) X: 107 Y: 1009
+- In a locked [Wooden Chest](../other/wooden-chest.md) in [The Chosen's Room](../../locations/bhaal-temple.md) X: 107 Y: 1009
 
 ## Text
 
-Oh, [my stupid slaughter kin](https://bg3.wiki/wiki/Fallen_Bhaalspawn). How many thousands will you mutilate before you learn to make their blood spill worthy of Father's altar? You deceive your god with these mindless flayings, and our temple, no *my* temple, decays because of it.
+Oh, [my stupid slaughter kin](../../creatures/fallen-bhaalspawn.md). How many thousands will you mutilate before you learn to make their blood spill worthy of Father's altar? You deceive your god with these mindless flayings, and our temple, no *my* temple, decays because of it.
 
-It can't be so. It mustn't be so. The favourite of [Bhaal](https://bg3.wiki/wiki/Bhaal) must be one worthy of his name. One who serves him, and only him.
+It can't be so. It mustn't be so. The favourite of [Bhaal](../../creatures/bhaal.md) must be one worthy of his name. One who serves him, and only him.
 
 If you insist on shouldering the yoke of these other so-called Chosen, then I will craft you a better one. A worm, to make you mindless as the altar-meat you butcher. And I will restore this temple in Bhaal's true image. A glorious vision, built atop your festering corpse.
 
 ## Notes
 
-- The chest can be opened with [Orin's Chest Key](https://bg3.wiki/wiki/Orin%27s_Chest_Key).
+- The chest can be opened with [Orin's Chest Key](../other/orins-chest-key.md).

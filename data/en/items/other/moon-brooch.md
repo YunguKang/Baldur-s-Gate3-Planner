@@ -17,13 +17,13 @@ uids:
 
 # Moon Brooch
 
-A **Moon Brooch** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous#Clutter) Item.
+A **Moon Brooch** is a common [Miscellaneous](miscellaneous.md) Item.
 
 This brooch of sculpted gold bears the sigil of Selûne - the waxing moon.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ This brooch of sculpted gold bears the sigil of Selûne - the waxing moon.
 
 ## Where to find
 
-- Resting upon the Altar to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) within the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) in the [Lower City](https://bg3.wiki/wiki/Lower_City) X: 101 Y: -28
+- Resting upon the Altar to [Selûne](../../creatures/selune.md) within the [Stormshore Tabernacle](../../locations/stormshore-tabernacle.md) in the [Lower City](../../locations/lower-city.md) X: 101 Y: -28

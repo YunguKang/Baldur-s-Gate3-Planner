@@ -17,13 +17,13 @@ uids:
 
 # Anonymous letter (Sword Coast Couriers)
 
-**Anonymous letter** is written to and from an unknown person. This note can be found in a bundle of letters related to the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters).
+**Anonymous letter** is written to and from an unknown person. This note can be found in a bundle of letters related to the quest [Find the Missing Letters](../../quests/find-the-missing-letters.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -32,7 +32,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Inside a [Bundle of Letters (envelope)](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope)) on the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: -45 Y: -4
+- Inside a [Bundle of Letters (envelope)](bundle-of-letters-envelope.md) on the roof of the [Open Hand Temple](../../locations/open-hand-temple.md) at X: -45 Y: -4
 
 ## Text
 
@@ -41,5 +41,5 @@ A plain, unadorned note.
 ## Notes
 
 - See also:
-  - [Letter about Taxes](https://bg3.wiki/wiki/Letter_about_Taxes)
-  - [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
+  - [Letter about Taxes](letter-about-taxes.md)
+  - [Postmaster Shipment Enquiry](postmaster-shipment-enquiry.md)

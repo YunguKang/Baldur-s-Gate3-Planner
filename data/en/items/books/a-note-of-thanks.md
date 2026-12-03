@@ -17,14 +17,14 @@ uids:
 
 # A Note of Thanks
 
-**A Note of Thanks** is a letter written to the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) by Blurg.
+**A Note of Thanks** is a letter written to the [Society of Brilliance](../../lore/society-of-brilliance.md) by Blurg.
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Blurg](https://bg3.wiki/wiki/Blurg)
+- [Notes](../../lore/notes.md)
+- Author: [Blurg](../../creatures/blurg.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -38,7 +38,7 @@ A plain, unadorned note.
 
 To our esteemed colleague of the Society,
 
-Your invitation to present our work at The Lodge was gratefully received. A full response will be forthcoming, once I have had the opportunity to consult with my colleague, [Omeluum](https://bg3.wiki/wiki/Omeluum). In the meantime, please consider this note a tentative acceptance, with thanks for your interest. I look forward to speaking in person, soon.
+Your invitation to present our work at The Lodge was gratefully received. A full response will be forthcoming, once I have had the opportunity to consult with my colleague, [Omeluum](../../creatures/omeluum.md). In the meantime, please consider this note a tentative acceptance, with thanks for your interest. I look forward to speaking in person, soon.
 
 Kind Regards,
 

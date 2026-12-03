@@ -52,7 +52,7 @@ uids:
 
 # Tasteful Boots
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -66,7 +66,7 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by a [Custom character](https://bg3.wiki/wiki/Custom) or the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))
+- Starting clothing worn by a [Custom character](../../character-creation/origins.md) or the [Dark Urge](../../creatures/the-dark-urge-origin.md)
 
 ## Notes
 
@@ -74,7 +74,7 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Astarion](https://bg3.wiki/wiki/Astarion).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Astarion](../../creatures/astarion.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -88,11 +88,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Astarion](https://bg3.wiki/wiki/Astarion)
+- Starting clothing worn by [Astarion](../../creatures/astarion.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Gale](https://bg3.wiki/wiki/Gale).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Gale](../../creatures/gale.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -106,11 +106,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Gale](https://bg3.wiki/wiki/Gale)
+- Starting clothing worn by [Gale](../../creatures/gale.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Halsin](https://bg3.wiki/wiki/Halsin).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Halsin](../../creatures/halsin.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -124,11 +124,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Halsin](https://bg3.wiki/wiki/Halsin)
+- Starting clothing worn by [Halsin](../../creatures/halsin.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Jaheira](https://bg3.wiki/wiki/Jaheira).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Jaheira](../../creatures/jaheira.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -142,11 +142,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Jaheira](https://bg3.wiki/wiki/Jaheira)
+- Starting clothing worn by [Jaheira](../../creatures/jaheira.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Karlach](https://bg3.wiki/wiki/Karlach).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Karlach](../../creatures/karlach.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -160,11 +160,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Karlach](https://bg3.wiki/wiki/Karlach)
+- Starting clothing worn by [Karlach](../../creatures/karlach.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Minsc](https://bg3.wiki/wiki/Minsc).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Minsc](../../creatures/minsc.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -178,11 +178,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Minsc](https://bg3.wiki/wiki/Minsc)
+- Starting clothing worn by [Minsc](../../creatures/minsc.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Minthara](https://bg3.wiki/wiki/Minthara).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Minthara](../../creatures/minthara.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -196,11 +196,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Minthara](https://bg3.wiki/wiki/Minthara)
+- Starting clothing worn by [Minthara](../../creatures/minthara.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) unique to [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) unique to [Shadowheart](../../creatures/shadowheart.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -214,11 +214,11 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
+- Starting clothing worn by [Shadowheart](../../creatures/shadowheart.md)
 
 # Variant
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes) worn by [Wyll](https://bg3.wiki/wiki/Wyll) and [Lae'zel](https://bg3.wiki/wiki/Lae%27zel).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md) worn by [Wyll](../../creatures/wyll.md) and [Lae'zel](../../creatures/laezel.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 
@@ -232,7 +232,7 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 
 ## Where to find
 
-- Starting clothing worn by [Wyll](https://bg3.wiki/wiki/Wyll) and [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+- Starting clothing worn by [Wyll](../../creatures/wyll.md) and [Lae'zel](../../creatures/laezel.md)
 
 ## Notes
 
@@ -243,7 +243,7 @@ Made of tough, well-worn leather, these boots have survived years of use, and ca
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Tasteful Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Tasteful Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Made of tough, well-worn leather, these boots have survived years of use, and can survive many more.
 

@@ -18,13 +18,13 @@ uids:
 
 # Periwinkle Undergarments
 
-**Periwinkle Undergarments** are common [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear).
+**Periwinkle Undergarments** are common [Underwear](../../equipment/other/camp-clothing.md).
 
 This charming piece's hue reminds of the flower often sprouting from anonymous graves.
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp

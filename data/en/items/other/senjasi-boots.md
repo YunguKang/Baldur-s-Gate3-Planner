@@ -18,7 +18,7 @@ uids:
 
 # Senja'si Boots
 
-**Senja'si Boots** is a common pair of [Camp Shoes](https://bg3.wiki/wiki/Camp_Clothing#Camp_Shoes).
+**Senja'si Boots** is a common pair of [Camp Shoes](../../equipment/other/camp-clothing.md).
 
 Lavishly decorated by M'Lar of the Comet with stolen metal filigree and pilfered rubies.
 
@@ -32,7 +32,7 @@ Lavishly decorated by M'Lar of the Comet with stolen metal filigree and pilfered
 
 ## Where to find
 
-- Available only to [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) in the [epilogue](https://bg3.wiki/wiki/Epilogue) if she does not stay in Faerûn
+- Available only to [Lae'zel](../../creatures/laezel.md) in the [epilogue](../../quests/acts/epilogue.md) if she does not stay in Faerûn
 
 ## Notes
 

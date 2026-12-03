@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Dimension Door
 
-Scroll of Dimension Door is a [Scroll](https://bg3.wiki/wiki/Scroll) that allows the user to cast [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) as an action.
+Scroll of Dimension Door is a [Scroll](../../disambiguation/scroll.md) that allows the user to cast [Dimension Door](../../spells/level-4/dimension-door.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.02 kg (0.04 lb)
@@ -31,7 +31,7 @@ Scroll of Dimension Door is a [Scroll](https://bg3.wiki/wiki/Scroll) that allows
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
 - Teleport yourself and up to one adjacent ally to a place you can see. The ally cannot be larger than [Medium](https://bg3.wiki/wiki/Creature_Size).
   - Melee: 1.5 m (5 ft) Caster distance to ally.

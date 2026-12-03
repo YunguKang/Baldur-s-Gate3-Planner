@@ -19,7 +19,7 @@ uids:
 
 Per-weight, gold is almost certainly the most [Valuable Item](valuables.md) that can be easily acquired. Universally accepted by [Traders](../../core-rules/traders.md).
 
-You can find a dozen different currencies in [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), but everyone accepts gold.
+You can find a dozen different currencies in [Faerûn](../../locations/faerun.md), but everyone accepts gold.
 
 ## Properties
 

@@ -23,8 +23,8 @@ A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives)
+- [Notes](../../lore/notes.md)
+- Author: [Hahns Rives](../../creatures/hahns-rives.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the lab level of [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry)
+- On the lab level of [Steel Watch Foundry](../../locations/steel-watch-foundry.md)
 
 ## Text
 
-I am pleased to report that we have sourced a vessel and pilot to transport the hostages to the Iron Throne. [Redhammer](https://bg3.wiki/wiki/Redhammer) is a godless fool, but his love of gold outweighs any moral qualms he might have - he will do for now.
+I am pleased to report that we have sourced a vessel and pilot to transport the hostages to the Iron Throne. [Redhammer](../../creatures/redhammer.md) is a godless fool, but his love of gold outweighs any moral qualms he might have - he will do for now.
 
-[Black Gauntlet](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane) Hahns Rives
+[Black Gauntlet](../../creatures/black-gauntlet-of-bane.md) Hahns Rives

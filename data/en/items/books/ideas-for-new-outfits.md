@@ -17,14 +17,14 @@ uids:
 
 # Ideas for New Outfits
 
-**Ideas for New Outfits** is a book containing ideas for clothing designs. The writer is likely [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood), owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms).
+**Ideas for New Outfits** is a book containing ideas for clothing designs. The writer is likely [Carmen Pennygood](../../creatures/carmen-pennygood.md), owner of [Carm's Garms](../../locations/carms-garms.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Carmen Pennygood](https://bg3.wiki/wiki/Carmen_Pennygood)
+- [Books](../../lore/books.md)
+- Author: [Carmen Pennygood](../../creatures/carmen-pennygood.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms) at [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) at X: 25 Y: 144
+- In [Carm's Garms](../../locations/carms-garms.md) at [Wyrm's Crossing](../../locations/wyrms-crossing.md) at X: 25 Y: 144
 
 ## Text
 

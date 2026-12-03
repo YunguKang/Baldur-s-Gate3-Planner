@@ -34,5 +34,5 @@ Even glazed over in death, the eye's colour is vibrant and menacing.
 
 - Sold by:
   - [Mystic Carrion](../../creatures/mystic-carrion.md)
-  - [Popper](https://bg3.wiki/wiki/Popper)
+  - [Popper](../../creatures/popper.md)
   - [Stylin' Horst](../../creatures/horst.md)

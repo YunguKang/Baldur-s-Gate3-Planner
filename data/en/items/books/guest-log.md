@@ -17,13 +17,13 @@ uids:
 
 # Guest Log
 
-**Guest Log** is a list of visitors who arrived at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+**Guest Log** is a list of visitors who arrived at [Last Light Inn](../../locations/last-light-inn.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -31,7 +31,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -54 Y: 149
+- On a table in the [Last Light Inn](../../locations/last-light-inn.md) at X: -54 Y: 149
 
 ## Text
 
@@ -45,7 +45,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 - Elo Uhur
 
-- [Boo](https://bg3.wiki/wiki/Boo) and [friend](https://bg3.wiki/wiki/Minsc)
+- [Boo](../../creatures/boo.md) and [friend](../../creatures/minsc.md)
 
 - The mysterious Mr. Plack
 
@@ -59,4 +59,4 @@ This book is redolent with the enticing smell of paper and ink.
 
 - Grayce and Dillon Cohf
 
-- [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh)
+- [Art Cullagh](../../creatures/art-cullagh.md)

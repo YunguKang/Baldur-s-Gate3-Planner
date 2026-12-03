@@ -34,11 +34,11 @@ In between the rust and dents, the chipped paint of a wyrm in flight is barely v
 ### Effect
 
 - Spawns two or three [Mind Flayer Parasite Specimens](mind-flayer-parasite-specimen.md) when picked up or destroyed (see notes).
-- When thrown or destroyed, the barrel [explodes](https://bg3.wiki/wiki/Explosives) creating a [caustic brine](https://bg3.wiki/wiki/Caustic_Brine) surface.
+- When thrown or destroyed, the barrel [explodes](explosives.md) creating a [caustic brine](../../core-rules/surfaces/caustic-brine.md) surface.
 
 ## Area: Caustic Brine
 
-**[Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine)**AoE: 6 m (20 ft) Radius A pungent odour and acidic heat rise from this peculiar liquid. Deals 1d4 [Acid](../../core-rules/damage-types/acid.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Caustic Brine **[Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition))**Duration: Whilst on surface • Takes 1d4 [Acid](../../core-rules/damage-types/acid.md) damage per turn.
+**[Caustic Brine](../../core-rules/surfaces/caustic-brine.md)**AoE: 6 m (20 ft) Radius A pungent odour and acidic heat rise from this peculiar liquid. Deals 1d4 [Acid](../../core-rules/damage-types/acid.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Caustic Brine **[Caustic Brine](../../conditions/caustic-brine-condition.md)**Duration: Whilst on surface • Takes 1d4 [Acid](../../core-rules/damage-types/acid.md) damage per turn.
 
 ## Where to find
 
@@ -46,7 +46,7 @@ In between the rust and dents, the chipped paint of a wyrm in flight is barely v
 
 ## Notes
 
-- When this item is destroyed, it explodes and creates a [caustic brine](https://bg3.wiki/wiki/Caustic_Brine) surface and leaves behind three dead [Mind Flayer Tadpoles](https://bg3.wiki/wiki/Mind_Flayer_Tadpole_(Creature)).
+- When this item is destroyed, it explodes and creates a [caustic brine](../../core-rules/surfaces/caustic-brine.md) surface and leaves behind three dead [Mind Flayer Tadpoles](https://bg3.wiki/wiki/Mind_Flayer_Tadpole_(Creature)).
 - Picking this item up automatically adds two [Mind Flayer Parasite Specimens](mind-flayer-parasite-specimen.md)
 - If the crate is not picked up before being destroyed (or was picked up by a party member who has not yet consumed their first tadpole), it also leaves two [Mind Flayer Parasite Specimens](mind-flayer-parasite-specimen.md).
 - If it does not come in contact with fire, one additional living [Mind Flayer Tadpole](../../creatures/mind-flayer-tadpole.md) scurries away; killing it grants 110 exp.

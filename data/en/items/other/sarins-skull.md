@@ -18,13 +18,13 @@ uids:
 
 # Sarin's Skull
 
-Sarin's Skull is a [quest](https://bg3.wiki/wiki/Quest) item.
+Sarin's Skull is a [quest](../../quests/quests.md) item.
 
 This skull was not subject to decay, but stripped clean of flesh entirely. Only the faintest of scorch-marks mar the otherwise gleaming bone: a sign of great care, or perhaps even reverence.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Story Item
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp
@@ -32,8 +32,8 @@ This skull was not subject to decay, but stripped clean of flesh entirely. Only 
 
 ## Where to find
 
-- In a pouch, in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), behind [Voiceless Penitent Bareki](https://bg3.wiki/wiki/Bareki) at X: -156 Y: 946
+- In a pouch, in the [Undercity Ruins](../../locations/undercity-ruins.md), behind [Voiceless Penitent Bareki](../../creatures/bareki.md) at X: -156 Y: 946
 
 ## Usage
 
-- This skull can be [attached](https://bg3.wiki/wiki/Combining) to [Sarin's](https://bg3.wiki/wiki/Sarin) skeleton inside the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+- This skull can be [attached](../../core-rules/combining.md) to [Sarin's](../../creatures/sarin.md) skeleton inside the [Lower City Sewers](../../locations/lower-city-sewers.md).

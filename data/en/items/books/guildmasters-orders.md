@@ -17,14 +17,14 @@ uids:
 
 # Guildmaster's Orders
 
-**Guildmaster's Orders** is a note containing orders for [Farlin](https://bg3.wiki/wiki/Farlin).
+**Guildmaster's Orders** is a note containing orders for [Farlin](../../creatures/farlin.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [The Guild](https://bg3.wiki/wiki/The_Guild)
+- [Notes](../../lore/notes.md)
+- Author: [The Guild](../../lore/the-guild.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Farlin](https://bg3.wiki/wiki/Farlin) at the [Western Beach](https://bg3.wiki/wiki/Western_Beach)
+- Carried by [Farlin](../../creatures/farlin.md) at the [Western Beach](../../locations/western-beach.md)
 
 ## Text
 
-[Nine-Fingers](https://bg3.wiki/wiki/Nine-Fingers_Keene) ain't backing down. [Stone Lord's](https://bg3.wiki/wiki/Minsc) pushing in on our enterprise, so she wants to push back on his.
+[Nine-Fingers](../../creatures/nine-fingers-keene.md) ain't backing down. [Stone Lord's](../../creatures/minsc.md) pushing in on our enterprise, so she wants to push back on his.
 
 Find out just why this fresh-faced shithead is so keen to clear a landing spot for the cult's ships.

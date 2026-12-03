@@ -18,13 +18,13 @@ uids:
 
 # Karlach's Underwear
 
-**Karlach's Underwear** is the default [Underwear](https://bg3.wiki/wiki/Camp_Clothing#Underwear) for [Karlach](https://bg3.wiki/wiki/Karlach).
+**Karlach's Underwear** is the default [Underwear](../../equipment/other/camp-clothing.md) for [Karlach](../../creatures/karlach.md).
 
 How do these not burn off?
 
 ## Properties
 
-- [Underwear](https://bg3.wiki/wiki/Underwear)
+- [Underwear](underwear.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 6 gp
@@ -32,7 +32,7 @@ How do these not burn off?
 
 ## Where to find
 
-- [Karlach's](https://bg3.wiki/wiki/Karlach) starting underwear
+- [Karlach's](../../creatures/karlach.md) starting underwear
 
 ## Notes
 

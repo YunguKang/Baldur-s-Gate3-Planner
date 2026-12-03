@@ -22,13 +22,13 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-Elixir of Thunder Resistance is a common [Elixir](https://bg3.wiki/wiki/Elixirs) that grants [Thunder](https://bg3.wiki/wiki/Thunder) [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) when consumed.
+Elixir of Thunder Resistance is a common [Elixir](elixirs.md) that grants [Thunder](../../core-rules/damage-types/thunder.md) [Resistance](../../core-rules/damage.md) when consumed.
 
 Despite its reputation as a chalky and unappetising brew, a pleasing effervescence makes this potion easy to drink.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
@@ -37,20 +37,20 @@ Despite its reputation as a chalky and unappetising brew, a pleasing effervescen
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Consume the elixir to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Consume the elixir to gain [resistance](../../core-rules/resistances.md) to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 - Replaces effects of other elixirs when drunk.
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- [Throw](https://bg3.wiki/wiki/Throw) the potion to grant [resistance](https://bg3.wiki/wiki/Resistance) to [Thunder](https://bg3.wiki/wiki/Thunder) damage for all creatures in a small 1 m (3 ft) radius.
+- [Throw](../../features/actions/throw.md) the potion to grant [resistance](../../core-rules/resistances.md) to [Thunder](../../core-rules/damage-types/thunder.md) damage for all creatures in a small 1 m (3 ft) radius.
 - Replaces effects of other elixirs when applied this way as well.
 
 ## Condition: Thunder Resistance
 
-**[Thunder Resistance](https://bg3.wiki/wiki/Thunder_Resistance)**
+**[Thunder Resistance](../../conditions/thunder-resistance.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- [Resistant](../../core-rules/resistances.md) to [Thunder](../../core-rules/damage-types/thunder.md) damage.

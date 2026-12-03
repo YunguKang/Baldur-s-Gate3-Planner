@@ -17,13 +17,13 @@ uids:
 
 # Spoiled Cabbage
 
-**Spoiled Cabbage** is a [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) item that serves no purpose.
+**Spoiled Cabbage** is a [miscellaneous](miscellaneous.md) item that serves no purpose.
 
 It's certainly possible that there are sadder things than decimated cabbage. It's just that, looking at the bruised leaves adrip with still-warm manure, one finds it difficult to remember what they might be exactly.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 1 gp
@@ -31,4 +31,4 @@ It's certainly possible that there are sadder things than decimated cabbage. It'
 
 ## Where to find
 
-Found next to [Loryss](https://bg3.wiki/wiki/Loryss) a cabbage vendor in the Lower City.
+Found next to [Loryss](../../creatures/loryss.md) a cabbage vendor in the Lower City.

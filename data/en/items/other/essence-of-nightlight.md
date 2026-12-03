@@ -19,7 +19,7 @@ uids:
 
 **Essence of Nightlight** is an [Alchemical Extraction](../../core-rules/alchemy.md). It can be combined with any [Suspension](../../core-rules/alchemy.md) to create a [Hearthlight Bomb](../consumables/hearthlight-bomb.md).
 
-In his troubled [Underdark](../../locations/underdark.md) days, the drow with the heart of gold, [Drizzt Do'Urden](https://bg3.wiki/wiki/Drizzt_Do'Urden), often purified nightlight to draw out its luminance. By its light his face was pensive, thoughtful, and too-wise.
+In his troubled [Underdark](../../locations/underdark.md) days, the drow with the heart of gold, [Drizzt Do'Urden](../../characters/drizzt-dourden.md), often purified nightlight to draw out its luminance. By its light his face was pensive, thoughtful, and too-wise.
 
 ## Properties
 

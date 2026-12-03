@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Feather Fall
 
-**Scroll of Feather Fall** is a single-use [scroll](https://bg3.wiki/wiki/Scrolls) that allows the user to cast [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) as a bonus action.
+**Scroll of Feather Fall** is a single-use [scroll](scrolls.md) that allows the user to cast [Feather Fall](../../spells/level-1/feather-fall.md) as a bonus action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,22 +31,22 @@ uids:
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- Grants [Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))
+- Grants [Feather Fall](../../conditions/feather-fall-condition.md)
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
 ## Condition: Feather Fall
 
-**[Feather Fall](https://bg3.wiki/wiki/Feather_Fall_(condition))**
+**[Feather Fall](../../conditions/feather-fall-condition.md)**
 
 Duration: 10 turns
 
-- Rate of falling is slowed, granting [Immunity](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- Rate of falling is slowed, granting [Immunity](../../core-rules/damage.md) to [Falling damage](../../core-rules/falling-damage.md).
 
 ## Where to find
 
 - Sold by traders, found in containers, and carried by enemies
-- In the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) at X: -666 Y: -356 on the table
-- In [Baelen's Pack](https://bg3.wiki/wiki/Baelen%27s_Pack) in the [Underdark](https://bg3.wiki/wiki/Underdark)
+- In the [Apothecary's Cellar](../../locations/apothecarys-cellar.md) at X: -666 Y: -356 on the table
+- In [Baelen's Pack](../other/baelens-pack.md) in the [Underdark](../../locations/underdark.md)

@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Aid
 
-**Scroll of Aid** is a single-use scroll that allows the user to cast [Aid](https://bg3.wiki/wiki/Aid) as an action.
+**Scroll of Aid** is a single-use scroll that allows the user to cast [Aid](../../spells/level-2/aid.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Common
 - Weight: 0.02 kg (0.04 lb)
@@ -31,27 +31,27 @@ uids:
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Restores 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) and grants [Aid](https://bg3.wiki/wiki/Aid_(condition))
+- Restores 5 [Hit Points](../../core-rules/hit-points.md) and grants [Aid](../../conditions/aid-condition.md)
   - Range: Self
   - AoE: 9 m (30 ft) Radius
 
 ## Condition: Aid
 
-**[Aid](https://bg3.wiki/wiki/Aid_(condition))**
+**[Aid](../../conditions/aid-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Hit point maximum increased by 5 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- Hit point maximum increases by a further 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) for every [Spell Slot Level](https://bg3.wiki/wiki/Spells#Spell_Slot_Levels) above 2 used.
+- Hit point maximum increased by 5 [Hit Points](../../core-rules/hit-points.md).
+- Hit point maximum increases by a further 5 [Hit Points](../../core-rules/hit-points.md) for every [Spell Slot Level](../../spells/spells.md) above 2 used.
 
 ## Where to find
 
-- On a skeleton at X: 407 Y: 22, down the stairs from Gut's bedchamber in the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple)
-- Carried by [Lurgan](https://bg3.wiki/wiki/Lurgan) in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village)
-- In a stack of scrolls in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+- On a skeleton at X: 407 Y: 22, down the stairs from Gut's bedchamber in the [Defiled Temple](../../locations/defiled-temple.md)
+- Carried by [Lurgan](../../creatures/lurgan.md) in the [Decrepit Village](../../locations/decrepit-village.md)
+- In a stack of scrolls in [The Counting House](../../locations/the-counting-house.md)
 
 ## Notes
 
-- Since [Aid](https://bg3.wiki/wiki/Aid) is not a [wizard](https://bg3.wiki/wiki/Wizard) spell, this scroll cannot be [transcribed](https://bg3.wiki/wiki/Transcribing_scrolls) into a wizard's spellbook.
+- Since [Aid](../../spells/level-2/aid.md) is not a [wizard](../../classes/wizard.md) spell, this scroll cannot be [transcribed](../../core-rules/transcribing-scrolls.md) into a wizard's spellbook.

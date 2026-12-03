@@ -17,14 +17,14 @@ uids:
 
 # Accounting Book - III
 
-**Accounting Book - III** is the log that [Clerk Zollerix](https://bg3.wiki/wiki/Zollerix) is writing into.
+**Accounting Book - III** is the log that [Clerk Zollerix](../../creatures/zollerix.md) is writing into.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Clerk Zollerix](https://bg3.wiki/wiki/Zollerix)
+- [Books](../../lore/books.md)
+- Author: [Clerk Zollerix](../../creatures/zollerix.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the desk in front of Clerk Zollerix in the [Counting House](https://bg3.wiki/wiki/Counting_House) at X: -88 Y: -181
+- On the desk in front of Clerk Zollerix in the [Counting House](../../locations/the-counting-house.md) at X: -88 Y: -181
 
 ## Text
 
@@ -40,18 +40,18 @@ A reminder to guards on duty: **remember the names of our vault-holders.** Court
 
 Vault One: [Captain Grisly](https://bg3.wiki/wiki/Captain_Grisly)
 
-Vault Two: [Oloric Witmirth](https://bg3.wiki/wiki/Oloric_Witmirth)
+Vault Two: [Oloric Witmirth](../../creatures/oloric-witmirth.md)
 
-Vault Three: [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth)
+Vault Three: [Alan Alyth](../../creatures/alan-alyth.md)
 
-Vault Four: [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal)
+Vault Four: [Avery Sonshal](../../creatures/avery-sonshal.md)
 
-Vault Five: [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry)
+Vault Five: [Roger Highberry](../../creatures/roger-highberry.md)
 
-Vault Six: [Omotola](https://bg3.wiki/wiki/Omotola)
+Vault Six: [Omotola](../../creatures/omotola.md)
 
 ## Notes
 
 - See also:
-  - [Accounting Book - I](https://bg3.wiki/wiki/Accounting_Book_-_I)
-  - [Accounting Book - II](https://bg3.wiki/wiki/Accounting_Book_-_II)
+  - [Accounting Book - I](accounting-book-i.md)
+  - [Accounting Book - II](accounting-book-ii.md)

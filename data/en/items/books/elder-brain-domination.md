@@ -23,8 +23,8 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Books](../../lore/books.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Beneath the loose planks in [Ketheric's Room](https://bg3.wiki/wiki/Moonrise_Towers#Ketheric's_room) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -170 Y: -167
+- Beneath the loose planks in [Ketheric's Room](../../locations/moonrise-towers.md) in [Moonrise Towers](../../locations/moonrise-towers.md) at X: -170 Y: -167
 
 ## Text
 
 Confidential: Dictated to Scribe Yanthus by General Kethric
 
-Young [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) plan to enslave an illithid elder brain and make it our marionette under control of the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) has proceeded almost without flaw, barring the slight delay while our [Bhaalist](https://bg3.wiki/wiki/Bhaal) allies sorted out their leadership conflict. The weak point must surely be the sharing of the [Netherstones](https://bg3.wiki/wiki/Netherstone) - it was necessary to secure my engagement and that of the murder cult, but eventually it's certain to fracture our fragile alliance. Clearly, all three Netherstones must be controlled by a single leader - me, by preference - but not until after all the stakeholders have made their essential contribution. Gortash fears that, energised by the dark energies of the Crown, the brain we now call the [Absolute](https://bg3.wiki/wiki/Absolute) will eventually metamorphose into something new and more difficult to control. If he's right, the need to invest the power of the Netherstones in a single wielder is urgent. Even more so in that Enver Gortash, at least, must be thinking the same way.
+Young [Gortash's](../../creatures/enver-gortash.md) plan to enslave an illithid elder brain and make it our marionette under control of the [Crown of Karsus](../other/crown-of-karsus.md) has proceeded almost without flaw, barring the slight delay while our [Bhaalist](../../creatures/bhaal.md) allies sorted out their leadership conflict. The weak point must surely be the sharing of the [Netherstones](https://bg3.wiki/wiki/Netherstone) - it was necessary to secure my engagement and that of the murder cult, but eventually it's certain to fracture our fragile alliance. Clearly, all three Netherstones must be controlled by a single leader - me, by preference - but not until after all the stakeholders have made their essential contribution. Gortash fears that, energised by the dark energies of the Crown, the brain we now call the [Absolute](../../unsorted/absolute.md) will eventually metamorphose into something new and more difficult to control. If he's right, the need to invest the power of the Netherstones in a single wielder is urgent. Even more so in that Enver Gortash, at least, must be thinking the same way.

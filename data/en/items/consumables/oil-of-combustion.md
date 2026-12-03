@@ -39,7 +39,7 @@ Oil of Combustion is a [Consumable](consumables.md) ([Coating](coatings.md)). It
 
 ## Condition: Coated in Oil of Combustion
 
-**[Coated in Oil of Combustion](https://bg3.wiki/wiki/Coated_in_Oil_of_Combustion)**
+**[Coated in Oil of Combustion](../../conditions/coated-in-oil-of-combustion.md)**
 
 Duration: 10 turns
 
@@ -57,7 +57,7 @@ Duration: 10 turns
 - Weapon attacks inflicting fire damage can apply Oil of Combustion, but don't ignite it in the same attack. They only ignite it if applied by a previous attack. Some examples of how fire damage can be added to weapon attacks include:
   - [Searing Smite](../../spells/level-1/searing-smite.md)
   - [Infernal Fury](../../conditions/infernal-fury.md)
-  - [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
+  - [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md)
   - [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md)
   - [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) (can imbue another weapon)
   - [Flail of Ages](../../equipment/weapons/flail-of-ages.md) (can imbue main hand melee weapon)

@@ -51,22 +51,22 @@ Duration: Until [long rest](../../core-rules/resting.md)
 ### Act One
 
 - 1x - in a sarcophagus in the trapped room of the [Dank Crypt](../../locations/overgrown-ruins.md) at X: -304 Y: -323
-- 1x - in a sarcophagus next to the [Book of Dead Gods](https://bg3.wiki/wiki/Book_of_Dead_Gods) within the Dank Crypt at X: -324 Y: -274
+- 1x - in a sarcophagus next to the [Book of Dead Gods](../books/book-of-dead-gods.md) within the Dank Crypt at X: -324 Y: -274
 - 1x - in the sarcophagus that [Withers](../../creatures/withers.md) emerges from in the Dank Crypt at X: -290 Y: -235
 - 1x - carried by [Nadira](../../creatures/nadira.md) at the top of a hill in the [Emerald Grove](../../locations/emerald-grove.md)
 - 1x - on the balcony of the Toll House at [The Risen Road](../../locations/the-risen-road.md) at X: 109 Y: 550
 
 ### Act Two
 
-- 1x - on a table behind a secret wall in [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) basement at X: 301 Y: -715
-- 3x - sold by [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv), the bugbear merchant in the main hall of [Moonrise Towers](../../locations/moonrise-towers.md)
+- 1x - on a table behind a secret wall in [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md) basement at X: 301 Y: -715
+- 3x - sold by [Lann Tarv](../../creatures/lann-tarv.md), the bugbear merchant in the main hall of [Moonrise Towers](../../locations/moonrise-towers.md)
 
 ### Act Three
 
 - 1x - the mailbox outside Peartree's house, [Lower City](../../locations/lower-city.md) at X: 32 Y: -96
-- 2x - in the basement of [Peartree House](https://bg3.wiki/wiki/Peartree_House), inside a "Strongbox" on the wall
-- 5x - inside [Raphael's](https://bg3.wiki/wiki/Raphael) safe at the Boudoir in the [House of Hope](../../locations/house-of-hope.md)
-- 1x - in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion), on a table, inside Viscera
+- 2x - in the basement of [Peartree House](../../locations/peartree-house.md), inside a "Strongbox" on the wall
+- 5x - inside [Raphael's](../../creatures/raphael.md) safe at the Boudoir in the [House of Hope](../../locations/house-of-hope.md)
+- 1x - in [Philgrave's Mansion](../../locations/philgraves-mansion.md), on a table, inside Viscera
 - 1x - in the Rustic Chest just atop the stairs in Nortale's Hostel, [Lower City](../../locations/lower-city.md) at X: 90 Y: -56
 
 ## Notes

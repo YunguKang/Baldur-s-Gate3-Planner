@@ -17,14 +17,14 @@ uids:
 
 # Got the Shivering Fantods
 
-A letter written from [Clovia Throaks](https://bg3.wiki/wiki/Clovia_Throaks) to [Derryth](https://bg3.wiki/wiki/Derryth_Bonecloak).
+A letter written from [Clovia Throaks](../../creatures/clovia-throaks.md) to [Derryth](../../creatures/derryth-bonecloak.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Clovia Throaks](https://bg3.wiki/wiki/Clovia_Throaks)
+- [Notes](../../lore/notes.md)
+- Author: [Clovia Throaks](../../creatures/clovia-throaks.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,12 +32,12 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- Found in [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -20 Y: -32
+- Found in [Bonecloak's Apothecary](../../locations/bonecloaks-apothecary.md) in [Lower City](../../locations/lower-city.md) at X: -20 Y: -32
 
 ## Text
 
 Apothecary Derryth -
 
-I had another one of my 'spells' the other night, what I call the Shivering Fantods, but I went to [Doctor Fairwise](https://bg3.wiki/wiki/Fairwise) and he says it's Thandal's Paroxysm and I need to get it treated right quick. The doc says I need to make an infusion with sublimate of antimony, I think he called it, and he said to hustle right over to you and see if you can sell me some. You were out when I came by but I'm dropping this note to tell you what I need. I'll be back before the day is out to get that anti-money, or whatever it is, I just hope you have it in stock.
+I had another one of my 'spells' the other night, what I call the Shivering Fantods, but I went to [Doctor Fairwise](../../creatures/fairwise.md) and he says it's Thandal's Paroxysm and I need to get it treated right quick. The doc says I need to make an infusion with sublimate of antimony, I think he called it, and he said to hustle right over to you and see if you can sell me some. You were out when I came by but I'm dropping this note to tell you what I need. I'll be back before the day is out to get that anti-money, or whatever it is, I just hope you have it in stock.
 
 - Clovia Throaks

@@ -17,13 +17,13 @@ uids:
 
 # Art Appraisal
 
-Art Appraisal is a common [Book](https://bg3.wiki/wiki/Books).
+Art Appraisal is a common [Book](../../lore/books.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: Gonner Maude
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On a table on the first floor of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) X: -259 Y: -68.
+- On a table on the first floor of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md) X: -259 Y: -68.
 
 ## Text
 

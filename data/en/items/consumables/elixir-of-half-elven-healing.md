@@ -19,13 +19,13 @@ uids:
 
 # Elixir of Half-Elven Healing
 
-The Elixir of Half-Elven Healing is a rare [Elixir](https://bg3.wiki/wiki/Elixir) made up of all of a half-elf's best qualities. Upon consumption, you and surrounding allies regain [hit points](https://bg3.wiki/wiki/Hit_points) equal to your Constitution [score](https://bg3.wiki/wiki/Ability_scores).
+The Elixir of Half-Elven Healing is a rare [Elixir](elixirs.md) made up of all of a half-elf's best qualities. Upon consumption, you and surrounding allies regain [hit points](../../core-rules/hit-points.md) equal to your Constitution [score](../../core-rules/abilities.md).
 
 One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine quality, and with properties aligned to an equally specific race.
 
 ## Properties
 
-- [Elixirs](https://bg3.wiki/wiki/Elixirs)
+- [Elixirs](elixirs.md)
 - Single Use
 - Rarity: Rare
 - Weight: 0.1 kg (0.2 lb)
@@ -34,13 +34,13 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ### Effect
 
-[Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+[Bonus Action](../../core-rules/resources.md)
 
-- You and surrounding allies regain [hit points](https://bg3.wiki/wiki/Hit_points) equal to your Constitution [score](https://bg3.wiki/wiki/Ability_scores).
+- You and surrounding allies regain [hit points](../../core-rules/hit-points.md) equal to your Constitution [score](../../core-rules/abilities.md).
 
 ## Where to find
 
-- Given by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and later in [Lower City](https://bg3.wiki/wiki/Lower_City) in exchange for half-elven blood
+- Given by [Araj Oblodra](../../creatures/araj-oblodra.md) in [Moonrise Towers](../../locations/moonrise-towers.md) and later in [Lower City](../../locations/lower-city.md) in exchange for half-elven blood
 
 ## Notes
 
@@ -48,4 +48,4 @@ One of Blood Vendor Araj Oblodra's elixirs, distilled from a specific sanguine q
 
 ## Bugs
 
-- While the description says the heal amount is equal to the character's Constitution score, the actual heal amount is 1d20 + Constitution modifier. For example, a character with a Constitution score of 16 would be expected to heal itself and nearby allies for 16 [hit points](https://bg3.wiki/wiki/Healing), but it actually heals for 1d20 + 3 (4~23) [hit points](https://bg3.wiki/wiki/Healing) because a Constitution score of 16 is a modifier of 3.
+- While the description says the heal amount is equal to the character's Constitution score, the actual heal amount is 1d20 + Constitution modifier. For example, a character with a Constitution score of 16 would be expected to heal itself and nearby allies for 16 [hit points](../../core-rules/healing.md), but it actually heals for 1d20 + 3 (4~23) [hit points](../../core-rules/healing.md) because a Constitution score of 16 is a modifier of 3.

@@ -18,13 +18,13 @@ uids:
 
 # Music Box
 
-**Music Box** is a common miscellaneous item that can be sold to a merchant for a modest sum. It can also play [The Power](https://bg3.wiki/wiki/Perform_%27The_Power%27) if used.
+**Music Box** is a common miscellaneous item that can be sold to a merchant for a modest sum. It can also play [The Power](../../features/actions/perform-the-power.md) if used.
 
 Spinning the handle turns a mechanism within this contraption, plinking out a simple tune.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.2 kg (0.4 lb)
 - Price: 30 gp
@@ -32,18 +32,18 @@ Spinning the handle turns a mechanism within this contraption, plinking out a si
 
 ### Effect
 
-- When used, the Music Box will play the song [The Power](https://bg3.wiki/wiki/Perform_%27The_Power%27).
+- When used, the Music Box will play the song [The Power](../../features/actions/perform-the-power.md).
 - If the item is picked up and used, the song will come from the characters inventory.
 
 ## Where to find
 
-- At [Grat's](https://bg3.wiki/wiki/Grat) stand in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
-- On a wide crate with Zhentarim crest in the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout) at X: 298 Y: -248
-- On a table in the children's ward of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing)
-- On a table in the workshop room in [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) in [Rivington](https://bg3.wiki/wiki/Rivington)
-- On a table inside the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in Rivington, near the donations chest
-- In the basement of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place)
-- In the basement of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale) as well as sold by Thomas C. Quirkilious
-- In [Elminster's Library](https://bg3.wiki/wiki/Elminster%27s_Library) at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) at X: 7 Y: 110
-- On a shelf just aside to a ladder, after descending into [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) from the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout)
-- Starting equipment of [Rock Gnomes](https://bg3.wiki/wiki/Rock_Gnome)
+- At [Grat's](../../creatures/grat.md) stand in the [Goblin Camp](../../locations/goblin-camp.md)
+- On a wide crate with Zhentarim crest in the [Zhentarim Hideout](../../locations/zhentarim-basement.md) at X: 298 Y: -248
+- On a table in the children's ward of the [House of Healing](../../locations/house-of-healing.md)
+- On a table in the workshop room in [Arfur's Mansion](../../locations/arfurs-mansion.md) in [Rivington](../../locations/rivington.md)
+- On a table inside the [Requisitioned Barn](../../locations/requisitioned-barn.md) in Rivington, near the donations chest
+- In the basement of [Old Garlow's Place](../../locations/old-garlows-place.md)
+- In the basement of [Chromatic Scale](../../locations/chromatic-scale.md) as well as sold by Thomas C. Quirkilious
+- In [Elminster's Library](../../locations/elminsters-library.md) at [Sharess' Caress](../../locations/sharess-caress.md) in [Wyrm's Crossing](../../locations/wyrms-crossing.md) at X: 7 Y: 110
+- On a shelf just aside to a ladder, after descending into [Lower City Sewers](../../locations/lower-city-sewers.md) from the [Knights of the Shield Hideout](../../locations/knights-of-the-shield-hideout.md)
+- Starting equipment of [Rock Gnomes](../../races/gnome.md)

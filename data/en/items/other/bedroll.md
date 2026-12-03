@@ -14,13 +14,13 @@ wiki_categories:
 
 # Bedroll
 
-**Bedroll** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Bedroll** is a common miscellaneous item. Primarily of use for bartering or sale to [Traders](../../core-rules/traders.md).
 
 The thick fur lining of this traveller's bedding is lightly stained with dirt.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 2 kg (4 lb)
 - Price: 1 gp

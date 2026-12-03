@@ -17,14 +17,14 @@ uids:
 
 # Missive from Ketheric
 
-**Missive from Ketheric** is an undelivered letter from [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Missive from Ketheric** is an undelivered letter from [Ketheric Thorm](../../creatures/ketheric-thorm.md) to [Enver Gortash](../../creatures/enver-gortash.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Ketheric Thorm](../../creatures/ketheric-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,13 +32,13 @@ A plain, unadorned note.
 
 ## Where to find
 
-- On the first floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -136 Y: -187
+- On the first floor of [Moonrise Towers](../../locations/moonrise-towers.md) at X: -136 Y: -187
 
 ## Text
 
 Gortash -
 
-The tone of your recent letter is inappropriate. You may follow the [Lord of Tyranny](https://bg3.wiki/wiki/Bane_(deity)), but I do not answer to him or to you.
+The tone of your recent letter is inappropriate. You may follow the [Lord of Tyranny](../../creatures/bane-deity.md), but I do not answer to him or to you.
 
 It isn't the fault of any of the Chosen that the artefact has gone astray. Unforeseen events occurred, as they always do. I acknowledge your planning mastery and brilliance of mind, but you lack the depth of experience that brings patience and composure.
 

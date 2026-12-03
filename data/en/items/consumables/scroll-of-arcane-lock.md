@@ -18,11 +18,11 @@ uids:
 
 # Scroll of Arcane Lock
 
-Scroll of Arcane Lock is a single-use scroll that allows the user to cast [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock) as an action.
+Scroll of Arcane Lock is a single-use scroll that allows the user to cast [Arcane Lock](../../spells/level-2/arcane-lock.md) as an action.
 
 ## Properties
 
-- [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scrolls](scrolls.md)
 - Single Use
 - Rarity: Uncommon
 - Weight: 0.02 kg (0.04 lb)
@@ -31,22 +31,22 @@ Scroll of Arcane Lock is a single-use scroll that allows the user to cast [Arcan
 
 ### Effect
 
-[Action](https://bg3.wiki/wiki/Resources#Action)
+[Action](../../core-rules/resources.md)
 
-- Inflicts [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock_(condition)) on any lockable container or door.
+- Inflicts [Arcane Lock](../../conditions/arcane-lock-condition.md) on any lockable container or door.
   - Melee: 1.5 m (5 ft)
 
 ## Condition: Arcane Lock
 
-**[Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock_(condition))**
+**[Arcane Lock](../../conditions/arcane-lock-condition.md)**
 
 Duration: 10 turns
 
-- Locked through magical means. Can't be opened by lockpicking or the use of [Knock](https://bg3.wiki/wiki/Knock).
+- Locked through magical means. Can't be opened by lockpicking or the use of [Knock](../../spells/level-2/knock.md).
 
 ## Where to find
 
-- In the south room in the area beneath the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple)
+- In the south room in the area beneath the [Open Hand Temple](../../locations/open-hand-temple.md)
 
 ## Notes
 

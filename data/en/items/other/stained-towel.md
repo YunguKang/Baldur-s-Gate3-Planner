@@ -14,13 +14,13 @@ wiki_categories:
 
 # Stained Towel
 
-**Stained Towel** is a common [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) Item.
+**Stained Towel** is a common [Miscellaneous](miscellaneous.md) Item.
 
 This heavy linen fabric is soaked in blood.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.1 kg (0.2 lb)
 - Price: 1 gp

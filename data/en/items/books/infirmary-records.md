@@ -17,14 +17,14 @@ uids:
 
 # Infirmary Records
 
-**Infirmary Records** contains the medical records of various [Githyanki](https://bg3.wiki/wiki/Githyanki).
+**Infirmary Records** contains the medical records of various [Githyanki](../../races/githyanki.md).
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
+- [Books](../../lore/books.md)
+- Author: [Stornugoss](../../creatures/stornugoss.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
@@ -32,10 +32,10 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- In the [office](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Doctor's_Office) of [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) at X: 1286 Y: -799
+- In the [office](../../locations/creche-yllek.md) of [Ghustil Stornugoss](../../creatures/stornugoss.md) at X: 1286 Y: -799
 
 ## Text
 
-[A list of githyanki names, and the treatment they received in the infirmary. It is written in the common tongue; the name '[Varrl](https://bg3.wiki/wiki/Varrl)' comes up 47 times.]
+[A list of githyanki names, and the treatment they received in the infirmary. It is written in the common tongue; the name '[Varrl](../../creatures/varrl.md)' comes up 47 times.]
 
-Sa'varrsh [Kethk](https://bg3.wiki/wiki/Kethk), far be it from me to tell you how to do your job but may I suggest doing something about Varrl? He's a drain on resources, not to mention interrupting my research, and I'd like to go through at least two days without seeing him again. - Ghustil Stornugoss.
+Sa'varrsh [Kethk](../../creatures/kethk.md), far be it from me to tell you how to do your job but may I suggest doing something about Varrl? He's a drain on resources, not to mention interrupting my research, and I'd like to go through at least two days without seeing him again. - Ghustil Stornugoss.

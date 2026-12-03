@@ -19,13 +19,13 @@ uids:
 
 # Willing Mind
 
-The **Willing Mind** is a unique item found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Willing Mind** is a unique item found in the [Mind Flayer Colony](../../locations/mind-flayer-colony.md) in [Act Two](../../quests/acts/act-two.md).
 
 A humanoid brain - alive and in perfect condition - suspended in cerebrospinal fluid.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 5 kg (10 lb)
 - Price: 1 gp
@@ -33,11 +33,11 @@ A humanoid brain - alive and in perfect condition - suspended in cerebrospinal f
 
 ## Where to find
 
-- On a desk west of the Mind-Archive Interface in the Necrotic Laboratory within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
+- On a desk west of the Mind-Archive Interface in the Necrotic Laboratory within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md).
 
 ## Usage
 
-- When [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), the [Slack-Skinned Head](https://bg3.wiki/wiki/Slack-Skinned_Head) coughs then speaks.
+- When [inserted](../../core-rules/combining.md) into the Mind-Archive Interface within the [Mind Flayer Colony](../../locations/mind-flayer-colony.md), the [Slack-Skinned Head](../../creatures/slack-skinned-head.md) coughs then speaks.
   - Pardon! Wouldn't do to phlegm all over Lord Gortash during my first performance, would it?
   - Acoustics are a little of in here. Which is... where, exactly?
     - Reply "An illithid colony. But don't worry—just your brain is here.

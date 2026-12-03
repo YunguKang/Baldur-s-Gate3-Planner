@@ -17,13 +17,13 @@ uids:
 
 # The Demonic Crisis
 
-'**The Demonic Crisis'** covers a historical period when the [Underdark](https://bg3.wiki/wiki/Underdark) was invaded.
+'**The Demonic Crisis'** covers a historical period when the [Underdark](../../locations/underdark.md) was invaded.
 
 This book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
+- [Books](../../lore/books.md)
 - Author: unknown
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
@@ -32,7 +32,7 @@ This book is redolent with the enticing smell of paper and ink.
 
 ## Where to find
 
-- On the second floor of [The Lodge](https://bg3.wiki/wiki/The_Lodge) at X: -208 Y: -76
+- On the second floor of [The Lodge](../../locations/the-lodge.md) at X: -208 Y: -76
 
 ## Text
 

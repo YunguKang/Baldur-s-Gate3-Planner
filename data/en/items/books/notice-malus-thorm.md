@@ -17,14 +17,14 @@ uids:
 
 # Notice (Malus Thorm)
 
-> Not to be confused with [Notice (Bonecloak)](https://bg3.wiki/wiki/Notice_(Bonecloak))
+> Not to be confused with [Notice (Bonecloak)](notice-bonecloak.md)
 
-**Notice** is a note from [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) is a reminder to his sisters.
+**Notice** is a note from [Malus Thorm](../../creatures/malus-thorm.md) is a reminder to his sisters.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Notes](../../lore/notes.md)
+- Author: [Malus Thorm](../../creatures/malus-thorm.md)
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
 - Price: 14 gp
@@ -36,4 +36,4 @@ uids:
 
 ## Text
 
-A reminder, sisters: Do not forget that patients passing through these hallowed halls must needs be stripped of such frivolous items as jewellery, timepieces, and extraneous gold amounts. These burdens can be safely stored in the vault behind the hidden wall, that they not confuse matters between ourselves and [Ketheric's](https://bg3.wiki/wiki/Ketheric_Thorm) Justiciars. We'd like to avoid misunderstandings, if possible.
+A reminder, sisters: Do not forget that patients passing through these hallowed halls must needs be stripped of such frivolous items as jewellery, timepieces, and extraneous gold amounts. These burdens can be safely stored in the vault behind the hidden wall, that they not confuse matters between ourselves and [Ketheric's](../../creatures/ketheric-thorm.md) Justiciars. We'd like to avoid misunderstandings, if possible.

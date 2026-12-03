@@ -17,13 +17,13 @@ uids:
 
 # Copper Coin Pile
 
-**Copper Coin Pile** is a common [Valuable](https://bg3.wiki/wiki/Valuables), primarily of use for bartering, or sale to [Traders](https://bg3.wiki/wiki/Traders).
+**Copper Coin Pile** is a common [Valuable](valuables.md), primarily of use for bartering, or sale to [Traders](../../core-rules/traders.md).
 
 This pile of copper coins smells faintly blood-like.
 
 ## Properties
 
-- [Miscellaneous Items](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous Items](miscellaneous.md)
 - Rarity: Common
 - Weight: 0.001 kg (0.002 lb)
 - Price: 1 gp
@@ -31,7 +31,7 @@ This pile of copper coins smells faintly blood-like.
 
 ## Where to find
 
-A stack of 50 are found in a cabinet, behind the first checkpoint, on the entrance level of the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City). X: -86 Y: -191
+A stack of 50 are found in a cabinet, behind the first checkpoint, on the entrance level of the [Counting House](../../locations/the-counting-house.md) in the [Lower City](../../locations/lower-city.md). X: -86 Y: -191
 
 ## Notes
 

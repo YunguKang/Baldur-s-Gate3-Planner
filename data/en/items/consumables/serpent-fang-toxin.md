@@ -48,7 +48,7 @@ From political assassinations to marital dysfunction, [poison's](https://forgott
 
 ## Condition: Coated in Serpent Venom Toxin
 
-**[Coated in Serpent Venom Toxin](https://bg3.wiki/wiki/Coated_in_Serpent_Venom_Toxin)**
+**[Coated in Serpent Venom Toxin](../../conditions/coated-in-serpent-venom-toxin.md)**
 
 Duration: 10 turns
 
@@ -56,7 +56,7 @@ Duration: 10 turns
 
 ## Area: Serpent Venom
 
-**[Serpent Venom](https://bg3.wiki/wiki/Serpent_Venom)**AoE: 1 m (3 ft) Radius Deals poison damage. Type: [Surface](../../core-rules/areas.md) Condition: Serpent Fang Toxin **[Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition))**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) • Affected entity takes 1d6 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
+**[Serpent Venom](../../core-rules/surfaces/serpent-venom.md)**AoE: 1 m (3 ft) Radius Deals poison damage. Type: [Surface](../../core-rules/areas.md) Condition: Serpent Fang Toxin **[Serpent Fang Toxin](../../conditions/serpent-fang-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13) • Affected entity takes 1d6 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## Where to find
 
@@ -68,5 +68,5 @@ Duration: 10 turns
 
 ## Bugs
 
-- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition)), has no effect on the saving throw against being affected by this toxin.
+- Due to an incorrect line of code, [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against being [Poisoned](../../conditions/poisoned.md), such as from [Dwarven Resilience](../../features/passive/dwarven-resilience.md), [Strongheart Resilience](../../features/passive/strongheart-resilience.md) and [Protection from Poison](../../conditions/protection-from-poison-condition.md), has no effect on the saving throw against being affected by this toxin.
 - On damaging a target with a weapon coated by this toxin, the description of a hidden technical passive states in the combat log that the affected entity takes half damage if it succeeds a Constitution saving throw. This is not true; on a successful throw, it does not receive the damage-applying condition at all.

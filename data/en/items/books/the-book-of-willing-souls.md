@@ -14,21 +14,21 @@ wiki_categories:
 
 # The Book of Willing Souls
 
-**The Book of Willing Souls** is a [miscellaneous](https://bg3.wiki/wiki/Miscellaneous) [book](https://bg3.wiki/wiki/Book) found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)'s [epilogue](https://bg3.wiki/wiki/Epilogue). It lists the names of some who died valiantly during the fight against the [Netherbrain](https://bg3.wiki/wiki/Netherbrain), with the suggestion that [Withers](https://bg3.wiki/wiki/Withers) may resurrect them as he did with [hirelings](https://bg3.wiki/wiki/Hirelings).
+**The Book of Willing Souls** is a [miscellaneous](../other/miscellaneous.md) [book](https://bg3.wiki/wiki/Book) found in [Baldur's Gate 3](../../meta/baldurs-gate-3.md)'s [epilogue](../../quests/acts/epilogue.md). It lists the names of some who died valiantly during the fight against the [Netherbrain](../../creatures/the-netherbrain.md), with the suggestion that [Withers](../../creatures/withers.md) may resurrect them as he did with [hirelings](../../core-rules/hirelings.md).
 
 The book is redolent with the enticing smell of paper and ink.
 
 ## Properties
 
-- [Books](https://bg3.wiki/wiki/Books)
-- Author: [Withers](https://bg3.wiki/wiki/Withers)
+- [Books](../../lore/books.md)
+- Author: [Withers](../../creatures/withers.md)
 - Rarity: Common
 - Weight: 0.5 kg (1 lb)
 - Price: 14 gp
 
 ## Where to find
 
-- In the [epilogue](https://bg3.wiki/wiki/Epilogue) campsite on top of a wooden barrel at X: -458 Y: -519
+- In the [epilogue](../../quests/acts/epilogue.md) campsite on top of a wooden barrel at X: -458 Y: -519
 
 ## Text
 

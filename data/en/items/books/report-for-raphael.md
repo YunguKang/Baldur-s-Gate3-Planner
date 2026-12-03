@@ -17,14 +17,14 @@ uids:
 
 # Report for Raphael
 
-**Report for Raphael** is a [note](https://bg3.wiki/wiki/Note) written by [Korrilla](https://bg3.wiki/wiki/Korrilla) to [Raphael](https://bg3.wiki/wiki/Raphael) updating him as to who leaked information on the whereabouts of the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer).
+**Report for Raphael** is a [note](../../disambiguation/note.md) written by [Korrilla](https://bg3.wiki/wiki/Korrilla) to [Raphael](../../creatures/raphael.md) updating him as to who leaked information on the whereabouts of the [Orphic Hammer](../../equipment/weapons/orphic-hammer.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
-- Author: [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
+- [Notes](../../lore/notes.md)
+- Author: [Korrilla](../../creatures/korrilla-hearthflame.md)
 - Rarity: Common
 - Weight: 0.05 kg (0.1 lb)
 - Price: 14 gp
@@ -32,15 +32,15 @@ A plain, unadorned note.
 
 ## Where to find
 
-- Carried by [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
+- Carried by [Korrilla](../../creatures/korrilla-hearthflame.md)
 
 ## Text
 
 Report for Raphael
 
-Somehow, word that the Orphic Hammer is in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) has gotten out and is circulating on the Gate's information black market. I have two suspects for this: First, [Enver Gortash](https://bg3.wiki/wiki/Gortash), who of course knows many of the House's secrets, and second, that diabolist-for-hire, [Helsik](https://bg3.wiki/wiki/Helsik), who I think helped Gortash burgle the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) and might have learned about the Hammer from him.
+Somehow, word that the Orphic Hammer is in the [House of Hope](../../locations/house-of-hope.md) has gotten out and is circulating on the Gate's information black market. I have two suspects for this: First, [Enver Gortash](../../creatures/enver-gortash.md), who of course knows many of the House's secrets, and second, that diabolist-for-hire, [Helsik](../../creatures/helsik.md), who I think helped Gortash burgle the [Crown of Karsus](../other/crown-of-karsus.md) and might have learned about the Hammer from him.
 
-If I had to guess? I'd wager it was Helsik, simply because if she has something that's worth money, she'll find a way to sell it. And selling a way to free [Orpheus](https://bg3.wiki/wiki/Orpheus) could come with a high price tag.
+If I had to guess? I'd wager it was Helsik, simply because if she has something that's worth money, she'll find a way to sell it. And selling a way to free [Orpheus](../../creatures/orpheus.md) could come with a high price tag.
 
 -Korrilla
 

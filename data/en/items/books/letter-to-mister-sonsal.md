@@ -14,13 +14,13 @@ wiki_categories:
 
 # Letter to 'Mister Sonsal'
 
-**Letter to 'Mister Sonsal'** is a child's request to [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal) to expand the selection at [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks).
+**Letter to 'Mister Sonsal'** is a child's request to [Avery Sonshal](../../creatures/avery-sonshal.md) to expand the selection at [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md).
 
 A plain, unadorned note.
 
 ## Properties
 
-- [Notes](https://bg3.wiki/wiki/Notes)
+- [Notes](../../lore/notes.md)
 - Author: unknown
 - Rarity: Common
 - Weight:.05 kg (0.1 lb)
@@ -28,7 +28,7 @@ A plain, unadorned note.
 
 ## Where to find
 
-- In the mailbox of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) at X: 12 Y: -122
+- In the mailbox of [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md) at X: 12 Y: -122
 
 ## Text
 
