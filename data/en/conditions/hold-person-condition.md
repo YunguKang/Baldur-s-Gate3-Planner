@@ -40,7 +40,7 @@ UIDs
 
 `HOLD_PERSON_MONK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](technical/paralyzed-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Paralyzed](technical/paralyzed-status-group.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -48,7 +48,7 @@ UIDs
 
 ## Sources of Hold Person
 
-- [Scroll of Hold Person](https://bg3.wiki/wiki/Scroll_of_Hold_Person)
+- [Scroll of Hold Person](../items/consumables/scroll-of-hold-person.md)
 - [Clench of the North Wind](../features/actions/clench-of-the-north-wind.md)
-- [Dread Embrace](https://bg3.wiki/wiki/Dread_Embrace)
+- [Dread Embrace](../features/actions/dread-embrace.md)
 - [Hold Person](../spells/level-2/hold-person.md)

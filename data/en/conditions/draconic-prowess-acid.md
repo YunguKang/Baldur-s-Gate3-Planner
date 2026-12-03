@@ -24,18 +24,18 @@ uids:
 
 **Draconic Prowess: Acid**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [Checks](https://bg3.wiki/wiki/Ability_Check), [Resistance](https://bg3.wiki/wiki/Resistance) to Acid damage, and can use [Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../core-rules/advantage.md) on Intimidation and Persuasion [Checks](../core-rules/abilities.md), [Resistance](../core-rules/resistances.md) to Acid damage, and can use [Acid Arrow](../spells/level-2/melfs-acid-arrow.md) once until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_DRAGONBORN_ACID`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_DRAGONBORN_ACID`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Grants:
 
-- **[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)**: Shoot a green arrow that bursts in a spray of acid. Deals [4d4 Acid](https://bg3.wiki/wiki/Acid) damage immediately and [2d4 Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn. If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
+- **[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)**: Shoot a green arrow that bursts in a spray of acid. Deals [4d4 Acid](../core-rules/damage-types/acid.md) damage immediately and [2d4 Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn. If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 ## Sources of Draconic Prowess: Acid
 
-- [Elixir of Dragonborn Prowess: Acid](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Acid)
+- [Elixir of Dragonborn Prowess: Acid](../items/consumables/elixir-of-dragonborn-prowess-acid.md)

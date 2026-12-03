@@ -25,10 +25,10 @@ uids:
 
 **Potion of Angelic Relief**
 
-- Affected entity falls asleep for 2 rounds. When it wakes up, it receives the effects of a [Short Rest](https://bg3.wiki/wiki/Short_Rest) and all 1st and 2nd level spell slots are restored.
+- Affected entity falls asleep for 2 rounds. When it wakes up, it receives the effects of a [Short Rest](../core-rules/resting.md) and all 1st and 2nd level spell slots are restored.
 - If interrupted before the duration expires, the effects will not apply.
 
-[Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -36,11 +36,11 @@ UID
 
 `ALCH_POTION_REST_SLEEP_LESSER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SLEEP`
+[Stack ID](../core-rules/conditions.md): `SLEEP`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Sleeping](https://bg3.wiki/wiki/SG_Sleeping)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Sleeping](technical/sg-sleeping.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -48,7 +48,7 @@ UID
 
 ## Sources of Potion of Angelic Relief
 
-- [Potion of Angelic Reprieve](https://bg3.wiki/wiki/Potion_of_Angelic_Reprieve)
+- [Potion of Angelic Reprieve](../items/consumables/potion-of-angelic-reprieve.md)
 
 ## Conditions with the same stack ID
 
@@ -62,5 +62,5 @@ SLEEP
 
 | Condition | Effects |
 |---|---|
-| Potion of Angelic Relief | • Affected entity falls asleep for 2 rounds. When it wakes up, it receives the effects of a [Short Rest](https://bg3.wiki/wiki/Short_Rest) and all 1st and 2nd level spell slots are restored.<br>• If interrupted before the duration expires, the effects will not apply. |
-| [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber_(condition)) | • Affected entity falls asleep for 2 rounds. When it wakes up, it receives the effects of a [Long Rest](https://bg3.wiki/wiki/Long_Rest). If interrupted before the duration expires, the effects do not apply. |
+| Potion of Angelic Relief | • Affected entity falls asleep for 2 rounds. When it wakes up, it receives the effects of a [Short Rest](../core-rules/resting.md) and all 1st and 2nd level spell slots are restored.<br>• If interrupted before the duration expires, the effects will not apply. |
+| [Potion of Angelic Slumber](potion-of-angelic-slumber-condition.md) | • Affected entity falls asleep for 2 rounds. When it wakes up, it receives the effects of a [Long Rest](../core-rules/resting.md). If interrupted before the duration expires, the effects do not apply. |

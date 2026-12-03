@@ -24,16 +24,16 @@ uids:
 
 **Wholeness of Body**
 
-- Affected entity has an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and recovers 1 [Ki Point](https://bg3.wiki/wiki/Ki_Point) every turn.
+- Affected entity has an extra [Bonus Action](../core-rules/resources.md) and recovers 1 [Ki Point](../features/other/ki-point.md) every turn.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WHOLENESS_OF_BODY`
+[Stack ID](../core-rules/conditions.md): `WHOLENESS_OF_BODY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Wholeness of Body
 
-- [Wholeness of Body](https://bg3.wiki/wiki/Wholeness_of_Body)
+- [Wholeness of Body](../features/actions/wholeness-of-body.md)

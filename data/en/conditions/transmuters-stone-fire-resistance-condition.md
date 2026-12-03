@@ -24,14 +24,14 @@ uids:
 
 **Transmuter's Stone: Fire Resistance**
 
-- Affected entity has [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) Damage, as long as it carries the transmuter's stone.
+- Affected entity has [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) Damage, as long as it carries the transmuter's stone.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRANSMUTERS_STONE_FIRE`
+[Stack ID](../core-rules/conditions.md): `TRANSMUTERS_STONE_FIRE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Transmuter's Stone: Fire Resistance
 
-- [Transmuter's Stone (Fire)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Fire))
+- [Transmuter's Stone (Fire)](../items/other/transmuters-stone-fire.md)

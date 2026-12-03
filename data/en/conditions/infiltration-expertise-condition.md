@@ -58,7 +58,7 @@ uids:
 
 - Appearance is entirely changed.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -128,17 +128,17 @@ UIDs
 
 `INFILTRATION_EXPERTISE_TIEFLING_STRONG_FEMALE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DISGUISE_SELF`
+[Stack ID](../core-rules/conditions.md): `DISGUISE_SELF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Disguise](https://bg3.wiki/wiki/SG_Disguise), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Disguise](technical/sg-disguise.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[Dispel Identity](https://bg3.wiki/wiki/Dispel_Identity) (Action)**: Dispel your disguise and revert to your original form.
+- **[Dispel Identity](../features/actions/dispel-identity.md) (Action)**: Dispel your disguise and revert to your original form.
 
 ## Sources of Infiltration Expertise
 
-- [Infiltration Expertise](https://bg3.wiki/wiki/Infiltration_Expertise)
+- [Infiltration Expertise](../features/actions/infiltration-expertise.md)
 
 ## Conditions with the same stack ID
 
@@ -152,7 +152,7 @@ DISGUISE_SELF
 
 | Condition | Effects |
 |---|---|
-| [Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition)) | • Appearance is entirely changed. |
+| [Disguise Self](disguise-self-condition.md) | • Appearance is entirely changed. |
 | Infiltration Expertise | • Appearance is entirely changed. |
-| [Seeming](https://bg3.wiki/wiki/Seeming_(condition)) | • Appearance is entirely changed. |
+| [Seeming](seeming-condition.md) | • Appearance is entirely changed. |
 | [Shapeshifted](https://bg3.wiki/wiki/Shapeshifted) | • Appearance is entirely changed. |

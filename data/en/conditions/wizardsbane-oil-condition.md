@@ -24,14 +24,14 @@ uids:
 
 **Wizardsbane Oil**
 
-- Affected entity has -3 penalty to Spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Spell Save DC](https://bg3.wiki/wiki/Saving_Throw)
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Concentration](https://bg3.wiki/wiki/Concentration) Saving Throws
+- Affected entity has -3 penalty to Spell [Attack Rolls](../core-rules/attacks.md) and [Spell Save DC](../core-rules/saving-throws.md)
+- [Disadvantage](../core-rules/advantage.md) on [Concentration](../core-rules/concentration.md) Saving Throws
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ALCH_OIL_WIZARDSBANE`
+[Stack ID](../core-rules/conditions.md): `ALCH_OIL_WIZARDSBANE`
 
 ## Sources of Wizardsbane Oil
 
-- [Coated in Wizardsbane Oil](https://bg3.wiki/wiki/Coated_in_Wizardsbane_Oil)
-- [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil)
+- [Coated in Wizardsbane Oil](coated-in-wizardsbane-oil.md)
+- [Wizardsbane Oil](../items/consumables/wizardsbane-oil.md)

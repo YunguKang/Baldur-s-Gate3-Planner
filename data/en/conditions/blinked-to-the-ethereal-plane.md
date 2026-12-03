@@ -29,7 +29,7 @@ uids:
 - While in the Ethereal Plane, the entity can't move or interact with anything in the world. It can choose to teleport up to 6 m (20 ft).
 - At the end of each turn, there is a chance it reappears in the Material Plane. When combat ends, so does this effect.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -37,27 +37,27 @@ UID
 
 `GASEOUSFORM_BLINK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GASEOUS_FORM`
+[Stack ID](../core-rules/conditions.md): `GASEOUS_FORM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Blink: Teleport](https://bg3.wiki/wiki/Blink:_Teleport)**: Teleport for an instant through the Ethereal Plane and reappear in the physical world up to 6 m / 20 ft from your original position.
+- **[Blink: Teleport](../features/actions/blink-teleport.md)**: Teleport for an instant through the Ethereal Plane and reappear in the physical world up to 6 m / 20 ft from your original position.
 
-- **[Leave Ethereal Plane](https://bg3.wiki/wiki/Leave_Ethereal_Plane)**: Return to the Material Plane.
+- **[Leave Ethereal Plane](../features/actions/leave-ethereal-plane.md)**: Return to the Material Plane.
 
 ## Notes
 
-- This condition makes a character immune to [Bleeding](https://bg3.wiki/wiki/Bleeding).
+- This condition makes a character immune to [Bleeding](bleeding.md).
 - Technically, this condition transforms a character into a gas 'creature' which has the Blink: Teleport and Leave Ethereal Plane actions.
 
 ## Sources of Blinked to the Ethereal Plane
 
-- [Blink](https://bg3.wiki/wiki/Blink_(condition))
-- [Blink](https://bg3.wiki/wiki/Blink)
+- [Blink](blink-condition.md)
+- [Blink](../spells/level-3/blink.md)
 
 ## Conditions with the same stack ID
 
@@ -72,4 +72,4 @@ GASEOUS_FORM
 | Condition | Effects |
 |---|---|
 | Blinked to the Ethereal Plane | • Affected entity is in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), where it can't be harmed, seen, or affected.<br>• While in the Ethereal Plane, the entity can't move or interact with anything in the world. It can choose to teleport up to 6 m (20 ft).<br>• At the end of each turn, there is a chance it reappears in the Material Plane. When combat ends, so does this effect. |
-| [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form_(condition)) | • Transformed into a cloud of mist.<br>• [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all non-magical damage.<br>• Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.<br>• Cannot attack, cast spells, or speak.<br>• The target's Strength and Dexterity scores are set to 10 while in this form.<br>• Immune to [Bleeding](https://bg3.wiki/wiki/Bleeding). |
+| [Gaseous Form](gaseous-form-condition.md) | • Transformed into a cloud of mist.<br>• [Resistant](../core-rules/damage.md) to all non-magical damage.<br>• Has [Advantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md), [Dexterity](../core-rules/abilities/dexterity.md), and [Strength](../core-rules/abilities/strength.md) [Saving Throws](../core-rules/saving-throws.md).<br>• Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.<br>• Cannot attack, cast spells, or speak.<br>• The target's Strength and Dexterity scores are set to 10 while in this form.<br>• Immune to [Bleeding](bleeding.md). |

@@ -25,7 +25,7 @@ uids:
 
 - Restrained due to sickness and bloat.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md), [Prone](technical/prone-status-group.md)
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `PLA_DYINGHYENA_BLOATED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Prone](https://bg3.wiki/wiki/SG_Prone)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Prone](technical/prone-status-group.md)
 
 ## Creatures with Bloated
 
-- [Bloated Hyena](https://bg3.wiki/wiki/Bloated_Hyena)
+- [Bloated Hyena](../creatures/bloated-hyena.md)
 
 ## Brief preview
 

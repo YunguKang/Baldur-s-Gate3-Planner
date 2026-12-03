@@ -24,7 +24,7 @@ uids:
 
 **Morninglord's Radiance**
 
-- Your weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Your weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -32,15 +32,15 @@ UID
 
 `CRE_MAG_LATHANDER_PUZZLE_BOON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_MAG_LATHANDER_PUZZLE_BOON`
+[Stack ID](../core-rules/conditions.md): `CRE_MAG_LATHANDER_PUZZLE_BOON`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Morninglord's Radiance
 
-- Solving the [Dawnmaster's Crest puzzle](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander#The_Dawnmaster's_Crest) as part of the [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander) quest.
+- Solving the [Dawnmaster's Crest puzzle](../quests/find-the-blood-of-lathander.md) as part of the [Find the Blood of Lathander](../quests/find-the-blood-of-lathander.md) quest.
 
 ## Notes
 

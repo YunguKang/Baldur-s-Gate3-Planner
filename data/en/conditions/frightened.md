@@ -39,7 +39,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `FRIGHTENED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -51,42 +51,42 @@ UID
 
 ## Sources of Frightened
 
-- [Form of Dread](https://bg3.wiki/wiki/Form_of_Dread_(condition))
-- [Meenlock Fear](https://bg3.wiki/wiki/Meenlock_Fear)
-- [Wrathful Spirits](https://bg3.wiki/wiki/Wrathful_Spirits)
+- [Form of Dread](form-of-dread-condition.md)
+- [Meenlock Fear](meenlock-fear.md)
+- [Wrathful Spirits](wrathful-spirits.md)
 - [Bow of the Banshee](../equipment/weapons/bow-of-the-banshee.md)
-- [Spider Egg Sac](https://bg3.wiki/wiki/Spider_Egg_Sac)
-- [Skittish](https://bg3.wiki/wiki/Skittish)
-- [Bane's Wrath](https://bg3.wiki/wiki/Bane's_Wrath)
-- [Blind Terror](https://bg3.wiki/wiki/Blind_Terror)
-- [Conquering Presence](https://bg3.wiki/wiki/Conquering_Presence)
-- [Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror)
+- [Spider Egg Sac](../items/consumables/spider-egg-sac.md)
+- [Skittish](../features/passive/skittish.md)
+- [Bane's Wrath](../spells/level-4/banes-wrath.md)
+- [Blind Terror](../features/actions/blind-terror.md)
+- [Conquering Presence](../features/actions/conquering-presence.md)
+- [Curse of Terror](../spells/level-0/curse-of-terror.md)
 - [Dissonant Whispers](../spells/level-1/dissonant-whispers.md)
 - [Dreadful Aspect](../features/actions/dreadful-aspect.md)
-- [Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare)
-- [Fear Ray](https://bg3.wiki/wiki/Fear_Ray)
-- [Fey Presence: Disturbing](https://bg3.wiki/wiki/Fey_Presence:_Disturbing)
-- [Form of Dread](https://bg3.wiki/wiki/Form_of_Dread)
-- [Gaze of the Dead](https://bg3.wiki/wiki/Gaze_of_the_Dead)
-- [Mapped Terror: Betrayal](https://bg3.wiki/wiki/Mapped_Terror:_Betrayal)
-- [Mapped Terror: Ceremorphosis](https://bg3.wiki/wiki/Mapped_Terror:_Ceremorphosis)
-- [Mapped Terror: Darkness](https://bg3.wiki/wiki/Mapped_Terror:_Darkness)
-- [Mapped Terror: Disease](https://bg3.wiki/wiki/Mapped_Terror:_Disease)
-- [Mapped Terror: Powerlessness](https://bg3.wiki/wiki/Mapped_Terror:_Powerlessness)
-- [Mapped Terror: Spiders](https://bg3.wiki/wiki/Mapped_Terror:_Spiders)
-- [Moan](https://bg3.wiki/wiki/Moan)
+- [Dreadful Glare](../features/actions/dreadful-glare.md)
+- [Fear Ray](../features/actions/fear-ray.md)
+- [Fey Presence: Disturbing](../features/actions/fey-presence-disturbing.md)
+- [Form of Dread](../features/actions/form-of-dread.md)
+- [Gaze of the Dead](../features/actions/gaze-of-the-dead.md)
+- [Mapped Terror: Betrayal](../spells/level-4/mapped-terror-betrayal.md)
+- [Mapped Terror: Ceremorphosis](../spells/level-4/mapped-terror-ceremorphosis.md)
+- [Mapped Terror: Darkness](../spells/level-4/mapped-terror-darkness.md)
+- [Mapped Terror: Disease](../spells/level-4/mapped-terror-disease.md)
+- [Mapped Terror: Powerlessness](../spells/level-4/mapped-terror-powerlessness.md)
+- [Mapped Terror: Spiders](../spells/level-6/mapped-terror-spiders.md)
+- [Moan](../features/actions/moan.md)
 - [Ray of Fear](../spells/level-3/ray-of-fear.md)
-- [Scare](https://bg3.wiki/wiki/Scare)
-- [Terrifying Howl](https://bg3.wiki/wiki/Terrifying_Howl)
-- [Terrifying Visage](https://bg3.wiki/wiki/Terrifying_Visage)
-- [Terrifying Visage (Tactician)](https://bg3.wiki/wiki/Terrifying_Visage_(Tactician))
-- [Terror Trepan](https://bg3.wiki/wiki/Terror_Trepan)
-- [Unsettling Visage](https://bg3.wiki/wiki/Unsettling_Visage)
+- [Scare](../features/actions/scare.md)
+- [Terrifying Howl](../features/actions/terrifying-howl.md)
+- [Terrifying Visage](../spells/level-5/terrifying-visage.md)
+- [Terrifying Visage (Tactician)](../spells/level-5/terrifying-visage-tactician.md)
+- [Terror Trepan](../features/actions/terror-trepan.md)
+- [Unsettling Visage](../features/actions/unsettling-visage.md)
 - [Wrathful Smite](../spells/level-1/wrathful-smite.md)
 - [Bolt of Celestial Light](../features/actions/bolt-of-celestial-light.md)
 - [Menacing Attack (Bonespike Helmet)](../features/actions/menacing-attack-bonespike-helmet.md)
-- [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee))
-- [Menacing Attack (Ranged)](https://bg3.wiki/wiki/Menacing_Attack_(Ranged))
+- [Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md)
+- [Menacing Attack (Ranged)](../features/actions/menacing-attack-ranged.md)
 
 ## Conditions with the same stack ID
 
@@ -100,6 +100,6 @@ FRIGHTENED
 
 | Condition | Effects |
 |---|---|
-| [Abjure Enemy: Frightened](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Abjure Enemy: Frightened](abjure-enemy-frightened.md) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
 | [Frightened](frightened-mortal-reminder.md) | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
 | Frightened | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |

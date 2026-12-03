@@ -25,7 +25,7 @@ uids:
 
 **Grieving**
 
-- The affected creature has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) but [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability](https://bg3.wiki/wiki/Ability) [Checks](https://bg3.wiki/wiki/Ability_check) while processing the loss of something dear to it.
+- The affected creature has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) but [Disadvantage](../core-rules/advantage.md) on [Ability](../core-rules/abilities.md) [Checks](../core-rules/abilities.md) while processing the loss of something dear to it.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `LOW_IRONTHRONE_MIZORA_GRIEF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_IRONTHRONE_MIZORA_GRIEF`
+[Stack ID](../core-rules/conditions.md): `LOW_IRONTHRONE_MIZORA_GRIEF`
 
 ## Notes
 
-- [Wyll](https://bg3.wiki/wiki/Wyll) receives this condition upon entering [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) cell inside the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) if the Duke is already dead there, or dies in Wyll's presence[*verify*]
+- [Wyll](../creatures/wyll.md) receives this condition upon entering [Duke Ravengard's](../creatures/ulder-ravengard.md) cell inside the [Iron Throne](../locations/iron-throne.md) if the Duke is already dead there, or dies in Wyll's presence[*verify*]

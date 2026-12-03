@@ -25,33 +25,33 @@ uids:
 
 **Detonation Impending!**
 
-- This Steel Watcher is preparing to [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate).
+- This Steel Watcher is preparing to [Self-Detonate](../features/actions/self-detonate.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BULWARK_MODE`
+[Stack ID](../core-rules/conditions.md): `BULWARK_MODE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [UnavailableInActiveRoll](https://bg3.wiki/wiki/Status_properties/UnavailableInActiveRoll)
+[More properties](../core-rules/conditions.md): [UnavailableInActiveRoll](technical/status-properties-unavailableinactiveroll.md)
 
 ## Notes
 
-- For [Steel Watcher Titans](https://bg3.wiki/wiki/Steel_Watcher_Titan), [Self-Detonate (Steel Watcher Titan)](https://bg3.wiki/wiki/Self-Detonate_(Steel_Watcher_Titan)) is similar to the [Steel Watcher's](https://bg3.wiki/wiki/Steel_Watcher) free action [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate).
+- For [Steel Watcher Titans](../creatures/steel-watcher-titan.md), [Self-Detonate (Steel Watcher Titan)](../features/actions/self-detonate-steel-watcher-titan.md) is similar to the [Steel Watcher's](../races/steel-watcher.md) free action [Self-Detonate](../features/actions/self-detonate.md).
 - Multiple stacks of Detonation Impending! are possible under certain circumstances, notably:
-  - By reducing a Steel Watcher to 0 HP while it is [Malfunctioning](https://bg3.wiki/wiki/Malfunctioning) or [Stunned](https://bg3.wiki/wiki/Stunned) if it does not have the **Detonation Impending!** condition - after which it regains 1 HP and gains two instances of **Detonation Impending!** immediately.
-  - Casting [Hold Monster](https://bg3.wiki/wiki/Hold_Monster) on a Steel Watcher that has at least one stack of **Detonation Impending!** - which adds one additional stack each time the spell is successfully cast.
+  - By reducing a Steel Watcher to 0 HP while it is [Malfunctioning](malfunctioning.md) or [Stunned](stunned.md) if it does not have the **Detonation Impending!** condition - after which it regains 1 HP and gains two instances of **Detonation Impending!** immediately.
+  - Casting [Hold Monster](../spells/level-5/hold-monster.md) on a Steel Watcher that has at least one stack of **Detonation Impending!** - which adds one additional stack each time the spell is successfully cast.
     - The second method seems to allow for unlimited stacks of the condition.
-- If a Steel Watcher with multiple stacks of **Detonation Impending!** is allowed to [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate) on its turn, it detonates once.
+- If a Steel Watcher with multiple stacks of **Detonation Impending!** is allowed to [Self-Detonate](../features/actions/self-detonate.md) on its turn, it detonates once.
   - If killed before its turn, it detonates as often as it had **Detonation Impending!** stacks. (Verified only for normal Steel Watchers)
-- Blocks usage of [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), and [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Blocks usage of [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), [Movement Speed](../core-rules/resources.md), and [Reactions](../core-rules/resources.md).
 
 ## Sources of Detonation Impending!
 
-- [Failsafe Protocol](https://bg3.wiki/wiki/Failsafe_Protocol)
-- [Self-Detonation Protocol](https://bg3.wiki/wiki/Self-Detonation_Protocol)
+- [Failsafe Protocol](../features/passive/failsafe-protocol.md)
+- [Self-Detonation Protocol](../features/actions/self-detonation-protocol.md)
 
 ## Conditions with the same stack ID
 
@@ -65,5 +65,5 @@ BULWARK_MODE
 
 | Condition | Effects |
 |---|---|
-| [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition)) | • While in this defensive state, the Steel Watcher becomes [Unyielding](https://bg3.wiki/wiki/Unyielding_Construct) and can use its [Repair Matrix](https://bg3.wiki/wiki/Repair_Matrix), [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles) and [Repelling Protocol](https://bg3.wiki/wiki/Repelling_Protocol).<br>• Also grants 75 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).<br>• If the Steel Watcher loses these temporary hit points, he automatically uses [Terminate Bulwark Protocol](https://bg3.wiki/wiki/Terminate_Bulwark_Protocol) and loses this condition.<br>• If hit by a [Flashblinder](https://bg3.wiki/wiki/Flashblinder), the Steel Watcher loses this condition. |
-| Detonation Impending! | • This Steel Watcher is preparing to [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate). |
+| [Defensive Protocol: Bulwark](defensive-protocol-bulwark-condition.md) | • While in this defensive state, the Steel Watcher becomes [Unyielding](unyielding-construct.md) and can use its [Repair Matrix](repair-matrix.md), [Hellfire Missiles](../features/actions/hellfire-missiles.md) and [Repelling Protocol](../features/actions/repelling-protocol.md).<br>• Also grants 75 [temporary hit points](../core-rules/hit-points.md).<br>• If the Steel Watcher loses these temporary hit points, he automatically uses [Terminate Bulwark Protocol](../features/actions/terminate-bulwark-protocol.md) and loses this condition.<br>• If hit by a [Flashblinder](../items/consumables/flashblinder.md), the Steel Watcher loses this condition. |
+| Detonation Impending! | • This Steel Watcher is preparing to [Self-Detonate](../features/actions/self-detonate.md). |

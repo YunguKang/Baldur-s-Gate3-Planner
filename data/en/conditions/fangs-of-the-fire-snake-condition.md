@@ -24,7 +24,7 @@ uids:
 
 **Fangs of the Fire Snake**
 
-- Affected entity's fists are flickering with flame. Its melee attacks deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Affected entity's fists are flickering with flame. Its melee attacks deal an additional 1d4 [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `FANGS_OF_THE_FIRE_SNAKE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FANGS_OF_THE_FIRE_SNAKE`
+[Stack ID](../core-rules/conditions.md): `FANGS_OF_THE_FIRE_SNAKE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Fangs of the Fire Snake
 
-- [Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake)
+- [Fangs of the Fire Snake](../features/actions/fangs-of-the-fire-snake.md)

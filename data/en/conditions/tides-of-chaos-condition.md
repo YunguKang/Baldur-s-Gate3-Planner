@@ -25,19 +25,19 @@ uids:
 
 **Tides of Chaos**
 
-- Increased chance of [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) surge (to 50%).
-- Lost immediately after casting a Level 1 or higher Spell and rolling a [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) Check.
+- Increased chance of [Wild Magic](../features/passive/wild-magic-passive-feature.md) surge (to 50%).
+- Lost immediately after casting a Level 1 or higher Spell and rolling a [Wild Magic](../features/passive/wild-magic-passive-feature.md) Check.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TIDES_OF_CHAOS_TECHNICAL`
+[Stack ID](../core-rules/conditions.md): `TIDES_OF_CHAOS_TECHNICAL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Bugs
 
-- When applied via [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos), this condition is *not* removed on Long Rest despite the tooltip. This condition is correctly removed on Long Rest when applied via the Tides of Chaos reaction.
+- When applied via [Tides of Chaos](../features/passive/tides-of-chaos.md), this condition is *not* removed on Long Rest despite the tooltip. This condition is correctly removed on Long Rest when applied via the Tides of Chaos reaction.
 
 ## Sources of Tides of Chaos
 
-- [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos)
+- [Tides of Chaos](../features/passive/tides-of-chaos.md)

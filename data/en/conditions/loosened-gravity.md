@@ -29,7 +29,7 @@ uids:
 
 **Loosened Gravity**
 
-- Your jump distance and [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) are tripled. Falling damage does not exist here. Humanoids gain new abilities that allow them to manipulate the world around them.
+- Your jump distance and [Carrying capacity](../core-rules/carrying-capacity.md) are tripled. Falling damage does not exist here. Humanoids gain new abilities that allow them to manipulate the world around them.
 
 ## Technical details
 
@@ -37,9 +37,9 @@ UID
 
 `ASTRAL_PLANE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASTRAL_PLANE`
+[Stack ID](../core-rules/conditions.md): `ASTRAL_PLANE`
 
 ## Notes
 
 - This condition also grants a unique resource "Astral Manipulation Point" but this resource cannot be used since the effects seems to be removed from the game files.
-- This condition may be a predecessor of [Astral Gravity](https://bg3.wiki/wiki/Astral_Gravity)
+- This condition may be a predecessor of [Astral Gravity](astral-gravity.md)

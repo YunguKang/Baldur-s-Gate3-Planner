@@ -24,7 +24,7 @@ uids:
 
 **Agitated**
 
-- The rothé is nervous and afraid - ready to attack at the slightest scare. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The rothé is nervous and afraid - ready to attack at the slightest scare. Has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 

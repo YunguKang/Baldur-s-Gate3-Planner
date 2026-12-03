@@ -22,7 +22,7 @@ uids:
 
 # Resistant to Lightning Damage
 
-> Not to be confused with [Resistant to Lightning Damage (Creation's Echo)](https://bg3.wiki/wiki/Resistant_to_Lightning_Damage_(Creation%27s_Echo))
+> Not to be confused with [Resistant to Lightning Damage (Creation's Echo)](resistant-to-lightning-damage-creations-echo.md)
 
 **Resistant to Lightning Damage**
 
@@ -34,12 +34,12 @@ UID
 
 `TWN_DISTILLERY_RESISTANCE_LIGHTNING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_RESISTANCE_LIGHTNING`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_RESISTANCE_LIGHTNING`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Resistant to Lightning Damage
 
-- [Lightning Resistance Aura](https://bg3.wiki/wiki/Lightning_Resistance_Aura)
+- [Lightning Resistance Aura](lightning-resistance-aura.md)

@@ -35,7 +35,7 @@ UID
 
 `HIDEOUS_LAUGHTER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](technical/prone-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](technical/unconscious-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Prone](technical/prone-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Unconscious](technical/unconscious-status-group.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -43,11 +43,11 @@ UID
 
 ## Notes
 
-- Hideous Laughter uses [Prone](prone.md) as a parent status, and as such inherits the following status groups: `SG_Prone, SG_Condition, SG_Unconscious`. [Legendary Resistance: Incapacitation](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation), via the script `AppliesCrowdControlStatus()`, checks for `SG_Prone` and `SG_Unconscious` and as such correctly triggers on cast attempts for Hideous Laughter.
+- Hideous Laughter uses [Prone](prone.md) as a parent status, and as such inherits the following status groups: `SG_Prone, SG_Condition, SG_Unconscious`. [Legendary Resistance: Incapacitation](legendary-resistance-incapacitation.md), via the script `AppliesCrowdControlStatus()`, checks for `SG_Prone` and `SG_Unconscious` and as such correctly triggers on cast attempts for Hideous Laughter.
 - Unlike ordinary prone, this condition cannot be cleared with the [Help](../features/actions/help.md) action.
 
 ## Sources of Hideous Laughter
 
-- [Scroll of Tasha's Hideous Laughter](https://bg3.wiki/wiki/Scroll_of_Tasha's_Hideous_Laughter)
+- [Scroll of Tasha's Hideous Laughter](../items/consumables/scroll-of-tashas-hideous-laughter.md)
 - [Grim Irony](../features/passive/grim-irony.md)
 - [Tasha's Hideous Laughter](../spells/level-1/tashas-hideous-laughter.md)

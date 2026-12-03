@@ -23,7 +23,7 @@ uids:
 
 **Prophecy: Cutting Edge**
 
-- Deal at least 1 [Slashing](https://bg3.wiki/wiki/Slashing) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Slashing](../core-rules/damage-types/slashing.md) to an enemy to regain a [Portent Die](../features/passive/portent.md).
 
 ## Technical details
 
@@ -31,13 +31,13 @@ UID
 
 `DIVINATION_DAMAGE_SLASHING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
-- This is one of the randomly selected prophecies to fulfill from [Expert Divination](https://bg3.wiki/wiki/Expert_Divination).
-- Damage from [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) will not fulfill this prophecy, as Cloud of Daggers is a "summon" and thus the source of the [Slashing](https://bg3.wiki/wiki/Slashing) damage, not the caster.
+- This is one of the randomly selected prophecies to fulfill from [Expert Divination](../features/passive/expert-divination.md).
+- Damage from [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) will not fulfill this prophecy, as Cloud of Daggers is a "summon" and thus the source of the [Slashing](../core-rules/damage-types/slashing.md) damage, not the caster.
 
 ## Sources of Prophecy: Cutting Edge
 
-- [Expert Divination](https://bg3.wiki/wiki/Expert_Divination)
+- [Expert Divination](../features/passive/expert-divination.md)

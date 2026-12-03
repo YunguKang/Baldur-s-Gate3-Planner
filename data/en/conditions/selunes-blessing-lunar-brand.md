@@ -25,7 +25,7 @@ uids:
 
 **Selune's Blessing: Lunar Brand**
 
-- Your attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Your attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY`
+[Stack ID](../core-rules/conditions.md): `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Selune's Blessing: Lunar Brand
 
-- [Moonmote](https://bg3.wiki/wiki/Moonmote)
+- [Moonmote](../spells/level-0/moonmote.md)
 
 ## Conditions with the same stack ID
 
@@ -53,5 +53,5 @@ MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY
 
 | Condition | Effects |
 |---|---|
-| [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight) | • This creature's weapon attacks deal an additional 5d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
-| Selune's Blessing: Lunar Brand | • Your attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
+| [Brand of the Silverlight](brand-of-the-silverlight.md) | • This creature's weapon attacks deal an additional 5d8 [Radiant](../core-rules/damage-types/radiant.md) damage. |
+| Selune's Blessing: Lunar Brand | • Your attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage. |

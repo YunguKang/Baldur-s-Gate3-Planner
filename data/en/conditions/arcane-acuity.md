@@ -48,11 +48,11 @@ UID
 ## Sources of Arcane Acuity
 
 - [Elixir of Battlemage's Power](../items/consumables/elixir-of-battlemages-power.md)
-- [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage's_Power)
+- [Gloves of Battlemage's Power](../equipment/handwear/gloves-of-battlemages-power.md)
 - [Hat of Fire Acuity](../equipment/headwear/hat-of-fire-acuity.md)
 - [Hat of Storm Scion's Power](../equipment/headwear/hat-of-storm-scions-power.md)
 - [Helmet of Arcane Acuity](../equipment/headwear/helmet-of-arcane-acuity.md)
 - [Battle Acuity](../features/passive/battle-acuity.md)
-- [Battlemage's Power](https://bg3.wiki/wiki/Battlemage's_Power)
+- [Battlemage's Power](../features/passive/battlemages-power.md)
 - [Fire Acuity](../features/passive/fire-acuity.md)
 - [Thunderous Acuity](../features/passive/thunderous-acuity.md)

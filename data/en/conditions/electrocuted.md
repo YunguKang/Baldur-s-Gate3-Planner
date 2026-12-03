@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `SHOCKED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -43,7 +43,7 @@ UID
 
 ## Sources of Electrocuted
 
-- [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam)
+- [Electrified Steam](../core-rules/surfaces/electrified-steam.md)
 - [Electrified Water](../core-rules/surfaces/electrified-water.md)
 
 ## Conditions with the same stack ID

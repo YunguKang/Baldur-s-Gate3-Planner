@@ -25,7 +25,7 @@ uids:
 
 **Survival Instinct**
 
-- If the character reaches 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), it regains 3d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) instead of falling Unconscious.
+- If the character reaches 0 [Hit Points](../core-rules/hit-points.md), it regains 3d4 [Hit Points](../core-rules/hit-points.md) instead of falling Unconscious.
 
 ## Technical details
 
@@ -35,10 +35,10 @@ UIDs
 
 `SURVIVAL_INSTINCT_DOWNED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SURVIVAL_INSTINCT`
+[Stack ID](../core-rules/conditions.md): `SURVIVAL_INSTINCT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Survival Instinct
 
-- [Survival Instinct](https://bg3.wiki/wiki/Survival_Instinct)
+- [Survival Instinct](../features/illithid-powers/survival-instinct.md)

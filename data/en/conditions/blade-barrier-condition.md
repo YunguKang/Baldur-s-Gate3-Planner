@@ -25,7 +25,7 @@ uids:
 **Blade Barrier**
 
 - Creatures that approach the barrier are slit and sliced and cut and carved like so much meat on a blood-grouted block.
-- Affected entities take 6d10 [Slashing](https://bg3.wiki/wiki/Slashing) damage per turn.
+- Affected entities take 6d10 [Slashing](../core-rules/damage-types/slashing.md) damage per turn.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `BLADE_BARRIER_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLADE_BARRIER`
+[Stack ID](../core-rules/conditions.md): `BLADE_BARRIER`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Sources of Blade Barrier
 
-- [Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(area))
+- [Blade Barrier](../spells/areas/blade-barrier-area.md)

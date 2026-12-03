@@ -23,7 +23,7 @@ uids:
 
 **Polma's Wrath**
 
-- Polma is enraged! [Strength](https://bg3.wiki/wiki/Strength) increased by 4, [Armour Class](https://bg3.wiki/wiki/Armour_Class) reduced by 2.
+- Polma is enraged! [Strength](../core-rules/abilities/strength.md) increased by 4, [Armour Class](../core-rules/armour-class.md) reduced by 2.
 
 ## Technical details
 
@@ -31,10 +31,10 @@ UID
 
 `GOB_OGRE_ENRAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Polma's Wrath
 
-- [Polma's Wrath](https://bg3.wiki/wiki/Polma%27s_Wrath)
+- [Polma's Wrath](../features/actions/polmas-wrath.md)

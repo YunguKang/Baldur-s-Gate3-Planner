@@ -26,17 +26,17 @@ uids:
 
 *The dead girl's Sapping Curse is draining your vitality.*
 
-- Affected entity takes takes 4d6+4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn. Take half damage on succeeding a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 8 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity takes takes 4d6+4 [Necrotic](../core-rules/damage-types/necrotic.md) per turn. Take half damage on succeeding a [DC](../core-rules/dice-rolls.md) 8 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 - Doubled movement cost.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_DEADGIRL_STATUS`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_DEADGIRL_STATUS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Vitality Drain
 
-- [Sapping Curse](https://bg3.wiki/wiki/Sapping_Curse)
+- [Sapping Curse](sapping-curse.md)

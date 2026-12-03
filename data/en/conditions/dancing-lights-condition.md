@@ -28,8 +28,8 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DANCING_LIGHTS`
+[Stack ID](../core-rules/conditions.md): `DANCING_LIGHTS`
 
 ## Sources of Dancing Lights
 
-- [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9))
+- [Dancing Lights](../features/actions/dancing-lights-deep-rothe.md)

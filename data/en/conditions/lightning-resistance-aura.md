@@ -24,7 +24,7 @@ uids:
 
 **Lightning Resistance Aura**
 
-- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) damage.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `TWN_DISTILLERY_AURA_LIGHTNING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_AURA_LIGHTNING`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_AURA_LIGHTNING`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Condition: Resistant to Lightning Damage
 
-**[Resistant to Lightning Damage](https://bg3.wiki/wiki/Resistant_to_Lightning_Damage)**
+**[Resistant to Lightning Damage](resistant-to-lightning-damage.md)**
 
 Radius: 7 m (23 ft)
 
@@ -46,8 +46,8 @@ Radius: 7 m (23 ft)
 
 ## Sources of Lightning Resistance Aura
 
-- [Dreamlike Aura: Lightning](https://bg3.wiki/wiki/Dreamlike_Aura:_Lightning)
+- [Dreamlike Aura: Lightning](../features/passive/dreamlike-aura-lightning.md)
 
 ## Creatures with Lightning Resistance Aura
 
-- [Lightning Hallucination](https://bg3.wiki/wiki/Lightning_Hallucination)
+- [Lightning Hallucination](../creatures/lightning-hallucination.md)

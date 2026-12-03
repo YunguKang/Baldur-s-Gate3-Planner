@@ -34,13 +34,13 @@ UID
 
 `SHADOWINFUSION_HOUND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHADOWINFUSION`
+[Stack ID](../core-rules/conditions.md): `SHADOWINFUSION`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Grants:
 
-- **[Right Behind You](https://bg3.wiki/wiki/Right_Behind_You) (Reaction)**: Materialise next to your summoner's victim.
+- **[Right Behind You](../features/actions/right-behind-you.md) (Reaction)**: Materialise next to your summoner's victim.
 
 ## Conditions with the same stack ID
 
@@ -54,5 +54,5 @@ SHADOWINFUSION
 
 | Condition | Effects |
 |---|---|
-| [Shadow Infusion](https://bg3.wiki/wiki/Shadow_Infusion_(Accursed_Spectre)) | • Close to another creature of the shadows. The Accursed Spectre has gained the Splinter Shadow reaction. |
+| [Shadow Infusion](shadow-infusion-accursed-spectre.md) | • Close to another creature of the shadows. The Accursed Spectre has gained the Splinter Shadow reaction. |
 | Shadow Infusion | • Close to another creature of the shadows. The Hound of Ill Omen has gained the Right Behind You reaction. |

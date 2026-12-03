@@ -24,7 +24,7 @@ uids:
 
 **Magic Weapon**
 
-- Weapon has become magical, receiving a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Damage Rolls](https://bg3.wiki/wiki/Damage_Roll).
+- Weapon has become magical, receiving a +1 bonus to [Attack Rolls](../core-rules/attacks.md) and [Damage Rolls](../core-rules/damage.md).
 
 ## Technical details
 
@@ -32,15 +32,15 @@ UID
 
 `MAGIC_WEAPON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAGIC_WEAPON`
+[Stack ID](../core-rules/conditions.md): `MAGIC_WEAPON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [RemoveOnLongRest](https://bg3.wiki/wiki/Status_properties/RemoveOnLongRest)
+[More properties](../core-rules/conditions.md): [RemoveOnLongRest](technical/status-properties-removeonlongrest.md)
 
 ## Sources of Magic Weapon
 
-- [Scroll of Magic Weapon](https://bg3.wiki/wiki/Scroll_of_Magic_Weapon)
-- [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon)
+- [Scroll of Magic Weapon](../items/consumables/scroll-of-magic-weapon.md)
+- [Magic Weapon](../spells/level-2/magic-weapon.md)

@@ -24,18 +24,18 @@ uids:
 
 **Draconic Prowess: Frost**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [checks](https://bg3.wiki/wiki/Ability_Checks), [resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage, and can use [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../core-rules/advantage.md) on Intimidation and Persuasion [checks](../core-rules/abilities.md), [resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage, and can use [Ice Storm](../spells/level-4/ice-storm.md) once until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_DRAGONBORN_ICE`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_DRAGONBORN_ICE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Grants:
 
-- **[Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (Action + Level 4 Spell Slot)**: Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Cold](https://bg3.wiki/wiki/Cold) damage. It also creates an [Ice](https://bg3.wiki/wiki/Ice_(surface)) surface that lasts 2 turns.
+- **[Ice Storm](../spells/level-4/ice-storm.md) (Action + Level 4 Spell Slot)**: Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Cold](../core-rules/damage-types/cold.md) damage. It also creates an [Ice](../core-rules/surfaces/ice.md) surface that lasts 2 turns.
 
 ## Sources of Draconic Prowess: Frost
 
-- [Elixir of Dragonborn Prowess: Frost](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Frost)
+- [Elixir of Dragonborn Prowess: Frost](../items/consumables/elixir-of-dragonborn-prowess-frost.md)

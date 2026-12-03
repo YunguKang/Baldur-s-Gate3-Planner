@@ -25,7 +25,7 @@ uids:
 
 **Fear Aura**
 
-- The affected creature can [Frighten](https://bg3.wiki/wiki/Frightened) nearby beasts and humanoids with its fey presence.
+- The affected creature can [Frighten](frightened.md) nearby beasts and humanoids with its fey presence.
 
 ## Technical details
 
@@ -33,30 +33,30 @@ UID
 
 `MEENLOCK_FEAR_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MEENLOCK_FEAR_AURA`
+[Stack ID](../core-rules/conditions.md): `MEENLOCK_FEAR_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Condition: Meenlock Fear
 
-**[Meenlock Fear](https://bg3.wiki/wiki/Meenlock_Fear)**
+**[Meenlock Fear](meenlock-fear.md)**
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
 Radius: 4 m (13 ft)
 
-- The affected creature's proximity to a Meenlock fills it with fear. It is [Frightened](https://bg3.wiki/wiki/Frightened) unless it succeeds a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature's proximity to a Meenlock fills it with fear. It is [Frightened](frightened.md) unless it succeeds a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Notes
 
-- [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good_(condition)) explicitly blocks the Frightened condition from applying.
+- [Protection from Evil and Good](protection-from-evil-and-good-condition.md) explicitly blocks the Frightened condition from applying.
 
 ## Creatures with Fear Aura
 
-- [Meenlock (creature)](https://bg3.wiki/wiki/Meenlock_(creature))
+- [Meenlock (creature)](../creatures/meenlock-creature.md)

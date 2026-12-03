@@ -26,15 +26,15 @@ wiki_categories:
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Notes
 
-- Clues to the location of [Mystic Carrion's](https://bg3.wiki/wiki/Mystic_Carrion) heart is found in the book [Funerary Jar Form and Function](https://bg3.wiki/wiki/Funerary_Jar_Form_and_Function).
+- Clues to the location of [Mystic Carrion's](../creatures/mystic-carrion.md) heart is found in the book [Funerary Jar Form and Function](../items/other/funerary-jar-form-and-function.md).
 
 ## Creatures with Unbeating Heart
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../creatures/mystic-carrion.md)
 
 ## Brief preview
 

@@ -25,7 +25,7 @@ uids:
 
 **Clown Face-Paint**
 
-- You are unaffected by [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter).
+- You are unaffected by [Hideous Laughter](hideous-laughter.md).
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UIDs
 
 `WYR_FACEPAINT_CLOWN_DRIBBLES`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_FACEPAINT_CLOWN`
+[Stack ID](../core-rules/conditions.md): `WYR_FACEPAINT_CLOWN`
 
 ## Sources of Clown Face-Paint
 
-- [Face-Painting Kit](https://bg3.wiki/wiki/Face-Painting_Kit)
+- [Face-Painting Kit](../items/consumables/face-painting-kit.md)
 
 ## Creatures with Clown Face-Paint
 
-- [Dribbles](https://bg3.wiki/wiki/Dribbles)
+- [Dribbles](../creatures/dribbles.md)

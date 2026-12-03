@@ -24,16 +24,16 @@ uids:
 
 **Static Discharge: Electroshock**
 
-- Standing near a statically charged Bernard. Takes 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) each turn, can't take [reactions](https://bg3.wiki/wiki/Reaction) and will take an additional 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) if it attacks Bernard.
+- Standing near a statically charged Bernard. Takes 2d8 [Lightning](../core-rules/damage-types/lightning.md) each turn, can't take [reactions](../core-rules/resources.md) and will take an additional 2d8 [Lightning](../core-rules/damage-types/lightning.md) if it attacks Bernard.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STATIC_DISCHARGE`
+[Stack ID](../core-rules/conditions.md): `STATIC_DISCHARGE`
 
 ## Notes
 
-- Only blocks the [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource. Other types of [Reactions](https://bg3.wiki/wiki/Reactions) that don't cost a resource are unaffected.
+- Only blocks the [Reaction](../core-rules/resources.md) resource. Other types of [Reactions](../core-rules/reactions.md) that don't cost a resource are unaffected.
 
 ## Sources of Static Discharge: Electroshock
 
-- [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura)
+- [Static Discharge Aura](static-discharge-aura.md)

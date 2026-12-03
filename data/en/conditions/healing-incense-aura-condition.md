@@ -24,7 +24,7 @@ uids:
 
 **Healing Incense Aura**
 
-- Applies [Healing Incense](https://bg3.wiki/wiki/Healing_Incense) to affected entity and allies within 9 m (30 ft), regaining 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn.
+- Applies [Healing Incense](healing-incense.md) to affected entity and allies within 9 m (30 ft), regaining 1d4 [Hit Points](../core-rules/hit-points.md) per turn.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `MAG_DEVOTEES_MACE_HEALING_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DEVOTEES_MACE_HEALING_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_DEVOTEES_MACE_HEALING_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Condition: Healing Incense
 
-**[Healing Incense](https://bg3.wiki/wiki/Healing_Incense)**
+**[Healing Incense](healing-incense.md)**
 
 Radius: 9 m (30 ft)
 
-- Affected entity regains 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of the spellcaster's turn, as long as they remain within 9 m (30 ft) of them.
+- Affected entity regains 1d4 [Hit Points](../core-rules/hit-points.md) at the start of the spellcaster's turn, as long as they remain within 9 m (30 ft) of them.
 
 ## Sources of Healing Incense Aura
 
-- [Healing Incense Aura](https://bg3.wiki/wiki/Healing_Incense_Aura)
+- [Healing Incense Aura](../features/actions/healing-incense-aura.md)

@@ -21,7 +21,7 @@ uids:
 
 # Owlbear's Rage (Tactician)
 
-> See also: [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage) and [Owlbear's Rage (Wild Shape)](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape))
+> See also: [Owlbear's Rage](owlbears-rage.md) and [Owlbear's Rage (Wild Shape)](owlbears-rage-wild-shape.md)
 
 **Owlbear's Rage**
 
@@ -33,7 +33,7 @@ UID
 
 `FOR_OWLBEAR_ENRAGE_HARDCORE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
 [Loses duration](../core-rules/conditions.md): N/A
 
@@ -41,7 +41,7 @@ UID
 
 ## Grants:
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) (Action)**: Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](prone.md). (Recharge: Per turn.)
+- **[Multiattack](../features/actions/multiattack-owlbear.md) (Action)**: Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](prone.md). (Recharge: Per turn.)
 
 ## Notes
 
@@ -49,5 +49,5 @@ UID
 
 ## Sources of Owlbear's Rage
 
-- [A Mother's Desperation](https://bg3.wiki/wiki/A_Mother's_Desperation)
-- [Vengeful Father](https://bg3.wiki/wiki/Vengeful_Father)
+- [A Mother's Desperation](../features/actions/a-mothers-desperation.md)
+- [Vengeful Father](../features/actions/vengeful-father.md)

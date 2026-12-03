@@ -24,7 +24,7 @@ uids:
 
 **Bolstering Magic: Boon**
 
-- Bolstered by wild magic. Has a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check)
+- Bolstered by wild magic. Has a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md)
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `BOLSTERING_MAGIC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BOLSTERING_MAGIC`
+[Stack ID](../core-rules/conditions.md): `BOLSTERING_MAGIC`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Bolstering Magic: Boon
 
-- [Bolstering Magic: Boon](https://bg3.wiki/wiki/Bolstering_Magic:_Boon)
+- [Bolstering Magic: Boon](../features/actions/bolstering-magic-boon.md)

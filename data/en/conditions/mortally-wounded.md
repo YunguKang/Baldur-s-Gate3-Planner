@@ -31,8 +31,8 @@ UID
 
 `SHA_SHARSPEAR_MORTALWOUND`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Mortally Wounded
 
-- [Nightsong](https://bg3.wiki/wiki/Aylin), when she is struck by [Shar's Spear of Evening](https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening).
+- [Nightsong](../creatures/aylin.md), when she is struck by [Shar's Spear of Evening](../equipment/weapons/shars-spear-of-evening.md).

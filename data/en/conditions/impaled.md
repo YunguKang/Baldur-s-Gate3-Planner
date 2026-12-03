@@ -33,15 +33,15 @@ UID
 
 `HAV_GHOULSPIKED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `KNOCKED_OUT_SURRENDER`
+[Stack ID](../core-rules/conditions.md): `KNOCKED_OUT_SURRENDER`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 3
+[Stack priority](../core-rules/conditions.md): 3
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [AllowLeaveCombat](https://bg3.wiki/wiki/Status_properties/AllowLeaveCombat)
+[More properties](../core-rules/conditions.md): [AllowLeaveCombat](technical/status-properties-allowleavecombat.md)
 
 ## Sources of Impaled
 
-- Several NPC's at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) receive this condition if they fail at D20 [Constitution](https://bg3.wiki/wiki/Constitution) check when the location is ambushed by [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror).
+- Several NPC's at [Last Light Inn](../locations/last-light-inn.md) receive this condition if they fail at D20 [Constitution](../core-rules/abilities/constitution.md) check when the location is ambushed by [Winged Horrors](../creatures/winged-horror.md).
 
 ## Notes
 
@@ -60,4 +60,4 @@ KNOCKED_OUT_SURRENDER
 | Condition | Effects |
 |---|---|
 | Impaled | • A ghoul's spike prevents this creature from moving. |
-| [Sapped](https://bg3.wiki/wiki/Sapped_(condition)) | Target has been psionically drained. |
+| [Sapped](sapped-condition.md) | Target has been psionically drained. |

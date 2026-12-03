@@ -19,6 +19,6 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition)) | • Appearance is entirely changed. |
-| [Infiltration Expertise](https://bg3.wiki/wiki/Infiltration_Expertise_(condition)) | • Appearance is entirely changed. |
-| [Seeming](https://bg3.wiki/wiki/Seeming_(condition)) | • Appearance is entirely changed. |
+| [Disguise Self](../disguise-self-condition.md) | • Appearance is entirely changed. |
+| [Infiltration Expertise](../infiltration-expertise-condition.md) | • Appearance is entirely changed. |
+| [Seeming](../seeming-condition.md) | • Appearance is entirely changed. |

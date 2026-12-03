@@ -24,7 +24,7 @@ uids:
 
 **Protection from Energy: Lightning**
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage
+- Has [Resistance](../core-rules/damage.md) to [Lightning](../core-rules/damage-types/lightning.md) damage
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `PROTECTION_FROM_ENERGY_LIGHTNING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROTECTION_FROM_ENERGY_LIGHTNING`
+[Stack ID](../core-rules/conditions.md): `PROTECTION_FROM_ENERGY_LIGHTNING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Protection from Energy: Lightning
 
-- [Protection from Energy: Lightning](https://bg3.wiki/wiki/Protection_from_Energy:_Lightning)
+- [Protection from Energy: Lightning](../spells/level-3/protection-from-energy-lightning.md)

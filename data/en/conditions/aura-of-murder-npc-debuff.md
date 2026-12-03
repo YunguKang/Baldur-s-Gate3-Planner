@@ -22,11 +22,11 @@ uids:
 
 # Aura of Murder (NPC, debuff)
 
-> See also: [Aura of Murder (disambiguation)](https://bg3.wiki/wiki/Aura_of_Murder_(disambiguation))
+> See also: [Aura of Murder (disambiguation)](../disambiguation/aura-of-murder-disambiguation.md)
 
 **Aura of Murder**
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Technical details
 
@@ -34,16 +34,16 @@ UID
 
 `AURA_OF_MURDER_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_MURDER_BUFF`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_MURDER_BUFF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Aura of Murder
 
-- [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))
+- [Aura of Murder](aura-of-murder-npc.md)

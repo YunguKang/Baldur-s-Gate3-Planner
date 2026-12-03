@@ -24,16 +24,16 @@ uids:
 
 **Volatile Blood**
 
-- This creature takes 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and Detonate upon death.
+- This creature takes 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn and Detonate upon death.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_IRONTHRONE_MIZORA_EXPLODINGSPIDERS`
+[Stack ID](../core-rules/conditions.md): `LOW_IRONTHRONE_MIZORA_EXPLODINGSPIDERS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Creatures with Volatile Blood
 
-- [Combustion Belly Spiderling](https://bg3.wiki/wiki/Combustion_Belly_Spiderling)
+- [Combustion Belly Spiderling](../creatures/combustion-belly-spiderling.md)

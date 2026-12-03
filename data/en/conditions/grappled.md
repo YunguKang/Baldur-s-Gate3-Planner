@@ -27,7 +27,7 @@ uids:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-> This article is about an unimplemented Grappled condition. For other uses, see [Grapple (disambiguation)](https://bg3.wiki/wiki/Grapple_(disambiguation)).
+> This article is about an unimplemented Grappled condition. For other uses, see [Grapple (disambiguation)](../disambiguation/grapple-disambiguation.md).
 
 **Grappled**
 
@@ -41,7 +41,7 @@ UID
 
 `GRAPPLED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 

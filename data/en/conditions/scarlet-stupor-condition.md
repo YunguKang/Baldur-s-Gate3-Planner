@@ -25,7 +25,7 @@ uids:
 
 **Scarlet Stupor**
 
-- The next creature to roll a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against one of your spells has [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- The next creature to roll a [Saving Throw](../core-rules/saving-throws.md) against one of your spells has [Disadvantage](../core-rules/advantage.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `MAG_BLOODFEEDER_SCARLET_TRANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BLOODFEEDER_SCARLET_TRANCE`
+[Stack ID](../core-rules/conditions.md): `MAG_BLOODFEEDER_SCARLET_TRANCE`
 
 ## Sources of Scarlet Stupor
 
-- [Scarlet Stupor](https://bg3.wiki/wiki/Scarlet_Stupor)
+- [Scarlet Stupor](../features/actions/scarlet-stupor.md)
 
 ## Conditions with the same stack ID
 
@@ -51,5 +51,5 @@ MAG_BLOODFEEDER_SCARLET_TRANCE
 
 | Condition | Effects |
 |---|---|
-| [Scarlet Saturation](https://bg3.wiki/wiki/Scarlet_Saturation_(condition)) | • Your next attack is guaranteed to [Critically Hit](https://bg3.wiki/wiki/Critical_Hit). |
-| Scarlet Stupor | • The next creature to roll a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against one of your spells has [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
+| [Scarlet Saturation](scarlet-saturation-condition.md) | • Your next attack is guaranteed to [Critically Hit](../core-rules/critical-hit.md). |
+| Scarlet Stupor | • The next creature to roll a [Saving Throw](../core-rules/saving-throws.md) against one of your spells has [Disadvantage](../core-rules/advantage.md). |

@@ -25,7 +25,7 @@ uids:
 
 **Cat's Grace**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).
 - Only takes half damage from falling.
 
 ## Technical details
@@ -34,19 +34,19 @@ UID
 
 `MAG_CATS_GRACE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CATS_GRACE`
+[Stack ID](../core-rules/conditions.md): `CATS_GRACE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Cat's Grace
 
-- [The Graceful Cloth](https://bg3.wiki/wiki/The_Graceful_Cloth)
+- [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md)
 
 ## Conditions with the same stack ID
 
@@ -60,5 +60,5 @@ CATS_GRACE
 
 | Condition | Effects |
 |---|---|
-| Cat's Grace | • Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Only takes half damage from falling. |
-| [Cat's Grace](https://bg3.wiki/wiki/Cat%27s_Grace_(condition)) | • Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Only takes half damage from falling. |
+| Cat's Grace | • Has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).<br>• Only takes half damage from falling. |
+| [Cat's Grace](cats-grace-condition.md) | • Has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).<br>• Only takes half damage from falling. |

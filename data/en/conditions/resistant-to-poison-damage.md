@@ -22,7 +22,7 @@ uids:
 
 # Resistant to Poison Damage
 
-> See also: [Resistant to Poison Damage (Nature's Step)](https://bg3.wiki/wiki/Resistant_to_Poison_Damage_(Nature%27s_Step))
+> See also: [Resistant to Poison Damage (Nature's Step)](resistant-to-poison-damage-natures-step.md)
 
 **Resistant to Poison Damage**
 
@@ -34,10 +34,10 @@ UID
 
 `TWN_DISTILLERY_RESISTANCE_POISON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_RESISTANCE_POISON`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_RESISTANCE_POISON`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Resistant to Poison Damage
 
-- [Poison Resistance Aura](https://bg3.wiki/wiki/Poison_Resistance_Aura)
+- [Poison Resistance Aura](poison-resistance-aura.md)

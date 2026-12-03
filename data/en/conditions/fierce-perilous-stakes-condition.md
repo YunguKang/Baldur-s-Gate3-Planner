@@ -22,11 +22,11 @@ uids:
 
 # Fierce Perilous Stakes (condition)
 
-> Not to be confused with [Perilous Stakes (condition)](https://bg3.wiki/wiki/Perilous_Stakes_(condition))
+> Not to be confused with [Perilous Stakes (condition)](perilous-stakes-condition.md)
 
 **Perilous Stakes**
 
-- Affected entity's attacks deal an additional 15 [Psychic](https://bg3.wiki/wiki/Psychic) damage and heal 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points). The entity scores a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when rolling a 15 or higher. The entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to all damage.
+- Affected entity's attacks deal an additional 15 [Psychic](../core-rules/damage-types/psychic.md) damage and heal 2d8 [Hit Points](../core-rules/hit-points.md). The entity scores a [Critical Hit](../core-rules/critical-hit.md) when rolling a 15 or higher. The entity is [Vulnerable](../core-rules/resistances.md) to all damage.
 
 ## Technical details
 
@@ -40,4 +40,4 @@ UID
 
 ## Sources of Perilous Stakes
 
-- [Fierce Perilous Stakes](https://bg3.wiki/wiki/Fierce_Perilous_Stakes)
+- [Fierce Perilous Stakes](../features/illithid-powers/fierce-perilous-stakes.md)

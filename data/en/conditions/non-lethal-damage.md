@@ -35,11 +35,11 @@ UIDs
 
 `MAG_NON_LETHAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `NON_LETHAL`
+[Stack ID](../core-rules/conditions.md): `NON_LETHAL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Non-Lethal Damage
 
-- [Non-Lethality](https://bg3.wiki/wiki/Non-Lethality)
-- [Toggle Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)
+- [Non-Lethality](../features/passive/non-lethality.md)
+- [Toggle Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md)

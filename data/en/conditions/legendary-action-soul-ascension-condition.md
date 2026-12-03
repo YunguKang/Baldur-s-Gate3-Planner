@@ -26,11 +26,11 @@ uids:
 
 # Legendary Action: Soul Ascension (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Soul Ascension**
 
-- Raphael can spend a Legendary Action to immediately cast [Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension) when he or his allies are attacked.
+- Raphael can spend a Legendary Action to immediately cast [Soul Ascension](../spells/level-6/soul-ascension.md) when he or his allies are attacked.
 
 ## Technical details
 
@@ -46,16 +46,16 @@ UIDs
 
 ## Reaction: Soul Ascension (reaction)
 
-[Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension_(reaction))
+[Soul Ascension](../features/actions/soul-ascension-reaction.md)
 
-[Ascends](https://bg3.wiki/wiki/Hellfire_Cambion_(Condition)) allied Cambions with a column of writhing souls that deals 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) to any non-fiend caught inside.
+[Ascends](hellfire-cambion.md) allied Cambions with a column of writhing souls that deals 6d10 [Necrotic](../core-rules/damage-types/necrotic.md) to any non-fiend caught inside.
 
 - UID `Interrupt_LOW_Raphael_CascadeOfSouls`
 
 ## Sources of Legendary Action: Soul Ascension
 
-- [Legendary Action: Soul Ascension](https://bg3.wiki/wiki/Legendary_Action:_Soul_Ascension)
+- [Legendary Action: Soul Ascension](../features/passive/legendary-action-soul-ascension.md)
 
 ## Creatures with Legendary Action: Soul Ascension
 
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](../creatures/raphael.md)

@@ -25,7 +25,7 @@ uids:
 **Surgeon's Chosen**
 
 - Carrying the implement requested by the Surgeon to complete its surgery.
-- The nurse gains a +4 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- The nurse gains a +4 bonus to [Armour Class](../core-rules/armour-class.md).
 
 ## Technical details
 
@@ -33,25 +33,25 @@ UID
 
 `SURGEON_NURSE_REQUEST_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `NURSE_REQUEST_BUFF`
+[Stack ID](../core-rules/conditions.md): `NURSE_REQUEST_BUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Grants:
 
-- **[Hand Me My Saw](https://bg3.wiki/wiki/Hand_Me_My_Saw) (Action)**: Equips the Surgeon with a gory, jagged bonesaw, allowing him to cast [Bloody Bonesaw](https://bg3.wiki/wiki/Bloody_Bonesaw). (Recharge: Per turn.)
+- **[Hand Me My Saw](../features/actions/hand-me-my-saw.md) (Action)**: Equips the Surgeon with a gory, jagged bonesaw, allowing him to cast [Bloody Bonesaw](../features/actions/bloody-bonesaw.md). (Recharge: Per turn.)
 
-- **[Hand Me My Syringe](https://bg3.wiki/wiki/Hand_Me_My_Syringe) (Action)**: Equips the Surgeon with a crusty, rusted syringe, allowing him to cast [This Won't Hurt A Bit](https://bg3.wiki/wiki/This_Won%27t_Hurt_A_Bit). (Recharge: Per turn.)
+- **[Hand Me My Syringe](../features/actions/hand-me-my-syringe.md) (Action)**: Equips the Surgeon with a crusty, rusted syringe, allowing him to cast [This Won't Hurt A Bit](../features/actions/this-wont-hurt-a-bit.md). (Recharge: Per turn.)
 
-- **[Hand Me My Trepan](https://bg3.wiki/wiki/Hand_Me_My_Trepan) (Bonus Action)**: Equips the Surgeon with a poisonous trepan, allowing him to cast [Terror Trepan](https://bg3.wiki/wiki/Terror_Trepan). (Recharge: Per turn.)
+- **[Hand Me My Trepan](../features/actions/hand-me-my-trepan.md) (Bonus Action)**: Equips the Surgeon with a poisonous trepan, allowing him to cast [Terror Trepan](../features/actions/terror-trepan.md). (Recharge: Per turn.)
 
-- **[Hand Me My Leech](https://bg3.wiki/wiki/Hand_Me_My_Leech) (Bonus Action)**: Equips the Surgeon with a bloated, biting leech, allowing him to cast [Leech](https://bg3.wiki/wiki/Lethal_Leech). (Recharge: Per turn.)
+- **[Hand Me My Leech](../features/actions/hand-me-my-leech.md) (Bonus Action)**: Equips the Surgeon with a bloated, biting leech, allowing him to cast [Leech](../features/actions/lethal-leech.md). (Recharge: Per turn.)
 
 ## Notes
 
@@ -59,4 +59,4 @@ UID
 
 ## Sources of Surgeon's Chosen
 
-- [Request Surgical Instrument](https://bg3.wiki/wiki/Request_Surgical_Instrument)
+- [Request Surgical Instrument](../features/actions/request-surgical-instrument.md)

@@ -22,15 +22,15 @@ uids:
 
 # Blindness (condition)
 
-> Not to be confused with [Blinded](https://bg3.wiki/wiki/Blinded)
+> Not to be confused with [Blinded](blinded.md)
 
 **Blindness**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- At the end of each turn, the affected creature rolls a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against the [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) of the caster. If successful, the condition is removed.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
+- At the end of each turn, the affected creature rolls a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) against the [Spell Save DC](../core-rules/dice-rolls.md) of the caster. If successful, the condition is removed.
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
+[Blinded](technical/blinded-status-group.md)
 
 ## Technical details
 
@@ -38,20 +38,20 @@ UID
 
 `BLINDNESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLINDNESS`
+[Stack ID](../core-rules/conditions.md): `BLINDNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Blind](https://bg3.wiki/wiki/Status_properties/Blind), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- Blindness has no effect on the range of [Throw](https://bg3.wiki/wiki/Throw) or any other action with the [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)) flag.
+- Blindness has no effect on the range of [Throw](../features/actions/throw.md) or any other action with the [IgnoreVisionBlock](../spells/technical/ignorevisionblock-spell-flag.md) flag.
 
 ## Sources of Blindness
 
-- [Scroll of Blindness](https://bg3.wiki/wiki/Scroll_of_Blindness)
-- [Blindness](https://bg3.wiki/wiki/Blindness)
-- [Urticating Hairs](https://bg3.wiki/wiki/Urticating_Hairs)
+- [Scroll of Blindness](../items/consumables/scroll-of-blindness.md)
+- [Blindness](../spells/level-2/blindness.md)
+- [Urticating Hairs](../features/actions/urticating-hairs.md)

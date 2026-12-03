@@ -32,9 +32,9 @@ UID
 
 `SWARM_WAKETHEDEAD_GHOUL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SWARM_WAKETHEDEAD_GHOUL`
+[Stack ID](../core-rules/conditions.md): `SWARM_WAKETHEDEAD_GHOUL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md)
 
 ## Notes
 
@@ -42,4 +42,4 @@ UID
 
 ## Creatures with Gnawing Horde
 
-- [Ghoul (Danse Macabre)](https://bg3.wiki/wiki/Ghoul_(Danse_Macabre))
+- [Ghoul (Danse Macabre)](../creatures/ghoul-danse-macabre.md)

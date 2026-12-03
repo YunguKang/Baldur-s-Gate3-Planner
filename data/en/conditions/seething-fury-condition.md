@@ -26,7 +26,7 @@ uids:
 
 - Rage brews within the gnoll. Once it gives in to its fury, it'll be able to attack multiple times per turn.
 
-- This will evolve into [Festering Frenzy](https://bg3.wiki/wiki/Festering_Frenzy) and then [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury_(condition)), which will allow the gnoll to attack three times per turn.
+- This will evolve into [Festering Frenzy](festering-frenzy.md) and then [Frenzied Fury](frenzied-fury-condition.md), which will allow the gnoll to attack three times per turn.
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `GNOLL_BREWING_RAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_BREWING_RAGE`
+[Stack ID](../core-rules/conditions.md): `GNOLL_BREWING_RAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Festering Frenzy
 
-**[Festering Frenzy](https://bg3.wiki/wiki/Festering_Frenzy)**
+**[Festering Frenzy](festering-frenzy.md)**
 
-- This gnoll will become [Frenzied](https://bg3.wiki/wiki/Frenzied_Fury_(condition)) at the start of his next turn.
+- This gnoll will become [Frenzied](frenzied-fury-condition.md) at the start of his next turn.
 
 ## Sources of Seething Fury
 
-- [Seething Fury](https://bg3.wiki/wiki/Seething_Fury)
+- [Seething Fury](../features/actions/seething-fury.md)

@@ -29,7 +29,7 @@ uids:
 
 **Astral Clarity**
 
-- Your Intelligence gets a +2 bonus. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Your Intelligence gets a +2 bonus. You have [Advantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -37,4 +37,4 @@ UID
 
 `ASTRAL_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASTRAL_BUFF`
+[Stack ID](../core-rules/conditions.md): `ASTRAL_BUFF`

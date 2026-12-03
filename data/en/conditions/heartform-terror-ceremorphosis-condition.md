@@ -26,21 +26,21 @@ uids:
 
 - Overcome with the fear they've turned into an illithid, the affected entity cannot move or take actions.
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Frightened](technical/frightened-status-group.md), [Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUSEOFGRIEF_MINDFLAYER`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUSEOFGRIEF_MINDFLAYER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened), [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Incapacitated](technical/incapacitated-status-group.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Notes
 
-- Afflicted by [Mapped Terror: Ceremorphosis](https://bg3.wiki/wiki/Mapped_Terror:_Ceremorphosis).
-- The target will be visually changed into a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) during the duration.
+- Afflicted by [Mapped Terror: Ceremorphosis](../spells/level-4/mapped-terror-ceremorphosis.md).
+- The target will be visually changed into a [Mind Flayer](../creatures/mind-flayer-creature.md) during the duration.
 
 ## Sources of Heartform Terror: Ceremorphosis
 
-- [Mapped Terror: Ceremorphosis](https://bg3.wiki/wiki/Mapped_Terror:_Ceremorphosis)
+- [Mapped Terror: Ceremorphosis](../spells/level-4/mapped-terror-ceremorphosis.md)

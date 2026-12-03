@@ -26,7 +26,7 @@ uids:
 **Murderous Dagger Cloud**
 
 - Spinning daggers fill the air.
-- Anyone inside the whirlwind takes 6d4 [Slashing](https://bg3.wiki/wiki/Slashing) each turn.
+- Anyone inside the whirlwind takes 6d4 [Slashing](../core-rules/damage-types/slashing.md) each turn.
 
 ## Technical details
 
@@ -34,23 +34,23 @@ UID
 
 `LOW_BHAALCULTIST_CLOUD_OF_DAGGERS_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CLOUD_OF_DAGGERS_AURA`
+[Stack ID](../core-rules/conditions.md): `CLOUD_OF_DAGGERS_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Murderous Dagger Cloud
 
-**[Murderous Dagger Cloud](https://bg3.wiki/wiki/Murderous_Dagger_Cloud)**
+**[Murderous Dagger Cloud](murderous-dagger-cloud.md)**
 
 Duration: 1 turn
 
 Radius: 2 m (7 ft)
 
-- Takes 6d4 [Piercing](https://bg3.wiki/wiki/Piercing) per turn.
+- Takes 6d4 [Piercing](../core-rules/damage-types/piercing.md) per turn.
 
 ## Sources of Murderous Dagger Cloud
 
-- [Murderous Cloud of Daggers](https://bg3.wiki/wiki/Murderous_Cloud_of_Daggers_(area))
+- [Murderous Cloud of Daggers](../spells/areas/murderous-cloud-of-daggers-area.md)
 
 ## Conditions with the same stack ID
 
@@ -64,5 +64,5 @@ CLOUD_OF_DAGGERS_AURA
 
 | Condition | Effects |
 |---|---|
-| [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers_(aura)) | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) each turn. |
-| Murderous Dagger Cloud | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 6d4 [Slashing](https://bg3.wiki/wiki/Slashing) each turn. |
+| [Cloud of Daggers](cloud-of-daggers-aura.md) | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 4d4 [Slashing](../core-rules/damage-types/slashing.md) each turn. |
+| Murderous Dagger Cloud | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 6d4 [Slashing](../core-rules/damage-types/slashing.md) each turn. |

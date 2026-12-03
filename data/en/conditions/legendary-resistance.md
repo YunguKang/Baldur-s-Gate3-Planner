@@ -58,13 +58,13 @@ Increase your [Saving Throw](../core-rules/saving-throws.md) result by 10.
 - [Cazador Szarr](../creatures/cazador-szarr.md)
 - [Enver Gortash](../creatures/enver-gortash.md)
 - [Har'rak](../creatures/harrak.md)
-- [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
+- [Lyrthindor](../creatures/lyrthindor.md)
 - [Manifestation of Tyranny](../creatures/manifestation-of-tyranny.md)
 - [Mystic Carrion](../creatures/mystic-carrion.md)
-- [Ptaris](https://bg3.wiki/wiki/Ptaris)
+- [Ptaris](../creatures/ptaris.md)
 - [Sarevok Anchev](../creatures/sarevok-anchev.md)
 - [Tska'an](../creatures/tskaan.md)
-- [W'wargaz](https://bg3.wiki/wiki/W'wargaz)
+- [W'wargaz](../creatures/wwargaz.md)
 
 ## Brief preview
 

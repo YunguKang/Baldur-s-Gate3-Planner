@@ -23,29 +23,29 @@ uids:
 
 # Diamond Scales
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Diamond Scales**
 
-- This creature has 100 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- This creature has 100 [temporary hit points](../core-rules/hit-points.md).
 - While it has these temporary hit points:
   - It is grounded.
   - Any damage lower than 15 will not affect it.
-  - It can use [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales) immediately after being hit for the first time in a round.
+  - It can use [Shredding Scales](../features/actions/shredding-scales.md) immediately after being hit for the first time in a round.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIAMONDSCALES_BULETTE`
+[Stack ID](../core-rules/conditions.md): `DIAMONDSCALES_BULETTE`
 
 ## Notes
 
-- In Honour mode, the [Bulette (creature)](https://bg3.wiki/wiki/Bulette_(creature)) starts with **Diamond Scales**.
+- In Honour mode, the [Bulette (creature)](../creatures/bulette-creature.md) starts with **Diamond Scales**.
 - Grounded prevents the Bulette from being moved by force.
 
 ## Sources of Diamond Scales
 
-- [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales)
+- [Shredding Scales](../features/actions/shredding-scales.md)
 
 ## Creatures with Diamond Scales
 
-- [Bulette (creature)](https://bg3.wiki/wiki/Bulette_(creature))
+- [Bulette (creature)](../creatures/bulette-creature.md)

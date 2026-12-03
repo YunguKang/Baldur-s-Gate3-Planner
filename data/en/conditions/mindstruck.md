@@ -24,7 +24,7 @@ uids:
 
 **Mindstruck**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MENTAL_ARROW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MENTAL_ARROW`
+[Stack ID](../core-rules/conditions.md): `MENTAL_ARROW`
 
 ## Sources of Mindstruck
 
-- [Mind Spike](https://bg3.wiki/wiki/Mind_Spike)
+- [Mind Spike](../spells/level-1/mind-spike.md)

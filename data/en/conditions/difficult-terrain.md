@@ -31,7 +31,7 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `DIFFICULT_TERRAIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
 
 [More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
@@ -46,17 +46,17 @@ uids:
 
 ## Sources of Difficult Terrain
 
-- [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles)
+- [Black Tentacles](../core-rules/surfaces/black-tentacles.md)
 - [Grease](../core-rules/surfaces/grease-surface.md)
 - [Ice](../core-rules/surfaces/ice.md)
-- [Sewage](https://bg3.wiki/wiki/Sewage)
-- [Spikes](https://bg3.wiki/wiki/Spikes)
-- [Void](https://bg3.wiki/wiki/Void)
-- [Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(area))
-- [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(aura))
-- [Insect Plague](https://bg3.wiki/wiki/Insect_Plague_(aura))
-- [Rampart Aura](https://bg3.wiki/wiki/Rampart_Aura_(condition))
-- [Wild Magic: Vine Growth](https://bg3.wiki/wiki/Wild_Magic:_Vine_Growth_(condition))
+- [Sewage](../core-rules/surfaces/sewage.md)
+- [Spikes](../core-rules/surfaces/spikes.md)
+- [Void](../core-rules/surfaces/void.md)
+- [Wall of Thorns](../spells/areas/wall-of-thorns-area.md)
+- [Hunger of Hadar](hunger-of-hadar-aura.md)
+- [Insect Plague](insect-plague-aura.md)
+- [Rampart Aura](rampart-aura-condition.md)
+- [Wild Magic: Vine Growth](wild-magic-vine-growth-condition.md)
 
 ## Conditions with the same stack ID
 
@@ -71,9 +71,9 @@ DIFFICULT_TERRAIN
 | Condition | Effects |
 |---|---|
 | Difficult Terrain | • [Movement Speed](../core-rules/resources.md) halved |
-| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Deep Water](difficult-terrain-deep-water.md) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Lava](difficult-terrain-lava.md) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Mud](difficult-terrain-mud.md) | • [Movement speed](../core-rules/resources.md) halved. |
 | [Difficult Terrain: Vines](difficult-terrain-vines.md) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](../core-rules/resources.md) is quartered. |
+| [Difficult Terrain: Web](difficult-terrain-web.md) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Plant Growth](plant-growth-condition.md) | • The ground is covered with plants and weeds. [Movement Speed](../core-rules/resources.md) is quartered. |

@@ -35,11 +35,11 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `HAMSTRING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Hamstrung
 
-- [Rush (Hellsboar)](https://bg3.wiki/wiki/Rush_(Hellsboar))
+- [Rush (Hellsboar)](../features/actions/rush-hellsboar.md)
 - [Hamstring Shot](../features/actions/hamstring-shot.md)

@@ -33,7 +33,7 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `MAG_ZHENTARIM_DEMONSPIRIT_MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Mad](https://bg3.wiki/wiki/SG_Mad)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](technical/sg-condition.md), [SG_Mad](technical/sg-mad.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -46,4 +46,4 @@ uids:
 
 ## Sources of Demonspirit Madness
 
-- [Demonspirit](https://bg3.wiki/wiki/Demonspirit)
+- [Demonspirit](demonspirit.md)

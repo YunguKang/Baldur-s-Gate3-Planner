@@ -25,7 +25,7 @@ uids:
 **Rage: Wolf Heart's Prey**
 
 - Standing near a Raging Wolf Heart barbarian.
-- The barbarian's allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- The barbarian's allies have [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against this creature.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `RAGE_TOTEM_WOLF_AURA_STATUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RAGE_TOTEM_WOLF_AURA_STATUS`
+[Stack ID](../core-rules/conditions.md): `RAGE_TOTEM_WOLF_AURA_STATUS`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Rage: Wolf Heart's Prey
 
-- [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition))
+- [Rage: Wolf Heart](rage-wolf-heart-condition.md)

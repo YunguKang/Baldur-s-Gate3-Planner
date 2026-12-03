@@ -23,24 +23,24 @@ uids:
 
 # See Invisibility (condition, elixir)
 
-> For other versions of this ability, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
+> For other versions of this ability, see [See Invisibility (disambiguation)](../disambiguation/see-invisibility-disambiguation.md).
 
 **See Invisibility**
 
-- Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).
-- Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility.
+- Can see [Invisible](invisible.md) creatures within 9 m (30 ft).
+- Creatures must succeed a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) or lose their Invisibility.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ALCH_ELIXIR`
+[Stack ID](../core-rules/conditions.md): `ALCH_ELIXIR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of See Invisibility
 
-- [Elixir of See Invisibility](https://bg3.wiki/wiki/Elixir_of_See_Invisibility)
+- [Elixir of See Invisibility](../items/consumables/elixir-of-see-invisibility.md)
 
 ## Conditions with the same stack ID
 
@@ -54,39 +54,39 @@ ALCH_ELIXIR
 
 | Condition | Effects |
 |---|---|
-| [Acid Resistance](https://bg3.wiki/wiki/Acid_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage. |
-| [Cold Resistance](https://bg3.wiki/wiki/Cold_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Cold](https://bg3.wiki/wiki/Cold) damage. |
-| [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation_(condition)) | • Has an additional [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk. |
-| [Elixir of Barkskin](https://bg3.wiki/wiki/Elixir_of_Barkskin_(condition)) | • [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased to 16. |
-| [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power_(condition)) | • Affected entity has [Arcane Acuity](https://bg3.wiki/wiki/Arcane_Acuity) until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest). Replaces effects from other elixirs when drunk. • Gain Arcane Acuity for 3 turns.<br>• Arcane Acuity cannot go below 3 turns. |
-| [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust_(condition)) | • Affected entity has entered a murderous state of bloodlust. Once per turn, when it kills an enemy, it gains 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and an [Action](https://bg3.wiki/wiki/Resources#Action). Replaces effects from other elixirs when drunk. |
-| [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength_(condition)) | • [Strength](https://bg3.wiki/wiki/Strength) increased to 27. |
-| [Elixir of Darkvision](https://bg3.wiki/wiki/Elixir_of_Darkvision_(condition)) | • Can see in the dark up to 12 m (40 ft). |
-| [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement_(condition)) | • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells, or magical effects.<br>• Can't be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).<br>• Replaces effects from other elixirs when drunk. |
-| [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism_(condition)) | • Affected entity is granted a **1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until the next long rest. |
-| [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength_(condition)) | • [Strength](https://bg3.wiki/wiki/Strength) increased to 21. |
-| [Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus_(condition)) | • Affected entity's ability to maintain its spells has increased.<br>• It has [Advantage](https://bg3.wiki/wiki/Advantage) to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) and for maintaining [Concentration](https://bg3.wiki/wiki/Concentration).<br>• Replaces effects from other elixirs when drunk.<br>• Can't be put to [Sleep](https://bg3.wiki/wiki/Sleeping). |
-| [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) | • [Size](https://bg3.wiki/wiki/Creature_Size) is increased<br>• Weapons deal an additional **1d4** damage, and the affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• [Carrying capacity](https://bg3.wiki/wiki/Carrying_Capacity) is also increased by 25%. |
-| [Elixir of Viciousness](https://bg3.wiki/wiki/Elixir_of_Viciousness_(condition)) | • The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack. Replaces effects from other elixirs when drunk. |
-| [Elixir of Vigilance](https://bg3.wiki/wiki/Elixir_of_Vigilance_(condition)) | • Affected entity has a +5 bonus to initiative and can't be [Surprised](https://bg3.wiki/wiki/Surprised). Replaces effects from other elixirs when drunk. |
-| [Fire Resistance](https://bg3.wiki/wiki/Fire_Resistance) | • You gain [Resistance](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage, and can no longer [Burn](https://bg3.wiki/wiki/Burning). |
-| [Force Resistance](https://bg3.wiki/wiki/Force_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Force](https://bg3.wiki/wiki/Force) damage. |
-| [Greater Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Greater_Elixir_of_Arcane_Cultivation_(condition)) | • Has an additional [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk. |
-| [Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Lightning](https://bg3.wiki/wiki/Lightning) damage. Can no longer be [Shocked](https://bg3.wiki/wiki/Shocked), [Electrocuted](https://bg3.wiki/wiki/Electrocuted), [Jolted](https://bg3.wiki/wiki/Jolted), or otherwise affected by lightning. |
-| [Necrotic Resistance](https://bg3.wiki/wiki/Necrotic_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. |
-| [Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Poison](https://bg3.wiki/wiki/Poison) damage. Can no longer be [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)). |
-| [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening) | • Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution, Wisdom and Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). Replaces effects from other elixirs when drunk. |
-| [Psychic Resistance](https://bg3.wiki/wiki/Psychic_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
-| [Radiant Resistance](https://bg3.wiki/wiki/Radiant_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
-| [Resistant to Acid Damage](https://bg3.wiki/wiki/Resistant_to_Acid_Damage_(Creation%27s_Echo)) | • Acid damage against this entity is halved. |
-| [Resistant to Fire Damage](https://bg3.wiki/wiki/Resistant_to_Fire_Damage_(Creation%27s_Echo)) | • Fire damage against this entity is halved. |
-| [Resistant to Lightning Damage](https://bg3.wiki/wiki/Resistant_to_Lightning_Damage_(Creation%27s_Echo)) | • Lightning damage against this entity is halved. |
-| [Resistant to Necrotic Damage](https://bg3.wiki/wiki/Resistant_to_Necrotic_Damage) | • Necrotic damage against this entity is halved. |
-| [Resistant to Radiant Damage](https://bg3.wiki/wiki/Resistant_to_Radiant_Damage) | • Radiant damage against this entity is halved. |
-| See Invisibility | • Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility. |
-| [Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation_(condition)) | • Has an additional [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk. |
-| [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation_(condition)) | • Has an additional [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots). Replaces effects from other elixirs when drunk. |
-| [Thunder Resistance](https://bg3.wiki/wiki/Thunder_Resistance) | • [Resistant](https://bg3.wiki/wiki/Resistant) to [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
+| [Acid Resistance](acid-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage. |
+| [Cold Resistance](cold-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage. |
+| [Elixir of Arcane Cultivation](elixir-of-arcane-cultivation-condition.md) | • Has an additional [Level 1 Spell Slot](../spells/spells.md). Replaces effects from other elixirs when drunk. |
+| [Elixir of Barkskin](elixir-of-barkskin-condition.md) | • [Armour Class](../core-rules/armour-class.md) increased to 16. |
+| [Elixir of Battlemage's Power](elixir-of-battlemages-power-condition.md) | • Affected entity has [Arcane Acuity](arcane-acuity.md) until its next [Long Rest](../core-rules/resting.md). Replaces effects from other elixirs when drunk. • Gain Arcane Acuity for 3 turns.<br>• Arcane Acuity cannot go below 3 turns. |
+| [Elixir of Bloodlust](elixir-of-bloodlust-condition.md) | • Affected entity has entered a murderous state of bloodlust. Once per turn, when it kills an enemy, it gains 5 [temporary hit points](../core-rules/hit-points.md) and an [Action](../core-rules/resources.md). Replaces effects from other elixirs when drunk. |
+| [Elixir of Cloud Giant Strength](elixir-of-cloud-giant-strength-condition.md) | • [Strength](../core-rules/abilities/strength.md) increased to 27. |
+| [Elixir of Darkvision](elixir-of-darkvision-condition.md) | • Can see in the dark up to 12 m (40 ft). |
+| [Elixir of Guileful Movement](elixir-of-guileful-movement-condition.md) | • [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](difficult-terrain.md), spells, or magical effects.<br>• Can't be [Paralysed](paralysed.md) or [Restrained](restrained.md).<br>• Replaces effects from other elixirs when drunk. |
+| [Elixir of Heroism](elixir-of-heroism-condition.md) | • Affected entity is granted a **1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md) until the next long rest. |
+| [Elixir of Hill Giant Strength](elixir-of-hill-giant-strength-condition.md) | • [Strength](../core-rules/abilities/strength.md) increased to 21. |
+| [Elixir of Peerless Focus](elixir-of-peerless-focus-condition.md) | • Affected entity's ability to maintain its spells has increased.<br>• It has [Advantage](../core-rules/advantage.md) to [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](technical/charmed-status-group.md) and for maintaining [Concentration](../core-rules/concentration.md).<br>• Replaces effects from other elixirs when drunk.<br>• Can't be put to [Sleep](sleeping.md). |
+| [Elixir of The Colossus](elixir-of-the-colossus-condition.md) | • [Size](https://bg3.wiki/wiki/Creature_Size) is increased<br>• Weapons deal an additional **1d4** damage, and the affected entity has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).<br>• [Carrying capacity](../core-rules/carrying-capacity.md) is also increased by 25%. |
+| [Elixir of Viciousness](elixir-of-viciousness-condition.md) | • The number you need to [roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack. Replaces effects from other elixirs when drunk. |
+| [Elixir of Vigilance](elixir-of-vigilance-condition.md) | • Affected entity has a +5 bonus to initiative and can't be [Surprised](surprised.md). Replaces effects from other elixirs when drunk. |
+| [Fire Resistance](fire-resistance.md) | • You gain [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage, and can no longer [Burn](burning.md). |
+| [Force Resistance](force-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Force](../core-rules/damage-types/force.md) damage. |
+| [Greater Elixir of Arcane Cultivation](greater-elixir-of-arcane-cultivation-condition.md) | • Has an additional [Level 2 Spell Slot](../spells/spells.md). Replaces effects from other elixirs when drunk. |
+| [Lightning Resistance](lightning-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) damage. Can no longer be [Shocked](shocked.md), [Electrocuted](electrocuted.md), [Jolted](jolted.md), or otherwise affected by lightning. |
+| [Necrotic Resistance](necrotic-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage. |
+| [Poison Resistance](poison-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage. Can no longer be [Poisoned](technical/poisoned-status-group.md). |
+| [Psionic Weakening](psionic-weakening.md) | • Affected entity has [Disadvantage](../core-rules/advantage.md) on Constitution, Wisdom and Intelligence [Saving Throws](../core-rules/saving-throws.md). Replaces effects from other elixirs when drunk. |
+| [Psychic Resistance](psychic-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Psychic](../core-rules/damage-types/psychic.md) damage. |
+| [Radiant Resistance](radiant-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Radiant](../core-rules/damage-types/radiant.md) damage. |
+| [Resistant to Acid Damage](resistant-to-acid-damage-creations-echo.md) | • Acid damage against this entity is halved. |
+| [Resistant to Fire Damage](resistant-to-fire-damage-creations-echo.md) | • Fire damage against this entity is halved. |
+| [Resistant to Lightning Damage](resistant-to-lightning-damage-creations-echo.md) | • Lightning damage against this entity is halved. |
+| [Resistant to Necrotic Damage](resistant-to-necrotic-damage.md) | • Necrotic damage against this entity is halved. |
+| [Resistant to Radiant Damage](resistant-to-radiant-damage.md) | • Radiant damage against this entity is halved. |
+| See Invisibility | • Can see [Invisible](invisible.md) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) or lose their Invisibility. |
+| [Superior Elixir of Arcane Cultivation](superior-elixir-of-arcane-cultivation-condition.md) | • Has an additional [Level 3 Spell Slot](../spells/spells.md). Replaces effects from other elixirs when drunk. |
+| [Supreme Elixir of Arcane Cultivation](supreme-elixir-of-arcane-cultivation-condition.md) | • Has an additional [Level 4 Spell Slot](../spells/spells.md). Replaces effects from other elixirs when drunk. |
+| [Thunder Resistance](thunder-resistance.md) | • [Resistant](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage. |
 
 ## Brief preview
 

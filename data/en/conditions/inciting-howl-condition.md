@@ -31,9 +31,9 @@ UID
 
 `PACK_HOWL_WOLF_DIRE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Inciting Howl
 
-- [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl)
-- [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl_(Wolf))
+- [Inciting Howl](../features/actions/inciting-howl.md)
+- [Inciting Howl](../features/actions/inciting-howl-wolf.md)

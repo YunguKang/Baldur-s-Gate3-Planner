@@ -22,14 +22,14 @@ uids:
 
 # Poisoned (Basic Poison)
 
-> This article is about the condition granted by the [Basic Poison](https://bg3.wiki/wiki/Basic_Poison). For the generic poison condition, see [Poisoned](https://bg3.wiki/wiki/Poisoned). For other uses, see [Poisoned (disambiguation)](https://bg3.wiki/wiki/Poisoned_(disambiguation)).
+> This article is about the condition granted by the [Basic Poison](../items/consumables/basic-poison.md). For the generic poison condition, see [Poisoned](poisoned.md). For other uses, see [Poisoned (disambiguation)](../disambiguation/poisoned-disambiguation.md).
 
 **Poisoned**
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
-- Ends on a successful [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 11 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the end of the turn.
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
+- Ends on a successful [DC](../core-rules/dice-rolls.md) 11 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) at the end of the turn.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -37,16 +37,16 @@ UID
 
 `POISON_SIMPLE_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_SIMPLE_CONDITION`
+[Stack ID](../core-rules/conditions.md): `POISON_SIMPLE_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Poisoned
 
-- [Coated in Basic Poison](https://bg3.wiki/wiki/Coated_in_Basic_Poison)
+- [Coated in Basic Poison](coated-in-basic-poison.md)

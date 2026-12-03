@@ -25,7 +25,7 @@ uids:
 
 **Singing**
 
-- The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.
+- The harpy [Lures](luring-song-condition.md) nearby creatures with a magical melody.
 - The song ends if she is incapacitated or loses concentration.
 
 ## Technical details
@@ -34,30 +34,30 @@ UID
 
 `LURING_SONG_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SILENCED`
+[Stack ID](../core-rules/conditions.md): `SILENCED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
+[Status groups](../core-rules/status-groups.md): [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Condition: Luring Song
 
-**[Luring Song](https://bg3.wiki/wiki/Luring_Song_(condition))**
+**[Luring Song](luring-song-condition.md)**
 
 Radius: 30 m (100 ft)
 
-- The affected entity must succeed a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) every turn or is [Lured](https://bg3.wiki/wiki/Lured) by the Harpy's song.
-- Success grants the [Resisted the Song](https://bg3.wiki/wiki/Resisted_the_Song) condition for 2 turns.
+- The affected entity must succeed a Wisdom [Saving Throw](../core-rules/saving-throws.md) every turn or is [Lured](lured.md) by the Harpy's song.
+- Success grants the [Resisted the Song](resisted-the-song.md) condition for 2 turns.
 
 ## Notes
 
-- This condition also blocks usage of [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), and [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- This condition also blocks usage of [Bonus Actions](../core-rules/resources.md), [Movement Speed](../core-rules/resources.md), and [Reactions](../core-rules/resources.md).
 
 ## Sources of Singing
 
-- [Luring Song](https://bg3.wiki/wiki/Luring_Song)
+- [Luring Song](../features/actions/luring-song.md)
 
 ## Conditions with the same stack ID
 
@@ -71,6 +71,6 @@ SILENCED
 
 | Condition | Effects |
 |---|---|
-| [Garrotted](https://bg3.wiki/wiki/Garrotted) | • Affected entity is being strangled by a garrotte. It is [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
-| [Silenced](https://bg3.wiki/wiki/Silenced) | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
-| Singing | • The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |
+| [Garrotted](garrotted.md) | • Affected entity is being strangled by a garrotte. It is [Silenced](silenced.md) and takes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
+| [Silenced](silenced.md) | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../core-rules/damage-types/thunder.md) damage. |
+| Singing | • The harpy [Lures](luring-song-condition.md) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |

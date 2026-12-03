@@ -29,13 +29,13 @@ uids:
 
 # Gossamer Tomb (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Gossamer Tomb**
 
-- This creature is entombed in [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)) spider silk, and cannot move or take actions. Unless the silk is removed with [Acid](https://bg3.wiki/wiki/Acid) or [Fire](https://bg3.wiki/wiki/Fire) damage, it will explode, dealing 10d8 [Poison](https://bg3.wiki/wiki/Poison)*[See: Bugs]* to the entombed creature.
+- This creature is entombed in [Infested](infested-ettercap.md) spider silk, and cannot move or take actions. Unless the silk is removed with [Acid](../core-rules/damage-types/acid.md) or [Fire](../core-rules/damage-types/fire.md) damage, it will explode, dealing 10d8 [Poison](../core-rules/damage-types/poison.md)*[See: Bugs]* to the entombed creature.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -53,14 +53,14 @@ UIDs
 
 `FOR_SPIDERQUEEN_SILKTOMB_HUMANOID_SMALL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FOR_SPIDERQUEEN_SILKTOMB`
+[Stack ID](../core-rules/conditions.md): `FOR_SPIDERQUEEN_SILKTOMB`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](https://bg3.wiki/wiki/SG_Paralyzed)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Paralyzed](technical/paralyzed-status-group.md)
 
 ## Bugs
 
-- Due to a typo, this condition actually deals 10d8 [Poison](https://bg3.wiki/wiki/Poison) instead of 8d10 [Poison](https://bg3.wiki/wiki/Poison).
+- Due to a typo, this condition actually deals 10d8 [Poison](../core-rules/damage-types/poison.md) instead of 8d10 [Poison](../core-rules/damage-types/poison.md).
 
 ## Sources of Gossamer Tomb
 
-- [Gossamer Tomb](https://bg3.wiki/wiki/Gossamer_Tomb)
+- [Gossamer Tomb](../features/actions/gossamer-tomb.md)

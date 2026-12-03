@@ -24,7 +24,7 @@ uids:
 
 **Protection from Energy: Thunder**
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Thunder](https://bg3.wiki/wiki/Thunder) damage
+- Has [Resistance](../core-rules/damage.md) to [Thunder](../core-rules/damage-types/thunder.md) damage
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `PROTECTION_FROM_ENERGY_THUNDER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROTECTION_FROM_ENERGY_THUNDER`
+[Stack ID](../core-rules/conditions.md): `PROTECTION_FROM_ENERGY_THUNDER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Protection from Energy: Thunder
 
-- [Protection from Energy: Thunder](https://bg3.wiki/wiki/Protection_from_Energy:_Thunder)
+- [Protection from Energy: Thunder](../spells/level-3/protection-from-energy-thunder.md)

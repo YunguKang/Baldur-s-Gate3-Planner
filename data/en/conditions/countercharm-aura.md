@@ -24,7 +24,7 @@ uids:
 
 **Countercharm Aura**
 
-- You and allies within 9 m (30 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) and [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- You and allies within 9 m (30 ft) have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](technical/charmed-status-group.md) and [Frightened](technical/frightened-status-group.md).
 
 ## Technical details
 
@@ -32,26 +32,26 @@ UID
 
 `COUNTERCHARM_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COUNTERCHARM_AURA`
+[Stack ID](../core-rules/conditions.md): `COUNTERCHARM_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Condition: Countercharm
 
-**[Countercharm](https://bg3.wiki/wiki/Countercharm_(condition))**
+**[Countercharm](countercharm-condition.md)**
 
 Radius: 9 m (30 ft)
 
-- You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened).
+- You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](charmed.md) or [Frightened](frightened.md).
 
 ## Sources of Countercharm Aura
 
-- [Countercharm](https://bg3.wiki/wiki/Countercharm)
+- [Countercharm](../features/actions/countercharm.md)
 
 ## Creatures with Countercharm Aura
 
-- [Countercharm (creature)](https://bg3.wiki/wiki/Countercharm_(creature))
+- [Countercharm (creature)](../creatures/countercharm-creature.md)
 
 ## Brief preview
 
-You and allies within 9 m (30 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving throws](https://bg3.wiki/wiki/Saving_throw) against being [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) and [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+You and allies within 9 m (30 ft) have [Advantage](../core-rules/advantage.md) on [Saving throws](../core-rules/saving-throws.md) against being [Charmed](technical/charmed-status-group.md) and [Frightened](technical/frightened-status-group.md).

@@ -23,7 +23,7 @@ uids:
 
 **Reckless Roar**
 
-Creature has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but its attackers also have Advantage on Attack Rolls against the creature
+Creature has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but its attackers also have Advantage on Attack Rolls against the creature
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `RECKLESS_MINOTAUR`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Reckless Roar
 
-- [Reckless Roar](https://bg3.wiki/wiki/Reckless_Roar)
+- [Reckless Roar](../features/actions/reckless-roar.md)

@@ -24,7 +24,7 @@ uids:
 **Beckoning Darkness**
 
 - Haunted by darkness.
-- Affected entity takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+- Affected entity takes 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `SHA_JUSTICIAR_BECKONINGDARKNESS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Beckoning Darkness
 
-- [Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness)
+- [Beckoning Darkness](../spells/level-4/beckoning-darkness.md)

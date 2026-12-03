@@ -24,13 +24,13 @@ uids:
 
 # Sanctuary of Loss (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Sanctuary of Loss**
 
 - The Nightbringer's dark arcana stops this entity being directly targeted by spells or attacks until it takes a harmful action.
 - Areas of effect can still harm this entity.
-- Viconia can still use [Heartwrench](https://bg3.wiki/wiki/Heartwrench) and keep this protection.
+- Viconia can still use [Heartwrench](../spells/level-4/heartwrench.md) and keep this protection.
 
 ## Technical details
 
@@ -38,17 +38,17 @@ UID
 
 `LOW_VICONIA_DARKSANCTUARY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SANCTUARY`
+[Stack ID](../core-rules/conditions.md): `SANCTUARY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Sanctuary of Loss
 
-- [Sanctuary of Loss](https://bg3.wiki/wiki/Sanctuary_of_Loss)
+- [Sanctuary of Loss](../spells/level-1/sanctuary-of-loss.md)
 
 ## Conditions with the same stack ID
 
@@ -62,6 +62,6 @@ SANCTUARY
 
 | Condition | Effects |
 |---|---|
-| [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](https://bg3.wiki/wiki/Sanctuary_Blocked) for 1 turn. |
-| Sanctuary of Loss | • The Nightbringer's dark arcana stops this entity being directly targeted by spells or attacks until it takes a harmful action.<br>• Areas of effect can still harm this entity.<br>• Viconia can still use [Heartwrench](https://bg3.wiki/wiki/Heartwrench) and keep this protection. |
-| [Spindleweb Sanctuary](https://bg3.wiki/wiki/Spindleweb_Sanctuary_(condition)) | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) to nearby creatures. |
+| [Sanctuary](sanctuary-condition.md) | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](sanctuary-blocked.md) for 1 turn. |
+| Sanctuary of Loss | • The Nightbringer's dark arcana stops this entity being directly targeted by spells or attacks until it takes a harmful action.<br>• Areas of effect can still harm this entity.<br>• Viconia can still use [Heartwrench](../spells/level-4/heartwrench.md) and keep this protection. |
+| [Spindleweb Sanctuary](spindleweb-sanctuary-condition.md) | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](../core-rules/damage-types/psychic.md) to nearby creatures. |

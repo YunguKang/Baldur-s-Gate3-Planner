@@ -27,11 +27,11 @@ uids:
 
 # Shadow Curse (condition)
 
-> See also: [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse)
+> See also: [Shadow Curse](../lore/shadow-curse.md)
 
 **Shadow Curse**
 
-- Without a light source, you will take 2d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every turn. This damage **doubles** each turn the party members are affected by the Shadow Curse.
+- Without a light source, you will take 2d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage every turn. This damage **doubles** each turn the party members are affected by the Shadow Curse.
 
 ## Technical details
 
@@ -45,17 +45,17 @@ UIDs
 
 `SCL_SHADOW_CURSE_3`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SCL_SAFE`
+[Stack ID](../core-rules/conditions.md): `SCL_SAFE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Umbral Influx
 
-**[Umbral Influx](https://bg3.wiki/wiki/Umbral_Influx)**
+**[Umbral Influx](umbral-influx.md)**
 
 Duration: 1 turn
 
@@ -64,18 +64,18 @@ Duration: 1 turn
 ## Notes
 
 - When a member of the party is affected by the Shadow Curse, the game automatically enters Turn-Based Mode.
-- Damage from the Shadow Curse caps out at 16d4 (16~64) [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn.
-- NPCs and enemies that are not already undead receive the condition [Umbral Influx](https://bg3.wiki/wiki/Umbral_Influx) when killed, then revive with half their HP and the [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) condition if killed without protection from it.
+- Damage from the Shadow Curse caps out at 16d4 (16~64) [Necrotic](../core-rules/damage-types/necrotic.md) per turn.
+- NPCs and enemies that are not already undead receive the condition [Umbral Influx](umbral-influx.md) when killed, then revive with half their HP and the [Shadow-Cursed Undead](shadow-cursed-undead-condition.md) condition if killed without protection from it.
 - Effective means of avoiding the Shadow Curse include:
-  - Lit [Torches](https://bg3.wiki/wiki/Torch), nearby braziers, and other environmental light sources
-  - Spells that emit light, such as [Light](https://bg3.wiki/wiki/Light), [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights), [Produce Flame](https://bg3.wiki/wiki/Produce_Flame), or [Daylight](https://bg3.wiki/wiki/Daylight)
-  - Pieces of magical equipment that naturally emit light, such as [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander)
-  - [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne)
-  - [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing)
-  - A [Moonlantern](https://bg3.wiki/wiki/Moonlantern) or [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) carried in the active weapon set or placed on the ground nearby.
-  - Using [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) to remove the condition. However, leaving and re-entering an affected area re-applies the condition.[1]
-- Within deeper pockets of the Shadow Curse, such as the area surrounding the [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) waypoint, weaker light sources may be immediately snuffed out. In these areas, *only* a [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing), Moonlantern or Shadow Lantern prevents the Shadow Curse from affecting the party.
-- Enduring the Shadow Curse for two consecutive rounds without dying awards [Inspiration](https://bg3.wiki/wiki/Inspiration) to a character with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+  - Lit [Torches](../equipment/weapons/torch.md), nearby braziers, and other environmental light sources
+  - Spells that emit light, such as [Light](../spells/level-0/light.md), [Dancing Lights](../spells/level-0/dancing-lights.md), [Produce Flame](../spells/level-0/produce-flame.md), or [Daylight](../spells/level-3/daylight.md)
+  - Pieces of magical equipment that naturally emit light, such as [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md)
+  - [Blessing of Selûne](blessing-of-selune.md)
+  - [Pixie Blessing](pixie-blessing.md)
+  - A [Moonlantern](../equipment/weapons/moonlantern.md) or [Shadow Lantern](../equipment/weapons/shadow-lantern.md) carried in the active weapon set or placed on the ground nearby.
+  - Using [Remove Curse](../spells/level-3/remove-curse.md) to remove the condition. However, leaving and re-entering an affected area re-applies the condition.[1]
+- Within deeper pockets of the Shadow Curse, such as the area surrounding the [Reithwin Town](../locations/reithwin-town.md) waypoint, weaker light sources may be immediately snuffed out. In these areas, *only* a [Pixie Blessing](pixie-blessing.md), Moonlantern or Shadow Lantern prevents the Shadow Curse from affecting the party.
+- Enduring the Shadow Curse for two consecutive rounds without dying awards [Inspiration](../core-rules/inspiration.md) to a character with the [Outlander](../backgrounds/outlander.md) background.
 
 ## Conditions with the same stack ID
 
@@ -89,9 +89,9 @@ SCL_SAFE
 
 | Condition | Effects |
 |---|---|
-| [Moonshield](https://bg3.wiki/wiki/Moonshield) | • Protected by the light of a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) or [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern). The Shadow Curse does not affect this entity. |
-| [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing) | • The Shadow Curse cannot affect this creature thanks to a pixie's protective magic. |
-| Shadow Curse | • Without a light source, you will take 2d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every turn. This damage **doubles** each turn the party members are affected by the Shadow Curse. |
+| [Moonshield](moonshield.md) | • Protected by the light of a [Moonlantern](../equipment/weapons/moonlantern.md) or [Shadow Lantern](../equipment/weapons/shadow-lantern.md). The Shadow Curse does not affect this entity. |
+| [Pixie Blessing](pixie-blessing.md) | • The Shadow Curse cannot affect this creature thanks to a pixie's protective magic. |
+| Shadow Curse | • Without a light source, you will take 2d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage every turn. This damage **doubles** each turn the party members are affected by the Shadow Curse. |
 
 ## References
 

@@ -24,8 +24,8 @@ uids:
 
 **Dislocated Shoulder**
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
-- Removed by taking a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The affected entity has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
+- Removed by taking a [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 `MOO_TENTACLE_HIT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Notes
 
 - The condition can be acquired by the player when interacting twice with the Hole in the Wall in Moonrise Towers, and successfully escaping the grip both times.
-- The [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber) does not remove this condition.
+- The [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md) does not remove this condition.

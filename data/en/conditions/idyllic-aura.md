@@ -31,16 +31,16 @@ UID
 
 `DEN_SILVANUS_IDOLAURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Silvanus' Blessing
 
-**[Silvanus' Blessing](https://bg3.wiki/wiki/Silvanus%27_Blessing)**
+**[Silvanus' Blessing](silvanus-blessing.md)**
 
 Radius: 8 m (27 ft)
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Nature](https://bg3.wiki/wiki/Nature) and [Animal Handling](https://bg3.wiki/wiki/Animal_Handling)
+- Has [Proficiency](../core-rules/proficiency.md) in [Nature](../core-rules/skills/nature.md) and [Animal Handling](../core-rules/skills/animal-handling.md)
 
 ## Sources of Idyllic Aura
 
-- [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus)
+- [Idol of Silvanus](../items/other/idol-of-silvanus.md)

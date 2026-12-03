@@ -22,7 +22,7 @@ uids:
 
 # Legendary Action: Overflowing Brew (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Overflowing Brew**
 
@@ -36,8 +36,8 @@ UID
 
 ## Sources of Legendary Action: Overflowing Brew
 
-- [Legendary Action: Overflowing Brew](https://bg3.wiki/wiki/Legendary_Action:_Overflowing_Brew)
+- [Legendary Action: Overflowing Brew](../features/passive/legendary-action-overflowing-brew.md)
 
 ## Creatures with Legendary Action: Overflowing Brew
 
-- [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [Thisobald Thorm](../creatures/thisobald-thorm.md)

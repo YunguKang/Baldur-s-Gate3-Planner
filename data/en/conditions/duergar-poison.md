@@ -25,24 +25,24 @@ uids:
 **Duergar Poison**
 
 - A rare poison has sickened the victim.
-- Cannot perform any [actions](https://bg3.wiki/wiki/Action) or [reactions](https://bg3.wiki/wiki/Reaction).
-- Automatically fails any [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- All attacks against the target have [Advantage](https://bg3.wiki/wiki/Advantage) and [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) if within 3 m (10 ft).
-- Immune to [Prone](https://bg3.wiki/wiki/Prone_(status_group))
+- Cannot perform any [actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md).
+- Automatically fails any [Saving Throws](../core-rules/saving-throws.md).
+- All attacks against the target have [Advantage](../core-rules/advantage.md) and [Critical Hit](../core-rules/critical-hit.md) if within 3 m (10 ft).
+- Immune to [Prone](technical/prone-status-group.md)
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_INJUREDGNOME_POISONED`
+[Stack ID](../core-rules/conditions.md): `UND_INJUREDGNOME_POISONED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Creatures with Duergar Poison
 
-- [Thulla](https://bg3.wiki/wiki/Thulla)
+- [Thulla](../creatures/thulla.md)
 
 ## Brief preview
 

@@ -38,7 +38,7 @@ UID
 
 ## Condition: Basking in Loviatar's Love
 
-**[Basking in Loviatar's Love](https://bg3.wiki/wiki/Basking_in_Loviatar's_Love)**
+**[Basking in Loviatar's Love](basking-in-loviatars-love.md)**
 
 - You revel in the clarity granted by your pain. You have a +2 bonus to [Attack Rolls](../core-rules/attacks.md) and Wisdom [Saving Throws](../core-rules/saving-throws.md) for 3 turns.
 
@@ -50,4 +50,4 @@ UID
 
 - The condition is lost upon character death, even after being Revived.
 - Removing the party member's armour before letting Abdirak hit them grants [Ardent Apostle](ardent-apostle.md).
-- It is possible read [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace) on the nearby table to unlock a dialogue option *"I saw your book. Let me try some of those techniques"*. This allows a party member to choose the [Ritual Dagger](../equipment/weapons/ritual-dagger.md) or [Ritual Axe](../equipment/weapons/ritual-axe.md) instead of the mace, which changes the damage type inflicted from [Bludgeoning](../core-rules/damage-types/bludgeoning.md) to [Piercing](../core-rules/damage-types/piercing.md) or [Slashing](../core-rules/damage-types/slashing.md) respectively. His original weapon, [Loviatar's Scourge](../equipment/weapons/loviatars-scourge.md), becomes temporarily available for purchase when he equips any of the ritual weapons. Abdirak puts the ritual weapons back on the table afterwards.
+- It is possible read [On Receiving Her Grace](../items/books/on-receiving-her-grace.md) on the nearby table to unlock a dialogue option *"I saw your book. Let me try some of those techniques"*. This allows a party member to choose the [Ritual Dagger](../equipment/weapons/ritual-dagger.md) or [Ritual Axe](../equipment/weapons/ritual-axe.md) instead of the mace, which changes the damage type inflicted from [Bludgeoning](../core-rules/damage-types/bludgeoning.md) to [Piercing](../core-rules/damage-types/piercing.md) or [Slashing](../core-rules/damage-types/slashing.md) respectively. His original weapon, [Loviatar's Scourge](../equipment/weapons/loviatars-scourge.md), becomes temporarily available for purchase when he equips any of the ritual weapons. Abdirak puts the ritual weapons back on the table afterwards.

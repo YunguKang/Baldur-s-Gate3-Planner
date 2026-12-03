@@ -35,7 +35,7 @@ uids:
 
 **Spell Rot Necrosis**
 
-- You received 2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) (2d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) on [Tactician](https://bg3.wiki/wiki/Tactician) and above) per level for casting a spell while you have [Spell Rot](https://bg3.wiki/wiki/Spell_Rot).
+- You received 2d6 [Necrotic](../core-rules/damage-types/necrotic.md) (2d6 [Necrotic](../core-rules/damage-types/necrotic.md) on [Tactician](../core-rules/difficulty.md) and above) per level for casting a spell while you have [Spell Rot](spell-rot.md).
 
 ## Technical details
 
@@ -65,10 +65,10 @@ UIDs
 
 `LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6_HARDCORE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_ANCIENTLAIR_CURSE_DAMAGE`
+[Stack ID](../core-rules/conditions.md): `LOW_ANCIENTLAIR_CURSE_DAMAGE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Spell Rot Necrosis
 
-- [Spell Rot](https://bg3.wiki/wiki/Spell_Rot)
+- [Spell Rot](spell-rot.md)

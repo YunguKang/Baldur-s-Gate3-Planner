@@ -24,7 +24,7 @@ uids:
 
 **Forced Manoeuvre**
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) increased by 4.5 m (15 ft) and doesn't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- [Movement speed](../core-rules/resources.md) increased by 4.5 m (15 ft) and doesn't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 `HALF_MOVEMENT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HALF_MOVEMENT`
+[Stack ID](../core-rules/conditions.md): `HALF_MOVEMENT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
@@ -42,4 +42,4 @@ UID
 
 ## Sources of Forced Manoeuvre
 
-- [Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre)
+- [Forced Manoeuvre](../features/actions/forced-manoeuvre.md)

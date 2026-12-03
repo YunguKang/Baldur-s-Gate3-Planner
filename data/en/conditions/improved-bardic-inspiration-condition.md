@@ -30,7 +30,7 @@ uids:
 
 **Improved Bardic Inspiration**
 
-- Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -38,31 +38,31 @@ UID
 
 `SCE_TIEFLINGFOLLOWUP_BARDIC_INSPIRATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BARDIC_INSPIRATION`
+[Stack ID](../core-rules/conditions.md): `BARDIC_INSPIRATION`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Passive: Improved Bardic Inspiration: Attack Roll or Ability Check
 
-[Improved Bardic Inspiration: Attack Roll or Ability Check](https://bg3.wiki/wiki/Improved_Bardic_Inspiration:_Attack_Roll_or_Ability_Check)
+[Improved Bardic Inspiration: Attack Roll or Ability Check](../features/passive/improved-bardic-inspiration-attack-roll-or-ability-check.md)
 
-Add a +1d12 bonus to your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Ability Check](https://bg3.wiki/wiki/Ability_Check).
+Add a +1d12 bonus to your next [Attack Roll](../core-rules/attacks.md) or [Ability Check](../core-rules/abilities.md).
 
 - Toggleable
 
 ## Passive: Improved Bardic Inspiration: Saving Throw
 
-[Improved Bardic Inspiration: Saving Throw](https://bg3.wiki/wiki/Improved_Bardic_Inspiration:_Saving_Throw)
+[Improved Bardic Inspiration: Saving Throw](../features/passive/improved-bardic-inspiration-saving-throw.md)
 
-Add a +1d12 bonus to your next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Add a +1d12 bonus to your next [Saving Throw](../core-rules/saving-throws.md).
 
 - Toggleable
 
 ## Reaction: Bardic Attack
 
-[Bardic Attack](https://bg3.wiki/wiki/Bardic_Attack) (Bardic Inspiration)
+[Bardic Attack](../features/actions/bardic-attack.md) (Bardic Inspiration)
 
-Add a +1d6 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Add a +1d6 bonus to your [Attack Roll](../core-rules/attacks.md).
 
 You will expend your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(Condition)).
 
@@ -70,9 +70,9 @@ You will expend your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspirati
 
 ## Reaction: Bardic Attack
 
-[Bardic Attack](https://bg3.wiki/wiki/Bardic_Attack) (Bardic Inspiration)
+[Bardic Attack](../features/actions/bardic-attack.md) (Bardic Inspiration)
 
-Add a +1d6 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Add a +1d6 bonus to your [Attack Roll](../core-rules/attacks.md).
 
 You will expend your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(Condition)).
 
@@ -84,7 +84,7 @@ You will expend your [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspirati
 
 ## Sources of Improved Bardic Inspiration
 
-- [Improved Bardic Inspiration (class action)](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(class_action))
+- [Improved Bardic Inspiration (class action)](../features/actions/improved-bardic-inspiration-class-action.md)
 
 ## Conditions with the same stack ID
 
@@ -98,6 +98,6 @@ BARDIC_INSPIRATION
 
 | Condition | Effects |
 |---|---|
-| [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition)) | • Can use their Bardic Inspiration to add a +1d6 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).<br>• Bonus depends on originating [Bard's](https://bg3.wiki/wiki/Bard) level |
-| [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration_(condition)) | • Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).<br>• They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](https://bg3.wiki/wiki/Armour_Class) for one attack<br>• Bonus depends on the originating [Bard's](https://bg3.wiki/wiki/Bard) level |
-| Improved Bardic Inspiration | • Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
+| [Bardic Inspiration](bardic-inspiration-condition.md) | • Can use their Bardic Inspiration to add a +1d6 bonus to the next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).<br>• Bonus depends on originating [Bard's](../classes/bard.md) level |
+| [Combat Inspiration](combat-inspiration-condition.md) | • Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).<br>• They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](../core-rules/armour-class.md) for one attack<br>• Bonus depends on the originating [Bard's](../classes/bard.md) level |
+| Improved Bardic Inspiration | • Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md). |

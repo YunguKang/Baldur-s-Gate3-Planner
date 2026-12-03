@@ -24,7 +24,7 @@ uids:
 
 **Chicken Chaser**
 
-- Engrossed in a game of [Chicken Chase](https://bg3.wiki/wiki/Owlbear_Cub#Chicken_Chase).
+- Engrossed in a game of [Chicken Chase](../creatures/owlbear-cub.md).
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 `GOB_CHICKENCHASE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn

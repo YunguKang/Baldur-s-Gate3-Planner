@@ -24,7 +24,7 @@ uids:
 
 **Those Laid Bare**
 
-- Affected entity has a +1 bonus to save against [spell DC](https://bg3.wiki/wiki/Spell_save_DC).
+- Affected entity has a +1 bonus to save against [spell DC](../core-rules/dice-rolls.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_MONK_UNARMED_EXPLOIT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MONK_UNARMED_EXPLOIT`
+[Stack ID](../core-rules/conditions.md): `MAG_MONK_UNARMED_EXPLOIT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Those Laid Bare
 
-- [Lay Bare Their Weakness](https://bg3.wiki/wiki/Lay_Bare_Their_Weakness)
+- [Lay Bare Their Weakness](../features/passive/lay-bare-their-weakness.md)

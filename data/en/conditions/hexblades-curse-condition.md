@@ -32,7 +32,7 @@ UID
 
 `HEXBLADES_CURSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 [More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 

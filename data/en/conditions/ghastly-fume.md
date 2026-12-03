@@ -24,7 +24,7 @@ uids:
 
 **Ghastly Fume**
 
-The affected entity's foul stench creates a pungent cloud that [Nauseates](https://bg3.wiki/wiki/Nauseous) all creatures around it.
+The affected entity's foul stench creates a pungent cloud that [Nauseates](nauseous.md) all creatures around it.
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `STENCH_GHAST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STENCH_GHAST`
+[Stack ID](../core-rules/conditions.md): `STENCH_GHAST`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Area: Stinking Cloud
 
-**[Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud_(cloud))**Duration: 10 turns Creatures caught in this cloud might be prevented from taking actions due to its foul smell. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Nauseous **[Nauseous](https://bg3.wiki/wiki/Nauseous)**[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Can't take [Actions](https://bg3.wiki/wiki/Action)
+**[Stinking Cloud](../core-rules/surfaces/stinking-cloud-cloud.md)**Duration: 10 turns Creatures caught in this cloud might be prevented from taking actions due to its foul smell. Type: [Cloud](../core-rules/areas.md) Condition: Nauseous **[Nauseous](nauseous.md)**[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) • Can't take [Actions](../core-rules/resources.md)
 
 ## Notes
 
-- This condition will be automatically removed from a creature if the [Wet](https://bg3.wiki/wiki/Wet) condition is applied to it.
+- This condition will be automatically removed from a creature if the [Wet](wet.md) condition is applied to it.
 
 ## Sources of Ghastly Fume
 
-- [Stench](https://bg3.wiki/wiki/Stench)
+- [Stench](../features/actions/stench.md)

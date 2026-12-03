@@ -37,4 +37,4 @@ UID
 
 ## Sources of Undying Cruelty
 
-- [Dark Celebration](https://bg3.wiki/wiki/Dark_Celebration)
+- [Dark Celebration](../spells/level-4/dark-celebration.md)

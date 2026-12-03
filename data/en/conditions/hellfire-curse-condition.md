@@ -24,9 +24,9 @@ uids:
 
 **Hellfire Curse**
 
-- Hellfire roiling within this creature gives it [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Hellfire roiling within this creature gives it [Disadvantage](../core-rules/advantage.md) on Strength, Dexterity, and Constitution [Saving Throws](../core-rules/saving-throws.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `STEELWATCHER_QUADRUPED_WEAKNESSREVEALED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STEELWATCHER_QUADRUPED_WEAKNESSREVEALED`
+[Stack ID](../core-rules/conditions.md): `STEELWATCHER_QUADRUPED_WEAKNESSREVEALED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Hellfire Curse
 
-- [Hellfire Curse](https://bg3.wiki/wiki/Hellfire_Curse)
+- [Hellfire Curse](../spells/level-1/hellfire-curse.md)

@@ -22,21 +22,21 @@ uids:
 
 # Vicious Mockery (condition)
 
-> See also: [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation))
+> See also: [Vicious Mockery (disambiguation)](../disambiguation/vicious-mockery-disambiguation.md)
 
 **Vicious Mockery**
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- [Disadvantage](../core-rules/advantage.md) on the next [Attack Roll](../core-rules/attacks.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VICIOUSMOCKERY`
+[Stack ID](../core-rules/conditions.md): `VICIOUSMOCKERY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Vicious Mockery
 
-- [Dirty Trick: Vicious Mockery](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery)
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery)
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(Auntie_Ethel))
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(Milil))
+- [Dirty Trick: Vicious Mockery](../spells/level-0/dirty-trick-vicious-mockery.md)
+- [Vicious Mockery](../spells/level-0/vicious-mockery.md)
+- [Vicious Mockery](../spells/level-0/vicious-mockery-auntie-ethel.md)
+- [Vicious Mockery](../spells/level-0/vicious-mockery-milil.md)

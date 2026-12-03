@@ -34,4 +34,4 @@ UID
 
 ## Notes
 
-- You can only get this from the Arcane Barrier by the grave marker at the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse), if you haven't defeated [Ethel](https://bg3.wiki/wiki/Auntie_Ethel) yet.
+- You can only get this from the Arcane Barrier by the grave marker at the [Riverside Teahouse](../locations/sunlit-wetlands.md), if you haven't defeated [Ethel](../creatures/auntie-ethel.md) yet.

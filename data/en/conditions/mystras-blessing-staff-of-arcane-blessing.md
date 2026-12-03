@@ -34,7 +34,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `UND_BLESS_STAFF_MYSTRA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 

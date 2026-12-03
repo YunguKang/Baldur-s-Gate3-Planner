@@ -39,7 +39,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CHILLED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 [More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
@@ -65,7 +65,7 @@ Duration: 1 turn
 - [Chilling Counter](../features/passive/chilling-counter.md)
 - [Elements of an Epoch](../features/passive/elements-of-an-epoch.md)
 - [Insidious Cold](../features/passive/insidious-cold.md)
-- [Cold Embrace](https://bg3.wiki/wiki/Cold_Embrace)
-- [Icy Regurgitation](https://bg3.wiki/wiki/Icy_Regurgitation)
-- [Slam (Water Elemental)](https://bg3.wiki/wiki/Slam_(Water_Elemental))
+- [Cold Embrace](../features/actions/cold-embrace.md)
+- [Icy Regurgitation](../features/actions/icy-regurgitation.md)
+- [Slam (Water Elemental)](../features/actions/slam-water-elemental.md)
 - [Hiemal Strike](../features/actions/hiemal-strike.md)

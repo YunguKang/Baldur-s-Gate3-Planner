@@ -31,12 +31,12 @@ UID
 
 `CONFUSION_SKIP`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Confused Stupor
 
-- [Confused](https://bg3.wiki/wiki/Confused)
+- [Confused](confused.md)

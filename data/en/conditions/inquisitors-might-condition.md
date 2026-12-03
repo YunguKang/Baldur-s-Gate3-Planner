@@ -24,8 +24,8 @@ uids:
 
 **Inquisitor's Might**
 
-- Affected character's weapon attacks deal an additional + [Charisma](https://bg3.wiki/wiki/Charisma) [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) [Radiant](https://bg3.wiki/wiki/Radiant) damage.
-- Affected character's weapon attacks can [Daze](https://bg3.wiki/wiki/Dazed) enemies for 1 turn.
+- Affected character's weapon attacks deal an additional + [Charisma](../core-rules/abilities/charisma.md) [Ability Score Modifier](../core-rules/abilities.md) [Radiant](../core-rules/damage-types/radiant.md) damage.
+- Affected character's weapon attacks can [Daze](dazed.md) enemies for 1 turn.
 
 ## Technical details
 
@@ -33,18 +33,18 @@ UID
 
 `INQUISITORS_MIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INQUISITORS_MIGHT`
+[Stack ID](../core-rules/conditions.md): `INQUISITORS_MIGHT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Passive: Inquisitor's Might (passive feature)
 
-[Inquisitor's Might](https://bg3.wiki/wiki/Inquisitor%27s_Might_(passive_feature))
+[Inquisitor's Might](../features/passive/inquisitors-might-passive-feature.md)
 
-Weapon deals an additional Charisma modifier [Radiant](https://bg3.wiki/wiki/Radiant) damage and may possibly inflict [Dazed](https://bg3.wiki/wiki/Dazed_(condition)).
+Weapon deals an additional Charisma modifier [Radiant](../core-rules/damage-types/radiant.md) damage and may possibly inflict [Dazed](dazed.md).
 
 ## Sources of Inquisitor's Might
 
-- [Inquisitor's Might](https://bg3.wiki/wiki/Inquisitor%27s_Might)
+- [Inquisitor's Might](../features/actions/inquisitors-might.md)

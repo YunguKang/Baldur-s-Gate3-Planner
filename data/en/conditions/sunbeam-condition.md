@@ -24,7 +24,7 @@ uids:
 
 **Sunbeam**
 
-- Can [Recast Sunbeam](https://bg3.wiki/wiki/Recast_Sunbeam)
+- Can [Recast Sunbeam](../spells/level-6/recast-sunbeam.md)
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `SUNBEAM_OWNER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SUNBEAM_OWNER`
+[Stack ID](../core-rules/conditions.md): `SUNBEAM_OWNER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Recast Sunbeam](https://bg3.wiki/wiki/Recast_Sunbeam) (Action)**: Call forth another beam of light that sears and [Blinds](https://bg3.wiki/wiki/Blinded) all creatures in its path, without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- **[Recast Sunbeam](../spells/level-6/recast-sunbeam.md) (Action)**: Call forth another beam of light that sears and [Blinds](blinded.md) all creatures in its path, without expending a [spell slot](../spells/spells.md).
 
 ## Sources of Sunbeam
 
-- [Sunbeam](https://bg3.wiki/wiki/Sunbeam)
+- [Sunbeam](../spells/level-6/sunbeam.md)

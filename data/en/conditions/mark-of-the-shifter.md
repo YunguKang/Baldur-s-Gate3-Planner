@@ -24,7 +24,7 @@ uids:
 
 **Mark of the Shifter**
 
-- While shapeshifting or disguising itself, the affected entity gains a +1d4 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- While shapeshifting or disguising itself, the affected entity gains a +1d4 bonus to all [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_SHAPESHIFTERS_BOON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHAPESHIFTERS_BOON`
+[Stack ID](../core-rules/conditions.md): `MAG_SHAPESHIFTERS_BOON`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Mark of the Shifter
 
-- [Shapeshifter's Boon](https://bg3.wiki/wiki/Shapeshifter%27s_Boon)
+- [Shapeshifter's Boon](../features/passive/shapeshifters-boon.md)

@@ -21,11 +21,11 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Champion Challenge](https://bg3.wiki/wiki/Champion_Challenge_(condition)) | • Affected entity is compelled to attack the paladin that challenged them. Any attacks they might make against targets other than the paladin have [Disadvantage](../../core-rules/advantage.md).<br>• Condition ends if the entity moves 9 m (30 ft) away from the paladin. |
-| [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel_(condition)) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against anyone but the caster. |
-| [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against anyone but the caster. Might start [Bleeding](../bleeding.md) if struck by the Dueller. |
-| [Gnawing Horde](https://bg3.wiki/wiki/Gnawing_Horde) | • Ravenous Ghouls that fight alongside you. |
-| [Goaded](https://bg3.wiki/wiki/Goaded_(Goading_Attack)) | • [Disadvantage](../../core-rules/advantage.md) on Attack Rolls against targets other than the spellcaster. |
-| [Goaded](https://bg3.wiki/wiki/Goaded_(Goading_Roar)) | • Must attack the goading creature, if possible. |
-| [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie) | • [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)) born from the Crawling Gnaw cannot last. They take 1 [Necrotic](../../core-rules/damage-types/necrotic.md) each turn and only follow the zombie that infected them. |
-| [On Black Wings](https://bg3.wiki/wiki/On_Black_Wings_(condition)) | • An unkindness of ravens that will act of their own accord. |
+| [Champion Challenge](../champion-challenge-condition.md) | • Affected entity is compelled to attack the paladin that challenged them. Any attacks they might make against targets other than the paladin have [Disadvantage](../../core-rules/advantage.md).<br>• Condition ends if the entity moves 9 m (30 ft) away from the paladin. |
+| [Compelled Duel](../compelled-duel-condition.md) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against anyone but the caster. |
+| [Compelled to Duel](../compelled-to-duel.md) | • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against anyone but the caster. Might start [Bleeding](../bleeding.md) if struck by the Dueller. |
+| [Gnawing Horde](../gnawing-horde.md) | • Ravenous Ghouls that fight alongside you. |
+| [Goaded](../goaded-goading-attack.md) | • [Disadvantage](../../core-rules/advantage.md) on Attack Rolls against targets other than the spellcaster. |
+| [Goaded](../goaded-goading-roar.md) | • Must attack the goading creature, if possible. |
+| [Newborn Zombie](../newborn-zombie.md) | • [Zombie](../../creatures/zombie-animate-dead.md) born from the Crawling Gnaw cannot last. They take 1 [Necrotic](../../core-rules/damage-types/necrotic.md) each turn and only follow the zombie that infected them. |
+| [On Black Wings](../on-black-wings-condition.md) | • An unkindness of ravens that will act of their own accord. |

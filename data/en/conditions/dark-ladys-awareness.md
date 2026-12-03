@@ -35,7 +35,7 @@ UID
 
 ## Sources of Dark Lady's Awareness
 
-- Pass a DC 14 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the south-eastern statue.
+- Pass a DC 14 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](../locations/sharran-sanctuary.md) while interacting with the south-eastern statue.
 
 ## Notes
 

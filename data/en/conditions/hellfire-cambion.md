@@ -45,4 +45,4 @@ On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/
 
 ## Sources of Hellfire Cambion
 
-- [Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension_(area))
+- [Soul Ascension](../spells/areas/soul-ascension-area.md)

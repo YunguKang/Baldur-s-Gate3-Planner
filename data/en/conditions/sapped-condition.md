@@ -27,7 +27,7 @@ uids:
 
 Target has been psionically drained.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md), [Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -35,20 +35,20 @@ UID
 
 `TUT_SAPPED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `KNOCKED_OUT_SURRENDER`
+[Stack ID](../core-rules/conditions.md): `KNOCKED_OUT_SURRENDER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Unconscious](technical/unconscious-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [AllowLeaveCombat](https://bg3.wiki/wiki/Status_properties/AllowLeaveCombat), [ForceNeutralInteractions](https://bg3.wiki/wiki/Status_properties/ForceNeutralInteractions), [GiveExp](https://bg3.wiki/wiki/Status_properties/GiveExp), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [AllowLeaveCombat](technical/status-properties-allowleavecombat.md), [ForceNeutralInteractions](technical/status-properties-forceneutralinteractions.md), [GiveExp](technical/status-properties-giveexp.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Creatures with Sapped
 
-- [Sacrificed Cultist (high elf)](https://bg3.wiki/wiki/Sacrificed_Cultist_(high_elf))
-- [Sacrificed Cultist (human)](https://bg3.wiki/wiki/Sacrificed_Cultist_(human))
+- [Sacrificed Cultist (high elf)](../creatures/sacrificed-cultist-high-elf.md)
+- [Sacrificed Cultist (human)](../creatures/sacrificed-cultist-human.md)
 
 ## Conditions with the same stack ID
 
@@ -62,5 +62,5 @@ KNOCKED_OUT_SURRENDER
 
 | Condition | Effects |
 |---|---|
-| [Impaled](https://bg3.wiki/wiki/Impaled) | • A ghoul's spike prevents this creature from moving. |
+| [Impaled](impaled.md) | • A ghoul's spike prevents this creature from moving. |
 | Sapped | Target has been psionically drained. |

@@ -24,9 +24,9 @@ uids:
 
 **Nauseous**
 
-- Can't take [Actions](https://bg3.wiki/wiki/Action)
+- Can't take [Actions](../core-rules/resources.md)
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `STINKING_CLOUD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STINKING_CLOUD`
+[Stack ID](../core-rules/conditions.md): `STINKING_CLOUD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
-- [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) and immunity against [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) affects this condition.
+- [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) and immunity against [Poisoned](technical/poisoned-status-group.md) affects this condition.
 
 ## Sources of Nauseous
 
-- [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud_(cloud))
-- [Hoots' Hooch: Bad Breath](https://bg3.wiki/wiki/Hoots%27_Hooch:_Bad_Breath)
-- [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane)
+- [Stinking Cloud](../core-rules/surfaces/stinking-cloud-cloud.md)
+- [Hoots' Hooch: Bad Breath](hoots-hooch-bad-breath.md)
+- [Hag's Bane](../items/consumables/hags-bane.md)

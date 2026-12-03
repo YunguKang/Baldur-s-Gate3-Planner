@@ -24,9 +24,9 @@ uids:
 
 **Curse of Regret**
 
-- Takes 1d4+1 [Psychic](https://bg3.wiki/wiki/Psychic) every turn, and is vulnerable to Psychic damage. Deal damage to remove this condition.
+- Takes 1d4+1 [Psychic](../core-rules/damage-types/psychic.md) every turn, and is vulnerable to Psychic damage. Deal damage to remove this condition.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `HAG_MASKOFREGRET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_MASKOFREGRET`
+[Stack ID](../core-rules/conditions.md): `HAG_MASKOFREGRET`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Curse of Regret
 
-- [Curse of Regret](https://bg3.wiki/wiki/Curse_of_Regret)
+- [Curse of Regret](../spells/level-1/curse-of-regret.md)

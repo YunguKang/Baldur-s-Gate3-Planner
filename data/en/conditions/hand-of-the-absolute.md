@@ -28,7 +28,7 @@ uids:
 
 **Hand of the Absolute**
 
-- Adds 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage to your attacks. You get one boon per enemy caught in the radius of your Psychic Plague.
+- Adds 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage to your attacks. You get one boon per enemy caught in the radius of your Psychic Plague.
 
 ## Technical details
 
@@ -38,4 +38,4 @@ UID
 
 ## Notes
 
-- This condition was supposed to come from a deprecated spell called Psychic Plague, which was going to used by [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor).
+- This condition was supposed to come from a deprecated spell called Psychic Plague, which was going to used by [Marcus Falgor](../creatures/marcus-falgor.md).

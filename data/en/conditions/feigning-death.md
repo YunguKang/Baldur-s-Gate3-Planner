@@ -24,10 +24,10 @@ uids:
 **Feigning Death**
 
 - Has sunk into a magical coma deep enough to imitate death
-- [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage, and Disease and Poison no longer have any effect
-- Removed when [Helped](https://bg3.wiki/wiki/Help)
+- [Resistant](../core-rules/damage.md) to all damage except [Psychic](../core-rules/damage-types/psychic.md) damage, and Disease and Poison no longer have any effect
+- Removed when [Helped](../features/actions/help.md)
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UID
 
 `FEIGN_DEATH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [AllowLeaveDisallowJoinCombat](https://bg3.wiki/wiki/Status_properties/AllowLeaveDisallowJoinCombat)
+[More properties](../core-rules/conditions.md): [AllowLeaveDisallowJoinCombat](technical/status-properties-allowleavedisallowjoincombat.md)
 
 ## Sources of Feigning Death
 
-- [Mysterious Elixir](https://bg3.wiki/wiki/Mysterious_Elixir)
-- [Scroll of Feign Death](https://bg3.wiki/wiki/Scroll_of_Feign_Death)
-- [Feign Death](https://bg3.wiki/wiki/Feign_Death)
+- [Mysterious Elixir](../items/consumables/mysterious-elixir.md)
+- [Scroll of Feign Death](../items/consumables/scroll-of-feign-death.md)
+- [Feign Death](../spells/level-3/feign-death.md)

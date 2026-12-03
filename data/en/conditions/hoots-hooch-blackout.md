@@ -25,7 +25,7 @@ uids:
 
 - Character is unconscious.
 
-[Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `WYR_POTENTDRINK_BLACKEDOUT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 ## Notes
 
-- This will result in the consumer waking up inside [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison).
+- This will result in the consumer waking up inside [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md).
 
 ## Sources of Hoots' Hooch: Blackout
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)

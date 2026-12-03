@@ -23,11 +23,11 @@ uids:
 
 # Blooming Dead
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Blooming Dead**
 
-- This Undead heals 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of every turn while it is within [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(condition)).
+- This Undead heals 4d6 [Hit Points](../core-rules/hit-points.md) at the start of every turn while it is within [The Dead Wastes](the-dead-wastes-condition.md).
 
 ## Technical details
 
@@ -35,11 +35,11 @@ UID
 
 `SHA_NECROMANCER_LANDOFTHEDEAD_AURA_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHA_NECROMANCER_LANDOFTHEDEAD_AURA_BUFF`
+[Stack ID](../core-rules/conditions.md): `SHA_NECROMANCER_LANDOFTHEDEAD_AURA_BUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Blooming Dead
 
-- [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(area))
-- [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(condition))
+- [The Dead Wastes](../spells/areas/the-dead-wastes-area.md)
+- [The Dead Wastes](the-dead-wastes-condition.md)

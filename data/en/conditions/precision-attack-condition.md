@@ -25,7 +25,7 @@ uids:
 
 **Precision Attack**
 
-Affected entity has a bonus to its next weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) equal to its [Superiority Die](https://bg3.wiki/wiki/Superiority_Die)
+Affected entity has a bonus to its next weapon [Attack Roll](../core-rules/attacks.md) equal to its [Superiority Die](../features/other/superiority-die.md)
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `Precision Attack`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PRECISION_ATTACK`
+[Stack ID](../core-rules/conditions.md): `PRECISION_ATTACK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Precision Attack
 
-- [Precision Attack](https://bg3.wiki/wiki/Precision_Attack)
+- [Precision Attack](../features/actions/precision-attack.md)

@@ -24,7 +24,7 @@ uids:
 
 **Blood-Scent Frenzy**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on melee attacks against any target that doesn't have all of its hit points, provided it's not a construct, an ooze, a plant, or an elemental.
+- Affected entity has [Advantage](../core-rules/advantage.md) on melee attacks against any target that doesn't have all of its hit points, provided it's not a construct, an ooze, a plant, or an elemental.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `RAGE_SAHUAGIN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RAGE_SAHUAGIN`
+[Stack ID](../core-rules/conditions.md): `RAGE_SAHUAGIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
 ## Sources of Blood-Scent Frenzy
 
-- [Blood Frenzy](https://bg3.wiki/wiki/Blood_Frenzy)
+- [Blood Frenzy](../features/actions/blood-frenzy.md)

@@ -26,19 +26,19 @@ uids:
 
 **Elemental Cleaver: Acid**
 
-- Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Acid](https://bg3.wiki/wiki/Acid) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand.
+- Channelling primordial might. Until the end of your [Rage](rage-condition.md), your weapon will deal an additional 1d6 [Acid](../core-rules/damage-types/acid.md) and gain the [Thrown](../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ELEMENTAL_CLEAVER`
+[Stack ID](../core-rules/conditions.md): `ELEMENTAL_CLEAVER`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Elemental Cleaver: Acid
 
-- [Elemental Cleaver](https://bg3.wiki/wiki/Elemental_Cleaver_(acid))
+- [Elemental Cleaver](../features/actions/elemental-cleaver-acid.md)
 
 ## Conditions with the same stack ID
 
@@ -52,8 +52,8 @@ ELEMENTAL_CLEAVER
 
 | Condition | Effects |
 |---|---|
-| Elemental Cleaver: Acid | • Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Acid](https://bg3.wiki/wiki/Acid) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand. |
-| [Elemental Cleaver: Cold](https://bg3.wiki/wiki/Elemental_Cleaver:_Cold) | • Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Cold](https://bg3.wiki/wiki/Cold) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand. |
-| [Elemental Cleaver: Fire](https://bg3.wiki/wiki/Elemental_Cleaver:_Fire) | • Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand. |
-| [Elemental Cleaver: Lightning](https://bg3.wiki/wiki/Elemental_Cleaver:_Lightning) | • Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand. |
-| [Elemental Cleaver: Thunder](https://bg3.wiki/wiki/Elemental_Cleaver:_Thunder) | • Channelling primordial might. Until the end of your [Rage](https://bg3.wiki/wiki/Rage_(condition)), your weapon will deal an additional 1d6 [Thunder](https://bg3.wiki/wiki/Thunder) and gain the [Thrown](https://bg3.wiki/wiki/Thrown) property. If thrown, it will immediately reappear in your hand. |
+| Elemental Cleaver: Acid | • Channelling primordial might. Until the end of your [Rage](rage-condition.md), your weapon will deal an additional 1d6 [Acid](../core-rules/damage-types/acid.md) and gain the [Thrown](../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand. |
+| [Elemental Cleaver: Cold](elemental-cleaver-cold.md) | • Channelling primordial might. Until the end of your [Rage](rage-condition.md), your weapon will deal an additional 1d6 [Cold](../core-rules/damage-types/cold.md) and gain the [Thrown](../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand. |
+| [Elemental Cleaver: Fire](elemental-cleaver-fire.md) | • Channelling primordial might. Until the end of your [Rage](rage-condition.md), your weapon will deal an additional 1d6 [Fire](../core-rules/damage-types/fire.md) and gain the [Thrown](../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand. |
+| [Elemental Cleaver: Lightning](elemental-cleaver-lightning.md) | • Channelling primordial might. Until the end of your [Rage](rage-condition.md), your weapon will deal an additional 1d6 [Lightning](../core-rules/damage-types/lightning.md) and gain the [Thrown](../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand. |
+| [Elemental Cleaver: Thunder](elemental-cleaver-thunder.md) | • Channelling primordial might. Until the end of your [Rage](rage-condition.md), your weapon will deal an additional 1d6 [Thunder](../core-rules/damage-types/thunder.md) and gain the [Thrown](../equipment/weapon-properties/thrown.md) property. If thrown, it will immediately reappear in your hand. |

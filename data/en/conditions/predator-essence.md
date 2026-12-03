@@ -29,7 +29,7 @@ uids:
 
 **Predator Essence**
 
-- Each Predator Essence heals the Houndmaster for 4d10 [Hit Points](https://bg3.wiki/wiki/Hit_points). Moreover, he deals an additional 4d10 [necrotic](https://bg3.wiki/wiki/Necrotic) when he casts [Grave Shot](https://bg3.wiki/wiki/Grave_Shot).
+- Each Predator Essence heals the Houndmaster for 4d10 [Hit Points](../core-rules/hit-points.md). Moreover, he deals an additional 4d10 [necrotic](../core-rules/damage-types/necrotic.md) when he casts [Grave Shot](../features/actions/grave-shot.md).
 
 ## Technical details
 
@@ -47,18 +47,18 @@ UIDs
 
 `LOW_HOUNDMASTER_PREDATORESSENCE_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUNDMASTER_PREDATORESSENCE`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUNDMASTER_PREDATORESSENCE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Grants:
 
-- **[Grave Shot](https://bg3.wiki/wiki/Grave_Shot) (Action)**: Loose a bolt of necrotic energy. You can spend [Predator Essence](https://bg3.wiki/wiki/Predator_Essence_(Condition)) to empower the shot.
+- **[Grave Shot](../features/actions/grave-shot.md) (Action)**: Loose a bolt of necrotic energy. You can spend [Predator Essence](https://bg3.wiki/wiki/Predator_Essence_(Condition)) to empower the shot.
 
 ## Notes
 
-- This condition is generated only through the following chain of events: [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol) casts [Houndmaster's Mark](https://bg3.wiki/wiki/Houndmaster%27s_Mark), one of his dogs ([Zina](https://bg3.wiki/wiki/Zina), [Gordis](https://bg3.wiki/wiki/Gordis), or [Rocky](https://bg3.wiki/wiki/Rocky)) hits the marked target to gather [Prey Essence](https://bg3.wiki/wiki/Prey_Essence), then the same dog uses [Have Nice Gift!](https://bg3.wiki/wiki/Have_Nice_Gift!) to transfer the essence and develop one Predator stack.
+- This condition is generated only through the following chain of events: [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol) casts [Houndmaster's Mark](../features/actions/houndmasters-mark.md), one of his dogs ([Zina](../creatures/zina.md), [Gordis](../creatures/gordis.md), or [Rocky](../creatures/rocky.md)) hits the marked target to gather [Prey Essence](prey-essence.md), then the same dog uses [Have Nice Gift!](../features/actions/have-nice-gift.md) to transfer the essence and develop one Predator stack.
 
 ## Sources of Predator Essence
 
-- [Have Nice Gift!](https://bg3.wiki/wiki/Have_Nice_Gift!)
+- [Have Nice Gift!](../features/actions/have-nice-gift.md)

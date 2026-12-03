@@ -24,7 +24,7 @@ uids:
 
 **Festering Frenzy**
 
-- This gnoll will become [Frenzied](https://bg3.wiki/wiki/Frenzied_Fury_(condition)) at the start of his next turn.
+- This gnoll will become [Frenzied](frenzied-fury-condition.md) at the start of his next turn.
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `GNOLL_BREWING_RAGE_TECHNICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_BREWING_RAGE_TECHNICAL`
+[Stack ID](../core-rules/conditions.md): `GNOLL_BREWING_RAGE_TECHNICAL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury) (Bonus Action)**: Filled with a furious anger, the gnoll can attack multiple times on its turn. (Recharge: Per combat.)
+- **[Frenzied Fury](../features/actions/frenzied-fury.md) (Bonus Action)**: Filled with a furious anger, the gnoll can attack multiple times on its turn. (Recharge: Per combat.)
 
 ## Sources of Festering Frenzy
 
-- [Seething Fury](https://bg3.wiki/wiki/Seething_Fury_(condition))
+- [Seething Fury](seething-fury-condition.md)

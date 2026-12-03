@@ -26,11 +26,11 @@ uids:
 
 - A deep, dream-ridden sleep has overcome the creature, induced by judicious ingesting of Ether.
 - The creature cannot move or act.
-- The creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage)
-- Removed by taking damage or being [Shoved](https://bg3.wiki/wiki/Shove).
+- The creature automatically fails [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
+- [Attack Rolls](../core-rules/attacks.md) against the creature have [Advantage](../core-rules/advantage.md)
+- Removed by taking damage or being [Shoved](../features/actions/shove.md).
 
-[Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -38,14 +38,14 @@ UID
 
 `DRUG_ETHER_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRUG_ETHER_CONDITION`
+[Stack ID](../core-rules/conditions.md): `DRUG_ETHER_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Sleeping](https://bg3.wiki/wiki/SG_Sleeping)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Sleeping](technical/sg-sleeping.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Ether-Essence Slumber
 
-- [Essence of Ether](https://bg3.wiki/wiki/Essence_of_Ether)
+- [Essence of Ether](../items/consumables/essence-of-ether.md)

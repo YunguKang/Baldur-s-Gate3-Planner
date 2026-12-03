@@ -25,7 +25,7 @@ uids:
 
 **Eternally Bound**
 
-- Cazador will not let this spawn die - it is [Immune](https://bg3.wiki/wiki/Immune) to all damage.
+- Cazador will not let this spawn die - it is [Immune](../core-rules/resistances.md) to all damage.
 
 ## Technical details
 
@@ -33,19 +33,19 @@ UID
 
 `LOW_CAZADORSPALACE_PRISONER_INVULNERABILITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INVULNERABLE`
+[Stack ID](../core-rules/conditions.md): `INVULNERABLE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible)
+[More properties](../core-rules/conditions.md): [IsInvulnerable](technical/status-properties-isinvulnerable.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md)
 
 ## Creatures with Eternally Bound
 
-- [Andrik](https://bg3.wiki/wiki/Andrik)
-- [Chessa](https://bg3.wiki/wiki/Chessa)
-- [Gondlemead](https://bg3.wiki/wiki/Gondlemead)
-- [Hapdim](https://bg3.wiki/wiki/Hapdim)
-- [Kass](https://bg3.wiki/wiki/Kass)
-- [Misha](https://bg3.wiki/wiki/Misha)
-- [Vanja](https://bg3.wiki/wiki/Vanja)
+- [Andrik](../creatures/andrik.md)
+- [Chessa](../creatures/chessa.md)
+- [Gondlemead](../creatures/gondlemead.md)
+- [Hapdim](../creatures/hapdim.md)
+- [Kass](../creatures/kass.md)
+- [Misha](../creatures/misha.md)
+- [Vanja](../creatures/vanja.md)
 
 ## Conditions with the same stack ID
 
@@ -59,12 +59,12 @@ INVULNERABLE
 
 | Condition | Effects |
 |---|---|
-| Eternally Bound | • Cazador will not let this spawn die - it is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Ketheric_Thorm)) | • Ketheric is [Immune](https://bg3.wiki/wiki/Immune) against all damage while he has the Nightsong imprisoned. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Globe_of_Invulnerability)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage.<br>• Grants [Advantage](https://bg3.wiki/wiki/Advantage) on all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Shadow Visage](https://bg3.wiki/wiki/Shadow_Visage_(condition)) | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
-| [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark_(condition)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. This protection is shared by every creature and object within the barrier. |
+| Eternally Bound | • Cazador will not let this spawn die - it is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-ketheric-thorm.md) | • Ketheric is [Immune](../core-rules/resistances.md) against all damage while he has the Nightsong imprisoned. |
+| [Invulnerable](invulnerable.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-globe-of-invulnerability.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage.<br>• Grants [Advantage](../core-rules/advantage.md) on all [Saving Throws](../core-rules/saving-throws.md). |
+| [Shadow Visage](shadow-visage-condition.md) | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
+| [Silvered Bulwark](silvered-bulwark-condition.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. This protection is shared by every creature and object within the barrier. |
 
 ## Brief preview
 

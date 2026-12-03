@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `BLESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 [Loses duration](../core-rules/conditions.md): N/A
 
@@ -44,11 +44,11 @@ UID
 ## Notes
 
 - This condition is not granted when the statue is purchased, but after the next Long Rest.
-- This condition is lost upon entering the [Upper City](https://bg3.wiki/wiki/Upper_City) in the final part of Act Three and cannot be regained after.
+- This condition is lost upon entering the [Upper City](../locations/upper-city.md) in the final part of Act Three and cannot be regained after.
 
 ## Sources of Sweet Stone Features
 
-- [Just Look At Those Cheekbones!](https://bg3.wiki/wiki/Just_Look_At_Those_Cheekbones!)
+- [Just Look At Those Cheekbones!](just-look-at-those-cheekbones.md)
 
 ## Conditions with the same stack ID
 
@@ -63,6 +63,6 @@ BLESS
 | Condition | Effects |
 |---|---|
 | [Bless](bless-condition.md) | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
-| [Lieges of the Underdark Blessing](https://bg3.wiki/wiki/Lieges_of_the_Underdark_Blessing) | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [Lieges of the Underdark Blessing](lieges-of-the-underdark-blessing.md) | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
 | Sweet Stone Features | • Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
-| [The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden's_Blessing_(condition)) | • Gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [The Pain Maiden's Blessing](the-pain-maidens-blessing-condition.md) | • Gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |

@@ -33,8 +33,8 @@ UID
 
 `HEAT_METAL_REAPPLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HEAT_METAL_REAPPLY`
+[Stack ID](../core-rules/conditions.md): `HEAT_METAL_REAPPLY`
 
 ## Grants:
 
-- **[Heat Metal: Reapply Damage](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage) (Bonus Action)**: Make the heated metal pulse with fire and force the creature touching it to drop it or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+- **[Heat Metal: Reapply Damage](../spells/level-2/heat-metal-reapply-damage.md) (Bonus Action)**: Make the heated metal pulse with fire and force the creature touching it to drop it or receive [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).

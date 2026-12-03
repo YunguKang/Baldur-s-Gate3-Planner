@@ -23,12 +23,12 @@ uids:
 
 # Legendary Action: Sanguine Lash (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Sanguine Lash**
 
-- Orin can use [Sanguine Lash](https://bg3.wiki/wiki/Sanguine_Lash) after being attacked.
-- If Orin does not use her Legendary Action in a round, [Bhaal's Edict](https://bg3.wiki/wiki/Bhaal%27s_Edict_(condition)) is placed on a creature.
+- Orin can use [Sanguine Lash](../features/actions/sanguine-lash.md) after being attacked.
+- If Orin does not use her Legendary Action in a round, [Bhaal's Edict](bhaals-edict-condition.md) is placed on a creature.
 
 ## Technical details
 
@@ -36,12 +36,12 @@ UID
 
 `LEGENDARYACTION_LOW_BLOODSWIPE_ORIN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_LOW_BLOODSWIPE_ORIN`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_LOW_BLOODSWIPE_ORIN`
 
 ## Sources of Legendary Action: Sanguine Lash
 
-- [Legendary Action: Sanguine Lash](https://bg3.wiki/wiki/Legendary_Action:_Sanguine_Lash)
+- [Legendary Action: Sanguine Lash](../features/passive/legendary-action-sanguine-lash.md)
 
 ## Creatures with Legendary Action: Sanguine Lash
 
-- [Orin](https://bg3.wiki/wiki/Orin)
+- [Orin](../creatures/orin.md)

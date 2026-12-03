@@ -23,11 +23,11 @@ uids:
 
 **Fiendish Obeisance: Kneel**
 
-- Affected entity has been compelled to kneel by a fiend. It cannot move or take actions, bonus actions, or reactions, and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Strength and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity has been compelled to kneel by a fiend. It cannot move or take actions, bonus actions, or reactions, and has [Disadvantage](../core-rules/advantage.md) on Strength and Dexterity [Saving Throws](../core-rules/saving-throws.md).
 
-- Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the entity. The entity must spend half its [movement speed](https://bg3.wiki/wiki/Movement_speed) to stand up.
+- Attacks against it have [Advantage](../core-rules/advantage.md) if they're made within 3 m (10 ft) of the entity. The entity must spend half its [movement speed](../core-rules/resources.md) to stand up.
 
-[Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Prone](technical/prone-status-group.md), [Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -35,10 +35,10 @@ UID
 
 `IRN_IRONTHRONE_RAVENGARDPRONE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Prone](https://bg3.wiki/wiki/SG_Prone), [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Prone](technical/prone-status-group.md), [SG_Unconscious](technical/unconscious-status-group.md), [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [ExcludeFromPortraitRendering](https://bg3.wiki/wiki/Status_properties/ExcludeFromPortraitRendering), [IgnoredByImmobilized](https://bg3.wiki/wiki/Status_properties/IgnoredByImmobilized), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md), [ExcludeFromPortraitRendering](technical/status-properties-excludefromportraitrendering.md), [IgnoredByImmobilized](technical/status-properties-ignoredbyimmobilized.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Fiendish Obeisance: Kneel
 
-- Applied to [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) by [Mizora](https://bg3.wiki/wiki/Mizora) in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) if [Wyll](https://bg3.wiki/wiki/Wyll) broke his pact
+- Applied to [Ulder Ravengard](../creatures/ulder-ravengard.md) by [Mizora](../creatures/mizora.md) in the [Iron Throne](../locations/iron-throne.md) if [Wyll](../creatures/wyll.md) broke his pact

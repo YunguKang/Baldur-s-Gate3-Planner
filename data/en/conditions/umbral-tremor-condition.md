@@ -26,8 +26,8 @@ wiki_categories:
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Creatures with Umbral Tremor
 
-- [Umbral Tremor](https://bg3.wiki/wiki/Umbral_Tremor)
+- [Umbral Tremor](../creatures/umbral-tremor.md)

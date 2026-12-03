@@ -25,7 +25,7 @@ uids:
 
 **Astral Knowledge: Charisma**
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Deception, Intimidation, Performance, and Persuasion.
+- Has [Proficiency](../core-rules/proficiency.md) in Deception, Intimidation, Performance, and Persuasion.
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `ASTRAL_KNOWLEDGE_CHARISMA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASTRAL_KNOWLEDGE`
+[Stack ID](../core-rules/conditions.md): `ASTRAL_KNOWLEDGE`
 
 ## Sources of Astral Knowledge: Charisma
 
-- [Astral Knowledge: Charisma](https://bg3.wiki/wiki/Astral_Knowledge:_Charisma)
+- [Astral Knowledge: Charisma](../features/actions/astral-knowledge-charisma.md)
 
 ## Conditions with the same stack ID
 
@@ -51,9 +51,9 @@ ASTRAL_KNOWLEDGE
 
 | Condition | Effects |
 |---|---|
-| [Astral Knowledge](https://bg3.wiki/wiki/Astral_Knowledge_(condition)) | • Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in all Skills of a chosen Ability. |
-| Astral Knowledge: Charisma | • Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Deception, Intimidation, Performance, and Persuasion. |
-| [Astral Knowledge: Dexterity](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity_(condition)) | • Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Acrobatics, Sleight of Hand, and Stealth. |
-| [Astral Knowledge: Intelligence](https://bg3.wiki/wiki/Astral_Knowledge:_Intelligence_(condition)) | • Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Arcana, History, Investigation, Nature, and Religion. |
-| [Astral Knowledge: Strength](https://bg3.wiki/wiki/Astral_Knowledge:_Strength_(condition)) | • Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Athletics. |
-| [Astral Knowledge: Wisdom](https://bg3.wiki/wiki/Astral_Knowledge:_Wisdom_(condition)) | • Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in Animal Handling, Insight, Medicine, Perception, and Survival. |
+| [Astral Knowledge](astral-knowledge-condition.md) | • Has [Proficiency](../core-rules/proficiency.md) in all Skills of a chosen Ability. |
+| Astral Knowledge: Charisma | • Has [Proficiency](../core-rules/proficiency.md) in Deception, Intimidation, Performance, and Persuasion. |
+| [Astral Knowledge: Dexterity](astral-knowledge-dexterity-condition.md) | • Has [Proficiency](../core-rules/proficiency.md) in Acrobatics, Sleight of Hand, and Stealth. |
+| [Astral Knowledge: Intelligence](astral-knowledge-intelligence-condition.md) | • Has [Proficiency](../core-rules/proficiency.md) in Arcana, History, Investigation, Nature, and Religion. |
+| [Astral Knowledge: Strength](astral-knowledge-strength-condition.md) | • Has [Proficiency](../core-rules/proficiency.md) in Athletics. |
+| [Astral Knowledge: Wisdom](astral-knowledge-wisdom-condition.md) | • Has [Proficiency](../core-rules/proficiency.md) in Animal Handling, Insight, Medicine, Perception, and Survival. |

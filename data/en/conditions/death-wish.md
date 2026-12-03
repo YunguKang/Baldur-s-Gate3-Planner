@@ -28,11 +28,11 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GLO_BLACKPOWDERKEG`
+[Stack ID](../core-rules/conditions.md): `GLO_BLACKPOWDERKEG`
 
 ## Creatures with Death Wish
 
-- [Dextor](https://bg3.wiki/wiki/Dextor)
-- [Gald](https://bg3.wiki/wiki/Gald)
-- [Goblin Sapper](https://bg3.wiki/wiki/Goblin_Sapper)
-- [Moke](https://bg3.wiki/wiki/Moke)
+- [Dextor](../creatures/dextor.md)
+- [Gald](../creatures/gald.md)
+- [Goblin Sapper](../creatures/goblin-sapper.md)
+- [Moke](../creatures/moke.md)

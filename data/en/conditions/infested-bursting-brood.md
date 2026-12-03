@@ -26,9 +26,9 @@ uids:
 **Infested**
 
 - Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Necrotic damage each turn.
-- At the start of your turn you can make a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to try and remove the infestation.
+- At the start of your turn you can make a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) to try and remove the infestation.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -36,13 +36,13 @@ UID
 
 `BURSTINGBROOD_INFESTATION_SPIDER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPIDER_INFESTATION`
+[Stack ID](../core-rules/conditions.md): `SPIDER_INFESTATION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
 ## Sources of Infested
 
-- [Bursting Brood](https://bg3.wiki/wiki/Bursting_Brood)
+- [Bursting Brood](../features/actions/bursting-brood.md)
 
 ## Conditions with the same stack ID
 
@@ -56,5 +56,5 @@ SPIDER_INFESTATION
 
 | Condition | Effects |
 |---|---|
-| Infested | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Necrotic damage each turn.<br>• At the start of your turn you can make a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to try and remove the infestation. |
-| [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)) | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.<br>• Doesn't harm [ettercaps](https://bg3.wiki/wiki/Ettercap_(creature)) or spiders. |
+| Infested | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Necrotic damage each turn.<br>• At the start of your turn you can make a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) to try and remove the infestation. |
+| [Infested](infested-ettercap.md) | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage.<br>• Doesn't harm [ettercaps](../creatures/ettercap-creature.md) or spiders. |

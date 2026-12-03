@@ -25,11 +25,11 @@ uids:
 
 # Legendary Action: Psionic Visage (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Psionic Visage**
 
-- Nere can immediately cast [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) on himself when attacked.
+- Nere can immediately cast [Psionic Visage](../features/actions/psionic-visage.md) on himself when attacked.
 
 ## Technical details
 
@@ -37,34 +37,34 @@ UID
 
 `LEGENDARYACTION_UND_NERE_PSYCHICMIRROR`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Reaction: Psionic Visage
 
 Psionic Visage
 
-Summon 3 psychic copies of yourself to protect you. As long as one of those copies remain, you are [Immune](https://bg3.wiki/wiki/Immune) to Bludgeoning, Piercing and Slashing damage, but [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+Summon 3 psychic copies of yourself to protect you. As long as one of those copies remain, you are [Immune](../core-rules/resistances.md) to Bludgeoning, Piercing and Slashing damage, but [Vulnerable](../core-rules/resistances.md) to Psychic damage.
 
-When the caster is struck, a Psionic Visage will [Detonate](https://bg3.wiki/wiki/Shatter_Visage).
+When the caster is struck, a Psionic Visage will [Detonate](../features/actions/shatter-visage.md).
 
 - UID `Interrupt_UND_Nere_PsychicMirror`
 
 ## Notes
 
-- When the reaction is triggered, it casts [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage).
+- When the reaction is triggered, it casts [Psionic Visage](../features/actions/psionic-visage.md).
 
 ## Bugs
 
-- This reaction lacks code which checks that the source of the "attack" is an enemy, causing Nere to trigger this reaction when he uses [Dash](https://bg3.wiki/wiki/Dash) on himself.
+- This reaction lacks code which checks that the source of the "attack" is an enemy, causing Nere to trigger this reaction when he uses [Dash](../features/actions/dash.md) on himself.
 
 ## Sources of Legendary Action: Psionic Visage
 
-- [Legendary Action: Psionic Visage](https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage)
+- [Legendary Action: Psionic Visage](../features/passive/legendary-action-psionic-visage.md)
 
 ## Creatures with Legendary Action: Psionic Visage
 
-- [Nere](https://bg3.wiki/wiki/Nere)
+- [Nere](../creatures/nere.md)
 
 ## Brief preview
 
-Nere can cast [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) to protect himself when struck.
+Nere can cast [Psionic Visage](../features/actions/psionic-visage.md) to protect himself when struck.

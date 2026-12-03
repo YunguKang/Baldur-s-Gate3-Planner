@@ -24,7 +24,7 @@ uids:
 
 **Parried**
 
-- Already [Parried](https://bg3.wiki/wiki/Githyanki_Parry) this turn and has to recover before Parrying again.
+- Already [Parried](../features/passive/githyanki-parry.md) this turn and has to recover before Parrying again.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `PARRIED_GITHYANKI`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PARRIED_GITHYANKI`
+[Stack ID](../core-rules/conditions.md): `PARRIED_GITHYANKI`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Sources of Parried
 
-- [Githyanki Parry](https://bg3.wiki/wiki/Githyanki_Parry)
-- [Supreme Githyanki Parry](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)
+- [Githyanki Parry](../features/passive/githyanki-parry.md)
+- [Supreme Githyanki Parry](../features/passive/supreme-githyanki-parry.md)

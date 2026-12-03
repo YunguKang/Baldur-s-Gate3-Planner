@@ -23,8 +23,8 @@ uids:
 
 **Marked for Negation**
 
-- The affected entity is within range of the Netherbrain's [Orb of Negation](https://bg3.wiki/wiki/Orb_of_Negation).
-- The orb will explode on its turn, dealing 20~200 [Force](https://bg3.wiki/wiki/Force) damage.
+- The affected entity is within range of the Netherbrain's [Orb of Negation](../features/actions/orb-of-negation.md).
+- The orb will explode on its turn, dealing 20~200 [Force](../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 ## Sources of Marked for Negation
 
-- [Orb of Negation](https://bg3.wiki/wiki/Orb_of_Negation)
+- [Orb of Negation](../features/actions/orb-of-negation.md)

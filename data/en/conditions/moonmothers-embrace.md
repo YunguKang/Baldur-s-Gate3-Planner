@@ -25,7 +25,7 @@ uids:
 
 **Moonmother's Embrace**
 
-- The Lady of Silver grants her daughter 100 [Hit Points](https://bg3.wiki/wiki/Hit_points); [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), +4 to her Strength and Charisma [ability scores](https://bg3.wiki/wiki/Ability_scores), and [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold), [Lightning](https://bg3.wiki/wiki/Lightning), and [Fire](https://bg3.wiki/wiki/Fire) damage.
+- The Lady of Silver grants her daughter 100 [Hit Points](../core-rules/hit-points.md); [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), +4 to her Strength and Charisma [ability scores](../core-rules/abilities.md), and [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md), [Lightning](../core-rules/damage-types/lightning.md), and [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `LOW_RAMAZITHSTOWER_NIGHTSONG_BLESSING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAMAZITHSTOWER_NIGHTSONG_BLESSING`
+[Stack ID](../core-rules/conditions.md): `LOW_RAMAZITHSTOWER_NIGHTSONG_BLESSING`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Moonmother's Embrace
 
-- Granted to [Aylin](https://bg3.wiki/wiki/Aylin), when betrayed by the party and sold out to [Lorroakan](https://bg3.wiki/wiki/Lorroakan).
+- Granted to [Aylin](../creatures/aylin.md), when betrayed by the party and sold out to [Lorroakan](../creatures/lorroakan.md).
 
 ## Notes
 
@@ -49,12 +49,12 @@ UID
 
 ## Bugs
 
-- Although the tooltip states that it grants 100 [Hit Points](https://bg3.wiki/wiki/Hit_points), it actually grants 100 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Although the tooltip states that it grants 100 [Hit Points](../core-rules/hit-points.md), it actually grants 100 [temporary hit points](../core-rules/hit-points.md).
 
 ## Creatures with Moonmother's Embrace
 
-- [Aylin](https://bg3.wiki/wiki/Aylin)
+- [Aylin](../creatures/aylin.md)
 
 ## Brief preview
 
-Gains +100 [temp HP](https://bg3.wiki/wiki/Temp_HP); [advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_roll); +4 to [STR](https://bg3.wiki/wiki/STR) and [CHA](https://bg3.wiki/wiki/CHA); and [resistance](https://bg3.wiki/wiki/Resistance) to [cold](https://bg3.wiki/wiki/Cold), [lightning](https://bg3.wiki/wiki/Lightning), and [fire](https://bg3.wiki/wiki/Fire).
+Gains +100 [temp HP](https://bg3.wiki/wiki/Temp_HP); [advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md); +4 to [STR](../core-rules/abilities/strength.md) and [CHA](../core-rules/abilities/charisma.md); and [resistance](../core-rules/resistances.md) to [cold](../core-rules/damage-types/cold.md), [lightning](../core-rules/damage-types/lightning.md), and [fire](../core-rules/damage-types/fire.md).

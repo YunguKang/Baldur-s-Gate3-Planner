@@ -26,17 +26,17 @@ wiki_categories:
 
 ## Technical details
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Condition: Shadow-Cursed Undead
 
-**[Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))**
+**[Shadow-Cursed Undead](shadow-cursed-undead-condition.md)**
 
 - Those who die in the shadows are cursed to remain there forever.
-- These undead have reduced [Hit Points](https://bg3.wiki/wiki/Hit_Points) and [Strength](https://bg3.wiki/wiki/Strength), are [Resistant](https://bg3.wiki/wiki/Damage_Types) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and cannot use [Spells](https://bg3.wiki/wiki/Spell) or [Weapon Actions](https://bg3.wiki/wiki/Weapon_Actions).
+- These undead have reduced [Hit Points](../core-rules/hit-points.md) and [Strength](../core-rules/abilities/strength.md), are [Resistant](../core-rules/damage.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage and cannot use [Spells](../spells/spells.md) or [Weapon Actions](../features/actions/weapon-actions.md).
 
 ## Sources of Umbral Influx
 
-- [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition))
+- [Shadow Curse](shadow-curse-condition.md)

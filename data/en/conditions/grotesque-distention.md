@@ -24,9 +24,9 @@ uids:
 **Grotesque Distention**
 
 - Bloated beyond hope. Will explode at the slightest touch.
-- Touching an entity affected with this condition will cause a blast of 8d6 [Poison](https://bg3.wiki/wiki/Poison) damage in a 3 m (10 ft) radius, form a [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud) of the same size, and utterly destroy the entity.
+- Touching an entity affected with this condition will cause a blast of 8d6 [Poison](../core-rules/damage-types/poison.md) damage in a 3 m (10 ft) radius, form a [Poison Cloud](../core-rules/surfaces/poison-cloud.md) of the same size, and utterly destroy the entity.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md), [Prone](technical/prone-status-group.md)
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `LOW_KURWINCOFFIN_BLOATEDCORPSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Prone](https://bg3.wiki/wiki/SG_Prone)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Prone](technical/prone-status-group.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Notes
 
-- Affects the corpse of [Ellswort](https://bg3.wiki/wiki/Ellswort) in the [Lower City](https://bg3.wiki/wiki/Lower_City) [Graveyard](https://bg3.wiki/wiki/Graveyard) at X: -12 Y: 16.
+- Affects the corpse of [Ellswort](../creatures/ellswort.md) in the [Lower City](../locations/lower-city.md) [Graveyard](https://bg3.wiki/wiki/Graveyard) at X: -12 Y: 16.
 
 ## Creatures with Grotesque Distention
 
-- [Ellswort](https://bg3.wiki/wiki/Ellswort)
+- [Ellswort](../creatures/ellswort.md)
 
 ## Brief preview
 
-Touching this character will cause a blast of 8d6 [Poison](https://bg3.wiki/wiki/Poison) in a small radius, destroying the corpse.
+Touching this character will cause a blast of 8d6 [Poison](../core-rules/damage-types/poison.md) in a small radius, destroying the corpse.

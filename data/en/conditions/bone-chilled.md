@@ -24,9 +24,9 @@ uids:
 
 **Bone Chilled**
 
-- Can not regain [hit points](https://bg3.wiki/wiki/Hit_points).
-- Cannot help [Downed](https://bg3.wiki/wiki/Downed) characters.
-- If Undead, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Can not regain [hit points](../core-rules/hit-points.md).
+- Cannot help [Downed](downed.md) characters.
+- If Undead, has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -34,19 +34,19 @@ UID
 
 `CHILL_TOUCH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHILL_TOUCH`
+[Stack ID](../core-rules/conditions.md): `CHILL_TOUCH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Bone Chilled
 
-- [Myrkul's Presence](https://bg3.wiki/wiki/Myrkul%27s_Presence)
-- [Doom Hammer](https://bg3.wiki/wiki/Doom_Hammer)
-- [Scroll of Bone Chill](https://bg3.wiki/wiki/Scroll_of_Bone_Chill)
-- [Chilling Strikes](https://bg3.wiki/wiki/Chilling_Strikes)
-- [Edge of Terror](https://bg3.wiki/wiki/Edge_of_Terror)
-- [Bite](https://bg3.wiki/wiki/Bite_(Squire))
-- [Bone Chill](https://bg3.wiki/wiki/Bone_Chill)
-- [Wasting Overflow](https://bg3.wiki/wiki/Wasting_Overflow)
+- [Myrkul's Presence](myrkuls-presence.md)
+- [Doom Hammer](../equipment/weapons/doom-hammer.md)
+- [Scroll of Bone Chill](../items/consumables/scroll-of-bone-chill.md)
+- [Chilling Strikes](../features/passive/chilling-strikes.md)
+- [Edge of Terror](../features/passive/edge-of-terror.md)
+- [Bite](../features/actions/bite-squire.md)
+- [Bone Chill](../spells/level-0/bone-chill.md)
+- [Wasting Overflow](../features/honour-mode/wasting-overflow.md)

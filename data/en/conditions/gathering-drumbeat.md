@@ -25,7 +25,7 @@ uids:
 **Gathering Drumbeat**
 
 - A goblin has sounded these war drums, calling reinforcements to battle.
-- Will draw nearby goblins into combat. If used in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), will turn the entire camp hostile as well. All [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) enemies become permanently hostile.
+- Will draw nearby goblins into combat. If used in the [Goblin Camp](../locations/goblin-camp.md), will turn the entire camp hostile as well. All [Temporarily Hostile](temporarily-hostile.md) enemies become permanently hostile.
 
 ## Technical details
 

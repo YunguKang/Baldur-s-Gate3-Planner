@@ -33,19 +33,19 @@ UID
 
 `TAD_MIND_SANCTUARY_DRAINED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TAD_MIND_SANCTUARY`
+[Stack ID](../core-rules/conditions.md): `TAD_MIND_SANCTUARY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Mind Sanctuary: Depleted
 
-- [Within the Mind Sanctuary](https://bg3.wiki/wiki/Within_the_Mind_Sanctuary)
+- [Within the Mind Sanctuary](within-the-mind-sanctuary.md)
 
 ## Conditions with the same stack ID
 
@@ -60,4 +60,4 @@ TAD_MIND_SANCTUARY
 | Condition | Effects |
 |---|---|
 | Mind Sanctuary: Depleted | • You cannot benefit more from Mind Sanctuary this turn. |
-| [Within the Mind Sanctuary](https://bg3.wiki/wiki/Within_the_Mind_Sanctuary) | • Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.<br>• After using both action and bonus action, this condition ends and the affected entity gains the Mind Sanctuary: Depleted condition. |
+| [Within the Mind Sanctuary](within-the-mind-sanctuary.md) | • Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.<br>• After using both action and bonus action, this condition ends and the affected entity gains the Mind Sanctuary: Depleted condition. |

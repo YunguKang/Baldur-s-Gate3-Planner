@@ -32,11 +32,11 @@ UID
 
 `LEVITATE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEVITATE`
+[Stack ID](../core-rules/conditions.md): `LEVITATE`
 
 ## Sources of Levitating
 
-- [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander) has this condition when first discovered in [Rosymorn Monastery's](https://bg3.wiki/wiki/Rosymorn_Monastery) secret chambers.
+- [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) has this condition when first discovered in [Rosymorn Monastery's](../locations/rosymorn-monastery.md) secret chambers.
 
 ## Notes
 
@@ -44,7 +44,7 @@ UID
 
 ## Creatures with Levitating
 
-- [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature))
+- [Scrying Eye (creature)](../creatures/scrying-eye-creature.md)
 
 ## Brief preview
 

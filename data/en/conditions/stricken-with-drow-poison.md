@@ -24,10 +24,10 @@ uids:
 
 **Stricken with Drow Poison**
 
-- Affected entity is [Poisoned](https://bg3.wiki/wiki/Poisoned) and has fallen [Asleep](https://bg3.wiki/wiki/Sleeping).
-- Lasts until affected entity has made a successful [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or takes damage.
+- Affected entity is [Poisoned](poisoned.md) and has fallen [Asleep](sleeping.md).
+- Lasts until affected entity has made a successful [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or takes damage.
 
-[Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Unconscious](technical/unconscious-status-group.md), [Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -35,15 +35,15 @@ UID
 
 `POISON_DROW_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_DROW_CONDITION`
+[Stack ID](../core-rules/conditions.md): `POISON_DROW_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Sleeping](https://bg3.wiki/wiki/SG_Sleeping), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Sleeping](technical/sg-sleeping.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Stricken with Drow Poison
 
-- [Drow Poison Cloud](https://bg3.wiki/wiki/Drow_Poison_Cloud)
-- [Coated in Drow Poison](https://bg3.wiki/wiki/Coated_in_Drow_Poison)
+- [Drow Poison Cloud](../core-rules/surfaces/drow-poison-cloud.md)
+- [Coated in Drow Poison](coated-in-drow-poison.md)

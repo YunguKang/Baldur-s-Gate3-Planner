@@ -22,7 +22,7 @@ uids:
 
 # Wrath
 
-> This article is about the condition. For items that grant or interact with it, see [Wrath set](https://bg3.wiki/wiki/Wrath_set).
+> This article is about the condition. For items that grant or interact with it, see [Wrath set](../equipment/sets/wrath-set.md).
 
 **Wrath**
 

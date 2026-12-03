@@ -25,7 +25,7 @@ uids:
 
 **Righteous Clarity**
 
-- Has their [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) added to their [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has their [Proficiency Bonus](../core-rules/proficiency.md) added to their [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `RIGHTEOUS_CLARITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RIGHTEOUS_CLARITY`
+[Stack ID](../core-rules/conditions.md): `RIGHTEOUS_CLARITY`
 
 ## Sources of Righteous Clarity
 
-- [Righteous Clarity](https://bg3.wiki/wiki/Righteous_Clarity)
+- [Righteous Clarity](../features/actions/righteous-clarity.md)

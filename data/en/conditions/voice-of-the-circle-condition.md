@@ -25,12 +25,12 @@ uids:
 **Voice of the Circle**
 
 - The Soverign's spores have infused the vocal cords, making them echo with authority.
-- Has a +2 bonus on Persuasion [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has a +2 bonus on Persuasion [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_MYCONIDAMULET_GOOD`
+[Stack ID](../core-rules/conditions.md): `UND_MYCONIDAMULET_GOOD`
 
 ## Sources of Voice of the Circle
 
-- [Voice of the Circle](https://bg3.wiki/wiki/Voice_of_the_Circle)
+- [Voice of the Circle](../features/actions/voice-of-the-circle.md)

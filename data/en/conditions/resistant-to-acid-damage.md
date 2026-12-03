@@ -22,7 +22,7 @@ uids:
 
 # Resistant to Acid Damage
 
-> Not to be confused with [Resistant to Acid Damage (Creation's Echo)](https://bg3.wiki/wiki/Resistant_to_Acid_Damage_(Creation%27s_Echo))
+> Not to be confused with [Resistant to Acid Damage (Creation's Echo)](resistant-to-acid-damage-creations-echo.md)
 
 **Resistant to Acid Damage**
 
@@ -34,12 +34,12 @@ UID
 
 `TWN_DISTILLERY_RESISTANCE_ACID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_RESISTANCE_ACID`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_RESISTANCE_ACID`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Resistant to Acid Damage
 
-- [Acid Resistance Aura](https://bg3.wiki/wiki/Acid_Resistance_Aura)
+- [Acid Resistance Aura](acid-resistance-aura.md)

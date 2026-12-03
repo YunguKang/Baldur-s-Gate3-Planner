@@ -31,11 +31,11 @@ UID
 
 `BLADE_FLOURISH_MOBILE_TARGET`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Mobile Flourish Target
 
-- [Mobile Flourish (Melee)](https://bg3.wiki/wiki/Mobile_Flourish_(Melee))
-- [Mobile Flourish (Ranged)](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged))
+- [Mobile Flourish (Melee)](../features/actions/mobile-flourish-melee.md)
+- [Mobile Flourish (Ranged)](../features/actions/mobile-flourish-ranged.md)

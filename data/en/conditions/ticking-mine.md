@@ -30,17 +30,17 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EXPLOSIVE_MINE_ORTHON`
+[Stack ID](../core-rules/conditions.md): `EXPLOSIVE_MINE_ORTHON`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of round
+[Loses duration](../core-rules/conditions.md): start of round
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-- Applied to [Orthonic Handbomb](https://bg3.wiki/wiki/Orthonic_Handbomb) when thrown. After the end of that round, this condition becomes [Quickly Ticking Mine](https://bg3.wiki/wiki/Quickly_Ticking_Mine).
+- Applied to [Orthonic Handbomb](../items/consumables/orthonic-handbomb.md) when thrown. After the end of that round, this condition becomes [Quickly Ticking Mine](quickly-ticking-mine.md).
 
 ## Conditions with the same stack ID
 
@@ -54,5 +54,5 @@ EXPLOSIVE_MINE_ORTHON
 
 | Condition | Effects |
 |---|---|
-| [Quickly Ticking Mine](https://bg3.wiki/wiki/Quickly_Ticking_Mine) | • This grenade will explode on the end of its turn! |
+| [Quickly Ticking Mine](quickly-ticking-mine.md) | • This grenade will explode on the end of its turn! |
 | Ticking Mine | • You can hear the faint ticking of a nearby trap... |

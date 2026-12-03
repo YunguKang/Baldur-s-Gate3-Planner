@@ -24,7 +24,7 @@ uids:
 
 **Bufotoxin**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `FROG_BUFOTOXIN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FROG_BUFOTOXIN`
+[Stack ID](../core-rules/conditions.md): `FROG_BUFOTOXIN`
 
 ## Sources of Bufotoxin
 
-- [Bufotoxin](https://bg3.wiki/wiki/Bufotoxin)
+- [Bufotoxin](../features/actions/bufotoxin.md)

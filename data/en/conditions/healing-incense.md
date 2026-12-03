@@ -24,7 +24,7 @@ uids:
 
 **Healing Incense**
 
-- Affected entity regains 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of the spellcaster's turn, as long as they remain within 9 m (30 ft) of them.
+- Affected entity regains 1d4 [Hit Points](../core-rules/hit-points.md) at the start of the spellcaster's turn, as long as they remain within 9 m (30 ft) of them.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_DEVOTEES_MACE_HEALING_AURA_CRREATURE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DEVOTEES_MACE_HEALING_AURA_CRREATURE`
+[Stack ID](../core-rules/conditions.md): `MAG_DEVOTEES_MACE_HEALING_AURA_CRREATURE`
 
 ## Sources of Healing Incense
 
-- [Healing Incense Aura](https://bg3.wiki/wiki/Healing_Incense_Aura_(condition))
+- [Healing Incense Aura](healing-incense-aura-condition.md)

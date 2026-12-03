@@ -27,7 +27,7 @@ uids:
 
 - Changed into a beast.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,15 +35,15 @@ UID
 
 `EPI_POLYMOPH_TRESSYM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Polymorphed
 
-- [Formsculpt Tressym](https://bg3.wiki/wiki/Formsculpt:_Tressym)
+- [Formsculpt Tressym](../spells/level-9/formsculpt-tressym.md)
 
 ## Conditions with the same stack ID
 
@@ -57,14 +57,14 @@ POLYMORPH
 
 | Condition | Effects |
 |---|---|
-| [Alternate Form: Dire Wolf](https://bg3.wiki/wiki/Alternate_Form:_Dire_Wolf_(condition)) | • Transformed into a Dire Wolf in all the ways that matter. |
-| [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur_(condition)) | • Transformed into a Minotaur in all the ways that matter. |
-| [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
-| [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
-| [Big Pig](https://bg3.wiki/wiki/Big_Pig) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
-| [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle) | • Want to converse like a cow? Dolly Thrice will show you how. |
-| [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
+| [Alternate Form: Dire Wolf](alternate-form-dire-wolf-condition.md) | • Transformed into a Dire Wolf in all the ways that matter. |
+| [Alternate Form: Minotaur](alternate-form-minotaur-condition.md) | • Transformed into a Minotaur in all the ways that matter. |
+| [Alternate Form: Phase Spider](alternate-form-phase-spider-condition.md) | • Transformed into a Phase Spider in all the ways that matter. |
+| [Alternate Form: Shadow Mastiff](alternate-form-shadow-mastiff-condition.md) | • Transformed into a Shadow Mastiff in all the ways that matter. |
+| [Big Pig](big-pig.md) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
+| [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
+| [Polymorph](polymorph-condition.md) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
+| [Polymorph Self](polymorph-self.md) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
 | Polymorphed | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
-| [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) | • If you do not want to think, Dolly Thrice will make you shrink. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
+| [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

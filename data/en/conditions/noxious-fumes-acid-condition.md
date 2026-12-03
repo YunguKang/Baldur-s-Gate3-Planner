@@ -24,11 +24,11 @@ uids:
 
 # Noxious Fumes (acid, condition)
 
-> For the similar condition that deals [Poison](https://bg3.wiki/wiki/Poison) damage instead, see [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))
+> For the similar condition that deals [Poison](../core-rules/damage-types/poison.md) damage instead, see [Noxious Fumes](noxious-fumes-bibberbang-condition.md)
 
 **Noxious Fumes**
 
-- Hostile creatures in a radius of 3 m (10 ft) take 1d4 [Acid](https://bg3.wiki/wiki/Acid)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage.
+- Hostile creatures in a radius of 3 m (10 ft) take 1d4 [Acid](../core-rules/damage-types/acid.md)[DRS](../core-rules/damage-mechanics.md) damage.
 
 ## Technical details
 
@@ -36,21 +36,21 @@ UID
 
 `MAG_ACID_NOXIOUS_FUMES`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ACID_NOXIOUS_FUMES`
+[Stack ID](../core-rules/conditions.md): `MAG_ACID_NOXIOUS_FUMES`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- **Noxious Fumes** *also* deals 1d4 [Acid](https://bg3.wiki/wiki/Acid) each turn to the creature that possesses the condition.
+- **Noxious Fumes** *also* deals 1d4 [Acid](../core-rules/damage-types/acid.md) each turn to the creature that possesses the condition.
 
 ## Bugs
 
-- [Poison](https://bg3.wiki/wiki/Poison) damage dealt to nearby creatures increases with the damage bonuses of the *affected creature* rather than the damage bonuses of the character who initially applied Noxious Fumes.
+- [Poison](../core-rules/damage-types/poison.md) damage dealt to nearby creatures increases with the damage bonuses of the *affected creature* rather than the damage bonuses of the character who initially applied Noxious Fumes.
 
 ## Sources of Noxious Fumes
 
-- [Adrip with Kereska's Acid](https://bg3.wiki/wiki/Adrip_with_Kereska%27s_Acid)
-- [Ichorous Corrosion](https://bg3.wiki/wiki/Ichorous_Corrosion)
+- [Adrip with Kereska's Acid](adrip-with-kereskas-acid.md)
+- [Ichorous Corrosion](../features/passive/ichorous-corrosion.md)

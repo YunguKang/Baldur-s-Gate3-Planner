@@ -34,8 +34,8 @@ uids:
 
 ## Notes
 
-- This condition is used as a tooltip description markup for [Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!), and does not have any actual function on its own.
+- This condition is used as a tooltip description markup for [Weapon Dropped!](weapon-dropped.md), and does not have any actual function on its own.
 
 ## Sources of Disarmed
 
-- [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting)
+- [Cloud of Jellyfish: Mighty Shocking Sting](../features/actions/cloud-of-jellyfish-mighty-shocking-sting.md)

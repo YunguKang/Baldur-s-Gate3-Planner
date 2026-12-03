@@ -25,7 +25,7 @@ uids:
 
 **Bloodless**
 
-- Feels a bit woozy. -1 to all [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), and most [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- Feels a bit woozy. -1 to all [Attack Rolls](../core-rules/attacks.md), [Saving Throws](../core-rules/saving-throws.md), and most [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -33,21 +33,21 @@ UID
 
 `ASTARION_WEAK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASTARION_WEAK`
+[Stack ID](../core-rules/conditions.md): `ASTARION_WEAK`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Bloodless
 
-- Can be inflicted by [Astarion](https://bg3.wiki/wiki/Astarion) through dialogue
+- Can be inflicted by [Astarion](../creatures/astarion.md) through dialogue
 
 ## Notes
 
-- Disappears after [long rest](https://bg3.wiki/wiki/Long_rest).
-- Can be cured by [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) and [Lay on Hands: Cure](https://bg3.wiki/wiki/Lay_on_Hands:_Cure).
+- Disappears after [long rest](../core-rules/resting.md).
+- Can be cured by [Lesser Restoration](../spells/level-2/lesser-restoration.md) and [Lay on Hands: Cure](../features/actions/lay-on-hands-cure.md).
 
 ## Additional sources of Bloodless
 
-- [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite)
+- [Ascendant Bite](../features/actions/ascendant-bite.md)

@@ -24,14 +24,14 @@ uids:
 
 **Thaumaturgy**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) and [Performance](https://bg3.wiki/wiki/Performance) [Skill Checks](https://bg3.wiki/wiki/Ability_Check#Skill_Check).
+- Has [Advantage](../core-rules/advantage.md) on [Intimidation](../core-rules/skills/intimidation.md) and [Performance](../core-rules/skills/performance.md) [Skill Checks](../core-rules/abilities.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `THAUMATURGY`
+[Stack ID](../core-rules/conditions.md): `THAUMATURGY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Thaumaturgy
 
-- [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy)
+- [Thaumaturgy](../spells/level-0/thaumaturgy.md)

@@ -24,14 +24,14 @@ uids:
 
 **Transmuter's Stone: Acid Resistance**
 
-- Affected entity has [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) Damage, as long as it carries the transmuter's stone.
+- Affected entity has [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) Damage, as long as it carries the transmuter's stone.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRANSMUTERS_STONE_ACID`
+[Stack ID](../core-rules/conditions.md): `TRANSMUTERS_STONE_ACID`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Transmuter's Stone: Acid Resistance
 
-- [Transmuter's Stone (Acid)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Acid))
+- [Transmuter's Stone (Acid)](../items/other/transmuters-stone-acid.md)

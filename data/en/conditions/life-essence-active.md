@@ -24,7 +24,7 @@ uids:
 
 **Life Essence Active**
 
-- Affected entity next Necromancy spell can be cast without consuming a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Affected entity next Necromancy spell can be cast without consuming a [spell slot](../spells/spells.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_GREATER_NECROMANCY_LIFE_ESSENCE_ACTIVE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GREATER_NECROMANCY_LIFE_ESSENCE_ACTIVE`
+[Stack ID](../core-rules/conditions.md): `MAG_GREATER_NECROMANCY_LIFE_ESSENCE_ACTIVE`
 
 ## Sources of Life Essence Active
 
-- [Consume Life Essence](https://bg3.wiki/wiki/Consume_Life_Essence)
+- [Consume Life Essence](../features/passive/consume-life-essence.md)

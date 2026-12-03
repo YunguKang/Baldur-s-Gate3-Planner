@@ -33,10 +33,10 @@ UID
 
 ## Grants:
 
-- **[Cloudkill](https://bg3.wiki/wiki/Cloudkill) (Action + Level 5 Spell Slot)**: Craft a large cloud that inflicts 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. You can reposition the cloud every turn.
+- **[Cloudkill](../spells/level-5/cloudkill.md) (Action + Level 5 Spell Slot)**: Craft a large cloud that inflicts 5d8 [Poison](../core-rules/damage-types/poison.md) damage per turn. You can reposition the cloud every turn.
 
-- **[Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) (Action + Level 3 Spell Slot)**: Touch an enemy to siphon their life force and regain half as many [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+- **[Vampiric Touch](../spells/level-3/vampiric-touch.md) (Action + Level 3 Spell Slot)**: Touch an enemy to siphon their life force and regain half as many [Hit Points](../core-rules/hit-points.md).
 
 ## Creatures with Retributive Justice
 
-- [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan)
+- [Echo of Amelyssan](../creatures/echo-of-amelyssan.md)

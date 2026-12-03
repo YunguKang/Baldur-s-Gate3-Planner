@@ -24,7 +24,7 @@ uids:
 
 **Eagle's Splendour**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `EAGLES_SPLENDOR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EAGLES_SPLENDOR`
+[Stack ID](../core-rules/conditions.md): `EAGLES_SPLENDOR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Eagle's Splendour
 
-- [Eagle's Splendour](https://bg3.wiki/wiki/Eagle%27s_Splendour)
+- [Eagle's Splendour](../spells/level-2/eagles-splendour.md)

@@ -24,7 +24,7 @@ uids:
 
 **Multiattack Defence**
 
-- Affected entity has a -4 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the ranger it just attacked.
+- Affected entity has a -4 penalty to [Attack Rolls](../core-rules/attacks.md) against the ranger it just attacked.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MULTIATTACKDEFENSE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MULTIATTACKDEFENSE`
+[Stack ID](../core-rules/conditions.md): `MULTIATTACKDEFENSE`
 
 ## Sources of Multiattack Defence
 
-- [Multiattack Defence](https://bg3.wiki/wiki/Multiattack_Defence)
+- [Multiattack Defence](../features/passive/multiattack-defence.md)

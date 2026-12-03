@@ -27,10 +27,10 @@ uids:
 
 - Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.
 - When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.
-- Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.
-- Doesn't harm [ettercaps](https://bg3.wiki/wiki/Ettercap_(creature)) or spiders.
+- Removed by [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage.
+- Doesn't harm [ettercaps](../creatures/ettercap-creature.md) or spiders.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -38,32 +38,32 @@ UID
 
 `SPIDER_INFESTATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPIDER_INFESTATION`
+[Stack ID](../core-rules/conditions.md): `SPIDER_INFESTATION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Passive: Infested
 
-[Infested](https://bg3.wiki/wiki/Infested)
+[Infested](../features/passive/infested.md)
 
-Crawling with tiny spiders that deal 1~4 [Piercing](https://bg3.wiki/wiki/Piercing) and 1~4 [Poison](https://bg3.wiki/wiki/Poison) each turn.
+Crawling with tiny spiders that deal 1~4 [Piercing](../core-rules/damage-types/piercing.md) and 1~4 [Poison](../core-rules/damage-types/poison.md) each turn.
 
 When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.
 
 Removed by fire or acid.
 
-Doesn't harm [ettercaps](https://bg3.wiki/wiki/Ettercap) or spiders.
+Doesn't harm [ettercaps](../races/ettercap.md) or spiders.
 
 ## Sources of Infested
 
-- [Infested](https://bg3.wiki/wiki/Infested)
-- [Gossamer Tomb](https://bg3.wiki/wiki/Gossamer_Tomb)
+- [Infested](../features/passive/infested.md)
+- [Gossamer Tomb](../features/actions/gossamer-tomb.md)
 
 ## Creatures with Infested
 
-- [Ettercap (creature)](https://bg3.wiki/wiki/Ettercap_(creature))
+- [Ettercap (creature)](../creatures/ettercap-creature.md)
 
 ## Conditions with the same stack ID
 
@@ -77,5 +77,5 @@ SPIDER_INFESTATION
 
 | Condition | Effects |
 |---|---|
-| [Infested](https://bg3.wiki/wiki/Infested_(Bursting_Brood)) | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Necrotic damage each turn.<br>• At the start of your turn you can make a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to try and remove the infestation. |
-| Infested | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.<br>• Doesn't harm [ettercaps](https://bg3.wiki/wiki/Ettercap_(creature)) or spiders. |
+| [Infested](infested-bursting-brood.md) | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Necrotic damage each turn.<br>• At the start of your turn you can make a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) to try and remove the infestation. |
+| Infested | • Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage.<br>• Doesn't harm [ettercaps](../creatures/ettercap-creature.md) or spiders. |

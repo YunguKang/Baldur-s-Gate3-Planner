@@ -26,8 +26,8 @@ wiki_categories:
 
 ## Technical details
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Creatures with Thwarted Consumption
 
-- [Pillar of Souls](https://bg3.wiki/wiki/Pillar_of_Souls)
+- [Pillar of Souls](../world/pillar-of-souls.md)

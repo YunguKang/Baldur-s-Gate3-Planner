@@ -21,13 +21,13 @@ uids:
 
 # Grappled (Tentacle)
 
-> This article is about the grapple condition applied by Tentacles. For the condition applied by Shadow Creepers, see [Grappled (Shadow Creeper)](https://bg3.wiki/wiki/Grappled_(Shadow_Creeper)). For the generic condition, see [Grappled](https://bg3.wiki/wiki/Grappled).
+> This article is about the grapple condition applied by Tentacles. For the condition applied by Shadow Creepers, see [Grappled (Shadow Creeper)](grappled-shadow-creeper.md). For the generic condition, see [Grappled](grappled.md).
 
 **Grappled**
 
-- At the start of each turn, the target makes a [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to attempt to free themselves. On a failed save, they take 2d6 [Psychic](https://bg3.wiki/wiki/Psychic).
+- At the start of each turn, the target makes a [Strength](../core-rules/abilities/strength.md) [Saving Throw](../core-rules/saving-throws.md) to attempt to free themselves. On a failed save, they take 2d6 [Psychic](../core-rules/damage-types/psychic.md).
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UID
 
 `GRAPPLED_NETHERTENTACLE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Grappled
 
-- [Grapple (Tentacle)](https://bg3.wiki/wiki/Grapple_(Tentacle))
+- [Grapple (Tentacle)](../features/actions/grapple-tentacle.md)

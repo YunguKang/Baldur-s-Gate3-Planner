@@ -24,7 +24,7 @@ uids:
 
 **Ironwood Harmony**
 
-- Deals an additional 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage while imbued with the druidic magic of [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)).
+- Deals an additional 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage while imbued with the druidic magic of [Shillelagh](shillelagh-condition.md).
 
 ## Technical details
 

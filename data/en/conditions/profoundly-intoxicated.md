@@ -27,7 +27,7 @@ uids:
 **Profoundly Intoxicated**
 
 - Thisobald is on the verge of passing out from his heavy drinking.
-- He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and his hallucinations continue.
+- He has [Disadvantage](../core-rules/advantage.md) on Charisma and Dexterity [Checks](../core-rules/abilities.md), and his hallucinations continue.
 
 ## Technical details
 
@@ -35,13 +35,13 @@ UID
 
 `TWN_DISTILLERY_DRUNK_02`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_DRUNK_STATUS`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_DRUNK_STATUS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
+[Status groups](../core-rules/status-groups.md): [SG_Drunk](technical/sg-drunk.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Conditions with the same stack ID
 
@@ -55,6 +55,6 @@ TWN_DISTILLERY_DRUNK_STATUS
 
 | Condition | Effects |
 |---|---|
-| [Blacked Out](https://bg3.wiki/wiki/Blacked_Out) | • Thisobald has overindulged in his own brew. He has a -5 penalty to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Slashing, Piercing, Bludgeoning and Thunder Damage. |
-| [Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated) | • Each sip of his special brew makes Thisobald more intoxicated.<br>• He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps. |
-| Profoundly Intoxicated | • Thisobald is on the verge of passing out from his heavy drinking.<br>• He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and his hallucinations continue. |
+| [Blacked Out](blacked-out.md) | • Thisobald has overindulged in his own brew. He has a -5 penalty to [Armour Class](../core-rules/armour-class.md) and is [Vulnerable](../core-rules/resistances.md) to Slashing, Piercing, Bludgeoning and Thunder Damage. |
+| [Moderately Inebriated](moderately-inebriated.md) | • Each sip of his special brew makes Thisobald more intoxicated.<br>• He has [Disadvantage](../core-rules/advantage.md) on Charisma and Dexterity [Checks](../core-rules/abilities.md), and has started hallucinating imps. |
+| Profoundly Intoxicated | • Thisobald is on the verge of passing out from his heavy drinking.<br>• He has [Disadvantage](../core-rules/advantage.md) on Charisma and Dexterity [Checks](../core-rules/abilities.md), and his hallucinations continue. |

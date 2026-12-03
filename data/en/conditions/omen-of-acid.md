@@ -25,7 +25,7 @@ uids:
 
 **Omen of Acid**
 
-- If the affected entity is dealt 1 [Acid](https://bg3.wiki/wiki/Acid) damage, the owner of the hound will regain 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- If the affected entity is dealt 1 [Acid](../core-rules/damage-types/acid.md) damage, the owner of the hound will regain 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `OMEN_ACID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OMEN_ACID`
+[Stack ID](../core-rules/conditions.md): `OMEN_ACID`
 
 ## Sources of Omen of Acid
 
-- [Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite)
+- [Ominous Bite](../features/actions/ominous-bite.md)

@@ -24,7 +24,7 @@ uids:
 
 **Aura of Bloodthirst**
 
-- Any nearby creatures with the [Rampage](https://bg3.wiki/wiki/Rampage) trait can make a bite attack as a bonus action.
+- Any nearby creatures with the [Rampage](../features/passive/rampage.md) trait can make a bite attack as a bonus action.
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `GNOLL_AURABLOODTHIRST_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_AURABLOODTHIRST_AURA`
+[Stack ID](../core-rules/conditions.md): `GNOLL_AURABLOODTHIRST_AURA`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Condition: Bloodthirst
 
-**[Bloodthirst](https://bg3.wiki/wiki/Bloodthirst_(condition))**
+**[Bloodthirst](bloodthirst-condition.md)**
 
 Radius: 8 m (27 ft)
 
-- Gains [Bite](https://bg3.wiki/wiki/Bite_(Gnoll)) as a bonus action.
+- Gains [Bite](../features/actions/bite-gnoll.md) as a bonus action.
 
 ## Notes
 
@@ -50,8 +50,8 @@ Icon name: Status_Gnoll_AuraBloodThirst
 
 ## Creatures with Aura of Bloodthirst
 
-- [Flind](https://bg3.wiki/wiki/Flind)
+- [Flind](../creatures/flind.md)
 
 ## Brief preview
 
-Nearby creatures with the [Rampage](https://bg3.wiki/wiki/Rampage) trait can make a bite attack as a bonus action.
+Nearby creatures with the [Rampage](../features/passive/rampage.md) trait can make a bite attack as a bonus action.

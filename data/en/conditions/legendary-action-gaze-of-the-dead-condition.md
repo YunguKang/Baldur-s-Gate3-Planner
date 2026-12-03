@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Gaze of the Dead (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Gaze of the Dead**
 
-- Myrkul's Apostle will use [Gaze of the Dead](https://bg3.wiki/wiki/Gaze_of_the_Dead) on the first creature that strikes it each round in combat.
+- Myrkul's Apostle will use [Gaze of the Dead](../features/actions/gaze-of-the-dead.md) on the first creature that strikes it each round in combat.
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UID
 
 Gaze of the Dead
 
-Cast your empty eyes towards a creature and [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Cast your empty eyes towards a creature and [Frighten](frightened.md) it.
 
 - UID `Interrupt_Gaze_Apostle`
 
 ## Sources of Legendary Action: Gaze of the Dead
 
-- [Legendary Action: Gaze of the Dead](https://bg3.wiki/wiki/Legendary_Action:_Gaze_of_the_Dead)
+- [Legendary Action: Gaze of the Dead](../features/passive/legendary-action-gaze-of-the-dead.md)
 
 ## Creatures with Legendary Action: Gaze of the Dead
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
+- [Apostle of Myrkul](../creatures/apostle-of-myrkul.md)

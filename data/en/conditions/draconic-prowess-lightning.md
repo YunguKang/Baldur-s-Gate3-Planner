@@ -24,18 +24,18 @@ uids:
 
 **Draconic Prowess: Lightning**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [checks](https://bg3.wiki/wiki/Ability_Check), [resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage, and can use [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../core-rules/advantage.md) on Intimidation and Persuasion [checks](../core-rules/abilities.md), [resistance](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) damage, and can use [Lightning Bolt](../spells/level-3/lightning-bolt.md) once until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_DRAGONBORN_LIGHTNING`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_DRAGONBORN_LIGHTNING`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Grants:
 
-- **[Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) (Action + Level 3 Spell Slot)**: Call forth a blast of lightning that hits all creatures in the line of the eruption.
+- **[Lightning Bolt](../spells/level-3/lightning-bolt.md) (Action + Level 3 Spell Slot)**: Call forth a blast of lightning that hits all creatures in the line of the eruption.
 
 ## Sources of Draconic Prowess: Lightning
 
-- [Elixir of Dragonborn Prowess: Lightning](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Lightning)
+- [Elixir of Dragonborn Prowess: Lightning](../items/consumables/elixir-of-dragonborn-prowess-lightning.md)

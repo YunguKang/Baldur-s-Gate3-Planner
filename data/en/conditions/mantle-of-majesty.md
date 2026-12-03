@@ -23,7 +23,7 @@ uids:
 
 # Mantle of Majesty
 
-> This article is about the condition granted by the class actions. For the container class action, see [Mantle of Majesty: Command](https://bg3.wiki/wiki/Mantle_of_Majesty:_Command).
+> This article is about the condition granted by the class actions. For the container class action, see [Mantle of Majesty: Command](../features/actions/mantle-of-majesty-command.md).
 
 **Mantle of Majesty**
 
@@ -35,13 +35,13 @@ UID
 
 `MANTLEOFMAJESTY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MANTLEOFMAJESTY`
+[Stack ID](../core-rules/conditions.md): `MANTLEOFMAJESTY`
 
 ## Sources of Mantle of Majesty
 
-- [Mantle of Majesty: Approach](https://bg3.wiki/wiki/Mantle_of_Majesty:_Approach)
-- [Mantle of Majesty: Command](https://bg3.wiki/wiki/Mantle_of_Majesty:_Command)
-- [Mantle of Majesty: Drop](https://bg3.wiki/wiki/Mantle_of_Majesty:_Drop)
-- [Mantle of Majesty: Flee](https://bg3.wiki/wiki/Mantle_of_Majesty:_Flee)
-- [Mantle of Majesty: Grovel](https://bg3.wiki/wiki/Mantle_of_Majesty:_Grovel)
-- [Mantle of Majesty: Halt](https://bg3.wiki/wiki/Mantle_of_Majesty:_Halt)
+- [Mantle of Majesty: Approach](../features/actions/mantle-of-majesty-approach.md)
+- [Mantle of Majesty: Command](../features/actions/mantle-of-majesty-command.md)
+- [Mantle of Majesty: Drop](../features/actions/mantle-of-majesty-drop.md)
+- [Mantle of Majesty: Flee](../features/actions/mantle-of-majesty-flee.md)
+- [Mantle of Majesty: Grovel](../features/actions/mantle-of-majesty-grovel.md)
+- [Mantle of Majesty: Halt](../features/actions/mantle-of-majesty-halt.md)

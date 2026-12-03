@@ -23,7 +23,7 @@ uids:
 
 **Haemorrhaged**
 
-- The target takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at end of turn.
+- The target takes 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage at end of turn.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `HAG_STILLBORN`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Haemorrhaged
 
-- [Butterflies in the Stomach](https://bg3.wiki/wiki/Butterflies_in_the_Stomach)
+- [Butterflies in the Stomach](../items/consumables/butterflies-in-the-stomach.md)

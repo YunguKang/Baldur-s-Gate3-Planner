@@ -31,8 +31,8 @@ wiki_categories:
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Eggbearer
 
-- [Owlbear Egg](https://bg3.wiki/wiki/Owlbear_Egg)
+- [Owlbear Egg](../items/consumables/owlbear-egg.md)

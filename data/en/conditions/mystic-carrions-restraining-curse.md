@@ -23,10 +23,10 @@ uids:
 
 **Mystic Carrion's Restraining Curse**
 
-- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](https://bg3.wiki/wiki/Poisoned), [Blinded](https://bg3.wiki/wiki/Blinded), [Restrained](https://bg3.wiki/wiki/Restrained), and receives [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- Receives 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage on a failed [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) each turn.
+- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](poisoned.md), [Blinded](blinded.md), [Restrained](restrained.md), and receives [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- Receives 6d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage on a failed [Spell Save DC](../core-rules/dice-rolls.md) [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) each turn.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,29 +34,29 @@ UID
 
 `LOW_FATHERCARRION_GREATERCURSE_3`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](poisoned.md)**
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](blinded.md)**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Condition: Restrained
 
-**[Restrained](https://bg3.wiki/wiki/Restrained)**
+**[Restrained](restrained.md)**
 
-- Cannot move. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage)
+- Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md)
 
 ## Sources of Mystic Carrion's Restraining Curse
 
-- [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Blinding_Curse_(condition))
+- [Mystic Carrion's Blinding Curse](mystic-carrions-blinding-curse-condition.md)

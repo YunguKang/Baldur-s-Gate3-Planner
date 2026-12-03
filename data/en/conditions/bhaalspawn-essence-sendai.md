@@ -23,7 +23,7 @@ uids:
 
 **Bhaalspawn Essence: Sendai**
 
-- When Sendai's ghost dies, Sarevok will have his [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 6.
+- When Sendai's ghost dies, Sarevok will have his [Armour Class](../core-rules/armour-class.md) increased by 6.
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Creatures with Bhaalspawn Essence: Sendai
 
-- [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai)
+- [Echo of Sendai](../creatures/echo-of-sendai.md)

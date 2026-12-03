@@ -25,7 +25,7 @@ uids:
 
 **Soul Overcharge**
 
-- Raphael has consumed the power of a destroyed [Soul Pillar](https://bg3.wiki/wiki/Pillar_of_Souls). He is unable to cast spells using Souls until he transforms into the [Ascended Fiend](https://bg3.wiki/wiki/Ascended_Fiend).
+- Raphael has consumed the power of a destroyed [Soul Pillar](../world/pillar-of-souls.md). He is unable to cast spells using Souls until he transforms into the [Ascended Fiend](ascended-fiend.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `LOW_RAPHAEL_OVERCHARGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_OVERCHARGE`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_OVERCHARGE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5

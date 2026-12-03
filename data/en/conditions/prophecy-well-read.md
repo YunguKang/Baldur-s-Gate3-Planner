@@ -24,7 +24,7 @@ uids:
 
 **Prophecy: Well-Read**
 
-- Learning from or using a [Spell Scroll](https://bg3.wiki/wiki/Scroll) will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Learning from or using a [Spell Scroll](../disambiguation/scroll.md) will result in a new [Portent Die](../features/passive/portent.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ UID
 
 ## Notes
 
-- This is one of the randomly selected prophecies to fulfill from [Expert Divination](https://bg3.wiki/wiki/Expert_Divination).
+- This is one of the randomly selected prophecies to fulfill from [Expert Divination](../features/passive/expert-divination.md).
 
 ## Bugs
 
@@ -42,4 +42,4 @@ UID
 
 ## Sources of Prophecy: Well-Read
 
-- [Expert Divination](https://bg3.wiki/wiki/Expert_Divination)
+- [Expert Divination](../features/passive/expert-divination.md)

@@ -26,7 +26,7 @@ uids:
 **Fetid Fumes**
 
 - The fumes emanating from the Fetid Ooze eat away at the affected entity, so long as it stays within 2 m (7 ft).
-- 1d6 [Acid](https://bg3.wiki/wiki/Acid) at the start of each round.
+- 1d6 [Acid](../core-rules/damage-types/acid.md) at the start of each round.
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 `TWN_OOZE_PUTRID_AURA_STATUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_OOZE_PUTRID_AURA`
+[Stack ID](../core-rules/conditions.md): `TWN_OOZE_PUTRID_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Fetid Fumes
 
-- [Fetid Aura](https://bg3.wiki/wiki/Fetid_Aura)
+- [Fetid Aura](fetid-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -56,5 +56,5 @@ TWN_OOZE_PUTRID_AURA
 
 | Condition | Effects |
 |---|---|
-| [Fetid Aura](https://bg3.wiki/wiki/Fetid_Aura) | • All nearby creatures fall victim to the ooze's Fetid Fumes and 1d6 [Acid](https://bg3.wiki/wiki/Acid) per turn. |
-| Fetid Fumes | • The fumes emanating from the Fetid Ooze eat away at the affected entity, so long as it stays within 2 m (7 ft).<br>• 1d6 [Acid](https://bg3.wiki/wiki/Acid) at the start of each round. |
+| [Fetid Aura](fetid-aura.md) | • All nearby creatures fall victim to the ooze's Fetid Fumes and 1d6 [Acid](../core-rules/damage-types/acid.md) per turn. |
+| Fetid Fumes | • The fumes emanating from the Fetid Ooze eat away at the affected entity, so long as it stays within 2 m (7 ft).<br>• 1d6 [Acid](../core-rules/damage-types/acid.md) at the start of each round. |

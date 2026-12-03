@@ -24,7 +24,7 @@ uids:
 
 **Skilled Skullduggery**
 
-- While hidden, the number the affected entity needs to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- While hidden, the number the affected entity needs to [roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_CRITICAL_HIDING_CRITICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CRITICAL_HIDING_CRITICAL`
+[Stack ID](../core-rules/conditions.md): `MAG_CRITICAL_HIDING_CRITICAL`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Skilled Skullduggery
 
-- [Stealthy Critical](https://bg3.wiki/wiki/Stealthy_Critical)
+- [Stealthy Critical](../features/passive/stealthy-critical.md)

@@ -38,7 +38,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `DEN_APPRENTICE_THORN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 [More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 

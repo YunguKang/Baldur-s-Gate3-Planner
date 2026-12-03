@@ -24,7 +24,7 @@ uids:
 
 **Psychic Rend**
 
-- Mentally in shambles. Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- Mentally in shambles. Has [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MENTALSLAM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MENTALSLAM`
+[Stack ID](../core-rules/conditions.md): `MENTALSLAM`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Psychic Rend
 
-- [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend)
+- [Psychic Rend](../spells/level-0/psychic-rend.md)

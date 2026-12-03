@@ -25,7 +25,7 @@ uids:
 
 **Baneful Strike**
 
-- Affected entity has a -1d4 penalty to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against its attacker's next spell.*[See: Bugs]*
+- Affected entity has a -1d4 penalty to [Saving Throws](../core-rules/saving-throws.md) against its attacker's next spell.*[See: Bugs]*
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 `MAG_SPELLBLADE_SAVING_THROWS_PENALTY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SPELLBLADE_SAVING_THROWS_PENALTY`
+[Stack ID](../core-rules/conditions.md): `MAG_SPELLBLADE_SAVING_THROWS_PENALTY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Bugs
 
@@ -43,4 +43,4 @@ UID
 
 ## Sources of Baneful Strike
 
-- [Baneful Strike](https://bg3.wiki/wiki/Baneful_Strike)
+- [Baneful Strike](../features/passive/baneful-strike.md)

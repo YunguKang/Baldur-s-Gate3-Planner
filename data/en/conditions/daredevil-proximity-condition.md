@@ -24,7 +24,7 @@ uids:
 
 **Daredevil Proximity**
 
-- Your [Ranged Spell Attacks](https://bg3.wiki/wiki/Spell_Attack) are made as melee spell attacks when you are adjacent to a hostile creature.
+- Your [Ranged Spell Attacks](../core-rules/attacks.md) are made as melee spell attacks when you are adjacent to a hostile creature.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_CQC_RANGED_SPELL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CQC_RANGED_SPELL`
+[Stack ID](../core-rules/conditions.md): `MAG_CQC_RANGED_SPELL`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Daredevil Proximity
 
-- [Daredevil Proximity](https://bg3.wiki/wiki/Daredevil_Proximity)
+- [Daredevil Proximity](../features/passive/daredevil-proximity.md)

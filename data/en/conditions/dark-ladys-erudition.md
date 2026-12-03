@@ -35,7 +35,7 @@ UID
 
 ## Sources of Dark Lady's Erudition
 
-- Pass a DC 14 [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the north-eastern statue.
+- Pass a DC 14 [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](../locations/sharran-sanctuary.md) while interacting with the north-eastern statue.
 
 ## Notes
 

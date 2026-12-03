@@ -25,38 +25,38 @@ uids:
 
 **Undead Ward Aura**
 
-- Allied undead within 9 m (30 ft) are [Resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.*[See: Bugs]*
+- Allied undead within 9 m (30 ft) are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.*[See: Bugs]*
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MYRKULITES_UNDEAD_PRESENCE`
+[Stack ID](../core-rules/conditions.md): `MAG_MYRKULITES_UNDEAD_PRESENCE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Undead Ward
 
-**[Undead Ward](https://bg3.wiki/wiki/Undead_Ward_(condition))**
+**[Undead Ward](undead-ward-condition.md)**
 
 Radius: 9 m (30 ft)
 
-- Affected entity is [Resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Affected entity is [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Bugs
 
-- Though it is not stated in the tooltip, **Undead Ward** applies to summons with the [Fiend](https://bg3.wiki/wiki/Fiend) classification, as in the case of [Shovel](https://bg3.wiki/wiki/Shovel_(familiar)), [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally)), and [Conjured Imp](https://bg3.wiki/wiki/Conjured_Imp).
+- Though it is not stated in the tooltip, **Undead Ward** applies to summons with the [Fiend](../races/fiend.md) classification, as in the case of [Shovel](../creatures/shovel-familiar.md), [Cambion (Planar Ally)](../creatures/cambion-planar-ally.md), and [Conjured Imp](../creatures/conjured-imp.md).
 
 ## Sources of Undead Ward Aura
 
-- [Undead Ward](https://bg3.wiki/wiki/Undead_Ward)
+- [Undead Ward](../features/passive/undead-ward.md)
 
 ## Creatures with Undead Ward Aura
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
-- [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd)
-- [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell)
+- [Balthazar](../creatures/balthazar.md)
+- [Death Shepherd](../creatures/death-shepherd.md)
+- [Garret Dortmell](../creatures/garret-dortmell.md)
 
 ## Brief preview
 
-Allied undead within 9m / 30ft are [Resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.

@@ -24,7 +24,7 @@ uids:
 
 **Infernal Binding**
 
-- [Orpheus](https://bg3.wiki/wiki/Orpheus) is Immune to all damage while bound by an Infernal Chain. Even death is no escape.
+- [Orpheus](../creatures/orpheus.md) is Immune to all damage while bound by an Infernal Chain. Even death is no escape.
 
 ## Technical details
 
@@ -34,5 +34,5 @@ UID
 
 ## Notes
 
-- This condition can only be removed from Orpheus with [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer).
+- This condition can only be removed from Orpheus with [Orphic Hammer](../equipment/weapons/orphic-hammer.md).
 - Uses a generic buff icon [*verify*]

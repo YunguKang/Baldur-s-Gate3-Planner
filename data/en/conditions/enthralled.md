@@ -32,8 +32,8 @@ UID
 
 `ENTHRALL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ENTHRALL`
+[Stack ID](../core-rules/conditions.md): `ENTHRALL`
 
 ## Sources of Enthralled
 
-- [Enthrall](https://bg3.wiki/wiki/Enthrall)
+- [Enthrall](../spells/level-2/enthrall.md)

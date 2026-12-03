@@ -26,8 +26,8 @@ wiki_categories:
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Weapon Stolen!
 
-- [Bite (Mimic)](https://bg3.wiki/wiki/Bite_(Mimic))
+- [Bite (Mimic)](../features/actions/bite-mimic.md)

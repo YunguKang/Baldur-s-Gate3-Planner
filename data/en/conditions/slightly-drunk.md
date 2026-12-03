@@ -23,7 +23,7 @@ uids:
 
 **Slightly Drunk**
 
-- Just drunk enough for everyone to notice. [Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- Just drunk enough for everyone to notice. [Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Technical details
 
@@ -31,40 +31,40 @@ UID
 
 `GOB_FESTIVITIES_DRUNK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
+[Status groups](../core-rules/status-groups.md): [SG_Drunk](technical/sg-drunk.md)
 
 ## Creatures with Slightly Drunk
 
-- [Aggy](https://bg3.wiki/wiki/Aggy)
-- [Bao'ek'nuk](https://bg3.wiki/wiki/Bao%27ek%27nuk)
-- [Breg](https://bg3.wiki/wiki/Breg)
-- [Crub](https://bg3.wiki/wiki/Crub)
-- [Crusher](https://bg3.wiki/wiki/Crusher)
-- [Eef](https://bg3.wiki/wiki/Eef)
-- [Ghainemeir](https://bg3.wiki/wiki/Ghainemeir)
-- [Grat](https://bg3.wiki/wiki/Grat)
-- [Gribbo](https://bg3.wiki/wiki/Gribbo)
-- [Grikka](https://bg3.wiki/wiki/Grikka)
-- [Gurd](https://bg3.wiki/wiki/Gurd)
-- [Gurk](https://bg3.wiki/wiki/Gurk)
-- [Kirz](https://bg3.wiki/wiki/Kirz)
-- [Mezzka](https://bg3.wiki/wiki/Mezzka)
-- [Mirg](https://bg3.wiki/wiki/Mirg)
-- [Mrak](https://bg3.wiki/wiki/Mrak)
-- [Muzul](https://bg3.wiki/wiki/Muzul)
-- [Nass](https://bg3.wiki/wiki/Nass)
-- [Neem](https://bg3.wiki/wiki/Neem)
-- [Puli](https://bg3.wiki/wiki/Puli)
-- [Raagg](https://bg3.wiki/wiki/Raagg)
-- [Rancer](https://bg3.wiki/wiki/Rancer)
-- [Rot](https://bg3.wiki/wiki/Rot)
-- [Sluck](https://bg3.wiki/wiki/Sluck)
-- [Sul (goblin)](https://bg3.wiki/wiki/Sul_(goblin))
-- [Tak](https://bg3.wiki/wiki/Tak)
-- [Tiny (Goblin)](https://bg3.wiki/wiki/Tiny_(Goblin))
-- [Tud](https://bg3.wiki/wiki/Tud)
-- [Wasp](https://bg3.wiki/wiki/Wasp)
+- [Aggy](../creatures/aggy.md)
+- [Bao'ek'nuk](../creatures/baoeknuk.md)
+- [Breg](../creatures/breg.md)
+- [Crub](../creatures/crub.md)
+- [Crusher](../creatures/crusher.md)
+- [Eef](../creatures/eef.md)
+- [Ghainemeir](../creatures/ghainemeir.md)
+- [Grat](../creatures/grat.md)
+- [Gribbo](../creatures/gribbo.md)
+- [Grikka](../creatures/grikka.md)
+- [Gurd](../creatures/gurd.md)
+- [Gurk](../creatures/gurk.md)
+- [Kirz](../creatures/kirz.md)
+- [Mezzka](../creatures/mezzka.md)
+- [Mirg](../creatures/mirg.md)
+- [Mrak](../creatures/mrak.md)
+- [Muzul](../creatures/muzul.md)
+- [Nass](../creatures/nass.md)
+- [Neem](../creatures/neem.md)
+- [Puli](../creatures/puli.md)
+- [Raagg](../creatures/raagg.md)
+- [Rancer](../creatures/rancer.md)
+- [Rot](../creatures/rot.md)
+- [Sluck](../creatures/sluck.md)
+- [Sul (goblin)](../creatures/sul-goblin.md)
+- [Tak](../creatures/tak.md)
+- [Tiny (Goblin)](../creatures/tiny-goblin.md)
+- [Tud](../creatures/tud.md)
+- [Wasp](../creatures/wasp.md)
 
 ## Brief preview
 
-[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.

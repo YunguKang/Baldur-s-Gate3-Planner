@@ -25,7 +25,7 @@ uids:
 
 **Aspect of the Elk Aura**
 
-- Affected entity and nearby allies have a +1.5 m (5 ft) bonus to [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Affected entity and nearby allies have a +1.5 m (5 ft) bonus to [Movement Speed](../core-rules/resources.md).
 
 ## Technical details
 
@@ -33,23 +33,23 @@ UID
 
 `ASPECT_OF_THE_ELK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASPECT_OF_THE_ELK`
+[Stack ID](../core-rules/conditions.md): `ASPECT_OF_THE_ELK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Aspect of the Elk
 
-**[Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk_(condition))**
+**[Aspect of the Elk](aspect-of-the-elk-condition.md)**
 
 Radius: 18 m (60 ft)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by +1.5 m (5 ft), as long as the affected entity stays near the barbarian.
+- [Movement Speed](../core-rules/resources.md) increased by +1.5 m (5 ft), as long as the affected entity stays near the barbarian.
 
 ## Sources of Aspect of the Elk Aura
 
-- [Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk)
+- [Aspect of the Elk](../features/actions/aspect-of-the-elk.md)
 
 ## Conditions with the same stack ID
 
@@ -63,5 +63,5 @@ ASPECT_OF_THE_ELK
 
 | Condition | Effects |
 |---|---|
-| [Aspect of the Elk](https://bg3.wiki/wiki/Aspect_of_the_Elk_(condition)) | • [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increased by +1.5 m (5 ft), as long as the affected entity stays near the barbarian. |
-| Aspect of the Elk Aura | • Affected entity and nearby allies have a +1.5 m (5 ft) bonus to [Movement Speed](https://bg3.wiki/wiki/Movement_Speed). |
+| [Aspect of the Elk](aspect-of-the-elk-condition.md) | • [Movement Speed](../core-rules/resources.md) increased by +1.5 m (5 ft), as long as the affected entity stays near the barbarian. |
+| Aspect of the Elk Aura | • Affected entity and nearby allies have a +1.5 m (5 ft) bonus to [Movement Speed](../core-rules/resources.md). |

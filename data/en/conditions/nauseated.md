@@ -23,7 +23,7 @@ uids:
 
 **Nauseated**
 
-- Vulnerable to [Psychic](https://bg3.wiki/wiki/Psychic) and [Acid](https://bg3.wiki/wiki/Acid) damage until next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Vulnerable to [Psychic](../core-rules/damage-types/psychic.md) and [Acid](../core-rules/damage-types/acid.md) damage until next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 ## Notes
 
-- Drinking yet again from the well at the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) if you already have the Nauseated condition will grant [Sickened](https://bg3.wiki/wiki/Sickened).
+- Drinking yet again from the well at the [Riverside Teahouse](../locations/sunlit-wetlands.md) if you already have the Nauseated condition will grant [Sickened](sickened.md).
 - Nauseated is removed after long resting or dying. There are no other ways to remove it.
 
 ## Sources of Nauseated
 
-- [Refreshed](https://bg3.wiki/wiki/Refreshed)
+- [Refreshed](refreshed.md)

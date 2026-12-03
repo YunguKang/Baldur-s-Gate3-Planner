@@ -23,7 +23,7 @@ uids:
 
 # Alcohol (condition)
 
-> This article is about the condition applied by consuming alcohol. For the equivalent condition applied though spells and other features, see [Drunk (condition)](drunk.md). For items that interact with it, see [Drunk set](https://bg3.wiki/wiki/Drunk_set).
+> This article is about the condition applied by consuming alcohol. For the equivalent condition applied though spells and other features, see [Drunk (condition)](drunk.md). For items that interact with it, see [Drunk set](../equipment/sets/drunk-set.md).
 
 **Alcohol**
 
@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `DRINK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
+[Status groups](../core-rules/status-groups.md): [SG_Drunk](technical/sg-drunk.md)
 
 [More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
@@ -48,54 +48,54 @@ UID
 
 ## Sources of Alcohol
 
-- [Amnian Dessert Wine](https://bg3.wiki/wiki/Amnian_Dessert_Wine)
-- [Arabellan Dry](https://bg3.wiki/wiki/Arabellan_Dry)
-- [Arkhen's Hoard](https://bg3.wiki/wiki/Arkhen's_Hoard)
-- [Ashaba Dusk](https://bg3.wiki/wiki/Ashaba_Dusk)
-- [Baalor Ale](https://bg3.wiki/wiki/Baalor_Ale)
-- [Baldur's Grape](https://bg3.wiki/wiki/Baldur's_Grape)
-- [Barrel-Aged Callidyrran](https://bg3.wiki/wiki/Barrel-Aged_Callidyrran)
-- [Blackstaff](https://bg3.wiki/wiki/Blackstaff)
-- [Blingdenstone Blush](https://bg3.wiki/wiki/Blingdenstone_Blush)
-- [Brass City Scrangle](https://bg3.wiki/wiki/Brass_City_Scrangle)
-- [Carafe of Wine](https://bg3.wiki/wiki/Carafe_of_Wine)
-- [Chultan Fireswill](https://bg3.wiki/wiki/Chultan_Fireswill)
-- [Common Table-Wine](https://bg3.wiki/wiki/Common_Table-Wine)
-- [Eigersstor Noblerot](https://bg3.wiki/wiki/Eigersstor_Noblerot)
-- [Esmeltar Red](https://bg3.wiki/wiki/Esmeltar_Red)
-- [Farsea Marshwine](https://bg3.wiki/wiki/Farsea_Marshwine)
-- [Frostkiss Ale](https://bg3.wiki/wiki/Frostkiss_Ale)
-- [Gulthmeran Reserve](https://bg3.wiki/wiki/Gulthmeran_Reserve)
-- [Highsun Liqueur](https://bg3.wiki/wiki/Highsun_Liqueur)
-- [Ithbank](https://bg3.wiki/wiki/Ithbank)
-- [Lovely Malty Beer](https://bg3.wiki/wiki/Lovely_Malty_Beer)
-- [Marsember Ice Wine](https://bg3.wiki/wiki/Marsember_Ice_Wine)
-- [Mermaid Whiskey](https://bg3.wiki/wiki/Mermaid_Whiskey)
-- [Monastery Firewine](https://bg3.wiki/wiki/Monastery_Firewine)
-- [Moonshae Zinfandel 1461](https://bg3.wiki/wiki/Moonshae_Zinfandel_1461)
-- [Moonshae Zinfandel 1462](https://bg3.wiki/wiki/Moonshae_Zinfandel_1462)
-- [Moonshae Zinfandel 1463](https://bg3.wiki/wiki/Moonshae_Zinfandel_1463)
-- [Moonshae Zinfandel 1464](https://bg3.wiki/wiki/Moonshae_Zinfandel_1464)
-- [Moonshae Zinfandel 1465](https://bg3.wiki/wiki/Moonshae_Zinfandel_1465)
-- [Moonshae Zinfandel 1466](https://bg3.wiki/wiki/Moonshae_Zinfandel_1466)
-- [Moonshae Zinfandel 1467](https://bg3.wiki/wiki/Moonshae_Zinfandel_1467)
-- [Moonshae Zinfandel 1468](https://bg3.wiki/wiki/Moonshae_Zinfandel_1468)
-- [Moonshae Zinfandel 1475](https://bg3.wiki/wiki/Moonshae_Zinfandel_1475)
-- [Mug of Beer](https://bg3.wiki/wiki/Mug_of_Beer)
-- [Pitcher of Beer](https://bg3.wiki/wiki/Pitcher_of_Beer)
-- [Plum Fizz](https://bg3.wiki/wiki/Plum_Fizz)
-- [Portal Sherry](https://bg3.wiki/wiki/Portal_Sherry)
-- [Purple Dragon Blush](https://bg3.wiki/wiki/Purple_Dragon_Blush)
-- [Rolling Deck Rum](https://bg3.wiki/wiki/Rolling_Deck_Rum)
-- [Rosymorn Firewine](https://bg3.wiki/wiki/Rosymorn_Firewine)
-- [Stagswift Tonic](https://bg3.wiki/wiki/Stagswift_Tonic)
-- [Starburst Shandy](https://bg3.wiki/wiki/Starburst_Shandy)
-- [Suzailian Sweet](https://bg3.wiki/wiki/Suzailian_Sweet)
-- [Syl-Pashan Sup](https://bg3.wiki/wiki/Syl-Pashan_Sup)
-- [Tyche Pink](https://bg3.wiki/wiki/Tyche_Pink)
-- [Whalebone Spiced](https://bg3.wiki/wiki/Whalebone_Spiced)
-- [Wine](https://bg3.wiki/wiki/Wine)
-- [Wine Goblet](https://bg3.wiki/wiki/Wine_Goblet)
+- [Amnian Dessert Wine](../items/consumables/amnian-dessert-wine.md)
+- [Arabellan Dry](../items/consumables/arabellan-dry.md)
+- [Arkhen's Hoard](../items/consumables/arkhens-hoard.md)
+- [Ashaba Dusk](../items/consumables/ashaba-dusk.md)
+- [Baalor Ale](../items/consumables/baalor-ale.md)
+- [Baldur's Grape](../items/consumables/baldurs-grape.md)
+- [Barrel-Aged Callidyrran](../items/consumables/barrel-aged-callidyrran.md)
+- [Blackstaff](../items/consumables/blackstaff.md)
+- [Blingdenstone Blush](../items/consumables/blingdenstone-blush.md)
+- [Brass City Scrangle](../items/consumables/brass-city-scrangle.md)
+- [Carafe of Wine](../items/consumables/carafe-of-wine.md)
+- [Chultan Fireswill](../items/consumables/chultan-fireswill.md)
+- [Common Table-Wine](../items/consumables/common-table-wine.md)
+- [Eigersstor Noblerot](../items/consumables/eigersstor-noblerot.md)
+- [Esmeltar Red](../items/consumables/esmeltar-red.md)
+- [Farsea Marshwine](../items/consumables/farsea-marshwine.md)
+- [Frostkiss Ale](../items/consumables/frostkiss-ale.md)
+- [Gulthmeran Reserve](../items/consumables/gulthmeran-reserve.md)
+- [Highsun Liqueur](../items/consumables/highsun-liqueur.md)
+- [Ithbank](../items/consumables/ithbank.md)
+- [Lovely Malty Beer](../items/consumables/lovely-malty-beer.md)
+- [Marsember Ice Wine](../items/consumables/marsember-ice-wine.md)
+- [Mermaid Whiskey](../items/consumables/mermaid-whiskey.md)
+- [Monastery Firewine](../items/consumables/monastery-firewine.md)
+- [Moonshae Zinfandel 1461](../items/consumables/moonshae-zinfandel-1461.md)
+- [Moonshae Zinfandel 1462](../items/consumables/moonshae-zinfandel-1462.md)
+- [Moonshae Zinfandel 1463](../items/consumables/moonshae-zinfandel-1463.md)
+- [Moonshae Zinfandel 1464](../items/consumables/moonshae-zinfandel-1464.md)
+- [Moonshae Zinfandel 1465](../items/consumables/moonshae-zinfandel-1465.md)
+- [Moonshae Zinfandel 1466](../items/consumables/moonshae-zinfandel-1466.md)
+- [Moonshae Zinfandel 1467](../items/consumables/moonshae-zinfandel-1467.md)
+- [Moonshae Zinfandel 1468](../items/consumables/moonshae-zinfandel-1468.md)
+- [Moonshae Zinfandel 1475](../items/consumables/moonshae-zinfandel-1475.md)
+- [Mug of Beer](../items/consumables/mug-of-beer.md)
+- [Pitcher of Beer](../items/consumables/pitcher-of-beer.md)
+- [Plum Fizz](../items/consumables/plum-fizz.md)
+- [Portal Sherry](../items/consumables/portal-sherry.md)
+- [Purple Dragon Blush](../items/consumables/purple-dragon-blush.md)
+- [Rolling Deck Rum](../items/consumables/rolling-deck-rum.md)
+- [Rosymorn Firewine](../items/consumables/rosymorn-firewine.md)
+- [Stagswift Tonic](../items/consumables/stagswift-tonic.md)
+- [Starburst Shandy](../items/consumables/starburst-shandy.md)
+- [Suzailian Sweet](../items/consumables/suzailian-sweet.md)
+- [Syl-Pashan Sup](../items/consumables/syl-pashan-sup.md)
+- [Tyche Pink](../items/consumables/tyche-pink.md)
+- [Whalebone Spiced](../items/consumables/whalebone-spiced.md)
+- [Wine](../items/consumables/wine.md)
+- [Wine Goblet](../items/other/wine-goblet.md)
 
 ## Conditions with the same stack ID
 
@@ -110,7 +110,7 @@ DRINK
 | Condition | Effects |
 |---|---|
 | Alcohol | • Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks. |
-| [Oily Sup](https://bg3.wiki/wiki/Oily_Sup) | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
+| [Oily Sup](oily-sup.md) | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
 
 ## Achievements
 

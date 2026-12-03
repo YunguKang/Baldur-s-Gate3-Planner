@@ -33,13 +33,13 @@ UID
 
 `PERFORM_POSITIVE_BARDDANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PERFORM`
+[Stack ID](../core-rules/conditions.md): `PERFORM`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [Performing](https://bg3.wiki/wiki/Status_properties/Performing), [UnsheathInstrument](https://bg3.wiki/wiki/Status_properties/UnsheathInstrument)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [Performing](technical/status-properties-performing.md), [UnsheathInstrument](technical/status-properties-unsheathinstrument.md)
 
 ## Sources of Performing 'Bard Dance'
 
-- [Perform 'Bard Dance'](https://bg3.wiki/wiki/Perform_%27Bard_Dance%27)
+- [Perform 'Bard Dance'](../features/actions/perform-bard-dance.md)
 
 ## Conditions with the same stack ID
 
@@ -54,9 +54,9 @@ PERFORM
 | Condition | Effects |
 |---|---|
 | Performing 'Bard Dance' | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Of Divinity and Sin'](https://bg3.wiki/wiki/Performing_%27Of_Divinity_and_Sin%27) | • Playing a mysterious tune. Perform the same song nearby to join in. |
-| [Performing 'Old Time Battles'](https://bg3.wiki/wiki/Performing_%27Old_Time_Battles%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Sing for Me'](https://bg3.wiki/wiki/Performing_%27Sing_for_Me%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Power'](https://bg3.wiki/wiki/Performing_%27The_Power%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Queen's High Seas'](https://bg3.wiki/wiki/Performing_%27The_Queen%27s_High_Seas%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Poor Performance](https://bg3.wiki/wiki/Poor_Performance) | • Maybe you'd better stop, before anyone starts throwing rocks. |
+| [Performing 'Of Divinity and Sin'](performing-of-divinity-and-sin.md) | • Playing a mysterious tune. Perform the same song nearby to join in. |
+| [Performing 'Old Time Battles'](performing-old-time-battles.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Sing for Me'](performing-sing-for-me.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Power'](performing-the-power.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Queen's High Seas'](performing-the-queens-high-seas.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Poor Performance](poor-performance.md) | • Maybe you'd better stop, before anyone starts throwing rocks. |

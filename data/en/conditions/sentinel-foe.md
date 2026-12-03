@@ -24,7 +24,7 @@ uids:
 
 **Sentinel Foe**
 
-- Can't move. Restrained by an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) from a Sentinel.
+- Can't move. Restrained by an [Opportunity Attack](../features/passive/opportunity-attack.md) from a Sentinel.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `SENTINEL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SENTINEL`
+[Stack ID](../core-rules/conditions.md): `SENTINEL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Sentinel Foe
 
-- [Sentinel: Snare](https://bg3.wiki/wiki/Sentinel:_Snare)
+- [Sentinel: Snare](../features/passive/sentinel-snare.md)

@@ -24,7 +24,7 @@ uids:
 
 **Aura of Possibility**
 
-- Any allies near Gale Dekarios, the God of Ambition, receive a +10 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+- Any allies near Gale Dekarios, the God of Ambition, receive a +10 bonus to all [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,22 +32,22 @@ UID
 
 `EPI_GALEGOD_BUFF_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EPI_GALEGOD_BUFF_AURA`
+[Stack ID](../core-rules/conditions.md): `EPI_GALEGOD_BUFF_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Condition: Aura of Possibility
 
-**[Aura of Possibility](https://bg3.wiki/wiki/Aura_of_Possibility_(condition))**
+**[Aura of Possibility](aura-of-possibility-condition.md)**
 
 Duration: 1 turn
 
 Radius: 4 m (13 ft)
 
-- While near the God of Ambition, this creature has a +10 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+- While near the God of Ambition, this creature has a +10 bonus to all [Ability Checks](../core-rules/abilities.md).
 
 ## Sources of Aura of Possibility
 
-- [God of Ambition](https://bg3.wiki/wiki/God_of_Ambition)
+- [God of Ambition](god-of-ambition.md)

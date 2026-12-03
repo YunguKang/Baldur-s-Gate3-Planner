@@ -24,7 +24,7 @@ uids:
 
 **Extra Bonus Action**
 
-- Grants an additional [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) on this turn.
+- Grants an additional [Bonus Action](../core-rules/resources.md) on this turn.
 
 ## Technical details
 
@@ -32,11 +32,11 @@ UID
 
 `MAG_BONUS_ACTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BONUS_ACTION`
+[Stack ID](../core-rules/conditions.md): `MAG_BONUS_ACTION`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Extra Bonus Action
 
-- [Fiery Return](https://bg3.wiki/wiki/Fiery_Return)
-- [Grit](https://bg3.wiki/wiki/Grit)
+- [Fiery Return](../features/passive/fiery-return.md)
+- [Grit](../features/passive/grit.md)

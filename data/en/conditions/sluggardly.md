@@ -24,7 +24,7 @@ uids:
 
 **Sluggardly**
 
-- Can't make an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack) against its most recent attacker.
+- Can't make an [Opportunity Attack](../features/passive/opportunity-attack.md) against its most recent attacker.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MOBILE_NO_AOO`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOBILE_NO_AOO`
+[Stack ID](../core-rules/conditions.md): `MOBILE_NO_AOO`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Sluggardly
 
-- [Mobile: Evade Opportunity Attack](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)
+- [Mobile: Evade Opportunity Attack](../features/passive/mobile-evade-opportunity-attack.md)

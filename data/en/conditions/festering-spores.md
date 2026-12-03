@@ -24,7 +24,7 @@ uids:
 
 **Festering Spores**
 
-- While [Symbiotic Entity](https://bg3.wiki/wiki/Symbiotic_Entity) is active you can spread [Bibberbang Spores](https://bg3.wiki/wiki/Bibberbang_Spores), [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(class_action)), and [Haste Spores](https://bg3.wiki/wiki/Haste_Spores).
+- While [Symbiotic Entity](../features/actions/symbiotic-entity.md) is active you can spread [Bibberbang Spores](../features/actions/bibberbang-spores.md), [Timmask Spores](../features/actions/timmask-spores-class-action.md), and [Haste Spores](../features/actions/haste-spores.md).
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `MAG_DRUID_EXTRA_SPORES`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DRUID_EXTRA_SPORES`
+[Stack ID](../core-rules/conditions.md): `MAG_DRUID_EXTRA_SPORES`
 
 ## Grants:
 
-- **[Bibberbang Spores](https://bg3.wiki/wiki/Bibberbang_Spores) (Action)**: Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes). (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Bibberbang Spores](../features/actions/bibberbang-spores.md) (Action)**: Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](../core-rules/surfaces/noxious-fumes.md). (Recharge: [Long rest](../core-rules/resting.md).)
 
-- **[Haste Spores](https://bg3.wiki/wiki/Haste_Spores) (Bonus Action)**: Eject a cloud of white spores that [Haste](https://bg3.wiki/wiki/Haste_Spores_(Condition)) any creature that enters the cloud. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Haste Spores](../features/actions/haste-spores.md) (Bonus Action)**: Eject a cloud of white spores that [Haste](https://bg3.wiki/wiki/Haste_Spores_(Condition)) any creature that enters the cloud. (Recharge: [Long rest](../core-rules/resting.md).)
 
-- **[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(class_action)) (Action)**: Eject timmask spores that can [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures. (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest).)
+- **[Timmask Spores](../features/actions/timmask-spores-class-action.md) (Action)**: Eject timmask spores that can [Befuddle](befuddled-timmask-spores.md) creatures. (Recharge: [Long rest](../core-rules/resting.md).)
 
 ## Sources of Festering Spores
 
-- [Spore Sacks](https://bg3.wiki/wiki/Spore_Sacks)
+- [Spore Sacks](../features/passive/spore-sacks.md)

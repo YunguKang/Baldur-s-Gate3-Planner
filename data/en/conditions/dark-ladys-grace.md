@@ -35,7 +35,7 @@ UID
 
 ## Sources of Dark Lady's Grace
 
-- Pass a DC 14 [Charisma](../core-rules/abilities/charisma.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary) while interacting with the center statue.
+- Pass a DC 14 [Charisma](../core-rules/abilities/charisma.md) [Saving Throw](../core-rules/saving-throws.md) in the [Sharran Sanctuary](../locations/sharran-sanctuary.md) while interacting with the center statue.
 
 ## Notes
 

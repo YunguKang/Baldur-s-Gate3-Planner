@@ -41,7 +41,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `GAPING_WOUND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -49,17 +49,17 @@ UID
 
 ## Bugs
 
-- The 2 [Piercing](../core-rules/damage-types/piercing.md) damage does not trigger effects requiring piercing damage, such as [Prophecy: A Little Prick](https://bg3.wiki/wiki/Prophecy:_A_Little_Prick), because the piercing damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger such effects.
+- The 2 [Piercing](../core-rules/damage-types/piercing.md) damage does not trigger effects requiring piercing damage, such as [Prophecy: A Little Prick](prophecy-a-little-prick.md), because the piercing damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger such effects.
 - Honour Mode changes the effect of this condition to a simple +2 to damage rolls, to ensure that it doesn't trigger [damage riders](https://bg3.wiki/wiki/Damage_rider). This causes it to adopt the original damage type of the attack, instead of always inflicting +2 piercing damage.
   - This additional damage also lacks a check for attack rolls, and thus adds damage to *any* source of damage.
 
 ## Sources of Gaping Wounds
 
-- [Bite (Alioramus)](https://bg3.wiki/wiki/Bite_(Alioramus))
-- [Bite (Cloaker)](https://bg3.wiki/wiki/Bite_(Cloaker))
-- [Multiattack (Cloaker)](https://bg3.wiki/wiki/Multiattack_(Cloaker))
-- [Spiritual Weapon: Spear](https://bg3.wiki/wiki/Spiritual_Weapon:_Spear)
-- [Spiritual Weapon: Trident](https://bg3.wiki/wiki/Spiritual_Weapon:_Trident)
+- [Bite (Alioramus)](../features/actions/bite-alioramus.md)
+- [Bite (Cloaker)](../features/actions/bite-cloaker.md)
+- [Multiattack (Cloaker)](../features/actions/multiattack-cloaker.md)
+- [Spiritual Weapon: Spear](../spells/level-2/spiritual-weapon-spear.md)
+- [Spiritual Weapon: Trident](../spells/level-2/spiritual-weapon-trident.md)
 - [Piercing Shot](../features/actions/piercing-shot.md)
 - [Piercing Strike](../features/actions/piercing-strike.md)
-- [Piercing Strike (Spiritual Weapon)](https://bg3.wiki/wiki/Piercing_Strike_(Spiritual_Weapon))
+- [Piercing Strike (Spiritual Weapon)](../features/actions/piercing-strike-spiritual-weapon.md)

@@ -23,7 +23,7 @@ uids:
 
 **Curdled Liver**
 
-- Mystic Carrion is not vulnerable to [Fire](https://bg3.wiki/wiki/Fire) damage while his liver is intact.
+- Mystic Carrion is not vulnerable to [Fire](../core-rules/damage-types/fire.md) damage while his liver is intact.
 
 ## Technical details
 
@@ -31,14 +31,14 @@ UID
 
 `LOW_PHILGRAVESMANSION_CANOPICAURA_LIVER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Creatures with Curdled Liver
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../creatures/mystic-carrion.md)
 
 ## Brief preview
 
-Not vulnerable to [fire](https://bg3.wiki/wiki/Fire) while his liver is intact.
+Not vulnerable to [fire](../core-rules/damage-types/fire.md) while his liver is intact.

@@ -32,14 +32,14 @@ UID
 
 `AURA_OF_VILEOBLIVION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_VILEOBLIVION`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_VILEOBLIVION`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
 ## Sources of Aura of Vile Oblivion
 
-- [Extinguishing Malice](https://bg3.wiki/wiki/Extinguishing_Malice)
+- [Extinguishing Malice](../features/passive/extinguishing-malice.md)
 
 ## Creatures with Aura of Vile Oblivion
 
-- [Mummy (wraith)](https://bg3.wiki/wiki/Mummy_(wraith))
+- [Mummy (wraith)](../creatures/mummy-wraith.md)

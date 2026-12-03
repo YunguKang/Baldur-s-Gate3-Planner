@@ -24,7 +24,7 @@ uids:
 
 **Silvanus' Blessing**
 
-- Has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Nature](https://bg3.wiki/wiki/Nature) and [Animal Handling](https://bg3.wiki/wiki/Animal_Handling)
+- Has [Proficiency](../core-rules/proficiency.md) in [Nature](../core-rules/skills/nature.md) and [Animal Handling](../core-rules/skills/animal-handling.md)
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `DEN_SILVANUS_BLESSING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEN_SILVANUS_BLESSING`
+[Stack ID](../core-rules/conditions.md): `DEN_SILVANUS_BLESSING`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Silvanus' Blessing
 
-- [Idyllic Aura](https://bg3.wiki/wiki/Idyllic_Aura)
+- [Idyllic Aura](idyllic-aura.md)

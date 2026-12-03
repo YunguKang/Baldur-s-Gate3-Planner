@@ -24,7 +24,7 @@ uids:
 
 **Flight**
 
-- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- Fly up to target position, up to 18 m (60 ft) each turn using your [Movement Speed](../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `FLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FLY`
+[Stack ID](../core-rules/conditions.md): `FLY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## Sources of Flight
 
-- [Potion of Flying](https://bg3.wiki/wiki/Potion_of_Flying)
-- [Scroll of Fly](https://bg3.wiki/wiki/Scroll_of_Fly)
-- [Fly (bonus action)](https://bg3.wiki/wiki/Fly_(bonus_action))
-- [Githborn: Flying Boots](https://bg3.wiki/wiki/Githborn:_Flying_Boots)
-- [Grant Flight](https://bg3.wiki/wiki/Grant_Flight)
-- [Ride the Wind](https://bg3.wiki/wiki/Ride_the_Wind)
-- [Wild Magic: Flight](https://bg3.wiki/wiki/Wild_Magic:_Flight)
+- [Potion of Flying](../items/consumables/potion-of-flying.md)
+- [Scroll of Fly](../items/consumables/scroll-of-fly.md)
+- [Fly (bonus action)](../spells/level-3/fly-bonus-action.md)
+- [Githborn: Flying Boots](../spells/level-3/githborn-flying-boots.md)
+- [Grant Flight](../spells/level-3/grant-flight.md)
+- [Ride the Wind](../features/actions/ride-the-wind.md)
+- [Wild Magic: Flight](../features/actions/wild-magic-flight.md)

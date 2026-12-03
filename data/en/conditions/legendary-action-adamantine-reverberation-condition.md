@@ -24,12 +24,12 @@ uids:
 
 # Legendary Action: Adamantine Reverberation (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Adamantine Reverberation**
 
-- When struck, Grym's adamantine form [Reverberates](https://bg3.wiki/wiki/Adamantine_Reverberation), doubling its movement and granting it 10 temporary hit points.
-- Losing these temporary hit points triggers a shockwave that knocks targets back 4 m (13 ft) and deals 4d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- When struck, Grym's adamantine form [Reverberates](../features/honour-mode/adamantine-reverberation.md), doubling its movement and granting it 10 temporary hit points.
+- Losing these temporary hit points triggers a shockwave that knocks targets back 4 m (13 ft) and deals 4d8 [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Technical details
 
@@ -41,19 +41,19 @@ UID
 
 Adamantine Reverberation
 
-Vibrate after being struck, providing 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and doubling your movement speed while the temporary hit points are present.
+Vibrate after being struck, providing 10 [temporary hit points](../core-rules/hit-points.md) and doubling your movement speed while the temporary hit points are present.
 
-Once these temporary hit points are depleted, release a shockwave that deals 4d8 [Thunder](https://bg3.wiki/wiki/Thunder) and pushes back targets 4 m (13 ft).
+Once these temporary hit points are depleted, release a shockwave that deals 4d8 [Thunder](../core-rules/damage-types/thunder.md) and pushes back targets 4 m (13 ft).
 
 - UID `Interrupt_KineticArmor_AdamantineGolem`
 
 ## Sources of Legendary Action: Adamantine Reverberation
 
-- [Legendary Action: Adamantine Reverberation](https://bg3.wiki/wiki/Legendary_Action:_Adamantine_Reverberation)
+- [Legendary Action: Adamantine Reverberation](../features/passive/legendary-action-adamantine-reverberation.md)
 
 ## Creatures with Legendary Action: Adamantine Reverberation
 
-- [Grym](https://bg3.wiki/wiki/Grym)
+- [Grym](../creatures/grym.md)
 
 ## Brief preview
 

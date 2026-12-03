@@ -24,7 +24,7 @@ uids:
 
 **Burden of Time**
 
-- A nearby [shadar-kai](https://bg3.wiki/wiki/Shadar-kai) is imposing [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this creature's [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- A nearby [shadar-kai](../races/shadar-kai.md) is imposing [Disadvantage](../core-rules/advantage.md) on this creature's [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `BURDEN_OF_TIME_AURA_DEBUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BURDEN_OF_TIME_AURA_DEBUFF`
+[Stack ID](../core-rules/conditions.md): `BURDEN_OF_TIME_AURA_DEBUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Burden of Time
 
-- [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura)
+- [Burden of Time Aura](burden-of-time-aura.md)

@@ -33,7 +33,7 @@ UID
 
 `HARM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
 [Loses duration](../core-rules/conditions.md): N/A
 

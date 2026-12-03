@@ -25,7 +25,7 @@ uids:
 
 **Animalistic Vitality**
 
-- Affected entity regains 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) of health every round when below 60 HP. It also receives an additional 3.5 m (12 ft) of movement speed. *[See: Bugs]*
+- Affected entity regains 2d8 [Hit Points](../core-rules/hit-points.md) of health every round when below 60 HP. It also receives an additional 3.5 m (12 ft) of movement speed. *[See: Bugs]*
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `REGENERATION_SABERTOOTH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `REGENERATION_SABERTOOTH`
+[Stack ID](../core-rules/conditions.md): `REGENERATION_SABERTOOTH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [ForceOverhead](technical/status-properties-forceoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Notes
 
@@ -47,13 +47,13 @@ UID
 
 ## Bugs
 
-- The in-game description of this ability is inaccurate. The amount healed is actually 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per round.
+- The in-game description of this ability is inaccurate. The amount healed is actually 1d8 [Hit Points](../core-rules/hit-points.md) per round.
   - The healing applies outside of combat as well, even outside of turn-based mode. In real time, the healing will be applied every 6 seconds.
 
 ## Sources of Animalistic Vitality
 
-- [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger_(condition))
+- [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger-condition.md)
 
 ## Creatures with Animalistic Vitality
 
-- [Sabre-Tooth Tiger](https://bg3.wiki/wiki/Sabre-Tooth_Tiger)
+- [Sabre-Tooth Tiger](../creatures/sabre-tooth-tiger.md)

@@ -24,7 +24,7 @@ uids:
 
 **Sacred Defiance Aura**
 
-- Affected entity and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against the effect of [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- Affected entity and nearby undead have [Advantage](../core-rules/advantage.md) against the effect of [Turn Undead](../features/actions/turn-undead.md).
 
 ## Technical details
 
@@ -32,25 +32,25 @@ UID
 
 `TURNINGDEFIANCE_GHAST_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TURNINGDEFIANCE_GHAST`
+[Stack ID](../core-rules/conditions.md): `TURNINGDEFIANCE_GHAST`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Condition: Sacred Defiance
 
-**[Sacred Defiance](https://bg3.wiki/wiki/Sacred_Defiance)**
+**[Sacred Defiance](sacred-defiance.md)**
 
 Radius: 6 m (20 ft)
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) against the effects of [Turn Undead](https://bg3.wiki/wiki/Turn_Undead) while near the spellcaster.
+- Affected entity has [Advantage](../core-rules/advantage.md) against the effects of [Turn Undead](../features/actions/turn-undead.md) while near the spellcaster.
 
 ## Creatures with Sacred Defiance Aura
 
-- [Fallen Gur Hunter](https://bg3.wiki/wiki/Fallen_Gur_Hunter)
-- [Ghast (creature)](https://bg3.wiki/wiki/Ghast_(creature))
-- [Thenar](https://bg3.wiki/wiki/Thenar)
-- [Ulnar](https://bg3.wiki/wiki/Ulnar)
+- [Fallen Gur Hunter](../creatures/fallen-gur-hunter.md)
+- [Ghast (creature)](../creatures/ghast-creature.md)
+- [Thenar](../creatures/thenar.md)
+- [Ulnar](../creatures/ulnar.md)
 
 ## Brief preview
 
-This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).

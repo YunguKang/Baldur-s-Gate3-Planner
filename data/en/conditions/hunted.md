@@ -22,11 +22,11 @@ uids:
 
 # Hunted
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Hunted**
 
-- Yurgir can interrupt this creature's attacks and spells once per round with a [Blinding Ambush (melee)](https://bg3.wiki/wiki/Blinding_Ambush_(melee)) while it is Hunted.
+- Yurgir can interrupt this creature's attacks and spells once per round with a [Blinding Ambush (melee)](../features/actions/blinding-ambush-melee.md) while it is Hunted.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 `SHA_ORTHON_TRACKED`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Hunted
 
-- [Watchful Hunt](https://bg3.wiki/wiki/Watchful_Hunt)
+- [Watchful Hunt](../features/actions/watchful-hunt.md)

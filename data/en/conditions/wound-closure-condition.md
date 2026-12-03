@@ -28,12 +28,12 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_WOUND_CLOSURE`
+[Stack ID](../core-rules/conditions.md): `MAG_WOUND_CLOSURE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Wound Closure
 
-- [Wound Closure](https://bg3.wiki/wiki/Wound_Closure)
+- [Wound Closure](../features/passive/wound-closure.md)

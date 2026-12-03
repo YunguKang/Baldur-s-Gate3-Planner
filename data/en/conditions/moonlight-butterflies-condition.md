@@ -24,7 +24,7 @@ uids:
 
 **Moonlight Butterflies**
 
-- Surrounded in moon-pale butterflies, creatures have [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic).
+- Surrounded in moon-pale butterflies, creatures have [Advantage](../core-rules/advantage.md) on attacks against the affected entity. When the illusion is fled from or disappears, the entity takes 1d6 [Psychic](../core-rules/damage-types/psychic.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_MOONLIGHT_BUTTERFLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MOONLIGHT_BUTTERFLY`
+[Stack ID](../core-rules/conditions.md): `MAG_MOONLIGHT_BUTTERFLY`
 
 ## Sources of Moonlight Butterflies
 
-- [Moonlight Butterflies](https://bg3.wiki/wiki/Moonlight_Butterflies_(area))
+- [Moonlight Butterflies](../spells/areas/moonlight-butterflies-area.md)

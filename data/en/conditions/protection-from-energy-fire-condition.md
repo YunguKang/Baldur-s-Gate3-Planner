@@ -24,7 +24,7 @@ uids:
 
 **Protection from Energy: Fire**
 
-- Has [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage
+- Has [resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `PROTECTION_FROM_ENERGY_FIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROTECTION_FROM_ENERGY_FIRE`
+[Stack ID](../core-rules/conditions.md): `PROTECTION_FROM_ENERGY_FIRE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Protection from Energy: Fire
 
-- [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire)
+- [Protection from Energy: Fire](../spells/level-3/protection-from-energy-fire.md)
 
 ## Brief preview
 
-Has [resistance](https://bg3.wiki/wiki/Resistance) to fire damage
+Has [resistance](../core-rules/resistances.md) to fire damage

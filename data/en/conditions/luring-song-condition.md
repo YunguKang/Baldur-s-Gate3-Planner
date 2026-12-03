@@ -25,8 +25,8 @@ uids:
 
 **Luring Song**
 
-- The affected entity must succeed a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) every turn or is [Lured](https://bg3.wiki/wiki/Lured) by the Harpy's song.
-- Success grants the [Resisted the Song](https://bg3.wiki/wiki/Resisted_the_Song) condition for 2 turns.
+- The affected entity must succeed a Wisdom [Saving Throw](../core-rules/saving-throws.md) every turn or is [Lured](lured.md) by the Harpy's song.
+- Success grants the [Resisted the Song](resisted-the-song.md) condition for 2 turns.
 
 ## Technical details
 
@@ -34,31 +34,31 @@ UID
 
 `LURING_SONG_AURA_VICTIM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LURING_SONG`
+[Stack ID](../core-rules/conditions.md): `LURING_SONG`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Condition: Lured
 
-**[Lured](https://bg3.wiki/wiki/Lured)**
+**[Lured](lured.md)**
 
 - The affected entity is attracted to a harpy's luring melody and uses its turn to move closer to the harpy, possibly provoking opportunity attacks from the other harpies.
-- The affected entity must pass a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or remain lured.
-- Taking damage or being [Shoved](https://bg3.wiki/wiki/Shove) removes the condition.
+- The affected entity must pass a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or remain lured.
+- Taking damage or being [Shoved](../features/actions/shove.md) removes the condition.
 
 ## Condition: Resisted the Song
 
-**[Resisted the Song](https://bg3.wiki/wiki/Resisted_the_Song)**
+**[Resisted the Song](resisted-the-song.md)**
 
-- The affected entity succeeded a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against the harpy's [Luring Song](https://bg3.wiki/wiki/Luring_Song) and is immune to the effects for 2 turns.
+- The affected entity succeeded a [Saving Throw](../core-rules/saving-throws.md) against the harpy's [Luring Song](../features/actions/luring-song.md) and is immune to the effects for 2 turns.
 
 ## Sources of Luring Song
 
-- [Singing](https://bg3.wiki/wiki/Singing)
+- [Singing](singing.md)
 
 ## Conditions with the same stack ID
 
@@ -72,6 +72,6 @@ LURING_SONG
 
 | Condition | Effects |
 |---|---|
-| [Lured](https://bg3.wiki/wiki/Lured) | • The affected entity is attracted to a harpy's luring melody and uses its turn to move closer to the harpy, possibly provoking opportunity attacks from the other harpies.<br>• The affected entity must pass a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or remain lured.<br>• Taking damage or being [Shoved](https://bg3.wiki/wiki/Shove) removes the condition. |
-| Luring Song | • The affected entity must succeed a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) every turn or is [Lured](https://bg3.wiki/wiki/Lured) by the Harpy's song.<br>• Success grants the [Resisted the Song](https://bg3.wiki/wiki/Resisted_the_Song) condition for 2 turns. |
-| [Resisted the Song](https://bg3.wiki/wiki/Resisted_the_Song) | • The affected entity succeeded a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against the harpy's [Luring Song](https://bg3.wiki/wiki/Luring_Song) and is immune to the effects for 2 turns. |
+| [Lured](lured.md) | • The affected entity is attracted to a harpy's luring melody and uses its turn to move closer to the harpy, possibly provoking opportunity attacks from the other harpies.<br>• The affected entity must pass a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or remain lured.<br>• Taking damage or being [Shoved](../features/actions/shove.md) removes the condition. |
+| Luring Song | • The affected entity must succeed a Wisdom [Saving Throw](../core-rules/saving-throws.md) every turn or is [Lured](lured.md) by the Harpy's song.<br>• Success grants the [Resisted the Song](resisted-the-song.md) condition for 2 turns. |
+| [Resisted the Song](resisted-the-song.md) | • The affected entity succeeded a [Saving Throw](../core-rules/saving-throws.md) against the harpy's [Luring Song](../features/actions/luring-song.md) and is immune to the effects for 2 turns. |

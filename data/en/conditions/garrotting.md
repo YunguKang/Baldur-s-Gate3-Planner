@@ -34,9 +34,9 @@ UID
 
 ## Grants:
 
-- **[Shadow Teleport](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)) (Bonus Action)**: Teleport to a shadowy location. If you are [Garrotte](https://bg3.wiki/wiki/Garrotte_(Meazel)) a creature, it teleports with you.
+- **[Shadow Teleport](../features/actions/shadow-teleport-meazel.md) (Bonus Action)**: Teleport to a shadowy location. If you are [Garrotte](../features/actions/garrotte-meazel.md) a creature, it teleports with you.
 
 ## Sources of Garrotting
 
-- [Garrotte (Meazel)](https://bg3.wiki/wiki/Garrotte_(Meazel))
-- [Garrotte (Meazel, tactician)](https://bg3.wiki/wiki/Garrotte_(Meazel,_tactician))
+- [Garrotte (Meazel)](../features/actions/garrotte-meazel.md)
+- [Garrotte (Meazel, tactician)](../features/actions/garrotte-meazel-tactician.md)

@@ -27,7 +27,7 @@ uids:
 **Flesh to Gold: Stage 1**
 
 - Affected entity cannot move as its body begins to turn to gold over the course of 3 turns.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
 
 ## Technical details
 
@@ -35,24 +35,24 @@ UID
 
 `TWN_TOLLHOUSE_FLESH_TO_GOLD_1`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_FLESH_TO_GOLD`
+[Stack ID](../core-rules/conditions.md): `TWN_FLESH_TO_GOLD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Flesh to Gold: Stage 2
 
-**[Flesh to Gold: Stage 2](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_2)**
+**[Flesh to Gold: Stage 2](flesh-to-gold-stage-2.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
 - Affected entity cannot move as its body is turning to gold.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
 
 ## Sources of Flesh to Gold: Stage 1
 
-- [Flesh to Gold](https://bg3.wiki/wiki/Flesh_to_Gold)
+- [Flesh to Gold](../spells/level-6/flesh-to-gold.md)
 
 ## Conditions with the same stack ID
 
@@ -66,6 +66,6 @@ TWN_FLESH_TO_GOLD
 
 | Condition | Effects |
 |---|---|
-| Flesh to Gold: Stage 1 | • Affected entity cannot move as its body begins to turn to gold over the course of 3 turns.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
-| [Flesh to Gold: Stage 2](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_2) | • Affected entity cannot move as its body is turning to gold.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
-| [Flesh to Gold: Stage 3](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_3) | • Affected entity cannot move as its body enters the final stage of goldification.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
+| Flesh to Gold: Stage 1 | • Affected entity cannot move as its body begins to turn to gold over the course of 3 turns.<br>• [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |
+| [Flesh to Gold: Stage 2](flesh-to-gold-stage-2.md) | • Affected entity cannot move as its body is turning to gold.<br>• [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |
+| [Flesh to Gold: Stage 3](flesh-to-gold-stage-3.md) | • Affected entity cannot move as its body enters the final stage of goldification.<br>• [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |

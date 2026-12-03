@@ -25,12 +25,12 @@ uids:
 
 **Temporarily Hostile**
 
-- If the party knock out this entity or flee from it in combat, it may harbour some resentment towards them, but will not remain [hostile](https://bg3.wiki/wiki/Hostile).
+- If the party knock out this entity or flee from it in combat, it may harbour some resentment towards them, but will not remain [hostile](../core-rules/hostile.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HOSTILE`
+[Stack ID](../core-rules/conditions.md): `HOSTILE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)

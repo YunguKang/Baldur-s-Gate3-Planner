@@ -23,11 +23,11 @@ uids:
 
 # Spoiled Brew
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Spoiled Brew**
 
-- Thisobald emits a rancid, evil stench from his soured brew, dealing 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to all non-undead in range.
+- Thisobald emits a rancid, evil stench from his soured brew, dealing 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) to all non-undead in range.
 
 ## Technical details
 

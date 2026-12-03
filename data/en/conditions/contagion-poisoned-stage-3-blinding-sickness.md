@@ -25,10 +25,10 @@ uids:
 
 **Contagion Poisoned: Stage 3**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).
-- Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).
+- Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Poisoned](technical/poisoned-status-group.md), [Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -36,17 +36,17 @@ UID
 
 `CONTAGION_BLINDING_SICKNESS_3`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_POISON_BLINDING_SICKNESS`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_POISON_BLINDING_SICKNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Stricken With Blinding Sickness
 
-**[Stricken With Blinding Sickness](https://bg3.wiki/wiki/Stricken_With_Blinding_Sickness)**
+**[Stricken With Blinding Sickness](stricken-with-blinding-sickness.md)**
 
-- Fingernails of searing pain dig into the affected entity's eyes. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and is also [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
+- Fingernails of searing pain dig into the affected entity's eyes. It has [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md), and is also [Blinded](blinded.md).
 
 ## Notes
 
@@ -54,8 +54,8 @@ UID
 
 ## Sources of Contagion Poisoned: Stage 3
 
-- [Contagion Poisoned: Stage 2](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_2_(Blinding_Sickness))
-- [Mapped Terror: Darkness](https://bg3.wiki/wiki/Mapped_Terror:_Darkness)
+- [Contagion Poisoned: Stage 2](contagion-poisoned-stage-2-blinding-sickness.md)
+- [Mapped Terror: Darkness](../spells/level-4/mapped-terror-darkness.md)
 
 ## Conditions with the same stack ID
 
@@ -69,6 +69,6 @@ CONTAGION_POISON_BLINDING_SICKNESS
 
 | Condition | Effects |
 |---|---|
-| [Contagion Poisoned: Stage 1](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_1_(Blinding_Sickness)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast. |
-| [Contagion Poisoned: Stage 2](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_2_(Blinding_Sickness)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast. |
-| Contagion Poisoned: Stage 3 | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast. |
+| [Contagion Poisoned: Stage 1](contagion-poisoned-stage-1-blinding-sickness.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).<br>• Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast. |
+| [Contagion Poisoned: Stage 2](contagion-poisoned-stage-2-blinding-sickness.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).<br>• Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast. |
+| Contagion Poisoned: Stage 3 | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).<br>• Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast. |

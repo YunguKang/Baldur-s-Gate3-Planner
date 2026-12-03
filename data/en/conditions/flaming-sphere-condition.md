@@ -25,25 +25,25 @@ uids:
 
 **Flaming Sphere**
 
-- Enemies and objects within 1.5 m (5 ft) of the sphere at end of their turn take 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage. On a successful save, it still takes half damage.
+- Enemies and objects within 1.5 m (5 ft) of the sphere at end of their turn take 2d6 [Fire](../core-rules/damage-types/fire.md) damage. On a successful save, it still takes half damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FLAMING_SPHERE_AURA`
+[Stack ID](../core-rules/conditions.md): `FLAMING_SPHERE_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Flaming Aura
 
-**[Flaming Aura](https://bg3.wiki/wiki/Flaming_Aura)**
+**[Flaming Aura](flaming-aura.md)**
 
 Radius: 2 m (7 ft)
 
-- Creature is standing within 1.5 m (5 ft) of a flaming sphere and will take 2d6 [Fire](https://bg3.wiki/wiki/Fire) at the end of its turn. On a successful save, it will still take half damage.
+- Creature is standing within 1.5 m (5 ft) of a flaming sphere and will take 2d6 [Fire](../core-rules/damage-types/fire.md) at the end of its turn. On a successful save, it will still take half damage.
 
 ## Sources of Flaming Sphere
 
-- [Ablaze](https://bg3.wiki/wiki/Ablaze)
+- [Ablaze](../features/passive/ablaze.md)
 
 ## Conditions with the same stack ID
 
@@ -57,5 +57,5 @@ FLAMING_SPHERE_AURA
 
 | Condition | Effects |
 |---|---|
-| Flaming Sphere | • Enemies and objects within 1.5 m (5 ft) of the sphere at end of their turn take 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage. On a successful save, it still takes half damage. |
-| [Hellish Sphere](https://bg3.wiki/wiki/Hellish_Sphere_(aura)) | • Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](https://bg3.wiki/wiki/Fire). On a successful save, they still take half damage. |
+| Flaming Sphere | • Enemies and objects within 1.5 m (5 ft) of the sphere at end of their turn take 2d6 [Fire](../core-rules/damage-types/fire.md) damage. On a successful save, it still takes half damage. |
+| [Hellish Sphere](hellish-sphere-aura.md) | • Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage. |

@@ -31,11 +31,11 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `HINDERED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Weak Grip
 
-- [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip)
+- [Karsite Grip](../spells/level-6/karsite-grip.md)
 - [Weakening Strike](../features/actions/weakening-strike.md)

@@ -33,8 +33,8 @@ UID
 
 ## Sources of Unstable Ballistics
 
-- Affects [Concussion Grenade](https://bg3.wiki/wiki/Concussion_Grenade) on [Honour](https://bg3.wiki/wiki/Honour_Mode) and [Tactician](https://bg3.wiki/wiki/Tactician) Modes.
+- Affects [Concussion Grenade](../items/consumables/concussion-grenade.md) on [Honour](../core-rules/difficulty.md) and [Tactician](../core-rules/difficulty.md) Modes.
 
 ## Notes
 
-- *"Interacted with"* is construed very broadly. The [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Globe_of_Invulnerability)) condition from a [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability) is enough to set an affected grenade off instantly.
+- *"Interacted with"* is construed very broadly. The [Invulnerable](invulnerable-globe-of-invulnerability.md) condition from a [Globe of Invulnerability](../spells/level-6/globe-of-invulnerability.md) is enough to set an affected grenade off instantly.

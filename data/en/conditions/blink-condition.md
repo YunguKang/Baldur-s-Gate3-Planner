@@ -24,7 +24,7 @@ uids:
 
 **Blink**
 
-- At the end of each turn, there is a chance the affected entity gets [Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane), where it can't be harmed, seen or affected.
+- At the end of each turn, there is a chance the affected entity gets [Blinked to the Ethereal Plane](blinked-to-the-ethereal-plane.md), where it can't be harmed, seen or affected.
 
 - While in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), the entity can't move or interact with anything in the world. It can only choose to teleport up to 6 m (20 ft). When combat ends, so does this effect.
 
@@ -34,19 +34,19 @@ UID
 
 `BLINK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLINK`
+[Stack ID](../core-rules/conditions.md): `BLINK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Dismiss Blink](https://bg3.wiki/wiki/Dismiss_Blink)**: Dismiss the effects of [Blink](https://bg3.wiki/wiki/Blink) early.
+- **[Dismiss Blink](../features/actions/dismiss-blink.md)**: Dismiss the effects of [Blink](../spells/level-3/blink.md) early.
 
 ## Condition: Blinked to the Ethereal Plane
 
-**[Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane)**
+**[Blinked to the Ethereal Plane](blinked-to-the-ethereal-plane.md)**
 
 Duration: 1 turn
 
@@ -56,6 +56,6 @@ Duration: 1 turn
 
 ## Sources of Blink
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
-- [Scroll of Blink](https://bg3.wiki/wiki/Scroll_of_Blink)
-- [Blink](https://bg3.wiki/wiki/Blink)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)
+- [Scroll of Blink](../items/consumables/scroll-of-blink.md)
+- [Blink](../spells/level-3/blink.md)

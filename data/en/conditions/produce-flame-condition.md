@@ -32,16 +32,16 @@ UID
 
 `PRODUCE_FLAME`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PRODUCE_FLAME`
+[Stack ID](../core-rules/conditions.md): `PRODUCE_FLAME`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
 ## Grants:
 
-- **[Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl) (Action)**: Hurl the conjured flame in your hand at a target and let it sizzle out.
+- **[Produce Flame: Hurl](../spells/level-0/produce-flame-hurl.md) (Action)**: Hurl the conjured flame in your hand at a target and let it sizzle out.
 
-- **[Produce Flame: Dismiss](https://bg3.wiki/wiki/Produce_Flame:_Dismiss) (Action)**: Put out the conjured flame in your hand.
+- **[Produce Flame: Dismiss](../spells/level-0/produce-flame-dismiss.md) (Action)**: Put out the conjured flame in your hand.
 
 ## Sources of Produce Flame
 
-- [Produce Flame](https://bg3.wiki/wiki/Produce_Flame)
+- [Produce Flame](../spells/level-0/produce-flame.md)

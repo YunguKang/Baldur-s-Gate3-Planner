@@ -25,7 +25,7 @@ uids:
 
 **Newborn Zombie**
 
-- [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)) born from the Crawling Gnaw cannot last. They take 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) each turn and only follow the zombie that infected them.
+- [Zombie](../creatures/zombie-animate-dead.md) born from the Crawling Gnaw cannot last. They take 1 [Necrotic](../core-rules/damage-types/necrotic.md) each turn and only follow the zombie that infected them.
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `ZOMBIE_DECAY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ZOMBIE_DECAY`
+[Stack ID](../core-rules/conditions.md): `ZOMBIE_DECAY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md)
 
 ## Notes
 

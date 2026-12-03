@@ -26,13 +26,13 @@ uids:
 
 **Dirty Advantage**
 
-- Gain [Advantage](https://bg3.wiki/wiki/Advantage) on your next attack.
+- Gain [Advantage](../core-rules/advantage.md) on your next attack.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SWASHBUCKLER_ADV`
+[Stack ID](../core-rules/conditions.md): `SWASHBUCKLER_ADV`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Bugs
 
@@ -40,6 +40,6 @@ uids:
 
 ## Sources of Dirty Advantage
 
-- [Dirty Trick: Sand Toss](https://bg3.wiki/wiki/Dirty_Trick:_Sand_Toss)
-- [Dirty Trick: Vicious Mockery](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery)
-- [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o%27_the_Wrist)
+- [Dirty Trick: Sand Toss](../features/actions/dirty-trick-sand-toss.md)
+- [Dirty Trick: Vicious Mockery](../spells/level-0/dirty-trick-vicious-mockery.md)
+- [Dirty Trick: Flick o' the Wrist](../features/actions/dirty-trick-flick-o-the-wrist.md)

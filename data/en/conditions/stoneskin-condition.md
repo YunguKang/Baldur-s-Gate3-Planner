@@ -24,7 +24,7 @@ uids:
 
 **Stoneskin**
 
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to non-magical Bludgeoning, Piercing, and Slashing damage.
+- Has [Resistance](../core-rules/resistances.md) to non-magical Bludgeoning, Piercing, and Slashing damage.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `STONESKIN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STONESKIN`
+[Stack ID](../core-rules/conditions.md): `STONESKIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Stoneskin
 
-- [Hoots' Hooch: Stoned](https://bg3.wiki/wiki/Hoots%27_Hooch:_Stoned)
-- [Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle%27s_Countenance)
-- [Stoneskin](https://bg3.wiki/wiki/Stoneskin)
+- [Hoots' Hooch: Stoned](hoots-hooch-stoned.md)
+- [Gargoyle's Countenance](../spells/level-4/gargoyles-countenance.md)
+- [Stoneskin](../spells/level-4/stoneskin.md)

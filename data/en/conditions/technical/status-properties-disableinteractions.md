@@ -21,5 +21,5 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke's_Resilient_Sphere_(condition)) | • The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](../../core-rules/resources.md) is halved. |
-| [Soul Caged](https://bg3.wiki/wiki/Soul_Caged_(Mind_Flayer_Colony)) | • A Soul Cage binds the [Nightsong](../../creatures/aylin.md) as an engine for Ketheric's [Immunity](../../core-rules/resistances.md) to all damage.<br>• The Nightsong can be [Helped](../../features/actions/help.md) out of the Soul Cage. |
+| [Otiluke's Resilient Sphere](../otilukes-resilient-sphere-condition.md) | • The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](../../core-rules/resources.md) is halved. |
+| [Soul Caged](../soul-caged-mind-flayer-colony.md) | • A Soul Cage binds the [Nightsong](../../creatures/aylin.md) as an engine for Ketheric's [Immunity](../../core-rules/resistances.md) to all damage.<br>• The Nightsong can be [Helped](../../features/actions/help.md) out of the Soul Cage. |

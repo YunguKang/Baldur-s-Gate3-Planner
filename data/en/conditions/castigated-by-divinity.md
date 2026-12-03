@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `LOW_STORMSHORETABERNACLE_GODCURSED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 [Loses duration](../core-rules/conditions.md): N/A
 
@@ -52,7 +52,7 @@ UID
 
 - This condition replaces [Anointed in Splendour](anointed-in-splendour.md) if the character has received it, though it can always be reapplied later.
 - Only transferring an item directly from a chest to the inventory of an active party member inflicts this condition.[2]
-- The *"terrible envoy of the offended deity"* is a [Deva](../creatures/deva.md), [Djinni](../creatures/djinni.md), or [Cambion](https://bg3.wiki/wiki/Cambion_(creature)) depending on the afflicted character:
+- The *"terrible envoy of the offended deity"* is a [Deva](../creatures/deva.md), [Djinni](../creatures/djinni.md), or [Cambion](../creatures/cambion-creature.md) depending on the afflicted character:
   - For non-[Clerics](../classes/cleric.md), the enemy is a Deva.[3]
   - For clerics, the type of enemy is dependent on the [deity](../lore/deities.md) they worship:
     - Good Deities[4] – **Devas**

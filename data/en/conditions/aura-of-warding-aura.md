@@ -25,7 +25,7 @@ uids:
 
 **Aura of Warding**
 
-- The paladin and any nearby allies have [Resistance](https://bg3.wiki/wiki/Resistant) to damage from spells.
+- The paladin and any nearby allies have [Resistance](../core-rules/resistances.md) to damage from spells.
 
 ## Technical details
 
@@ -33,25 +33,25 @@ UID
 
 `AURA_OF_WARDING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_WARDING`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_WARDING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Aura of Warding
 
-**[Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding_(condition))**
+**[Aura of Warding](aura-of-warding-condition.md)**
 
 Radius: 3 m (10 ft)
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to damage from spells within 3 m (10 ft) of the spellcaster.
+- [Resistant](../core-rules/resistances.md) to damage from spells within 3 m (10 ft) of the spellcaster.
 
 ## Sources of Aura of Warding
 
-- [Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding)
+- [Aura of Warding](../features/actions/aura-of-warding.md)
 
 ## Conditions with the same stack ID
 
@@ -65,5 +65,5 @@ AURA_OF_WARDING
 
 | Condition | Effects |
 |---|---|
-| [Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding_(condition)) | • [Resistant](https://bg3.wiki/wiki/Resistant) to damage from spells within 3 m (10 ft) of the spellcaster. |
-| Aura of Warding | • The paladin and any nearby allies have [Resistance](https://bg3.wiki/wiki/Resistant) to damage from spells. |
+| [Aura of Warding](aura-of-warding-condition.md) | • [Resistant](../core-rules/resistances.md) to damage from spells within 3 m (10 ft) of the spellcaster. |
+| Aura of Warding | • The paladin and any nearby allies have [Resistance](../core-rules/resistances.md) to damage from spells. |

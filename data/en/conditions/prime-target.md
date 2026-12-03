@@ -25,7 +25,7 @@ uids:
 
 **Prime Target**
 
-- You have drawn [Grym](https://bg3.wiki/wiki/Grym)'s ire.
+- You have drawn [Grym](../creatures/grym.md)'s ire.
 - Grym will attempt to attack this creature if possible.
 
 ## Technical details
@@ -34,15 +34,15 @@ UID
 
 `UND_ADMANTINEGOLEM_TAUNT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_ADMANTINEGOLEM_TAUNT`
+[Stack ID](../core-rules/conditions.md): `UND_ADMANTINEGOLEM_TAUNT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Prime Target
 
-- [Vengeful Guardian](https://bg3.wiki/wiki/Vengeful_Guardian)
+- [Vengeful Guardian](../features/passive/vengeful-guardian.md)
 
 ## Conditions with the same stack ID
 
@@ -56,5 +56,5 @@ UND_ADMANTINEGOLEM_TAUNT
 
 | Condition | Effects |
 |---|---|
-| [Deadly Orders](https://bg3.wiki/wiki/Deadly_Orders_(condition)) | • Affected entity was ordered to attack a specific enemy.<br>• It is more likely to target this enemy, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the enemy have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| Prime Target | • You have drawn [Grym](https://bg3.wiki/wiki/Grym)'s ire.<br>• Grym will attempt to attack this creature if possible. |
+| [Deadly Orders](deadly-orders-condition.md) | • Affected entity was ordered to attack a specific enemy.<br>• It is more likely to target this enemy, and [Attack Rolls](../core-rules/attacks.md) against the enemy have [Advantage](../core-rules/advantage.md). |
+| Prime Target | • You have drawn [Grym](../creatures/grym.md)'s ire.<br>• Grym will attempt to attack this creature if possible. |

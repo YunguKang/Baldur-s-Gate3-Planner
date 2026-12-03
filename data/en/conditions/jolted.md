@@ -24,7 +24,7 @@ uids:
 
 **Jolted**
 
-- Takes 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage each turn and can't take [reactions](https://bg3.wiki/wiki/Reaction). Removed upon leaving the Lightning Aura.
+- Takes 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage each turn and can't take [reactions](../core-rules/resources.md). Removed upon leaving the Lightning Aura.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `MAG_CHARGED_LIGHTNING_AURA_ELECTRIFIED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CHARGED_LIGHTNING_AURA_ELECTRIFIED`
+[Stack ID](../core-rules/conditions.md): `MAG_CHARGED_LIGHTNING_AURA_ELECTRIFIED`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- Only blocks the [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource. Other [Reactions](https://bg3.wiki/wiki/Reactions) that don't consume the resource are unaffected.
+- Only blocks the [Reaction](../core-rules/resources.md) resource. Other [Reactions](../core-rules/reactions.md) that don't consume the resource are unaffected.
 
 ## Sources of Jolted
 
-- [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura_(condition))
+- [Lightning Aura](lightning-aura-condition.md)

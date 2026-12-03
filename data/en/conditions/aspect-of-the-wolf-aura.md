@@ -25,7 +25,7 @@ uids:
 
 **Aspect of the Wolf Aura**
 
-- Affected entity and nearby allies have a +[Dexterity Modifier](https://bg3.wiki/wiki/Dexterity_Modifier) bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks.
+- Affected entity and nearby allies have a +[Dexterity Modifier](../core-rules/abilities.md) bonus to [Stealth](../core-rules/skills/stealth.md) Checks.
 
 ## Technical details
 
@@ -33,23 +33,23 @@ UID
 
 `ASPECT_OF_THE_WOLF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASPECT_OF_THE_WOLF`
+[Stack ID](../core-rules/conditions.md): `ASPECT_OF_THE_WOLF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Aspect of the Wolf
 
-**[Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf_(condition))**
+**[Aspect of the Wolf](aspect-of-the-wolf-condition.md)**
 
 Radius: 18 m (60 ft)
 
-- Affected entity has a +[Dexterity Modifier](https://bg3.wiki/wiki/Dexterity_Modifier) bonus to Stealth [Checks](https://bg3.wiki/wiki/Stealth), as long as it stays near the barbarian.
+- Affected entity has a +[Dexterity Modifier](../core-rules/abilities.md) bonus to Stealth [Checks](../core-rules/skills/stealth.md), as long as it stays near the barbarian.
 
 ## Sources of Aspect of the Wolf Aura
 
-- [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf)
+- [Aspect of the Wolf](../features/actions/aspect-of-the-wolf.md)
 
 ## Conditions with the same stack ID
 
@@ -63,5 +63,5 @@ ASPECT_OF_THE_WOLF
 
 | Condition | Effects |
 |---|---|
-| [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf_(condition)) | • Affected entity has a +[Dexterity Modifier](https://bg3.wiki/wiki/Dexterity_Modifier) bonus to Stealth [Checks](https://bg3.wiki/wiki/Stealth), as long as it stays near the barbarian. |
-| Aspect of the Wolf Aura | • Affected entity and nearby allies have a +[Dexterity Modifier](https://bg3.wiki/wiki/Dexterity_Modifier) bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks. |
+| [Aspect of the Wolf](aspect-of-the-wolf-condition.md) | • Affected entity has a +[Dexterity Modifier](../core-rules/abilities.md) bonus to Stealth [Checks](../core-rules/skills/stealth.md), as long as it stays near the barbarian. |
+| Aspect of the Wolf Aura | • Affected entity and nearby allies have a +[Dexterity Modifier](../core-rules/abilities.md) bonus to [Stealth](../core-rules/skills/stealth.md) Checks. |

@@ -40,7 +40,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `BARKSKIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
@@ -57,4 +57,4 @@ UIDs
 
 ## Creatures with Barkskin
 
-- [Bitey Buddy](https://bg3.wiki/wiki/Bitey_Buddy)
+- [Bitey Buddy](../creatures/bitey-buddy.md)

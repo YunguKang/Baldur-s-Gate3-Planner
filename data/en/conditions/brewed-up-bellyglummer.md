@@ -24,10 +24,10 @@ uids:
 
 **Brewed-Up Bellyglummer**
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks)
-- Affected entity takes 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md)
+- Affected entity takes 1d6 [Poison](../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -35,17 +35,17 @@ UID
 
 `UNI_POISON_BREWER_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UNI_POISON_BREWER_CONDITION`
+[Stack ID](../core-rules/conditions.md): `UNI_POISON_BREWER_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Brewed-Up Bellyglummer
 
-- [Coated in Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Coated_in_Brewed-Up_Bellyglummer)
-- [Thisobald's Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Thisobald%27s_Brewed-Up_Bellyglummer)
+- [Coated in Brewed-Up Bellyglummer](coated-in-brewed-up-bellyglummer.md)
+- [Thisobald's Brewed-Up Bellyglummer](../items/consumables/thisobalds-brewed-up-bellyglummer.md)

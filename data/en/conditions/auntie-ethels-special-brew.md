@@ -24,9 +24,9 @@ uids:
 
 **Auntie Ethel's Special Brew**
 
-- The affected creature takes 2d6 [Poison](https://bg3.wiki/wiki/Poison) at the start of every turn until passing a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature takes 2d6 [Poison](../core-rules/damage-types/poison.md) at the start of every turn until passing a [DC](../core-rules/dice-rolls.md) 13 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md).
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -34,14 +34,14 @@ UID
 
 `HAG_MYSTERIOUS_GIFT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_MYSTERIOUS_GIFT`
+[Stack ID](../core-rules/conditions.md): `HAG_MYSTERIOUS_GIFT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Auntie Ethel's Special Brew
 
-- [Boon of the Hag](https://bg3.wiki/wiki/Boon_of_the_Hag)
+- [Boon of the Hag](../items/consumables/boon-of-the-hag.md)

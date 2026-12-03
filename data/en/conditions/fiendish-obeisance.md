@@ -28,7 +28,7 @@ uids:
 
 - Affected entity must obey the commands of the fiend directly controlling it.
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -36,11 +36,11 @@ UID
 
 `LOW_IRONTHRONE_MIZORA_FIENDISHCHARM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHARMED`
+[Stack ID](../core-rules/conditions.md): `CHARMED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Charmed_Subtle](https://bg3.wiki/wiki/SG_Charmed_Subtle)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](technical/sg-condition.md), [SG_Charmed_Subtle](technical/sg-charmed-subtle.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Conditions with the same stack ID
 
@@ -54,7 +54,7 @@ CHARMED
 
 | Condition | Effects |
 |---|---|
-| [Beguiled](https://bg3.wiki/wiki/Beguiled) | • This creature has been charmed by [Raphael](https://bg3.wiki/wiki/Raphael) and cannot target him with attacks or spells. |
-| [Charmed](https://bg3.wiki/wiki/Charmed) | • Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue. |
+| [Beguiled](beguiled.md) | • This creature has been charmed by [Raphael](../creatures/raphael.md) and cannot target him with attacks or spells. |
+| [Charmed](charmed.md) | • Cannot attack the spellcaster. The spellcaster has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) in dialogue. |
 | Fiendish Obeisance | • Affected entity must obey the commands of the fiend directly controlling it. |
-| [Spectator's Charm](https://bg3.wiki/wiki/Spectator%27s_Charm) | • A feeble enchantment prevents this creature from attacking the spectator. Any damage could break it... |
+| [Spectator's Charm](spectators-charm.md) | • A feeble enchantment prevents this creature from attacking the spectator. Any damage could break it... |

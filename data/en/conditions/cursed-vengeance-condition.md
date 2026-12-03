@@ -31,8 +31,8 @@ UID
 
 `OLIVER_DOME_HARDCORE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Cursed Vengeance
 
-- [Cursed Vengeance](https://bg3.wiki/wiki/Cursed_Vengeance)
+- [Cursed Vengeance](../features/passive/cursed-vengeance.md)

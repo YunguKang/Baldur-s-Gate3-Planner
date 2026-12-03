@@ -24,8 +24,8 @@ uids:
 
 **Spiteful Suffering**
 
-- Affected entity takes 1d4 + [Charisma Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage).
-- At the start of each turn, the affected entity makes a [Charisma](https://bg3.wiki/wiki/Charisma) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to remove this effect.
+- Affected entity takes 1d4 + [Charisma Modifier](../core-rules/abilities.md) [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn and [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md).
+- At the start of each turn, the affected entity makes a [Charisma](../core-rules/abilities/charisma.md) [Saving Throw](../core-rules/saving-throws.md) to remove this effect.
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `SPITEFUL_SUFFERING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPITEFUL_SUFFERING`
+[Stack ID](../core-rules/conditions.md): `SPITEFUL_SUFFERING`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Spiteful Suffering
 
-- [Spiteful Suffering](https://bg3.wiki/wiki/Spiteful_Suffering)
+- [Spiteful Suffering](../features/actions/spiteful-suffering.md)

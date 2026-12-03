@@ -29,9 +29,9 @@ uids:
 
 - Affected entity is haunted by its worst nightmares.
 
-- It takes 4d10 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn, cannot move, and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+- It takes 4d10 [Psychic](../core-rules/damage-types/psychic.md) damage per turn, cannot move, and has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+[Frightened](technical/frightened-status-group.md)
 
 ## Technical details
 
@@ -43,18 +43,18 @@ UIDs
 
 `PHANTASMAL_KILLER_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PHANTASMAL_KILLER`
+[Stack ID](../core-rules/conditions.md): `PHANTASMAL_KILLER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
-- The tooltip states 4d10 [Psychic](https://bg3.wiki/wiki/Psychic) even when upcast to the [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) and [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots) versions.
+- The tooltip states 4d10 [Psychic](../core-rules/damage-types/psychic.md) even when upcast to the [Level 5 Spell Slot](../spells/spells.md) and [Level 6 Spell Slot](../spells/spells.md) versions.
 
 ## Sources of Phantasmal Killer
 
-- [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer)
+- [Phantasmal Killer](../spells/level-4/phantasmal-killer.md)

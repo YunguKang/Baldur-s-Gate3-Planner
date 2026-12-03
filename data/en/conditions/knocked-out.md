@@ -23,11 +23,11 @@ uids:
 
 # Knocked Out
 
-> Not to be confused with [Knocked Out (Temporary)](https://bg3.wiki/wiki/Knocked_Out_(Temporary))
+> Not to be confused with [Knocked Out (Temporary)](knocked-out-temporary.md)
 
 **Knocked Out**
 
-- The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](../core-rules/resources.md) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md).
+- The affected entity which was permanently [hostile](../core-rules/hostile.md) before cannot [move](../core-rules/resources.md) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -41,7 +41,7 @@ UID
 
 ## Sources of Knocked Out
 
-- [Knock Unconscious](https://bg3.wiki/wiki/Knock_Unconscious)
+- [Knock Unconscious](../features/actions/knock-unconscious.md)
 
 ## Conditions with the same stack ID
 
@@ -55,5 +55,5 @@ KNOCKED_OUT_PLAYERINFO
 
 | Condition | Effects |
 |---|---|
-| Knocked Out | • The affected entity which was permanently [hostile](https://bg3.wiki/wiki/Hostile) before cannot [move](../core-rules/resources.md) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md). |
-| [Knocked Out](https://bg3.wiki/wiki/Knocked_Out_(Temporary)) | • The affected entity which was [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) before cannot [move](../core-rules/resources.md) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md).<br>• The affected entity regains consciousness after a [Long Rest](../core-rules/resting.md). |
+| Knocked Out | • The affected entity which was permanently [hostile](../core-rules/hostile.md) before cannot [move](../core-rules/resources.md) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md). |
+| [Knocked Out](knocked-out-temporary.md) | • The affected entity which was [Temporarily Hostile](temporarily-hostile.md) before cannot [move](../core-rules/resources.md) or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md) or [reactions](../core-rules/resources.md).<br>• The affected entity regains consciousness after a [Long Rest](../core-rules/resting.md). |

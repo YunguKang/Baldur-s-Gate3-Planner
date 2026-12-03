@@ -22,11 +22,11 @@ uids:
 
 # Brew Sickness
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Brew Sickness**
 
-- While in the vicinity of Thisobald's [Spoiled Brew](https://bg3.wiki/wiki/Spoiled_Brew), this creature takes 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) every turn.
+- While in the vicinity of Thisobald's [Spoiled Brew](spoiled-brew.md), this creature takes 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) every turn.
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 ## Sources of Brew Sickness
 
-- [Spoiled Brew](https://bg3.wiki/wiki/Spoiled_Brew)
+- [Spoiled Brew](spoiled-brew.md)

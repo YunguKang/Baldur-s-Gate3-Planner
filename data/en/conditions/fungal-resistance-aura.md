@@ -24,20 +24,20 @@ uids:
 
 **Fungal Resistance**
 
-- A Pearlspore Bell grants the hag a +5 bonus to all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- A Pearlspore Bell grants the hag a +5 bonus to all [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HAG_MUSHROOM_PEARLYRESISTANCE_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_HAG_MUSHROOM_PEARLYRESISTANCE_AURA`
 
 ## Condition: Fungal Resistance
 
-**[Fungal Resistance](https://bg3.wiki/wiki/Fungal_Resistance)**
+**[Fungal Resistance](fungal-resistance.md)**
 
 Radius: 40 m (133 ft)
 
-- The hag has a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) for each nearby [Pearlspore Bell](https://bg3.wiki/wiki/Pearlspore_Bell).
+- The hag has a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) for each nearby [Pearlspore Bell](../world/pearlspore-bell.md).
 
 ## Sources of Fungal Resistance
 
-- [Pearlspore Bell](https://bg3.wiki/wiki/Pearlspore_Bell)
+- [Pearlspore Bell](../world/pearlspore-bell.md)

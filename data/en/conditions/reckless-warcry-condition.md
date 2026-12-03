@@ -24,7 +24,7 @@ uids:
 
 **Reckless Warcry**
 
-- [Strength](https://bg3.wiki/wiki/Strength) is increased by 3, while [Armour Class](https://bg3.wiki/wiki/Armour_Class) is decreased by 1.
+- [Strength](../core-rules/abilities/strength.md) is increased by 3, while [Armour Class](../core-rules/armour-class.md) is decreased by 1.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `GOBLINWARCRY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GOBLINWARCRY`
+[Stack ID](../core-rules/conditions.md): `GOBLINWARCRY`
 
 ## Sources of Reckless Warcry
 
-- [Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry)
+- [Reckless Warcry](../features/actions/reckless-warcry.md)

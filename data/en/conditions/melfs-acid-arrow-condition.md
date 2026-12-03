@@ -28,7 +28,7 @@ uids:
 
 **Melf's Acid Arrow**
 
-- Affected entity takes 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of their turn.
+- Affected entity takes 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of their turn.
 
 ## Technical details
 
@@ -44,12 +44,12 @@ UIDs
 
 `ACID_ARROW_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ACID_ARROW`
+[Stack ID](../core-rules/conditions.md): `ACID_ARROW`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [NonExtendable](https://bg3.wiki/wiki/Status_properties/NonExtendable)
+[More properties](../core-rules/conditions.md): [NonExtendable](technical/status-properties-nonextendable.md)
 
 ## Sources of Melf's Acid Arrow
 
-- [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow)
+- [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md)

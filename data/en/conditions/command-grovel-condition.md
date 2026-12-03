@@ -23,10 +23,10 @@ uids:
 
 **Command: Grovel**
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a grovelling creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
+- Can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md), and has [Disadvantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md).
+- Attacks against a grovelling creature have [Advantage](../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
 
-[Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Prone](technical/prone-status-group.md), [Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -34,20 +34,20 @@ UID
 
 `COMMAND_GROVEL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](https://bg3.wiki/wiki/SG_Prone), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious)
+[Status groups](../core-rules/status-groups.md): [SG_Prone](technical/prone-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Unconscious](technical/unconscious-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- Unlike [Prone](https://bg3.wiki/wiki/Prone), a creature afflicted by **Command: Grovel** cannot spend half its movement speed to stand up. It will be completely disabled until the status effect expires at the end of its turn.
+- Unlike [Prone](prone.md), a creature afflicted by **Command: Grovel** cannot spend half its movement speed to stand up. It will be completely disabled until the status effect expires at the end of its turn.
 
 ## Sources of Command: Grovel
 
-- [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel)
-- [Command: Grovel (Undead)](https://bg3.wiki/wiki/Command:_Grovel_(Undead))
-- [Mantle of Majesty: Grovel](https://bg3.wiki/wiki/Mantle_of_Majesty:_Grovel)
-- [Psionic Suggestion: Grovel](https://bg3.wiki/wiki/Psionic_Suggestion:_Grovel)
-- [Psionic Suggestion: Halt](https://bg3.wiki/wiki/Psionic_Suggestion:_Halt)
+- [Command: Grovel](../spells/level-1/command-grovel.md)
+- [Command: Grovel (Undead)](../spells/level-1/command-grovel-undead.md)
+- [Mantle of Majesty: Grovel](../features/actions/mantle-of-majesty-grovel.md)
+- [Psionic Suggestion: Grovel](../spells/level-1/psionic-suggestion-grovel.md)
+- [Psionic Suggestion: Halt](../spells/level-1/psionic-suggestion-halt.md)

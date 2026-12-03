@@ -25,7 +25,7 @@ uids:
 
 **Wet**
 
-- [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
+- [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](wild-magic-burning-condition.md).
 - [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 - [Vulnerable](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) and [Cold](../core-rules/damage-types/cold.md) damage.
 
@@ -33,7 +33,7 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `WET`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 [Stack priority](../core-rules/conditions.md): 10
 
@@ -49,17 +49,17 @@ uids:
 
 ## Sources of Wet
 
-- [Deep Water](https://bg3.wiki/wiki/Deep_Water)
-- [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam)
-- [Steam Cloud](https://bg3.wiki/wiki/Steam_Cloud)
-- [Carafe of Water](https://bg3.wiki/wiki/Carafe_of_Water)
-- [Decanter of Nearly Endless Water](https://bg3.wiki/wiki/Decanter_of_Nearly_Endless_Water)
+- [Deep Water](../core-rules/surfaces/deep-water.md)
+- [Electrified Steam](../core-rules/surfaces/electrified-steam.md)
+- [Steam Cloud](../core-rules/surfaces/steam-cloud.md)
+- [Carafe of Water](../items/other/carafe-of-water.md)
+- [Decanter of Nearly Endless Water](../items/other/decanter-of-nearly-endless-water.md)
 - [Reverse Rain Cloak](../equipment/cloaks/reverse-rain-cloak.md)
-- [Water](https://bg3.wiki/wiki/Water)
+- [Water](../items/other/water.md)
 - [The Water Caller](../features/passive/the-water-caller.md)
 - [Create Water](../spells/level-1/create-water.md)
-- [Create Water (variant)](https://bg3.wiki/wiki/Create_Water_(variant))
-- [Incongruent Splash](https://bg3.wiki/wiki/Incongruent_Splash)
+- [Create Water (variant)](../spells/level-1/create-water-variant.md)
+- [Incongruent Splash](../spells/level-1/incongruent-splash.md)
 - [Minor Conjuration: Create Water](../features/actions/minor-conjuration-create-water.md)
 
 ## Conditions with the same stack ID
@@ -74,10 +74,10 @@ WET
 
 | Condition | Effects |
 |---|---|
-| [Corrosive Spit: Dissolved](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolved) | • Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 5. The spit can be removed with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-2)) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 2. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-4)) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 4. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-3)) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 3. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-1)) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Drenched](https://bg3.wiki/wiki/Drenched) | • Your melee attacks inflict Wet on the target. |
-| Wet | • [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).<br>• [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.<br>• [Vulnerable](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) and [Cold](../core-rules/damage-types/cold.md) damage. |
+| [Corrosive Spit: Dissolved](corrosive-spit-dissolved.md) | • Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 5. The spit can be removed with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-2.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 2. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-4.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 4. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-3.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 3. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-1.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Drenched](drenched.md) | • Your melee attacks inflict Wet on the target. |
+| Wet | • [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](wild-magic-burning-condition.md).<br>• [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.<br>• [Vulnerable](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) and [Cold](../core-rules/damage-types/cold.md) damage. |

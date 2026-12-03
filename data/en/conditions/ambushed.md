@@ -24,9 +24,9 @@ uids:
 
 **Ambushed**
 
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage) and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Checks).
+- [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md) and it has [Disadvantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).
 
-- Taking damage or being [Helped](https://bg3.wiki/wiki/Help) ends this condition.
+- Taking damage or being [Helped](../features/actions/help.md) ends this condition.
 
 ## Technical details
 
@@ -34,16 +34,16 @@ UID
 
 `DOPPELGANGER_OFFBALANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DOPPELGANGER_OFFBALANCE`
+[Stack ID](../core-rules/conditions.md): `DOPPELGANGER_OFFBALANCE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Ambushed
 
-- [Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush)
+- [Morphic Ambush](../features/actions/morphic-ambush.md)

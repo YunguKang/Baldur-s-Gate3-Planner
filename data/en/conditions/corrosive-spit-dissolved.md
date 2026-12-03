@@ -25,7 +25,7 @@ uids:
 
 **Corrosive Spit: Dissolved**
 
-- Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 5. The spit can be removed with water.
+- Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 5. The spit can be removed with water.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `CORROSIVES_SPIT_DILOPHOSAURS_5`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WET`
+[Stack ID](../core-rules/conditions.md): `WET`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Corrosive Spit: Dissolved
 
-- [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-4))
+- [Corrosive Spit: Dissolving](corrosive-spit-dissolving-4.md)
 
 ## Conditions with the same stack ID
 
@@ -53,10 +53,10 @@ WET
 
 | Condition | Effects |
 |---|---|
-| Corrosive Spit: Dissolved | • Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 5. The spit can be removed with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-2)) | • Takes 1d10 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.<br>• Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 2. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-4)) | • Takes 1d10 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.<br>• Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 4. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-3)) | • Takes 1d10 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.<br>• Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 3. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Corrosive Spit: Dissolving](https://bg3.wiki/wiki/Corrosive_Spit:_Dissolving_(-1)) | • Takes 1d10 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.<br>• Affected entity's [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
-| [Drenched](https://bg3.wiki/wiki/Drenched) | • Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target. |
-| [Wet](https://bg3.wiki/wiki/Wet) | • [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).<br>• [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.<br>• [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage. |
+| Corrosive Spit: Dissolved | • Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 5. The spit can be removed with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-2.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 2. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-4.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 4. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-3.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 3. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Corrosive Spit: Dissolving](corrosive-spit-dissolving-1.md) | • Takes 1d10 [Acid](../core-rules/damage-types/acid.md) damage per turn.<br>• Affected entity's [Armour Class](../core-rules/armour-class.md) has been reduced by 1. The spit will keep eating away at its defences, further reducing its Armour Class, unless it is washed away with water. |
+| [Drenched](drenched.md) | • Your melee attacks inflict [Wet](wet.md) on the target. |
+| [Wet](wet.md) | • [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](wild-magic-burning-condition.md).<br>• [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.<br>• [Vulnerable](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) and [Cold](../core-rules/damage-types/cold.md) damage. |

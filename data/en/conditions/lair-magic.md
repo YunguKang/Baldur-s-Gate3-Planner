@@ -24,7 +24,7 @@ uids:
 
 **Lair Magic**
 
-- When in their lair, the hag and her doubles have [Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)
+- When in their lair, the hag and her doubles have [Magic Resistance](../features/passive/magic-resistance.md)
 
 ## Technical details
 
@@ -32,22 +32,22 @@ UID
 
 `LOW_HAG_MAGICRESISTANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HAG_MAGICRESISTANCE`
+[Stack ID](../core-rules/conditions.md): `LOW_HAG_MAGICRESISTANCE`
 
 ## Passive: Magic Resistance
 
-[Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)
+[Magic Resistance](../features/passive/magic-resistance.md)
 
-Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) against [Spells](https://bg3.wiki/wiki/Spells) and other magical effects.
+Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Spells](../spells/spells.md) and other magical effects.
 
 ## Notes
 
-- Affects [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) when fought in [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid).
+- Affects [Auntie Ethel](../creatures/auntie-ethel.md) when fought in [The Blushing Mermaid](../locations/the-blushing-mermaid.md).
 
 ## Creatures with Lair Magic
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](../creatures/auntie-ethel.md)
 
 ## Brief preview
 
-When in their lair, the hag and her doubles have [Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance)
+When in their lair, the hag and her doubles have [Magic Resistance](../features/passive/magic-resistance.md)

@@ -25,9 +25,9 @@ uids:
 
 **Oily Sup**
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `DRINK_OIL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRINK`
+[Stack ID](../core-rules/conditions.md): `DRINK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](technical/sg-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- This is functionally identical to the [Poisoned](https://bg3.wiki/wiki/Poisoned) Condition.
+- This is functionally identical to the [Poisoned](poisoned.md) Condition.
 
 ## Sources of Oily Sup
 
-- [Cup of Oil](https://bg3.wiki/wiki/Cup_of_Oil)
+- [Cup of Oil](../items/other/cup-of-oil.md)
 
 ## Conditions with the same stack ID
 
@@ -61,5 +61,5 @@ DRINK
 
 | Condition | Effects |
 |---|---|
-| [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) checks. |
-| Oily Sup | • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
+| [Alcohol](alcohol-condition.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks. |
+| Oily Sup | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |

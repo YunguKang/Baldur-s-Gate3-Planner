@@ -25,7 +25,7 @@ uids:
 
 **Moonfire**
 
-- The blessing of Dame Aylin's divine mother deals 2d10 [Radiant](https://bg3.wiki/wiki/Radiant) to foes that come within 3 m (10 ft) of her or start their turn there.
+- The blessing of Dame Aylin's divine mother deals 2d10 [Radiant](../core-rules/damage-types/radiant.md) to foes that come within 3 m (10 ft) of her or start their turn there.
 
 ## Technical details
 
@@ -33,21 +33,21 @@ UID
 
 `MOO_NIGHTSONG_MOONBEAM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOONBEAM_AURA`
+[Stack ID](../core-rules/conditions.md): `MOONBEAM_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Moonbeam
 
-**[Moonbeam](https://bg3.wiki/wiki/Moonbeam_(condition))**
+**[Moonbeam](moonbeam-condition.md)**
 
 Radius: 2 m (7 ft)
 
-- Creature is engulfed by ghostly flames that inflict 2~20 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. On a successful save, the creature still takes half damage.
+- Creature is engulfed by ghostly flames that inflict 2~20 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. On a successful save, the creature still takes half damage.
 
 ## Sources of Moonfire
 
-- [Lunar Blessing](https://bg3.wiki/wiki/Lunar_Blessing)
+- [Lunar Blessing](../features/actions/lunar-blessing.md)
 
 ## Conditions with the same stack ID
 
@@ -61,5 +61,5 @@ MOONBEAM_AURA
 
 | Condition | Effects |
 |---|---|
-| [Moonbeam](https://bg3.wiki/wiki/Moonbeam_(aura)) | • Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](https://bg3.wiki/wiki/Radiant). On a successful save, targets still take half damage. |
-| Moonfire | • The blessing of Dame Aylin's divine mother deals 2d10 [Radiant](https://bg3.wiki/wiki/Radiant) to foes that come within 3 m (10 ft) of her or start their turn there. |
+| [Moonbeam](moonbeam-aura.md) | • Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](../core-rules/damage-types/radiant.md). On a successful save, targets still take half damage. |
+| Moonfire | • The blessing of Dame Aylin's divine mother deals 2d10 [Radiant](../core-rules/damage-types/radiant.md) to foes that come within 3 m (10 ft) of her or start their turn there. |

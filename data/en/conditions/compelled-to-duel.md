@@ -26,7 +26,7 @@ uids:
 
 **Compelled to Duel**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster. Might start [Bleeding](https://bg3.wiki/wiki/Bleeding) if struck by the Dueller.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against anyone but the caster. Might start [Bleeding](bleeding.md) if struck by the Dueller.
 
 ## Technical details
 
@@ -34,24 +34,24 @@ UID
 
 `MAG_LEGENDARY_COMPELLED_DUEL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COMPELLED_DUEL`
+[Stack ID](../core-rules/conditions.md): `COMPELLED_DUEL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Taunted](https://bg3.wiki/wiki/SG_Taunted)
+[Status groups](../core-rules/status-groups.md): [SG_Taunted](technical/sg-taunted.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
 - An affected party member is fully controlled by the game's AI, which may behave in unexpected ways.
-- "The Dueller" was the original name for [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative). As such, this condition requires attacks from the Duellist's Prerogative in order to apply Bleeding.
+- "The Dueller" was the original name for [Duellist's Prerogative](../equipment/weapons/duellists-prerogative.md). As such, this condition requires attacks from the Duellist's Prerogative in order to apply Bleeding.
 
 ## Bugs
 
-- This condition uses [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel_(condition)) as a parent but does not change the check which imposes Disadvantage on the attacker against anyone but the caster. As a result, the attacker will have Disadvantage against *every* target, even the caster of this effect.
+- This condition uses [Compelled Duel](compelled-duel-condition.md) as a parent but does not change the check which imposes Disadvantage on the attacker against anyone but the caster. As a result, the attacker will have Disadvantage against *every* target, even the caster of this effect.
 
 ## Sources of Compelled to Duel
 
-- [Challenge to Duel](https://bg3.wiki/wiki/Challenge_to_Duel)
+- [Challenge to Duel](../features/actions/challenge-to-duel.md)
 
 ## Conditions with the same stack ID
 
@@ -65,5 +65,5 @@ COMPELLED_DUEL
 
 | Condition | Effects |
 |---|---|
-| [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel_(condition)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster. |
-| Compelled to Duel | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster. Might start [Bleeding](https://bg3.wiki/wiki/Bleeding) if struck by the Dueller. |
+| [Compelled Duel](compelled-duel-condition.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against anyone but the caster. |
+| Compelled to Duel | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against anyone but the caster. Might start [Bleeding](bleeding.md) if struck by the Dueller. |

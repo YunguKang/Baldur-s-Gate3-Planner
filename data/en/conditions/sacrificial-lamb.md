@@ -27,7 +27,7 @@ uids:
 - Entity can't move or take actions, bonus actions, or reactions while enveloped in vampiric magic.
 - If Cazador draws power from all the spawn bound this way three times, he will ascend.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -35,18 +35,18 @@ UID
 
 `LOW_CAZADORSPALACE_RITUAL_CRYSTALLISED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
 - Entities with this condition additionally:
-  - Are [resistant](https://bg3.wiki/wiki/Resistant) to all damage types
-  - Are immune to all [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) conditions
-  - Have all attacks against them made with [Advantage](https://bg3.wiki/wiki/Advantage)
-  - Automatically fail [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws
+  - Are [resistant](../core-rules/resistances.md) to all damage types
+  - Are immune to all [Poisoned](technical/poisoned-status-group.md) conditions
+  - Have all attacks against them made with [Advantage](../core-rules/advantage.md)
+  - Automatically fail [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) saving throws
   - Cannot detect crimes such as theft and murder[*verify*]
-  - Lose [concentration](https://bg3.wiki/wiki/Concentration)
+  - Lose [concentration](../core-rules/concentration.md)

@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Leaping Static (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Leaping Static**
 
-- Bernard can fire [Leaping Static](https://bg3.wiki/wiki/Leaping_Static) at the first foe that attacks it each round.
+- Bernard can fire [Leaping Static](../features/actions/leaping-static.md) at the first foe that attacks it each round.
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UID
 
 Leaping Static
 
-Strike an attacker with lightning, dealing 3d8 [Lightning](https://bg3.wiki/wiki/Lightning). Three more bolts will leap from the target, electrifying as many as three other characters within 18 m (60 ft).
+Strike an attacker with lightning, dealing 3d8 [Lightning](../core-rules/damage-types/lightning.md). Three more bolts will leap from the target, electrifying as many as three other characters within 18 m (60 ft).
 
 - UID `Interrupt_ChainStaticBolt_Automaton`
 
 ## Sources of Legendary Action: Leaping Static
 
-- [Legendary Action: Leaping Static](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static)
+- [Legendary Action: Leaping Static](../features/passive/legendary-action-leaping-static.md)
 
 ## Creatures with Legendary Action: Leaping Static
 
-- [Bernard](https://bg3.wiki/wiki/Bernard)
+- [Bernard](../creatures/bernard.md)

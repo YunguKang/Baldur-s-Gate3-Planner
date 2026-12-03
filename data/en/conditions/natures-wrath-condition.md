@@ -25,8 +25,8 @@ uids:
 **Nature's Wrath**
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected creature have [Advantage](https://bg3.wiki/wiki/Advantage).
-- The creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../core-rules/attacks.md) against the affected creature have [Advantage](../core-rules/advantage.md).
+- The creature's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
 
 ## Technical details
 
@@ -34,14 +34,14 @@ UID
 
 `NATURES_WRATH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `NATURES_WRATH`
+[Stack ID](../core-rules/conditions.md): `NATURES_WRATH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Nature's Wrath
 
-- [Nature's Wrath](https://bg3.wiki/wiki/Nature%27s_Wrath)
+- [Nature's Wrath](../features/actions/natures-wrath.md)

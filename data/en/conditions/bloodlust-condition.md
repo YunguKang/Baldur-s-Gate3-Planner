@@ -25,7 +25,7 @@ uids:
 
 **Bloodlust**
 
-- Creature can attack three times. It regains 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it lands a killing blow.
+- Creature can attack three times. It regains 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Technical details
 
@@ -35,25 +35,25 @@ UIDs
 
 `LOW_REDCAP_BLOODLUST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLOODLUST_REDCAP`
+[Stack ID](../core-rules/conditions.md): `BLOODLUST_REDCAP`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) (Action)**: Aim multiple attacks at a target (Recharge: Per turn.)
+- **[Multiattack](../features/actions/multiattack-redcap.md) (Action)**: Aim multiple attacks at a target (Recharge: Per turn.)
 
 ## Sources of Bloodlust
 
-- [Bloodlust](https://bg3.wiki/wiki/Bloodlust)
+- [Bloodlust](../features/actions/bloodlust.md)
 
 ## Creatures with Bloodlust
 
-- [BOOOAL](https://bg3.wiki/wiki/BOOOAL)
-- [Jatlo](https://bg3.wiki/wiki/Jatlo)
+- [BOOOAL](../creatures/boooal.md)
+- [Jatlo](../creatures/jatlo.md)
 
 ## Brief preview
 
-Can attack three times, healing 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it lands a killing blow.
+Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.

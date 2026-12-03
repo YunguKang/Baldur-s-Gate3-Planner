@@ -23,7 +23,7 @@ uids:
 
 **Bhaalspawn Essence: Amelyssan**
 
-- When Amelyssan's ghost dies, Sarevoks attacks will heal him for 2d12 [Hit Points](https://bg3.wiki/wiki/Hit_points)
+- When Amelyssan's ghost dies, Sarevoks attacks will heal him for 2d12 [Hit Points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Creatures with Bhaalspawn Essence: Amelyssan
 
-- [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan)
+- [Echo of Amelyssan](../creatures/echo-of-amelyssan.md)

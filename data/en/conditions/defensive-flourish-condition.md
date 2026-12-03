@@ -24,15 +24,15 @@ uids:
 
 **Defensive Flourish**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 4
+- [Armour Class](../core-rules/armour-class.md) increased by 4
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLADE_FLOURISH_DEFENSIVE`
+[Stack ID](../core-rules/conditions.md): `BLADE_FLOURISH_DEFENSIVE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Defensive Flourish
 
-- [Defensive Flourish (Melee)](https://bg3.wiki/wiki/Defensive_Flourish_(Melee))
-- [Defensive Flourish (Ranged)](https://bg3.wiki/wiki/Defensive_Flourish_(Ranged))
+- [Defensive Flourish (Melee)](../features/actions/defensive-flourish-melee.md)
+- [Defensive Flourish (Ranged)](../features/actions/defensive-flourish-ranged.md)

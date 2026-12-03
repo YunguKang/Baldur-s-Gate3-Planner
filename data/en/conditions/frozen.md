@@ -40,7 +40,7 @@ UID
 
 `FROZEN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Incapacitated](technical/incapacitated-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Incapacitated](technical/incapacitated-status-group.md)
 
 [More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 

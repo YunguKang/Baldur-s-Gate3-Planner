@@ -38,4 +38,4 @@ UID
 
 ## Sources of Spirit of the Land
 
-- Granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward for completing [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) and gaining [Halsin](../creatures/halsin.md) as an ally during [Gather Your Allies](../quests/gather-your-allies-quest.md).
+- Granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward for completing [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md) and gaining [Halsin](../creatures/halsin.md) as an ally during [Gather Your Allies](../quests/gather-your-allies-quest.md).

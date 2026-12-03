@@ -27,8 +27,8 @@ uids:
 
 - Wreathed in scorching flames.
 - Sheds light in a 3 m (10 ft) radius.
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
-- Deals 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage to anyone who hits with a melee attack.
+- Has [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
+- Deals 2d8 [Fire](../core-rules/damage-types/fire.md) damage to anyone who hits with a melee attack.
 
 ## Technical details
 
@@ -36,18 +36,18 @@ UID
 
 `FIRE_SHIELD_WARM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FIRE_SHIELD`
+[Stack ID](../core-rules/conditions.md): `FIRE_SHIELD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Fire Shield: Warm
 
-- [Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm)
+- [Fire Shield: Warm](../spells/level-4/fire-shield-warm.md)
 
 ## Creatures with Fire Shield: Warm
 
-- [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
-- [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
+- [Aelis Siryasius](../creatures/aelis-siryasius.md)
+- [Illithid Arcanist](../creatures/illithid-arcanist.md)
 
 ## Conditions with the same stack ID
 
@@ -61,8 +61,8 @@ FIRE_SHIELD
 
 | Condition | Effects |
 |---|---|
-| [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)) | • Wreathed in ice-cold flames.<br>• Sheds light in a 3 m (10 ft) radius.<br>• Has [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.<br>• Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack. |
-| Fire Shield: Warm | • Wreathed in scorching flames.<br>• Sheds light in a 3 m (10 ft) radius.<br>• Has [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.<br>• Deals 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage to anyone who hits with a melee attack. |
+| [Fire Shield: Chill](fire-shield-chill-condition.md) | • Wreathed in ice-cold flames.<br>• Sheds light in a 3 m (10 ft) radius.<br>• Has [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.<br>• Deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack. |
+| Fire Shield: Warm | • Wreathed in scorching flames.<br>• Sheds light in a 3 m (10 ft) radius.<br>• Has [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.<br>• Deals 2d8 [Fire](../core-rules/damage-types/fire.md) damage to anyone who hits with a melee attack. |
 
 ## Brief preview
 

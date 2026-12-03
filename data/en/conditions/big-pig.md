@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
 ## Creature: Boar
 
@@ -46,13 +46,13 @@ UID
 | Hit Points | Hit Points | 11 |
 | Armour Class | Armour Class | 11 |
 
-- **[Rush](https://bg3.wiki/wiki/Rush_(Boar)) (Action)**: Charge forward and attack all enemies and objects in the way.
+- **[Rush](../features/actions/rush-boar.md) (Action)**: Charge forward and attack all enemies and objects in the way.
 
-- **[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) (Action)**: Gore a target.
+- **[Tusk Attack](../features/actions/tusk-attack-boar.md) (Action)**: Gore a target.
 
 ## Sources of Big Pig
 
-- [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell)
+- [Filigreed Feywild Bell](../items/other/filigreed-feywild-bell.md)
 
 ## Conditions with the same stack ID
 
@@ -66,14 +66,14 @@ POLYMORPH
 
 | Condition | Effects |
 |---|---|
-| [Alternate Form: Dire Wolf](https://bg3.wiki/wiki/Alternate_Form:_Dire_Wolf_(condition)) | • Transformed into a Dire Wolf in all the ways that matter. |
-| [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur_(condition)) | • Transformed into a Minotaur in all the ways that matter. |
-| [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
-| [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
+| [Alternate Form: Dire Wolf](alternate-form-dire-wolf-condition.md) | • Transformed into a Dire Wolf in all the ways that matter. |
+| [Alternate Form: Minotaur](alternate-form-minotaur-condition.md) | • Transformed into a Minotaur in all the ways that matter. |
+| [Alternate Form: Phase Spider](alternate-form-phase-spider-condition.md) | • Transformed into a Phase Spider in all the ways that matter. |
+| [Alternate Form: Shadow Mastiff](alternate-form-shadow-mastiff-condition.md) | • Transformed into a Shadow Mastiff in all the ways that matter. |
 | Big Pig | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
 | [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
-| [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
+| [Polymorph](polymorph-condition.md) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
+| [Polymorph Self](polymorph-self.md) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
+| [Polymorphed](polymorphed-tressym.md) | • Changed into a beast. |
 | [Polymorphed](polymorphed.md) | • Changed into a beast. |
 | [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

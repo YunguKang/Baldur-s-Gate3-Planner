@@ -23,7 +23,7 @@ uids:
 
 # Charmed
 
-> "Charmed" redirects here. For the group of conditions, see [Charmed (status group)](technical/charmed-status-group.md). For the condition granted by Charm Animals and Plants, see [Charmed (Charm Animals and Plants)](https://bg3.wiki/wiki/Charmed_(Charm_Animals_and_Plants)).
+> "Charmed" redirects here. For the group of conditions, see [Charmed (status group)](technical/charmed-status-group.md). For the condition granted by Charm Animals and Plants, see [Charmed (Charm Animals and Plants)](charmed-charm-animals-and-plants.md).
 
 **Charmed**
 
@@ -39,36 +39,36 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CHARMED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Charmed_Subtle](https://bg3.wiki/wiki/SG_Charmed_Subtle)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](technical/sg-condition.md), [SG_Charmed_Subtle](technical/sg-charmed-subtle.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
 - The condition is removed if the creature is attacked by the source of it. I.e., the spellcaster who charmed the creature.
-- The flag [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) is checked to determine this. Some spells may apply damage while lacking that flag, which causes Charmed not to be removed.
+- The flag [IsHarmful](../spells/technical/isharmful-spell-flag.md) is checked to determine this. Some spells may apply damage while lacking that flag, which causes Charmed not to be removed.
 
 ## Sources of Charmed
 
-- [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)
-- [Scroll of Charm Person](https://bg3.wiki/wiki/Scroll_of_Charm_Person)
+- [Scroll of Animal Friendship](../items/consumables/scroll-of-animal-friendship.md)
+- [Scroll of Charm Person](../items/consumables/scroll-of-charm-person.md)
 - [Instinctive Charm](../features/passive/instinctive-charm.md)
-- [Mantle of Inspiration](https://bg3.wiki/wiki/Mantle_of_Inspiration_(passive_feature))
+- [Mantle of Inspiration](../features/passive/mantle-of-inspiration-passive-feature.md)
 - [Animal Friendship](../spells/level-1/animal-friendship.md)
 - [Charm Person](../spells/level-1/charm-person.md)
-- [Fey Presence: Beguiling](https://bg3.wiki/wiki/Fey_Presence:_Beguiling)
-- [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm)
+- [Fey Presence: Beguiling](../features/actions/fey-presence-beguiling.md)
+- [Fiendish Charm](../spells/level-1/fiendish-charm.md)
 - [Mantle of Inspiration](../features/actions/mantle-of-inspiration.md)
 - [Panache](../features/actions/panache.md)
-- [Tadpole Charm](https://bg3.wiki/wiki/Tadpole_Charm)
-- [Umberlee's Praise](https://bg3.wiki/wiki/Umberlee's_Praise)
+- [Tadpole Charm](../features/illithid-powers/tadpole-charm.md)
+- [Umberlee's Praise](../spells/level-2/umberlees-praise.md)
 - [Arcane Shot: Beguiling Arrow](../features/actions/arcane-shot-beguiling-arrow.md)
 
 ## Creatures with Charmed
 
-- [Jaryd](https://bg3.wiki/wiki/Jaryd)
-- [Merony](https://bg3.wiki/wiki/Merony)
-- [Reklan](https://bg3.wiki/wiki/Reklan)
+- [Jaryd](../creatures/jaryd.md)
+- [Merony](../creatures/merony.md)
+- [Reklan](../creatures/reklan.md)
 
 ## Conditions with the same stack ID
 
@@ -82,7 +82,7 @@ CHARMED
 
 | Condition | Effects |
 |---|---|
-| [Beguiled](beguiled.md) | • This creature has been charmed by [Raphael](https://bg3.wiki/wiki/Raphael) and cannot target him with attacks or spells. |
+| [Beguiled](beguiled.md) | • This creature has been charmed by [Raphael](../creatures/raphael.md) and cannot target him with attacks or spells. |
 | Charmed | • Cannot attack the spellcaster. The spellcaster has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) in dialogue. |
-| [Fiendish Obeisance](https://bg3.wiki/wiki/Fiendish_Obeisance) | • Affected entity must obey the commands of the fiend directly controlling it. |
-| [Spectator's Charm](https://bg3.wiki/wiki/Spectator's_Charm) | • A feeble enchantment prevents this creature from attacking the spectator. Any damage could break it... |
+| [Fiendish Obeisance](fiendish-obeisance.md) | • Affected entity must obey the commands of the fiend directly controlling it. |
+| [Spectator's Charm](spectators-charm.md) | • A feeble enchantment prevents this creature from attacking the spectator. Any damage could break it... |

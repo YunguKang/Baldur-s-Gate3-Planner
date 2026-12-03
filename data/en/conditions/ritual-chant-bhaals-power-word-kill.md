@@ -25,7 +25,7 @@ uids:
 
 **Ritual Chant: Bhaal's Power Word Kill**
 
-- As part of the challenge to enter the temple, the [Farslayer](https://bg3.wiki/wiki/Ghislev) has begun chanting. It can cast [Bhaal's Power Word Kill](https://bg3.wiki/wiki/Bhaal%27s_Power_Word_Kill_Ritual) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict.
+- As part of the challenge to enter the temple, the [Farslayer](../creatures/ghislev.md) has begun chanting. It can cast [Bhaal's Power Word Kill](../features/actions/bhaals-power-word-kill-ritual.md) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict.
 
 ## Technical details
 
@@ -33,28 +33,28 @@ UID
 
 `LOW_BHAALCULTIST_SNIPING_AIMING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_BHAALTEMPLE_RITUALCHANNEL`
+[Stack ID](../core-rules/conditions.md): `LOW_BHAALTEMPLE_RITUALCHANNEL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
-- Aside from killing the Farslayer, the ritual can also be interrupted by [Silencing](https://bg3.wiki/wiki/Silenced), [Stunning](https://bg3.wiki/wiki/Stunned), or knocking him [Prone](https://bg3.wiki/wiki/Prone). More generally, inflicting any condition from the following groups will also interrupt the ritual:
-  - [Incapacitated (status group)](https://bg3.wiki/wiki/Incapacitated_(status_group))
-  - [Unconscious (status group)](https://bg3.wiki/wiki/Unconscious_(status_group))
-  - [Frightened (status group)](https://bg3.wiki/wiki/Frightened_(status_group))
-  - [Fleeing (status group)](https://bg3.wiki/wiki/Fleeing_(status_group))
-  - [Petrified (status group)](https://bg3.wiki/wiki/Petrified_(status_group))
-  - [Stunned (status group)](https://bg3.wiki/wiki/Stunned_(status_group))
-  - [Prone (status group)](https://bg3.wiki/wiki/Prone_(status_group))
+- Aside from killing the Farslayer, the ritual can also be interrupted by [Silencing](silenced.md), [Stunning](stunned.md), or knocking him [Prone](prone.md). More generally, inflicting any condition from the following groups will also interrupt the ritual:
+  - [Incapacitated (status group)](technical/incapacitated-status-group.md)
+  - [Unconscious (status group)](technical/unconscious-status-group.md)
+  - [Frightened (status group)](technical/frightened-status-group.md)
+  - [Fleeing (status group)](technical/fleeing-status-group.md)
+  - [Petrified (status group)](technical/petrified-status-group.md)
+  - [Stunned (status group)](technical/stunned-status-group.md)
+  - [Prone (status group)](technical/prone-status-group.md)
 
 ## Sources of Ritual Chant: Bhaal's Power Word Kill
 
-- [Bhaal's Power Word Kill Ritual](https://bg3.wiki/wiki/Bhaal%27s_Power_Word_Kill_Ritual)
+- [Bhaal's Power Word Kill Ritual](../features/actions/bhaals-power-word-kill-ritual.md)
 
 ## Creatures with Ritual Chant: Bhaal's Power Word Kill
 
-- [Ghislev](https://bg3.wiki/wiki/Ghislev)
+- [Ghislev](../creatures/ghislev.md)
 
 ## Conditions with the same stack ID
 
@@ -68,9 +68,9 @@ LOW_BHAALTEMPLE_RITUALCHANNEL
 
 | Condition | Effects |
 |---|---|
-| [Bloody Favour](https://bg3.wiki/wiki/Bloody_Favour) | • Bhaal's Chosen will be granted a profane boon at the start of every turn. |
-| Ritual Chant: Bhaal's Power Word Kill | • As part of the challenge to enter the temple, the [Farslayer](https://bg3.wiki/wiki/Ghislev) has begun chanting. It can cast [Bhaal's Power Word Kill](https://bg3.wiki/wiki/Bhaal%27s_Power_Word_Kill_Ritual) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict. |
+| [Bloody Favour](bloody-favour.md) | • Bhaal's Chosen will be granted a profane boon at the start of every turn. |
+| Ritual Chant: Bhaal's Power Word Kill | • As part of the challenge to enter the temple, the [Farslayer](../creatures/ghislev.md) has begun chanting. It can cast [Bhaal's Power Word Kill](../features/actions/bhaals-power-word-kill-ritual.md) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict. |
 
 ## Brief preview
 
-Can cast [Bhaal's Power Word Kill](https://bg3.wiki/wiki/Bhaal%27s_Power_Word_Kill_Ritual) once its profane ritual ends.
+Can cast [Bhaal's Power Word Kill](../features/actions/bhaals-power-word-kill-ritual.md) once its profane ritual ends.

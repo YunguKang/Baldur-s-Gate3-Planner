@@ -34,7 +34,7 @@ UID
 
 ## Sources of Against All Odds
 
-- Succeed with a critical success against the final DC 99 [Ability Check](https://bg3.wiki/wiki/Ability_Check) in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) during the quest [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+- Succeed with a critical success against the final DC 99 [Ability Check](../core-rules/abilities.md) in the [Morphic Pool](../locations/morphic-pool.md) during the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 ## Notes
 
@@ -42,4 +42,4 @@ UID
 
 ## Creatures with Against All Odds
 
-- [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
+- [The Netherbrain](../creatures/the-netherbrain.md)

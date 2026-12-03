@@ -22,11 +22,11 @@ uids:
 
 # Aegis of the Absolute (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Aegis of the Absolute**
 
-- The Netherbrain is [Immune](https://bg3.wiki/wiki/Immune) to all types of damage it took in the previous round until the start of its next turn.
+- The Netherbrain is [Immune](../core-rules/resistances.md) to all types of damage it took in the previous round until the start of its next turn.
 
 ## Technical details
 
@@ -34,10 +34,10 @@ UID
 
 `ABSOLUTE_AEGIS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Aegis of the Absolute
 
-- [Aegis of the Absolute](https://bg3.wiki/wiki/Aegis_of_the_Absolute)
+- [Aegis of the Absolute](../spells/level-9/aegis-of-the-absolute.md)

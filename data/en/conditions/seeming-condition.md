@@ -50,7 +50,7 @@ uids:
 
 - Appearance is entirely changed.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -104,19 +104,19 @@ UIDs
 
 `SEEMING_HUMAN_STRONG_FEMALE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DISGUISE_SELF`
+[Stack ID](../core-rules/conditions.md): `DISGUISE_SELF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Disguise](https://bg3.wiki/wiki/SG_Disguise), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Disguise](technical/sg-disguise.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[Dispel Disguise](https://bg3.wiki/wiki/Dispel_Disguise) (Action)**: Dispel your disguise and revert to your original form.
+- **[Dispel Disguise](../features/actions/dispel-disguise.md) (Action)**: Dispel your disguise and revert to your original form.
 
-- **[Seeming](https://bg3.wiki/wiki/Adjust_Seeming) (Action)**: Select a different appearance.
+- **[Seeming](../features/actions/adjust-seeming.md) (Action)**: Select a different appearance.
 
 ## Sources of Seeming
 
-- [Seeming](https://bg3.wiki/wiki/Seeming)
+- [Seeming](../spells/level-5/seeming.md)
 
 ## Conditions with the same stack ID
 
@@ -130,6 +130,6 @@ DISGUISE_SELF
 
 | Condition | Effects |
 |---|---|
-| [Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition)) | • Appearance is entirely changed. |
-| [Infiltration Expertise](https://bg3.wiki/wiki/Infiltration_Expertise_(condition)) | • Appearance is entirely changed. |
+| [Disguise Self](disguise-self-condition.md) | • Appearance is entirely changed. |
+| [Infiltration Expertise](infiltration-expertise-condition.md) | • Appearance is entirely changed. |
 | Seeming | • Appearance is entirely changed. |

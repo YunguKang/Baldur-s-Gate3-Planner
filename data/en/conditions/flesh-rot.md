@@ -28,11 +28,11 @@ uids:
 **Flesh Rot**
 
 - Flesh is decaying.
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using Charisma.
-- [Vulnerable](https://bg3.wiki/wiki/Damage_Types) to all damage.
-- [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to remove condition when the duration ends, otherwise it is reapplied.
+- [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using Charisma.
+- [Vulnerable](../core-rules/damage.md) to all damage.
+- [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to remove condition when the duration ends, otherwise it is reapplied.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -40,11 +40,11 @@ UID
 
 `HAG_FLESHROT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_FLESHROT`
+[Stack ID](../core-rules/conditions.md): `HAG_FLESHROT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Flesh Rot
 
@@ -52,18 +52,18 @@ UID
 
 Duration: 25 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 15)
 
 - Flesh is decaying.
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using Charisma.
-- [Vulnerable](https://bg3.wiki/wiki/Damage_Types) to all damage.
-- [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to remove condition when the duration ends, otherwise it is reapplied.
+- [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using Charisma.
+- [Vulnerable](../core-rules/damage.md) to all damage.
+- [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to remove condition when the duration ends, otherwise it is reapplied.
 
 ## Notes
 
-- Can be ended early by anything that cures a [Disease](https://bg3.wiki/wiki/Diseased), such as [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration), [Lay on Hands](https://bg3.wiki/wiki/Lay_on_Hands), or [Potion of Vitality](https://bg3.wiki/wiki/Potion_of_Vitality).
+- Can be ended early by anything that cures a [Disease](https://bg3.wiki/wiki/Diseased), such as [Lesser Restoration](../spells/level-2/lesser-restoration.md), [Lay on Hands](../features/actions/lay-on-hands.md), or [Potion of Vitality](../items/consumables/potion-of-vitality.md).
 
 ## Sources of Flesh Rot
 
 - Flesh Rot
-- [Rotting](https://bg3.wiki/wiki/Rotting)
+- [Rotting](rotting.md)

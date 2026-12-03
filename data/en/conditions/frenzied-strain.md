@@ -24,8 +24,8 @@ uids:
 
 **Frenzied Strain**
 
-- Using [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) adds a stack of Frenzied Strain. The barbarian takes a **-1** penalty on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) for every stack.
-- All stacks are removed when [Frenzy](https://bg3.wiki/wiki/Frenzy) ends.
+- Using [Frenzied Strike](../features/actions/frenzied-strike.md) adds a stack of Frenzied Strain. The barbarian takes a **-1** penalty on [Attack Rolls](../core-rules/attacks.md) for every stack.
+- All stacks are removed when [Frenzy](../features/actions/frenzy.md) ends.
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `RAGE_FRENZY_BURNOUT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RAGE_FRENZY_BURNOUT`
+[Stack ID](../core-rules/conditions.md): `RAGE_FRENZY_BURNOUT`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [FreezeDuration](https://bg3.wiki/wiki/Status_properties/FreezeDuration), [MultiplyEffectsByDuration](https://bg3.wiki/wiki/Status_properties/MultiplyEffectsByDuration)
+[More properties](../core-rules/conditions.md): [FreezeDuration](technical/status-properties-freezeduration.md), [MultiplyEffectsByDuration](technical/status-properties-multiplyeffectsbyduration.md)
 
 ## Notes
 
@@ -46,4 +46,4 @@ UID
 
 ## Sources of Frenzied Strain
 
-- [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike)
+- [Frenzied Strike](../features/actions/frenzied-strike.md)

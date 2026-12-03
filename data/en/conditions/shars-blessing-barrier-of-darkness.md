@@ -24,7 +24,7 @@ uids:
 
 **Shar's Blessing: Barrier of Darkness**
 
-- You have an [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while in darkness or dim light.
+- You have an [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) while in darkness or dim light.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_SHA_SHAR_BLESSING_SAVING_THROW_ADVANTAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHA_SHAR_BLESSING_SAVING_THROW_ADVANTAGE`
+[Stack ID](../core-rules/conditions.md): `MAG_SHA_SHAR_BLESSING_SAVING_THROW_ADVANTAGE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Shar's Blessing: Barrier of Darkness
 
-- [Shar's Blessing](https://bg3.wiki/wiki/Shar%27s_Blessing)
+- [Shar's Blessing](../features/passive/shars-blessing.md)

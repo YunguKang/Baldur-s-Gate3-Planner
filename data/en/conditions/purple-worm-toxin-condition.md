@@ -23,9 +23,9 @@ uids:
 
 **Purple Worm Toxin**
 
-- Affected entity takes 1d10 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Affected entity takes 1d10 [Poison](../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `ALCH_TOXIN_PURPLEWORM_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Purple Worm Toxin
 
-- [Purple Worm Poison](https://bg3.wiki/wiki/Purple_Worm_Poison)
-- [Coated in Purple Worm Toxin](https://bg3.wiki/wiki/Coated_in_Purple_Worm_Toxin)
+- [Purple Worm Poison](../core-rules/surfaces/purple-worm-poison.md)
+- [Coated in Purple Worm Toxin](coated-in-purple-worm-toxin.md)

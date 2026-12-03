@@ -26,7 +26,7 @@ uids:
 **Refreshed**
 
 - Suddenly feeling a lot better.
-- Removes [Feverish](https://bg3.wiki/wiki/Feverish), [Filth Fever](https://bg3.wiki/wiki/Filth_Fever_(condition)), [Rotting](https://bg3.wiki/wiki/Rotting), and [Flesh Rot](https://bg3.wiki/wiki/Flesh_Rot).
+- Removes [Feverish](feverish.md), [Filth Fever](filth-fever-condition.md), [Rotting](rotting.md), and [Flesh Rot](flesh-rot.md).
 
 ## Technical details
 
@@ -36,4 +36,4 @@ UID
 
 ## Sources of Refreshed
 
-- [Succulent Pear](https://bg3.wiki/wiki/Succulent_Pear)
+- [Succulent Pear](../items/consumables/succulent-pear.md)

@@ -24,7 +24,7 @@ uids:
 
 **Stealthier**
 
-- As long as affected entity remains obscured, it has a +3 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) Checks.
+- As long as affected entity remains obscured, it has a +3 bonus to [Stealth](../core-rules/skills/stealth.md) Checks.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_SHADOW_OBSCURITY_STEALTH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHADOW_OBSCURITY_STEALTH`
+[Stack ID](../core-rules/conditions.md): `MAG_SHADOW_OBSCURITY_STEALTH`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Stealthier
 
-- [Stealthier](https://bg3.wiki/wiki/Stealthier)
+- [Stealthier](../features/passive/stealthier.md)

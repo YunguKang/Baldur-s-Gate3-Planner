@@ -24,7 +24,7 @@ uids:
 **Savage Howl**
 
 - Movement Speed increased by 5 m (17 ft).
-- Gains 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points)
+- Gains 20 [temporary hit points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `PACK_HOWL_WOLF_DIRE_NPC`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Savage Howl
 
-- [Savage Howl](https://bg3.wiki/wiki/Savage_Howl)
+- [Savage Howl](../features/actions/savage-howl.md)

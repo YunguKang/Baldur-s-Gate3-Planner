@@ -24,25 +24,25 @@ uids:
 
 **Tharchiate Withering**
 
-- Your [Constitution](https://bg3.wiki/wiki/Constitution) score is reduced by 5 while cursed by [The Tharchiate Codex's](https://bg3.wiki/wiki/The_Tharchiate_Codex) warped arcana.
+- Your [Constitution](../core-rules/abilities/constitution.md) score is reduced by 5 while cursed by [The Tharchiate Codex's](../items/books/the-tharchiate-codex.md) warped arcana.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CURSEDTOME_THARCHIATE_CODEX`
+[Stack ID](../core-rules/conditions.md): `CURSEDTOME_THARCHIATE_CODEX`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Curable via [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
-- Once cured, and after each [Long Rest](https://bg3.wiki/wiki/Long_Rest) thereafter, this condition is replaced by [Tharchiate Vigour](https://bg3.wiki/wiki/Tharchiate_Vigour).
-- Can be negated by equipping [Amulet of Greater Health](https://bg3.wiki/wiki/Amulet_of_Greater_Health) which sets your [Constitution](https://bg3.wiki/wiki/Constitution) score to 23 despite the effect of the curse. This amulet allows you to keep the curse and continue to sport the aesthetics of the curse from its accompanying sickly green aura without the health penalty.
-  - [The Fiend](https://bg3.wiki/wiki/The_Fiend) Warlocks especially might prefer the aesthetics of the curse over [Tharchiate Vigour](https://bg3.wiki/wiki/Tharchiate_Vigour) considering [Dark One's Blessing](https://bg3.wiki/wiki/Dark_One%27s_Blessing) by this stage of the game provides comparable [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points) from every kill.
+- Curable via [Remove Curse](../spells/level-3/remove-curse.md).
+- Once cured, and after each [Long Rest](../core-rules/resting.md) thereafter, this condition is replaced by [Tharchiate Vigour](tharchiate-vigour.md).
+- Can be negated by equipping [Amulet of Greater Health](../equipment/amulets/amulet-of-greater-health.md) which sets your [Constitution](../core-rules/abilities/constitution.md) score to 23 despite the effect of the curse. This amulet allows you to keep the curse and continue to sport the aesthetics of the curse from its accompanying sickly green aura without the health penalty.
+  - [The Fiend](../classes/subclasses/the-fiend.md) Warlocks especially might prefer the aesthetics of the curse over [Tharchiate Vigour](tharchiate-vigour.md) considering [Dark One's Blessing](../features/passive/dark-ones-blessing.md) by this stage of the game provides comparable [Temporary Hit Points](../core-rules/hit-points.md) from every kill.
 
 ## Sources of Tharchiate Withering
 
-- [The Tharchiate Codex](https://bg3.wiki/wiki/The_Tharchiate_Codex)
+- [The Tharchiate Codex](../items/books/the-tharchiate-codex.md)

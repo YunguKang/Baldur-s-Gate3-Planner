@@ -25,15 +25,15 @@ uids:
 
 **Displace**
 
-- Creatures suffering Falling damage as a result of your actions take an additional 1d8 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- Creatures suffering Falling damage as a result of your actions take an additional 1d8 [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TAD_DISPLACE`
+[Stack ID](../core-rules/conditions.md): `TAD_DISPLACE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Notes
 
@@ -41,4 +41,4 @@ uids:
 
 ## Sources of Displace
 
-- [Displace](https://bg3.wiki/wiki/Displace)
+- [Displace](../features/illithid-powers/displace.md)

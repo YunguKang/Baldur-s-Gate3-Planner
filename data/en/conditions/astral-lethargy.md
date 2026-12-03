@@ -30,7 +30,7 @@ uids:
 
 **Astral Lethargy**
 
-- [Stunned](https://bg3.wiki/wiki/Stunned) for a turn after after being hit by blast of energy.
+- [Stunned](stunned.md) for a turn after after being hit by blast of energy.
 
 ## Technical details
 
@@ -38,8 +38,8 @@ UID
 
 `ASTRAL_DEBUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASTRAL_DEBUFF`
+[Stack ID](../core-rules/conditions.md): `ASTRAL_DEBUFF`
 
 ## Bugs
 
-- Description is inaccurate, this condition only reduces [movement speed](https://bg3.wiki/wiki/Movement_speed) by 2m.
+- Description is inaccurate, this condition only reduces [movement speed](../core-rules/resources.md) by 2m.

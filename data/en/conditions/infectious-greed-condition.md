@@ -25,8 +25,8 @@ uids:
 
 **Infectious Greed**
 
-- Hungry for Mammon's favour, the affected entity's attacks deal an additional 6d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage in the presence of [Helsik](https://bg3.wiki/wiki/Helsik).
-- In addition, it has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against targets marked by [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)).
+- Hungry for Mammon's favour, the affected entity's attacks deal an additional 6d6 [Piercing](../core-rules/damage-types/piercing.md) damage in the presence of [Helsik](../creatures/helsik.md).
+- In addition, it has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against targets marked by [Promise of Wealth](promise-of-wealth-condition.md).
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 `LOW_DEVILSFEE_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_DEVILSFEE_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_DEVILSFEE_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 7
+[Stack priority](../core-rules/conditions.md): 7
 
 ## Sources of Infectious Greed
 
-- [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed)
+- [Infectious Greed](../features/passive/infectious-greed.md)
 
 ## Conditions with the same stack ID
 
@@ -56,5 +56,5 @@ LOW_DEVILSFEE_AURA
 
 | Condition | Effects |
 |---|---|
-| Infectious Greed | • Hungry for Mammon's favour, the affected entity's attacks deal an additional 6d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage in the presence of [Helsik](https://bg3.wiki/wiki/Helsik).<br>• In addition, it has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against targets marked by [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)). |
-| [Promise of Wealth](https://bg3.wiki/wiki/Promise_of_Wealth_(condition)) | • Affected entity has been marked as wealthy by a follower of Mammon. Creatures with Infectious Greed have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it. |
+| Infectious Greed | • Hungry for Mammon's favour, the affected entity's attacks deal an additional 6d6 [Piercing](../core-rules/damage-types/piercing.md) damage in the presence of [Helsik](../creatures/helsik.md).<br>• In addition, it has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against targets marked by [Promise of Wealth](promise-of-wealth-condition.md). |
+| [Promise of Wealth](promise-of-wealth-condition.md) | • Affected entity has been marked as wealthy by a follower of Mammon. Creatures with Infectious Greed have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against it. |

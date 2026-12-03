@@ -23,7 +23,7 @@ uids:
 
 **Aura of Conquest**
 
-- [Frightened](https://bg3.wiki/wiki/Frightened) enemies within 3 m (10 ft) take 5 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn.
+- [Frightened](frightened.md) enemies within 3 m (10 ft) take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
 
 ## Technical details
 
@@ -31,24 +31,24 @@ UID
 
 `LOW_GITHYANKIPALADIN_AURAOFCONQUEST`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Conquered
 
-**[Conquered](https://bg3.wiki/wiki/Conquered)**
+**[Conquered](conquered.md)**
 
 Radius: 3 m (10 ft)
 
-- If [Frightened](https://bg3.wiki/wiki/Frightened), affected entity takes 5 [Psychic](https://bg3.wiki/wiki/Psychic) damage when starting its turn within 3 m (10 ft) of the spellcaster.
+- If [Frightened](frightened.md), affected entity takes 5 [Psychic](../core-rules/damage-types/psychic.md) damage when starting its turn within 3 m (10 ft) of the spellcaster.
 
 ## Creatures with Aura of Conquest
 
-- [Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- [Har'rak](../creatures/harrak.md)
 
 ## Brief preview
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(condition)) enemies within 3m / 10ft take 5 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn.
+[Frightened](frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.

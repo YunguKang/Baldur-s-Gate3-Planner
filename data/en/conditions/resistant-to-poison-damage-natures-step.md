@@ -22,7 +22,7 @@ uids:
 
 # Resistant to Poison Damage (Nature's Step)
 
-> See also: [Resistant to Poison Damage](https://bg3.wiki/wiki/Resistant_to_Poison_Damage)
+> See also: [Resistant to Poison Damage](resistant-to-poison-damage.md)
 
 **Resistant to Poison Damage**
 
@@ -34,14 +34,14 @@ UID
 
 `NATURES_STEP_RESISTANCE_DRYAD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `NATURES_STEP_RESISTANCE_DRYAD`
+[Stack ID](../core-rules/conditions.md): `NATURES_STEP_RESISTANCE_DRYAD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-- This is not listed in the description, but it also gives immunity to [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)), [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)), and [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)).
+- This is not listed in the description, but it also gives immunity to [Paralyzed](technical/paralyzed-status-group.md), [Restrained](technical/restrained-status-group.md), and [Difficult Terrain](technical/difficult-terrain-status-group.md).
 
 ## Sources of Resistant to Poison Damage
 
-- [Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step_(condition))
+- [Nature's Step](natures-step-condition.md)

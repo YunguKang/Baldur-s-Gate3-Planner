@@ -26,51 +26,51 @@ uids:
 
 **Defensive Protocol: Bulwark**
 
-- While in this defensive state, the Steel Watcher becomes [Unyielding](https://bg3.wiki/wiki/Unyielding_Construct) and can use its [Repair Matrix](https://bg3.wiki/wiki/Repair_Matrix), [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles) and [Repelling Protocol](https://bg3.wiki/wiki/Repelling_Protocol).
-- Also grants 75 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
-- If the Steel Watcher loses these temporary hit points, he automatically uses [Terminate Bulwark Protocol](https://bg3.wiki/wiki/Terminate_Bulwark_Protocol) and loses this condition.
-- If hit by a [Flashblinder](https://bg3.wiki/wiki/Flashblinder), the Steel Watcher loses this condition.
+- While in this defensive state, the Steel Watcher becomes [Unyielding](unyielding-construct.md) and can use its [Repair Matrix](repair-matrix.md), [Hellfire Missiles](../features/actions/hellfire-missiles.md) and [Repelling Protocol](../features/actions/repelling-protocol.md).
+- Also grants 75 [temporary hit points](../core-rules/hit-points.md).
+- If the Steel Watcher loses these temporary hit points, he automatically uses [Terminate Bulwark Protocol](../features/actions/terminate-bulwark-protocol.md) and loses this condition.
+- If hit by a [Flashblinder](../items/consumables/flashblinder.md), the Steel Watcher loses this condition.
 
 ### Honour mode
 
-- Grants 200 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) instead of 75.
-- [Unyielding Construct](https://bg3.wiki/wiki/Unyielding_Construct) damage threshold increased from 15 to 40.
+- Grants 200 [temporary hit points](../core-rules/hit-points.md) instead of 75.
+- [Unyielding Construct](unyielding-construct.md) damage threshold increased from 15 to 40.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BULWARK_MODE`
+[Stack ID](../core-rules/conditions.md): `BULWARK_MODE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [UnavailableInActiveRoll](https://bg3.wiki/wiki/Status_properties/UnavailableInActiveRoll)
+[More properties](../core-rules/conditions.md): [UnavailableInActiveRoll](technical/status-properties-unavailableinactiveroll.md)
 
 ## Grants:
 
-- **[Repelling Protocol](https://bg3.wiki/wiki/Repelling_Protocol) (Bonus Action)**: Expel a wave of force to push assailants back 8 m (27 ft) and knock them [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Repelling Protocol](../features/actions/repelling-protocol.md) (Bonus Action)**: Expel a wave of force to push assailants back 8 m (27 ft) and knock them [Prone](prone.md).
 
-- **[Targeting Protocol: Hellfire Missiles](https://bg3.wiki/wiki/Targeting_Protocol:_Hellfire_Missiles) (Action)**: Prime and aim your [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles) at a target to fire on your next turn. (Recharge: Per turn.)
+- **[Targeting Protocol: Hellfire Missiles](../features/actions/targeting-protocol-hellfire-missiles.md) (Action)**: Prime and aim your [Hellfire Missiles](../features/actions/hellfire-missiles.md) at a target to fire on your next turn. (Recharge: Per turn.)
 
 ## Condition: Unyielding Construct
 
-**[Unyielding Construct](https://bg3.wiki/wiki/Unyielding_Construct)**
+**[Unyielding Construct](unyielding-construct.md)**
 
 - Only an attack dealing at least 15 damage can harm this Steel Watcher.
 
 ## Condition: Repair Matrix
 
-**[Repair Matrix](https://bg3.wiki/wiki/Repair_Matrix)**
+**[Repair Matrix](repair-matrix.md)**
 
-- At the start of its turn, restorative servos heal this Steel Watcher for 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- At the start of its turn, restorative servos heal this Steel Watcher for 3d8 [Hit Points](../core-rules/hit-points.md).
 
 ## Notes
 
-- While active, this condition blocks [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) and [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- While active, this condition blocks [Movement Speed](../core-rules/resources.md) and [Reactions](../core-rules/resources.md).
 
 ## Sources of Defensive Protocol: Bulwark
 
-- [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark)
+- [Defensive Protocol: Bulwark](../features/actions/defensive-protocol-bulwark.md)
 
 ## Conditions with the same stack ID
 
@@ -84,5 +84,5 @@ BULWARK_MODE
 
 | Condition | Effects |
 |---|---|
-| Defensive Protocol: Bulwark | • While in this defensive state, the Steel Watcher becomes [Unyielding](https://bg3.wiki/wiki/Unyielding_Construct) and can use its [Repair Matrix](https://bg3.wiki/wiki/Repair_Matrix), [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles) and [Repelling Protocol](https://bg3.wiki/wiki/Repelling_Protocol).<br>• Also grants 75 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).<br>• If the Steel Watcher loses these temporary hit points, he automatically uses [Terminate Bulwark Protocol](https://bg3.wiki/wiki/Terminate_Bulwark_Protocol) and loses this condition.<br>• If hit by a [Flashblinder](https://bg3.wiki/wiki/Flashblinder), the Steel Watcher loses this condition. |
-| [Detonation Impending!](https://bg3.wiki/wiki/Detonation_Impending!) | • This Steel Watcher is preparing to [Self-Detonate](https://bg3.wiki/wiki/Self-Detonate). |
+| Defensive Protocol: Bulwark | • While in this defensive state, the Steel Watcher becomes [Unyielding](unyielding-construct.md) and can use its [Repair Matrix](repair-matrix.md), [Hellfire Missiles](../features/actions/hellfire-missiles.md) and [Repelling Protocol](../features/actions/repelling-protocol.md).<br>• Also grants 75 [temporary hit points](../core-rules/hit-points.md).<br>• If the Steel Watcher loses these temporary hit points, he automatically uses [Terminate Bulwark Protocol](../features/actions/terminate-bulwark-protocol.md) and loses this condition.<br>• If hit by a [Flashblinder](../items/consumables/flashblinder.md), the Steel Watcher loses this condition. |
+| [Detonation Impending!](detonation-impending.md) | • This Steel Watcher is preparing to [Self-Detonate](../features/actions/self-detonate.md). |

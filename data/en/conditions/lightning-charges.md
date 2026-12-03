@@ -59,8 +59,8 @@ UID
 
 ## Sources of Lightning Charges
 
-- [Crackling with Kereska's Lightning](https://bg3.wiki/wiki/Crackling_with_Kereska's_Lightning)
-- [Conductive Strikes](https://bg3.wiki/wiki/Conductive_Strikes)
+- [Crackling with Kereska's Lightning](crackling-with-kereskas-lightning.md)
+- [Conductive Strikes](../features/passive/conductive-strikes.md)
 - [Electric Blood](../features/passive/electric-blood.md)
 - [Electric Veins](../features/passive/electric-veins.md)
 - [Speedy Sparks](../features/passive/speedy-sparks.md)

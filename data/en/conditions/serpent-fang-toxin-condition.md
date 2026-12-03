@@ -23,9 +23,9 @@ uids:
 
 **Serpent Fang Toxin**
 
-- Affected entity takes 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Affected entity takes 1d6 [Poison](../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `ALCH_TOXIN_SERPENTVENOM_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Serpent Fang Toxin
 
-- [Serpent Venom](https://bg3.wiki/wiki/Serpent_Venom)
-- [Coated in Serpent Venom Toxin](https://bg3.wiki/wiki/Coated_in_Serpent_Venom_Toxin)
+- [Serpent Venom](../core-rules/surfaces/serpent-venom.md)
+- [Coated in Serpent Venom Toxin](coated-in-serpent-venom-toxin.md)

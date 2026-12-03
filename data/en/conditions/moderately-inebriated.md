@@ -26,7 +26,7 @@ uids:
 **Moderately Inebriated**
 
 - Each sip of his special brew makes Thisobald more intoxicated.
-- He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps.
+- He has [Disadvantage](../core-rules/advantage.md) on Charisma and Dexterity [Checks](../core-rules/abilities.md), and has started hallucinating imps.
 
 ## Technical details
 
@@ -34,22 +34,22 @@ UID
 
 `TWN_DISTILLERY_DRUNK_01`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_DRUNK_STATUS`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_DRUNK_STATUS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
+[Status groups](../core-rules/status-groups.md): [SG_Drunk](technical/sg-drunk.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Moderately Inebriated
 
-- [Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation)
-- [Electrified Regurgitation](https://bg3.wiki/wiki/Electrified_Regurgitation)
-- [Fiery Regurgitation](https://bg3.wiki/wiki/Fiery_Regurgitation)
-- [Icy Regurgitation](https://bg3.wiki/wiki/Icy_Regurgitation)
-- [Rotting Regurgitation](https://bg3.wiki/wiki/Rotting_Regurgitation)
-- [Venomous Regurgitation](https://bg3.wiki/wiki/Venomous_Regurgitation)
+- [Acidic Regurgitation](../features/actions/acidic-regurgitation.md)
+- [Electrified Regurgitation](../features/actions/electrified-regurgitation.md)
+- [Fiery Regurgitation](../features/actions/fiery-regurgitation.md)
+- [Icy Regurgitation](../features/actions/icy-regurgitation.md)
+- [Rotting Regurgitation](../features/actions/rotting-regurgitation.md)
+- [Venomous Regurgitation](../features/actions/venomous-regurgitation.md)
 
 ## Conditions with the same stack ID
 
@@ -63,6 +63,6 @@ TWN_DISTILLERY_DRUNK_STATUS
 
 | Condition | Effects |
 |---|---|
-| [Blacked Out](https://bg3.wiki/wiki/Blacked_Out) | • Thisobald has overindulged in his own brew. He has a -5 penalty to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Slashing, Piercing, Bludgeoning and Thunder Damage. |
-| Moderately Inebriated | • Each sip of his special brew makes Thisobald more intoxicated.<br>• He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and has started hallucinating imps. |
-| [Profoundly Intoxicated](https://bg3.wiki/wiki/Profoundly_Intoxicated) | • Thisobald is on the verge of passing out from his heavy drinking.<br>• He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Dexterity [Checks](https://bg3.wiki/wiki/Ability_Check), and his hallucinations continue. |
+| [Blacked Out](blacked-out.md) | • Thisobald has overindulged in his own brew. He has a -5 penalty to [Armour Class](../core-rules/armour-class.md) and is [Vulnerable](../core-rules/resistances.md) to Slashing, Piercing, Bludgeoning and Thunder Damage. |
+| Moderately Inebriated | • Each sip of his special brew makes Thisobald more intoxicated.<br>• He has [Disadvantage](../core-rules/advantage.md) on Charisma and Dexterity [Checks](../core-rules/abilities.md), and has started hallucinating imps. |
+| [Profoundly Intoxicated](profoundly-intoxicated.md) | • Thisobald is on the verge of passing out from his heavy drinking.<br>• He has [Disadvantage](../core-rules/advantage.md) on Charisma and Dexterity [Checks](../core-rules/abilities.md), and his hallucinations continue. |

@@ -23,8 +23,8 @@ uids:
 
 **Houndmaster's Prey**
 
-- Affected entity receives -3 to its [Armour Class](https://bg3.wiki/wiki/Armour_Class)
-- When a Houndmaster's dog ([Zina](https://bg3.wiki/wiki/Zina), [Gordis](https://bg3.wiki/wiki/Gordis), [Rocky](https://bg3.wiki/wiki/Rocky)) hits the target, it gains [Prey Essence](https://bg3.wiki/wiki/Prey_Essence), gaining 30 [Temporary Hit Points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Affected entity receives -3 to its [Armour Class](../core-rules/armour-class.md)
+- When a Houndmaster's dog ([Zina](../creatures/zina.md), [Gordis](../creatures/gordis.md), [Rocky](../creatures/rocky.md)) hits the target, it gains [Prey Essence](prey-essence.md), gaining 30 [Temporary Hit Points](../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `LOW_HOUNDMASTER_HOUNDMASTERSMARK`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Houndmaster's Prey
 
-- [Houndmaster's Mark](https://bg3.wiki/wiki/Houndmaster%27s_Mark)
+- [Houndmaster's Mark](../features/actions/houndmasters-mark.md)

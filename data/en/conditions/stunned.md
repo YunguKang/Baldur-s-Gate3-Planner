@@ -35,7 +35,7 @@ UID
 
 `STUNNED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -43,22 +43,22 @@ UID
 
 ## Sources of Stunned
 
-- [Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield)
+- [Volatile Shield](volatile-shield.md)
 - [Imperial Retaliation](../features/passive/imperial-retaliation.md)
 - [Overcharge](../features/passive/overcharge.md)
-- [Slimy Doom: Stunned](https://bg3.wiki/wiki/Slimy_Doom:_Stunned)
+- [Slimy Doom: Stunned](../features/passive/slimy-doom-stunned.md)
 - [Staff of the Ram](../features/passive/staff-of-the-ram-passive-feature.md)
 - [Augmented Shield of Thralls](../features/illithid-powers/augmented-shield-of-thralls.md)
-- [Awaken Crawling Claws](https://bg3.wiki/wiki/Awaken_Crawling_Claws)
+- [Awaken Crawling Claws](../features/actions/awaken-crawling-claws.md)
 - [Devour Intellect](../features/actions/devour-intellect.md)
-- [Electrified Regurgitation](https://bg3.wiki/wiki/Electrified_Regurgitation)
+- [Electrified Regurgitation](../features/actions/electrified-regurgitation.md)
 - [Mind Blast](../features/illithid-powers/mind-blast.md)
 - [Shield of Thralls](../features/illithid-powers/shield-of-thralls.md)
-- [Static Overdrive](https://bg3.wiki/wiki/Static_Overdrive)
-- [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze)
+- [Static Overdrive](../features/actions/static-overdrive.md)
+- [Stunning Gaze](../features/actions/stunning-gaze.md)
 - [Stunning Strike (Melee)](../features/actions/stunning-strike-melee.md)
 - [Stunning Strike (Unarmed)](../features/actions/stunning-strike-unarmed.md)
 - [Tentacle Whip (Full-illithid)](../features/actions/tentacle-whip-full-illithid.md)
-- [Tentacle Whip (Mind Flayer)](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer))
+- [Tentacle Whip (Mind Flayer)](../features/actions/tentacle-whip-mind-flayer.md)
 - [Electrified Flail](../features/actions/electrified-flail.md)
 - [Soulbreaker](../features/actions/soulbreaker.md)

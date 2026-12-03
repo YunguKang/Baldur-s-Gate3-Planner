@@ -32,15 +32,15 @@ UID
 
 `KAI`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `KAI`
+[Stack ID](../core-rules/conditions.md): `KAI`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Notes
 
-- [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) will gain this condition when [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal) dies.
+- [Sarevok Anchev](../creatures/sarevok-anchev.md) will gain this condition when [Echo of Abazigal](../creatures/echo-of-abazigal.md) dies.
 
 ## Sources of Martialling Cry
 
-- [Absorbed Essence: Abazigal](https://bg3.wiki/wiki/Absorbed_Essence:_Abazigal)
-- [Bhaalspawn Essence: Abazigal](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Abazigal)
+- [Absorbed Essence: Abazigal](absorbed-essence-abazigal.md)
+- [Bhaalspawn Essence: Abazigal](bhaalspawn-essence-abazigal.md)

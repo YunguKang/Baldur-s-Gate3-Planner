@@ -24,29 +24,29 @@ uids:
 
 **Death Ward**
 
-- The next time damage would reduce the affected entity to 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), it remains conscious with 1 Hit Point left.
+- The next time damage would reduce the affected entity to 0 [Hit Points](../core-rules/hit-points.md), it remains conscious with 1 Hit Point left.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEATH_WARD`
+[Stack ID](../core-rules/conditions.md): `DEATH_WARD`
 
 ## Sources of Death Ward
 
-- [Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms)
-- [Last Hope](https://bg3.wiki/wiki/Last_Hope)
-- [Death Ward](https://bg3.wiki/wiki/Death_Ward)
+- [Aegis Palms](../features/passive/aegis-palms.md)
+- [Last Hope](../features/passive/last-hope.md)
+- [Death Ward](../spells/level-4/death-ward.md)
 
 ## Creatures with Death Ward
 
-- [Adept of the Absolute](https://bg3.wiki/wiki/Adept_of_the_Absolute)
-- [Bel](https://bg3.wiki/wiki/Bel)
-- [Dorikel](https://bg3.wiki/wiki/Dorikel)
-- [Furek](https://bg3.wiki/wiki/Furek)
-- [Ghulen](https://bg3.wiki/wiki/Ghulen)
-- [Keris](https://bg3.wiki/wiki/Keris)
-- [Merim](https://bg3.wiki/wiki/Merim)
-- [Mola](https://bg3.wiki/wiki/Mola)
-- [Nola](https://bg3.wiki/wiki/Nola)
+- [Adept of the Absolute](../creatures/adept-of-the-absolute.md)
+- [Bel](../creatures/bel.md)
+- [Dorikel](../creatures/dorikel.md)
+- [Furek](../creatures/furek.md)
+- [Ghulen](../creatures/ghulen.md)
+- [Keris](../creatures/keris.md)
+- [Merim](../creatures/merim.md)
+- [Mola](../creatures/mola.md)
+- [Nola](../creatures/nola.md)
 
 ## Brief preview
 

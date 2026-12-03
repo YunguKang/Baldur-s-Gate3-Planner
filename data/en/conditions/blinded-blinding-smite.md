@@ -23,16 +23,16 @@ uids:
 
 # Blinded (Blinding Smite)
 
-> See also [Blinded](https://bg3.wiki/wiki/Blinded)
+> See also [Blinded](blinded.md)
 
 **Blinded**
 
-- The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 - Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).
-- Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- At the end of each turn, the affected creature makes a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). If successful, the condition is removed.
+- Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).
+- At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). If successful, the condition is removed.
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
+[Blinded](technical/blinded-status-group.md)
 
 ## Technical details
 
@@ -40,19 +40,19 @@ UID
 
 `BLINDING_SMITE_BLINDED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLINDED`
+[Stack ID](../core-rules/conditions.md): `BLINDED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Blind](https://bg3.wiki/wiki/Status_properties/Blind), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- Being Blinded has no effect on the range of [Throw](https://bg3.wiki/wiki/Throw) or any other action with the [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)) flag.
+- Being Blinded has no effect on the range of [Throw](../features/actions/throw.md) or any other action with the [IgnoreVisionBlock](../spells/technical/ignorevisionblock-spell-flag.md) flag.
 
 ## Sources of Blinded
 
-- [Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite)
+- [Blinding Smite](../spells/level-3/blinding-smite.md)
 
 ## Conditions with the same stack ID
 
@@ -66,6 +66,6 @@ BLINDED
 
 | Condition | Effects |
 |---|---|
-| Blinded | • The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• At the end of each turn, the affected creature makes a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). If successful, the condition is removed. |
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| [Blinded](https://bg3.wiki/wiki/Blinded) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
+| Blinded | • The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). If successful, the condition is removed. |
+| [Blinded](blinded-sunbeam.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |
+| [Blinded](blinded.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |

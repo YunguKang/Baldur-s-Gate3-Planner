@@ -24,7 +24,7 @@ uids:
 
 **Martial Exertion**
 
-- Affected entity has pushed past its physical limits, taking 6d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn to perform an additional attack per turn and to double its [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+- Affected entity has pushed past its physical limits, taking 6d6 [Piercing](../core-rules/damage-types/piercing.md) damage per turn to perform an additional attack per turn and to double its [movement speed](../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `MAG_MARTIAL_EXERTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MARTIAL_EXERTION`
+[Stack ID](../core-rules/conditions.md): `MAG_MARTIAL_EXERTION`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 20
+[Stack priority](../core-rules/conditions.md): 20
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Sources of Martial Exertion
 
-- [Martial Exertion](https://bg3.wiki/wiki/Martial_Exertion)
+- [Martial Exertion](../features/actions/martial-exertion.md)

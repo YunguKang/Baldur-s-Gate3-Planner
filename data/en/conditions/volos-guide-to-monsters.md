@@ -28,10 +28,10 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `END_ALLYBUFF_VOLO`
+[Stack ID](../core-rules/conditions.md): `END_ALLYBUFF_VOLO`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Volo's Guide to Monsters
 
-- This condition is granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), as a reward for completing [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo).
+- This condition is granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward for completing [Rescue Volo](../quests/rescue-volo.md).

@@ -25,9 +25,9 @@ uids:
 **Mist Form**
 
 - Transformed into a cloud of mist, now immune to all non-magical damage. This status is removed by sunlight.
-- Cannot take [reactions](https://bg3.wiki/wiki/Reaction).
+- Cannot take [reactions](../core-rules/resources.md).
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,25 +35,25 @@ UID
 
 `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_POLYMORPH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_POLYMORPH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Creature: Gaseous Form (creature)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../core-rules/abilities/strength.md) **10** | [DEX](../core-rules/abilities/dexterity.md) **10** | [CON](../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
-- **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
+- **[Dismiss Gaseous Form](../features/actions/dismiss-gaseous-form.md)**: Dismiss your gaseous shape and turn back into your original form.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## Notes
 
-- Blocks usage of the [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource. Other [Reactions](https://bg3.wiki/wiki/Reactions) that don't consume the resource are unaffected.
+- Blocks usage of the [Reaction](../core-rules/resources.md) resource. Other [Reactions](../core-rules/reactions.md) that don't consume the resource are unaffected.
 
 ## Sources of Mist Form
 
-- [Misty Escape (Cazador Szarr)](https://bg3.wiki/wiki/Misty_Escape_(Cazador_Szarr))
+- [Misty Escape (Cazador Szarr)](../features/actions/misty-escape-cazador-szarr.md)

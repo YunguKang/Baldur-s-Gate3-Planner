@@ -28,7 +28,7 @@ uids:
 
 **Magi's Infusion**
 
-- When you deal damage to a creature, it has a 1d4 penalty to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against your next spell.
+- When you deal damage to a creature, it has a 1d4 penalty to [Saving Throws](../core-rules/saving-throws.md) against your next spell.
 
 ## Technical details
 
@@ -36,8 +36,8 @@ UID
 
 `MAG_SPELLBLADE_AUGMENTATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SPELLBLADE_AUGMENTATION`
+[Stack ID](../core-rules/conditions.md): `MAG_SPELLBLADE_AUGMENTATION`
 
 ## Sources of Magi's Infusion
 
-- [Debilitating Infusion](https://bg3.wiki/wiki/Debilitating_Infusion)
+- [Debilitating Infusion](../spells/level-0/debilitating-infusion.md)

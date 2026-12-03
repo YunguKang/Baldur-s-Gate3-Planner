@@ -24,7 +24,7 @@ uids:
 
 **Shar's Embrace**
 
-- You cannot move or escape while locked in the [Dark Lady's](https://bg3.wiki/wiki/Shar) clutches.
+- You cannot move or escape while locked in the [Dark Lady's](../creatures/shar.md) clutches.
 
 ## Technical details
 

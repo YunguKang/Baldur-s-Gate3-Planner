@@ -26,12 +26,12 @@ uids:
 
 - The Sovereign's spores have infused the vocal cords, instilling fear and doubt in any who listens.
 
-- Has a +2 bonus on [Intimidation](https://bg3.wiki/wiki/Intimidation) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has a +2 bonus on [Intimidation](../core-rules/skills/intimidation.md) [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_MYCONIDAMULET_EVIL`
+[Stack ID](../core-rules/conditions.md): `UND_MYCONIDAMULET_EVIL`
 
 ## Sources of Tyrant Tongue
 
-- [Tyrant Tongue](https://bg3.wiki/wiki/Tyrant_Tongue)
+- [Tyrant Tongue](../features/actions/tyrant-tongue.md)

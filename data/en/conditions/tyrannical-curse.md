@@ -22,13 +22,13 @@ uids:
 
 # Tyrannical Curse
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Tyrannical Curse**
 
-- Bane's fist will fall at the end of the affected entity's next turn unless the curse is removed, dealing 20d10 [Force](https://bg3.wiki/wiki/Force) to the target area and giving nearby Banites [Tyrant's Edict](https://bg3.wiki/wiki/Tyrant%27s_Edict).
+- Bane's fist will fall at the end of the affected entity's next turn unless the curse is removed, dealing 20d10 [Force](../core-rules/damage-types/force.md) to the target area and giving nearby Banites [Tyrant's Edict](tyrants-edict.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -36,23 +36,23 @@ UID
 
 `WYR_DIVINEBECKONING_GORTASH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Tyrant's Edict
 
-**[Tyrant's Edict](https://bg3.wiki/wiki/Tyrant%27s_Edict)**
+**[Tyrant's Edict](tyrants-edict.md)**
 
 Duration: 1 turn
 
-- Bane is granting this creature an additional action and [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls.
+- Bane is granting this creature an additional action and [Advantage](../core-rules/advantage.md) on attack rolls.
 
 ## Notes
 
-- This condition does *not* automatically clear when [Gortash](https://bg3.wiki/wiki/Enver_Gortash) is defeated or combat ends.
-- Tyrannical Curse can be reflected using [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia%27s_Walking_Fortress) with [Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell).
+- This condition does *not* automatically clear when [Gortash](../creatures/enver-gortash.md) is defeated or combat ends.
+- Tyrannical Curse can be reflected using [Viconia's Walking Fortress](../equipment/shields/viconias-walking-fortress.md) with [Reflective Shell](../features/actions/reflective-shell.md).
 
 ## Sources of Tyrannical Curse
 
-- [Tyrannical Branding](https://bg3.wiki/wiki/Tyrannical_Branding)
+- [Tyrannical Branding](../features/actions/tyrannical-branding.md)

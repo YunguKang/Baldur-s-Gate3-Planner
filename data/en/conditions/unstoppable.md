@@ -29,43 +29,43 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEATHSHEAD_UNSTOPPABLE`
+[Stack ID](../core-rules/conditions.md): `DEATHSHEAD_UNSTOPPABLE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
 - For weapon attacks, most sources of additional damage do not consume additional charges of Unstoppable, even when appearing separately in the combat log.
 - Some effects can consume one charge of Unstoppable *in addition* to the attack or spell that caused said effects. The list is non-exhaustive.
-  - [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion) (when ignited)
-  - [Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak)
-  - [Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee))
-- Every [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) projectile counts as a separate attack and therefore takes one charge of Unstoppable for each projectile. Upcasting Magic Missile can effectively remove all charges of Unstoppable from an enemy in one turn.
+  - [Oil of Combustion](../items/consumables/oil-of-combustion.md) (when ignited)
+  - [Cull the Weak](../features/illithid-powers/cull-the-weak.md)
+  - [Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md)
+- Every [Magic Missile](../spells/level-1/magic-missile.md) projectile counts as a separate attack and therefore takes one charge of Unstoppable for each projectile. Upcasting Magic Missile can effectively remove all charges of Unstoppable from an enemy in one turn.
 
 ## Sources of Unstoppable
 
-- [Murder Hungry](https://bg3.wiki/wiki/Murder_Hungry)
-- [Boon of the Unstoppable](https://bg3.wiki/wiki/Boon_of_the_Unstoppable)
+- [Murder Hungry](../features/passive/murder-hungry.md)
+- [Boon of the Unstoppable](../features/actions/boon-of-the-unstoppable.md)
 
 ## Creatures with Unstoppable
 
-- [Blythe](https://bg3.wiki/wiki/Blythe)
-- [Cirian](https://bg3.wiki/wiki/Cirian)
-- [Death's Head of Bhaal](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal)
-- [Derysia](https://bg3.wiki/wiki/Derysia)
-- [Eni](https://bg3.wiki/wiki/Eni)
-- [Feona](https://bg3.wiki/wiki/Feona)
-- [Fustian](https://bg3.wiki/wiki/Fustian)
-- [Ghislev](https://bg3.wiki/wiki/Ghislev)
-- [Glyria](https://bg3.wiki/wiki/Glyria)
-- [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge)
-- [Luke](https://bg3.wiki/wiki/Luke)
-- [M'alice](https://bg3.wiki/wiki/M%27alice)
-- [Mitchia](https://bg3.wiki/wiki/Mitchia)
-- [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz)
-- [Orin](https://bg3.wiki/wiki/Orin)
-- [Rycke](https://bg3.wiki/wiki/Rycke)
-- [Spaulder](https://bg3.wiki/wiki/Spaulder)
+- [Blythe](../creatures/blythe.md)
+- [Cirian](../creatures/cirian.md)
+- [Death's Head of Bhaal](../creatures/deaths-head-of-bhaal.md)
+- [Derysia](../creatures/derysia.md)
+- [Eni](../creatures/eni.md)
+- [Feona](../creatures/feona.md)
+- [Fustian](../creatures/fustian.md)
+- [Ghislev](../creatures/ghislev.md)
+- [Glyria](../creatures/glyria.md)
+- [Kevo Phogge](../creatures/kevo-phogge.md)
+- [Luke](../creatures/luke.md)
+- [M'alice](../creatures/malice.md)
+- [Mitchia](../creatures/mitchia.md)
+- [Nov Shmoz](../creatures/nov-shmoz.md)
+- [Orin](../creatures/orin.md)
+- [Rycke](../creatures/rycke.md)
+- [Spaulder](../creatures/spaulder.md)
 
 ## Brief preview
 

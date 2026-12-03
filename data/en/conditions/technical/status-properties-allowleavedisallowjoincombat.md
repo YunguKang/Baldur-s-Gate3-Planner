@@ -21,4 +21,4 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Feigning Death](https://bg3.wiki/wiki/Feigning_Death) | • Has sunk into a magical coma deep enough to imitate death<br>• [Resistant](../../core-rules/damage.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage, and Disease and Poison no longer have any effect<br>• Removed when [Helped](../../features/actions/help.md) |
+| [Feigning Death](../feigning-death.md) | • Has sunk into a magical coma deep enough to imitate death<br>• [Resistant](../../core-rules/damage.md) to all damage except [Psychic](../../core-rules/damage-types/psychic.md) damage, and Disease and Poison no longer have any effect<br>• Removed when [Helped](../../features/actions/help.md) |

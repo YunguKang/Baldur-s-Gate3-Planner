@@ -33,5 +33,5 @@ UID
 
 ## Sources of Psionic Drain
 
-- [Sapping Images](https://bg3.wiki/wiki/Sapping_Images)
-- [Sapping Strike](https://bg3.wiki/wiki/Sapping_Strike)
+- [Sapping Images](../features/actions/sapping-images.md)
+- [Sapping Strike](../features/actions/sapping-strike.md)

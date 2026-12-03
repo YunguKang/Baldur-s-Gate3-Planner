@@ -33,4 +33,4 @@ UID
 
 ## Creatures with Healing Pearl
 
-- [Pearlspore Bell](https://bg3.wiki/wiki/Pearlspore_Bell)
+- [Pearlspore Bell](../world/pearlspore-bell.md)

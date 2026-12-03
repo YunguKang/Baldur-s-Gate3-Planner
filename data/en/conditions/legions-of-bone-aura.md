@@ -22,7 +22,7 @@ uids:
 
 # Legions of Bone (aura)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legions of Bone**
 
@@ -36,10 +36,10 @@ UID
 
 ## Condition: Legions of Bone
 
-**[Legions of Bone](https://bg3.wiki/wiki/Legions_of_Bone_(condition))**
+**[Legions of Bone](legions-of-bone-condition.md)**
 
 - A Skeletal Involucre will rise near this creature if it dies within 12 m (40 ft) of Ketheric.
 
 ## Creatures with Legions of Bone
 
-- [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Ketheric Thorm](../creatures/ketheric-thorm.md)

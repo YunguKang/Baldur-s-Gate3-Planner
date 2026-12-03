@@ -31,7 +31,7 @@ uids:
 
 **Frostbite**
 
-- When taking [Cold](https://bg3.wiki/wiki/Cold) damage, take an additional 1 [Cold](https://bg3.wiki/wiki/Cold) damage per turn of Frostbite remaining.
+- When taking [Cold](../core-rules/damage-types/cold.md) damage, take an additional 1 [Cold](../core-rules/damage-types/cold.md) damage per turn of Frostbite remaining.
 
 ## Technical details
 
@@ -39,6 +39,6 @@ UID
 
 `MAG_INCREASED_DAMAGE_COLD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_INCREASED_DAMAGE_COLD`
+[Stack ID](../core-rules/conditions.md): `MAG_INCREASED_DAMAGE_COLD`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn

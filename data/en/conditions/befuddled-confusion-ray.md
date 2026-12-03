@@ -22,7 +22,7 @@ uids:
 
 # Befuddled (Confusion Ray)
 
-> This article is about the condition applied by [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray). For the condition applied by Timmask Spores, see [Befuddled (Timmask Spores)](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)).
+> This article is about the condition applied by [Confusion Ray](../features/actions/confusion-ray.md). For the condition applied by Timmask Spores, see [Befuddled (Timmask Spores)](befuddled-timmask-spores.md).
 
 **Befuddled**
 
@@ -34,16 +34,16 @@ UID
 
 `CONFUSION_RAY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Bugs
 
-- This condition uses [Pacified](https://bg3.wiki/wiki/Pacified) (`PACIFYING_SPORES`) instead of [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) (`TIMMASK_SPORES`) as a parent. As a result, affected characters are stunned rather than behaving as if they were confused.
+- This condition uses [Pacified](pacified.md) (`PACIFYING_SPORES`) instead of [Befuddled](befuddled-timmask-spores.md) (`TIMMASK_SPORES`) as a parent. As a result, affected characters are stunned rather than behaving as if they were confused.
 
 ## Sources of Befuddled
 
-- [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray)
+- [Confusion Ray](../features/actions/confusion-ray.md)

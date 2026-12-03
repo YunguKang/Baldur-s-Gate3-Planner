@@ -29,7 +29,7 @@ This page is about content exclusive to [Honour mode](../core-rules/difficulty.m
 
 **Beguiled**
 
-- This creature has been charmed by [Raphael](https://bg3.wiki/wiki/Raphael) and cannot target him with attacks or spells.
+- This creature has been charmed by [Raphael](../creatures/raphael.md) and cannot target him with attacks or spells.
 
 ## Technical details
 
@@ -45,7 +45,7 @@ UID
 
 ## Sources of Beguiled
 
-- [Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke)
+- [Beguiling Rebuke](../spells/level-6/beguiling-rebuke.md)
 
 ## Conditions with the same stack ID
 
@@ -59,7 +59,7 @@ CHARMED
 
 | Condition | Effects |
 |---|---|
-| Beguiled | • This creature has been charmed by [Raphael](https://bg3.wiki/wiki/Raphael) and cannot target him with attacks or spells. |
+| Beguiled | • This creature has been charmed by [Raphael](../creatures/raphael.md) and cannot target him with attacks or spells. |
 | [Charmed](charmed.md) | • Cannot attack the spellcaster. The spellcaster has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) in dialogue. |
-| [Fiendish Obeisance](https://bg3.wiki/wiki/Fiendish_Obeisance) | • Affected entity must obey the commands of the fiend directly controlling it. |
-| [Spectator's Charm](https://bg3.wiki/wiki/Spectator's_Charm) | • A feeble enchantment prevents this creature from attacking the spectator. Any damage could break it... |
+| [Fiendish Obeisance](fiendish-obeisance.md) | • Affected entity must obey the commands of the fiend directly controlling it. |
+| [Spectator's Charm](spectators-charm.md) | • A feeble enchantment prevents this creature from attacking the spectator. Any damage could break it... |

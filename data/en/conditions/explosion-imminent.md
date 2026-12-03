@@ -23,7 +23,7 @@ uids:
 
 **Explosion Imminent!**
 
-- The freezing sphere will explode, casting [Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere_(Launch)).
+- The freezing sphere will explode, casting [Otiluke's Freezing Sphere](../spells/level-6/otilukes-freezing-sphere-launch.md).
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `FREEZING_ORB_TIMER`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Explosion Imminent!
 
-- [Otiluke's Conveniently Portable Freezing Sphere (item)](https://bg3.wiki/wiki/Otiluke%27s_Conveniently_Portable_Freezing_Sphere_(item))
+- [Otiluke's Conveniently Portable Freezing Sphere (item)](../items/other/otilukes-conveniently-portable-freezing-sphere-item.md)

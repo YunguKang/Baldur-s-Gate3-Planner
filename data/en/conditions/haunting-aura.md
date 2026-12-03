@@ -25,16 +25,16 @@ uids:
 
 **Haunting Aura**
 
-- Nearby creatures are afflicted with [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force_(condition)).
+- Nearby creatures are afflicted with [Phantasmal Force](phantasmal-force-condition.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_OSKARSBELOVED_CURSEDITEM_CURSEDAURA`
+[Stack ID](../core-rules/conditions.md): `LOW_OSKARSBELOVED_CURSEDITEM_CURSEDAURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Notes
 
-- This can be found on the haunted candelabra in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate).
+- This can be found on the haunted candelabra in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md).

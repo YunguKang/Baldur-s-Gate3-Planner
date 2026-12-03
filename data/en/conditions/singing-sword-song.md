@@ -25,7 +25,7 @@ uids:
 
 **Singing Sword: Song**
 
-- Wielder has 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)*[See: Bugs]*.
+- Wielder has 1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md)*[See: Bugs]*.
 
 ## Technical details
 
@@ -33,18 +33,18 @@ UID
 
 `MAG_HARPERS_SINGING_SWORD_BLESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_SINGING_SWORD_BLESS`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_SINGING_SWORD_BLESS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Notes
 
-- Although functionally identical to [Bless](https://bg3.wiki/wiki/Bless_(condition)), this bonus is technically distinct from it and therefore stacks with it.
+- Although functionally identical to [Bless](bless-condition.md), this bonus is technically distinct from it and therefore stacks with it.
 
 ## Bugs
 
-- The tooltip specifies mental [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), but the bonus actually applies to all of them, not just mental ones.
+- The tooltip specifies mental [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md), but the bonus actually applies to all of them, not just mental ones.
 
 ## Sources of Singing Sword: Song
 
-- [Singing Sword: Singing](https://bg3.wiki/wiki/Singing_Sword:_Singing)
+- [Singing Sword: Singing](singing-sword-singing.md)

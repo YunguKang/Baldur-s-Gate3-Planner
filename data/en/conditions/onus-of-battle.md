@@ -25,7 +25,7 @@ uids:
 
 **Onus of Battle**
 
-- Affected entity can immediately use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make a weapon attack.
+- Affected entity can immediately use a [Reaction](../core-rules/resources.md) to make a weapon attack.
 
 ## Technical details
 
@@ -39,25 +39,25 @@ d8 version
 
 d10 version
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COMMANDERS_STRIKE`
+[Stack ID](../core-rules/conditions.md): `COMMANDERS_STRIKE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 20
+[Stack priority](../core-rules/conditions.md): 20
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Grants:
 
-- **[Commander's Strike (Attack)](https://bg3.wiki/wiki/Commander%27s_Strike_(Attack)) (Reaction)**: Directed by your ally. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to make a weapon attack with additional [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) damage.
+- **[Commander's Strike (Attack)](../features/actions/commanders-strike-attack.md) (Reaction)**: Directed by your ally. Use your [Reaction](../core-rules/resources.md) to make a weapon attack with additional [Superiority Die](../features/other/superiority-die.md) damage.
 
 ## Notes
 
-- On the affected entities turn, their weapon attacks will get a white glow and their cost will be changed to one [Reaction](https://bg3.wiki/wiki/Resources#Reaction) point.
+- On the affected entities turn, their weapon attacks will get a white glow and their cost will be changed to one [Reaction](../core-rules/resources.md) point.
   - Once one of them are used, they will go back to normal.
 
 ## Sources of Onus of Battle
 
-- [Commander's Strike](https://bg3.wiki/wiki/Commander%27s_Strike)
+- [Commander's Strike](../features/actions/commanders-strike.md)

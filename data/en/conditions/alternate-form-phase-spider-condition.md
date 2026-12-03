@@ -27,7 +27,7 @@ uids:
 
 - Transformed into a Phase Spider in all the ways that matter.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,36 +35,36 @@ UID
 
 `HAV_DevilishOX_POLYMORPH_PHASESPIDER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
 
 ## Creature: Phase Spider
 
-| [STR](https://bg3.wiki/wiki/Strength) **15** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) |
+| [STR](../core-rules/abilities/strength.md) **15** (+2) | [DEX](../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../core-rules/abilities/constitution.md) **12** (+1) |
 |---|---|---|
 | Hit Points | Hit Points | 24 |
 | Armour Class | Armour Class | 13 |
 
-- **[Ethereal Jaunt](https://bg3.wiki/wiki/Ethereal_Jaunt) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see. (Recharge: Per turn.)
+- **[Ethereal Jaunt](../features/actions/ethereal-jaunt.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see. (Recharge: Per turn.)
 
-- **[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider)) (Action)**: Bite a target and possibly [Poison](https://bg3.wiki/wiki/Poisoned) it.
+- **[Venomous Bite](../features/actions/venomous-bite-phase-spider.md) (Action)**: Bite a target and possibly [Poison](poisoned.md) it.
 
-- **[Venomous Discharge](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider)) (Action)**: Spit out a venomous substance and possibly [Poison](https://bg3.wiki/wiki/Poisoned) those it hits.
+- **[Venomous Discharge](../features/actions/venomous-discharge-phase-spider.md) (Action)**: Spit out a venomous substance and possibly [Poison](poisoned.md) those it hits.
 
-- **[Web](https://bg3.wiki/wiki/Web_(Spider)) (Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed_(Condition)) them.
+- **[Web](../features/actions/web-spider.md) (Action)**: Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](enwebbed.md) them.
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by them.
+- **[Web Walker](../features/passive/web-walker.md)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](enwebbed.md) by them.
 
 ## Passive: Web Walker
 
-[Web Walker](https://bg3.wiki/wiki/Web_Walker)
+[Web Walker](../features/passive/web-walker.md)
 
-Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by them.
+Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](enwebbed.md) by them.
 
 ## Sources of Alternate Form: Phase Spider
 
-- [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider)
+- [Alternate Form: Phase Spider](../features/actions/alternate-form-phase-spider.md)
 
 ## Conditions with the same stack ID
 
@@ -78,14 +78,14 @@ POLYMORPH
 
 | Condition | Effects |
 |---|---|
-| [Alternate Form: Dire Wolf](https://bg3.wiki/wiki/Alternate_Form:_Dire_Wolf_(condition)) | • Transformed into a Dire Wolf in all the ways that matter. |
-| [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur_(condition)) | • Transformed into a Minotaur in all the ways that matter. |
+| [Alternate Form: Dire Wolf](alternate-form-dire-wolf-condition.md) | • Transformed into a Dire Wolf in all the ways that matter. |
+| [Alternate Form: Minotaur](alternate-form-minotaur-condition.md) | • Transformed into a Minotaur in all the ways that matter. |
 | Alternate Form: Phase Spider | • Transformed into a Phase Spider in all the ways that matter. |
-| [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
-| [Big Pig](https://bg3.wiki/wiki/Big_Pig) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
-| [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle) | • Want to converse like a cow? Dolly Thrice will show you how. |
-| [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
-| [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) | • If you do not want to think, Dolly Thrice will make you shrink. |
+| [Alternate Form: Shadow Mastiff](alternate-form-shadow-mastiff-condition.md) | • Transformed into a Shadow Mastiff in all the ways that matter. |
+| [Big Pig](big-pig.md) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
+| [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
+| [Polymorph](polymorph-condition.md) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
+| [Polymorph Self](polymorph-self.md) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
+| [Polymorphed](polymorphed-tressym.md) | • Changed into a beast. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
+| [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

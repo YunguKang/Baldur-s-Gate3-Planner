@@ -24,7 +24,7 @@ uids:
 
 **Chains of Karsus**
 
-- The Netherbrain is too powerful for even the Momentary God's magic - [Karsus' Compulsion](https://bg3.wiki/wiki/Karsus%27_Compulsion) could not dominate it completely.
+- The Netherbrain is too powerful for even the Momentary God's magic - [Karsus' Compulsion](../spells/level-9/karsus-compulsion.md) could not dominate it completely.
 
 - The spell has instead bound the brain's will in place temporarily. To complete the domination, you must strike it down.
 
@@ -34,14 +34,14 @@ UID
 
 `END_CHAINSOFKARSUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `END_CHAINSOFKARSUS`
+[Stack ID](../core-rules/conditions.md): `END_CHAINSOFKARSUS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md)
 
 ## Sources of Chains of Karsus
 
-- [Karsus' Compulsion](https://bg3.wiki/wiki/Karsus%27_Compulsion)
+- [Karsus' Compulsion](../spells/level-9/karsus-compulsion.md)
 
 ## Creatures with Chains of Karsus
 
-- [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
+- [The Netherbrain](../creatures/the-netherbrain.md)

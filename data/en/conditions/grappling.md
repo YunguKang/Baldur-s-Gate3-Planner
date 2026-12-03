@@ -23,11 +23,11 @@ uids:
 
 # Grappling
 
-> This article is about the condition applied to a grappling creature. For other uses, see [Grapple (disambiguation)](https://bg3.wiki/wiki/Grapple_(disambiguation)).
+> This article is about the condition applied to a grappling creature. For other uses, see [Grapple (disambiguation)](../disambiguation/grapple-disambiguation.md).
 
 **Grappling**
 
-- Affected entity has [Grappled](https://bg3.wiki/wiki/Grappled) another creature. Cannot move while Grappling. Interrupted by receiving damage.
+- Affected entity has [Grappled](grappled.md) another creature. Cannot move while Grappling. Interrupted by receiving damage.
 
 ## Technical details
 
@@ -37,13 +37,13 @@ UIDs
 
 `GRAPPLING_NETHERTENTACLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GRAPPLING`
+[Stack ID](../core-rules/conditions.md): `GRAPPLING`
 
 ## Notes
 
-- While this condition is active, it blocks [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), and [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- While this condition is active, it blocks [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), [Movement Speed](../core-rules/resources.md), and [Reactions](../core-rules/resources.md).
 
 ## Sources of Grappling
 
-- [Grapple (Shadow Creeper)](https://bg3.wiki/wiki/Grapple_(Shadow_Creeper))
-- [Grapple (Tentacle)](https://bg3.wiki/wiki/Grapple_(Tentacle))
+- [Grapple (Shadow Creeper)](../features/actions/grapple-shadow-creeper.md)
+- [Grapple (Tentacle)](../features/actions/grapple-tentacle.md)

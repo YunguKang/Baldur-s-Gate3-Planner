@@ -25,7 +25,7 @@ uids:
 
 - Gave in to the dread bestowed upon it by its curse, and can't move or take actions, bonus actions, or reactions.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Cursed](technical/cursed-status-group.md), [Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 `CURSE_SKIPPED_TURN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed), [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed), [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 ## Notes
 
@@ -41,4 +41,4 @@ UID
 
 ## Sources of Cursed: Filled with Dread
 
-- [Cursed: Dread](https://bg3.wiki/wiki/Cursed:_Dread)
+- [Cursed: Dread](cursed-dread.md)

@@ -25,7 +25,7 @@ uids:
 **Sovereign's Protection**
 
 - Protected from the myconids' mushroom traps by the Sovereign's spore sac.
-- Mushroom traps like [Bibberbang](https://bg3.wiki/wiki/Bibberbang) are temporarily disabled for the affected creature, enabling safe passage.
+- Mushroom traps like [Bibberbang](../world/bibberbang.md) are temporarily disabled for the affected creature, enabling safe passage.
 
 ## Technical details
 
@@ -33,14 +33,14 @@ UID
 
 `UND_SOVEREIGNKEY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_SOVEREIGNKEY`
+[Stack ID](../core-rules/conditions.md): `UND_SOVEREIGNKEY`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- While this effect works in most locations in the [Underdark](https://bg3.wiki/wiki/Underdark), it does not function in [camp](https://bg3.wiki/wiki/Camp) or [Grymforge](https://bg3.wiki/wiki/Grymforge).
+- While this effect works in most locations in the [Underdark](../locations/underdark.md), it does not function in [camp](../locations/campsite.md) or [Grymforge](../locations/grymforge.md).
 
 ## Sources of Sovereign's Protection
 
-- [The Sovereign's Key](https://bg3.wiki/wiki/The_Sovereign%27s_Key)
+- [The Sovereign's Key](../items/other/the-sovereigns-key.md)

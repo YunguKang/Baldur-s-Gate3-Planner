@@ -24,8 +24,8 @@ uids:
 
 **Mental Instruction**
 
-- Received instruction from [Sa'varsh Kethk](https://bg3.wiki/wiki/Sa%27varsh_Kethk).
-- Affected entity has 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points) and deals an additional 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage until it loses its temporary hit points.
+- Received instruction from [Sa'varsh Kethk](https://bg3.wiki/wiki/Sa'varsh_Kethk).
+- Affected entity has 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points) and deals an additional 2d6 [Psychic](../core-rules/damage-types/psychic.md) damage until it loses its temporary hit points.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `CRE_COMBAT_INSTRUCTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_COMBAT_INSTRUCTION`
+[Stack ID](../core-rules/conditions.md): `CRE_COMBAT_INSTRUCTION`
 
 ## Sources of Mental Instruction
 
-- [Mental Instruction](https://bg3.wiki/wiki/Mental_Instruction)
+- [Mental Instruction](../features/actions/mental-instruction.md)

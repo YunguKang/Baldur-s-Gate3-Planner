@@ -24,7 +24,7 @@ uids:
 
 **Absolute's Enemy**
 
-- Enemies have [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against you.
+- Enemies have [Advantage](../core-rules/advantage.md) on attacks against you.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `HOBGOBLIN_LEADERSHIP_ENEMY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HOBGOBLIN_LEADERSHIP_ENEMY`
+[Stack ID](../core-rules/conditions.md): `HOBGOBLIN_LEADERSHIP_ENEMY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Absolute's Enemy
 
-- [Leadership Aura](https://bg3.wiki/wiki/Leadership_Aura_(tactician))
+- [Leadership Aura](leadership-aura-tactician.md)

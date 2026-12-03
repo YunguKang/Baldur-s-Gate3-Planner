@@ -37,4 +37,4 @@ UID
 
 `DIVINE_INTERVENTION_SHIELD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIVINE_INTERVENTION_SHIELD`
+[Stack ID](../core-rules/conditions.md): `DIVINE_INTERVENTION_SHIELD`

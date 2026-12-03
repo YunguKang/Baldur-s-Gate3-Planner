@@ -24,14 +24,14 @@ uids:
 
 **Enhanced Armour Class**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 1.
+- [Armour Class](../core-rules/armour-class.md) increased by 1.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_AC_BOOST`
+[Stack ID](../core-rules/conditions.md): `MAG_AC_BOOST`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Enhanced Armour Class
 
-- [Personal Space](https://bg3.wiki/wiki/Personal_Space)
+- [Personal Space](../features/passive/personal-space.md)

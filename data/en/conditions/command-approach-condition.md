@@ -26,7 +26,7 @@ uids:
 **Command: Approach**
 
 - Has to move toward the spellcaster using the shortest route possible.
-- Cannot take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
+- Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 `COMMAND_APPROACH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COMMAND`
+[Stack ID](../core-rules/conditions.md): `COMMAND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Approaching](https://bg3.wiki/wiki/SG_Approaching)
+[Status groups](../core-rules/status-groups.md): [SG_Approaching](technical/sg-approaching.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md)
 
 ## Notes
 
@@ -50,9 +50,9 @@ UID
 
 ## Sources of Command: Approach
 
-- [Command: Approach](https://bg3.wiki/wiki/Command:_Approach)
-- [Command: Approach](https://bg3.wiki/wiki/Command:_Approach_(Undead))
-- [Mantle of Majesty: Approach](https://bg3.wiki/wiki/Mantle_of_Majesty:_Approach)
+- [Command: Approach](../spells/level-1/command-approach.md)
+- [Command: Approach](../spells/level-1/command-approach-undead.md)
+- [Mantle of Majesty: Approach](../features/actions/mantle-of-majesty-approach.md)
 
 ## Conditions with the same stack ID
 
@@ -66,5 +66,5 @@ COMMAND
 
 | Condition | Effects |
 |---|---|
-| Command: Approach | • Has to move toward the spellcaster using the shortest route possible.<br>• Cannot take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction). |
-| [Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition)) | • Cannot move.<br>• Cannot take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction). |
+| Command: Approach | • Has to move toward the spellcaster using the shortest route possible.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md). |
+| [Command: Halt](command-halt-condition.md) | • Cannot move.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md). |

@@ -23,7 +23,7 @@ uids:
 
 **Melt the Earth**
 
-- [Lava](https://bg3.wiki/wiki/Lava) pools in this creature's footsteps.
+- [Lava](../core-rules/surfaces/lava.md) pools in this creature's footsteps.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `SPAWN_LAVA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Melt the Earth
 
-- [Create Lava](https://bg3.wiki/wiki/Create_Lava)
+- [Create Lava](../features/actions/create-lava.md)

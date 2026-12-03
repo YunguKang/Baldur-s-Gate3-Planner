@@ -24,7 +24,7 @@ uids:
 
 **Second Mirror Image**
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Technical details
 
@@ -32,19 +32,19 @@ UID
 
 `MIRROR_IMAGE_2`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MIRROR_IMAGE_2`
+[Stack ID](../core-rules/conditions.md): `MIRROR_IMAGE_2`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Second Mirror Image
 
-- [Magic Allergy: Chaotic Offence](https://bg3.wiki/wiki/Magic_Allergy:_Chaotic_Offence)
-- [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)
+- [Magic Allergy: Chaotic Offence](../features/actions/magic-allergy-chaotic-offence.md)
+- [Mirror Image](../spells/level-2/mirror-image.md)
 
 ## Creatures with Second Mirror Image
 
-- [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter)
+- [Pactsplitter](../creatures/pactsplitter.md)
 
 ## Brief preview
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
+[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.

@@ -24,12 +24,12 @@ uids:
 
 **Trembling Legs**
 
-- Affected entity is still wobbling on unsteady legs. Its [movement speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 2.5 m (8 ft), and its [Dexterity](https://bg3.wiki/wiki/Dexterity) is reduced by 1.
+- Affected entity is still wobbling on unsteady legs. Its [movement speed](../core-rules/resources.md) is reduced by 2.5 m (8 ft), and its [Dexterity](../core-rules/abilities/dexterity.md) is reduced by 1.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TREMBLINGFEET_ELEMENTAL_EARTH`
+[Stack ID](../core-rules/conditions.md): `TREMBLINGFEET_ELEMENTAL_EARTH`
 
 ## Sources of Trembling Legs
 
-- [Seismic Strike](https://bg3.wiki/wiki/Seismic_Strike)
+- [Seismic Strike](../features/actions/seismic-strike.md)

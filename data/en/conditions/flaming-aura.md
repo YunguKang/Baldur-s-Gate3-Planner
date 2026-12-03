@@ -25,19 +25,19 @@ uids:
 
 **Flaming Aura**
 
-- Creature is standing within 1.5 m (5 ft) of a flaming sphere and will take 2d6 [Fire](https://bg3.wiki/wiki/Fire) at the end of its turn. On a successful save, it will still take half damage.
+- Creature is standing within 1.5 m (5 ft) of a flaming sphere and will take 2d6 [Fire](../core-rules/damage-types/fire.md) at the end of its turn. On a successful save, it will still take half damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FLAMING_SPHERE`
+[Stack ID](../core-rules/conditions.md): `FLAMING_SPHERE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Flaming Aura
 
-- [Flaming Sphere](https://bg3.wiki/wiki/Flaming_Sphere_(condition))
+- [Flaming Sphere](flaming-sphere-condition.md)
 
 ## Conditions with the same stack ID
 
@@ -51,5 +51,5 @@ FLAMING_SPHERE
 
 | Condition | Effects |
 |---|---|
-| Flaming Aura | • Creature is standing within 1.5 m (5 ft) of a flaming sphere and will take 2d6 [Fire](https://bg3.wiki/wiki/Fire) at the end of its turn. On a successful save, it will still take half damage. |
-| [Hellish Sphere](https://bg3.wiki/wiki/Hellish_Sphere_(condition)) | • Creature is standing within 3 m (10 ft) of a flaming sphere and will take 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage at the end of its turn. On a second save, it will still take half damage.<br>• [Dexterity](https://bg3.wiki/wiki/Dexterity) save, based on the user's [Wisdom](https://bg3.wiki/wiki/Wisdom) Spell Save DC. |
+| Flaming Aura | • Creature is standing within 1.5 m (5 ft) of a flaming sphere and will take 2d6 [Fire](../core-rules/damage-types/fire.md) at the end of its turn. On a successful save, it will still take half damage. |
+| [Hellish Sphere](hellish-sphere-condition.md) | • Creature is standing within 3 m (10 ft) of a flaming sphere and will take 6d6 [Fire](../core-rules/damage-types/fire.md) damage at the end of its turn. On a second save, it will still take half damage.<br>• [Dexterity](../core-rules/abilities/dexterity.md) save, based on the user's [Wisdom](../core-rules/abilities/wisdom.md) Spell Save DC. |

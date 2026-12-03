@@ -25,7 +25,7 @@ uids:
 
 **Grasping Arrow: Entangled**
 
-- Affected entity will take 2d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage when it moves, and its [movement speed](https://bg3.wiki/wiki/Movement_speed) is reduced by 3 m (10 ft).
+- Affected entity will take 2d6 [Slashing](../core-rules/damage-types/slashing.md) damage when it moves, and its [movement speed](../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `GRASPINGARROW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GRASPINGARROW`
+[Stack ID](../core-rules/conditions.md): `GRASPINGARROW`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Notes
 
 - This damage can only occur once per turn.
-- It is not triggered through forced movement like [Shove](https://bg3.wiki/wiki/Shove).
+- It is not triggered through forced movement like [Shove](../features/actions/shove.md).
 
 ## Sources of Grasping Arrow: Entangled
 
-- [Arcane Shot: Grasping Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Grasping_Arrow)
+- [Arcane Shot: Grasping Arrow](../features/actions/arcane-shot-grasping-arrow.md)

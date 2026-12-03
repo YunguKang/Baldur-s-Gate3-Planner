@@ -24,9 +24,9 @@ uids:
 
 **Infernal Stun**
 
-- This creature cannot move or act, and Raphael can [Soul Drain](https://bg3.wiki/wiki/Soul_Drain) it at will.
+- This creature cannot move or act, and Raphael can [Soul Drain](../spells/level-6/soul-drain.md) it at will.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -34,16 +34,16 @@ UID
 
 `LOW_RAPHAEL_STUNNED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Paralyzed](https://bg3.wiki/wiki/SG_Paralyzed)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Paralyzed](technical/paralyzed-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
-- Despite the name, Infernal Stun functions more like [Paralysed](https://bg3.wiki/wiki/Paralysed) than it does [Stunned](https://bg3.wiki/wiki/Stunned).
-- The stun immunity from [Helm of Balduran](https://bg3.wiki/wiki/Helm_of_Balduran) does not protect against Infernal Stun.
+- Despite the name, Infernal Stun functions more like [Paralysed](paralysed.md) than it does [Stunned](stunned.md).
+- The stun immunity from [Helm of Balduran](../equipment/headwear/helm-of-balduran.md) does not protect against Infernal Stun.
 - Raphael is concentrating to keep this active, so it can be 'removed' by breaking his concentration.
 
 ## Bugs
@@ -52,4 +52,4 @@ UID
 
 ## Sources of Infernal Stun
 
-- [Punish Divinity](https://bg3.wiki/wiki/Punish_Divinity)
+- [Punish Divinity](../spells/level-6/punish-divinity.md)

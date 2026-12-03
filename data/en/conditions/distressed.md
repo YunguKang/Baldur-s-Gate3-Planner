@@ -22,20 +22,20 @@ wiki_categories:
 
 **Distressed**
 
-- The owlbear has sustained damage to its eye. It cannot make [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Perception](https://bg3.wiki/wiki/Perception) [Ability Checks](https://bg3.wiki/wiki/Checks).
+- The owlbear has sustained damage to its eye. It cannot make [Critical Hit](../core-rules/critical-hit.md) and has [Disadvantage](../core-rules/advantage.md) on [Perception](../core-rules/skills/perception.md) [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
 ## Notes
 
-- This status can be removed by [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions)
+- This status can be removed by [Calm Emotions](../spells/level-2/calm-emotions.md)
 
 ## Creatures with Distressed
 
-- [Owlbear](https://bg3.wiki/wiki/Owlbear)
+- [Owlbear](../creatures/owlbear.md)
 
 ## Brief preview
 
-Cannot make [Critical Hits](https://bg3.wiki/wiki/Critical_Hit) and has disadvantage on [Perception](https://bg3.wiki/wiki/Perception) checks.
+Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.

@@ -25,17 +25,17 @@ uids:
 
 **Goaded**
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Attack Rolls against targets other than the spellcaster.
+- [Disadvantage](../core-rules/advantage.md) on Attack Rolls against targets other than the spellcaster.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GOADING_ATTACK`
+[Stack ID](../core-rules/conditions.md): `GOADING_ATTACK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Taunted](https://bg3.wiki/wiki/SG_Taunted)
+[Status groups](../core-rules/status-groups.md): [SG_Taunted](technical/sg-taunted.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -50,5 +50,5 @@ uids:
 
 ## Sources of Goaded
 
-- [Goading Attack (Melee)](https://bg3.wiki/wiki/Goading_Attack_(Melee))
-- [Goading Attack (Ranged)](https://bg3.wiki/wiki/Goading_Attack_(Ranged))
+- [Goading Attack (Melee)](../features/actions/goading-attack-melee.md)
+- [Goading Attack (Ranged)](../features/actions/goading-attack-ranged.md)

@@ -24,13 +24,13 @@ uids:
 
 # Legendary Action: Murderous Retort (condition, Orin)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
-> This article is about the condition used by Orin. For the version used by Sarevok Anchev, see [Legendary Action: Murderous Retort (condition, Sarevok)](https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(condition,_Sarevok)).
+> This article is about the condition used by Orin. For the version used by Sarevok Anchev, see [Legendary Action: Murderous Retort (condition, Sarevok)](legendary-action-murderous-retort-condition-sarevok.md).
 
 **Legendary Action: Murderous Retort**
 
-- Orin can immediately strike back at her attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Orin)) is active, she uses [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin)) instead.
+- Orin can immediately strike back at her attacker. If [Deathbringer's Legacy](deathbringers-legacy-condition-orin.md) is active, she uses [Deathbringer's Assault](../features/actions/deathbringer-assault-orin.md) instead.
 
 ## Technical details
 
@@ -38,21 +38,21 @@ UID
 
 `LEGENDARYACTION_LOW_ORIN_BHAALSRETRIBUTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_LOW_ORIN_BHAALSRETRIBUTION`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_LOW_ORIN_BHAALSRETRIBUTION`
 
 ## Reaction: Murderous Retort (Orin)
 
-[Murderous Retort](https://bg3.wiki/wiki/Murderous_Retort_(Orin))
+[Murderous Retort](../features/actions/murderous-retort-orin.md)
 
-Immediately strike back at an attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Orin)) is active, use [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin)) instead.
+Immediately strike back at an attacker. If [Deathbringer's Legacy](deathbringers-legacy-condition-orin.md) is active, use [Deathbringer's Assault](../features/actions/deathbringer-assault-orin.md) instead.
 
 - Recharge: Per turn
 - UID `Interrupt_LOW_BhaalsRetribution_Melee_Orin`
 
 ## Sources of Legendary Action: Murderous Retort
 
-- [Legendary Action: Murderous Retort](https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(passive_feature,_Orin))
+- [Legendary Action: Murderous Retort](../features/passive/legendary-action-murderous-retort-passive-feature-orin.md)
 
 ## Creatures with Legendary Action: Murderous Retort
 
-- [Orin](https://bg3.wiki/wiki/Orin)
+- [Orin](../creatures/orin.md)

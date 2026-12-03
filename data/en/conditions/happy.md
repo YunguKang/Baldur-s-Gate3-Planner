@@ -24,7 +24,7 @@ uids:
 
 **Happy**
 
-- [Astarion's](https://bg3.wiki/wiki/Astarion) vampiric hunger has been temporarily sated. +1 to all [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), and most [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- [Astarion's](../creatures/astarion.md) vampiric hunger has been temporarily sated. +1 to all [Attack Rolls](../core-rules/attacks.md), [Saving Throws](../core-rules/saving-throws.md), and most [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 `ASTARION_HAPPY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASTARION_HAPPY`
+[Stack ID](../core-rules/conditions.md): `ASTARION_HAPPY`
 
 ## Sources of Happy
 
-- [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite)
-- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite)
+- [Ascendant Bite](../features/actions/ascendant-bite.md)
+- [Vampire Bite](../features/actions/vampire-bite.md)

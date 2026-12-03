@@ -22,11 +22,11 @@ uids:
 
 # Aura of Murder (Bhaalist Armour)
 
-> See also: [Aura of Murder (disambiguation)](https://bg3.wiki/wiki/Aura_of_Murder_(disambiguation))
+> See also: [Aura of Murder (disambiguation)](../disambiguation/aura-of-murder-disambiguation.md)
 
 **Aura of Murder**
 
-- Enemies within 3 m (10 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage, unless they are [Immune](https://bg3.wiki/wiki/Immune) to it.
+- Enemies within 3 m (10 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage, unless they are [Immune](../core-rules/resistances.md) to it.
 
 ## Technical details
 
@@ -34,26 +34,26 @@ UID
 
 `MAG_BHAALIST_AURA_OF_MURDER_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BHAALIST_AURA_OF_MURDER_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_BHAALIST_AURA_OF_MURDER_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Condition: Aura of Murder (Bhaalist Armour, debuff)
 
-**[Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour,_debuff))**
+**[Aura of Murder](aura-of-murder-bhaalist-armour-debuff.md)**
 
 Radius: 3 m (10 ft)
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Sources of Aura of Murder
 
-- [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(passive_feature))
+- [Aura of Murder](../features/passive/aura-of-murder-passive-feature.md)
 
 ## Brief preview
 
-Enemies within 3 m (10 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+Enemies within 3 m (10 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.

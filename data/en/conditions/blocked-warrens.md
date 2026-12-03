@@ -33,6 +33,6 @@ UID
 
 `LOW_KOBOLDHOLE_SPAWNKOBOLD_TECHNICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_KOBOLDHOLE_SPAWNKOBOLD_TECHNICAL`
+[Stack ID](../core-rules/conditions.md): `LOW_KOBOLDHOLE_SPAWNKOBOLD_TECHNICAL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)

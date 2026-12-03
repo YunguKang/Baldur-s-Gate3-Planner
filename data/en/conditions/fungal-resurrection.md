@@ -25,7 +25,7 @@ uids:
 
 **Fungal Resurrection**
 
-- The hag will be resurrected by nearby [Pearlspore Bells](https://bg3.wiki/wiki/Pearlspore_Bell) at the start of their next turn.
+- The hag will be resurrected by nearby [Pearlspore Bells](../world/pearlspore-bell.md) at the start of their next turn.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `LOW_HAG_RESURRECTING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HAG_RESURRECTING`
+[Stack ID](../core-rules/conditions.md): `LOW_HAG_RESURRECTING`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Notes
 
-- Automatically affects [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) on death in [Act Three](https://bg3.wiki/wiki/Act_Three) as long as one or more Pearlspore Bells survive.
+- Automatically affects [Auntie Ethel](../creatures/auntie-ethel.md) on death in [Act Three](../quests/acts/act-three.md) as long as one or more Pearlspore Bells survive.

@@ -23,11 +23,11 @@ uids:
 
 # Pacified (Ptaris)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Pacified**
 
-- While near another creature affected by [Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism), this creature cannot harm Ptaris.
+- While near another creature affected by [Ptarian Pacifism](ptarian-pacifism.md), this creature cannot harm Ptaris.
 
 ## Technical details
 
@@ -35,8 +35,8 @@ UID
 
 `LOW_GITHYANKIPRODIGY_PACIFIED_BUFF_TECHNICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_GITHYANKIPRODIGY_PACIFIED_BUFF_TECHNICAL`
+[Stack ID](../core-rules/conditions.md): `LOW_GITHYANKIPRODIGY_PACIFIED_BUFF_TECHNICAL`
 
 ## Sources of Pacified
 
-- [Ptarian Pacifism](https://bg3.wiki/wiki/Ptarian_Pacifism)
+- [Ptarian Pacifism](ptarian-pacifism.md)

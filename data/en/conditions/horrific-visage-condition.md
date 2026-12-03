@@ -28,8 +28,8 @@ uids:
 
 **Horrific Visage**
 
-- Terrified by a sorcerer's twisted presence. Takes 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) each turn.
-- Removed upon succeeding an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Terrified by a sorcerer's twisted presence. Takes 1d4 [Psychic](../core-rules/damage-types/psychic.md) each turn.
+- Removed upon succeeding an [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -37,11 +37,11 @@ UID
 
 `HORRIFIC_VISAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HORRIFIC_VISAGE`
+[Stack ID](../core-rules/conditions.md): `HORRIFIC_VISAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
@@ -49,4 +49,4 @@ UID
 
 ## Sources of Horrific Visage
 
-- [Horrific Visage](https://bg3.wiki/wiki/Horrific_Visage)
+- [Horrific Visage](../features/actions/horrific-visage.md)

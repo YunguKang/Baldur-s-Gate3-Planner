@@ -26,9 +26,9 @@ uids:
 **Command: Halt**
 
 - Cannot move.
-- Cannot take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -36,21 +36,21 @@ UID
 
 `COMMAND_HALT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COMMAND`
+[Stack ID](../core-rules/conditions.md): `COMMAND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](https://bg3.wiki/wiki/SG_Paralyzed)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Paralyzed](technical/paralyzed-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 4
+[Stack priority](../core-rules/conditions.md): 4
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Command: Halt
 
-- [Command: Halt](https://bg3.wiki/wiki/Command:_Halt)
-- [Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(Undead))
-- [Mantle of Majesty: Halt](https://bg3.wiki/wiki/Mantle_of_Majesty:_Halt)
+- [Command: Halt](../spells/level-1/command-halt.md)
+- [Command: Halt](../spells/level-1/command-halt-undead.md)
+- [Mantle of Majesty: Halt](../features/actions/mantle-of-majesty-halt.md)
 
 ## Conditions with the same stack ID
 
@@ -64,5 +64,5 @@ COMMAND
 
 | Condition | Effects |
 |---|---|
-| [Command: Approach](https://bg3.wiki/wiki/Command:_Approach_(condition)) | • Has to move toward the spellcaster using the shortest route possible.<br>• Cannot take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction). |
-| Command: Halt | • Cannot move.<br>• Cannot take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction). |
+| [Command: Approach](command-approach-condition.md) | • Has to move toward the spellcaster using the shortest route possible.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md). |
+| Command: Halt | • Cannot move.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md). |

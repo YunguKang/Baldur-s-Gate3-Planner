@@ -33,15 +33,15 @@ UID
 
 `LOW_HOUNDMASTER_PREYESSENCE_1`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUNDMASTER_PREYESSENCE`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUNDMASTER_PREYESSENCE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Grants:
 
-- **[Have Nice Gift!](https://bg3.wiki/wiki/Have_Nice_Gift!) (Bonus Action)**: Give your Houndmaster the [Prey Essence](https://bg3.wiki/wiki/Prey_Essence_(Condition)) you collected.
+- **[Have Nice Gift!](../features/actions/have-nice-gift.md) (Bonus Action)**: Give your Houndmaster the [Prey Essence](https://bg3.wiki/wiki/Prey_Essence_(Condition)) you collected.
 
 ## Notes
 
-- Can be gifted to [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol) to grant him 1 stack of [Predator Essence](https://bg3.wiki/wiki/Predator_Essence), using [Have Nice Gift!](https://bg3.wiki/wiki/Have_Nice_Gift!).
+- Can be gifted to [Houndmaster Pol](https://bg3.wiki/wiki/Houndmaster_Pol) to grant him 1 stack of [Predator Essence](predator-essence.md), using [Have Nice Gift!](../features/actions/have-nice-gift.md).
   - Lose all temporary hitpoints when the essence is transferred.

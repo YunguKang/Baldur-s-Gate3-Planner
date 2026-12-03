@@ -24,8 +24,8 @@ uids:
 
 **Mindsteal Link**
 
-- Being drained by [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch%27r%27ai_W%27wargaz).
-- Received a -2 penalty on its [Armour Class](https://bg3.wiki/wiki/Armour_Class) and is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+- Being drained by [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/Ch'r'ai_W'wargaz).
+- Received a -2 penalty on its [Armour Class](../core-rules/armour-class.md) and is [Vulnerable](../core-rules/resistances.md) to Psychic damage.
 - Condition ends when the affected entity damages Ch'r'ai W'wargaz.
 
 ## Technical details
@@ -34,11 +34,11 @@ UID
 
 `CRE_MINDSTEAL_LINK_TARGET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_MINDSTEAL_LINK_TARGET`
+[Stack ID](../core-rules/conditions.md): `CRE_MINDSTEAL_LINK_TARGET`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Mindsteal Link
 
-- [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link)
-- [Mindsteal Tempest](https://bg3.wiki/wiki/Mindsteal_Tempest)
+- [Mindsteal Link](../features/actions/mindsteal-link.md)
+- [Mindsteal Tempest](../features/actions/mindsteal-tempest.md)

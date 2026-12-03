@@ -25,7 +25,7 @@ uids:
 
 **Basking in Loviatar's Love**
 
-- You revel in the clarity granted by your pain. You have a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) for 3 turns.
+- You revel in the clarity granted by your pain. You have a +2 bonus to [Attack Rolls](../core-rules/attacks.md) and Wisdom [Saving Throws](../core-rules/saving-throws.md) for 3 turns.
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 `GOB_CALMNESS_IN_PAIN_ACTIVE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GOB_CALMNESS_IN_PAIN_ACTIVE`
+[Stack ID](../core-rules/conditions.md): `GOB_CALMNESS_IN_PAIN_ACTIVE`
 
 ## Bugs
 
@@ -41,4 +41,4 @@ UID
 
 ## Sources of Basking in Loviatar's Love
 
-- [Loviatar's Love](https://bg3.wiki/wiki/Loviatar%27s_Love)
+- [Loviatar's Love](loviatars-love.md)

@@ -24,24 +24,24 @@ uids:
 
 **Regeneration**
 
-- The [Wood Woad](https://bg3.wiki/wiki/Wood_Woad) regains 10 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it walks through a vine surface, unless it recently took [Fire](https://bg3.wiki/wiki/Fire) damage.
+- The [Wood Woad](../creatures/wood-woad.md) regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WOOD_WOAD_REGENERATION, WOOD_WOAD_REGENERATION_SUMMON:Used by player summons`
+[Stack ID](../core-rules/conditions.md): `WOOD_WOAD_REGENERATION, WOOD_WOAD_REGENERATION_SUMMON:Used by player summons`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [ForceOverhead](technical/status-properties-forceoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Regeneration
 
-- [Regeneration](https://bg3.wiki/wiki/Regeneration)
+- [Regeneration](../features/passive/regeneration.md)
 
 ## Creatures with Regeneration
 
-- [Wood Woad](https://bg3.wiki/wiki/Wood_Woad)
+- [Wood Woad](../creatures/wood-woad.md)

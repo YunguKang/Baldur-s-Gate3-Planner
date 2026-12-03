@@ -30,21 +30,21 @@ uids:
 
 **Dryad's Blessing**
 
-- When your beloved one is within 5m, both your and their [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 1.
+- When your beloved one is within 5m, both your and their [Armour Class](../core-rules/armour-class.md) is increased by 1.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_CIRCUS_LOVEDRYAD_BLESSING_AURA`
+[Stack ID](../core-rules/conditions.md): `WYR_CIRCUS_LOVEDRYAD_BLESSING_AURA`
 
 ## Condition: Love Protects
 
-**[Love Protects](https://bg3.wiki/wiki/Love_Protects)**
+**[Love Protects](love-protects.md)**
 
-- Your beloved is close: your [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 1.
+- Your beloved is close: your [Armour Class](../core-rules/armour-class.md) is increased by 1.
 
 ## Notes
 
-- Intended as a reward for providing three correct answers in [Zethino's](https://bg3.wiki/wiki/Zethino) test of love.
+- Intended as a reward for providing three correct answers in [Zethino's](../creatures/zethino.md) test of love.
 
 ## Bugs
 

@@ -24,7 +24,7 @@ uids:
 
 **Aspect of the Stallion**
 
-- Gained `Barbarian Level` * 2 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Gained `Barbarian Level` * 2 [temporary hit points](../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `ASPECT_OF_THE_STALLION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ASPECT_OF_THE_STALLION`
+[Stack ID](../core-rules/conditions.md): `ASPECT_OF_THE_STALLION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Aspect of the Stallion
 
-- [Aspect of the Beast: Stallion](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Stallion)
+- [Aspect of the Beast: Stallion](../features/passive/aspect-of-the-beast-stallion.md)

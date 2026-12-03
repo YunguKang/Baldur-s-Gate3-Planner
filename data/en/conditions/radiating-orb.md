@@ -24,7 +24,7 @@ uids:
 
 # Radiating Orb
 
-> This article is about the condition. For items that grant or interact with it, see [Luminous set](https://bg3.wiki/wiki/Luminous_set).
+> This article is about the condition. For items that grant or interact with it, see [Luminous set](../equipment/sets/luminous-set.md).
 
 **Radiating Orb**
 
@@ -54,11 +54,11 @@ UID
 - [Coruscation Ring](../equipment/rings/coruscation-ring.md)
 - [Fabricated Arbalest](../equipment/weapons/fabricated-arbalest.md)
 - [Luminous Armour](../equipment/armour/luminous-armour.md)
-- [Luminous Gloves](https://bg3.wiki/wiki/Luminous_Gloves)
+- [Luminous Gloves](../equipment/handwear/luminous-gloves.md)
 - [The Sacred Star](../equipment/weapons/the-sacred-star.md)
 - [Arcane Radiance](../features/passive/arcane-radiance.md)
 - [Radiant Strike](../features/passive/radiant-strike.md)
-- [Radiating Orb Gloves](https://bg3.wiki/wiki/Radiating_Orb_Gloves)
+- [Radiating Orb Gloves](../features/passive/radiating-orb-gloves.md)
 - [Radiant Shockwave](../features/actions/radiant-shockwave.md)
 - [Illuminating Shot](../features/actions/illuminating-shot.md)
 
@@ -74,5 +74,5 @@ MAG_RADIANT_RADIATING_ORB
 
 | Condition | Effects |
 |---|---|
-| [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance) | • Affected entity has -2 to [Attack Rolls](../core-rules/attacks.md). It also sheds bright light in an area surrounding it. |
+| [Lunar Radiance](lunar-radiance.md) | • Affected entity has -2 to [Attack Rolls](../core-rules/attacks.md). It also sheds bright light in an area surrounding it. |
 | Radiating Orb | • Affected entity has **-1** to [Attack Rolls](../core-rules/attacks.md) per remaining turn. It also sheds bright light in an area surrounding it. • Reduce the duration by 2 each time the entity makes an attack. |

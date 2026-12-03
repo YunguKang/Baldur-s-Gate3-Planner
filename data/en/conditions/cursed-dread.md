@@ -27,9 +27,9 @@ uids:
 
 **Cursed: Dread**
 
-- Each turn, the affected entity has to succeed on a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or skip its turn.
+- Each turn, the affected entity has to succeed on a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or skip its turn.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -37,19 +37,19 @@ UID
 
 `CURSE_SKIP_TURN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BESTOW_CURSE`
+[Stack ID](../core-rules/conditions.md): `BESTOW_CURSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Condition: Cursed: Filled with Dread
 
-**[Cursed: Filled with Dread](https://bg3.wiki/wiki/Cursed:_Filled_with_Dread)**
+**[Cursed: Filled with Dread](cursed-filled-with-dread.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
 - Gave in to the dread bestowed upon it by its curse, and can't move or take actions, bonus actions, or reactions.
 
@@ -59,7 +59,7 @@ Duration: 1 turn
 
 ## Sources of Cursed: Dread
 
-- [Bestow Curse: Dread](https://bg3.wiki/wiki/Bestow_Curse:_Dread)
+- [Bestow Curse: Dread](../spells/level-3/bestow-curse-dread.md)
 
 ## Conditions with the same stack ID
 
@@ -73,12 +73,12 @@ BESTOW_CURSE
 
 | Condition | Effects |
 |---|---|
-| [Cursed: Additional Damage](https://bg3.wiki/wiki/Cursed:_Additional_Damage) | • Receives an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage from the spellcaster's attacks or spells. |
-| [Cursed: Attack Disadvantage](https://bg3.wiki/wiki/Cursed:_Attack_Disadvantage) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the source of the curse. |
-| [Cursed: Charisma](https://bg3.wiki/wiki/Cursed:_Charisma) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Charisma](https://bg3.wiki/wiki/Charisma). |
-| [Cursed: Constitution](https://bg3.wiki/wiki/Cursed:_Constitution) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Constitution](https://bg3.wiki/wiki/Constitution). |
-| [Cursed: Dexterity](https://bg3.wiki/wiki/Cursed:_Dexterity) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Dexterity](https://bg3.wiki/wiki/Dexterity). |
-| Cursed: Dread | • Each turn, the affected entity has to succeed on a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or skip its turn. |
-| [Cursed: Intelligence](https://bg3.wiki/wiki/Cursed:_Intelligence) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Intelligence](https://bg3.wiki/wiki/Intelligence). |
-| [Cursed: Strength](https://bg3.wiki/wiki/Cursed:_Strength) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength). |
-| [Cursed: Wisdom](https://bg3.wiki/wiki/Cursed:_Wisdom) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Wisdom](https://bg3.wiki/wiki/Wisdom). |
+| [Cursed: Additional Damage](cursed-additional-damage.md) | • Receives an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage from the spellcaster's attacks or spells. |
+| [Cursed: Attack Disadvantage](cursed-attack-disadvantage.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against the source of the curse. |
+| [Cursed: Charisma](cursed-charisma.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Charisma](../core-rules/abilities/charisma.md). |
+| [Cursed: Constitution](cursed-constitution.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Constitution](../core-rules/abilities/constitution.md). |
+| [Cursed: Dexterity](cursed-dexterity.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Dexterity](../core-rules/abilities/dexterity.md). |
+| Cursed: Dread | • Each turn, the affected entity has to succeed on a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or skip its turn. |
+| [Cursed: Intelligence](cursed-intelligence.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Intelligence](../core-rules/abilities/intelligence.md). |
+| [Cursed: Strength](cursed-strength.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Strength](../core-rules/abilities/strength.md). |
+| [Cursed: Wisdom](cursed-wisdom.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Wisdom](../core-rules/abilities/wisdom.md). |

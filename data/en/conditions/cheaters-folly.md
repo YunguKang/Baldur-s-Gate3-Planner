@@ -45,7 +45,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `SHA_TORTURETRIAL_SHAR_DEBUFF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 [Stack priority](../core-rules/conditions.md): 1
 
@@ -55,8 +55,8 @@ UIDs
 
 - Stacks up to four times.
 - Inflicted on a character when they attack a different character's reflection during the [Self-Same Trial](https://bg3.wiki/wiki/Self-Same_Trial). (Damaging another character's reflection through means other than an attack roll does not apply this condition.)
-- Will not apply to characters who aren't affected by [Self-Same Trial](https://bg3.wiki/wiki/Self-Same_Trial_(condition)) or whose own reflections have already been defeated.
+- Will not apply to characters who aren't affected by [Self-Same Trial](self-same-trial-condition.md) or whose own reflections have already been defeated.
 
 ## Sources of Cheater's Folly
 
-- [Shar's Rules](https://bg3.wiki/wiki/Shar's_Rules)
+- [Shar's Rules](../features/passive/shars-rules.md)

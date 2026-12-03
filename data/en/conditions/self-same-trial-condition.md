@@ -23,7 +23,7 @@ uids:
 
 **Self-Same Trial**
 
-- Shar has created this reflection as a test. If a creature attacks a reflection that is not their own, it incurs [Cheater's Folly](https://bg3.wiki/wiki/Cheater%27s_Folly).
+- Shar has created this reflection as a test. If a creature attacks a reflection that is not their own, it incurs [Cheater's Folly](cheaters-folly.md).
 
 ## Technical details
 
@@ -38,4 +38,4 @@ UID
 ## Notes
 
 - Once a party member has defeated their own reflection, he is free to attack the other reflections. The curse of Cheater's Folly will not be incurred.
-- Can be removed with the [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) spell.
+- Can be removed with the [Remove Curse](../spells/level-3/remove-curse.md) spell.

@@ -24,7 +24,7 @@ uids:
 
 **Raging Vortex**
 
-- Affected entity is [Silenced](https://bg3.wiki/wiki/Silenced) and is being dealt 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn while remaining in the vortex.
+- Affected entity is [Silenced](silenced.md) and is being dealt 2d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn while remaining in the vortex.
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 `VORTEX_DAMAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VORTEX_DAMAGE`
+[Stack ID](../core-rules/conditions.md): `VORTEX_DAMAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
@@ -42,4 +42,4 @@ Raging Vortex deals damage at the end of the affected entity's turn.
 
 ## Sources of Raging Vortex
 
-- [Raging Vortex Aura](https://bg3.wiki/wiki/Raging_Vortex_Aura)
+- [Raging Vortex Aura](raging-vortex-aura.md)

@@ -36,4 +36,4 @@ UID
 ## Sources of Hunter's Mark Quarry
 
 - [Hunter's Mark](../spells/level-1/hunters-mark.md)
-- [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter's_Mark)
+- [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md)

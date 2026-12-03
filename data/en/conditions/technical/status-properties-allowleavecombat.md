@@ -21,5 +21,5 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Impaled](https://bg3.wiki/wiki/Impaled) | • A ghoul's spike prevents this creature from moving. |
-| [Sapped](https://bg3.wiki/wiki/Sapped_(condition)) | Target has been psionically drained. |
+| [Impaled](../impaled.md) | • A ghoul's spike prevents this creature from moving. |
+| [Sapped](../sapped-condition.md) | Target has been psionically drained. |

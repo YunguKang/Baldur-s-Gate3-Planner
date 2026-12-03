@@ -24,7 +24,7 @@ uids:
 
 **Arcane Hunger**
 
-- Gale's spirit is being drained. He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gale's spirit is being drained. He has [Disadvantage](../core-rules/advantage.md) to [Constitution](../core-rules/abilities/constitution.md) [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `ORI_GALE_BOMB1`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- When Gale is chosen as an origin character, if he does not absorb a magical item, then this condition will progress to [Greater Arcane Hunger](https://bg3.wiki/wiki/Greater_Arcane_Hunger).
+- When Gale is chosen as an origin character, if he does not absorb a magical item, then this condition will progress to [Greater Arcane Hunger](greater-arcane-hunger.md).

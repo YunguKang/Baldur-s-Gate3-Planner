@@ -24,7 +24,7 @@ uids:
 
 **Resonating Ki**
 
-- The ki within the affected entity is resonating with a monk's. The monk can use [Ki Resonation: Blast](https://bg3.wiki/wiki/Ki_Resonation:_Blast) to make it explode.
+- The ki within the affected entity is resonating with a monk's. The monk can use [Ki Resonation: Blast](../features/actions/ki-resonation-blast.md) to make it explode.
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `KI_RESONATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `KI_REONATION`
+[Stack ID](../core-rules/conditions.md): `KI_REONATION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Resonating Ki
 
-- [Ki Resonation: Punch](https://bg3.wiki/wiki/Ki_Resonation:_Punch)
-- [Ki Resonation: Punch (Bonus Action)](https://bg3.wiki/wiki/Ki_Resonation:_Punch_(Bonus_Action))
+- [Ki Resonation: Punch](../features/actions/ki-resonation-punch.md)
+- [Ki Resonation: Punch (Bonus Action)](../features/actions/ki-resonation-punch-bonus-action.md)

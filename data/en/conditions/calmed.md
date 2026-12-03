@@ -24,7 +24,7 @@ uids:
 
 **Calmed**
 
-- Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)), and can't [Rage](https://bg3.wiki/wiki/Rage).
+- Can't be [Charmed](technical/charmed-status-group.md) or [Frightened](technical/frightened-status-group.md), and can't [Rage](../features/actions/rage.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `CALM_EMOTIONS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CALM_EMOTIONS`
+[Stack ID](../core-rules/conditions.md): `CALM_EMOTIONS`
 
 ## Sources of Calmed
 
-- [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions)
+- [Calm Emotions](../spells/level-2/calm-emotions.md)

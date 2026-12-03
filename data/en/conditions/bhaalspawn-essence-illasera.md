@@ -23,7 +23,7 @@ uids:
 
 **Bhaalspawn Essence: Illasera**
 
-- When Illasera's ghost dies, Sarevok will be permanently [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) and will be unaffected by [Paralysis](https://bg3.wiki/wiki/SG_Paralyzed), [Restraints](https://bg3.wiki/wiki/SG_Restrained), or any attempts to reduce his movement speed.
+- When Illasera's ghost dies, Sarevok will be permanently [Hastened](hastened-condition.md) and will be unaffected by [Paralysis](technical/paralyzed-status-group.md), [Restraints](technical/restrained-status-group.md), or any attempts to reduce his movement speed.
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Creatures with Bhaalspawn Essence: Illasera
 
-- [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera)
+- [Echo of Illasera](../creatures/echo-of-illasera.md)

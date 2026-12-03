@@ -24,7 +24,7 @@ uids:
 
 **Green Bed Regeneration**
 
-- When starting your turn on [Plant Growth Surface](https://bg3.wiki/wiki/Overgrown_Foliage) or [Vine Surface](https://bg3.wiki/wiki/Difficult_Terrain:_Vines) regain 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- When starting your turn on [Plant Growth Surface](overgrown-foliage.md) or [Vine Surface](difficult-terrain-vines.md) regain 1d4 [Hit Points](../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `MAG_DRUID_FOREST_REGENERATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DRUID_FOREST_REGENERATION`
+[Stack ID](../core-rules/conditions.md): `MAG_DRUID_FOREST_REGENERATION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-The description is slightly misleading, as it only requires standing on either a [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) or [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface)) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) while keeping the healing aspect of this condition.
+The description is slightly misleading, as it only requires standing on either a [Twisting Vines](../core-rules/surfaces/twisting-vines.md) or [Plant Growth](../core-rules/surfaces/plant-growth-surface.md) surface to trigger the healing rather than having the specific conditions slowing movement associated with them. The conditions can be safely negated with anything that provides immunity to [Difficult Terrain](technical/difficult-terrain-status-group.md) while keeping the healing aspect of this condition.
 
 ## Sources of Green Bed Regeneration
 
-- [Green Bed Regeneration](https://bg3.wiki/wiki/Green_Bed_Regeneration)
+- [Green Bed Regeneration](../features/passive/green-bed-regeneration.md)

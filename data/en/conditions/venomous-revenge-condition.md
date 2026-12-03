@@ -25,18 +25,18 @@ uids:
 
 **Venomous Revenge**
 
-- Affected entity has been recently healed, and its weapon attacks deal an additional 1d6 [Poison](https://bg3.wiki/wiki/Poison).
+- Affected entity has been recently healed, and its weapon attacks deal an additional 1d6 [Poison](../core-rules/damage-types/poison.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_WEAPON_COATED_WITH_POISON`
+[Stack ID](../core-rules/conditions.md): `MAG_WEAPON_COATED_WITH_POISON`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Condition: Dipped in Poison
 
-**[Dipped in Poison](https://bg3.wiki/wiki/Dipped_in_Poison)**
+**[Dipped in Poison](dipped-in-poison.md)**
 
 Duration: 3 turns
 
-- Weapon deals an additional 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage.
+- Weapon deals an additional 1d6 [Poison](../core-rules/damage-types/poison.md) damage.

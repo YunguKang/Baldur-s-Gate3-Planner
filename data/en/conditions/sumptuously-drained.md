@@ -23,7 +23,7 @@ uids:
 
 **Sumptuously Drained**
 
-- Affected entity's lifeforce has been drained by the incubus, reducing its maximum [hit points](https://bg3.wiki/wiki/Hit_points) by 30 [hit points](https://bg3.wiki/wiki/Hit_points).
+- Affected entity's lifeforce has been drained by the incubus, reducing its maximum [hit points](../core-rules/hit-points.md) by 30 [hit points](../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Sources of Sumptuously Drained
 
-- [Draining Kiss (Haarlep)](https://bg3.wiki/wiki/Draining_Kiss_(Haarlep))
+- [Draining Kiss (Haarlep)](../features/actions/draining-kiss-haarlep.md)

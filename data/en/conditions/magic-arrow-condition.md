@@ -24,7 +24,7 @@ uids:
 
 **Magic Arrow**
 
-- Attacks with this weapon are magical to overcome [Resistance](https://bg3.wiki/wiki/Resistance).
+- Attacks with this weapon are magical to overcome [Resistance](../core-rules/resistances.md).
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 `MAGIC_ARROW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAGIC_ARROW`
+[Stack ID](../core-rules/conditions.md): `MAGIC_ARROW`
 
 ## Notes
 
@@ -40,4 +40,4 @@ UID
 
 ## Sources of Magic Arrow
 
-- [Magic Arrow](https://bg3.wiki/wiki/Magic_Arrow)
+- [Magic Arrow](../features/passive/magic-arrow.md)

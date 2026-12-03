@@ -23,7 +23,7 @@ uids:
 
 **Fractured Psyche**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 1.
+- [Armour Class](../core-rules/armour-class.md) and [Saving Throws](../core-rules/saving-throws.md) are reduced by 1.
 
 ## Technical details
 
@@ -31,10 +31,10 @@ UID
 
 `TAD_IMPERIL`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Fractured Psyche
 
-- [Fracture Psyche](https://bg3.wiki/wiki/Fracture_Psyche)
+- [Fracture Psyche](../features/illithid-powers/fracture-psyche.md)

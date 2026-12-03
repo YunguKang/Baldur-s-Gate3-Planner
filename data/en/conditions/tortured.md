@@ -23,7 +23,7 @@ uids:
 
 **Tortured**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has [Disadvantage](../core-rules/advantage.md) on Constitution [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `GOB_TORTURED`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Tortured
 
-- [Torturous Edges](https://bg3.wiki/wiki/Torturous_Edges)
+- [Torturous Edges](../features/passive/torturous-edges.md)

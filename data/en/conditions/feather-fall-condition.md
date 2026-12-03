@@ -40,7 +40,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `FEATHER_FALL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
@@ -50,6 +50,6 @@ UIDs
 
 - [Corvid Token](../equipment/amulets/corvid-token.md)
 - [Potion of Feather Fall](../items/consumables/potion-of-feather-fall.md)
-- [Scroll of Feather Fall](https://bg3.wiki/wiki/Scroll_of_Feather_Fall)
+- [Scroll of Feather Fall](../items/consumables/scroll-of-feather-fall.md)
 - [Boon of the Raven Queen](../features/passive/boon-of-the-raven-queen.md)
 - [Feather Fall](../spells/level-1/feather-fall.md)

@@ -25,7 +25,7 @@ uids:
 
 - This individual is under the influence of copious sleeping draughts. It is impossible to wake them.
 
-[Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group))
+[Unconscious](technical/unconscious-status-group.md)
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `LOW_OVERDOSED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](https://bg3.wiki/wiki/SG_Unconscious), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 ## Creatures with Impenetrable slumber
 
-- [Dairow Vin](https://bg3.wiki/wiki/Dairow_Vin)
+- [Dairow Vin](../creatures/dairow-vin.md)

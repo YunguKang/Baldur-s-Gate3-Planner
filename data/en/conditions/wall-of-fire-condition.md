@@ -25,27 +25,27 @@ uids:
 
 **Wall of Fire**
 
-- A blazing wall of fire that deals 5d8 [Fire](https://bg3.wiki/wiki/Fire) to anyone within 3 m (10 ft).
+- A blazing wall of fire that deals 5d8 [Fire](../core-rules/damage-types/fire.md) to anyone within 3 m (10 ft).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WALLOFFIRE`
+[Stack ID](../core-rules/conditions.md): `WALLOFFIRE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Wall of Fire: Aura
 
-**[Wall of Fire: Aura](https://bg3.wiki/wiki/Wall_of_Fire:_Aura)**
+**[Wall of Fire: Aura](wall-of-fire-aura.md)**
 
 Radius: 2 m (7 ft)
 
-- Engulfed in a wall of blazings flames. The affected entity takes 5d8 + 1d8 per additional Spell Level [Fire](https://bg3.wiki/wiki/Fire) damage per turn it stays within 3 m (10 ft) of the fire.
+- Engulfed in a wall of blazings flames. The affected entity takes 5d8 + 1d8 per additional Spell Level [Fire](../core-rules/damage-types/fire.md) damage per turn it stays within 3 m (10 ft) of the fire.
 
 ## Sources of Wall of Fire
 
-- [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area))
+- [Wall of Fire](../spells/areas/wall-of-fire-area.md)
 
 ## Conditions with the same stack ID
 
@@ -59,5 +59,5 @@ WALLOFFIRE
 
 | Condition | Effects |
 |---|---|
-| Wall of Fire | • A blazing wall of fire that deals 5d8 [Fire](https://bg3.wiki/wiki/Fire) to anyone within 3 m (10 ft). |
-| [Wall of Fire: Aura](https://bg3.wiki/wiki/Wall_of_Fire:_Aura) | • Engulfed in a wall of blazings flames. The affected entity takes 5d8 + 1d8 per additional Spell Level [Fire](https://bg3.wiki/wiki/Fire) damage per turn it stays within 3 m (10 ft) of the fire. |
+| Wall of Fire | • A blazing wall of fire that deals 5d8 [Fire](../core-rules/damage-types/fire.md) to anyone within 3 m (10 ft). |
+| [Wall of Fire: Aura](wall-of-fire-aura.md) | • Engulfed in a wall of blazings flames. The affected entity takes 5d8 + 1d8 per additional Spell Level [Fire](../core-rules/damage-types/fire.md) damage per turn it stays within 3 m (10 ft) of the fire. |

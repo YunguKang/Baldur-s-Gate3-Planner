@@ -24,7 +24,7 @@ uids:
 **Devouring Brain**
 
 - The starving illithid is fully focused on eating its first brain in an age.
-- Consuming the brain provides the equivalent of one [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen).
+- Consuming the brain provides the equivalent of one [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 ## Sources of Devouring Brain
 
-- [Mind Flayer Brain](https://bg3.wiki/wiki/Mind_Flayer_Brain)
+- [Mind Flayer Brain](../items/consumables/mind-flayer-brain.md)

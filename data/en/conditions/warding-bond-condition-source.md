@@ -29,13 +29,13 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WARDING_BOND`
+[Stack ID](../core-rules/conditions.md): `WARDING_BOND`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Warding Bond
 
-- [Warding Bond](https://bg3.wiki/wiki/Warding_Bond)
+- [Warding Bond](../spells/level-2/warding-bond.md)
 
 ## Conditions with the same stack ID
 
@@ -50,4 +50,4 @@ WARDING_BOND
 | Condition | Effects |
 |---|---|
 | Warding Bond | • Creature is bound to an ally. Each time the ally takes damage, the creature takes the same amount of damage. |
-| [Warding Bond](https://bg3.wiki/wiki/Warding_Bond_(condition,_target)) | • Affected entity has a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Resistance](https://bg3.wiki/wiki/Resistance) to all damage.<br>• Each time it takes damage, the spellcaster takes the same amount of damage. |
+| [Warding Bond](warding-bond-condition-target.md) | • Affected entity has a +1 bonus to [Armour Class](../core-rules/armour-class.md) and [Saving Throws](../core-rules/saving-throws.md), and [Resistance](../core-rules/resistances.md) to all damage.<br>• Each time it takes damage, the spellcaster takes the same amount of damage. |

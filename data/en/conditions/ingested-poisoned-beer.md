@@ -25,9 +25,9 @@ uids:
 **Ingested Poisoned Beer**
 
 - Beer mixed with a deadly toxin courses through the character's veins, slowly killing it.
-- Affected entity takes 1d6+6 [Poison](https://bg3.wiki/wiki/Poison) damage per turn, for 10 turns.
+- Affected entity takes 1d6+6 [Poison](../core-rules/damage-types/poison.md) damage per turn, for 10 turns.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -35,10 +35,10 @@ UID
 
 `GOB_SMALLPOISON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GOB_SMALLPOISON`
+[Stack ID](../core-rules/conditions.md): `GOB_SMALLPOISON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 ## Sources of Ingested Poisoned Beer
 
-- [Stained Cask](https://bg3.wiki/wiki/Stained_Cask)
+- [Stained Cask](../world/stained-cask.md)

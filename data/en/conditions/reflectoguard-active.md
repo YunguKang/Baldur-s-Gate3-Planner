@@ -32,14 +32,14 @@ UID
 
 `WYR_GORTASH_REFLECTOGUARD_EFFECT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_GORTASH_REFLECTOGUARD_EFFECT`
+[Stack ID](../core-rules/conditions.md): `WYR_GORTASH_REFLECTOGUARD_EFFECT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
-- For details on functioning, see [Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell).
+- For details on functioning, see [Reflective Shell](../features/actions/reflective-shell.md).
 
 ## Sources of Reflectoguard Active
 
-- [Reflectoguard](https://bg3.wiki/wiki/Reflectoguard)
+- [Reflectoguard](../items/consumables/reflectoguard.md)

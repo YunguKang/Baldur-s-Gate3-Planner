@@ -23,7 +23,7 @@ uids:
 
 **Astral Conduit**
 
-- The affected entity can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](https://bg3.wiki/wiki/Astral_Rift), but can [Summon](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+- The affected entity can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](../spells/level-3/astral-rift.md), but can [Summon](../features/actions/extraplanar-summons.md) an ally every other turn.
 
 ## Technical details
 
@@ -31,21 +31,21 @@ UID
 
 `LOW_OPENGATE_CHANNEL`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Grants:
 
-- **[Extraplanar Summons](https://bg3.wiki/wiki/Extraplanar_Summons)**: Pull an ally into battle through the open [Astral Rift](https://bg3.wiki/wiki/Astral_Rift). (Recharge: Every other turn.)
+- **[Extraplanar Summons](../features/actions/extraplanar-summons.md)**: Pull an ally into battle through the open [Astral Rift](../spells/level-3/astral-rift.md). (Recharge: Every other turn.)
 
 ## Sources of Astral Conduit
 
-- [Astral Rift](https://bg3.wiki/wiki/Astral_Rift)
+- [Astral Rift](../spells/level-3/astral-rift.md)
 
 ## Creatures with Astral Conduit
 
-- [Ri'zel](https://bg3.wiki/wiki/Ri%27zel)
-- [Zyrlak](https://bg3.wiki/wiki/Zyrlak)
+- [Ri'zel](../creatures/rizel.md)
+- [Zyrlak](../creatures/zyrlak.md)
 
 ## Brief preview
 
-Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](https://bg3.wiki/wiki/Astral_Rift), but can [Summon](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](../spells/level-3/astral-rift.md), but can [Summon](../features/actions/extraplanar-summons.md) an ally every other turn.

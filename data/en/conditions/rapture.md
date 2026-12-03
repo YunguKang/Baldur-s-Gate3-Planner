@@ -24,7 +24,7 @@ uids:
 
 **Rapture**
 
-- Has a +1d6 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). Until next long rest.
+- Has a +1d6 bonus to [Attack Rolls](../core-rules/attacks.md), [Ability Checks](../core-rules/abilities.md), and [Saving Throws](../core-rules/saving-throws.md). Until next long rest.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `WYR_NYMPHGROTTO_RAPTURE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_NYMPHGROTTO_RAPTURE`
+[Stack ID](../core-rules/conditions.md): `WYR_NYMPHGROTTO_RAPTURE`
 
 ## Sources of Rapture
 
-- Dialogue option with [Naoise Nallinto](https://bg3.wiki/wiki/Naoise_Nallinto) in the [Nymph's Grotto](https://bg3.wiki/wiki/Sharess%27_Caress#Nymph's_Grotto), after killing the transformed Fist and succeeding a passive DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) to feel her arousal towards the mind flayer.
+- Dialogue option with [Naoise Nallinto](../creatures/naoise-nallinto.md) in the [Nymph's Grotto](../locations/sharess-caress.md), after killing the transformed Fist and succeeding a passive DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) to feel her arousal towards the mind flayer.

@@ -24,19 +24,19 @@ uids:
 
 **Disengage**
 
-- Can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+- Can move without provoking [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DISENGAGE`
+[Stack ID](../core-rules/conditions.md): `DISENGAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Disengage
 
-- [Cautious Healer](https://bg3.wiki/wiki/Cautious_Healer)
-- [Cunning Action: Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage)
-- [Disengage](https://bg3.wiki/wiki/Disengage)
-- [Disengage: Bonus Action](https://bg3.wiki/wiki/Disengage:_Bonus_Action)
-- [Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape)
-- [Step of the Wind: Disengage](https://bg3.wiki/wiki/Step_of_the_Wind:_Disengage)
+- [Cautious Healer](../features/passive/cautious-healer.md)
+- [Cunning Action: Disengage](../features/actions/cunning-action-disengage.md)
+- [Disengage](../features/actions/disengage.md)
+- [Disengage: Bonus Action](../features/actions/disengage-bonus-action.md)
+- [Nimble Escape](../features/actions/nimble-escape.md)
+- [Step of the Wind: Disengage](../features/actions/step-of-the-wind-disengage.md)

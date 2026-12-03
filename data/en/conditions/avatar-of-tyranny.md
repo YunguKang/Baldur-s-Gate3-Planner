@@ -27,8 +27,8 @@ uids:
 
 **Avatar of Tyranny**
 
-- Bane has come to Gortash's aid! Gortash has 150 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points), [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_check) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)... And now has fearsome new powers!
-- Affected entity gains an extra 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage to unarmed attacks and [Immunity](https://bg3.wiki/wiki/Immune) to [Thunder](https://bg3.wiki/wiki/Thunder), [Fire](https://bg3.wiki/wiki/Fire), and [Force](https://bg3.wiki/wiki/Force) damage.
+- Bane has come to Gortash's aid! Gortash has 150 [temporary hit points](../core-rules/hit-points.md), [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Strength](../core-rules/abilities/strength.md) [Saving Throws](../core-rules/saving-throws.md)... And now has fearsome new powers!
+- Affected entity gains an extra 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage to unarmed attacks and [Immunity](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md), [Fire](../core-rules/damage-types/fire.md), and [Force](../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -36,28 +36,28 @@ UID
 
 `WYR_GORTASH_BANE_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_GORTASH_BANE_BUFF`
+[Stack ID](../core-rules/conditions.md): `WYR_GORTASH_BANE_BUFF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[The Closed Fist of Bane](https://bg3.wiki/wiki/The_Closed_Fist_of_Bane) (Bonus Action)**: Conjure the divine aspect of Bane the Accursed - a fist that hangs in the air until the end of the round before falling, crushing anyone under it for 12d10 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[The Closed Fist of Bane](../spells/level-6/the-closed-fist-of-bane.md) (Bonus Action)**: Conjure the divine aspect of Bane the Accursed - a fist that hangs in the air until the end of the round before falling, crushing anyone under it for 12d10 [Force](../core-rules/damage-types/force.md) damage.
 
-- **[Tyrant's Bindings](https://bg3.wiki/wiki/Tyrant%27s_Bindings) (Bonus Action)**: Create heavy magical chains that bind to your targets, halving their [Movement](https://bg3.wiki/wiki/Movement_Speed) speed. If the chains are still present at the beginning of your next turn, they break, dealing 8d8 [Force](https://bg3.wiki/wiki/Force) damage to all targets.
+- **[Tyrant's Bindings](../spells/level-6/tyrants-bindings.md) (Bonus Action)**: Create heavy magical chains that bind to your targets, halving their [Movement](../core-rules/resources.md) speed. If the chains are still present at the beginning of your next turn, they break, dealing 8d8 [Force](../core-rules/damage-types/force.md) damage to all targets.
 
-- **[Empowered Unarmed Strike](https://bg3.wiki/wiki/Empowered_Unarmed_Strike) (Action)**: Blessed by the unholy strength of Bane, deal 1d4 + Strength modifier [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage and 4d8 + Strength modifer [Force](https://bg3.wiki/wiki/Force) damage. (Recharge: Per turn.)
+- **[Empowered Unarmed Strike](../features/actions/empowered-unarmed-strike.md) (Action)**: Blessed by the unholy strength of Bane, deal 1d4 + Strength modifier [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage and 4d8 + Strength modifer [Force](../core-rules/damage-types/force.md) damage. (Recharge: Per turn.)
 
 ## Passive: Extra Attack
 
-[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)
+[Extra Attack](../features/passive/extra-attack.md)
 
 You can make an additional free attack after making an unarmed or weapon attack.
 
 ## Notes
 
-- Avatar of Tyranny also grants +4 [Strength](https://bg3.wiki/wiki/Strength) and [Extra Attack](https://bg3.wiki/wiki/Extra_Attack)Unknown action to Gortash.
+- Avatar of Tyranny also grants +4 [Strength](../core-rules/abilities/strength.md) and [Extra Attack](../features/passive/extra-attack.md)Unknown action to Gortash.
 
 ## Sources of Avatar of Tyranny
 
-- [Invoke the Black Hand](https://bg3.wiki/wiki/Invoke_the_Black_Hand)
+- [Invoke the Black Hand](../features/actions/invoke-the-black-hand.md)

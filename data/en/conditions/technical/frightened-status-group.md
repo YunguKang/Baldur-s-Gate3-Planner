@@ -39,7 +39,7 @@ The following spells/actions grant immunity to all conditions in this status gro
 
 - [Aura of Courage](../../features/actions/aura-of-courage.md)
 - [Calm Emotions](../../spells/level-2/calm-emotions.md)
-- [Form of Dread](https://bg3.wiki/wiki/Form_of_Dread)
+- [Form of Dread](../../features/actions/form-of-dread.md)
 - [Heroes' Feast](../../spells/level-6/heroes-feast.md)
 - [Heroism](../../spells/level-1/heroism.md)
 - [Protection from Evil and Good](../../spells/level-1/protection-from-evil-and-good.md)
@@ -51,22 +51,22 @@ The following passive features grant immunity to all conditions in this status g
 
 The following conditions grant immunity to all conditions in this status group:
 
-- [Psionic Ward Aura](https://bg3.wiki/wiki/Psionic_Ward_Aura)
-- [Psionic Ward](https://bg3.wiki/wiki/Psionic_Ward_(condition))
-- [Spore Servant](https://bg3.wiki/wiki/Spore_Servant)
+- [Psionic Ward Aura](../psionic-ward-aura.md)
+- [Psionic Ward](../psionic-ward-condition.md)
+- [Spore Servant](../spore-servant.md)
 
 ## List of conditions in Frightened
 
 | Condition | Effects |
 |---|---|
-| [Abjure Enemy: Frightened](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
-| [Fearful](https://bg3.wiki/wiki/Fearful_(Eyebite)) | • Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Abjure Enemy: Frightened](../abjure-enemy-frightened.md) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
+| [Fearful](../fearful-eyebite.md) | • Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
 | [Fearful](../fearful.md) | • Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Fearful](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence)) | • Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).<br>• Must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Fearful](../fearful-intimidating-presence.md) | • Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).<br>• Must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
 | [Frightened](../frightened.md) | • Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
 | [Frightened](../frightened-mortal-reminder.md) | • Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
-| [Heartform Terror: Ceremorphosis](https://bg3.wiki/wiki/Heartform_Terror:_Ceremorphosis_(condition)) | • Overcome with the fear they've turned into an illithid, the affected entity cannot move or take actions. |
-| [Meenlock Fear](https://bg3.wiki/wiki/Meenlock_Fear) | • The affected creature's proximity to a Meenlock fills it with fear. It is [Frightened](../frightened.md) unless it succeeds a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). |
-| [Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition)) | • Cannot move.<br>• Affected entities have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
-| [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition)) | • Affected entity is haunted by its worst nightmares. • It takes 4d10 [Psychic](../../core-rules/damage-types/psychic.md) damage per turn, cannot move, and has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
-| [Unnerved](https://bg3.wiki/wiki/Unnerved) | • This entity cannot take [Actions](../../core-rules/resources.md) as their courage has been stifled by a ghost. |
+| [Heartform Terror: Ceremorphosis](../heartform-terror-ceremorphosis-condition.md) | • Overcome with the fear they've turned into an illithid, the affected entity cannot move or take actions. |
+| [Meenlock Fear](../meenlock-fear.md) | • The affected creature's proximity to a Meenlock fills it with fear. It is [Frightened](../frightened.md) unless it succeeds a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md). |
+| [Missing Pets](../missing-pets-condition.md) | • Cannot move.<br>• Affected entities have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
+| [Phantasmal Killer](../phantasmal-killer-condition.md) | • Affected entity is haunted by its worst nightmares. • It takes 4d10 [Psychic](../../core-rules/damage-types/psychic.md) damage per turn, cannot move, and has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md). |
+| [Unnerved](../unnerved.md) | • This entity cannot take [Actions](../../core-rules/resources.md) as their courage has been stifled by a ghost. |

@@ -33,5 +33,5 @@ UID
 
 ## Creatures with Mage-Animated
 
-- [Klank](https://bg3.wiki/wiki/Klank)
-- [Krank](https://bg3.wiki/wiki/Krank)
+- [Klank](../creatures/klank.md)
+- [Krank](../creatures/krank.md)

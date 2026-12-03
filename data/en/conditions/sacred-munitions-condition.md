@@ -24,7 +24,7 @@ uids:
 
 **Sacred Munitions**
 
-- Affected entity's ranged weapon attacks possibly inflict [Turn Undead](https://bg3.wiki/wiki/Turn_Undead) on a target.
+- Affected entity's ranged weapon attacks possibly inflict [Turn Undead](../features/actions/turn-undead.md) on a target.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_WEAPON_ACTION_UNDEAD_TURNING_BOLT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_WEAPON_ACTION_UNDEAD_TURNING_BOLT`
+[Stack ID](../core-rules/conditions.md): `MAG_WEAPON_ACTION_UNDEAD_TURNING_BOLT`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Sacred Munitions
 
-- [Sacred Munitions](https://bg3.wiki/wiki/Sacred_Munitions)
+- [Sacred Munitions](../features/actions/sacred-munitions.md)

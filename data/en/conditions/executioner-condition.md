@@ -26,7 +26,7 @@ uids:
 
 **Executioner**
 
-- Spurred on by bloodlust. Next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+- Spurred on by bloodlust. Next [Attack Roll](../core-rules/attacks.md) will be a [Critical Hit](../core-rules/critical-hit.md).
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `MAG_CRITICAL_CRITICAL_EXECUTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CRITICAL_CRITICAL_EXECUTION`
+[Stack ID](../core-rules/conditions.md): `MAG_CRITICAL_CRITICAL_EXECUTION`
 
 ## Reaction: Executioner
 
 Executioner
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest) when you kill a creature, your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Once per [Long Rest](../core-rules/resting.md) when you kill a creature, your next [Attack Roll](../core-rules/attacks.md) will be a [Critical Hit](../core-rules/critical-hit.md).
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 - Ask
 - UID `Interrupt_MAG_CriticalExecution`
 
 ## Sources of Executioner
 
-- [Executioner](https://bg3.wiki/wiki/Executioner)
+- [Executioner](../features/passive/executioner.md)

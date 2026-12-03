@@ -34,9 +34,9 @@ UID
 
 `CRE_HATCHERY_ACIDPOOL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CAUSTIC_BRINE`
+[Stack ID](../core-rules/conditions.md): `CAUSTIC_BRINE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 ## Conditions with the same stack ID
 
@@ -51,4 +51,4 @@ CAUSTIC_BRINE
 | Condition | Effects |
 |---|---|
 | Burning Acid | • The hatchery waters burn through all those who'd intrude upon it. |
-| [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition)) | • Takes 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn. |
+| [Caustic Brine](caustic-brine-condition.md) | • Takes 1d4 [Acid](../core-rules/damage-types/acid.md) damage per turn. |

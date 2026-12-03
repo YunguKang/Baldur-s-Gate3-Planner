@@ -24,7 +24,7 @@ uids:
 
 **Great Weapon Master: Bonus Attack**
 
-- Can make a melee attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+- Can make a melee attack as a [Bonus Action](../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,19 +32,19 @@ UID
 
 `GREAT_WEAPON_MASTER_BONUS_ATTACK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GREAT_WEAPON_MASTER_DAMAGE`
+[Stack ID](../core-rules/conditions.md): `GREAT_WEAPON_MASTER_DAMAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Grants:
 
-- **[Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack_(attack)) (Bonus Action)**: As a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), make a melee attack with your equipped weapon.
+- **[Great Weapon Master: Bonus Attack](../features/actions/great-weapon-master-bonus-attack-attack.md) (Bonus Action)**: As a [Bonus Action](../core-rules/resources.md), make a melee attack with your equipped weapon.
 
 ## Notes
 
@@ -52,4 +52,4 @@ UID
 
 ## Sources of Great Weapon Master: Bonus Attack
 
-- [Great Weapon Master: Bonus Attack](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)
+- [Great Weapon Master: Bonus Attack](../features/passive/great-weapon-master-bonus-attack.md)

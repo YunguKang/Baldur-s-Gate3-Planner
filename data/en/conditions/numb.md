@@ -24,7 +24,7 @@ uids:
 
 **Numb**
 
-- Your puny attacks can't break through the numbness Thisobald feels. He is [Immune](https://bg3.wiki/wiki/Immune) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Your puny attacks can't break through the numbness Thisobald feels. He is [Immune](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `TWN_DISTILLERY_NUMB`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_NUMB`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_NUMB`
 
 ## Notes
 
-- This is a condition which can effect [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm).
-- This condition will be replaced by the the [Blacked Out](https://bg3.wiki/wiki/Blacked_Out) condition after Thisobald regurgitates three times.
+- This is a condition which can effect [Thisobald Thorm](../creatures/thisobald-thorm.md).
+- This condition will be replaced by the the [Blacked Out](blacked-out.md) condition after Thisobald regurgitates three times.
 
 ## Creatures with Numb
 
-- [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [Thisobald Thorm](../creatures/thisobald-thorm.md)
 
 ## Brief preview
 
-[Immune](https://bg3.wiki/wiki/Immune) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), and [Thunder](https://bg3.wiki/wiki/Thunder).
+[Immune](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), [Bludgeoning](../core-rules/damage-types/bludgeoning.md), and [Thunder](../core-rules/damage-types/thunder.md).

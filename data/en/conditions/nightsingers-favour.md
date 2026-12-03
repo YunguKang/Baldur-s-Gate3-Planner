@@ -25,7 +25,7 @@ uids:
 
 **Nightsinger's Favour**
 
-- Affected entity is [Resistant](https://bg3.wiki/wiki/Resistant) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity is [Resistant](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage until your next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -33,14 +33,14 @@ UID
 
 `SHA_ALTAR_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHA_ALTAR_BUFF`
+[Stack ID](../core-rules/conditions.md): `SHA_ALTAR_BUFF`
 
 ## Sources of Nightsinger's Favour
 
-- Succeed a DC 14 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) at the [Altar to Shar](https://bg3.wiki/wiki/Altar_to_Shar) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar).
+- Succeed a DC 14 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) at the [Altar to Shar](../meta/altar-to-shar.md) in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
 
 ## Notes
 
-- Failing the check results in being cursed with [Shar-Stricken](https://bg3.wiki/wiki/Shar-Stricken).
-- If [Shadowheart](https://bg3.wiki/wiki/Shadowheart) prays at the Altar to [Shar](https://bg3.wiki/wiki/Shar), she must offer more than a prayer to receive Shar's blessing.
-- Clerics with devotion to an evil [Deity](https://bg3.wiki/wiki/Deities) receive this condition without the [Skill Check](https://bg3.wiki/wiki/Skill_Check).
+- Failing the check results in being cursed with [Shar-Stricken](shar-stricken.md).
+- If [Shadowheart](../creatures/shadowheart.md) prays at the Altar to [Shar](../creatures/shar.md), she must offer more than a prayer to receive Shar's blessing.
+- Clerics with devotion to an evil [Deity](../lore/deities.md) receive this condition without the [Skill Check](https://bg3.wiki/wiki/Skill_Check).

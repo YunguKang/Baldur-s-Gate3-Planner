@@ -24,7 +24,7 @@ uids:
 
 **Lethal Concealment**
 
-- Deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) while [Hidden](https://bg3.wiki/wiki/Hiding).
+- Deal an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) while [Hidden](hiding.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_HIDING_NECROTIC_DAMAGE_BONUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HIDING_NECROTIC_DAMAGE_BONUS`
+[Stack ID](../core-rules/conditions.md): `MAG_HIDING_NECROTIC_DAMAGE_BONUS`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Sources of Lethal Concealment
 
-- [Dread Iron Ambush](https://bg3.wiki/wiki/Dread_Iron_Ambush)
+- [Dread Iron Ambush](../features/passive/dread-iron-ambush.md)

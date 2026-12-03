@@ -38,16 +38,16 @@ UIDs
 
 `STEADY_RANGED_CROSSBOW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STEADY`
+[Stack ID](../core-rules/conditions.md): `STEADY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
-- The damage rerolling applies to attacks made with melee weapons with [Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee)) or ranged weapons with [Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)).
-- The damage reroll seems to be applied to all damage dealt from applicable attacks, not just the weapon damage. For example, when dealing damage to a target under the effect of [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek) the resulting 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage is also rolled twice.
+- The damage rerolling applies to attacks made with melee weapons with [Brace (Melee)](../features/actions/brace-melee.md) or ranged weapons with [Brace (Ranged)](../features/actions/brace-ranged.md).
+- The damage reroll seems to be applied to all damage dealt from applicable attacks, not just the weapon damage. For example, when dealing damage to a target under the effect of [Phalar Aluve: Shriek](../features/actions/phalar-aluve-shriek.md) the resulting 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage is also rolled twice.
 
 ## Sources of Braced
 
-- [Brace (Melee)](https://bg3.wiki/wiki/Brace_(Melee))
-- [Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged))
+- [Brace (Melee)](../features/actions/brace-melee.md)
+- [Brace (Ranged)](../features/actions/brace-ranged.md)

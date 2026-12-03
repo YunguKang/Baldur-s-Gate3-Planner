@@ -25,7 +25,7 @@ uids:
 
 **Confused**
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `CONFUSION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MADNESS`
+[Stack ID](../core-rules/conditions.md): `MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Confused](https://bg3.wiki/wiki/SG_Confused)
+[Status groups](../core-rules/status-groups.md): [SG_Confused](technical/sg-confused.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -47,15 +47,15 @@ UID
 
 ## Sources of Confused
 
-- [Infectious Madness](https://bg3.wiki/wiki/Infectious_Madness)
-- [Scar of Mirages](https://bg3.wiki/wiki/Scar_of_Mirages)
-- [Animus Screech](https://bg3.wiki/wiki/Animus_Screech)
-- [Confusion](https://bg3.wiki/wiki/Confusion)
-- [Disconcerting Visage](https://bg3.wiki/wiki/Disconcerting_Visage)
-- [Disconcerting Visage (Tactician)](https://bg3.wiki/wiki/Disconcerting_Visage_(Tactician))
-- [Mind Screech](https://bg3.wiki/wiki/Mind_Screech)
-- [Rolan's Colour Spray](https://bg3.wiki/wiki/Rolan%27s_Colour_Spray)
-- [Wail of Loss (Assistant)](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant))
+- [Infectious Madness](../features/passive/infectious-madness.md)
+- [Scar of Mirages](../features/passive/scar-of-mirages.md)
+- [Animus Screech](../features/actions/animus-screech.md)
+- [Confusion](../spells/level-4/confusion.md)
+- [Disconcerting Visage](../spells/level-5/disconcerting-visage.md)
+- [Disconcerting Visage (Tactician)](../spells/level-5/disconcerting-visage-tactician.md)
+- [Mind Screech](../features/actions/mind-screech.md)
+- [Rolan's Colour Spray](../spells/level-1/rolans-colour-spray.md)
+- [Wail of Loss (Assistant)](../spells/level-4/wail-of-loss-assistant.md)
 
 ## Conditions with the same stack ID
 
@@ -69,6 +69,6 @@ MADNESS
 
 | Condition | Effects |
 |---|---|
-| Confused | • Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
-| [Insanity's Kiss](https://bg3.wiki/wiki/Insanity%27s_Kiss_(condition)) | • [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration. |
-| [Madness](https://bg3.wiki/wiki/Madness) | • [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity. |
+| Confused | • Affected entity is [hostile](../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
+| [Insanity's Kiss](insanitys-kiss-condition.md) | • [Hostile](../core-rules/hostile.md) to all other creatures for the condition's duration. |
+| [Madness](madness.md) | • [Hostile](../core-rules/hostile.md) to everyone in the vicinity. |

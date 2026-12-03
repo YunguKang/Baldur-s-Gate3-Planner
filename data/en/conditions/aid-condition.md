@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `AID`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
@@ -43,8 +43,8 @@ UID
 
 ## Sources of Aid
 
-- [Scroll of Aid](https://bg3.wiki/wiki/Scroll_of_Aid)
+- [Scroll of Aid](../items/consumables/scroll-of-aid.md)
 - [Absolute's Talisman: Aid](../spells/level-2/absolutes-talisman-aid.md)
 - [Aid](../spells/level-2/aid.md)
 - [Khalid's Gift: Aid](../spells/level-3/khalids-gift-aid.md)
-- [Shield of Devotion: Aid](https://bg3.wiki/wiki/Shield_of_Devotion:_Aid)
+- [Shield of Devotion: Aid](../spells/level-3/shield-of-devotion-aid.md)

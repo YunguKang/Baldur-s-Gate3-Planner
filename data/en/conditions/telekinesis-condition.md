@@ -24,7 +24,7 @@ uids:
 
 **Telekinesis**
 
-- Once per turn, the affected entity can telekinetically throw a creature or object again without expending a [Spell Slot](https://bg3.wiki/wiki/Spell_Slot)
+- Once per turn, the affected entity can telekinetically throw a creature or object again without expending a [Spell Slot](../spells/spells.md)
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `TELEKINESIS_TECHNICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TELEKINESIS_TECHNICAL`
+[Stack ID](../core-rules/conditions.md): `TELEKINESIS_TECHNICAL`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Telekinesis
 
-- [Telekinesis](https://bg3.wiki/wiki/Telekinesis)
+- [Telekinesis](../spells/level-5/telekinesis.md)

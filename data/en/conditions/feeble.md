@@ -25,7 +25,7 @@ uids:
 
 **Feeble**
 
-- Deal only half damage with weapon attacks that use [Strength](https://bg3.wiki/wiki/Strength). At the end of each turn, the affected creature can make a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+- Deal only half damage with weapon attacks that use [Strength](../core-rules/abilities/strength.md). At the end of each turn, the affected creature can make a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `RAY_OF_ENFEEBLEMENT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RAY_OF_ENFEEBLEMENT`
+[Stack ID](../core-rules/conditions.md): `RAY_OF_ENFEEBLEMENT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Feeble
 
-- [Scroll of Ray of Enfeeblement](https://bg3.wiki/wiki/Scroll_of_Ray_of_Enfeeblement)
-- [Mapped Terror: Powerlessness](https://bg3.wiki/wiki/Mapped_Terror:_Powerlessness)
-- [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement)
-- [Arcane Shot: Enfeebling Arrow](https://bg3.wiki/wiki/Arcane_Shot:_Enfeebling_Arrow)
+- [Scroll of Ray of Enfeeblement](../items/consumables/scroll-of-ray-of-enfeeblement.md)
+- [Mapped Terror: Powerlessness](../spells/level-4/mapped-terror-powerlessness.md)
+- [Ray of Enfeeblement](../spells/level-2/ray-of-enfeeblement.md)
+- [Arcane Shot: Enfeebling Arrow](../features/actions/arcane-shot-enfeebling-arrow.md)

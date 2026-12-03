@@ -24,15 +24,15 @@ wiki_categories:
 **Unbridled Wrath**
 
 - Releasing a decade of pent-up rage in a blaze of infernal fury.
-- The affected entity is [Immune](https://bg3.wiki/wiki/Immunity) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- The affected entity is [Immune](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md)
 
 ## Notes
 
 - An affected party member is fully controlled by the game's AI, which may behave in unexpected ways.
-- Temporarily acquired by [Karlach](https://bg3.wiki/wiki/Karlach) immediately after killing [Anders](https://bg3.wiki/wiki/Anders) and the other "Paladins of Tyr."
+- Temporarily acquired by [Karlach](../creatures/karlach.md) immediately after killing [Anders](../creatures/anders.md) and the other "Paladins of Tyr."

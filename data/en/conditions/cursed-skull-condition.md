@@ -24,9 +24,9 @@ uids:
 
 **Cursed Skull**
 
-- This [skull](https://bg3.wiki/wiki/Cursed_Skull) is cursed with necromantic powers that shoots [thunderwaves](https://bg3.wiki/wiki/Thunderwave).
+- This [skull](../world/cursed-skull.md) is cursed with necromantic powers that shoots [thunderwaves](../spells/level-1/thunderwave.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,20 +34,20 @@ UID
 
 `LOW_OSKARSBELOVED_CURSEDSKULL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_OSKARSBELOVED_CURSEDSKULL`
+[Stack ID](../core-rules/conditions.md): `LOW_OSKARSBELOVED_CURSEDSKULL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Condition: Haunted Approach
 
-**[Haunted Approach](https://bg3.wiki/wiki/Haunted_Approach)**
+**[Haunted Approach](haunted-approach.md)**
 
 Radius: 3 m (10 ft)
 
-- This creature's [Movement speed](https://bg3.wiki/wiki/Movement_speed) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull)
+- This creature's [Movement speed](../core-rules/resources.md) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](../world/cursed-skull.md)
 
 ## Creatures with Cursed Skull
 
-- [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull)
+- [Cursed Skull](../world/cursed-skull.md)

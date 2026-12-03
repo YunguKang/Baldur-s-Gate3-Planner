@@ -24,7 +24,7 @@ uids:
 
 **Guided Strike: Active**
 
-- You have a +10 bonus to your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- You have a +10 bonus to your next [Attack Roll](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `GUIDED_STRIKE_BONUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GUIDING_STRIKE`
+[Stack ID](../core-rules/conditions.md): `GUIDING_STRIKE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Guided Strike: Active
 
-- [Guided Strike](https://bg3.wiki/wiki/Guided_Strike)
+- [Guided Strike](../features/actions/guided-strike.md)

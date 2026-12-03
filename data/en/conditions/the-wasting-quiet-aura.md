@@ -22,18 +22,18 @@ wiki_categories:
 
 # The Wasting Quiet (aura)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **The Wasting Quiet**
 
-- Any creatures within this miasma of childlike terror are [Silenced](https://bg3.wiki/wiki/Silenced) and take 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every time they enter or start their turn inside.
+- Any creatures within this miasma of childlike terror are [Silenced](silenced.md) and take 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage every time they enter or start their turn inside.
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: The Wasting Quiet
 
-**[The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(condition))**
+**[The Wasting Quiet](the-wasting-quiet-condition.md)**
 
-- The creature is [Silenced](https://bg3.wiki/wiki/Silenced) and takes 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every time they enter or start their turn inside this miasma of childlike terror.
+- The creature is [Silenced](silenced.md) and takes 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage every time they enter or start their turn inside this miasma of childlike terror.

@@ -25,8 +25,8 @@ uids:
 
 **Ready to Parry**
 
-- The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 10.
-- The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained).
+- The [Githyanki](../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 10.
+- The Githyanki can parry an attack as long as they have a [Reaction](../core-rules/resources.md), they wield a [greatsword](../equipment/other/greatswords.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md) or [Restrained](restrained.md).
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `PARRY_GITHYANKI`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PARRY_GITHYANKI`
+[Stack ID](../core-rules/conditions.md): `PARRY_GITHYANKI`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Ready to Parry
 
-- [Githyanki Parry](https://bg3.wiki/wiki/Githyanki_Parry)
+- [Githyanki Parry](../features/passive/githyanki-parry.md)
 
 ## Creatures with Ready to Parry
 
-- [Baretha](https://bg3.wiki/wiki/Baretha)
-- [Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- [Baretha](../creatures/baretha.md)
+- [Har'rak](../creatures/harrak.md)
 
 ## Conditions with the same stack ID
 
@@ -59,9 +59,9 @@ PARRY_GITHYANKI
 
 | Condition | Effects |
 |---|---|
-| Ready to Parry | • The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 10.<br>• The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)). |
-| [Ready to Parry](https://bg3.wiki/wiki/Ready_to_Parry_(supreme)) | • The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 20.<br>• The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)). |
+| Ready to Parry | • The [Githyanki](../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 10.<br>• The Githyanki can parry an attack as long as they have a [Reaction](../core-rules/resources.md), they wield a [greatsword](../equipment/other/greatswords.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md) or [Restrained](restrained.md). |
+| [Ready to Parry](ready-to-parry-supreme.md) | • The [Githyanki](../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 20.<br>• The Githyanki can parry an attack as long as they have a [Reaction](../core-rules/resources.md), they wield a [greatsword](../equipment/other/greatswords.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md) or [Restrained](restrained.md). |
 
 ## Brief preview
 
-Can parry as long as they have a [Reaction](https://bg3.wiki/wiki/Reaction), and wield a [greatsword](https://bg3.wiki/wiki/Greatsword), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded_(condition)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md), or [Restrained](restrained.md).

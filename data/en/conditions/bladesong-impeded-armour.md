@@ -25,7 +25,7 @@ uids:
 
 **Bladesong Impeded**
 
-- Bladesinging impeded by armour. Until the armour is removed, your [Bladesong](https://bg3.wiki/wiki/Bladesinging_(condition)) won't grant any benefits or let you generate Bladesong Charges.
+- Bladesinging impeded by armour. Until the armour is removed, your [Bladesong](bladesinging-condition.md) won't grant any benefits or let you generate Bladesong Charges.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `BLADESONG_ARMOR_MESSAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLADESONG_ARMOR_MESSAGE`
+[Stack ID](../core-rules/conditions.md): `BLADESONG_ARMOR_MESSAGE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Bladesong Impeded
 
-- [Bladesong](https://bg3.wiki/wiki/Bladesong)
+- [Bladesong](../features/actions/bladesong.md)

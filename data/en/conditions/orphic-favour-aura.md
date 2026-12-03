@@ -23,7 +23,7 @@ uids:
 
 **Orphic Favour Aura**
 
-- The Prince of the Comet protects his champions. He and nearby allies gain resistance to [Psychic](https://bg3.wiki/wiki/Psychic) and a +3 bonus to Intelligence, Wisdom, and Charisma [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- The Prince of the Comet protects his champions. He and nearby allies gain resistance to [Psychic](../core-rules/damage-types/psychic.md) and a +3 bonus to Intelligence, Wisdom, and Charisma [saving throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 ## Condition: Orphic Favour
 
-**[Orphic Favour](https://bg3.wiki/wiki/Orphic_Favour)**
+**[Orphic Favour](orphic-favour.md)**
 
 Radius: 18 m (60 ft)
 
-- While within 18 m (60 ft) of Prince Orpheus, the affected entity has resistance to [Psychic](https://bg3.wiki/wiki/Psychic) and a +3 bonus to Intelligence, Wisdom, and Charisma saving throws.
+- While within 18 m (60 ft) of Prince Orpheus, the affected entity has resistance to [Psychic](../core-rules/damage-types/psychic.md) and a +3 bonus to Intelligence, Wisdom, and Charisma saving throws.
 
 ## Creatures with Orphic Favour Aura
 
-- [Orpheus](https://bg3.wiki/wiki/Orpheus)
+- [Orpheus](../creatures/orpheus.md)

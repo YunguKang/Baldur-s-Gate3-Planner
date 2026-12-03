@@ -28,7 +28,7 @@ wiki_categories:
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
 ## Creature: Displacer Beast (creature)
 
@@ -38,13 +38,13 @@ wiki_categories:
 | Armour Class | Armour Class | 16 |
 | Movement Speed | Movement Speed | 12 m (40 ft) |
 
-- **[Dismiss Displacer Beast Shape](https://bg3.wiki/wiki/Dismiss_Displacer_Beast_Shape)**: Dismiss your displacer beast shape and change back to your original form.
+- **[Dismiss Displacer Beast Shape](../features/actions/dismiss-displacer-beast-shape.md)**: Dismiss your displacer beast shape and change back to your original form.
 
 - **[Displace](../features/actions/displace-displacer-beast.md) (Bonus Action)**: Teleport yourself and a target to a nearby location, shredding the target's mind and leaving behind an illusory copy of yourself.
 
-- **[Illusory Copy](https://bg3.wiki/wiki/Illusory_Copy) (Action)**: Create an illusory displacer beast to attack nearby enemies.
+- **[Illusory Copy](../features/actions/illusory-copy.md) (Action)**: Create an illusory displacer beast to attack nearby enemies.
 
-- **[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)**: Lash out with a sleek, spinous tentacle.
+- **[Tentacle Whip](../features/actions/tentacle-whip-displacer-beast.md) (Action)**: Lash out with a sleek, spinous tentacle.
 
 - **[Extra Attack](../features/passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 

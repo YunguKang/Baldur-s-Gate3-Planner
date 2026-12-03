@@ -24,14 +24,14 @@ uids:
 
 **Divine Favour**
 
-- Your weapons deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Your weapons deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIVINE_FAVOR`
+[Stack ID](../core-rules/conditions.md): `DIVINE_FAVOR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Divine Favour
 
-- [Divine Favour](https://bg3.wiki/wiki/Divine_Favour)
+- [Divine Favour](../spells/level-1/divine-favour.md)

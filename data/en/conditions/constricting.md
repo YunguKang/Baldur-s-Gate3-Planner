@@ -24,7 +24,7 @@ uids:
 
 **Constricting**
 
-- Wrapped around a target to [Constrict](https://bg3.wiki/wiki/Constricted) it and can't move.
+- Wrapped around a target to [Constrict](constricted.md) it and can't move.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `BLIGHT_CONSTRICT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLIGHT_CONSTRICT`
+[Stack ID](../core-rules/conditions.md): `BLIGHT_CONSTRICT`
 
 ## Notes
 
-- A creature with this condition cannot use [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- A creature with this condition cannot use [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), [Movement Speed](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 
 ## Sources of Constricting
 
-- [Constrict](https://bg3.wiki/wiki/Constrict)
+- [Constrict](../features/actions/constrict.md)

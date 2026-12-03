@@ -24,7 +24,7 @@ uids:
 
 **Human Versatility**
 
-- Mundane pluckiness grants the affected entity [Proficiency](https://bg3.wiki/wiki/Proficiency) in all [skills](https://bg3.wiki/wiki/Skill) until the next [Long Rest](https://bg3.wiki/wiki/Long_Rest) due to the wily resourcefulness now bubbling within it.
+- Mundane pluckiness grants the affected entity [Proficiency](../core-rules/proficiency.md) in all [skills](../core-rules/abilities.md) until the next [Long Rest](../core-rules/resting.md) due to the wily resourcefulness now bubbling within it.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MOO_BLOODPOTION_HUMAN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_HUMAN`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_HUMAN`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Human Versatility
 
-- [Elixir of Human Versatility](https://bg3.wiki/wiki/Elixir_of_Human_Versatility)
+- [Elixir of Human Versatility](../items/consumables/elixir-of-human-versatility.md)

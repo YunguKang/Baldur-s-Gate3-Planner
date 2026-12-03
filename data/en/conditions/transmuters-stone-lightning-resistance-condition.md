@@ -24,14 +24,14 @@ uids:
 
 **Transmuter's Stone: Lightning Resistance**
 
-- Affected entity has [Resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) Damage, as long as it carries the transmuter's stone.
+- Affected entity has [Resistance](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) Damage, as long as it carries the transmuter's stone.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRANSMUTERS_STONE_LIGHTNING`
+[Stack ID](../core-rules/conditions.md): `TRANSMUTERS_STONE_LIGHTNING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Transmuter's Stone: Lightning Resistance
 
-- [Transmuter's Stone (Lightning)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Lightning))
+- [Transmuter's Stone (Lightning)](../items/other/transmuters-stone-lightning.md)

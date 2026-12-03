@@ -24,7 +24,7 @@ uids:
 
 **Arrow of Ilmater**
 
-- Cannot regain [Hit Points](https://bg3.wiki/wiki/Hit_Points)
+- Cannot regain [Hit Points](../core-rules/hit-points.md)
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `WRAITHS_EMBRACE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WRAITHS_EMBRACE`
+[Stack ID](../core-rules/conditions.md): `WRAITHS_EMBRACE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Arrow of Ilmater
 
-- [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater)
+- [Arrow of Ilmater](../items/consumables/arrow-of-ilmater.md)

@@ -22,7 +22,7 @@ uids:
 
 # Soul Echo (condition)
 
-> See also: [Soul Echo](https://bg3.wiki/wiki/Soul_Echo)
+> See also: [Soul Echo](../core-rules/soul-echo.md)
 
 **Soul Echo**
 
@@ -34,4 +34,4 @@ UID
 
 `DEAD_WILL_O_WISP`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IsInvulnerable](technical/status-properties-isinvulnerable.md)

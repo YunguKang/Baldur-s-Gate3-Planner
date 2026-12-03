@@ -27,7 +27,7 @@ uids:
 **Ephemeral Whispers**
 
 - Tempted by Ethel's whispers.
-- This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](hags-pawn.md).
 
 ## Technical details
 
@@ -37,24 +37,24 @@ UIDs
 
 `HAG_MASK_NPC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_MASK`
+[Stack ID](../core-rules/conditions.md): `HAG_MASK`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Hag's Pawn
 
-**[Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn)**
+**[Hag's Pawn](hags-pawn.md)**
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 13)
 
 - Ethel has taken control. Condition lasts until mask is removed or spellcaster is dead.
 
 ## Sources of Ephemeral Whispers
 
-- [Part of the Flock](https://bg3.wiki/wiki/Part_of_the_Flock)
+- [Part of the Flock](../features/passive/part-of-the-flock.md)
 
 ## Creatures with Ephemeral Whispers
 
-- [Mask of Servitude (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid))
-- [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid))
-- [Mask of Vengeance (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid))
+- [Mask of Servitude (The Blushing Mermaid)](../creatures/mask-of-servitude-the-blushing-mermaid.md)
+- [Mask of Terror (The Blushing Mermaid)](../creatures/mask-of-terror-the-blushing-mermaid.md)
+- [Mask of Vengeance (The Blushing Mermaid)](../creatures/mask-of-vengeance-the-blushing-mermaid.md)

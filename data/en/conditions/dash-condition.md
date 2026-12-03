@@ -24,7 +24,7 @@ uids:
 
 **Dash**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled.
+- [Movement Speed](../core-rules/resources.md) is doubled.
 
 ## Technical details
 
@@ -32,11 +32,11 @@ UID
 
 `DASH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DASH`
+[Stack ID](../core-rules/conditions.md): `DASH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [NonExtendable](https://bg3.wiki/wiki/Status_properties/NonExtendable)
+[More properties](../core-rules/conditions.md): [NonExtendable](technical/status-properties-nonextendable.md)
 
 ## Notes
 
@@ -47,7 +47,7 @@ UID
 
 ## Sources of Dash
 
-- [Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash)
-- [Dash](https://bg3.wiki/wiki/Dash)
-- [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action))
-- [Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash)
+- [Cunning Action: Dash](../features/actions/cunning-action-dash.md)
+- [Dash](../features/actions/dash.md)
+- [Dash (bonus action)](../features/actions/dash-bonus-action.md)
+- [Step of the Wind: Dash](../features/actions/step-of-the-wind-dash.md)

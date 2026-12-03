@@ -24,12 +24,12 @@ uids:
 
 **Tippler's Rage**
 
-- While the affected entity is [Drunk](https://bg3.wiki/wiki/Alcohol_(condition)), it has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It also creates a blast with each melee hit landed, dealing 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage to all creatures and objects in a radius of 3 m (10 ft), excluding the wielder.
+- While the affected entity is [Drunk](alcohol-condition.md), it has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). It also creates a blast with each melee hit landed, dealing 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage to all creatures and objects in a radius of 3 m (10 ft), excluding the wielder.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DRUNKARD_RAGE`
+[Stack ID](../core-rules/conditions.md): `MAG_DRUNKARD_RAGE`
 
 ## Sources of Tippler's Rage
 
-- [Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage)
+- [Tippler's Rage](../features/passive/tipplers-rage.md)

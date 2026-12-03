@@ -24,7 +24,7 @@ uids:
 
 **Open Warrens**
 
-- [Kobolds](https://bg3.wiki/wiki/Kobold) will continue to emerge from this tunnel while it is unobstructed.
+- [Kobolds](../races/kobold.md) will continue to emerge from this tunnel while it is unobstructed.
 
 ## Technical details
 
@@ -32,4 +32,4 @@ UID
 
 `LOW_KOBOLDHOLE_SPAWNKOBOLD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)

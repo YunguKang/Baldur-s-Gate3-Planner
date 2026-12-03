@@ -24,7 +24,7 @@ uids:
 
 **Mobile Flourish**
 
-- Can teleport to the target hit with [Mobile Flourish](https://bg3.wiki/wiki/Mobile_Flourish_(Melee)).
+- Can teleport to the target hit with [Mobile Flourish](../features/actions/mobile-flourish-melee.md).
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `BLADE_FLOURISH_MOBILE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLADE_FLOURISH_MOBILE`
+[Stack ID](../core-rules/conditions.md): `BLADE_FLOURISH_MOBILE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Grants:
 
-- **[Mobile Flourish: Teleport](https://bg3.wiki/wiki/Mobile_Flourish:_Teleport)**: Teleport to the target you hit with your Mobile Flourish ([Melee](https://bg3.wiki/wiki/Mobile_Flourish_(Melee)) or [Ranged](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged))).
+- **[Mobile Flourish: Teleport](../features/actions/mobile-flourish-teleport.md)**: Teleport to the target you hit with your Mobile Flourish ([Melee](../features/actions/mobile-flourish-melee.md) or [Ranged](../features/actions/mobile-flourish-ranged.md)).
 
 ## Sources of Mobile Flourish
 
-- [Mobile Flourish (Melee)](https://bg3.wiki/wiki/Mobile_Flourish_(Melee))
-- [Mobile Flourish (Ranged)](https://bg3.wiki/wiki/Mobile_Flourish_(Ranged))
+- [Mobile Flourish (Melee)](../features/actions/mobile-flourish-melee.md)
+- [Mobile Flourish (Ranged)](../features/actions/mobile-flourish-ranged.md)

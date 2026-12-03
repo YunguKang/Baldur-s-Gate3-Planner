@@ -25,8 +25,8 @@ uids:
 
 **Revitalising Gore**
 
-- Affected entity is drenched in its enemies' blood. It regains 2d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn.
-- At level 10, the healing is increased to 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn.
+- Affected entity is drenched in its enemies' blood. It regains 2d6 [Hit Points](../core-rules/hit-points.md) per turn.
+- At level 10, the healing is increased to 4d6 [Hit Points](../core-rules/hit-points.md) per turn.
 
 ## Technical details
 
@@ -38,12 +38,12 @@ UIDs
 
 Level 10 version
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VEINSPLITTER`
+[Stack ID](../core-rules/conditions.md): `VEINSPLITTER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Revitalising Gore
 
-- [Sumptuous Blood Bath](https://bg3.wiki/wiki/Sumptuous_Blood_Bath)
+- [Sumptuous Blood Bath](../features/actions/sumptuous-blood-bath.md)

@@ -24,9 +24,9 @@ uids:
 
 **Lover's Avarice**
 
-- [Wisdom](https://bg3.wiki/wiki/Wisdom) is indefinitely reduced by 1.
+- [Wisdom](../core-rules/abilities/wisdom.md) is indefinitely reduced by 1.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 `HAG_LOVERS_AVARICE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Notes
 
-- The effects can be removed by [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
+- The effects can be removed by [Remove Curse](../spells/level-3/remove-curse.md).
 
 ## Bugs
 
-- In contrast to [Broken Promises](https://bg3.wiki/wiki/Broken_Promises_(condition)), the Wisdom reduction curse is not actually indefinitely reduced; it ends after a long rest.
+- In contrast to [Broken Promises](broken-promises-condition.md), the Wisdom reduction curse is not actually indefinitely reduced; it ends after a long rest.
 - In the tooltip for an affected character's Wisdom ability, this condition's effect on the Wisdom score is listed as "-1 from Ability boost" despite the change being a decrease, not a boost.
 
 ## Sources of Lover's Avarice
 
-- [Lover's Avarice](https://bg3.wiki/wiki/Lover%27s_Avarice)
+- [Lover's Avarice](../items/consumables/lovers-avarice.md)

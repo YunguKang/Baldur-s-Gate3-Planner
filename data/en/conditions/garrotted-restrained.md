@@ -25,7 +25,7 @@ uids:
 
 **Garrotted: Restrained**
 
-- Cannot move. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage)
+- Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md)
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `GARROTE_TARGET_RESTRAINED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RESTRAINED`
+[Stack ID](../core-rules/conditions.md): `RESTRAINED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Garrotted: Restrained
 
-- [Garrotte (Meazel, tactician)](https://bg3.wiki/wiki/Garrotte_(Meazel,_tactician))
+- [Garrotte (Meazel, tactician)](../features/actions/garrotte-meazel-tactician.md)
 
 ## Conditions with the same stack ID
 
@@ -57,5 +57,5 @@ RESTRAINED
 
 | Condition | Effects |
 |---|---|
-| Garrotted: Restrained | • Cannot move. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) |
-| [Restrained](https://bg3.wiki/wiki/Restrained) | • Cannot move. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) |
+| Garrotted: Restrained | • Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md) |
+| [Restrained](restrained.md) | • Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md) |

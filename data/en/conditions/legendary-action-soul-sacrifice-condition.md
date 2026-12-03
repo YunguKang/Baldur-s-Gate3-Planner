@@ -24,12 +24,12 @@ uids:
 
 # Legendary Action: Soul Sacrifice (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Soul Sacrifice**
 
-- When a humanoid dies, the Ch'r'ai can [Sacrifice](https://bg3.wiki/wiki/Sacrifice_Soul) its soul to Vlaakith in return for great power.
-- Once 3 souls have been sacrificed, the Ch'r'ai takes on [Vlaakith's Undying Aspect](https://bg3.wiki/wiki/Vlaakith%27s_Undying_Aspect).
+- When a humanoid dies, the Ch'r'ai can [Sacrifice](../spells/level-5/sacrifice-soul.md) its soul to Vlaakith in return for great power.
+- Once 3 souls have been sacrificed, the Ch'r'ai takes on [Vlaakith's Undying Aspect](vlaakiths-undying-aspect.md).
 
 ## Technical details
 
@@ -47,11 +47,11 @@ Offer the soul of a recently killed humanoid to Vlaakith in return for heightene
 
 ## Sources of Legendary Action: Soul Sacrifice
 
-- [Legendary Action: Soul Sacrifice](https://bg3.wiki/wiki/Legendary_Action:_Soul_Sacrifice)
+- [Legendary Action: Soul Sacrifice](../features/passive/legendary-action-soul-sacrifice.md)
 
 ## Creatures with Legendary Action: Soul Sacrifice
 
-- [Tska'an](https://bg3.wiki/wiki/Tska%27an)
+- [Tska'an](../creatures/tskaan.md)
 
 ## Brief preview
 

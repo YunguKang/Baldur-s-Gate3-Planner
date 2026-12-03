@@ -25,7 +25,7 @@ uids:
 **Holy Rebuke**
 
 - Affected entity is protected by a vengeful aura.
-- Attackers take 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage when they hit the entity with a melee attack.
+- Attackers take 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage when they hit the entity with a melee attack.
 
 ## Technical details
 
@@ -33,16 +33,16 @@ UID
 
 `HOLY_REBUKE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HOLY_REBUKE`
+[Stack ID](../core-rules/conditions.md): `HOLY_REBUKE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Passive: Holy Rebuke (passive feature)
 
-[Holy Rebuke](https://bg3.wiki/wiki/Holy_Rebuke_(passive_feature))
+[Holy Rebuke](../features/passive/holy-rebuke-passive-feature.md)
 
-Affected entity is surrounded by a vengeful aura that deals 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) to anyone who hits it with a melee attack.
+Affected entity is surrounded by a vengeful aura that deals 1d4 [Radiant](../core-rules/damage-types/radiant.md) to anyone who hits it with a melee attack.
 
 ## Sources of Holy Rebuke
 
-- [Holy Rebuke](https://bg3.wiki/wiki/Holy_Rebuke)
+- [Holy Rebuke](../features/actions/holy-rebuke.md)

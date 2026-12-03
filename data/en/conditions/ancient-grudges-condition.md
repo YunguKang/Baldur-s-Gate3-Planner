@@ -25,7 +25,7 @@ uids:
 **Ancient Grudges**
 
 - Filled with a touch of arcane gith knowledge.
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against aberrations.
+- Has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against aberrations.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `CRE_MAG_GITHBORN_AMULET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_MAG_GITHBORN_AMULET`
+[Stack ID](../core-rules/conditions.md): `CRE_MAG_GITHBORN_AMULET`
 
 ## Sources of Ancient Grudges
 
-- [Ancient Grudges](https://bg3.wiki/wiki/Ancient_Grudges)
+- [Ancient Grudges](../features/actions/ancient-grudges.md)

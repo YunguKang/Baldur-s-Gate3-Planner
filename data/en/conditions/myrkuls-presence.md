@@ -24,7 +24,7 @@ uids:
 
 **Myrkul's Presence**
 
-- The apostle exudes the god of death's unholy will and [Bone Chills](https://bg3.wiki/wiki/Bone_Chilled) all nearby creatures.
+- The apostle exudes the god of death's unholy will and [Bone Chills](bone-chilled.md) all nearby creatures.
 
 ## Technical details
 
@@ -32,21 +32,21 @@ UID
 
 `APOSTLE_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `APOSTLE_AURA`
+[Stack ID](../core-rules/conditions.md): `APOSTLE_AURA`
 
 ## Condition: Bone Chilled
 
-**[Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled)**
+**[Bone Chilled](bone-chilled.md)**
 
 Radius: 8 m (27 ft)
 
-- Can not regain [hit points](https://bg3.wiki/wiki/Hit_points).
-- Cannot help [Downed](https://bg3.wiki/wiki/Downed) characters.
-- If Undead, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Can not regain [hit points](../core-rules/hit-points.md).
+- Cannot help [Downed](downed.md) characters.
+- If Undead, has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 ## Creatures with Myrkul's Presence
 
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
+- [Apostle of Myrkul](../creatures/apostle-of-myrkul.md)
 
 ## Brief preview
 

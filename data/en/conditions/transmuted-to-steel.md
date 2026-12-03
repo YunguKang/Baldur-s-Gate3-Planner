@@ -25,18 +25,18 @@ uids:
 
 **Transmuted To Steel**
 
-- The myrmidon's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 2, but its [movement speed](https://bg3.wiki/wiki/Movement_Speed) has been reduced by 6 m (20 ft).*[See: Bugs]*
+- The myrmidon's [Armour Class](../core-rules/armour-class.md) is increased by 2, but its [movement speed](../core-rules/resources.md) has been reduced by 6 m (20 ft).*[See: Bugs]*
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `METAL_COATING`
+[Stack ID](../core-rules/conditions.md): `METAL_COATING`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Bugs
 
-- Contrary to the what the tooltip claims, Transmuted To Steel does not reduce movement speed. Activating the [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) ability does cost movement speed, but only when it is activated; on subsequent turns after activation, full movement speed is retained.
+- Contrary to the what the tooltip claims, Transmuted To Steel does not reduce movement speed. Activating the [Muck to Metal](../features/actions/muck-to-metal.md) ability does cost movement speed, but only when it is activated; on subsequent turns after activation, full movement speed is retained.
 
 ## Sources of Transmuted To Steel
 
-- [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal)
+- [Muck to Metal](../features/actions/muck-to-metal.md)

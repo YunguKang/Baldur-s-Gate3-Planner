@@ -25,7 +25,7 @@ uids:
 
 - The Judge is obscuring paintings within 6 m (20 ft), preventing judgement being passed on an accused soul.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `WYR_PAINTINGPUZZLE_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Condition: Shrouded
 
-**[Shrouded](https://bg3.wiki/wiki/Shrouded)**
+**[Shrouded](shrouded.md)**
 
 Radius: 6 m (20 ft)
 
@@ -45,7 +45,7 @@ Radius: 6 m (20 ft)
 
 ## Creatures with Shrouded Sentence
 
-- [The Judge](https://bg3.wiki/wiki/The_Judge)
+- [The Judge](../creatures/the-judge.md)
 
 ## Brief preview
 

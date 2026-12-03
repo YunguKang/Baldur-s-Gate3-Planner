@@ -23,20 +23,20 @@ uids:
 
 # Tu'narath's Embrace (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Tu'narath's Embrace**
 
-- This creature was blessed by a nearby Ch'r'ai, it cannot be affected by [incapacitating conditions](https://bg3.wiki/wiki/Incapacitated_(status_group)) and received 50 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- This creature was blessed by a nearby Ch'r'ai, it cannot be affected by [incapacitating conditions](technical/incapacitated-status-group.md) and received 50 [temporary hit points](../core-rules/hit-points.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_GITHYANKIPALADIN_VLAAKITHCRY`
+[Stack ID](../core-rules/conditions.md): `LOW_GITHYANKIPALADIN_VLAAKITHCRY`
 
 ## Notes
 
-- The immunity to incapacitating conditions extends to everything in the [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Stunned](https://bg3.wiki/wiki/SG_Stunned), [Fleeing](https://bg3.wiki/wiki/SG_Fleeing), [Restrained](https://bg3.wiki/wiki/SG_Restrained), [Unconscious](https://bg3.wiki/wiki/SG_Unconscious) and [Prone](https://bg3.wiki/wiki/Prone_(status_group)) status groups.
+- The immunity to incapacitating conditions extends to everything in the [Incapacitated](technical/incapacitated-status-group.md), [Stunned](https://bg3.wiki/wiki/SG_Stunned), [Fleeing](technical/fleeing-status-group.md), [Restrained](technical/restrained-status-group.md), [Unconscious](technical/unconscious-status-group.md) and [Prone](technical/prone-status-group.md) status groups.
 
 ## Sources of Tu'narath's Embrace
 
-- [Tu'narath's Embrace](https://bg3.wiki/wiki/Tu%27narath%27s_Embrace)
+- [Tu'narath's Embrace](../features/actions/tunaraths-embrace.md)

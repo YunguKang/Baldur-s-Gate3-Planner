@@ -28,29 +28,29 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UNDEAD_FORTITUDE`
+[Stack ID](../core-rules/conditions.md): `UNDEAD_FORTITUDE`
 
 ## Passive: Undead Fortitude
 
-[Undead Fortitude](https://bg3.wiki/wiki/Undead_Fortitude)
+[Undead Fortitude](../features/passive/undead-fortitude.md)
 
 If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Creatures with Undead Fortitude
 
-- [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor)
-- [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman)
-- [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron)
-- [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador)
-- [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad)
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie)
-- [Greater Zombie](https://bg3.wiki/wiki/Greater_Zombie)
-- [Lumbar](https://bg3.wiki/wiki/Lumbar)
-- [Morbus](https://bg3.wiki/wiki/Morbus)
-- [Nere/Zombie](https://bg3.wiki/wiki/Nere)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse)
-- [Sacrum](https://bg3.wiki/wiki/Sacrum)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
-- [Thrumbo](https://bg3.wiki/wiki/Thrumbo)
+- [Blighted Actor](../creatures/blighted-actor.md)
+- [Blighted Barman](../creatures/blighted-barman.md)
+- [Blighted Patron](../creatures/blighted-patron.md)
+- [Blighted Troubador](../creatures/blighted-troubador.md)
+- [Connor Vinderblad](../creatures/connor-vinderblad.md)
+- [Flinster Sunseeker](../creatures/flinster-sunseeker.md)
+- [Fungal Zombie](../creatures/fungal-zombie.md)
+- [Greater Zombie](../creatures/greater-zombie.md)
+- [Lumbar](../creatures/lumbar.md)
+- [Morbus](../creatures/morbus.md)
+- [Nere/Zombie](../creatures/nere.md)
+- [Raloric Windbane](../creatures/raloric-windbane.md)
+- [Reanimated Corpse](../creatures/reanimated-corpse.md)
+- [Sacrum](../creatures/sacrum.md)
+- [Suttida Attana](../creatures/suttida-attana.md)
+- [Thrumbo](../creatures/thrumbo.md)

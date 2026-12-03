@@ -25,11 +25,11 @@ uids:
 
 # Legendary Action: Torrential Undeath (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Torrential Undeath**
 
-- Once per turn upon being hit, Mystic Carrion can use [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath).
+- Once per turn upon being hit, Mystic Carrion can use [Torrential Undeath](../features/actions/torrential-undeath.md).
 
 ## Technical details
 
@@ -37,24 +37,24 @@ UID
 
 `LEGENDARYACTION_LOW_FATHERCARRION_SPIRITPARADE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_LOW_FATHERCARRION_SPIRITPARADE`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_LOW_FATHERCARRION_SPIRITPARADE`
 
 ## Reaction: Torrential Undeath
 
 Torrential Undeath
 
-Once per turn when you get hit, unleash a barrage of spiritual energy, granting Undead [Guardian Wraiths](https://bg3.wiki/wiki/Guardian_Wraiths) while haunting other creatures with [Wrathful Spirits](https://bg3.wiki/wiki/Wrathful_Spirits).
+Once per turn when you get hit, unleash a barrage of spiritual energy, granting Undead [Guardian Wraiths](guardian-wraiths.md) while haunting other creatures with [Wrathful Spirits](wrathful-spirits.md).
 
 - UID `Interrupt_LOW_FatherCarrion_SpiritParade`
 
 ## Sources of Legendary Action: Torrential Undeath
 
-- [Legendary Action: Torrential Undeath](https://bg3.wiki/wiki/Legendary_Action:_Torrential_Undeath)
+- [Legendary Action: Torrential Undeath](../features/passive/legendary-action-torrential-undeath.md)
 
 ## Creatures with Legendary Action: Torrential Undeath
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../creatures/mystic-carrion.md)
 
 ## Brief preview
 
-When an allied undead is slain, Mystic Carrion can use [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath).
+When an allied undead is slain, Mystic Carrion can use [Torrential Undeath](../features/actions/torrential-undeath.md).

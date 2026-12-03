@@ -23,7 +23,7 @@ uids:
 
 **Entropic Ward**
 
-- Missed an attack on a warlock. The warlock has [Advantage](https://bg3.wiki/wiki/Advantage) on their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against the affected entity.
+- Missed an attack on a warlock. The warlock has [Advantage](../core-rules/advantage.md) on their next [Attack Roll](../core-rules/attacks.md) against the affected entity.
 
 ## Technical details
 
@@ -31,10 +31,10 @@ UID
 
 `ENTROPIC_WARD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Entropic Ward
 
-- [Entropic Ward](https://bg3.wiki/wiki/Entropic_Ward)
+- [Entropic Ward](../features/passive/entropic-ward.md)

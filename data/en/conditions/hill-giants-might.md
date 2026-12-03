@@ -24,7 +24,7 @@ uids:
 
 **Hill Giant's Might**
 
-- The mountains quake! [Strength](https://bg3.wiki/wiki/Strength) increased to 21.
+- The mountains quake! [Strength](../core-rules/abilities/strength.md) increased to 21.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `UND_STRENGTH_CHAIR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_STRENGTH_CHAIR`
+[Stack ID](../core-rules/conditions.md): `UND_STRENGTH_CHAIR`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Hill Giant's Might
 
-- [Stool of Hill Giant Strength](https://bg3.wiki/wiki/Stool_of_Hill_Giant_Strength)
+- [Stool of Hill Giant Strength](../meta/stool-of-hill-giant-strength.md)

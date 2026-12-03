@@ -23,7 +23,7 @@ uids:
 
 **Difficulty: Explorer**
 
-- +50% [hit points](https://bg3.wiki/wiki/Hit_points)
+- +50% [hit points](../core-rules/hit-points.md)
 - You cannot be moved by any external force - be it magical or mundane.
 
 ## Technical details
@@ -32,35 +32,35 @@ UID
 
 `HEALTHBOOST_ALLIEDNPC_EASYMODE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Invokes `data "Boosts" "Attribute(Grounded)"` but doesn't actually inherit from [Grounded](https://bg3.wiki/wiki/Grounded)
+- Invokes `data "Boosts" "Attribute(Grounded)"` but doesn't actually inherit from [Grounded](grounded.md)
 
 ## Creatures with Difficulty: Explorer
 
-- [Aylin](https://bg3.wiki/wiki/Aylin)
-- [Caralee Grollo](https://bg3.wiki/wiki/Caralee_Grollo)
-- [Ceres Olsin](https://bg3.wiki/wiki/Ceres_Olsin)
-- [Deedle Ofran](https://bg3.wiki/wiki/Deedle_Ofran)
-- [Featherweight Falson](https://bg3.wiki/wiki/Featherweight_Falson)
-- [Findal](https://bg3.wiki/wiki/Findal)
-- [Hastar Biggs](https://bg3.wiki/wiki/Hastar_Biggs)
-- [Hope](https://bg3.wiki/wiki/Hope)
-- [Isobel](https://bg3.wiki/wiki/Isobel)
-- [Marlono Rhandle](https://bg3.wiki/wiki/Marlono_Rhandle)
-- [Mirkon](https://bg3.wiki/wiki/Mirkon)
-- [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin)
-- [Ogro Nettles](https://bg3.wiki/wiki/Ogro_Nettles)
-- [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras)
-- [Phoenix Lubbins](https://bg3.wiki/wiki/Phoenix_Lubbins)
-- [Rolan](https://bg3.wiki/wiki/Rolan)
-- [Santoria](https://bg3.wiki/wiki/Santoria)
-- [The Emperor](https://bg3.wiki/wiki/The_Emperor)
-- [Thindo Vintervur](https://bg3.wiki/wiki/Thindo_Vintervur)
-- [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard)
-- [Zumbo Pumbo](https://bg3.wiki/wiki/Zumbo_Pumbo)
+- [Aylin](../creatures/aylin.md)
+- [Caralee Grollo](../creatures/caralee-grollo.md)
+- [Ceres Olsin](../creatures/ceres-olsin.md)
+- [Deedle Ofran](../creatures/deedle-ofran.md)
+- [Featherweight Falson](../creatures/featherweight-falson.md)
+- [Findal](../creatures/findal.md)
+- [Hastar Biggs](../creatures/hastar-biggs.md)
+- [Hope](../creatures/hope.md)
+- [Isobel](../creatures/isobel.md)
+- [Marlono Rhandle](../creatures/marlono-rhandle.md)
+- [Mirkon](../creatures/mirkon.md)
+- [Obelia Toobin](../creatures/obelia-toobin.md)
+- [Ogro Nettles](../creatures/ogro-nettles.md)
+- [Oskar Fevras](../creatures/oskar-fevras.md)
+- [Phoenix Lubbins](../creatures/phoenix-lubbins.md)
+- [Rolan](../creatures/rolan.md)
+- [Santoria](../creatures/santoria.md)
+- [The Emperor](../creatures/the-emperor.md)
+- [Thindo Vintervur](../creatures/thindo-vintervur.md)
+- [Ulder Ravengard](../creatures/ulder-ravengard.md)
+- [Zumbo Pumbo](../creatures/zumbo-pumbo.md)
 
 ## Brief preview
 

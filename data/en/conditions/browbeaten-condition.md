@@ -24,7 +24,7 @@ uids:
 
 **Browbeaten**
 
-- Affected entity has a +1 bonus to spell save [DC](https://bg3.wiki/wiki/Difficulty_Class) while threatened.
+- Affected entity has a +1 bonus to spell save [DC](../core-rules/dice-rolls.md) while threatened.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_CQCASTER_SPELLDC_BONUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CQCASTER_SPELLDC_BONUS`
+[Stack ID](../core-rules/conditions.md): `MAG_CQCASTER_SPELLDC_BONUS`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Browbeaten
 
-- [Browbeaten](https://bg3.wiki/wiki/Browbeaten)
+- [Browbeaten](../features/passive/browbeaten.md)

@@ -32,18 +32,18 @@ UID
 
 `MF_MIND_SANCTUARY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MF_MIND_SANCTUARY`
+[Stack ID](../core-rules/conditions.md): `MF_MIND_SANCTUARY`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Permanent Mind Sanctuary
 
-- [Mind Flayer Form](https://bg3.wiki/wiki/Mind_Flayer_Form)
-- [Permanent Mind Sanctuary](https://bg3.wiki/wiki/Permanent_Mind_Sanctuary)
+- [Mind Flayer Form](mind-flayer-form.md)
+- [Permanent Mind Sanctuary](../features/illithid-powers/permanent-mind-sanctuary.md)
 
 ## Creatures with Permanent Mind Sanctuary
 
-- [Full-illithid](https://bg3.wiki/wiki/Full-illithid)
-- [Orpheus](https://bg3.wiki/wiki/Orpheus)
+- [Full-illithid](../races/full-illithid.md)
+- [Orpheus](../creatures/orpheus.md)

@@ -46,8 +46,8 @@ UID
 This condition grants a special ability that consumes this condition to grant some special effects:
 
 - **[Scarlet Saturation](../features/actions/scarlet-saturation.md):** If you have a +3 bonus from Scarlet Remittance, consume it to make your next attack a [Critical Hit](../core-rules/critical-hit.md) (Recharge: [Long rest](../core-rules/resting.md)).
-- **[Scarlet Stupor](https://bg3.wiki/wiki/Scarlet_Stupor):** If you have a +3 bonus from Scarlet Remittance, consume it to give hostile creatures [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against your spells (Recharge: [Long rest](../core-rules/resting.md)).
-- **[Scarlet Regeneration](https://bg3.wiki/wiki/Scarlet_Regeneration):** If you have a +3 bonus from Scarlet Remittance, consume it to regain 3d10 [Hit Points](../core-rules/hit-points.md) (Recharge: [Long rest](../core-rules/resting.md)).
+- **[Scarlet Stupor](../features/actions/scarlet-stupor.md):** If you have a +3 bonus from Scarlet Remittance, consume it to give hostile creatures [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against your spells (Recharge: [Long rest](../core-rules/resting.md)).
+- **[Scarlet Regeneration](../features/actions/scarlet-regeneration.md):** If you have a +3 bonus from Scarlet Remittance, consume it to regain 3d10 [Hit Points](../core-rules/hit-points.md) (Recharge: [Long rest](../core-rules/resting.md)).
 
 ## Sources of Scarlet Remittance
 
@@ -65,6 +65,6 @@ MAG_BLOODFEEDER_SCARLET_REMITTANCE_1
 
 | Condition | Effects |
 |---|---|
-| [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B1)) | • Affected entity has +1 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |
-| [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B2)) | • Affected entity has +2 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |
+| [Scarlet Remittance](scarlet-remittance-plus-1.md) | • Affected entity has +1 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |
+| [Scarlet Remittance](scarlet-remittance-plus-2.md) | • Affected entity has +2 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |
 | Scarlet Remittance | • Affected entity has +3 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |

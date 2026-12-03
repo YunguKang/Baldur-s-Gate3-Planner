@@ -25,7 +25,7 @@ uids:
 
 **Potion of Glorious Vaulting**
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance is tripled
+- [Jump](../features/actions/jump.md) distance is tripled
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `ALCH_POTION_JUMP`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LONG_JUMP`
+[Stack ID](../core-rules/conditions.md): `LONG_JUMP`
 
 ## Sources of Potion of Glorious Vaulting
 
-- [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting)
+- [Potion of Glorious Vaulting](../items/consumables/potion-of-glorious-vaulting.md)
 
 ## Conditions with the same stack ID
 
@@ -51,6 +51,6 @@ LONG_JUMP
 
 | Condition | Effects |
 |---|---|
-| [Astral Gravity](https://bg3.wiki/wiki/Astral_Gravity) | • Gravity on the Astral Plane is different than on Faerûn.<br>• The affected entity is [Immune](https://bg3.wiki/wiki/Immune) to [Falling damage](https://bg3.wiki/wiki/Falling_damage) and its [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.<br>• [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is tripled. |
-| [Jump](https://bg3.wiki/wiki/Jump_(condition)) | • [Jump](https://bg3.wiki/wiki/Jump) distance is tripled. |
-| Potion of Glorious Vaulting | • [Jump](https://bg3.wiki/wiki/Jump) distance is tripled |
+| [Astral Gravity](astral-gravity.md) | • Gravity on the Astral Plane is different than on Faerûn.<br>• The affected entity is [Immune](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md) and its [Jump](../features/actions/jump.md) distance is tripled.<br>• [Carrying capacity](../core-rules/carrying-capacity.md) is tripled. |
+| [Jump](jump-condition.md) | • [Jump](../features/actions/jump.md) distance is tripled. |
+| Potion of Glorious Vaulting | • [Jump](../features/actions/jump.md) distance is tripled |

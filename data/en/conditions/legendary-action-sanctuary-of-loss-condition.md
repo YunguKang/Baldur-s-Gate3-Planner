@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Sanctuary of Loss (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Sanctuary of Loss**
 
-- After an ally is struck, Viconia can apply [Sanctuary of Loss](https://bg3.wiki/wiki/Sanctuary_of_Loss_(condition)) to them, shielding them from further attacks. This protection will wane when the protected creature attacks.
+- After an ally is struck, Viconia can apply [Sanctuary of Loss](sanctuary-of-loss-condition.md) to them, shielding them from further attacks. This protection will wane when the protected creature attacks.
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UID
 
 Sanctuary of Loss
 
-[Shield](https://bg3.wiki/wiki/Sanctuary_of_Loss) yourself or an ally from harm after they are attacked. This protection will wane when the protected creature attacks. Viconia can still use [Heartwrench](https://bg3.wiki/wiki/Heartwrench) and keep this protection.
+[Shield](../spells/level-1/sanctuary-of-loss.md) yourself or an ally from harm after they are attacked. This protection will wane when the protected creature attacks. Viconia can still use [Heartwrench](../spells/level-4/heartwrench.md) and keep this protection.
 
 - UID `Interrupt_LOW_Viconia_DarkSentinel`
 
 ## Sources of Legendary Action: Sanctuary of Loss
 
-- [Legendary Action: Sanctuary of Loss](https://bg3.wiki/wiki/Legendary_Action:_Sanctuary_of_Loss)
+- [Legendary Action: Sanctuary of Loss](../features/passive/legendary-action-sanctuary-of-loss.md)
 
 ## Creatures with Legendary Action: Sanctuary of Loss
 
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Viconia DeVir](../creatures/viconia-devir.md)

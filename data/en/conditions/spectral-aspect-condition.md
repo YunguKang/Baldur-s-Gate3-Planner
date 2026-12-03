@@ -29,7 +29,7 @@ This page is about content exclusive to [Honour mode](../core-rules/difficulty.m
 **Spectral Aspect**
 
 - This creature has [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md), [Fire](../core-rules/damage-types/fire.md), [Lightning](../core-rules/damage-types/lightning.md), and [Thunder](../core-rules/damage-types/thunder.md) damage, and is [Immune](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) and [Necrotic](../core-rules/damage-types/necrotic.md) damage.
-- Creatures that strike it become [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) for 2 turns.
+- Creatures that strike it become [Bone Chilled](bone-chilled.md) for 2 turns.
 - It cannot be [Frightened](frightened.md), [Paralysed](paralysed.md), [Petrified](petrified.md), [Restrained](restrained.md) or made [Prone](prone.md).
 - It can also [Fly](../features/actions/fly-class-action.md) while in this ghostly form.
 
@@ -41,7 +41,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `SHA_NECROMANCER_SPECTRALFORM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Ignore_AOO](https://bg3.wiki/wiki/SG_Ignore_AOO)
+[Status groups](../core-rules/status-groups.md): [SG_Ignore_AOO](technical/sg-ignore-aoo.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -51,4 +51,4 @@ UID
 
 ## Sources of Spectral Aspect
 
-- [Spectral Aspect](https://bg3.wiki/wiki/Spectral_Aspect)
+- [Spectral Aspect](../features/actions/spectral-aspect.md)

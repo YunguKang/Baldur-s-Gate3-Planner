@@ -22,7 +22,7 @@ uids:
 
 # Legions of Bone (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legions of Bone**
 
@@ -36,4 +36,4 @@ UID
 
 ## Sources of Legions of Bone
 
-- [Legions of Bone](https://bg3.wiki/wiki/Legions_of_Bone_(aura))
+- [Legions of Bone](legions-of-bone-aura.md)

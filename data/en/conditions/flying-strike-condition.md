@@ -24,7 +24,7 @@ uids:
 
 **Flying Strike**
 
-- Affected entity has flown this turn. Its next melee weapon attack deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic).
+- Affected entity has flown this turn. Its next melee weapon attack deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_GITHBORN_FLYING_STRIKE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GITHBORN_FLYING_STRIKE`
+[Stack ID](../core-rules/conditions.md): `MAG_GITHBORN_FLYING_STRIKE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Flying Strike
 
-- [Flying Strike](https://bg3.wiki/wiki/Flying_Strike)
+- [Flying Strike](../features/passive/flying-strike.md)

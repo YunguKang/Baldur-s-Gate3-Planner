@@ -26,7 +26,7 @@ uids:
 
 - A new invention of the Sharess' Caress bartender Hoots - like being decked in the sobriety.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -34,10 +34,10 @@ UID
 
 `WYR_SHARESSCARESS_POTENTDRINK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_SHARESSCARESS_POTENTDRINK`
+[Stack ID](../core-rules/conditions.md): `WYR_SHARESSCARESS_POTENTDRINK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 ## Sources of Hoots' Hooch
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)

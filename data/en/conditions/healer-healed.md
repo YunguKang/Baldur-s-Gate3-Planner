@@ -36,8 +36,8 @@ UID
 
 `HEALER_HEALED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HEALER_HEALED`
+[Stack ID](../core-rules/conditions.md): `HEALER_HEALED`
 
 ## Sources of Healer: Healed
 
-- [Seal Wounds](https://bg3.wiki/wiki/Seal_Wounds)
+- [Seal Wounds](../features/actions/seal-wounds.md)

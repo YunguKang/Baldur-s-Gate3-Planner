@@ -24,10 +24,10 @@ uids:
 **A Clown in Town**
 
 - Rue the day you crossed a fey. You were cruel to [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Thrice); now you'll have to pay the price.
-- This condition can only be obtained by smashing the [Moonlantern](https://bg3.wiki/wiki/Moonlantern) held by [Kar'niss](https://bg3.wiki/wiki/Kar%27niss).
+- This condition can only be obtained by smashing the [Moonlantern](../equipment/weapons/moonlantern.md) held by [Kar'niss](../creatures/karniss.md).
 - Applies clown makeup to the victim.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UID
 
 `GLO_PIXIECURSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of A Clown in Town
 
-- [Inspect Moonlantern](https://bg3.wiki/wiki/Inspect_Moonlantern)
+- [Inspect Moonlantern](../features/actions/inspect-moonlantern.md)

@@ -32,8 +32,8 @@ UID
 
 `MAG_WEAPON_ATTACK_ROLL_BONUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_WEAPON_ATTACK_ROLL_BONUS`
+[Stack ID](../core-rules/conditions.md): `MAG_WEAPON_ATTACK_ROLL_BONUS`
 
 ## Sources of Favoured Weapon
 
-- [Favoured Weapon](https://bg3.wiki/wiki/Favoured_Weapon)
+- [Favoured Weapon](../features/passive/favoured-weapon.md)

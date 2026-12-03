@@ -33,15 +33,15 @@ UID
 
 `WYR_POTENTDRINK_PETPAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PETPAL`
+[Stack ID](../core-rules/conditions.md): `PETPAL`
 
 ## Notes
 
-- Grants the ability to talk to animals like [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition)), but grants [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) checks against [Beasts](https://bg3.wiki/wiki/Beast).
+- Grants the ability to talk to animals like [Speak with Animals](speak-with-animals-condition.md), but grants [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Animal Handling](../core-rules/skills/animal-handling.md) checks against [Beasts](../creatures/beast.md).
 
 ## Sources of Hoots' Hooch: Beast Tongue
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)
 
 ## Conditions with the same stack ID
 
@@ -56,4 +56,4 @@ PETPAL
 | Condition | Effects |
 |---|---|
 | Hoots' Hooch: Beast Tongue | • You're pretty sure you could speak to animals if you tried. |
-| [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition)) | • Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts). |
+| [Speak with Animals](speak-with-animals-condition.md) | • Can comprehend and communicate with [beasts](../creatures/beast.md). |

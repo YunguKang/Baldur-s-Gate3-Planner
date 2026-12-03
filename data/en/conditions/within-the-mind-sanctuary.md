@@ -27,11 +27,11 @@ uids:
 **Within the Mind Sanctuary**
 
 - Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.
-- After using both action and bonus action, this condition ends and the affected entity gains the [Mind Sanctuary: Depleted](https://bg3.wiki/wiki/Mind_Sanctuary:_Depleted) condition.
+- After using both action and bonus action, this condition ends and the affected entity gains the [Mind Sanctuary: Depleted](mind-sanctuary-depleted.md) condition.
 
 ### Honour mode
 
-- Within the Mind Sanctuary instead grants [Mind Sanctuary: Haste](https://bg3.wiki/wiki/Mind_Sanctuary:_Haste) and prevents other sources of [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) or [Slowed](https://bg3.wiki/wiki/Slowed) from affecting creatures within it.
+- Within the Mind Sanctuary instead grants [Mind Sanctuary: Haste](mind-sanctuary-haste.md) and prevents other sources of [Hastened](hastened-condition.md) or [Slowed](slowed.md) from affecting creatures within it.
 
 ## Technical details
 
@@ -39,21 +39,21 @@ UID
 
 `TAD_MIND_SANCTUARY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TAD_MIND_SANCTUARY`
+[Stack ID](../core-rules/conditions.md): `TAD_MIND_SANCTUARY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ### Honour mode
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 15
+[Stack priority](../core-rules/conditions.md): 15
 
 ## Condition: Mind Sanctuary: Depleted
 
-**[Mind Sanctuary: Depleted](https://bg3.wiki/wiki/Mind_Sanctuary:_Depleted)**
+**[Mind Sanctuary: Depleted](mind-sanctuary-depleted.md)**
 
 Duration: 1 turn
 
@@ -61,17 +61,17 @@ Duration: 1 turn
 
 ## Condition: Mind Sanctuary: Haste
 
-**[Mind Sanctuary: Haste](https://bg3.wiki/wiki/Mind_Sanctuary:_Haste)**
+**[Mind Sanctuary: Haste](mind-sanctuary-haste.md)**
 
 Duration: 1 turn
 
-- Affected entity has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Mind_Sanctuary:_Haste#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
-- When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).*[[See: Bugs](https://bg3.wiki/wiki/Mind_Sanctuary:_Haste#Bugs)]*
-- A Hastened creature can not use [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) with its additional action.
+- Affected entity has a +2 bonus to [Armour Class](../core-rules/armour-class.md), [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md), its [Movement Speed](../core-rules/resources.md) increases by 9 m (30 ft),*[[See: Bugs](mind-sanctuary-haste.md)]* and it can take one additional [Action](../core-rules/resources.md) per turn.
+- When the condition ends, the creature becomes [Lethargic](lethargic.md).*[[See: Bugs](mind-sanctuary-haste.md)]*
+- A Hastened creature can not use [Extra Attack](../features/passive/extra-attack.md) with its additional action.
 
 ## Sources of Within the Mind Sanctuary
 
-- [Mind Sanctuary](https://bg3.wiki/wiki/Mind_Sanctuary_(area))
+- [Mind Sanctuary](../spells/areas/mind-sanctuary-area.md)
 
 ## Conditions with the same stack ID
 
@@ -85,5 +85,5 @@ TAD_MIND_SANCTUARY
 
 | Condition | Effects |
 |---|---|
-| [Mind Sanctuary: Depleted](https://bg3.wiki/wiki/Mind_Sanctuary:_Depleted) | • You cannot benefit more from Mind Sanctuary this turn. |
-| Within the Mind Sanctuary | • Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.<br>• After using both action and bonus action, this condition ends and the affected entity gains the [Mind Sanctuary: Depleted](https://bg3.wiki/wiki/Mind_Sanctuary:_Depleted) condition. |
+| [Mind Sanctuary: Depleted](mind-sanctuary-depleted.md) | • You cannot benefit more from Mind Sanctuary this turn. |
+| Within the Mind Sanctuary | • Affected entity can take actions and bonus actions interchangeably, as long as it stays within the mind sanctuary.<br>• After using both action and bonus action, this condition ends and the affected entity gains the [Mind Sanctuary: Depleted](mind-sanctuary-depleted.md) condition. |

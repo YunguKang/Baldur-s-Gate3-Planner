@@ -23,13 +23,13 @@ uids:
 
 # Charmed (Charm Animals and Plants)
 
-> This article is about the condition granted by the class action [Charm Animals and Plants](https://bg3.wiki/wiki/Charm_Animals_and_Plants). For the standard condition, see [Charmed (condition)](https://bg3.wiki/wiki/Charmed_(condition)).
+> This article is about the condition granted by the class action [Charm Animals and Plants](../features/actions/charm-animals-and-plants.md). For the standard condition, see [Charmed (condition)](charmed.md).
 
 **Charmed**
 
 - Friendly to the charmer and its allies. Taking damage ends this condition.
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -37,15 +37,15 @@ UID
 
 `CHARM_ANIMALS_AND_PLANTS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHARM_ANIMALS_AND_PLANTS`
+[Stack ID](../core-rules/conditions.md): `CHARM_ANIMALS_AND_PLANTS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Charmed_Subtle](https://bg3.wiki/wiki/SG_Charmed_Subtle)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](technical/sg-condition.md), [SG_Charmed_Subtle](technical/sg-charmed-subtle.md)
 
 ## Bugs
 
-- The description is completely erroneous. Affected creatures do not become friendly to the charmer or their allies; only damage received from the charmer or its allies breaks the condition. The effects of this condition mirror [Charmed](https://bg3.wiki/wiki/Charmed), which is used as a parent.
-  - The effect of [Charmed](https://bg3.wiki/wiki/Charmed) (and this condition) is: cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- The description is completely erroneous. Affected creatures do not become friendly to the charmer or their allies; only damage received from the charmer or its allies breaks the condition. The effects of this condition mirror [Charmed](charmed.md), which is used as a parent.
+  - The effect of [Charmed](charmed.md) (and this condition) is: cannot attack the spellcaster. The spellcaster has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) in dialogue.
 
 ## Sources of Charmed
 
-- [Charm Animals and Plants](https://bg3.wiki/wiki/Charm_Animals_and_Plants)
+- [Charm Animals and Plants](../features/actions/charm-animals-and-plants.md)

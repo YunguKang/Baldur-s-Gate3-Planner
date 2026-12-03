@@ -25,7 +25,7 @@ uids:
 
 **Pack Tactics**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) if one of its allies is within 0.5 m (2 ft) of its target and isn't Incapacitated.
+- Has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) if one of its allies is within 0.5 m (2 ft) of its target and isn't Incapacitated.
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `GNOLL_PACKTACTICS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_PACKTACTICS`
+[Stack ID](../core-rules/conditions.md): `GNOLL_PACKTACTICS`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Notes
 
-- This condition is called `GNOLL_PACKTACTICS` in the files, but in the game gnolls and hyenas instead use [Pack Tactics](https://bg3.wiki/wiki/Pack_Tactics).
+- This condition is called `GNOLL_PACKTACTICS` in the files, but in the game gnolls and hyenas instead use [Pack Tactics](../features/passive/pack-tactics.md).

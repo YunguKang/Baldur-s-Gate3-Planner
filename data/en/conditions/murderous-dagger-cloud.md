@@ -25,7 +25,7 @@ uids:
 
 **Murderous Dagger Cloud**
 
-- Takes 6d4 [Piercing](https://bg3.wiki/wiki/Piercing) per turn.
+- Takes 6d4 [Piercing](../core-rules/damage-types/piercing.md) per turn.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `LOW_BHAALCULTIST_CLOUD_OF_DAGGERS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CLOUD_OF_DAGGERS`
+[Stack ID](../core-rules/conditions.md): `CLOUD_OF_DAGGERS`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Murderous Dagger Cloud
 
-- [Murderous Dagger Cloud](https://bg3.wiki/wiki/Murderous_Dagger_Cloud_(aura))
+- [Murderous Dagger Cloud](murderous-dagger-cloud-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -53,5 +53,5 @@ CLOUD_OF_DAGGERS
 
 | Condition | Effects |
 |---|---|
-| [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers_(condition)) | • Takes 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) per turn.<br>• This damage is increased by 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) for for each spell slot level above 2nd used to cast [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers). |
-| Murderous Dagger Cloud | • Takes 6d4 [Piercing](https://bg3.wiki/wiki/Piercing) per turn. |
+| [Cloud of Daggers](cloud-of-daggers-condition.md) | • Takes 4d4 [Slashing](../core-rules/damage-types/slashing.md) per turn.<br>• This damage is increased by 2d4 [Slashing](../core-rules/damage-types/slashing.md) for for each spell slot level above 2nd used to cast [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md). |
+| Murderous Dagger Cloud | • Takes 6d4 [Piercing](../core-rules/damage-types/piercing.md) per turn. |

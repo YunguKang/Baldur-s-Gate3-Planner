@@ -27,7 +27,7 @@ uids:
 **Flesh to Stone: Restrained Stage 3**
 
 - Affected entity cannot move as its body enters the final bone-stiffening stages of petrification.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
 
 ## Technical details
 
@@ -35,23 +35,23 @@ UID
 
 `FLESH_TO_STONE_3`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FLESH_TO_STONE`
+[Stack ID](../core-rules/conditions.md): `FLESH_TO_STONE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Petrified
 
-**[Petrified](https://bg3.wiki/wiki/Petrified)**
+**[Petrified](petrified.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
-- Turned to stone. Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Turned to stone. Can't move or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 
 ## Sources of Flesh to Stone: Restrained Stage 3
 
-- [Flesh to Stone: Restrained Stage 2](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_2)
+- [Flesh to Stone: Restrained Stage 2](flesh-to-stone-restrained-stage-2.md)
 
 ## Conditions with the same stack ID
 
@@ -65,6 +65,6 @@ FLESH_TO_STONE
 
 | Condition | Effects |
 |---|---|
-| [Flesh to Stone: Restrained Stage 1](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_1) | • Affected entity cannot move as its body begins to petrify over the course of 3 turns.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
-| [Flesh to Stone: Restrained Stage 2](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_2) | • Affected entity cannot move as its body progresses toward petrification.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
-| Flesh to Stone: Restrained Stage 3 | • Affected entity cannot move as its body enters the final bone-stiffening stages of petrification.<br>• [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
+| [Flesh to Stone: Restrained Stage 1](flesh-to-stone-restrained-stage-1.md) | • Affected entity cannot move as its body begins to petrify over the course of 3 turns.<br>• [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |
+| [Flesh to Stone: Restrained Stage 2](flesh-to-stone-restrained-stage-2.md) | • Affected entity cannot move as its body progresses toward petrification.<br>• [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |
+| Flesh to Stone: Restrained Stage 3 | • Affected entity cannot move as its body enters the final bone-stiffening stages of petrification.<br>• [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |

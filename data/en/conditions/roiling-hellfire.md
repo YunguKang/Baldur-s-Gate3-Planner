@@ -38,7 +38,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `BURNING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Light](technical/sg-light.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -53,7 +53,7 @@ UID
 ## Sources of Roiling Hellfire
 
 - [Hellfire](../core-rules/surfaces/hellfire.md)
-- [Hellfire Exhaust](https://bg3.wiki/wiki/Hellfire_Exhaust)
+- [Hellfire Exhaust](../features/actions/hellfire-exhaust.md)
 - [Hellflame Cleave](../spells/level-0/hellflame-cleave.md)
 
 ## Conditions with the same stack ID
@@ -71,7 +71,7 @@ BURNING
 | [Burning](burning.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
 | [Burning](burning-orthonic.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
 | [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
-| [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) | • Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. |
-| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Holy Fire](holy-fire-condition.md) | • Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. |
+| [Melting](melting.md) | • Takes 10d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
 | Roiling Hellfire | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
-| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../core-rules/damage-types/fire.md) damage unless it is made [Wet](wet.md). |
+| [Scorching Aura](scorching-aura.md) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../core-rules/damage-types/fire.md) damage unless it is made [Wet](wet.md). |

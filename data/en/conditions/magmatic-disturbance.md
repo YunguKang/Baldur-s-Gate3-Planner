@@ -23,8 +23,8 @@ uids:
 
 **Magmatic Disturbance**
 
-- The presence of this creature disturbs nearby [Lava](https://bg3.wiki/wiki/Lava), making it bubble and explode.
-- The bubbles deal 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage when they explode. A DC 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) reduces this damage to half.
+- The presence of this creature disturbs nearby [Lava](../core-rules/surfaces/lava.md), making it bubble and explode.
+- The bubbles deal 2d6 [Fire](../core-rules/damage-types/fire.md) damage when they explode. A DC 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) reduces this damage to half.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 ## Creatures with Magmatic Disturbance
 
-- [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
+- [Lava Elemental (creature)](../creatures/lava-elemental-creature.md)
 
 ## Brief preview
 
-Nearby lava bubbles and explodes for 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Nearby lava bubbles and explodes for 2d6 [Fire](../core-rules/damage-types/fire.md) damage.

@@ -23,7 +23,7 @@ uids:
 
 **Untenable Secret: Effect**
 
-- Affected entity is suffering as they hold an [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret) behind their lips.
+- Affected entity is suffering as they hold an [Untenable Secret](../spells/level-4/untenable-secret.md) behind their lips.
 
 ## Technical details
 
@@ -31,10 +31,10 @@ UID
 
 `SHA_JUSTICIAR_UNTENABLESECRET_EFFECT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Untenable Secret: Effect
 
-- [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret_(condition))
+- [Untenable Secret](untenable-secret-condition.md)

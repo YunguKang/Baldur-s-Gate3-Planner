@@ -25,7 +25,7 @@ uids:
 
 **Fiendish Resilience: Piercing**
 
-- You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- You have [Resistance](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `FIENDISH_RESILIENCE_PIERCING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FIENDISH_RESILIENCE`
+[Stack ID](../core-rules/conditions.md): `FIENDISH_RESILIENCE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Fiendish Resilience: Piercing
 
-- [Fiendish Resilience: Piercing](https://bg3.wiki/wiki/Fiendish_Resilience:_Piercing)
+- [Fiendish Resilience: Piercing](../features/actions/fiendish-resilience-piercing.md)
 
 ## Conditions with the same stack ID
 
@@ -55,16 +55,16 @@ FIENDISH_RESILIENCE
 
 | Condition | Effects |
 |---|---|
-| [Fiendish Resilience: Acid](https://bg3.wiki/wiki/Fiendish_Resilience:_Acid_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage. |
-| [Fiendish Resilience: Bludgeoning](https://bg3.wiki/wiki/Fiendish_Resilience:_Bludgeoning_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. |
-| [Fiendish Resilience: Cold](https://bg3.wiki/wiki/Fiendish_Resilience:_Cold_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage. |
-| [Fiendish Resilience: Fire](https://bg3.wiki/wiki/Fiendish_Resilience:_Fire_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage. |
-| [Fiendish Resilience: Force](https://bg3.wiki/wiki/Fiendish_Resilience:_Force_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Force](https://bg3.wiki/wiki/Force) damage. |
-| [Fiendish Resilience: Lightning](https://bg3.wiki/wiki/Fiendish_Resilience:_Lightning_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage. |
-| [Fiendish Resilience: Necrotic](https://bg3.wiki/wiki/Fiendish_Resilience:_Necrotic_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. |
-| Fiendish Resilience: Piercing | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Piercing](https://bg3.wiki/wiki/Piercing) damage. |
-| [Fiendish Resilience: Poison](https://bg3.wiki/wiki/Fiendish_Resilience:_Poison_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage. |
-| [Fiendish Resilience: Psychic](https://bg3.wiki/wiki/Fiendish_Resilience:_Psychic_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
-| [Fiendish Resilience: Radiant](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
-| [Fiendish Resilience: Slashing](https://bg3.wiki/wiki/Fiendish_Resilience:_Slashing_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Slashing](https://bg3.wiki/wiki/Slashing) damage. |
-| [Fiendish Resilience: Thunder](https://bg3.wiki/wiki/Fiendish_Resilience:_Thunder_(condition)) | • You have [Resistance](https://bg3.wiki/wiki/Resistance) to [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
+| [Fiendish Resilience: Acid](fiendish-resilience-acid-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage. |
+| [Fiendish Resilience: Bludgeoning](fiendish-resilience-bludgeoning-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. |
+| [Fiendish Resilience: Cold](fiendish-resilience-cold-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage. |
+| [Fiendish Resilience: Fire](fiendish-resilience-fire-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage. |
+| [Fiendish Resilience: Force](fiendish-resilience-force-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Force](../core-rules/damage-types/force.md) damage. |
+| [Fiendish Resilience: Lightning](fiendish-resilience-lightning-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) damage. |
+| [Fiendish Resilience: Necrotic](fiendish-resilience-necrotic-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage. |
+| Fiendish Resilience: Piercing | • You have [Resistance](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage. |
+| [Fiendish Resilience: Poison](fiendish-resilience-poison-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage. |
+| [Fiendish Resilience: Psychic](fiendish-resilience-psychic-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Psychic](../core-rules/damage-types/psychic.md) damage. |
+| [Fiendish Resilience: Radiant](fiendish-resilience-radiant-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Radiant](../core-rules/damage-types/radiant.md) damage. |
+| [Fiendish Resilience: Slashing](fiendish-resilience-slashing-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage. |
+| [Fiendish Resilience: Thunder](fiendish-resilience-thunder-condition.md) | • You have [Resistance](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage. |

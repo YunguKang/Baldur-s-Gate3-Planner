@@ -21,7 +21,7 @@ uids:
 
 # Medium Toughness
 
-> See also: [Sturdy](https://bg3.wiki/wiki/Sturdy) and [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness)
+> See also: [Sturdy](sturdy.md) and [Greater Toughness](greater-toughness.md)
 
 **Medium Toughness**
 
@@ -33,28 +33,28 @@ UID
 
 `DEBRIS_THRESHOLD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- The damage threshold is evaluated for each individual hit. An attack with [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) where each missile deals its maximum of 5 [force](https://bg3.wiki/wiki/Force) will never deal any damage to an object or creature with this condition, even if the sum total exceeds the threshold.
+- The damage threshold is evaluated for each individual hit. An attack with [Magic Missile](../spells/level-1/magic-missile.md) where each missile deals its maximum of 5 [force](../core-rules/damage-types/force.md) will never deal any damage to an object or creature with this condition, even if the sum total exceeds the threshold.
 
 ## Sources of Medium Toughness
 
-- [Absolutist Expedition Trunk](https://bg3.wiki/wiki/Absolutist_Expedition_Trunk)
-- [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words)
-- [Clothing Chest](https://bg3.wiki/wiki/Clothing_Chest)
-- [Document Chest](https://bg3.wiki/wiki/Document_Chest)
-- [Elaborate Reliquary](https://bg3.wiki/wiki/Elaborate_Reliquary)
-- [Elegant Chest](https://bg3.wiki/wiki/Elegant_Chest)
-- [Gilded Chest](https://bg3.wiki/wiki/Gilded_Chest)
-- [Heavy Chest](https://bg3.wiki/wiki/Heavy_Chest)
-- [Innkeeper's Lockbox](https://bg3.wiki/wiki/Innkeeper%27s_Lockbox)
-- [Opulent Chest](https://bg3.wiki/wiki/Opulent_Chest)
-- [Shiny Chest](https://bg3.wiki/wiki/Shiny_Chest)
+- [Absolutist Expedition Trunk](../items/other/absolutist-expedition-trunk.md)
+- [Chest of Grateful Words](../items/other/chest-of-grateful-words.md)
+- [Clothing Chest](../items/other/clothing-chest.md)
+- [Document Chest](../items/other/document-chest.md)
+- [Elaborate Reliquary](../items/other/elaborate-reliquary.md)
+- [Elegant Chest](../items/other/elegant-chest.md)
+- [Gilded Chest](../items/other/gilded-chest.md)
+- [Heavy Chest](../items/other/heavy-chest.md)
+- [Innkeeper's Lockbox](../items/other/innkeepers-lockbox.md)
+- [Opulent Chest](../items/other/opulent-chest.md)
+- [Shiny Chest](../items/other/shiny-chest.md)
 
 ## Creatures with Medium Toughness
 
-- [Arcane Cannon](https://bg3.wiki/wiki/Arcane_Cannon)
-- [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull)
-- [Ornate Mirror](https://bg3.wiki/wiki/Ornate_Mirror)
+- [Arcane Cannon](../creatures/arcane-cannon.md)
+- [Cursed Skull](../world/cursed-skull.md)
+- [Ornate Mirror](../meta/ornate-mirror.md)

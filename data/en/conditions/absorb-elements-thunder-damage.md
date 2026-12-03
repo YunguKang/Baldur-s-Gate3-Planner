@@ -25,7 +25,7 @@ uids:
 
 **Absorb Elements: Thunder Damage**
 
-- The affected entity deals an additional 1d6 [Thunder](https://bg3.wiki/wiki/Thunder) damage the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d6 [Thunder](../core-rules/damage-types/thunder.md) damage the next time it deals damage with a weapon.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `ABSORB_ELEMENTS_THUNDER_DAMAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ABSORB_ELEMENTS_ACID_DAMAGE`
+[Stack ID](../core-rules/conditions.md): `ABSORB_ELEMENTS_ACID_DAMAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Absorb Elements: Thunder Damage
 
-- [Absorb Elements](https://bg3.wiki/wiki/Absorb_Elements)
+- [Absorb Elements](../features/passive/absorb-elements.md)
 
 ## Conditions with the same stack ID
 
@@ -55,8 +55,8 @@ ABSORB_ELEMENTS_ACID_DAMAGE
 
 | Condition | Effects |
 |---|---|
-| [Absorb Elements: Acid Damage](https://bg3.wiki/wiki/Absorb_Elements:_Acid_Damage) | • The affected entity deals an additional 1d6 [Acid](https://bg3.wiki/wiki/Acid) damage the next time it deals damage with a weapon. |
-| [Absorb Elements: Cold Damage](https://bg3.wiki/wiki/Absorb_Elements:_Cold_Damage) | • The affected entity deals an additional 1d6 [Cold](https://bg3.wiki/wiki/Cold) damage the next time it deals damage with a weapon. |
-| [Absorb Elements: Fire Damage](https://bg3.wiki/wiki/Absorb_Elements:_Fire_Damage) | • The affected entity deals an additional 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage the next time it deals damage with a weapon. |
-| [Absorb Elements: Lightning Damage](https://bg3.wiki/wiki/Absorb_Elements:_Lightning_Damage) | • The affected entity deals an additional 1d6 [Lightning](https://bg3.wiki/wiki/Lightning) damage the next time it deals damage with a weapon. |
-| Absorb Elements: Thunder Damage | • The affected entity deals an additional 1d6 [Thunder](https://bg3.wiki/wiki/Thunder) damage the next time it deals damage with a weapon. |
+| [Absorb Elements: Acid Damage](absorb-elements-acid-damage.md) | • The affected entity deals an additional 1d6 [Acid](../core-rules/damage-types/acid.md) damage the next time it deals damage with a weapon. |
+| [Absorb Elements: Cold Damage](absorb-elements-cold-damage.md) | • The affected entity deals an additional 1d6 [Cold](../core-rules/damage-types/cold.md) damage the next time it deals damage with a weapon. |
+| [Absorb Elements: Fire Damage](absorb-elements-fire-damage.md) | • The affected entity deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage the next time it deals damage with a weapon. |
+| [Absorb Elements: Lightning Damage](absorb-elements-lightning-damage.md) | • The affected entity deals an additional 1d6 [Lightning](../core-rules/damage-types/lightning.md) damage the next time it deals damage with a weapon. |
+| Absorb Elements: Thunder Damage | • The affected entity deals an additional 1d6 [Thunder](../core-rules/damage-types/thunder.md) damage the next time it deals damage with a weapon. |

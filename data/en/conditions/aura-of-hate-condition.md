@@ -25,7 +25,7 @@ uids:
 
 **Aura of Hate**
 
-- Gains a bonus to melee weapon damage equal to the [charisma modifier](https://bg3.wiki/wiki/Charisma) of the creature emanating the aura.
+- Gains a bonus to melee weapon damage equal to the [charisma modifier](../core-rules/abilities/charisma.md) of the creature emanating the aura.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `AURA_OF_HATE_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_HATE`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_HATE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
@@ -48,7 +48,7 @@ UID
 
 ## Sources of Aura of Hate
 
-- [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate_(aura))
+- [Aura of Hate](aura-of-hate-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -62,9 +62,9 @@ AURA_OF_HATE
 
 | Condition | Effects |
 |---|---|
-| [Aura of Hate](https://bg3.wiki/wiki/Aura_of_Hate_(aura)) | • This creature and **all** [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) within 3 m (10 ft) gain this creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their melee weapon damage. |
-| Aura of Hate | • Gains a bonus to melee weapon damage equal to the [charisma modifier](https://bg3.wiki/wiki/Charisma) of the creature emanating the aura. |
+| [Aura of Hate](aura-of-hate-aura.md) | • This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage. |
+| Aura of Hate | • Gains a bonus to melee weapon damage equal to the [charisma modifier](../core-rules/abilities/charisma.md) of the creature emanating the aura. |
 
 ## Brief preview
 
-Gains a bonus to melee weapon damage equal to the [charisma modifier](https://bg3.wiki/wiki/Charisma) of the creature emanating the aura.
+Gains a bonus to melee weapon damage equal to the [charisma modifier](../core-rules/abilities/charisma.md) of the creature emanating the aura.

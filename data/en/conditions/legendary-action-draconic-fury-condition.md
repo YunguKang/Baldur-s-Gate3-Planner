@@ -24,7 +24,7 @@ uids:
 
 **Legendary Action: Draconic Fury**
 
-- This great drake will use its [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) on the next creature that attacks it.
+- This great drake will use its [Fire Breath](../features/actions/fire-breath-dragons.md) on the next creature that attacks it.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `DRAGON_RED_RETALIATE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRAGON_RETALIATE`
+[Stack ID](../core-rules/conditions.md): `DRAGON_RETALIATE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Legendary Action: Draconic Fury
 
-- [Legendary Action: Draconic Fury](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury)
+- [Legendary Action: Draconic Fury](../features/passive/legendary-action-draconic-fury.md)
 
 ## Creatures with Legendary Action: Draconic Fury
 
-- [Qudenos](https://bg3.wiki/wiki/Qudenos)
+- [Qudenos](../creatures/qudenos.md)
 
 ## Brief preview
 
-Will use [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) on the next attacker.
+Will use [Fire Breath](../features/actions/fire-breath-dragons.md) on the next attacker.

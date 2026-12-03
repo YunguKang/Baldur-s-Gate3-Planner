@@ -25,7 +25,7 @@ uids:
 
 **Lathander's Light**
 
-- Sheds holy light in a 6 m (20 ft) radius. In combat, [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) standing in the light are [Blinded](https://bg3.wiki/wiki/Blinded), unless they succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Sheds holy light in a 6 m (20 ft) radius. In combat, [fiends](../races/fiend.md) and [undead](../races/undead.md) standing in the light are [Blinded](blinded.md), unless they succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,23 +33,23 @@ UID
 
 `MAG_LATHANDERS_LIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_LATHANDERS_LIGHT`
+[Stack ID](../core-rules/conditions.md): `MAG_LATHANDERS_LIGHT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](blinded.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 14)
 
 Radius: 6 m (20 ft)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Sources of Lathander's Light
 
-- [Lathander's Light](https://bg3.wiki/wiki/Lathander%27s_Light)
+- [Lathander's Light](../features/passive/lathanders-light.md)

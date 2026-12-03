@@ -25,7 +25,7 @@ uids:
 
 **Arcane Lock**
 
-- Locked through magical means. Can't be opened by lockpicking or the use of [Knock](https://bg3.wiki/wiki/Knock).
+- Locked through magical means. Can't be opened by lockpicking or the use of [Knock](../spells/level-2/knock.md).
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `ARCANE_LOCK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ARCANE_LOCK`
+[Stack ID](../core-rules/conditions.md): `ARCANE_LOCK`
 
 ## Sources of Arcane Lock
 
-- [Scroll of Arcane Lock](https://bg3.wiki/wiki/Scroll_of_Arcane_Lock)
-- [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock)
+- [Scroll of Arcane Lock](../items/consumables/scroll-of-arcane-lock.md)
+- [Arcane Lock](../spells/level-2/arcane-lock.md)
 
 ## Conditions with the same stack ID
 
@@ -52,5 +52,5 @@ ARCANE_LOCK
 
 | Condition | Effects |
 |---|---|
-| Arcane Lock | • Locked through magical means. Can't be opened by lockpicking or the use of [Knock](https://bg3.wiki/wiki/Knock). |
-| [Blocked by Bhaalist Mischief](https://bg3.wiki/wiki/Blocked_by_Bhaalist_Mischief) | • This door cannot be opened until the Farslayer is defeated. |
+| Arcane Lock | • Locked through magical means. Can't be opened by lockpicking or the use of [Knock](../spells/level-2/knock.md). |
+| [Blocked by Bhaalist Mischief](blocked-by-bhaalist-mischief.md) | • This door cannot be opened until the Farslayer is defeated. |

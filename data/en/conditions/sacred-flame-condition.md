@@ -24,11 +24,11 @@ uids:
 
 # Sacred Flame (condition)
 
-> Not to be confused with [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame)
+> Not to be confused with [Sacred Flame](../spells/level-0/sacred-flame.md)
 
 **Sacred Flame**
 
-- The affected entity sheds light in 1.5m radius. It cannot become [Invisible](https://bg3.wiki/wiki/Invisible). Enemies are more likely to target this character during the trial.
+- The affected entity sheds light in 1.5m radius. It cannot become [Invisible](invisible.md). Enemies are more likely to target this character during the trial.
 
 ## Technical details
 
@@ -36,14 +36,14 @@ UID
 
 `WYR_COURAGEBRIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BRANDING_SMITE`
+[Stack ID](../core-rules/conditions.md): `BRANDING_SMITE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
 ## Notes
 
-- This condition is inflicted only while undergoing the Trial of Courage in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway), after picking up the [Cemetery-Blue Torch](https://bg3.wiki/wiki/Cemetery-Blue_Torch)
-- The condition lasts 4 turns, ending early if the battle is resolved or if the affected character is [downed](https://bg3.wiki/wiki/Downed) or [killed](https://bg3.wiki/wiki/Dead).
+- This condition is inflicted only while undergoing the Trial of Courage in [The Wyrmway](../locations/the-wyrmway.md), after picking up the [Cemetery-Blue Torch](../equipment/weapons/cemetery-blue-torch.md)
+- The condition lasts 4 turns, ending early if the battle is resolved or if the affected character is [downed](downed.md) or [killed](dead.md).
 
 ## Conditions with the same stack ID
 
@@ -57,5 +57,5 @@ BRANDING_SMITE
 
 | Condition | Effects |
 |---|---|
-| [Branding Smite](https://bg3.wiki/wiki/Branding_Smite_(condition)) | • Cannot turn [Invisible](https://bg3.wiki/wiki/Condition#Invisible). |
-| Sacred Flame | • The affected entity sheds light in 1.5m radius. It cannot become [Invisible](https://bg3.wiki/wiki/Invisible). Enemies are more likely to target this character during the trial. |
+| [Branding Smite](branding-smite-condition.md) | • Cannot turn [Invisible](../core-rules/conditions.md). |
+| Sacred Flame | • The affected entity sheds light in 1.5m radius. It cannot become [Invisible](invisible.md). Enemies are more likely to target this character during the trial. |

@@ -31,12 +31,12 @@ UID
 
 `LOW_SORCEROUSSUNDRIES_PROJECTION`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md)
 
 ## Creatures with Projected Image
 
-- [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan%27s_Projection)
-- [Monk's Manifestation](https://bg3.wiki/wiki/Monk%27s_Manifestation)
+- [Lorroakan's Projection](../creatures/lorroakans-projection.md)
+- [Monk's Manifestation](../creatures/monks-manifestation.md)
 
 ## Brief preview
 

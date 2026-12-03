@@ -46,6 +46,6 @@ UID
 
 ## Sources of Ruptured
 
-- [Barbed Arrow](https://bg3.wiki/wiki/Barbed_Arrow)
+- [Barbed Arrow](../items/consumables/barbed-arrow.md)
 - [Hunter's Dagger](../equipment/weapons/hunters-dagger.md)
 - [Rupturing](../features/passive/rupturing.md)

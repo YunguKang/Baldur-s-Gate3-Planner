@@ -22,7 +22,7 @@ uids:
 
 # Restrained (chair)
 
-> This article is about the condition applied to characters tied to chairs/tables. For the standard condition, see [Restrained](https://bg3.wiki/wiki/Restrained).
+> This article is about the condition applied to characters tied to chairs/tables. For the standard condition, see [Restrained](restrained.md).
 
 **Restrained**
 
@@ -38,13 +38,13 @@ UIDs
 
 Santoria's version
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition), [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained)
+[Status groups](../core-rules/status-groups.md): [SG_Helpable_Condition](technical/sg-helpable-condition.md), [SG_Restrained](technical/restrained-status-group.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Creatures with Restrained
 
-- [Santoria](https://bg3.wiki/wiki/Santoria)
+- [Santoria](../creatures/santoria.md)
 
 ## Brief preview
 

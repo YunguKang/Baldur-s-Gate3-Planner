@@ -22,16 +22,16 @@ wiki_categories:
 
 **Thoughtless Brain**
 
-- Mystic Carrion's spells have a +3 bonus to their Difficulty Class and he can't be [Surprised](https://bg3.wiki/wiki/Surprised) while his brain is intact.
+- Mystic Carrion's spells have a +3 bonus to their Difficulty Class and he can't be [Surprised](surprised.md) while his brain is intact.
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Creatures with Thoughtless Brain
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../creatures/mystic-carrion.md)
 
 ## Brief preview
 
-+3 to spell save DC and cannot be [Surprised](https://bg3.wiki/wiki/Surprised_(condition)) while his brain is intact.
++3 to spell save DC and cannot be [Surprised](surprised.md) while his brain is intact.

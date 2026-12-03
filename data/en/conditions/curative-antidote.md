@@ -25,7 +25,7 @@ uids:
 
 **Curative Antidote**
 
-- A powerful antidote courses through your veins. You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned).
+- A powerful antidote courses through your veins. You have [Advantage](../core-rules/advantage.md) on [Saving Throw](../core-rules/saving-throws.md) against being [Poisoned](poisoned.md).
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 `DEN_APPRENTICE_ANTIDOTE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DEN_APPRENTICE_ANTIDOTE`
+[Stack ID](../core-rules/conditions.md): `DEN_APPRENTICE_ANTIDOTE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Bugs
 
@@ -43,4 +43,4 @@ UID
 
 ## Sources of Curative Antidote
 
-- [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus)
+- [Elixir of Silvanus](../items/consumables/elixir-of-silvanus.md)

@@ -33,4 +33,4 @@ UID
 
 ## Creatures with Psychically Dominated
 
-- [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon)
+- [Dominated Red Dragon](../creatures/dominated-red-dragon.md)

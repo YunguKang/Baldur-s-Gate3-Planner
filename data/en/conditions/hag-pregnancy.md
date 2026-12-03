@@ -32,12 +32,12 @@ UID
 
 `LOW_HAG_PREGNANT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HAG_PREGNANT`
+[Stack ID](../core-rules/conditions.md): `LOW_HAG_PREGNANT`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Creatures with Hag Pregnancy
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](../creatures/auntie-ethel.md)

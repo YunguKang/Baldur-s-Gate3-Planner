@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Devoted Galvanism (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Devoted Galvanism**
 
-- Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](https://bg3.wiki/wiki/Galvanise) Absolutists within 5 m (17 ft), granting them [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)).
+- Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to [Galvanise](../features/actions/galvanise.md) Absolutists within 5 m (17 ft), granting them [Action Surge](action-surge-condition.md).
 
 ## Technical details
 
@@ -40,18 +40,18 @@ UID
 
 Galvanise
 
-[Bestow](https://bg3.wiki/wiki/Galvanise) all minions within 5 m (17 ft) with an [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)) when an enemy targets one of its allies with a spell or ability.
+[Bestow](../features/actions/galvanise.md) all minions within 5 m (17 ft) with an [Action Surge](action-surge-condition.md) when an enemy targets one of its allies with a spell or ability.
 
 - UID `Interrupt_GOB_Dror_Galvanise`
 
 ## Notes
 
-- Triggering this reaction does not also apply [Action Surge](https://bg3.wiki/wiki/Action_Surge_(condition)) to Dror Ragzlin.
+- Triggering this reaction does not also apply [Action Surge](action-surge-condition.md) to Dror Ragzlin.
 
 ## Sources of Legendary Action: Devoted Galvanism
 
-- [Legendary Action: Devoted Galvanism](https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism)
+- [Legendary Action: Devoted Galvanism](../features/passive/legendary-action-devoted-galvanism.md)
 
 ## Creatures with Legendary Action: Devoted Galvanism
 
-- [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin)
+- [Dror Ragzlin](../creatures/dror-ragzlin.md)

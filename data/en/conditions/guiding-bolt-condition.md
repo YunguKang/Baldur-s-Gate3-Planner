@@ -34,7 +34,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `GUIDING_BOLT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 

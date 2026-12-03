@@ -25,7 +25,7 @@ uids:
 
 **Ritual Sources**
 
-- For each ritual source, your movement increases by 1 m (3 ft), you receive 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and your attacks and spells deal an additional 1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, after draining a vampire spawn's life force.
+- For each ritual source, your movement increases by 1 m (3 ft), you receive 10 [temporary hit points](../core-rules/hit-points.md) and your attacks and spells deal an additional 1d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage, after draining a vampire spawn's life force.
 
 ## Technical details
 
@@ -33,28 +33,28 @@ UID
 
 `LOW_CAZADORSPALACE_SPAWNBUFF_001`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_SPAWNBUFFS`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_SPAWNBUFFS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Ritual Sources
 
 - Each party member or allied summon[*verify*] can occupy a ritual circle to gain one stack of this condition.
-- Cazador gains the effect of all active ritual circles not blocked by the party, up to a buff of 7 m (23 ft) to [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), 70 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points), and 7d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- Cazador gains the effect of all active ritual circles not blocked by the party, up to a buff of 7 m (23 ft) to [Movement Speed](../core-rules/resources.md), 70 [temporary hit points](../core-rules/hit-points.md), and 7d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 ## Notes
 
 - Killing a spawn permanently disables their ritual circle.
-  - Freeing Astarion with the [Help](https://bg3.wiki/wiki/Help) action disables his ritual circle unless recaptured by Cazador.
+  - Freeing Astarion with the [Help](../features/actions/help.md) action disables his ritual circle unless recaptured by Cazador.
 - The temporary hit points can be refreshed by stepping off a circle and back onto it.
 - The ritual circles in front of three of the spawn provide additional buffs:
-  - [Astarion](https://bg3.wiki/wiki/Astarion) – [Ritual Drain: Astarion](https://bg3.wiki/wiki/Ritual_Drain:_Astarion)
-  - [Violet](https://bg3.wiki/wiki/Violet) – [Ritual Drain: Violet](https://bg3.wiki/wiki/Ritual_Drain:_Violet)
-  - [Yousen](https://bg3.wiki/wiki/Yousen) – [Ritual Drain: Yousen](https://bg3.wiki/wiki/Ritual_Drain:_Yousen)
+  - [Astarion](../creatures/astarion.md) – [Ritual Drain: Astarion](ritual-drain-astarion.md)
+  - [Violet](../creatures/violet.md) – [Ritual Drain: Violet](ritual-drain-violet.md)
+  - [Yousen](../creatures/yousen.md) – [Ritual Drain: Yousen](ritual-drain-yousen.md)
 - As noted in the status properties, this condition does not stack. Instead there is a unique condition associated with each possible number of sources:
   - `LOW_CAZADORSPALACE_SPAWNBUFF_001`
   - `LOW_CAZADORSPALACE_SPAWNBUFF_002`
@@ -66,7 +66,7 @@ UID
 
 ## Creatures with Ritual Sources
 
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Cazador Szarr](../creatures/cazador-szarr.md)
 
 ## Conditions with the same stack ID
 
@@ -80,9 +80,9 @@ LOW_CAZADORSPALACE_SPAWNBUFFS
 
 | Condition | Effects |
 |---|---|
-| Ritual Sources | • For each ritual source, your movement increases by 1 m (3 ft), you receive 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and your attacks and spells deal an additional 1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, after draining a vampire spawn's life force. |
-| [Sinister Lord](https://bg3.wiki/wiki/Sinister_Lord) | • With the ritual complete Cazador has ascended. His [movement speed](https://bg3.wiki/wiki/Movement_speed) is permanently increased by 7 m (23 ft), his [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5, the damage of his attacks and spells increases by 7d10 [Necrotic](https://bg3.wiki/wiki/Necrotic), and he regains 100 [Hit Points](https://bg3.wiki/wiki/Hit_points) per turn. |
+| Ritual Sources | • For each ritual source, your movement increases by 1 m (3 ft), you receive 10 [temporary hit points](../core-rules/hit-points.md) and your attacks and spells deal an additional 1d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage, after draining a vampire spawn's life force. |
+| [Sinister Lord](sinister-lord.md) | • With the ritual complete Cazador has ascended. His [movement speed](../core-rules/resources.md) is permanently increased by 7 m (23 ft), his [Armour Class](../core-rules/armour-class.md) by 5, the damage of his attacks and spells increases by 7d10 [Necrotic](../core-rules/damage-types/necrotic.md), and he regains 100 [Hit Points](../core-rules/hit-points.md) per turn. |
 
 ## Brief preview
 
-For each ritual source, gains +1 m (3 ft) [movement](https://bg3.wiki/wiki/Movement), +10 temporary [HP](https://bg3.wiki/wiki/HP), and +1d10 [necrotic](https://bg3.wiki/wiki/Necrotic) damage on attacks and spells.
+For each ritual source, gains +1 m (3 ft) [movement](https://bg3.wiki/wiki/Movement), +10 temporary [HP](https://bg3.wiki/wiki/HP), and +1d10 [necrotic](../core-rules/damage-types/necrotic.md) damage on attacks and spells.

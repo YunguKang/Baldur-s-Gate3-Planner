@@ -32,12 +32,12 @@ UID
 
 `HUNTERS_MARK_REAPPLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HUNTERS_MARK_REAPPLY`
+[Stack ID](../core-rules/conditions.md): `HUNTERS_MARK_REAPPLY`
 
 ## Grants:
 
-- **[Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) (Bonus Action)**: Shift your Hunter's Mark to a new creature without using a [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
+- **[Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) (Bonus Action)**: Shift your Hunter's Mark to a new creature without using a [Spell Slot](../spells/spells.md).
 
 ## Sources of Hunt Completed
 
-- [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
+- [Hunter's Mark](../spells/level-1/hunters-mark.md)

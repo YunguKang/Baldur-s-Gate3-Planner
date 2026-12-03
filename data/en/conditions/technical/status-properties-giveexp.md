@@ -21,4 +21,4 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Sapped](https://bg3.wiki/wiki/Sapped_(condition)) | Target has been psionically drained. |
+| [Sapped](../sapped-condition.md) | Target has been psionically drained. |

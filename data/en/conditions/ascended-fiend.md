@@ -24,7 +24,7 @@ uids:
 
 **Ascended Fiend**
 
-- Raphael has gorged on souls and enhanced his fiendish powers, granting him an even deadlier array of spells and abilities. In this form, [Soul Overcharge](https://bg3.wiki/wiki/Soul_Overcharge) will not prevent him from using Souls to cast spells.
+- Raphael has gorged on souls and enhanced his fiendish powers, granting him an even deadlier array of spells and abilities. In this form, [Soul Overcharge](soul-overcharge.md) will not prevent him from using Souls to cast spells.
 
 ## Technical details
 
@@ -32,35 +32,35 @@ UID
 
 `LOW_RAPHAEL_MONSTER_FORM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_MONSTER_FORM`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_MONSTER_FORM`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Grants:
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Raphael,_tactician)) (Action)**: Aim multiple attacks at a target.
+- **[Multiattack](../features/actions/multiattack-raphael-tactician.md) (Action)**: Aim multiple attacks at a target.
 
 ## Passive: Multiattack: Last Resort
 
-[Multiattack: Last Resort](https://bg3.wiki/wiki/Multiattack:_Last_Resort)
+[Multiattack: Last Resort](../features/passive/multiattack-last-resort.md)
 
-Raphael can [Multiattack](https://bg3.wiki/wiki/Multiattack) in his Ascended Fiend form if all of his Soul Pillars have been destroyed and he has no Soul Charges.
+Raphael can [Multiattack](../disambiguation/multiattack.md) in his Ascended Fiend form if all of his Soul Pillars have been destroyed and he has no Soul Charges.
 
 ## Notes
 
-- All of Raphael's spells and attacks ignore Fire [resistance](https://bg3.wiki/wiki/Resistance) and immunity while he is in Ascended Fiend form through `HellfireDamagePierce_Technical`
+- All of Raphael's spells and attacks ignore Fire [resistance](../core-rules/resistances.md) and immunity while he is in Ascended Fiend form through `HellfireDamagePierce_Technical`
 
 ## Sources of Ascended Fiend
 
-- [Fiendish Ascension](https://bg3.wiki/wiki/Fiendish_Ascension)
+- [Fiendish Ascension](../features/actions/fiendish-ascension.md)
 
 ## Creatures with Ascended Fiend
 
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](../creatures/raphael.md)
 
 ## Brief preview
 

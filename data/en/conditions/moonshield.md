@@ -25,7 +25,7 @@ uids:
 
 **Moonshield**
 
-- Protected by the light of a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) or [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern). The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not affect this entity.
+- Protected by the light of a [Moonlantern](../equipment/weapons/moonlantern.md) or [Shadow Lantern](../equipment/weapons/shadow-lantern.md). The [Shadow Curse](shadow-curse-condition.md) does not affect this entity.
 
 ## Technical details
 
@@ -33,22 +33,22 @@ UID
 
 `SCL_MOONSHIELD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SCL_SAFE`
+[Stack ID](../core-rules/conditions.md): `SCL_SAFE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-- Identical in effect to the [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing).
+- Identical in effect to the [Pixie Blessing](pixie-blessing.md).
 
 ## Sources of Moonshield
 
-- [Moonlantern](https://bg3.wiki/wiki/Moonlantern)
-- [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern)
+- [Moonlantern](../equipment/weapons/moonlantern.md)
+- [Shadow Lantern](../equipment/weapons/shadow-lantern.md)
 
 ## Conditions with the same stack ID
 
@@ -62,6 +62,6 @@ SCL_SAFE
 
 | Condition | Effects |
 |---|---|
-| Moonshield | • Protected by the light of a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) or [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern). The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) does not affect this entity. |
-| [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing) | • The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) cannot affect this creature thanks to a pixie's protective magic. |
-| [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) | • Without a light source, you will take 2d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every turn. This damage **doubles** each turn the party members are affected by the Shadow Curse. |
+| Moonshield | • Protected by the light of a [Moonlantern](../equipment/weapons/moonlantern.md) or [Shadow Lantern](../equipment/weapons/shadow-lantern.md). The [Shadow Curse](shadow-curse-condition.md) does not affect this entity. |
+| [Pixie Blessing](pixie-blessing.md) | • The [Shadow Curse](shadow-curse-condition.md) cannot affect this creature thanks to a pixie's protective magic. |
+| [Shadow Curse](shadow-curse-condition.md) | • Without a light source, you will take 2d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage every turn. This damage **doubles** each turn the party members are affected by the Shadow Curse. |

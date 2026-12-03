@@ -32,14 +32,14 @@ UID
 
 `TWN_TOLLCOLLECTOR_COINBOMB_DETONATE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_TOLLCOLLECTOR_COINBOMB_DETONATE`
+[Stack ID](../core-rules/conditions.md): `TWN_TOLLCOLLECTOR_COINBOMB_DETONATE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Explosive Hoard
 
-- [Combustible Coins](https://bg3.wiki/wiki/Combustible_Coins)
+- [Combustible Coins](../features/actions/combustible-coins.md)

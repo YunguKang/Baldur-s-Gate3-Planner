@@ -23,7 +23,7 @@ uids:
 
 **Ethereal Escape**
 
-- As a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to receiving damage, the incubus has travelled to the Ethereal Plane and can't be damaged or targeted until it returns at the start of its next turn.
+- As a [Reaction](../core-rules/resources.md) to receiving damage, the incubus has travelled to the Ethereal Plane and can't be damaged or targeted until it returns at the start of its next turn.
 
 ## Technical details
 
@@ -31,10 +31,10 @@ UID
 
 `ETHEREALNESS_INCUBUS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableImmunityOverhead](https://bg3.wiki/wiki/Status_properties/DisableImmunityOverhead), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [DisableImmunityOverhead](technical/status-properties-disableimmunityoverhead.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Ethereal Escape
 
-- [Ethereal Escape](https://bg3.wiki/wiki/Ethereal_Escape)
+- [Ethereal Escape](../features/passive/ethereal-escape.md)

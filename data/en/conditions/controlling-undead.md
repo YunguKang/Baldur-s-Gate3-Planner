@@ -33,4 +33,4 @@ UID
 
 ## Sources of Controlling Undead
 
-- [Control Undead](https://bg3.wiki/wiki/Control_Undead)
+- [Control Undead](../features/actions/control-undead.md)

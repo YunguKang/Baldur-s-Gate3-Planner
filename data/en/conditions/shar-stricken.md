@@ -23,9 +23,9 @@ uids:
 
 **Shar-Stricken**
 
-- The Lady of Loss [Hexes](https://bg3.wiki/wiki/Hex_(Dexterity)) you, causing a temporary lapse in your agility.
+- The Lady of Loss [Hexes](../spells/level-1/hex-dexterity.md) you, causing a temporary lapse in your agility.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `SHA_ALTAR_DEBUFF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Shar-Stricken
 
-- Failing a DC 14 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) at the [Altar to Shar](https://bg3.wiki/wiki/Altar_to_Shar) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar).
+- Failing a DC 14 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) at the [Altar to Shar](../meta/altar-to-shar.md) in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
 
 ## Notes
 
-- Succeeding the check will instead grants [Nightsinger's Favour](https://bg3.wiki/wiki/Nightsinger%27s_Favour).
-- Praying as a [Cleric](https://bg3.wiki/wiki/Cleric) of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) normally guarantees this debuff. However, for multi-classed characters who are Clerics of Selûne, if the most recently obtained level is not as a Cleric, they may still be able to safely pray at [Shar's](https://bg3.wiki/wiki/Shar) altar and obtain her blessing, rather than her curse.
+- Succeeding the check will instead grants [Nightsinger's Favour](nightsingers-favour.md).
+- Praying as a [Cleric](../classes/cleric.md) of [Selûne](../creatures/selune.md) normally guarantees this debuff. However, for multi-classed characters who are Clerics of Selûne, if the most recently obtained level is not as a Cleric, they may still be able to safely pray at [Shar's](../creatures/shar.md) altar and obtain her blessing, rather than her curse.

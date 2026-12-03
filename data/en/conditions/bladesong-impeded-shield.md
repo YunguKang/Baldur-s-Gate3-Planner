@@ -25,7 +25,7 @@ uids:
 
 **Bladesong Impeded**
 
-- Bladesinging impeded by a shield. Until the shield is removed, your [Bladesong](https://bg3.wiki/wiki/Bladesinging_(condition)) won't grant any benefits or let you generate Bladesong Charges.
+- Bladesinging impeded by a shield. Until the shield is removed, your [Bladesong](bladesinging-condition.md) won't grant any benefits or let you generate Bladesong Charges.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `BLADESONG_SHIELD_MESSAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLADESONG_SHIELD_MESSAGE`
+[Stack ID](../core-rules/conditions.md): `BLADESONG_SHIELD_MESSAGE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Bladesong Impeded
 
-- [Bladesong](https://bg3.wiki/wiki/Bladesong)
+- [Bladesong](../features/actions/bladesong.md)

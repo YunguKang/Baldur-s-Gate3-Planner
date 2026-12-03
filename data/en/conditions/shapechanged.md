@@ -25,7 +25,7 @@ uids:
 
 - This creature has shapechanged into a male human.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `SHAPECHANGED_DOPPELGANGER_DEFAULT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_WeaponCoating](https://bg3.wiki/wiki/SG_WeaponCoating), [SG_Doppelganger](https://bg3.wiki/wiki/SG_Doppelganger)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_WeaponCoating](technical/sg-weaponcoating.md), [SG_Doppelganger](technical/sg-doppelganger.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Sources of Shapechanged
 
-- [Doppelganger (class action)](https://bg3.wiki/wiki/Doppelganger_(class_action))
+- [Doppelganger (class action)](../features/actions/doppelganger-class-action.md)

@@ -25,7 +25,7 @@ uids:
 
 **Legendary Resistance: Incapacitation**
 
-- You have a +10 bonus to your next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against an Incapacitating Condition. You can use this 3 times.
+- You have a +10 bonus to your next [Saving Throw](../core-rules/saving-throws.md) against an Incapacitating Condition. You can use this 3 times.
 
 ## Technical details
 
@@ -37,26 +37,26 @@ UID
 
 Legendary Resistance
 
-Increase your crowd control [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) result by 10.
+Increase your crowd control [Saving Throw](../core-rules/saving-throws.md) result by 10.
 
 - UID `Interrupt_LegendaryResistance_CrowdControl`
 
 ## Notes
 
-- Legendary Resistance: Incapacitation applies against any condition in the [Fleeing](https://bg3.wiki/wiki/Fleeing_(status_group)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)), [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)), [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group)), or [Dominated](https://bg3.wiki/wiki/Dominated_(status_group)) status groups. It also applies against [Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!).
+- Legendary Resistance: Incapacitation applies against any condition in the [Fleeing](technical/fleeing-status-group.md), [Incapacitated](technical/incapacitated-status-group.md), [Stunned](technical/stunned-status-group.md), [Unconscious](technical/unconscious-status-group.md), [Restrained](technical/restrained-status-group.md), [Prone](technical/prone-status-group.md), [Polymorphed](technical/polymorphed-status-group.md), or [Dominated](https://bg3.wiki/wiki/Dominated_(status_group)) status groups. It also applies against [Weapon Dropped!](weapon-dropped.md).
 
 ## Creatures with Legendary Resistance: Incapacitation
 
-- [Ansur](https://bg3.wiki/wiki/Ansur)
-- [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
-- [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
-- [Orin](https://bg3.wiki/wiki/Orin)
-- [Qudenos](https://bg3.wiki/wiki/Qudenos)
-- [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
-- [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
-- [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [Ansur](../creatures/ansur.md)
+- [Apostle of Myrkul](../creatures/apostle-of-myrkul.md)
+- [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
+- [Malus Thorm](../creatures/malus-thorm.md)
+- [Orin](../creatures/orin.md)
+- [Qudenos](../creatures/qudenos.md)
+- [Sarevok Anchev](../creatures/sarevok-anchev.md)
+- [Steel Watcher Titan](../creatures/steel-watcher-titan.md)
+- [Thisobald Thorm](../creatures/thisobald-thorm.md)
 
 ## Brief preview
 
-+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
++10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.

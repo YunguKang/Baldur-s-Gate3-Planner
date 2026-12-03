@@ -25,7 +25,7 @@ uids:
 
 **Branding Smite**
 
-- Cannot turn [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Cannot turn [Invisible](../core-rules/conditions.md).
 
 ## Technical details
 
@@ -33,18 +33,18 @@ UID
 
 `BRANDING_SMITE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BRANDING_SMITE`
+[Stack ID](../core-rules/conditions.md): `BRANDING_SMITE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Branding Smite
 
-- [Branding Smite](https://bg3.wiki/wiki/Branding_Smite)
-- [Branding Smite (Melee)](https://bg3.wiki/wiki/Branding_Smite_(Melee))
-- [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged))
-- [Legacy of Avernus: Branding Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Branding_Smite)
+- [Branding Smite](../spells/level-2/branding-smite.md)
+- [Branding Smite (Melee)](../spells/level-2/branding-smite-melee.md)
+- [Branding Smite (Ranged)](../spells/level-2/branding-smite-ranged.md)
+- [Legacy of Avernus: Branding Smite](../spells/level-2/legacy-of-avernus-branding-smite.md)
 
 ## Conditions with the same stack ID
 
@@ -58,5 +58,5 @@ BRANDING_SMITE
 
 | Condition | Effects |
 |---|---|
-| Branding Smite | • Cannot turn [Invisible](https://bg3.wiki/wiki/Condition#Invisible). |
-| [Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame_(condition)) | • The affected entity sheds light in 1.5m radius. It cannot become [Invisible](https://bg3.wiki/wiki/Invisible). Enemies are more likely to target this character during the trial. |
+| Branding Smite | • Cannot turn [Invisible](../core-rules/conditions.md). |
+| [Sacred Flame](sacred-flame-condition.md) | • The affected entity sheds light in 1.5m radius. It cannot become [Invisible](invisible.md). Enemies are more likely to target this character during the trial. |

@@ -57,13 +57,13 @@ UIDs
 
 `LOW_RAPHAEL_SOUL_9`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_SOUL_1`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_SOUL_1`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Notes
 
 - The number of charges for this condition will reflect the number of remaining Soul Pillars, with a maximum of four.
-- [Raphael](https://bg3.wiki/wiki/Raphael) uses these charges to cast spells.
+- [Raphael](../creatures/raphael.md) uses these charges to cast spells.

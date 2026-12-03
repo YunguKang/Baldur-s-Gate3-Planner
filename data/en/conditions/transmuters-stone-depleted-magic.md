@@ -26,12 +26,12 @@ uids:
 
 - Affected entity has recently created a Transmuter's Stone.
 
-- It needs to cast a Transmutation spell of Level 1 or higher or take a [Long Rest](https://bg3.wiki/wiki/Long_Rest) before it can create another one.
+- It needs to cast a Transmutation spell of Level 1 or higher or take a [Long Rest](../core-rules/resting.md) before it can create another one.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRANSMUTERS_STONE_USED`
+[Stack ID](../core-rules/conditions.md): `TRANSMUTERS_STONE_USED`
 
 ## Sources of Transmuter's Stone: Depleted Magic
 
-- [Transmuter's Stone](https://bg3.wiki/wiki/Transmuter%27s_Stone)
+- [Transmuter's Stone](../features/actions/transmuters-stone.md)

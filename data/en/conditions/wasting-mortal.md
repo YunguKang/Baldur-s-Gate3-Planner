@@ -23,20 +23,20 @@ uids:
 
 # Wasting Mortal
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Wasting Mortal**
 
-- This living creature takes 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) at the end of every turn while it is within [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(condition)).
-- Afflicted creatures also cannot regenerate [hit points](https://bg3.wiki/wiki/Hit_points) and their movement costs twice as much.
+- This living creature takes 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) at the end of every turn while it is within [The Dead Wastes](the-dead-wastes-condition.md).
+- Afflicted creatures also cannot regenerate [hit points](../core-rules/hit-points.md) and their movement costs twice as much.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHA_NECROMANCER_LANDOFTHEDEAD_AURA_DEBUFF`
+[Stack ID](../core-rules/conditions.md): `SHA_NECROMANCER_LANDOFTHEDEAD_AURA_DEBUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Wasting Mortal
 
-- [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(area))
-- [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(condition))
+- [The Dead Wastes](../spells/areas/the-dead-wastes-area.md)
+- [The Dead Wastes](the-dead-wastes-condition.md)

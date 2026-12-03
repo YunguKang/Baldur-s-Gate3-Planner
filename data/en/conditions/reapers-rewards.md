@@ -24,7 +24,7 @@ uids:
 
 **Reaper's Rewards**
 
-- Consumed a necromite's soul and gained the ability to cast [Finger of Death](https://bg3.wiki/wiki/Finger_of_Death).
+- Consumed a necromite's soul and gained the ability to cast [Finger of Death](../spells/level-7/finger-of-death.md).
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `MYRKULS_BOON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_MYRKULSBOON`
+[Stack ID](../core-rules/conditions.md): `MOO_MYRKULSBOON`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
 ## Grants:
 
-- **[Finger of Death](https://bg3.wiki/wiki/Finger_of_Death) (Action)**: Point at a foe to cause searing pain. (Recharge: Per turn.)
+- **[Finger of Death](../spells/level-7/finger-of-death.md) (Action)**: Point at a foe to cause searing pain. (Recharge: Per turn.)
 
 ## Sources of Reaper's Rewards
 
-- [Consume the Faithful](https://bg3.wiki/wiki/Consume_the_Faithful)
-- [For the Lord of Bones!](https://bg3.wiki/wiki/For_the_Lord_of_Bones!)
+- [Consume the Faithful](../features/passive/consume-the-faithful.md)
+- [For the Lord of Bones!](../features/actions/for-the-lord-of-bones.md)

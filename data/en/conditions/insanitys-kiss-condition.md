@@ -25,9 +25,9 @@ uids:
 
 **Insanity's Kiss**
 
-- [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration.
+- [Hostile](../core-rules/hostile.md) to all other creatures for the condition's duration.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -35,11 +35,11 @@ UID
 
 `HAG_INSANITYS_KISS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MADNESS`
+[Stack ID](../core-rules/conditions.md): `MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Mad](https://bg3.wiki/wiki/SG_Mad), [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Mad](technical/sg-mad.md), [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md)
 
 ## Notes
 
@@ -47,7 +47,7 @@ UID
 
 ## Sources of Insanity's Kiss
 
-- [Insanity's Kiss](https://bg3.wiki/wiki/Insanity%27s_Kiss)
+- [Insanity's Kiss](../items/consumables/insanitys-kiss.md)
 
 ## Conditions with the same stack ID
 
@@ -61,6 +61,6 @@ MADNESS
 
 | Condition | Effects |
 |---|---|
-| [Confused](https://bg3.wiki/wiki/Confused) | • Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
-| Insanity's Kiss | • [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration. |
-| [Madness](https://bg3.wiki/wiki/Madness) | • [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity. |
+| [Confused](confused.md) | • Affected entity is [hostile](../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
+| Insanity's Kiss | • [Hostile](../core-rules/hostile.md) to all other creatures for the condition's duration. |
+| [Madness](madness.md) | • [Hostile](../core-rules/hostile.md) to everyone in the vicinity. |

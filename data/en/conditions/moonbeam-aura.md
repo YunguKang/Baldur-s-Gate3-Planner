@@ -29,7 +29,7 @@ uids:
 
 **Moonbeam**
 
-- Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](https://bg3.wiki/wiki/Radiant). On a successful save, targets still take half damage.
+- Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](../core-rules/damage-types/radiant.md). On a successful save, targets still take half damage.
 
 ## Technical details
 
@@ -45,19 +45,19 @@ UIDs
 
 `MOONBEAM_AURA_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOONBEAM_AURA`
+[Stack ID](../core-rules/conditions.md): `MOONBEAM_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Moonbeam
 
-**[Moonbeam](https://bg3.wiki/wiki/Moonbeam_(condition))**
+**[Moonbeam](moonbeam-condition.md)**
 
-- Creature is engulfed by ghostly flames that inflict 2~20 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. On a successful save, the creature still takes half damage.
+- Creature is engulfed by ghostly flames that inflict 2~20 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. On a successful save, the creature still takes half damage.
 
 ## Sources of Moonbeam
 
-- [Moonbeam](https://bg3.wiki/wiki/Moonbeam_(area))
+- [Moonbeam](../spells/areas/moonbeam-area.md)
 
 ## Conditions with the same stack ID
 
@@ -71,5 +71,5 @@ MOONBEAM_AURA
 
 | Condition | Effects |
 |---|---|
-| Moonbeam | • Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](https://bg3.wiki/wiki/Radiant). On a successful save, targets still take half damage. |
-| [Moonfire](https://bg3.wiki/wiki/Moonfire) | • The blessing of Dame Aylin's divine mother deals 2d10 [Radiant](https://bg3.wiki/wiki/Radiant) to foes that come within 3 m (10 ft) of her or start their turn there. |
+| Moonbeam | • Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](../core-rules/damage-types/radiant.md). On a successful save, targets still take half damage. |
+| [Moonfire](moonfire.md) | • The blessing of Dame Aylin's divine mother deals 2d10 [Radiant](../core-rules/damage-types/radiant.md) to foes that come within 3 m (10 ft) of her or start their turn there. |

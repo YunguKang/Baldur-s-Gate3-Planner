@@ -22,7 +22,7 @@ uids:
 
 # Ensnared (Ensnaring Strike)
 
-> This article is about the condition applied by [Ensnaring Strike](../spells/level-1/ensnaring-strike.md). For the condition applied by the class action [Net](https://bg3.wiki/wiki/Net), see [Ensnared (Net)](https://bg3.wiki/wiki/Ensnared_(Net)). For the Ensnared condition applied by [Dryads](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)), see [Ensnared](https://bg3.wiki/wiki/Ensnared).
+> This article is about the condition applied by [Ensnaring Strike](../spells/level-1/ensnaring-strike.md). For the condition applied by the class action [Net](../features/actions/net.md), see [Ensnared (Net)](ensnared-net.md). For the Ensnared condition applied by [Dryads](../creatures/dryad-conjure-woodland-being.md), see [Ensnared](ensnared.md).
 
 **Ensnared**
 
@@ -38,7 +38,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `ENSNARING_STRIKE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 ## Notes
 
@@ -50,4 +50,4 @@ UID
 - [Ensnaring Strike](../spells/level-1/ensnaring-strike.md)
 - [Ensnaring Strike (Melee)](../spells/level-1/ensnaring-strike-melee.md)
 - [Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md)
-- [Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad's_Ensnaring_Strike)
+- [Woad's Ensnaring Strike](../spells/level-1/woads-ensnaring-strike.md)

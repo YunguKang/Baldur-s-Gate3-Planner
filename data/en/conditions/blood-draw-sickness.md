@@ -33,5 +33,5 @@ UID
 
 ## Sources of Blood-draw Sickness
 
-- Inflicted on creatures when their blood is drawn by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra)
+- Inflicted on creatures when their blood is drawn by [Araj Oblodra](../creatures/araj-oblodra.md)
 - Inflicted on a creature the day after they drink one of the blood potions made by Araj

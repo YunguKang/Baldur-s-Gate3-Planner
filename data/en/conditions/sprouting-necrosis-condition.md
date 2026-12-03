@@ -33,16 +33,16 @@ UID
 
 `BLIGHT_SPONTANEOUSGROWTH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLIGHT_SPONTANEOUSGROWTH`
+[Stack ID](../core-rules/conditions.md): `BLIGHT_SPONTANEOUSGROWTH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Area: Shadow-Cursed Vines
 
-**[Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines)**Duration: 2 turnsAoE: 1.5 m (5 ft) Radius The vines deal 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, are [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain:_Vines), and can [Entangle](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) creatures. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Shadow-Cursed Vines **[Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))**Duration: 1 turn[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Affected entity can't move and takes 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage per turn. [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while its Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)**Duration: Whilst on surface • [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+**[Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md)**Duration: 2 turnsAoE: 1.5 m (5 ft) Radius The vines deal 1d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn, are [Difficult Terrain](difficult-terrain-vines.md), and can [Entangle](shadow-cursed-vines-condition.md) creatures. Type: [Surface](../core-rules/areas.md) Condition: Shadow-Cursed Vines **[Shadow-Cursed Vines](shadow-cursed-vines-condition.md)**Duration: 1 turn[STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) • Affected entity can't move and takes 1d4 [Necrotic](../core-rules/damage-types/necrotic.md)[DRS](../core-rules/damage-mechanics.md) damage per turn. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while its Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). Condition: Difficult Terrain: Vines **[Difficult Terrain: Vines](difficult-terrain-vines.md)**Duration: Whilst on surface • [Movement speed](../core-rules/resources.md) halved.
 
 ## Sources of Sprouting Necrosis
 
-- [Sprouting Necrosis](https://bg3.wiki/wiki/Sprouting_Necrosis)
+- [Sprouting Necrosis](../features/passive/sprouting-necrosis.md)

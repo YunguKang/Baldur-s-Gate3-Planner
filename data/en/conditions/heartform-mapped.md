@@ -25,7 +25,7 @@ uids:
 
 **Heartform Mapped**
 
-- The affected entity's [Violent](https://bg3.wiki/wiki/Violent_Heart), [Craven](https://bg3.wiki/wiki/Craven_Heart), [Jealous](https://bg3.wiki/wiki/Jealous_Heart), [Melancholy](https://bg3.wiki/wiki/Melancholy_Heart), [Prying](https://bg3.wiki/wiki/Prying_Heart), [False](https://bg3.wiki/wiki/False_Heart), or [Wayward](https://bg3.wiki/wiki/Wayward_Heart) Heart has been mapped and punished by Viconia.
+- The affected entity's [Violent](violent-heart.md), [Craven](craven-heart.md), [Jealous](jealous-heart.md), [Melancholy](melancholy-heart.md), [Prying](prying-heart.md), [False](false-heart.md), or [Wayward](wayward-heart.md) Heart has been mapped and punished by Viconia.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `LOW_HOUSEOFGRIEF_HEART_CURSE_CONTAINER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUSEOFGRIEF_HEART_CURSE_CONTAINER`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUSEOFGRIEF_HEART_CURSE_CONTAINER`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)

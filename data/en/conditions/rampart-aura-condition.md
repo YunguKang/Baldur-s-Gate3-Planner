@@ -28,7 +28,7 @@ uids:
 
 **Rampart Aura**
 
-- All entities with or in this aura have their [movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- All entities with or in this aura have their [movement speed](../core-rules/resources.md) halved.
 
 ## Technical details
 
@@ -36,20 +36,20 @@ UID
 
 `MAG_RAMPART_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_RAMPART_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_RAMPART_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](difficult-terrain.md)**
 
 Radius: 6 m (20 ft)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../core-rules/resources.md) halved
 
 ## Sources of Rampart Aura
 
-- [Rampart Aura](https://bg3.wiki/wiki/Rampart_Aura)
+- [Rampart Aura](../features/passive/rampart-aura.md)

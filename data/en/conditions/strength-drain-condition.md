@@ -23,9 +23,9 @@ uids:
 
 **Strength Drain**
 
-- A shadow has drained the affected entity's [Strength](https://bg3.wiki/wiki/Strength) by 3.
+- A shadow has drained the affected entity's [Strength](../core-rules/abilities/strength.md) by 3.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `STRENGTH_DRAIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Strength Drain
 
-- [Strength Drain](https://bg3.wiki/wiki/Strength_Drain)
+- [Strength Drain](../features/actions/strength-drain.md)

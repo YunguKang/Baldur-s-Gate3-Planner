@@ -24,7 +24,7 @@ uids:
 
 **Spike Growth**
 
-- Take 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) moved on the spikes.
+- Take 2d4 [Piercing](../core-rules/damage-types/piercing.md) for every 1.5 m (5 ft) moved on the spikes.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `SPIKE_GROWTH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPIKE_GROWTH`
+[Stack ID](../core-rules/conditions.md): `SPIKE_GROWTH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Spike Growth
 
-- [Spikes](https://bg3.wiki/wiki/Spikes)
+- [Spikes](../core-rules/surfaces/spikes.md)

@@ -24,7 +24,7 @@ uids:
 
 **Fox's Cunning**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Advantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `FOXS_CUNNING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FOXS_CUNNING`
+[Stack ID](../core-rules/conditions.md): `FOXS_CUNNING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Fox's Cunning
 
-- [Fox's Cunning](https://bg3.wiki/wiki/Fox%27s_Cunning)
+- [Fox's Cunning](../spells/level-2/foxs-cunning.md)

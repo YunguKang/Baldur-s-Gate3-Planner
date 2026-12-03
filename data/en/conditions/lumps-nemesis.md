@@ -28,7 +28,7 @@ uids:
 
 **Lump's Nemesis**
 
-- [Ogres](https://bg3.wiki/wiki/Ogre) deal additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage when throwing objects at this creature.
+- [Ogres](../races/ogre.md) deal additional 1d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage when throwing objects at this creature.
 
 ## Technical details
 
@@ -36,8 +36,8 @@ UID
 
 `OGRE_CURSE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OGRE_CURSE`
+[Stack ID](../core-rules/conditions.md): `OGRE_CURSE`
 
 ## Sources of Lump's Nemesis
 
-- [Lump's Command](https://bg3.wiki/wiki/Lump%27s_Command)
+- [Lump's Command](../spells/level-2/lumps-command.md)

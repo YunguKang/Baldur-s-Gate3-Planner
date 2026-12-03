@@ -31,14 +31,14 @@ UID
 
 `SCL_ANCIENTFIST_CATATONIC`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
-- This condition persists until the party wake up [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) with the [Battered Lute](https://bg3.wiki/wiki/Battered_Lute).
+- This condition persists until the party wake up [Art Cullagh](../creatures/art-cullagh.md) with the [Battered Lute](../items/other/battered-lute.md).
 
 ## Creatures with Catatonic
 
-- [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh)
+- [Art Cullagh](../creatures/art-cullagh.md)

@@ -26,7 +26,7 @@ uids:
 
 **Acid Reflux**
 
-- Acid damage has spoiled Thisobald's special brew, letting him use [Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation).
+- Acid damage has spoiled Thisobald's special brew, letting him use [Acidic Regurgitation](../features/actions/acidic-regurgitation.md).
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 `TWN_DISTILLERY_UNLOCK_ACID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_ELEM_STATUS`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_ELEM_STATUS`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Grants:
 
-- **[Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation) (Action)**: A sip from the Brewer's special booze causes him to vomit acid, covering creatures and creating an acid puddle. (Recharge: Per turn.)
+- **[Acidic Regurgitation](../features/actions/acidic-regurgitation.md) (Action)**: A sip from the Brewer's special booze causes him to vomit acid, covering creatures and creating an acid puddle. (Recharge: Per turn.)
 
 ## Conditions with the same stack ID
 
@@ -56,10 +56,10 @@ TWN_DISTILLERY_ELEM_STATUS
 
 | Condition | Effects |
 |---|---|
-| Acid Reflux | • Acid damage has spoiled Thisobald's special brew, letting him use [Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation). |
-| [Burning Reflux](https://bg3.wiki/wiki/Burning_Reflux) | • Fire damage has ignited Thisobald's special brew, letting him use [Fiery Regurgitation](https://bg3.wiki/wiki/Fiery_Regurgitation). |
-| [Cold Reflux](https://bg3.wiki/wiki/Cold_Reflux) | • Cold damage has chilled Thisobald's special brew, letting him use [Icy Regurgitation](https://bg3.wiki/wiki/Icy_Regurgitation). |
-| [Electrified Reflux](https://bg3.wiki/wiki/Electrified_Reflux) | • Lightning damage has charged Thisobald's special brew, letting him use [Electrified Regurgitation](https://bg3.wiki/wiki/Electrified_Regurgitation). |
-| [Gaseous Reflux](https://bg3.wiki/wiki/Gaseous_Reflux) | • Physical attacks have added gas to Thisobald's special brew, letting him use [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch). |
-| [Rotten Reflux](https://bg3.wiki/wiki/Rotten_Reflux) | • Necrotic damage has spoiled Thisobald's special brew, letting him use [Rotting Regurgitation](https://bg3.wiki/wiki/Rotting_Regurgitation). |
-| [Toxic Reflux](https://bg3.wiki/wiki/Toxic_Reflux) | • Poison damage has contaminated Thisobald's special brew, letting him use [Venomous Regurgitation](https://bg3.wiki/wiki/Venomous_Regurgitation). |
+| Acid Reflux | • Acid damage has spoiled Thisobald's special brew, letting him use [Acidic Regurgitation](../features/actions/acidic-regurgitation.md). |
+| [Burning Reflux](burning-reflux.md) | • Fire damage has ignited Thisobald's special brew, letting him use [Fiery Regurgitation](../features/actions/fiery-regurgitation.md). |
+| [Cold Reflux](cold-reflux.md) | • Cold damage has chilled Thisobald's special brew, letting him use [Icy Regurgitation](../features/actions/icy-regurgitation.md). |
+| [Electrified Reflux](electrified-reflux.md) | • Lightning damage has charged Thisobald's special brew, letting him use [Electrified Regurgitation](../features/actions/electrified-regurgitation.md). |
+| [Gaseous Reflux](gaseous-reflux.md) | • Physical attacks have added gas to Thisobald's special brew, letting him use [Roaring Belch](../features/actions/roaring-belch.md). |
+| [Rotten Reflux](rotten-reflux.md) | • Necrotic damage has spoiled Thisobald's special brew, letting him use [Rotting Regurgitation](../features/actions/rotting-regurgitation.md). |
+| [Toxic Reflux](toxic-reflux.md) | • Poison damage has contaminated Thisobald's special brew, letting him use [Venomous Regurgitation](../features/actions/venomous-regurgitation.md). |

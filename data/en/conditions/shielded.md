@@ -32,16 +32,16 @@ UID
 
 `GLO_ORPHEUS_PROTECTED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GLO_ORPHEUS_PROTECTED`
+[Stack ID](../core-rules/conditions.md): `GLO_ORPHEUS_PROTECTED`
 
 ## Sources of Shielded
 
-- Entering the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) for the first time
+- Entering the [Goblin Camp](../locations/goblin-camp.md) for the first time
 
 ## Notes
 
-- This condition is purely cosmetic. It is used to communicate the party's protection from the [Absolute's](https://bg3.wiki/wiki/Absolute) influence to the player.
+- This condition is purely cosmetic. It is used to communicate the party's protection from the [Absolute's](../unsorted/absolute.md) influence to the player.
 
 ## Brief preview
 
-Obtained after the party members first enter the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), regardless of story decisions.
+Obtained after the party members first enter the [Goblin Camp](../locations/goblin-camp.md), regardless of story decisions.

@@ -25,7 +25,7 @@ uids:
 
 **Singing Sword: Shriek**
 
-- Affected entity has **1d4** penalty to all*[See: Bugs]* [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). When it is damaged, it takes an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Affected entity has **1d4** penalty to all*[See: Bugs]* [Saving Throws](../core-rules/saving-throws.md) and [Attack Rolls](../core-rules/attacks.md). When it is damaged, it takes an additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Technical details
 
@@ -33,14 +33,14 @@ UID
 
 `MAG_HARPERS_SINGING_SWORD_BANE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_SINGING_SWORD_BANE`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_SINGING_SWORD_BANE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
-- The in-game tooltip specifies that Shriek applies the penalty to mental [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) but it actually applies to all saving throws *and* attack rolls.
+- The in-game tooltip specifies that Shriek applies the penalty to mental [Saving Throws](../core-rules/saving-throws.md) but it actually applies to all saving throws *and* attack rolls.
 
 ## Sources of Singing Sword: Shriek
 
-- [Singing Sword: Shrieking](https://bg3.wiki/wiki/Singing_Sword:_Shrieking)
+- [Singing Sword: Shrieking](singing-sword-shrieking.md)

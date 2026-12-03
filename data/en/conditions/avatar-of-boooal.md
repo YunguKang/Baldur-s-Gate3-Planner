@@ -23,7 +23,7 @@ uids:
 
 **Avatar of BOOOAL**
 
-- The sight of a kuo-toa servant dying fills BOOOAL with bloodlust. It regains 3d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) when it kills a creature and can attack three times.
+- The sight of a kuo-toa servant dying fills BOOOAL with bloodlust. It regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Creatures with Avatar of BOOOAL
 
-- [BOOOAL](https://bg3.wiki/wiki/BOOOAL)
+- [BOOOAL](../creatures/boooal.md)
 
 ## Brief preview
 
-Regains 3d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) when it kills a creature and can attack three times.
+Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.

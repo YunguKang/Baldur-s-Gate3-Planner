@@ -24,7 +24,7 @@ uids:
 
 **Bane's Command**
 
-- This creature can channel [Bane's Wrath](https://bg3.wiki/wiki/Bane%27s_Wrath) - it is the Black Hand's will.
+- This creature can channel [Bane's Wrath](../spells/level-4/banes-wrath.md) - it is the Black Hand's will.
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `VOICE_OF_COMMAND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VOICE_OF_COMMAND`
+[Stack ID](../core-rules/conditions.md): `VOICE_OF_COMMAND`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Grants:
 
-- **[Bane's Wrath](https://bg3.wiki/wiki/Bane%27s_Wrath) (Action)**: Strike with the Black Hand's ire, dealing more damage and possibly [Frightening](https://bg3.wiki/wiki/Frightened_(Condition)) your target.
+- **[Bane's Wrath](../spells/level-4/banes-wrath.md) (Action)**: Strike with the Black Hand's ire, dealing more damage and possibly [Frightening](frightened.md) your target.
 
 ## Sources of Bane's Command
 
-- [Voice of Command](https://bg3.wiki/wiki/Voice_of_Command)
+- [Voice of Command](../features/actions/voice-of-command.md)

@@ -24,9 +24,9 @@ uids:
 
 **Stricken With Flesh Rot**
 
-- Rotting in their own vat of stinking Skin, the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Vulnerability](https://bg3.wiki/wiki/Damage_Types#Vulnerability) to all damage.
+- Rotting in their own vat of stinking Skin, the affected entity has [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) and [Vulnerability](../core-rules/damage.md) to all damage.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 `CONTAGION_FLESH_ROT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_FLESH_ROT`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_FLESH_ROT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Stricken With Flesh Rot
 
-- [Contagion Poisoned: Stage 3](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_3_(Flesh_Rot))
-- [Slay](https://bg3.wiki/wiki/Slay)
+- [Contagion Poisoned: Stage 3](contagion-poisoned-stage-3-flesh-rot.md)
+- [Slay](../features/actions/slay.md)

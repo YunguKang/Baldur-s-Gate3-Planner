@@ -29,7 +29,7 @@ uids:
 
 # Blinded
 
-> Not to be confused with [Blindness (condition)](https://bg3.wiki/wiki/Blindness_(condition))
+> Not to be confused with [Blindness (condition)](blindness-condition.md)
 
 **Blinded**
 
@@ -58,7 +58,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `BLINDED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -67,40 +67,40 @@ UIDs
 ## Notes
 
 - Blinded creatures cannot make [Opportunity Attacks](../features/passive/opportunity-attack.md)
-- Being Blinded has no effect on the range of [Throw](../features/actions/throw.md) or any other action with the [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)) flag.
+- Being Blinded has no effect on the range of [Throw](../features/actions/throw.md) or any other action with the [IgnoreVisionBlock](../spells/technical/ignorevisionblock-spell-flag.md) flag.
 
 ## Sources of Blinded
 
 - [Darkness](../core-rules/surfaces/darkness-cloud.md)
-- [Fog](https://bg3.wiki/wiki/Fog)
-- [Void](https://bg3.wiki/wiki/Void)
-- [Hoots' Hooch: Photosensitivity](https://bg3.wiki/wiki/Hoots'_Hooch:_Photosensitivity)
-- [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(condition))
-- [Lathander's Light](https://bg3.wiki/wiki/Lathander's_Light_(condition))
-- [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Blinding_Curse_(condition))
-- [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Restraining_Curse)
+- [Fog](../core-rules/surfaces/fog.md)
+- [Void](../core-rules/surfaces/void.md)
+- [Hoots' Hooch: Photosensitivity](hoots-hooch-photosensitivity.md)
+- [Hunger of Hadar](hunger-of-hadar-condition.md)
+- [Lathander's Light](lathanders-light-condition.md)
+- [Mystic Carrion's Blinding Curse](mystic-carrions-blinding-curse-condition.md)
+- [Mystic Carrion's Restraining Curse](mystic-carrions-restraining-curse.md)
 - [Flashblinder](../items/consumables/flashblinder.md)
-- [Scroll of Colour Spray](https://bg3.wiki/wiki/Scroll_of_Colour_Spray)
+- [Scroll of Colour Spray](../items/consumables/scroll-of-colour-spray.md)
 - [Absolute Night](../features/passive/absolute-night.md)
 - [Aspect of the Beast: Chimpanzee](../features/passive/aspect-of-the-beast-chimpanzee.md)
-- [Dazzling Blows](https://bg3.wiki/wiki/Dazzling_Blows)
+- [Dazzling Blows](../features/passive/dazzling-blows.md)
 - [Shadow-Blinding](../features/passive/shadow-blinding.md)
 - [Dirty Trick: Sand Toss](../features/actions/dirty-trick-sand-toss.md)
-- [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm)
-- [Flurry of Moths: Mighty Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Blinding_Swarm)
-- [Rend Vision (Dire Raven)](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven))
-- [Rend Vision (Murderous Crow)](https://bg3.wiki/wiki/Rend_Vision_(Murderous_Crow))
-- [Rend Vision (Raven Familiar)](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar))
-- [Wild Magic: Bolt of Light (Activate)](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light_(Activate))
+- [Flurry of Moths: Blinding Swarm](../features/actions/flurry-of-moths-blinding-swarm.md)
+- [Flurry of Moths: Mighty Blinding Swarm](../features/actions/flurry-of-moths-mighty-blinding-swarm.md)
+- [Rend Vision (Dire Raven)](../features/actions/rend-vision-dire-raven.md)
+- [Rend Vision (Murderous Crow)](../features/actions/rend-vision-murderous-crow.md)
+- [Rend Vision (Raven Familiar)](../features/actions/rend-vision-raven-familiar.md)
+- [Wild Magic: Bolt of Light (Activate)](../features/actions/wild-magic-bolt-of-light-activate.md)
 - [Arcane Shot: Shadow Arrow](../features/actions/arcane-shot-shadow-arrow.md)
 - [Blinding Ambush (melee)](../features/actions/blinding-ambush-melee.md)
-- [Blinding Ambush (ranged)](https://bg3.wiki/wiki/Blinding_Ambush_(ranged))
+- [Blinding Ambush (ranged)](../features/actions/blinding-ambush-ranged.md)
 - [Blinding Shot](../features/actions/blinding-shot.md)
 - [Dawnburst Strike](../features/actions/dawnburst-strike.md)
 
 ## Creatures with Blinded
 
-- [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- [Zanner Toobin](../creatures/zanner-toobin.md)
 
 ## Conditions with the same stack ID
 
@@ -114,6 +114,6 @@ BLINDED
 
 | Condition | Effects |
 |---|---|
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) | • The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). If successful, the condition is removed. |
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam)) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |
+| [Blinded](blinded-blinding-smite.md) | • The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). If successful, the condition is removed. |
+| [Blinded](blinded-sunbeam.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |
 | Blinded | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |

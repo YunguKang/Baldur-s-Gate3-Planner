@@ -24,7 +24,7 @@ uids:
 
 **Clinging Shadows**
 
-- While remaining obscured, affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- While remaining obscured, affected entity has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_HARPERS_OBSCURITY_SAVING_THROWS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_OBSCURITY_SAVING_THROWS`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_OBSCURITY_SAVING_THROWS`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Clinging Shadows
 
-- [Shadeclinger](https://bg3.wiki/wiki/Shadeclinger)
+- [Shadeclinger](../features/passive/shadeclinger.md)

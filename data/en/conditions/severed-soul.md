@@ -24,7 +24,7 @@ uids:
 
 **Severed Soul**
 
-- With no soul to motivate it, the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and all [Ability Checks](https://bg3.wiki/wiki/Ability_Check) until [Restore Soul](https://bg3.wiki/wiki/Restore_Soul) is cast on a Soul Pillar or [Raphael](https://bg3.wiki/wiki/Raphael).
+- With no soul to motivate it, the affected entity has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and all [Ability Checks](../core-rules/abilities.md) until [Restore Soul](../features/actions/restore-soul.md) is cast on a Soul Pillar or [Raphael](../creatures/raphael.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `LOW_RAPHAEL_SOULLESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_SOULLESS`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_SOULLESS`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Grants:
 
-- **[Restore Soul](https://bg3.wiki/wiki/Restore_Soul) (Action)**: Overcome your [Soul Wrenched](https://bg3.wiki/wiki/Severed_Soul_(Condition)) state by reclaiming your soul from Raphael or a Soul Pillar
+- **[Restore Soul](../features/actions/restore-soul.md) (Action)**: Overcome your [Soul Wrenched](https://bg3.wiki/wiki/Severed_Soul_(Condition)) state by reclaiming your soul from Raphael or a Soul Pillar
 
 ## Sources of Severed Soul
 
-- [Soul Reaper](https://bg3.wiki/wiki/Soul_Reaper)
+- [Soul Reaper](../features/passive/soul-reaper.md)

@@ -29,8 +29,8 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRUG_DREAMMIST_CONDITION`
+[Stack ID](../core-rules/conditions.md): `DRUG_DREAMMIST_CONDITION`
 
 ## Sources of Dream Mist Apparitions
 
-- [Dream Mist](https://bg3.wiki/wiki/Dream_Mist)
+- [Dream Mist](../items/consumables/dream-mist.md)

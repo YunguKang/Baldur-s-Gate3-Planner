@@ -25,7 +25,7 @@ uids:
 
 **Pinched**
 
-- Take 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the beginning of each turn and [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 3 m (10 ft).
+- Take 1d4 [Piercing](../core-rules/damage-types/piercing.md) damage at the beginning of each turn and [Movement Speed](../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## Technical details
 
@@ -33,18 +33,18 @@ UID
 
 `CRAB_PINCHED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRAB_PINCHED`
+[Stack ID](../core-rules/conditions.md): `CRAB_PINCHED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
-- This condition's description incorrectly states that 2 [Piercing](https://bg3.wiki/wiki/Piercing) is dealt each turn, but 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) is correctly dealt.
+- This condition's description incorrectly states that 2 [Piercing](../core-rules/damage-types/piercing.md) is dealt each turn, but 1d4 [Piercing](../core-rules/damage-types/piercing.md) is correctly dealt.
 
 ## Sources of Pinched
 
-- [Maiming Pinch](https://bg3.wiki/wiki/Maiming_Pinch)
+- [Maiming Pinch](../features/actions/maiming-pinch.md)

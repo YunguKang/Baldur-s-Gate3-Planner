@@ -25,7 +25,7 @@ uids:
 
 **Aura of Courage**
 
-- The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- The paladin and any nearby allies can't be [Frightened](technical/frightened-status-group.md).
 
 ## Technical details
 
@@ -33,33 +33,33 @@ UID
 
 `AURA_OF_COURAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_COURAGE`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_COURAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Aura of Courage
 
-**[Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage_(condition))**
+**[Aura of Courage](aura-of-courage-condition.md)**
 
 Radius: 3 m (10 ft)
 
-- Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) within 3 m (10 ft) of the spellcaster.
+- Can't be [Frightened](technical/frightened-status-group.md) within 3 m (10 ft) of the spellcaster.
 
 ## Sources of Aura of Courage
 
-- [Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage)
+- [Aura of Courage](../features/actions/aura-of-courage.md)
 
 ## Creatures with Aura of Courage
 
-- [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead)
-- [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin)
-- [Oathbreaker Knight](https://bg3.wiki/wiki/Oathbreaker_Knight)
-- [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch)
-- [Zevlor](https://bg3.wiki/wiki/Zevlor)
+- [Devella Fountainhead](../creatures/devella-fountainhead.md)
+- [Hellrider Paladin](../creatures/hellrider-paladin.md)
+- [Oathbreaker Knight](../creatures/oathbreaker-knight.md)
+- [Oathless Wretch](../creatures/oathless-wretch.md)
+- [Zevlor](../creatures/zevlor.md)
 
 ## Conditions with the same stack ID
 
@@ -73,9 +73,9 @@ AURA_OF_COURAGE
 
 | Condition | Effects |
 |---|---|
-| Aura of Courage | • The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)). |
-| [Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage_(condition)) | • Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) within 3 m (10 ft) of the spellcaster. |
+| Aura of Courage | • The paladin and any nearby allies can't be [Frightened](technical/frightened-status-group.md). |
+| [Aura of Courage](aura-of-courage-condition.md) | • Can't be [Frightened](technical/frightened-status-group.md) within 3 m (10 ft) of the spellcaster. |
 
 ## Brief preview
 
-The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+The paladin and any nearby allies can't be [Frightened](technical/frightened-status-group.md)

@@ -22,18 +22,18 @@ wiki_categories:
 
 **Witch Bolt**
 
-- The spellcaster can use an [Action](https://bg3.wiki/wiki/Action) each turn to activate the arc linking it to this creature to automatically deal 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- The spellcaster can use an [Action](../core-rules/resources.md) each turn to activate the arc linking it to this creature to automatically deal 1d12 [Lightning](../core-rules/damage-types/lightning.md) damage.
 
 ## Technical details
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Grants:
 
-- **[Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt) (Action)**: Activate the bolt and deal 1d12 [Lightning](https://bg3.wiki/wiki/Lightning).
+- **[Activate Witch Bolt](../spells/level-0/activate-witch-bolt.md) (Action)**: Activate the bolt and deal 1d12 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Sources of Witch Bolt
 
-- [Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt)
+- [Witch Bolt](../spells/level-1/witch-bolt.md)

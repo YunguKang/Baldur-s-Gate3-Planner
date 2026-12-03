@@ -31,32 +31,32 @@ wiki_categories:
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](technical/paralyzed-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Paralyzed](technical/paralyzed-status-group.md)
 
 [More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Paralysed
 
-- [Ingested Karabasan's Gift](https://bg3.wiki/wiki/Ingested_Karabasan's_Gift)
-- [Caustic Strikes](https://bg3.wiki/wiki/Caustic_Strikes)
+- [Ingested Karabasan's Gift](ingested-karabasans-gift.md)
+- [Caustic Strikes](../features/passive/caustic-strikes.md)
 - [Paralysing Critical](../features/passive/paralysing-critical.md)
-- [Choking Wail](https://bg3.wiki/wiki/Choking_Wail)
-- [Claws (Animate Dead Ghoul)](https://bg3.wiki/wiki/Claws_(Animate_Dead_Ghoul))
-- [Claws (Danse Macabre)](https://bg3.wiki/wiki/Claws_(Danse_Macabre))
-- [Claws (Fallen Gur Hunter)](https://bg3.wiki/wiki/Claws_(Fallen_Gur_Hunter))
-- [Claws (Flying Ghoul)](https://bg3.wiki/wiki/Claws_(Flying_Ghoul))
-- [Claws (Ghast)](https://bg3.wiki/wiki/Claws_(Ghast))
-- [Claws (Ghoul)](https://bg3.wiki/wiki/Claws_(Ghoul))
-- [Claws (Meenlock)](https://bg3.wiki/wiki/Claws_(Meenlock))
+- [Choking Wail](../features/actions/choking-wail.md)
+- [Claws (Animate Dead Ghoul)](../features/actions/claws-animate-dead-ghoul.md)
+- [Claws (Danse Macabre)](../features/actions/claws-danse-macabre.md)
+- [Claws (Fallen Gur Hunter)](../features/actions/claws-fallen-gur-hunter.md)
+- [Claws (Flying Ghoul)](../features/actions/claws-flying-ghoul.md)
+- [Claws (Ghast)](../features/actions/claws-ghast.md)
+- [Claws (Ghoul)](../features/actions/claws-ghoul.md)
+- [Claws (Meenlock)](../features/actions/claws-meenlock.md)
 - [Ghoulish Touch](../spells/level-1/ghoulish-touch.md)
-- [Multiattack (Flind)](https://bg3.wiki/wiki/Multiattack_(Flind))
-- [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray)
+- [Multiattack (Flind)](../features/actions/multiattack-flind.md)
+- [Paralysing Ray](../features/actions/paralysing-ray.md)
 - [Paralyzing Ray](../spells/level-3/paralyzing-ray.md)
-- [Flail of Paralysis](https://bg3.wiki/wiki/Flail_of_Paralysis)
+- [Flail of Paralysis](../features/actions/flail-of-paralysis.md)
 
 ## Creatures with Paralysed
 
-- [Pandirna](https://bg3.wiki/wiki/Pandirna)
+- [Pandirna](../creatures/pandirna.md)
 
 ## Brief preview
 

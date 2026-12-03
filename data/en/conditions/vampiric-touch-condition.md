@@ -25,22 +25,22 @@ uids:
 
 **Vampiric Touch**
 
-- Each turn, using an [Action](https://bg3.wiki/wiki/Action), can recast [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+- Each turn, using an [Action](../core-rules/resources.md), can recast [Vampiric Touch](../spells/level-3/vampiric-touch.md) without expending a [Spell Slot](../spells/spells.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VAMPIRIC_TOUCH`
+[Stack ID](../core-rules/conditions.md): `VAMPIRIC_TOUCH`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 4
+[Stack priority](../core-rules/conditions.md): 4
 
 ## Grants:
 
-- **[Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) (Action + Level 3 Spell Slot)**: Touch an enemy to siphon their life force and regain half as many [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+- **[Vampiric Touch](../spells/level-3/vampiric-touch.md) (Action + Level 3 Spell Slot)**: Touch an enemy to siphon their life force and regain half as many [Hit Points](../core-rules/hit-points.md).
 
 ## Sources of Vampiric Touch
 
-- [Scroll of Vampiric Touch](https://bg3.wiki/wiki/Scroll_of_Vampiric_Touch)
-- [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch)
+- [Scroll of Vampiric Touch](../items/consumables/scroll-of-vampiric-touch.md)
+- [Vampiric Touch](../spells/level-3/vampiric-touch.md)
 
 ## Conditions with the same stack ID
 
@@ -54,5 +54,5 @@ VAMPIRIC_TOUCH
 
 | Condition | Effects |
 |---|---|
-| [Absorbed Essence: Amelyssan](https://bg3.wiki/wiki/Absorbed_Essence:_Amelyssan) | • Sarevok's attacks now heal him by 2d12 [Hit Points](https://bg3.wiki/wiki/Hit_points) each time. |
-| Vampiric Touch | • Each turn, using an [Action](https://bg3.wiki/wiki/Action), can recast [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots). |
+| [Absorbed Essence: Amelyssan](absorbed-essence-amelyssan.md) | • Sarevok's attacks now heal him by 2d12 [Hit Points](../core-rules/hit-points.md) each time. |
+| Vampiric Touch | • Each turn, using an [Action](../core-rules/resources.md), can recast [Vampiric Touch](../spells/level-3/vampiric-touch.md) without expending a [Spell Slot](../spells/spells.md). |

@@ -24,7 +24,7 @@ uids:
 
 **Heat Metal: Disadvantage**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check) until the start of the caster's next Turn.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md) until the start of the caster's next Turn.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `HEAT_METAL_DISADVANTAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HEAT_METAL_DISADVANTAGE`
+[Stack ID](../core-rules/conditions.md): `HEAT_METAL_DISADVANTAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Heat Metal: Disadvantage
 
-- [Heat Metal](https://bg3.wiki/wiki/Heat_Metal)
-- [Heat Metal: Reapply Damage](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage)
-- [Rolan's Fireball](https://bg3.wiki/wiki/Rolan%27s_Fireball)
+- [Heat Metal](../spells/level-2/heat-metal.md)
+- [Heat Metal: Reapply Damage](../spells/level-2/heat-metal-reapply-damage.md)
+- [Rolan's Fireball](../spells/level-4/rolans-fireball.md)

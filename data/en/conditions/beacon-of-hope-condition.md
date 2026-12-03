@@ -24,8 +24,8 @@ uids:
 
 **Beacon of Hope**
 
-- Has Advantage on [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Death](https://bg3.wiki/wiki/Death_Saving_Throw) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Regains the maximum possible [Hit Points](https://bg3.wiki/wiki/Hit_Points) when healed.
+- Has Advantage on [Wisdom](../core-rules/abilities/wisdom.md) and [Death](../core-rules/death-saving-throw.md) [Saving Throws](../core-rules/saving-throws.md).
+- Regains the maximum possible [Hit Points](../core-rules/hit-points.md) when healed.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `BEACON_OF_HOPE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BEACON_OF_HOPE`
+[Stack ID](../core-rules/conditions.md): `BEACON_OF_HOPE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Beacon of Hope
 
-- [Beacon of Hope](https://bg3.wiki/wiki/Beacon_of_Hope)
+- [Beacon of Hope](../spells/level-3/beacon-of-hope.md)

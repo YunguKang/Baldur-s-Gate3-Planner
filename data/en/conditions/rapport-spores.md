@@ -33,10 +33,10 @@ UID
 
 `UND_RAPPORTSPORES`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_RAPPORTSPORES`
+[Stack ID](../core-rules/conditions.md): `UND_RAPPORTSPORES`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-Exists near the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony). [Blurg](https://bg3.wiki/wiki/Blurg) attempts to use the rapport spores to communicate with the player, though it causes him a small headache.
+Exists near the [Myconid Colony](../locations/ebonlake-grotto.md). [Blurg](../creatures/blurg.md) attempts to use the rapport spores to communicate with the player, though it causes him a small headache.

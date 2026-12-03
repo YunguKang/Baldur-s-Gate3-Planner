@@ -23,11 +23,11 @@ uids:
 
 **Mammon's Hold**
 
-- Affected entity has been temporarily transformed into gold. It can't move or take [actions](https://bg3.wiki/wiki/Action), [bonus actions](https://bg3.wiki/wiki/Bonus_Action), or [reactions](https://bg3.wiki/wiki/Reaction).
-- Immune to [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
-- Cannot be [Disarmed](https://bg3.wiki/wiki/Weapon_Dropped!).
+- Affected entity has been temporarily transformed into gold. It can't move or take [actions](../core-rules/resources.md), [bonus actions](../core-rules/resources.md), or [reactions](../core-rules/resources.md).
+- Immune to [Poisoned](technical/poisoned-status-group.md)
+- Cannot be [Disarmed](weapon-dropped.md).
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -35,8 +35,8 @@ UID
 
 `LOW_DEVILSFEE_GOLD_STATUS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
 
 ## Sources of Mammon's Hold
 
-- [Petrifying Sting](https://bg3.wiki/wiki/Petrifying_Sting)
+- [Petrifying Sting](../features/actions/petrifying-sting.md)

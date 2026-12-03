@@ -38,14 +38,14 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `DEN_APPRENTICE_THORN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 [More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- This condition is inflicted during [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) by [Nettie](../creatures/nettie.md) when she attack you with [Kelemvor's Kiss Branch](https://bg3.wiki/wiki/Kelemvor's_Kiss_Branch).
-- While themed to be cured by the [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus) which Nettie carries, all [methods](https://bg3.wiki/wiki/SG_Poisoned#Removal) that target the poisoned status group are effective.
+- This condition is inflicted during [Get Help from Healer Nettie](../quests/get-help-from-healer-nettie.md) by [Nettie](../creatures/nettie.md) when she attack you with [Kelemvor's Kiss Branch](../items/other/kelemvors-kiss-branch.md).
+- While themed to be cured by the [Elixir of Silvanus](../items/consumables/elixir-of-silvanus.md) which Nettie carries, all [methods](https://bg3.wiki/wiki/SG_Poisoned#Removal) that target the poisoned status group are effective.
 
 ## Conditions with the same stack ID
 

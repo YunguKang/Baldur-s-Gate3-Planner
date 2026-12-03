@@ -23,7 +23,7 @@ uids:
 
 **Necrosis**
 
-- Gale exudes Necrotic energy. Creature takes 1~4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every turn.
+- Gale exudes Necrotic energy. Creature takes 1~4 [Necrotic](../core-rules/damage-types/necrotic.md) damage every turn.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `ORI_GALE_AURANECROSIS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Necrosis
 
-- [Necrotic Aura](https://bg3.wiki/wiki/Necrotic_Aura)
+- [Necrotic Aura](necrotic-aura.md)

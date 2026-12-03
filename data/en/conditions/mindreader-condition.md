@@ -23,7 +23,7 @@ uids:
 
 **Mindreader**
 
-- Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
+- Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Sources of Mindreader
 
-- [Mindreader](https://bg3.wiki/wiki/Mindreader)
+- [Mindreader](../features/passive/mindreader.md)
 
 ## Brief preview
 
-Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
+Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.

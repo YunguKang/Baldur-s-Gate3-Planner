@@ -29,8 +29,8 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WRITHINGTIDE_FLY`
+[Stack ID](../core-rules/conditions.md): `WRITHINGTIDE_FLY`
 
 ## Sources of Writhing Tide
 
-- [Writhing Tide](https://bg3.wiki/wiki/Writhing_Tide)
+- [Writhing Tide](../features/actions/writhing-tide.md)

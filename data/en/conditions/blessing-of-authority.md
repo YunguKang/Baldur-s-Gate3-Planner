@@ -28,7 +28,7 @@ uids:
 
 **Blessing of Authority**
 
-- Affected entity's next non-lethal attack gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Affected entity's next non-lethal attack gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -36,8 +36,8 @@ UID
 
 `MAG_ENFORCER_BLESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ENFORCER_BLESS`
+[Stack ID](../core-rules/conditions.md): `MAG_ENFORCER_BLESS`
 
 ## Sources of Blessing of Authority
 
-- [Staunch Blessing](https://bg3.wiki/wiki/Staunch_Blessing)
+- [Staunch Blessing](../features/passive/staunch-blessing.md)

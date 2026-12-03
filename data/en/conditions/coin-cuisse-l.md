@@ -33,12 +33,12 @@ UID
 
 ## Notes
 
-- The third [Grim Visage](https://bg3.wiki/wiki/Grim_Visage) destroyed will remove this piece of armour.
+- The third [Grim Visage](../races/grim-visage.md) destroyed will remove this piece of armour.
 - Alternatively, this condition will be removed after Gerringothe Thorm is reduced to less than 307 hit points.
 
 ## Creatures with Coin Cuisse
 
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
 
 ## Brief preview
 

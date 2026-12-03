@@ -31,17 +31,17 @@ This corpse is not long for this world.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CORPSE_SWITCH`
+[Stack ID](../core-rules/conditions.md): `CORPSE_SWITCH`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
 - Affects certain enemies, often those that are otherworldly or originate from outside the Prime Material Plane. Includes:
-  - [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire)
-  - [Hellsboar (creature)](https://bg3.wiki/wiki/Hellsboar_(creature))
-  - [Wraiths](https://bg3.wiki/wiki/Wraith) including [Mummy](https://bg3.wiki/wiki/Mummy) and [Daddy](https://bg3.wiki/wiki/Daddy).
-  - [Poltergeist](https://bg3.wiki/wiki/Poltergeist)
-  - [Myrmidon](https://bg3.wiki/wiki/Myrmidon)
-- Prevents the use of affected entity's corpse for spells like [Animate Dead](https://bg3.wiki/wiki/Animate_Dead). Does not affect the loot dropped.
+  - [Merregon Legionnaire](../creatures/merregon-legionnaire.md)
+  - [Hellsboar (creature)](../creatures/hellsboar-creature.md)
+  - [Wraiths](../races/wraith.md) including [Mummy](../races/mummy.md) and [Daddy](../creatures/daddy.md).
+  - [Poltergeist](../creatures/poltergeist.md)
+  - [Myrmidon](../creatures/myrmidon.md)
+- Prevents the use of affected entity's corpse for spells like [Animate Dead](../spells/level-3/animate-dead.md). Does not affect the loot dropped.
 - Though it has a timed countdown beginning at 2 turns, the countdown will proceed in real-time regardless of Turn-Based Mode being active.

@@ -32,10 +32,10 @@ UID
 
 `TWN_DISTILLERY_NOTTHIRSTY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_NOTTHIRSTY`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_NOTTHIRSTY`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Recovering
 
-- [Blacked Out](https://bg3.wiki/wiki/Blacked_Out)
+- [Blacked Out](blacked-out.md)

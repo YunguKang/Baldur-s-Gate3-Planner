@@ -24,7 +24,7 @@ uids:
 
 **Reactive Restoration**
 
-- When [Blinded](https://bg3.wiki/wiki/Blinded), [Paralysed](https://bg3.wiki/wiki/Paralysed), or [Poisoned](https://bg3.wiki/wiki/Poisoned), the affected entity is automatically [Restored](https://bg3.wiki/wiki/Lesser_Restoration).
+- When [Blinded](blinded.md), [Paralysed](paralysed.md), or [Poisoned](poisoned.md), the affected entity is automatically [Restored](../spells/level-2/lesser-restoration.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_JHANNYL_GLOVES_LESSER_RESTORATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_JHANNYL_GLOVES_LESSER_RESTORATION`
+[Stack ID](../core-rules/conditions.md): `MAG_JHANNYL_GLOVES_LESSER_RESTORATION`
 
 ## Sources of Reactive Restoration
 
-- [Defy Villainy](https://bg3.wiki/wiki/Defy_Villainy)
+- [Defy Villainy](../features/passive/defy-villainy.md)

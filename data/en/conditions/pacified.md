@@ -20,7 +20,7 @@ wiki_categories:
 
 # Pacified
 
-> Not to be confused with [Pacified (Ptaris)](https://bg3.wiki/wiki/Pacified_(Ptaris))
+> Not to be confused with [Pacified (Ptaris)](pacified-ptaris.md)
 
 **Pacified**
 
@@ -28,13 +28,13 @@ wiki_categories:
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Pacified
 
-- [Pacifying Spores](https://bg3.wiki/wiki/Pacifying_Spores_(cloud))
-- [Pacifying Spores](https://bg3.wiki/wiki/Pacifying_Spores)
+- [Pacifying Spores](../core-rules/surfaces/pacifying-spores-cloud.md)
+- [Pacifying Spores](../features/actions/pacifying-spores.md)

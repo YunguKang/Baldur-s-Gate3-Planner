@@ -21,17 +21,17 @@ wiki_categories:
 
 # The Wasting Quiet (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **The Wasting Quiet**
 
-- The creature is [Silenced](https://bg3.wiki/wiki/Silenced) and takes 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage every time they enter or start their turn inside this miasma of childlike terror.
+- The creature is [Silenced](silenced.md) and takes 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage every time they enter or start their turn inside this miasma of childlike terror.
 
 ## Technical details
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of The Wasting Quiet
 
-- [The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(area))
-- [The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(aura))
+- [The Wasting Quiet](../spells/areas/the-wasting-quiet-area.md)
+- [The Wasting Quiet](the-wasting-quiet-aura.md)

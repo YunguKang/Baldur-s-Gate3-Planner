@@ -22,7 +22,7 @@ uids:
 
 # Acid (condition)
 
-> This article is about the condition. For other uses, see [Acid (disambiguation)](https://bg3.wiki/wiki/Acid_(disambiguation)).
+> This article is about the condition. For other uses, see [Acid (disambiguation)](../disambiguation/acid-disambiguation.md).
 
 **Acid**
 
@@ -36,7 +36,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `ACID`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -51,6 +51,6 @@ UID
 - [Acid](../core-rules/surfaces/acid-surface.md)
 - [Elements of an Epoch](../features/passive/elements-of-an-epoch.md)
 - [Nature's Vengeance](../features/passive/natures-vengeance.md)
-- [Bite (Bulette)](https://bg3.wiki/wiki/Bite_(Bulette))
-- [Caustic Overflow](https://bg3.wiki/wiki/Caustic_Overflow)
-- [Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash)
+- [Bite (Bulette)](../features/actions/bite-bulette.md)
+- [Caustic Overflow](../features/actions/caustic-overflow.md)
+- [Pseudopod Lash](../features/actions/pseudopod-lash.md)

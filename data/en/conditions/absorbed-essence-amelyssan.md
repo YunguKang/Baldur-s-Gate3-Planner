@@ -26,7 +26,7 @@ uids:
 
 **Absorbed Essence: Amelyssan**
 
-- Sarevok's attacks now heal him by 2d12 [Hit Points](https://bg3.wiki/wiki/Hit_points) each time.
+- Sarevok's attacks now heal him by 2d12 [Hit Points](../core-rules/hit-points.md) each time.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 `LOW_SAREVOK_ESSENCE_AMELYSSAN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VAMPIRIC_TOUCH`
+[Stack ID](../core-rules/conditions.md): `VAMPIRIC_TOUCH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Conditions with the same stack ID
 
@@ -50,5 +50,5 @@ VAMPIRIC_TOUCH
 
 | Condition | Effects |
 |---|---|
-| Absorbed Essence: Amelyssan | • Sarevok's attacks now heal him by 2d12 [Hit Points](https://bg3.wiki/wiki/Hit_points) each time. |
-| [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch_(condition)) | • Each turn, using an [Action](https://bg3.wiki/wiki/Action), can recast [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch) without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots). |
+| Absorbed Essence: Amelyssan | • Sarevok's attacks now heal him by 2d12 [Hit Points](../core-rules/hit-points.md) each time. |
+| [Vampiric Touch](vampiric-touch-condition.md) | • Each turn, using an [Action](../core-rules/resources.md), can recast [Vampiric Touch](../spells/level-3/vampiric-touch.md) without expending a [Spell Slot](../spells/spells.md). |

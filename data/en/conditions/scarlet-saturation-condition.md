@@ -25,7 +25,7 @@ uids:
 
 **Scarlet Saturation**
 
-- Your next attack is guaranteed to [Critically Hit](https://bg3.wiki/wiki/Critical_Hit).
+- Your next attack is guaranteed to [Critically Hit](../core-rules/critical-hit.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `MAG_BLOODFEEDER_SCARLET_SATURATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BLOODFEEDER_SCARLET_TRANCE`
+[Stack ID](../core-rules/conditions.md): `MAG_BLOODFEEDER_SCARLET_TRANCE`
 
 ## Sources of Scarlet Saturation
 
-- [Scarlet Saturation](https://bg3.wiki/wiki/Scarlet_Saturation)
+- [Scarlet Saturation](../features/actions/scarlet-saturation.md)
 
 ## Conditions with the same stack ID
 
@@ -51,5 +51,5 @@ MAG_BLOODFEEDER_SCARLET_TRANCE
 
 | Condition | Effects |
 |---|---|
-| Scarlet Saturation | • Your next attack is guaranteed to [Critically Hit](https://bg3.wiki/wiki/Critical_Hit). |
-| [Scarlet Stupor](https://bg3.wiki/wiki/Scarlet_Stupor_(condition)) | • The next creature to roll a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against one of your spells has [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
+| Scarlet Saturation | • Your next attack is guaranteed to [Critically Hit](../core-rules/critical-hit.md). |
+| [Scarlet Stupor](scarlet-stupor-condition.md) | • The next creature to roll a [Saving Throw](../core-rules/saving-throws.md) against one of your spells has [Disadvantage](../core-rules/advantage.md). |

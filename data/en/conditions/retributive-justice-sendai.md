@@ -33,12 +33,12 @@ UID
 
 ## Grants:
 
-- **[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)**: Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+- **[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)**: Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- **[Harm](https://bg3.wiki/wiki/Harm) (Action + Level 6 Spell Slot)**: Reduce a target's maximum [hit points](https://bg3.wiki/wiki/Hit_points), but never below 1.
+- **[Harm](../spells/level-6/harm.md) (Action + Level 6 Spell Slot)**: Reduce a target's maximum [hit points](../core-rules/hit-points.md), but never below 1.
 
-- **[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)**: Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+- **[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)**: Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 ## Creatures with Retributive Justice
 
-- [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai)
+- [Echo of Sendai](../creatures/echo-of-sendai.md)

@@ -33,14 +33,14 @@ UID
 
 ## Condition: Unstable
 
-**[Unstable](https://bg3.wiki/wiki/Unstable)**
+**[Unstable](unstable.md)**
 
 - The Gremishka is reacting to nearby magic and has become unstable. At the start of its next turn, it will trigger a random effect.
 
 ## Notes
 
-- When a spell or cantrip is cast near a Gremishka with this condition, it gains the [Unstable](https://bg3.wiki/wiki/Unstable) condition.
+- When a spell or cantrip is cast near a Gremishka with this condition, it gains the [Unstable](unstable.md) condition.
 
 ## Creatures with Magic Allergy
 
-- [Gremishka (creature)](https://bg3.wiki/wiki/Gremishka_(creature))
+- [Gremishka (creature)](../creatures/gremishka-creature.md)

@@ -33,12 +33,12 @@ UID
 
 ## Notes
 
-- The fifth [Grim Visage](https://bg3.wiki/wiki/Grim_Visage) destroyed will remove this piece of armour.
+- The fifth [Grim Visage](../races/grim-visage.md) destroyed will remove this piece of armour.
 - Alternatively, this condition will be removed after Gerringothe Thorm is reduced to less than 107 hit points.
 
 ## Creatures with Coin Cuirass
 
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
 
 ## Brief preview
 

@@ -24,14 +24,14 @@ uids:
 
 **Unmovable**
 
-- While concentrating on a spell, you can't be knocked [Prone](https://bg3.wiki/wiki/Prone) or moved against your will.
+- While concentrating on a spell, you can't be knocked [Prone](prone.md) or moved against your will.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_UNMOVABLE`
+[Stack ID](../core-rules/conditions.md): `MAG_UNMOVABLE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Sources of Unmovable
 
-- [Focused Stride](https://bg3.wiki/wiki/Focused_Stride)
+- [Focused Stride](../features/passive/focused-stride.md)

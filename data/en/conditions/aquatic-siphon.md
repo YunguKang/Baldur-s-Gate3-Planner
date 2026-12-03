@@ -24,9 +24,9 @@ uids:
 
 **Aquatic Siphon**
 
-- A nearby water myrmidon grants the affected entity [Immunity](https://bg3.wiki/wiki/Immune) to Cold damage and an additional 3d8 [Cold](https://bg3.wiki/wiki/Cold) damage to [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort).
+- A nearby water myrmidon grants the affected entity [Immunity](../core-rules/resistances.md) to Cold damage and an additional 3d8 [Cold](../core-rules/damage-types/cold.md) damage to [Elemental Retort](../spells/level-5/elemental-retort.md).
 
-- The affected entity also gains temporary access to [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold) and an additional [Reaction](https://bg3.wiki/wiki/Resources#Reaction) per turn.
+- The affected entity also gains temporary access to [Cone of Cold](../spells/level-5/cone-of-cold.md) and an additional [Reaction](../core-rules/resources.md) per turn.
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `LOW_LORROAKAN_WATER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_LORROAKAN_WATER`
+[Stack ID](../core-rules/conditions.md): `LOW_LORROAKAN_WATER`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Notes
 
-- Prior to [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this condition did not grant an extra reaction per turn.
+- Prior to [Patch #7](../meta/patch-notes.md), this condition did not grant an extra reaction per turn.
 
 ## Creatures with Aquatic Siphon
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../creatures/lorroakan.md)
 
 ## Brief preview
 
-Immunity to [cold](https://bg3.wiki/wiki/Cold) and additional cold damage to [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort).
+Immunity to [cold](../core-rules/damage-types/cold.md) and additional cold damage to [Elemental Retort](../spells/level-5/elemental-retort.md).

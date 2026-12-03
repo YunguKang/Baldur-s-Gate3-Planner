@@ -29,14 +29,14 @@ uids:
 
 # Spirit Guardians Aura
 
-> This article is about the aura condition. For other uses, see [Spirit Guardians (disambiguation)](https://bg3.wiki/wiki/Spirit_Guardians_(disambiguation)).
+> This article is about the aura condition. For other uses, see [Spirit Guardians (disambiguation)](../disambiguation/spirit-guardians-disambiguation.md).
 
 **Spirit Guardians Aura**
 
-- Spirits protect the affected entity, damaging enemies within 3 m (10 ft) and halving their [movement speed](https://bg3.wiki/wiki/Movement_speed).
-- Damage dealt is 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) or 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) plus 1d8 per [upcast](https://bg3.wiki/wiki/Upcast) level.
-- Targets succeeding a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) take half damage.
-- The caster can't become [Invisible](https://bg3.wiki/wiki/Invisible_(status_group)) while concentrating on this spell.
+- Spirits protect the affected entity, damaging enemies within 3 m (10 ft) and halving their [movement speed](../core-rules/resources.md).
+- Damage dealt is 3d8 [Radiant](../core-rules/damage-types/radiant.md) or 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) plus 1d8 per [upcast](../core-rules/upcasting.md) level.
+- Targets succeeding a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) take half damage.
+- The caster can't become [Invisible](technical/invisible-status-group.md) while concentrating on this spell.
 
 ## Technical details
 
@@ -58,31 +58,31 @@ UIDs
 
 `SPIRIT_GUARDIANS_NECROTIC_AURA_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPIRIT_GUARDIANS_AURA`
+[Stack ID](../core-rules/conditions.md): `SPIRIT_GUARDIANS_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Spirit Guardians
 
-**[Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians_(condition))**
+**[Spirit Guardians](spirit-guardians-condition.md)**
 
 Radius: 3 m (10 ft)
 
-- Spirits assail the affected entity, damaging it every turn and halving its [movement speed](https://bg3.wiki/wiki/Movement_speed).
-- Damage taken is 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) or 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) plus 1d8 per [upcast](https://bg3.wiki/wiki/Upcast) level.
-- Damage is halved on a successful [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Spirits assail the affected entity, damaging it every turn and halving its [movement speed](../core-rules/resources.md).
+- Damage taken is 3d8 [Radiant](../core-rules/damage-types/radiant.md) or 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) plus 1d8 per [upcast](../core-rules/upcasting.md) level.
+- Damage is halved on a successful [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Sources of Spirit Guardians Aura
 
-- [Spirit Guardians: Necrotic](https://bg3.wiki/wiki/Spirit_Guardians_(Necrotic))
-- [Spirit Guardians: Radiant](https://bg3.wiki/wiki/Spirit_Guardians_(Radiant))
+- [Spirit Guardians: Necrotic](../spells/level-3/spirit-guardians-necrotic.md)
+- [Spirit Guardians: Radiant](../spells/level-3/spirit-guardians-radiant.md)
 
 ## Creatures with Spirit Guardians Aura
 
-- [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion)
+- [Fallen Champion](../creatures/fallen-champion.md)
 
 ## Brief preview
 
-Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](https://bg3.wiki/wiki/Movement_speed).
+Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](../core-rules/resources.md).

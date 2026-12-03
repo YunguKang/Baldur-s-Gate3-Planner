@@ -24,19 +24,19 @@ uids:
 
 **Daylight**
 
-- Shining with the light of the sun. Dispels [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)) within a radius of 15 m (50 ft).
-- The [Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item) version of this spell requires the target creature have a [Weapon](https://bg3.wiki/wiki/Weapons) in their main hand.
+- Shining with the light of the sun. Dispels [Darkness](../core-rules/surfaces/darkness-cloud.md) within a radius of 15 m (50 ft).
+- The [Enchant Item](../spells/level-3/daylight-enchant-item.md) version of this spell requires the target creature have a [Weapon](../equipment/weapons/weapons.md) in their main hand.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DAYLIGHT`
+[Stack ID](../core-rules/conditions.md): `DAYLIGHT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [RemoveOnLongRest](https://bg3.wiki/wiki/Status_properties/RemoveOnLongRest)
+[More properties](../core-rules/conditions.md): [RemoveOnLongRest](technical/status-properties-removeonlongrest.md)
 
 ## Sources of Daylight
 
-- [Daylight](https://bg3.wiki/wiki/Daylight_(area))
-- [Daylight](https://bg3.wiki/wiki/Daylight)
-- [Daylight: Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item)
+- [Daylight](../spells/areas/daylight-area.md)
+- [Daylight](../spells/level-3/daylight.md)
+- [Daylight: Enchant Item](../spells/level-3/daylight-enchant-item.md)

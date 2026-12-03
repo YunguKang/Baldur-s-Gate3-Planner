@@ -24,7 +24,7 @@ uids:
 
 **Magical Ambush**
 
-- Affected entity is [hidden](https://bg3.wiki/wiki/Hiding). Creatures have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against its spells.
+- Affected entity is [hidden](hiding.md). Creatures have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against its spells.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAGICAL_AMBUSH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAGICAL_AMBUSH`
+[Stack ID](../core-rules/conditions.md): `MAGICAL_AMBUSH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Magical Ambush
 
-- [Magical Ambush](https://bg3.wiki/wiki/Magical_Ambush)
+- [Magical Ambush](../features/passive/magical-ambush.md)

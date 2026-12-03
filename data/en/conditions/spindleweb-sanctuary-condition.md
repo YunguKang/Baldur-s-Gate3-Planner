@@ -25,7 +25,7 @@ uids:
 
 **Spindleweb Sanctuary**
 
-- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) to nearby creatures.
+- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](../core-rules/damage-types/psychic.md) to nearby creatures.
 
 ## Technical details
 
@@ -33,21 +33,21 @@ UID
 
 `SCL_DRIDER_SANCTUARY_HARDCORE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SANCTUARY`
+[Stack ID](../core-rules/conditions.md): `SANCTUARY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Sanctuary Blocked
 
-**[Sanctuary Blocked](https://bg3.wiki/wiki/Sanctuary_Blocked)**
+**[Sanctuary Blocked](sanctuary-blocked.md)**
 
-- Affected entity can't receive [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition))
+- Affected entity can't receive [Sanctuary](sanctuary-condition.md)
 
 ## Sources of Spindleweb Sanctuary
 
-- [Spindleweb Sanctuary](https://bg3.wiki/wiki/Spindleweb_Sanctuary)
+- [Spindleweb Sanctuary](../spells/level-5/spindleweb-sanctuary.md)
 
 ## Conditions with the same stack ID
 
@@ -61,6 +61,6 @@ SANCTUARY
 
 | Condition | Effects |
 |---|---|
-| [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](https://bg3.wiki/wiki/Sanctuary_Blocked) for 1 turn. |
-| [Sanctuary of Loss](https://bg3.wiki/wiki/Sanctuary_of_Loss_(condition)) | • The Nightbringer's dark arcana stops this entity being directly targeted by spells or attacks until it takes a harmful action.<br>• Areas of effect can still harm this entity.<br>• Viconia can still use [Heartwrench](https://bg3.wiki/wiki/Heartwrench) and keep this protection. |
-| Spindleweb Sanctuary | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) to nearby creatures. |
+| [Sanctuary](sanctuary-condition.md) | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](sanctuary-blocked.md) for 1 turn. |
+| [Sanctuary of Loss](sanctuary-of-loss-condition.md) | • The Nightbringer's dark arcana stops this entity being directly targeted by spells or attacks until it takes a harmful action.<br>• Areas of effect can still harm this entity.<br>• Viconia can still use [Heartwrench](../spells/level-4/heartwrench.md) and keep this protection. |
+| Spindleweb Sanctuary | • Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](../core-rules/damage-types/psychic.md) to nearby creatures. |

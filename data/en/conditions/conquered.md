@@ -23,7 +23,7 @@ uids:
 
 **Conquered**
 
-- If [Frightened](https://bg3.wiki/wiki/Frightened), affected entity takes 5 [Psychic](https://bg3.wiki/wiki/Psychic) damage when starting its turn within 3 m (10 ft) of the spellcaster.
+- If [Frightened](frightened.md), affected entity takes 5 [Psychic](../core-rules/damage-types/psychic.md) damage when starting its turn within 3 m (10 ft) of the spellcaster.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Notes
 
-- Exclusive to [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- Exclusive to [Ch'r'ai Har'rak](../creatures/harrak.md)
 
 ## Sources of Conquered
 
-- [Aura of Conquest](https://bg3.wiki/wiki/Aura_of_Conquest)
+- [Aura of Conquest](aura-of-conquest.md)

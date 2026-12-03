@@ -26,10 +26,10 @@ uids:
 
 *This cursed energy drains vitality of anyone who dares get closer.*
 
-- Any creature within range of the affected entity gains the condition [Vitality Drain](https://bg3.wiki/wiki/Vitality_Drain), and takes 4d6+4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn. Take half damage on succeeding [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 8 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Any creature within range of the affected entity gains the condition [Vitality Drain](vitality-drain.md), and takes 4d6+4 [Necrotic](../core-rules/damage-types/necrotic.md) per turn. Take half damage on succeeding [DC](../core-rules/dice-rolls.md) 8 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 - Target is cursed.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -37,27 +37,27 @@ UID
 
 `LOW_CAZADORSPALACE_DEADGIRL_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_DEADGIRL_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_DEADGIRL_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [BringIntoCombat](technical/status-properties-bringintocombat.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Vitality Drain
 
-**[Vitality Drain](https://bg3.wiki/wiki/Vitality_Drain)**
+**[Vitality Drain](vitality-drain.md)**
 
 Radius: 5 m (17 ft)
 
 *The dead girl's Sapping Curse is draining your vitality.*
 
-- Affected entity takes takes 4d6+4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn. Take half damage on succeeding a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 8 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity takes takes 4d6+4 [Necrotic](../core-rules/damage-types/necrotic.md) per turn. Take half damage on succeeding a [DC](../core-rules/dice-rolls.md) 8 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 - Doubled movement cost.
 
 ## Creatures with Sapping Curse
 
-- [Victoria](https://bg3.wiki/wiki/Victoria)
+- [Victoria](../creatures/victoria.md)
 
 ## Brief preview
 
-Cursed. Any creature within range takes 4d6+4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn, or half if it makes the WIS saving throw.
+Cursed. Any creature within range takes 4d6+4 [Necrotic](../core-rules/damage-types/necrotic.md) per turn, or half if it makes the WIS saving throw.

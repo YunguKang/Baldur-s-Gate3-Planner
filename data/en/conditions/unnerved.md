@@ -24,19 +24,19 @@ uids:
 
 **Unnerved**
 
-- This entity cannot take [Actions](https://bg3.wiki/wiki/Resources#Action) as their courage has been stifled by a ghost.
+- This entity cannot take [Actions](../core-rules/resources.md) as their courage has been stifled by a ghost.
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+[Frightened](technical/frightened-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_OSKARSBELOVED_UNNERVED`
+[Stack ID](../core-rules/conditions.md): `LOW_OSKARSBELOVED_UNNERVED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Unnerved
 
-- [Perturbing Visage](https://bg3.wiki/wiki/Perturbing_Visage)
-- [Unnerving Screech](https://bg3.wiki/wiki/Unnerving_Screech)
+- [Perturbing Visage](../spells/level-5/perturbing-visage.md)
+- [Unnerving Screech](../features/actions/unnerving-screech.md)

@@ -23,7 +23,7 @@ uids:
 
 **Magmatic Regeneration**
 
-- Regain 20d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) when starting a turn in [Lava](https://bg3.wiki/wiki/Lava).
+- Regain 20d6 [Hit Points](../core-rules/hit-points.md) when starting a turn in [Lava](../core-rules/surfaces/lava.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 ## Creatures with Magmatic Regeneration
 
-- [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature))
+- [Lava Elemental (creature)](../creatures/lava-elemental-creature.md)
 
 ## Brief preview
 

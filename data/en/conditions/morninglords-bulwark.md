@@ -33,10 +33,10 @@ UID
 
 `CRE_GUARDIANOFFAITH_MAGICWARD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_GUARDIANOFFAITH_MAGICWARD`
+[Stack ID](../core-rules/conditions.md): `CRE_GUARDIANOFFAITH_MAGICWARD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Affects an enchanted door in [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery). X: 97 Y: 44
+- Affects an enchanted door in [Rosymorn Monastery](../locations/rosymorn-monastery.md). X: 97 Y: 44

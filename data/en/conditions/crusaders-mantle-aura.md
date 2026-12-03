@@ -25,7 +25,7 @@ uids:
 
 **Crusader's Mantle Aura**
 
-- Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -33,21 +33,21 @@ UID
 
 `CRUSADERS_MANTLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRUSADERS_MANTLE`
+[Stack ID](../core-rules/conditions.md): `CRUSADERS_MANTLE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
 ## Condition: Crusader's Mantle
 
-**[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle_(condition))**
+**[Crusader's Mantle](crusaders-mantle-condition.md)**
 
 Radius: 9 m (30 ft)
 
-- Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Sources of Crusader's Mantle Aura
 
-- [Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle)
+- [Crusader's Mantle](../spells/level-3/crusaders-mantle.md)
 
 ## Conditions with the same stack ID
 
@@ -61,5 +61,5 @@ CRUSADERS_MANTLE
 
 | Condition | Effects |
 |---|---|
-| [Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle_(condition)) | • Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
-| Crusader's Mantle Aura | • Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
+| [Crusader's Mantle](crusaders-mantle-condition.md) | • Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage. |
+| Crusader's Mantle Aura | • Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage. |

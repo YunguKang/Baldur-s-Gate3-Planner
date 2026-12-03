@@ -32,10 +32,10 @@ UID
 
 `SCRATCH_DISCOVERED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SCRATCH_DISCOVER`
+[Stack ID](../core-rules/conditions.md): `SCRATCH_DISCOVER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Scratch's Sniff
 
-- [Scratch](https://bg3.wiki/wiki/Scratch) gains this condition when he is near buried treasure.
+- [Scratch](../creatures/scratch.md) gains this condition when he is near buried treasure.

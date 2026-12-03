@@ -39,7 +39,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `FRIGHTENED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -65,6 +65,6 @@ FRIGHTENED
 
 | Condition | Effects |
 |---|---|
-| [Abjure Enemy: Frightened](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Abjure Enemy: Frightened](abjure-enemy-frightened.md) | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
 | Frightened | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
 | [Frightened](frightened.md) | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |

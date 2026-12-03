@@ -32,10 +32,10 @@ UID
 
 `UND_SUSSURTREEANTIMAGIC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_SUSSURTREEANTIMAGIC`
+[Stack ID](../core-rules/conditions.md): `UND_SUSSURTREEANTIMAGIC`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Sussur Flower Antimagic Field
 
-- [Sussur Antimagic Field](https://bg3.wiki/wiki/Sussur_Antimagic_Field)
+- [Sussur Antimagic Field](sussur-antimagic-field.md)

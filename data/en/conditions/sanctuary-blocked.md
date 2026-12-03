@@ -24,7 +24,7 @@ uids:
 
 **Sanctuary Blocked**
 
-- Affected entity can't receive [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition))
+- Affected entity can't receive [Sanctuary](sanctuary-condition.md)
 
 ## Technical details
 
@@ -32,11 +32,11 @@ UID
 
 `SANCTUARY_BLOCK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SANCTUARY_BLOCK`
+[Stack ID](../core-rules/conditions.md): `SANCTUARY_BLOCK`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Sanctuary Blocked
 
-- [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition))
-- [Spindleweb Sanctuary](https://bg3.wiki/wiki/Spindleweb_Sanctuary_(condition))
+- [Sanctuary](sanctuary-condition.md)
+- [Spindleweb Sanctuary](spindleweb-sanctuary-condition.md)

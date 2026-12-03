@@ -33,9 +33,9 @@ UID
 
 ## Passive: Shar's Rules
 
-[Shar's Rules](https://bg3.wiki/wiki/Shar%27s_Rules)
+[Shar's Rules](../features/passive/shars-rules.md)
 
-Damaging a Reflection that is not your own causes [Shar](https://bg3.wiki/wiki/Shar) to intervene, reducing all [Ability Scores](https://bg3.wiki/wiki/Ability_Scores) by 1 until your next [Long Rest](https://bg3.wiki/wiki/Long_Rest). This reduction can stack up to 4 times.
+Damaging a Reflection that is not your own causes [Shar](../creatures/shar.md) to intervene, reducing all [Ability Scores](../core-rules/abilities.md) by 1 until your next [Long Rest](../core-rules/resting.md). This reduction can stack up to 4 times.
 
 ## Sources of Mirrored
 

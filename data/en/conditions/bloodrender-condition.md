@@ -38,7 +38,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `MAG_BLOODREND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 

@@ -27,7 +27,7 @@ uids:
 
 - This gremishka has been polymorphed into a panther.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,30 +35,30 @@ UID
 
 `GREMISHKA_MAGICALLERGY_PANTHER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WILDSHAPE`
+[Stack ID](../core-rules/conditions.md): `WILDSHAPE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Creature: Panther
 
-| [STR](https://bg3.wiki/wiki/Strength) **14** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../core-rules/abilities/strength.md) **14** (+2) | [DEX](../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 45 |
 | Armour Class | Armour Class | 14 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Panther)) (Action)**: Bite a target.
+- **[Bite](../features/actions/bite-panther.md) (Action)**: Bite a target.
 
-- **[Pounce](https://bg3.wiki/wiki/Pounce_(Panther)) (Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: Per turn.)
+- **[Pounce](../features/actions/pounce-panther.md) (Action + Movement Speed)**: Leap at a target to bite it and potentially knock it [Prone](prone.md). (Recharge: Per turn.)
 
-- **[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)**: Lunge at a creature's throat. If the target is [Prone](https://bg3.wiki/wiki/Prone_(Condition)), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- **[Jugular Strike](../features/actions/jugular-strike.md) (Action)**: Lunge at a creature's throat. If the target is [Prone](prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../core-rules/damage-types/piercing.md) damage.
 
-- **[Prowl](https://bg3.wiki/wiki/Prowl) (Action)**: Turn [Invisible](https://bg3.wiki/wiki/Invisible_(Condition)) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Prowl](../features/actions/prowl.md) (Action)**: Turn [Invisible](invisible.md) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage. (Recharge: [Short rest](../core-rules/resting.md).)
 
-- **[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+- **[Enhanced Jump](../features/actions/enhanced-jump.md) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 ## Sources of Magic Allergy: Panther Polymorph
 
-- [Magic Allergy: Panther Polymorph](https://bg3.wiki/wiki/Magic_Allergy:_Panther_Polymorph)
+- [Magic Allergy: Panther Polymorph](../features/actions/magic-allergy-panther-polymorph.md)
 
 ## Conditions with the same stack ID
 
@@ -72,33 +72,33 @@ WILDSHAPE
 
 | Condition | Effects |
 |---|---|
-| [Aberrant Shape](https://bg3.wiki/wiki/Aberrant_Shape_(condition)) | • Your Intellect Devourer form has 21 Hit Points.<br>• You gain the [Claws](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)), [Devour Intellect](https://bg3.wiki/wiki/Devour_Intellect), and [Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge) abilities. |
-| [Heartform Terror: Spider](https://bg3.wiki/wiki/Heartform_Terror:_Spider_(condition)) | • This creature has twisted its form into one of your fears. |
-| [Heartform Terror: Wolf](https://bg3.wiki/wiki/Heartform_Terror:_Wolf_(Viconia)) | • This Sharran knows your fears and has twisted its form into one of them. |
-| [Heartform Terror: Wolf](https://bg3.wiki/wiki/Heartform_Terror:_Wolf) | • This Sharran knows your fears and has twisted its form into one of them. |
+| [Aberrant Shape](aberrant-shape-condition.md) | • Your Intellect Devourer form has 21 Hit Points.<br>• You gain the [Claws](../features/actions/claws-intellect-devourer.md), [Devour Intellect](../features/actions/devour-intellect.md), and [Synaptic Discharge](../features/actions/synaptic-discharge.md) abilities. |
+| [Heartform Terror: Spider](heartform-terror-spider-condition.md) | • This creature has twisted its form into one of your fears. |
+| [Heartform Terror: Wolf](heartform-terror-wolf-viconia.md) | • This Sharran knows your fears and has twisted its form into one of them. |
+| [Heartform Terror: Wolf](heartform-terror-wolf.md) | • This Sharran knows your fears and has twisted its form into one of them. |
 | Magic Allergy: Panther Polymorph | • This gremishka has been polymorphed into a panther. |
-| [Polymorphed: Dire Raven](https://bg3.wiki/wiki/Polymorphed:_Dire_Raven) | • Polymorphed into a Dire Raven |
-| [Slayer Form](https://bg3.wiki/wiki/Slayer_Form) | • Affected entity has embraced its savage compulsions, allowing it to assume its [Slayer](https://bg3.wiki/wiki/Slayer) form. |
-| [Slayer Form](https://bg3.wiki/wiki/Slayer_Form_(Orin)) | • Affected entity has embraced its savage compulsions, allowing it to assume its [Slayer](https://bg3.wiki/wiki/Slayer) form. |
-| [Starry Form: Archer](https://bg3.wiki/wiki/Starry_Form:_Archer_(condition)) | • In Starry Form. As a Bonus Action, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow). |
-| [Starry Form: Chalice](https://bg3.wiki/wiki/Starry_Form:_Chalice_(condition)) | • In Starry Form. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing). |
-| [Starry Form: Dragon](https://bg3.wiki/wiki/Starry_Form:_Dragon_(condition)) | • In Starry Form. When you make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell, a roll result of 9 or lower is considered a 10.<br>• As a Bonus Action while in this Starry Form, you can cast [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath). |
-| [Vampire Bat Form](https://bg3.wiki/wiki/Vampire_Bat_Form_(condition)) | • Polymorphed into a vampire bat |
-| [Wild Shape: Air Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Air_Myrmidon_(condition)) | • Wild shaped into an Air Myrmidon |
-| [Wild Shape: Badger](https://bg3.wiki/wiki/Wild_Shape:_Badger_(condition)) | • Wild shaped into a Badger |
-| [Wild Shape: Boar](https://bg3.wiki/wiki/Wild_Shape:_Boar_(condition)) | • Wild shaped into a Boar |
-| [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat_(condition)) | • Wild shaped into a Cat |
-| [Wild Shape: Cave Bear](https://bg3.wiki/wiki/Wild_Shape:_Cave_Bear_(condition)) | • Wild shaped into a Cave Bear |
-| [Wild Shape: Deep Rothé](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9_(condition)) | • Wild shaped into a Deep Rothé |
-| [Wild Shape: Dilophosaurus](https://bg3.wiki/wiki/Wild_Shape:_Dilophosaurus_(condition)) | • Wild shaped into a Dilophosaurus |
-| [Wild Shape: Dire Raven](https://bg3.wiki/wiki/Wild_Shape:_Dire_Raven_(condition)) | • Wild shaped into a Dire Raven |
-| [Wild Shape: Dire Wolf](https://bg3.wiki/wiki/Wild_Shape:_Dire_Wolf_(condition)) | • Wild shaped into a Dire Wolf |
-| [Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon_(condition)) | • Wild shaped into an Earth Myrmidon |
-| [Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon_(condition)) | • Wild shaped into an Fire Myrmidon |
-| [Wild Shape: Giant Spider](https://bg3.wiki/wiki/Wild_Shape:_Giant_Spider_(condition)) | • Wild shaped into a Giant Spider<br>• Blocks [Enwebbed](https://bg3.wiki/wiki/Enwebbed) and [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) conditions<br>• Fall damage reduced by half |
-| [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear_(condition)) | • Wild shaped into an Owlbear |
-| [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther_(condition)) | • Wild shaped into a Panther |
-| [Wild Shape: Polar Bear](https://bg3.wiki/wiki/Wild_Shape:_Polar_Bear_(condition)) | • Wild shaped into a Polar Bear |
-| [Wild Shape: Rat](https://bg3.wiki/wiki/Wild_Shape:_Rat_(condition)) | • Wild shaped into a rat |
-| [Wild Shape: Sabre-Toothed Tiger](https://bg3.wiki/wiki/Wild_Shape:_Sabre-Toothed_Tiger_(condition)) | • Wild shaped into a Sabre-Toothed Tiger |
-| [Wild Shape: Water Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Water_Myrmidon_(condition)) | • Wild shaped into a Water Myrmidon |
+| [Polymorphed: Dire Raven](polymorphed-dire-raven.md) | • Polymorphed into a Dire Raven |
+| [Slayer Form](slayer-form.md) | • Affected entity has embraced its savage compulsions, allowing it to assume its [Slayer](../creatures/slayer.md) form. |
+| [Slayer Form](slayer-form-orin.md) | • Affected entity has embraced its savage compulsions, allowing it to assume its [Slayer](../creatures/slayer.md) form. |
+| [Starry Form: Archer](starry-form-archer-condition.md) | • In Starry Form. As a Bonus Action, you can cast [Luminous Arrow](../spells/level-1/luminous-arrow.md). |
+| [Starry Form: Chalice](starry-form-chalice-condition.md) | • In Starry Form. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](../features/actions/chalice-healing.md). |
+| [Starry Form: Dragon](starry-form-dragon-condition.md) | • In Starry Form. When you make a [Saving Throw](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell, a roll result of 9 or lower is considered a 10.<br>• As a Bonus Action while in this Starry Form, you can cast [Dazzling Breath](../features/actions/dazzling-breath.md). |
+| [Vampire Bat Form](vampire-bat-form-condition.md) | • Polymorphed into a vampire bat |
+| [Wild Shape: Air Myrmidon](wild-shape-air-myrmidon-condition.md) | • Wild shaped into an Air Myrmidon |
+| [Wild Shape: Badger](wild-shape-badger-condition.md) | • Wild shaped into a Badger |
+| [Wild Shape: Boar](wild-shape-boar-condition.md) | • Wild shaped into a Boar |
+| [Wild Shape: Cat](wild-shape-cat-condition.md) | • Wild shaped into a Cat |
+| [Wild Shape: Cave Bear](wild-shape-cave-bear-condition.md) | • Wild shaped into a Cave Bear |
+| [Wild Shape: Deep Rothé](wild-shape-deep-rothe-condition.md) | • Wild shaped into a Deep Rothé |
+| [Wild Shape: Dilophosaurus](wild-shape-dilophosaurus-condition.md) | • Wild shaped into a Dilophosaurus |
+| [Wild Shape: Dire Raven](wild-shape-dire-raven-condition.md) | • Wild shaped into a Dire Raven |
+| [Wild Shape: Dire Wolf](wild-shape-dire-wolf-condition.md) | • Wild shaped into a Dire Wolf |
+| [Wild Shape: Earth Myrmidon](wild-shape-earth-myrmidon-condition.md) | • Wild shaped into an Earth Myrmidon |
+| [Wild Shape: Fire Myrmidon](wild-shape-fire-myrmidon-condition.md) | • Wild shaped into an Fire Myrmidon |
+| [Wild Shape: Giant Spider](wild-shape-giant-spider-condition.md) | • Wild shaped into a Giant Spider<br>• Blocks [Enwebbed](enwebbed.md) and [Difficult Terrain: Web](difficult-terrain-web.md) conditions<br>• Fall damage reduced by half |
+| [Wild Shape: Owlbear](wild-shape-owlbear-condition.md) | • Wild shaped into an Owlbear |
+| [Wild Shape: Panther](wild-shape-panther-condition.md) | • Wild shaped into a Panther |
+| [Wild Shape: Polar Bear](wild-shape-polar-bear-condition.md) | • Wild shaped into a Polar Bear |
+| [Wild Shape: Rat](wild-shape-rat-condition.md) | • Wild shaped into a rat |
+| [Wild Shape: Sabre-Toothed Tiger](wild-shape-sabre-toothed-tiger-condition.md) | • Wild shaped into a Sabre-Toothed Tiger |
+| [Wild Shape: Water Myrmidon](wild-shape-water-myrmidon-condition.md) | • Wild shaped into a Water Myrmidon |

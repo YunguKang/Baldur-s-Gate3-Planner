@@ -43,4 +43,4 @@ UID
 
 ## Sources of Swarmed
 
-- [Vampiric Swarm](https://bg3.wiki/wiki/Vampiric_Swarm)
+- [Vampiric Swarm](../spells/level-6/vampiric-swarm.md)

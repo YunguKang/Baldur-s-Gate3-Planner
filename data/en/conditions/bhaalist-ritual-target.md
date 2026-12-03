@@ -25,7 +25,7 @@ uids:
 
 **Bhaalist Ritual Target**
 
-- As part of the challenge to enter the temple, the affected entity has become the target of a chanting cultist, the Farslayer, who can cast [Bhaal's Power Word Kill](https://bg3.wiki/wiki/Bhaal%27s_Power_Word_Kill_Ritual) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes you invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict.
+- As part of the challenge to enter the temple, the affected entity has become the target of a chanting cultist, the Farslayer, who can cast [Bhaal's Power Word Kill](../features/actions/bhaals-power-word-kill-ritual.md) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes you invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `LOW_BHAALCULTIST_SNIPING_TARGET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_BHAALCULTIST_SNIPING_TARGET`
+[Stack ID](../core-rules/conditions.md): `LOW_BHAALCULTIST_SNIPING_TARGET`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [OverheadOnTurn](technical/status-properties-overheadonturn.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)

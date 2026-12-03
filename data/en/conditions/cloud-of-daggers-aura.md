@@ -30,7 +30,7 @@ uids:
 **Cloud of Daggers**
 
 - Spinning daggers fill the air.
-- Anyone inside the whirlwind takes 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) each turn.
+- Anyone inside the whirlwind takes 4d4 [Slashing](../core-rules/damage-types/slashing.md) each turn.
 
 ## Technical details
 
@@ -46,24 +46,24 @@ UIDs
 
 `CLOUD_OF_DAGGERS_AURA_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CLOUD_OF_DAGGERS_AURA`
+[Stack ID](../core-rules/conditions.md): `CLOUD_OF_DAGGERS_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Cloud of Daggers
 
-**[Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers_(condition))**
+**[Cloud of Daggers](cloud-of-daggers-condition.md)**
 
 Duration: 1 turn
 
 Radius: 2 m (7 ft)
 
-- Takes 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) per turn.
-- This damage is increased by 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) for for each spell slot level above 2nd used to cast [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers).
+- Takes 4d4 [Slashing](../core-rules/damage-types/slashing.md) per turn.
+- This damage is increased by 2d4 [Slashing](../core-rules/damage-types/slashing.md) for for each spell slot level above 2nd used to cast [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md).
 
 ## Sources of Cloud of Daggers
 
-- [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers_(area))
+- [Cloud of Daggers](../spells/areas/cloud-of-daggers-area.md)
 
 ## Conditions with the same stack ID
 
@@ -77,5 +77,5 @@ CLOUD_OF_DAGGERS_AURA
 
 | Condition | Effects |
 |---|---|
-| Cloud of Daggers | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 4d4 [Slashing](https://bg3.wiki/wiki/Slashing) each turn. |
-| [Murderous Dagger Cloud](https://bg3.wiki/wiki/Murderous_Dagger_Cloud_(aura)) | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 6d4 [Slashing](https://bg3.wiki/wiki/Slashing) each turn. |
+| Cloud of Daggers | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 4d4 [Slashing](../core-rules/damage-types/slashing.md) each turn. |
+| [Murderous Dagger Cloud](murderous-dagger-cloud-aura.md) | • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 6d4 [Slashing](../core-rules/damage-types/slashing.md) each turn. |

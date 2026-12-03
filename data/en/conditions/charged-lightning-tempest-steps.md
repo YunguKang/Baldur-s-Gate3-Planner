@@ -28,7 +28,7 @@ uids:
 
 **Charged Lightning: Tempest Steps**
 
-- Wherever you walk, create a crackling explosion with 2 m (7 ft) radius that deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+- Wherever you walk, create a crackling explosion with 2 m (7 ft) radius that deals 1d4 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Technical details
 
@@ -36,16 +36,16 @@ UID
 
 `MAG_CHARGED_LIGHTNING_ENSNARING_SHOCK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CHARGED_LIGHTNING_ENSNARING_SHOCK`
+[Stack ID](../core-rules/conditions.md): `MAG_CHARGED_LIGHTNING_ENSNARING_SHOCK`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Passive: Ensnaring Shock (passive feature)
 
-[Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock_(passive_feature))
+[Ensnaring Shock](../features/passive/ensnaring-shock-passive-feature.md)
 
-When the target moves, create a Lightning explosion with 2 m (7 ft) radius that deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+When the target moves, create a Lightning explosion with 2 m (7 ft) radius that deals 1d4 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Sources of Charged Lightning: Tempest Steps
 
-- [Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock)
+- [Ensnaring Shock](../spells/level-0/ensnaring-shock.md)

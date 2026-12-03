@@ -38,12 +38,12 @@ UID
 
 ## Sources of Bane
 
-- [Coated in Oil of Bane](https://bg3.wiki/wiki/Coated_in_Oil_of_Bane)
-- [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power)
-- [Absolute's Bane](https://bg3.wiki/wiki/Absolute's_Bane)
+- [Coated in Oil of Bane](coated-in-oil-of-bane.md)
+- [Gloves of Power](../equipment/handwear/gloves-of-power.md)
+- [Absolute's Bane](../features/passive/absolutes-bane.md)
 - [Baneful Bond](../features/passive/baneful-bond.md)
 - [Haroldish Doom](../features/passive/haroldish-doom.md)
 - [The Scourge Mistress' Bane](../features/passive/the-scourge-mistress-bane.md)
 - [Bane (spell)](../spells/level-1/bane-spell.md)
-- [Hordestrike](https://bg3.wiki/wiki/Hordestrike)
+- [Hordestrike](../spells/level-4/hordestrike.md)
 - [Profane Scourge](../features/actions/profane-scourge.md)

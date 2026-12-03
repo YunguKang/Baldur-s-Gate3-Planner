@@ -25,10 +25,10 @@ uids:
 
 **Stricken With Slimy Doom**
 
-- Affected entity oozes waxy, globulous blood. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- In addition, whenever it takes damage, it is [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) until the end of its next turn.
+- Affected entity oozes waxy, globulous blood. It has [Disadvantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
+- In addition, whenever it takes damage, it is [Stunned](stunned.md) until the end of its next turn.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -36,22 +36,22 @@ UID
 
 `CONTAGION_SLIMY_DOOM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_SLIMY_DOOM`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_SLIMY_DOOM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Passive: Slimy Doom: Stunned
 
-[Slimy Doom: Stunned](https://bg3.wiki/wiki/Slimy_Doom:_Stunned)
+[Slimy Doom: Stunned](../features/passive/slimy-doom-stunned.md)
 
-When the affected entity is hit with an attack, it becomes [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) for 1 turn.
+When the affected entity is hit with an attack, it becomes [Stunned](stunned.md) for 1 turn.
 
 ## Bugs
 
-- A creature will not be stunned if it has another passive feature which also triggers on taking damage (more precisely, any passive with an `OnDamaged` `StatsFunctorContext`). An example is [Gortash](https://bg3.wiki/wiki/Enver_Gortash) with [Invoke the Black Hand](https://bg3.wiki/wiki/Invoke_the_Black_Hand).
+- A creature will not be stunned if it has another passive feature which also triggers on taking damage (more precisely, any passive with an `OnDamaged` `StatsFunctorContext`). An example is [Gortash](../creatures/enver-gortash.md) with [Invoke the Black Hand](../features/actions/invoke-the-black-hand.md).
 
 ## Sources of Stricken With Slimy Doom
 
-- [Contagion Poisoned: Stage 3](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_3_(Slimy_Doom))
+- [Contagion Poisoned: Stage 3](contagion-poisoned-stage-3-slimy-doom.md)

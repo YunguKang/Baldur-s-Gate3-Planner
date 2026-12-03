@@ -24,7 +24,7 @@ uids:
 
 **Sudden Rush**
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) is increased to 18 m (60 ft) and moving doesn't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- [Movement speed](../core-rules/resources.md) is increased to 18 m (60 ft) and moving doesn't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `GNOLL_SUDDENRUSH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_SUDDENRUSH`
+[Stack ID](../core-rules/conditions.md): `GNOLL_SUDDENRUSH`
 
 ## Sources of Sudden Rush
 
-- [Sudden Rush](https://bg3.wiki/wiki/Sudden_Rush)
+- [Sudden Rush](../features/actions/sudden-rush.md)

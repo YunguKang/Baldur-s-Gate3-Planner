@@ -24,7 +24,7 @@ uids:
 
 **Relentless Avenger**
 
-- You have a 4.5 m (15 ft) bonus to your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)
+- You have a 4.5 m (15 ft) bonus to your [Movement Speed](../core-rules/resources.md)
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `RelentlessAvenger`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RELENTLESS_AVENGER`
+[Stack ID](../core-rules/conditions.md): `RELENTLESS_AVENGER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Relentless Avenger
 
-- [Relentless Avenger](https://bg3.wiki/wiki/Relentless_Avenger)
+- [Relentless Avenger](../features/passive/relentless-avenger.md)

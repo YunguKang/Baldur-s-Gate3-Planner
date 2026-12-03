@@ -23,11 +23,11 @@ uids:
 
 # Guardian Wraiths
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Guardian Wraiths**
 
-- Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. When this effect ends, the entity will be healed for 6d8 [Hit Points](https://bg3.wiki/wiki/Hit_points), unless it is ended by [Greater Restoration](https://bg3.wiki/wiki/Greater_Restoration) or [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
+- Affected entity is [Immune](../core-rules/resistances.md) to all damage. When this effect ends, the entity will be healed for 6d8 [Hit Points](../core-rules/hit-points.md), unless it is ended by [Greater Restoration](../spells/level-5/greater-restoration.md) or [Remove Curse](../spells/level-3/remove-curse.md).
 
 ## Technical details
 
@@ -35,8 +35,8 @@ UID
 
 `LOW_FATHERCARRION_SPIRITPARADE_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_FATHERCARRION_SPIRITPARADE_BUFF`
+[Stack ID](../core-rules/conditions.md): `LOW_FATHERCARRION_SPIRITPARADE_BUFF`
 
 ## Sources of Guardian Wraiths
 
-- [Torrential Undeath](https://bg3.wiki/wiki/Torrential_Undeath)
+- [Torrential Undeath](../features/actions/torrential-undeath.md)

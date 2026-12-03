@@ -24,13 +24,13 @@ uids:
 
 **Treacly Tummy**
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Intelligence](https://bg3.wiki/wiki/Intelligence) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) and [Intelligence](../core-rules/abilities/intelligence.md) [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FOOD_TREACLE_TART`
+[Stack ID](../core-rules/conditions.md): `FOOD_TREACLE_TART`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Notes
 
@@ -38,4 +38,4 @@ uids:
 
 ## Sources of Treacly Tummy
 
-- [Spoiled Treacle Tart](https://bg3.wiki/wiki/Spoiled_Treacle_Tart)
+- [Spoiled Treacle Tart](../items/consumables/spoiled-treacle-tart.md)

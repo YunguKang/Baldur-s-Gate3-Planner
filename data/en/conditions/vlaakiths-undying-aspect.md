@@ -24,23 +24,23 @@ uids:
 
 # Vlaakith's Undying Aspect
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Vlaakith's Undying Aspect**
 
-- This scion of the Lich Queen has had its [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3, all of its Ability Scores increased by 6, and fires 6 beams when casting [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast).
+- This scion of the Lich Queen has had its [Armour Class](../core-rules/armour-class.md) increased by 3, all of its Ability Scores increased by 6, and fires 6 beams when casting [Eldritch Blast](../spells/level-0/eldritch-blast.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_VLAAKITHKILLERS_SOULSYPHON`
+[Stack ID](../core-rules/conditions.md): `TWN_VLAAKITHKILLERS_SOULSYPHON`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 3
+[Stack priority](../core-rules/conditions.md): 3
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [RemoveOnLongRest](https://bg3.wiki/wiki/Status_properties/RemoveOnLongRest)
+[More properties](../core-rules/conditions.md): [RemoveOnLongRest](technical/status-properties-removeonlongrest.md)
 
 ## Sources of Vlaakith's Undying Aspect
 
-- [Sacrifice Soul](https://bg3.wiki/wiki/Sacrifice_Soul)
+- [Sacrifice Soul](../spells/level-5/sacrifice-soul.md)
 
 ## Conditions with the same stack ID
 
@@ -54,6 +54,6 @@ TWN_VLAAKITHKILLERS_SOULSYPHON
 
 | Condition | Effects |
 |---|---|
-| [Souls Sacrificed: 1](https://bg3.wiki/wiki/Souls_Sacrificed:_1) | • Vlaakith has increased this creature's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1 and all of its ability scores by 2. It now fires 3 beams when it casts [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast). |
-| [Souls Sacrificed: 2](https://bg3.wiki/wiki/Souls_Sacrificed:_2) | • Vlaakith has increased this creature's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2 and all of its ability scores by 4. It now fires 4 beams when it casts [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast). |
-| Vlaakith's Undying Aspect | • This scion of the Lich Queen has had its [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3, all of its Ability Scores increased by 6, and fires 6 beams when casting [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast). |
+| [Souls Sacrificed: 1](souls-sacrificed-1.md) | • Vlaakith has increased this creature's [Armour Class](../core-rules/armour-class.md) by 1 and all of its ability scores by 2. It now fires 3 beams when it casts [Eldritch Blast](../spells/level-0/eldritch-blast.md). |
+| [Souls Sacrificed: 2](souls-sacrificed-2.md) | • Vlaakith has increased this creature's [Armour Class](../core-rules/armour-class.md) by 2 and all of its ability scores by 4. It now fires 4 beams when it casts [Eldritch Blast](../spells/level-0/eldritch-blast.md). |
+| Vlaakith's Undying Aspect | • This scion of the Lich Queen has had its [Armour Class](../core-rules/armour-class.md) increased by 3, all of its Ability Scores increased by 6, and fires 6 beams when casting [Eldritch Blast](../spells/level-0/eldritch-blast.md). |

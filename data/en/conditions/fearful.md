@@ -41,7 +41,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `FEARED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Fleeing](technical/fleeing-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Fleeing](technical/fleeing-status-group.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -53,7 +53,7 @@ UID
 
 ## Sources of Fearful
 
-- [Scroll of Fear](https://bg3.wiki/wiki/Scroll_of_Fear)
+- [Scroll of Fear](../items/consumables/scroll-of-fear.md)
 - [Enrage](../features/actions/enrage.md)
 - [Fear](../spells/level-3/fear.md)
 - [Immolating Gaze](../features/actions/immolating-gaze.md)
@@ -75,11 +75,11 @@ FEARED
 
 | Condition | Effects |
 |---|---|
-| [Command: Flee](https://bg3.wiki/wiki/Command:_Flee_(condition)) | • Has to move as far away from the spellcaster by the fastest available means.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md). |
+| [Command: Flee](command-flee-condition.md) | • Has to move as far away from the spellcaster by the fastest available means.<br>• Cannot take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md). |
 | Fearful | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Fearful](https://bg3.wiki/wiki/Fearful_(Intimidating_Presence)) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• Must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Fearful](https://bg3.wiki/wiki/Fearful_(Eyebite)) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
-| [Missing Pets](https://bg3.wiki/wiki/Missing_Pets_(condition)) | • Cannot move.<br>• Affected entities have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Fearful](fearful-intimidating-presence.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• Must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Fearful](fearful-eyebite.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).<br>• It must run from the source of its fear and cannot take any additional actions.<br>• Targets can make a [Saving Throw](../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear. |
+| [Missing Pets](missing-pets-condition.md) | • Cannot move.<br>• Affected entities have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
 
 ## Brief preview
 

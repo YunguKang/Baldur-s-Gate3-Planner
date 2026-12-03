@@ -24,7 +24,7 @@ uids:
 
 **Greater Arcane Hunger**
 
-- The Netherese Orb in Gale's body is weakening him. He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The Netherese Orb in Gale's body is weakening him. He has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and all [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `ORI_GALE_BOMB2`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- This is the second stage of [Arcane Hunger](https://bg3.wiki/wiki/Arcane_Hunger). If Gale does not absorb a magical item, this condition will further worsen to [Severe Arcane Hunger](https://bg3.wiki/wiki/Severe_Arcane_Hunger).
+- This is the second stage of [Arcane Hunger](arcane-hunger.md). If Gale does not absorb a magical item, this condition will further worsen to [Severe Arcane Hunger](severe-arcane-hunger.md).

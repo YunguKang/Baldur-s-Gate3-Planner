@@ -23,7 +23,7 @@ uids:
 
 **Aura of Brutality**
 
-- All servants of [Bane](https://bg3.wiki/wiki/Bane_(deity)) around this character gain an additional +1 [Strength](https://bg3.wiki/wiki/Strength). This effect can stack.
+- All servants of [Bane](../creatures/bane-deity.md) around this character gain an additional +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
 
 ## Technical details
 
@@ -31,20 +31,20 @@ UID
 
 `WYR_GORTASH_MANIFESTATION_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Condition: Bane's Brutality
 
-**[Bane's Brutality](https://bg3.wiki/wiki/Bane%27s_Brutality)**
+**[Bane's Brutality](banes-brutality.md)**
 
 Radius: 9 m (30 ft)
 
-- Affected entity gains +1 to its [Strength](https://bg3.wiki/wiki/Strength) ability. This effect can stack.
+- Affected entity gains +1 to its [Strength](../core-rules/abilities/strength.md) ability. This effect can stack.
 
 ## Creatures with Aura of Brutality
 
-- [Manifestation of Tyranny](https://bg3.wiki/wiki/Manifestation_of_Tyranny)
+- [Manifestation of Tyranny](../creatures/manifestation-of-tyranny.md)
 
 ## Brief preview
 
-Nearby servants of [Bane](https://bg3.wiki/wiki/Bane_(deity)) gain +1 [Strength](https://bg3.wiki/wiki/Strength). This effect can stack.
+Nearby servants of [Bane](../creatures/bane-deity.md) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.

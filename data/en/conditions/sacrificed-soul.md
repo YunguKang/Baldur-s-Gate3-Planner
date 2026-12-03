@@ -23,11 +23,11 @@ uids:
 
 # Sacrificed Soul
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Sacrificed Soul**
 
-- The affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Attack Rolls, and attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) while the creature that sacrificed its soul is alive.
+- The affected entity has [Disadvantage](../core-rules/advantage.md) on Attack Rolls, and attacks against it have [Advantage](../core-rules/advantage.md) while the creature that sacrificed its soul is alive.
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UID
 
 `TWN_VLAAKITHKILLERS_SOULLESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_VLAAKITHKILLERS_SOULLESS`
+[Stack ID](../core-rules/conditions.md): `TWN_VLAAKITHKILLERS_SOULLESS`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [RemoveOnLongRest](https://bg3.wiki/wiki/Status_properties/RemoveOnLongRest)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [RemoveOnLongRest](technical/status-properties-removeonlongrest.md)
 
 ## Sources of Sacrificed Soul
 
-- [Sacrifice Soul](https://bg3.wiki/wiki/Sacrifice_Soul)
+- [Sacrifice Soul](../spells/level-5/sacrifice-soul.md)

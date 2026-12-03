@@ -23,7 +23,7 @@ uids:
 
 **Shattered Psyche**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) are reduced by 2.
+- [Armour Class](../core-rules/armour-class.md) and [Saving Throws](../core-rules/saving-throws.md) are reduced by 2.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `TAD_IMPERIL_IMPROVED`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Shattered Psyche
 
-- [Shatter Psyche](https://bg3.wiki/wiki/Shatter_Psyche)
+- [Shatter Psyche](../features/illithid-powers/shatter-psyche.md)

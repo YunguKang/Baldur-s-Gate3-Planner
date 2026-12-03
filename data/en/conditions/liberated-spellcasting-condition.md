@@ -39,8 +39,8 @@ UIDs
 
 `MAG_FREE_CAST_SPELL_LEVEL_3_ACTIVE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FREE_CAST_SPELL_LEVEL_3`
+[Stack ID](../core-rules/conditions.md): `MAG_FREE_CAST_SPELL_LEVEL_3`
 
 ## Sources of Liberated Spellcasting
 
-- [Liberated Spellcasting](https://bg3.wiki/wiki/Liberated_Spellcasting)
+- [Liberated Spellcasting](../features/passive/liberated-spellcasting.md)

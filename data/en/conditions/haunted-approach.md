@@ -24,7 +24,7 @@ uids:
 
 **Haunted Approach**
 
-- This creature's [Movement speed](https://bg3.wiki/wiki/Movement_speed) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull)
+- This creature's [Movement speed](../core-rules/resources.md) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](../world/cursed-skull.md)
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `LOW_OSKARSBELOVED_SKULL_SLOW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_OSKARSBELOVED_SKULL_SLOW`
+[Stack ID](../core-rules/conditions.md): `LOW_OSKARSBELOVED_SKULL_SLOW`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_DifficultTerrain](https://bg3.wiki/wiki/SG_DifficultTerrain)
+[Status groups](../core-rules/status-groups.md): [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Haunted Approach
 
-- [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull_(condition))
+- [Cursed Skull](cursed-skull-condition.md)

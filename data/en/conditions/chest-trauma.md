@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CHEST_TRAUMA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 

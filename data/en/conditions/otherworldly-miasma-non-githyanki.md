@@ -23,11 +23,11 @@ uids:
 
 # Otherworldly Miasma (non-githyanki)
 
-> See [Otherworldly Miasma](https://bg3.wiki/wiki/Otherworldly_Miasma_(githyanki)) for the Githyanki version of this condition
+> See [Otherworldly Miasma](otherworldly-miasma-githyanki.md) for the Githyanki version of this condition
 
 **Otherworldly Miasma**
 
-- Weakened by [alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)). [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- Weakened by [alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)). [Vulnerable](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 ## Technical details
 
@@ -35,15 +35,15 @@ UID
 
 `CRE_HATCHERY_GAS_NEGATIVE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STRANGE GAS`
+[Stack ID](../core-rules/conditions.md): `STRANGE GAS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md)
 
 ## Sources of Otherworldly Miasma
 
-- [Strange Gas](https://bg3.wiki/wiki/Strange_Gas)
+- [Strange Gas](../core-rules/surfaces/strange-gas.md)
 
 ## Conditions with the same stack ID
 
@@ -57,5 +57,5 @@ STRANGE GAS
 
 | Condition | Effects |
 |---|---|
-| [Otherworldly Miasma](https://bg3.wiki/wiki/Otherworldly_Miasma_(githyanki)) | • [Alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)) have hardened this [githyanki](https://bg3.wiki/wiki/Githyanki)'s skin. It is [resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage. |
-| Otherworldly Miasma | • Weakened by [alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)). [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage. |
+| [Otherworldly Miasma](otherworldly-miasma-githyanki.md) | • [Alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)) have hardened this [githyanki](../races/githyanki.md)'s skin. It is [resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage. |
+| Otherworldly Miasma | • Weakened by [alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)). [Vulnerable](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage. |

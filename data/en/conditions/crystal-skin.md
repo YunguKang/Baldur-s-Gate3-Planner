@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CRYSTALSKIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Bugs
 
@@ -43,4 +43,4 @@ UID
 
 ## Sources of Crystal Skin
 
-- [Attuned Crystal](https://bg3.wiki/wiki/Attuned_Crystal)
+- [Attuned Crystal](../world/attuned-crystal.md)

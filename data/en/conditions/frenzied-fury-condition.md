@@ -32,20 +32,20 @@ UID
 
 `GNOLL_BREWING_RAGE_UNLOCK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_BREWING_RAGE_UNLOCK`
+[Stack ID](../core-rules/conditions.md): `GNOLL_BREWING_RAGE_UNLOCK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Flind)) (Action)**: Aim one [Flail of Madness](https://bg3.wiki/wiki/Flail_of_Madness), one [Flail of Pain](https://bg3.wiki/wiki/Flail_of_Pain), and one [Flail of Paralysis](https://bg3.wiki/wiki/Flail_of_Paralysis) at a target.
+- **[Multiattack](../features/actions/multiattack-flind.md) (Action)**: Aim one [Flail of Madness](../features/actions/flail-of-madness.md), one [Flail of Pain](../features/actions/flail-of-pain.md), and one [Flail of Paralysis](../features/actions/flail-of-paralysis.md) at a target.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Ranged)) (Action)**: Aim three attacks at a target. (Recharge: Per turn.)
+- **[Multiattack](../features/actions/multiattack-ranged.md) (Action)**: Aim three attacks at a target. (Recharge: Per turn.)
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Gnoll)) (Action)**: Aim multiple attacks at a target.
+- **[Multiattack](../features/actions/multiattack-gnoll.md) (Action)**: Aim multiple attacks at a target.
 
 ## Sources of Frenzied Fury
 
-- [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury)
+- [Frenzied Fury](../features/actions/frenzied-fury.md)

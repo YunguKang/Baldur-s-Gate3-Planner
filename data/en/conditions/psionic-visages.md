@@ -25,12 +25,12 @@ uids:
 
 # Psionic Visages
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Psionic Visages**
 
-- Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage while a Psionic Visage stands.
-- When the caster is struck, a visage will [Shatter](https://bg3.wiki/wiki/Shatter_Visage), striking the attacker directly.
+- Affected entity is [Immune](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage while a Psionic Visage stands.
+- When the caster is struck, a visage will [Shatter](../features/actions/shatter-visage.md), striking the attacker directly.
 
 ## Technical details
 
@@ -38,17 +38,17 @@ UID
 
 `UND_NERE_PSYCHICMIRROR_1`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_NERE_PSYCHICMIRROR_1`
+[Stack ID](../core-rules/conditions.md): `UND_NERE_PSYCHICMIRROR_1`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Reaction: Shatter Psionic Visage
 
 Shatter Psionic Visage
 
-[Detonate](https://bg3.wiki/wiki/Shatter_Visage) your first psionic visage once struck, shattering the attacker's mind and pushing them back 3.
+[Detonate](../features/actions/shatter-visage.md) your first psionic visage once struck, shattering the attacker's mind and pushing them back 3.
 
 - UID `Interrupt_UND_Nere_PsychicMirror_Break_01`
 
@@ -58,4 +58,4 @@ Shatter Psionic Visage
 
 ## Sources of Psionic Visages
 
-- [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage)
+- [Psionic Visage](../features/actions/psionic-visage.md)

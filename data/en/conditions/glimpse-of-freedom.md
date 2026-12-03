@@ -32,11 +32,11 @@ UID
 
 `LOW_IRONTHRONE_HOSTAGESPEEDBOOST`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md)
 
 ## Notes
 
-- Applied to [Gondian](https://bg3.wiki/wiki/Gondian) prisoners in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) when released from their cells.
+- Applied to [Gondian](https://bg3.wiki/wiki/Gondian) prisoners in the [Iron Throne](../locations/iron-throne.md) when released from their cells.
 
 ## Brief preview
 

@@ -33,18 +33,18 @@ UID
 
 `TWN_TOLLHOUSE_SHADOWVISAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INVULNERABLE`
+[Stack ID](../core-rules/conditions.md): `INVULNERABLE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible)
+[More properties](../core-rules/conditions.md): [IsInvulnerable](technical/status-properties-isinvulnerable.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md)
 
 ## Creatures with Shadow Visage
 
-- [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice)
-- [Visage of Greed](https://bg3.wiki/wiki/Visage_of_Greed)
-- [Visage of Guilt](https://bg3.wiki/wiki/Visage_of_Guilt)
-- [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness)
-- [Visage of Obedience](https://bg3.wiki/wiki/Visage_of_Obedience)
-- [Visage of Regret](https://bg3.wiki/wiki/Visage_of_Regret)
+- [Visage of Cowardice](../creatures/visage-of-cowardice.md)
+- [Visage of Greed](../creatures/visage-of-greed.md)
+- [Visage of Guilt](../creatures/visage-of-guilt.md)
+- [Visage of Heartlessness](../creatures/visage-of-heartlessness.md)
+- [Visage of Obedience](../creatures/visage-of-obedience.md)
+- [Visage of Regret](../creatures/visage-of-regret.md)
 
 ## Conditions with the same stack ID
 
@@ -58,12 +58,12 @@ INVULNERABLE
 
 | Condition | Effects |
 |---|---|
-| [Eternally Bound](https://bg3.wiki/wiki/Eternally_Bound) | • Cazador will not let this spawn die - it is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Ketheric_Thorm)) | • Ketheric is [Immune](https://bg3.wiki/wiki/Immune) against all damage while he has the Nightsong imprisoned. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Globe_of_Invulnerability)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage.<br>• Grants [Advantage](https://bg3.wiki/wiki/Advantage) on all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| [Eternally Bound](eternally-bound.md) | • Cazador will not let this spawn die - it is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-ketheric-thorm.md) | • Ketheric is [Immune](../core-rules/resistances.md) against all damage while he has the Nightsong imprisoned. |
+| [Invulnerable](invulnerable.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-globe-of-invulnerability.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage.<br>• Grants [Advantage](../core-rules/advantage.md) on all [Saving Throws](../core-rules/saving-throws.md). |
 | Shadow Visage | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
-| [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark_(condition)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. This protection is shared by every creature and object within the barrier. |
+| [Silvered Bulwark](silvered-bulwark-condition.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. This protection is shared by every creature and object within the barrier. |
 
 ## Brief preview
 

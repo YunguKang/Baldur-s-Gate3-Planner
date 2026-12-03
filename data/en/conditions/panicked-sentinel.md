@@ -32,20 +32,20 @@ UID
 
 `SPECTATOR_EYEBEAM_INTERRUPT_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPECTATOR_EYEBEAM_INTERRUPT_AURA`
+[Stack ID](../core-rules/conditions.md): `SPECTATOR_EYEBEAM_INTERRUPT_AURA`
 
 ## Notes
 
 This condition grants the Spectator a reaction that uses one of the following actions:
 
-- [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray)
-- [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray)
-- [Fear Ray](https://bg3.wiki/wiki/Fear_Ray)
-- [Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray)
+- [Paralysing Ray](../features/actions/paralysing-ray.md)
+- [Confusion Ray](../features/actions/confusion-ray.md)
+- [Fear Ray](../features/actions/fear-ray.md)
+- [Wounding Ray](../spells/level-3/wounding-ray.md)
 
 ## Creatures with Panicked Sentinel
 
-- [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Spectator](../creatures/spectator.md)
 
 ## Brief preview
 

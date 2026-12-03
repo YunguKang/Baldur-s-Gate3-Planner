@@ -24,8 +24,8 @@ uids:
 
 **Brittle**
 
-- Affected entity has been rapidly cooled while aflame, making it [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Thunder](https://bg3.wiki/wiki/Thunder) and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- Takes 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage at the start of their turn.
+- Affected entity has been rapidly cooled while aflame, making it [Vulnerable](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) and [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
+- Takes 2d6 [Cold](../core-rules/damage-types/cold.md) damage at the start of their turn.
 
 ## Technical details
 
@@ -33,12 +33,12 @@ UID
 
 `BRITTLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BRITTLE`
+[Stack ID](../core-rules/conditions.md): `BRITTLE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Brittle
 
-- [Winter's Breath](https://bg3.wiki/wiki/Winter%27s_Breath)
+- [Winter's Breath](../features/actions/winters-breath.md)

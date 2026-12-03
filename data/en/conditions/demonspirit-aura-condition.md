@@ -24,22 +24,22 @@ uids:
 
 **Demonspirit Aura**
 
-- Affected entity's summoned creature has [Resistance](https://bg3.wiki/wiki/Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic).
-- At the start of the summoned creature's turn, it must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be driven [Mad](https://bg3.wiki/wiki/Demonspirit_Madness_(condition)).
+- Affected entity's summoned creature has [Resistance](../core-rules/resistances.md) to all damage except [Psychic](../core-rules/damage-types/psychic.md).
+- At the start of the summoned creature's turn, it must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be driven [Mad](demonspirit-madness.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ZHENTARIM_DEMONSPIRIT_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_ZHENTARIM_DEMONSPIRIT_AURA`
 
 ## Condition: Demonspirit
 
-**[Demonspirit](https://bg3.wiki/wiki/Demonspirit)**
+**[Demonspirit](demonspirit.md)**
 
 Radius: 9 m (30 ft)
 
-- Affected entity's summoned creature has [Resistance](https://bg3.wiki/wiki/Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic).
-- At the start of the summoned creature's turn, it must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be driven [Mad](https://bg3.wiki/wiki/Demonspirit_Madness_(condition)).
+- Affected entity's summoned creature has [Resistance](../core-rules/resistances.md) to all damage except [Psychic](../core-rules/damage-types/psychic.md).
+- At the start of the summoned creature's turn, it must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be driven [Mad](demonspirit-madness.md).
 
 ## Sources of Demonspirit Aura
 
-- [Demonspirit Aura](https://bg3.wiki/wiki/Demonspirit_Aura)
+- [Demonspirit Aura](../features/passive/demonspirit-aura.md)

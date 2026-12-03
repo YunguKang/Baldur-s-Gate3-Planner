@@ -28,12 +28,12 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_UNARMED_STANCE`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_UNARMED_STANCE`
 
 ## Grants:
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire)) (Action)**: The target must be [Blood-Sapped](https://bg3.wiki/wiki/Blood-Sapped_(Condition)). (Recharge: Per turn.)
+- **[Multiattack](../features/actions/multiattack-vampire.md) (Action)**: The target must be [Blood-Sapped](https://bg3.wiki/wiki/Blood-Sapped_(Condition)). (Recharge: Per turn.)
 
 ## Sources of Undying Fury
 
-- [Enough, Wretches!](https://bg3.wiki/wiki/Enough,_Wretches!)
+- [Enough, Wretches!](../features/actions/enough-wretches.md)

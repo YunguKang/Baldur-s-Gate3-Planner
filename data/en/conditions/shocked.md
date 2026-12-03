@@ -41,19 +41,19 @@ UID
 
 ## Notes
 
-- [Resistance](../core-rules/resistances.md) to lightning damage does not prevent a creature from being shocked. However, the condition [Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance) does.
+- [Resistance](../core-rules/resistances.md) to lightning damage does not prevent a creature from being shocked. However, the condition [Lightning Resistance](lightning-resistance.md) does.
 - Only blocks usage of the reaction resource, other [Reactions](../core-rules/reactions.md) that don't use the resource are not blocked.
 
 ## Sources of Shocked
 
 - [Countershock](../features/passive/countershock.md)
-- [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting)
-- [Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting)
-- [Lightning Breath (Ansur)](https://bg3.wiki/wiki/Lightning_Breath_(Ansur))
-- [Multiattack (Ansur)](https://bg3.wiki/wiki/Multiattack_(Ansur))
-- [Primordial Gales](https://bg3.wiki/wiki/Primordial_Gales)
-- [Shocking Overflow](https://bg3.wiki/wiki/Shocking_Overflow)
-- [Stormheart Nova](https://bg3.wiki/wiki/Stormheart_Nova)
+- [Cloud of Jellyfish: Mighty Shocking Sting](../features/actions/cloud-of-jellyfish-mighty-shocking-sting.md)
+- [Cloud of Jellyfish: Shocking Sting](../features/actions/cloud-of-jellyfish-shocking-sting.md)
+- [Lightning Breath (Ansur)](../features/actions/lightning-breath-ansur.md)
+- [Multiattack (Ansur)](../features/actions/multiattack-ansur.md)
+- [Primordial Gales](../features/actions/primordial-gales.md)
+- [Shocking Overflow](../features/actions/shocking-overflow.md)
+- [Stormheart Nova](../features/actions/stormheart-nova.md)
 
 ## Conditions with the same stack ID
 

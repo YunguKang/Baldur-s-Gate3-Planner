@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Sublimation (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Sublimation**
 
-- When she loses a piece of armour, Gerringothe Thorm can try to [Sublimate](https://bg3.wiki/wiki/Sublimation) her foes - turning them into [gold](https://bg3.wiki/wiki/Turned_to_Gold).
+- When she loses a piece of armour, Gerringothe Thorm can try to [Sublimate](../features/actions/sublimation.md) her foes - turning them into [gold](turned-to-gold.md).
 
 ## Technical details
 
@@ -46,12 +46,12 @@ Attempt to turn your enemies into solid gold.
 
 ## Sources of Legendary Action: Sublimation
 
-- [Legendary Action: Sublimation](https://bg3.wiki/wiki/Legendary_Action:_Sublimation)
+- [Legendary Action: Sublimation](../features/passive/legendary-action-sublimation.md)
 
 ## Creatures with Legendary Action: Sublimation
 
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
 
 ## Brief preview
 
-When she loses a piece of armour, Gerringothe Thorm can try to [Sublimate](https://bg3.wiki/wiki/Sublimation) her foes - turning them into gold.
+When she loses a piece of armour, Gerringothe Thorm can try to [Sublimate](../features/actions/sublimation.md) her foes - turning them into gold.

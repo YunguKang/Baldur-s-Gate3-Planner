@@ -21,7 +21,7 @@ uids:
 
 # BOOOAL's Benediction
 
-> See also [BOOOAL's Blessing](https://bg3.wiki/wiki/BOOOAL's_Blessing) for an equivalent effect attached to the [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md).
+> See also [BOOOAL's Blessing](boooals-blessing.md) for an equivalent effect attached to the [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md).
 
 **BOOOAL's Benediction**
 
@@ -48,5 +48,5 @@ UID
   3. Trigger the cutscene near the altar.
   4. Navigate the dialogue choices to either persuade BOOOAL that the player character can *"kill many more in your name"*; or identify him as a *"rabid little fey creature"* and then say *[To priest] to "bow before BOOOAL's chosen"*.
 - Earning BOOOAL's Benediction grants the party experience as if BOOAL and all his worshipers are defeated.
-- This buff persists through [death](dead.md) and is only removed if all of the [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature)) in [The Festering Cove](../locations/the-festering-cove.md) are killed.
+- This buff persists through [death](dead.md) and is only removed if all of the [Kuo-Toa](../creatures/kuo-toa-creature.md) in [The Festering Cove](../locations/the-festering-cove.md) are killed.
 - Only characters who are present and in the active party at the moment the Benediction is triggered receive the buff. Those at camp or outside the party roster do not, and the effect cannot be reapplied later.

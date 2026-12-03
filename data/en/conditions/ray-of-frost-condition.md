@@ -24,7 +24,7 @@ uids:
 
 **Ray of Frost**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 3 m (10 ft).
+- [Movement Speed](../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `RAY_OF_FROST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RAY_OF_FROST`
+[Stack ID](../core-rules/conditions.md): `RAY_OF_FROST`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Ray of Frost
 
-- [Scroll of Ray of Frost](https://bg3.wiki/wiki/Scroll_of_Ray_of_Frost)
-- [Chill of the Mountain](https://bg3.wiki/wiki/Chill_of_the_Mountain)
-- [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost)
+- [Scroll of Ray of Frost](../items/consumables/scroll-of-ray-of-frost.md)
+- [Chill of the Mountain](../features/actions/chill-of-the-mountain.md)
+- [Ray of Frost](../spells/level-0/ray-of-frost.md)

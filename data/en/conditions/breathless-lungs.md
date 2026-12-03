@@ -23,7 +23,7 @@ uids:
 
 **Breathless Lungs**
 
-- Mystic Carrion can't be [Silenced](https://bg3.wiki/wiki/Silenced) while his lungs are still intact.
+- Mystic Carrion can't be [Silenced](silenced.md) while his lungs are still intact.
 
 ## Technical details
 
@@ -31,14 +31,14 @@ UID
 
 `LOW_PHILGRAVESMANSION_CANOPICAURA_LUNGS`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Creatures with Breathless Lungs
 
-- [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+- [Mystic Carrion](../creatures/mystic-carrion.md)
 
 ## Brief preview
 
-Cannot be [Silenced](https://bg3.wiki/wiki/Silenced_(condition)) while his lungs are intact.
+Cannot be [Silenced](silenced.md) while his lungs are intact.
 
 The lungs can be found in the Graveyard in Lower City, in the Mortuary.

@@ -22,16 +22,16 @@ wiki_categories:
 
 **Wilted Dreams**
 
-- The target takes 3d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage during next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The target takes 3d6 [Psychic](../core-rules/damage-types/psychic.md) damage during next [Long Rest](../core-rules/resting.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Wilted Dreams
 
-- [Wilted Dreams](https://bg3.wiki/wiki/Wilted_Dreams)
+- [Wilted Dreams](../items/consumables/wilted-dreams.md)

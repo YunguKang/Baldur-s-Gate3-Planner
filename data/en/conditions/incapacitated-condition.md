@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `INCAPACITATED_DND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 ## Notes
 
@@ -46,4 +46,4 @@ UID
 
 ## Sources of Incapacitated
 
-- [Sussur Antimagic Field](https://bg3.wiki/wiki/Sussur_Antimagic_Field)
+- [Sussur Antimagic Field](sussur-antimagic-field.md)

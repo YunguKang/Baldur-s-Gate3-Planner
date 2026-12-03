@@ -40,7 +40,7 @@ Lunar Bulwark's version
 
 [Stack ID](../core-rules/conditions.md): `MAGE_ARMOR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
@@ -56,7 +56,7 @@ Lunar Bulwark's version
 
 ## Sources of Mage Armour
 
-- [Scroll of Mage Armour](https://bg3.wiki/wiki/Scroll_of_Mage_Armour)
+- [Scroll of Mage Armour](../items/consumables/scroll-of-mage-armour.md)
 - [Lunar Bulwark](../spells/level-1/lunar-bulwark.md)
 - [Mage Armour](../spells/level-1/mage-armour.md)
 
@@ -64,35 +64,35 @@ Lunar Bulwark's version
 
 - [Allandra Grey](../creatures/allandra-grey.md)
 - [Balthazar](../creatures/balthazar.md)
-- [Chatterteeth](https://bg3.wiki/wiki/Chatterteeth)
-- [Elin](https://bg3.wiki/wiki/Elin)
-- [Ellice](https://bg3.wiki/wiki/Ellice)
+- [Chatterteeth](../creatures/chatterteeth.md)
+- [Elin](../creatures/elin.md)
+- [Ellice](../creatures/ellice.md)
 - [Elminster](../creatures/elminster.md)
-- [Eostre](https://bg3.wiki/wiki/Eostre)
-- [Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard)
+- [Eostre](../creatures/eostre.md)
+- [Flaming Fist Wizard](../creatures/flaming-fist-wizard.md)
 - [Florrick](../creatures/florrick.md)
 - [Gekh Coal](../creatures/gekh-coal.md)
-- [Grice](https://bg3.wiki/wiki/Grice)
-- [Grimlark](https://bg3.wiki/wiki/Grimlark)
-- [Hartlebury](https://bg3.wiki/wiki/Hartlebury)
-- [Hivune](https://bg3.wiki/wiki/Hivune)
-- [Horriss](https://bg3.wiki/wiki/Horriss)
-- [Invoker of Bhaal](https://bg3.wiki/wiki/Invoker_of_Bhaal)
-- [Ivarus](https://bg3.wiki/wiki/Ivarus)
-- [Ko'kuu](https://bg3.wiki/wiki/Ko'kuu)
-- [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter)
-- [Lucretious](https://bg3.wiki/wiki/Lucretious)
-- [Mistress of Souls](https://bg3.wiki/wiki/Mistress_of_Souls)
-- [Moss](https://bg3.wiki/wiki/Moss)
-- [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
-- [Radija](https://bg3.wiki/wiki/Radija)
-- [Ri'zel](https://bg3.wiki/wiki/Ri'zel)
-- [Savora](https://bg3.wiki/wiki/Savora)
-- [Spellplague](https://bg3.wiki/wiki/Spellplague)
-- [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
-- [Susdera](https://bg3.wiki/wiki/Susdera)
-- [Varone](https://bg3.wiki/wiki/Varone)
-- [Zyrlak](https://bg3.wiki/wiki/Zyrlak)
+- [Grice](../creatures/grice.md)
+- [Grimlark](../creatures/grimlark.md)
+- [Hartlebury](../creatures/hartlebury.md)
+- [Hivune](../creatures/hivune.md)
+- [Horriss](../creatures/horriss.md)
+- [Invoker of Bhaal](../creatures/invoker-of-bhaal.md)
+- [Ivarus](../creatures/ivarus.md)
+- [Ko'kuu](../creatures/kokuu.md)
+- [Kressa Bonedaughter](../creatures/kressa-bonedaughter.md)
+- [Lucretious](../creatures/lucretious.md)
+- [Mistress of Souls](../creatures/mistress-of-souls.md)
+- [Moss](../creatures/moss.md)
+- [Notar Esojac](../creatures/notar-esojac.md)
+- [Radija](../creatures/radija.md)
+- [Ri'zel](../creatures/rizel.md)
+- [Savora](../creatures/savora.md)
+- [Spellplague](../creatures/spellplague.md)
+- [Stornugoss](../creatures/stornugoss.md)
+- [Susdera](../creatures/susdera.md)
+- [Varone](../creatures/varone.md)
+- [Zyrlak](../creatures/zyrlak.md)
 
 ## Conditions with the same stack ID
 
@@ -107,7 +107,7 @@ MAGE_ARMOR
 | Condition | Effects |
 |---|---|
 | Mage Armour | • Base [Armour Class](../core-rules/armour-class.md) is 13. |
-| [Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan's_Mage_Armour_(condition)) | • Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../core-rules/armour-class.md) by 2. |
+| [Rolan's Mage Armour](rolans-mage-armour-condition.md) | • Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../core-rules/armour-class.md) by 2. |
 
 ## Brief preview
 

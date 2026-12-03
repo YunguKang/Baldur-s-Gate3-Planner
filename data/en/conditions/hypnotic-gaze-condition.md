@@ -25,11 +25,11 @@ uids:
 **Hypnotic Gaze**
 
 - Can't move or take actions, bonus actions, or reactions.
-- Spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Spellcaster has [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) in dialogue.
 - Removed upon taking damage.
-- Duration can be extended with [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze)
+- Duration can be extended with [Maintain Hypnotic Gaze](../features/actions/maintain-hypnotic-gaze.md)
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group)), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Charmed](technical/charmed-status-group.md), [Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -37,19 +37,19 @@ UID
 
 `HYPNOTIC_GAZE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HYPNOTIC_GAZE`
+[Stack ID](../core-rules/conditions.md): `HYPNOTIC_GAZE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](technical/sg-condition.md), [SG_Incapacitated](technical/incapacitated-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Grants:
 
-- **[Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze) (Action)**: Maintain your [Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze) to extend its duration.
+- **[Maintain Hypnotic Gaze](../features/actions/maintain-hypnotic-gaze.md) (Action)**: Maintain your [Hypnotic Gaze](../features/actions/hypnotic-gaze.md) to extend its duration.
 
 ## Sources of Hypnotic Gaze
 
-- [Hypnotic Gaze](https://bg3.wiki/wiki/Hypnotic_Gaze)
-- [Maintain Hypnotic Gaze](https://bg3.wiki/wiki/Maintain_Hypnotic_Gaze)
+- [Hypnotic Gaze](../features/actions/hypnotic-gaze.md)
+- [Maintain Hypnotic Gaze](../features/actions/maintain-hypnotic-gaze.md)

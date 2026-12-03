@@ -23,7 +23,7 @@ uids:
 
 **Chain of Tyranny**
 
-- Affected entity has only half its movement speed. When the chain breaks, it takes 8d8 [Force](https://bg3.wiki/wiki/Force) damage.
+- Affected entity has only half its movement speed. When the chain breaks, it takes 8d8 [Force](../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -31,14 +31,14 @@ UID
 
 `WYR_GORTASH_CHAINSOFTYRANNY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Notes
 
-- The chains break at the start of Gortash's next turn. They can also be broken prematurely by breaking Gortash's [concentration](https://bg3.wiki/wiki/Concentration) on [Tyrant's Bindings](https://bg3.wiki/wiki/Tyrant%27s_Bindings). Breaking the chains this way does *not* deal the 8d8 [Force](https://bg3.wiki/wiki/Force) damage.
+- The chains break at the start of Gortash's next turn. They can also be broken prematurely by breaking Gortash's [concentration](../core-rules/concentration.md) on [Tyrant's Bindings](../spells/level-6/tyrants-bindings.md). Breaking the chains this way does *not* deal the 8d8 [Force](../core-rules/damage-types/force.md) damage.
 
 ## Sources of Chain of Tyranny
 
-- [Tyrant's Bindings](https://bg3.wiki/wiki/Tyrant%27s_Bindings)
+- [Tyrant's Bindings](../spells/level-6/tyrants-bindings.md)

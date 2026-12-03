@@ -26,8 +26,8 @@ uids:
 **Astral Gravity**
 
 - Gravity on the Astral Plane is different than on Faerûn.
-- The affected entity is [Immune](https://bg3.wiki/wiki/Immune) to [Falling damage](https://bg3.wiki/wiki/Falling_damage) and its [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
-- [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is tripled.
+- The affected entity is [Immune](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md) and its [Jump](../features/actions/jump.md) distance is tripled.
+- [Carrying capacity](../core-rules/carrying-capacity.md) is tripled.
 
 ## Technical details
 
@@ -35,22 +35,22 @@ UID
 
 `CRE_ASTRALPRISON_GRAVITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LONG_JUMP`
+[Stack ID](../core-rules/conditions.md): `LONG_JUMP`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 3
+[Stack priority](../core-rules/conditions.md): 3
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Creatures with Astral Gravity
 
-- [G'imre](https://bg3.wiki/wiki/G%27imre)
-- [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27)
-- [K'i'lar](https://bg3.wiki/wiki/K%27i%27lar)
-- [Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c)
-- [M'i'hayk](https://bg3.wiki/wiki/M%27i%27hayk)
-- [Mir'ic](https://bg3.wiki/wiki/Mir%27ic)
-- [Sh'ari](https://bg3.wiki/wiki/Sh%27ari)
-- [Verik](https://bg3.wiki/wiki/Verik)
+- [G'imre](../creatures/gimre.md)
+- [Jyd'i'](../creatures/jydi.md)
+- [K'i'lar](../creatures/kilar.md)
+- [Lir'i'c](../creatures/liric.md)
+- [M'i'hayk](../creatures/mihayk.md)
+- [Mir'ic](../creatures/miric.md)
+- [Sh'ari](../creatures/shari.md)
+- [Verik](../creatures/verik.md)
 
 ## Conditions with the same stack ID
 
@@ -64,10 +64,10 @@ LONG_JUMP
 
 | Condition | Effects |
 |---|---|
-| Astral Gravity | • Gravity on the Astral Plane is different than on Faerûn.<br>• The affected entity is [Immune](https://bg3.wiki/wiki/Immune) to [Falling damage](https://bg3.wiki/wiki/Falling_damage) and its [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.<br>• [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is tripled. |
-| [Jump](https://bg3.wiki/wiki/Jump_(condition)) | • [Jump](https://bg3.wiki/wiki/Jump) distance is tripled. |
-| [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting_(condition)) | • [Jump](https://bg3.wiki/wiki/Jump) distance is tripled |
+| Astral Gravity | • Gravity on the Astral Plane is different than on Faerûn.<br>• The affected entity is [Immune](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md) and its [Jump](../features/actions/jump.md) distance is tripled.<br>• [Carrying capacity](../core-rules/carrying-capacity.md) is tripled. |
+| [Jump](jump-condition.md) | • [Jump](../features/actions/jump.md) distance is tripled. |
+| [Potion of Glorious Vaulting](potion-of-glorious-vaulting-condition.md) | • [Jump](../features/actions/jump.md) distance is tripled |
 
 ## Brief preview
 
-Immune to [Falling damage](https://bg3.wiki/wiki/Falling_damage) and [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
+Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.

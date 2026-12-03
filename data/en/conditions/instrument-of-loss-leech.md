@@ -24,7 +24,7 @@ uids:
 
 **Instrument of Loss: Leech**
 
-- The Surgeon can use its implement to [Leech](https://bg3.wiki/wiki/Lethal_Leech) a patient.
+- The Surgeon can use its implement to [Leech](../features/actions/lethal-leech.md) a patient.
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `SURGEON_ENABLE_ATTACK_LEECH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SURGEON_ENABLE_ATTACK_LEECH`
+[Stack ID](../core-rules/conditions.md): `SURGEON_ENABLE_ATTACK_LEECH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Grants:
 
-- **[Lethal Leech](https://bg3.wiki/wiki/Lethal_Leech) (Action)**: Suckle a foe with hundreds of piercing teeth, making them [Bleed](https://bg3.wiki/wiki/Bleeding_(Condition)).
+- **[Lethal Leech](../features/actions/lethal-leech.md) (Action)**: Suckle a foe with hundreds of piercing teeth, making them [Bleed](bleeding.md).
 
 ## Sources of Instrument of Loss: Leech
 
-- [Hand Me My Leech](https://bg3.wiki/wiki/Hand_Me_My_Leech)
+- [Hand Me My Leech](../features/actions/hand-me-my-leech.md)

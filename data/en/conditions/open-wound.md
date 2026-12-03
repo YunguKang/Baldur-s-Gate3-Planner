@@ -23,12 +23,12 @@ uids:
 
 # Open Wound
 
-> Not to be confused with [Open Wounds](https://bg3.wiki/wiki/Open_Wounds) and [Gaping Wounds (condition)](https://bg3.wiki/wiki/Gaping_Wounds_(condition))
+> Not to be confused with [Open Wounds](../features/actions/open-wounds.md) and [Gaping Wounds (condition)](https://bg3.wiki/wiki/Gaping_Wounds_(condition))
 
 **Open Wound**
 
 - Creature has recently cut itself.
-- Will lead into the [Rotting](https://bg3.wiki/wiki/Rotting) condition if a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) fails.
+- Will lead into the [Rotting](rotting.md) condition if a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) fails.
 - Removed by healing.
 
 ## Technical details
@@ -37,26 +37,26 @@ UID
 
 `HAG_SMALLCUT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_SMALLCUT`
+[Stack ID](../core-rules/conditions.md): `HAG_SMALLCUT`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Rotting
 
-**[Rotting](https://bg3.wiki/wiki/Rotting)**
+**[Rotting](rotting.md)**
 
 Duration: 25 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 15)
 
 - Open wound is starting to rot.
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using Charisma.
-- [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to remove condition when the condition expires from duration. Failure will lead to you gaining [Flesh Rot](https://bg3.wiki/wiki/Flesh_Rot).
+- [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using Charisma.
+- [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to remove condition when the condition expires from duration. Failure will lead to you gaining [Flesh Rot](flesh-rot.md).
 
 ## Sources of Open Wound
 
-- Barbed Bulrush – interacting with the plant inflicts this condition on a failed DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)
-- Spike Traps – triggering a trap inflicts this condition and [Bleeding](https://bg3.wiki/wiki/Bleeding) with no [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Barbed Bulrush – interacting with the plant inflicts this condition on a failed DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)
+- Spike Traps – triggering a trap inflicts this condition and [Bleeding](bleeding.md) with no [Saving Throw](../core-rules/saving-throws.md).
 
 ## Notes
 

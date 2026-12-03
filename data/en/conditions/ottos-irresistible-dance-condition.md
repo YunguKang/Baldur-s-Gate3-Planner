@@ -26,9 +26,9 @@ uids:
 **Otto's Irresistible Dance**
 
 - Compelled to shuffle and dance.
-- Affected entity can't move or take actions. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while its Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- Affected entity can't move or take actions. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while its Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -36,16 +36,16 @@ UID
 
 `IRRESISTIBLE_DANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `IRRESISTIBLE_DANCE`
+[Stack ID](../core-rules/conditions.md): `IRRESISTIBLE_DANCE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Otto's Irresistible Dance
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
-- [Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)
+- [Otto's Irresistible Dance](../spells/level-6/ottos-irresistible-dance.md)
 
 ## Conditions with the same stack ID
 
@@ -59,5 +59,5 @@ IRRESISTIBLE_DANCE
 
 | Condition | Effects |
 |---|---|
-| [Galerian Revelry](https://bg3.wiki/wiki/Galerian_Revelry) | • Compelled to shuffle and dance.<br>• Affected entity can't move or take actions. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while its Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
-| Otto's Irresistible Dance | • Compelled to shuffle and dance.<br>• Affected entity can't move or take actions. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while its Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). |
+| [Galerian Revelry](galerian-revelry.md) | • Compelled to shuffle and dance.<br>• Affected entity can't move or take actions. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while its Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |
+| Otto's Irresistible Dance | • Compelled to shuffle and dance.<br>• Affected entity can't move or take actions. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while its Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md). |

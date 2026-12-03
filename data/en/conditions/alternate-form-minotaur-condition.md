@@ -27,7 +27,7 @@ uids:
 
 - Transformed into a Minotaur in all the ways that matter.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,38 +35,38 @@ UID
 
 `HAV_DevilishOX_POLYMORPH_MINOTAUR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
 
 ## Creature: Minotaur
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **11** | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) |
+| [STR](../core-rules/abilities/strength.md) **18** (+4) | [DEX](../core-rules/abilities/dexterity.md) **11** | [CON](../core-rules/abilities/constitution.md) **16** (+3) |
 |---|---|---|
 | Hit Points | Hit Points | 84 |
 | Armour Class | Armour Class | 14 |
 | Movement Speed | Movement Speed | 12 m (40 ft) |
 | Size | Size | Large |
 
-- **[Brutal Leap](https://bg3.wiki/wiki/Brutal_Leap) (Bonus Action + Movement Speed)**: Leap at a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone). (Recharge: Per turn.)
+- **[Brutal Leap](../features/actions/brutal-leap.md) (Bonus Action + Movement Speed)**: Leap at a target and possibly knock it [Prone](prone.md). (Recharge: Per turn.)
 
-- **[Charge](https://bg3.wiki/wiki/Charge_(Minotaur)) (Action + Movement Speed)**: Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone_(Condition)). (Recharge: Per turn.)
+- **[Charge](../features/actions/charge-minotaur.md) (Action + Movement Speed)**: Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](prone.md). (Recharge: Per turn.)
 
-- **[Gore](https://bg3.wiki/wiki/Gore_(Minotaur)) (Action)**: Impale a target and push it back 2 m (7 ft).
+- **[Gore](../features/actions/gore-minotaur.md) (Action)**: Impale a target and push it back 2 m (7 ft).
 
-- **[Reckless Roar](https://bg3.wiki/wiki/Reckless_Roar) (Bonus Action)**: Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls). Attackers also gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you. (Recharge: Per turn.)
+- **[Reckless Roar](../features/actions/reckless-roar.md) (Bonus Action)**: Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Attackers also gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you. (Recharge: Per turn.)
 
-- **[Muscular](https://bg3.wiki/wiki/Muscular)**: This creature is very strong. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Athletics](https://bg3.wiki/wiki/Athletics).
+- **[Muscular](../features/passive/muscular.md)**: This creature is very strong. It has [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Athletics](../core-rules/skills/athletics.md).
 
 ## Passive: Muscular
 
-[Muscular](https://bg3.wiki/wiki/Muscular)
+[Muscular](../features/passive/muscular.md)
 
-This creature is very strong. It has [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Athletics](https://bg3.wiki/wiki/Athletics).
+This creature is very strong. It has [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Athletics](../core-rules/skills/athletics.md).
 
 ## Sources of Alternate Form: Minotaur
 
-- [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur)
+- [Alternate Form: Minotaur](../features/actions/alternate-form-minotaur.md)
 
 ## Conditions with the same stack ID
 
@@ -80,14 +80,14 @@ POLYMORPH
 
 | Condition | Effects |
 |---|---|
-| [Alternate Form: Dire Wolf](https://bg3.wiki/wiki/Alternate_Form:_Dire_Wolf_(condition)) | • Transformed into a Dire Wolf in all the ways that matter. |
+| [Alternate Form: Dire Wolf](alternate-form-dire-wolf-condition.md) | • Transformed into a Dire Wolf in all the ways that matter. |
 | Alternate Form: Minotaur | • Transformed into a Minotaur in all the ways that matter. |
-| [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
-| [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
-| [Big Pig](https://bg3.wiki/wiki/Big_Pig) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
-| [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle) | • Want to converse like a cow? Dolly Thrice will show you how. |
-| [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| [Polymorph Self](https://bg3.wiki/wiki/Polymorph_Self) | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
-| [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) | • If you do not want to think, Dolly Thrice will make you shrink. |
+| [Alternate Form: Phase Spider](alternate-form-phase-spider-condition.md) | • Transformed into a Phase Spider in all the ways that matter. |
+| [Alternate Form: Shadow Mastiff](alternate-form-shadow-mastiff-condition.md) | • Transformed into a Shadow Mastiff in all the ways that matter. |
+| [Big Pig](big-pig.md) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
+| [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
+| [Polymorph](polymorph-condition.md) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
+| [Polymorph Self](polymorph-self.md) | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
+| [Polymorphed](polymorphed-tressym.md) | • Changed into a beast. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
+| [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

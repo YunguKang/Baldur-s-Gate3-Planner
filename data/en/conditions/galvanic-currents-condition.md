@@ -24,7 +24,7 @@ uids:
 
 **Galvanic Currents**
 
-- Blue lightning flits across the weapon's surface. Deals an additional 1d6 [Lightning](https://bg3.wiki/wiki/Lightning).
+- Blue lightning flits across the weapon's surface. Deals an additional 1d6 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_CHARGED_LIGHTNING_LIGHTNING_WEAPON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CHARGED_LIGHTNING_LIGHTNING_WEAPON`
+[Stack ID](../core-rules/conditions.md): `MAG_CHARGED_LIGHTNING_LIGHTNING_WEAPON`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Galvanic Currents
 
-- [Galvanic Currents](https://bg3.wiki/wiki/Galvanic_Currents)
+- [Galvanic Currents](../features/passive/galvanic-currents.md)

@@ -31,24 +31,24 @@ UID
 
 `EPI_GALEGOD`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Grants:
 
-- **[Divine Revelry](https://bg3.wiki/wiki/Divine_Revelry) (Action)**: Conjure forth a barrel of Shadowdark Ale from the Yawning Portal and spread an [Irrestible Dance](https://bg3.wiki/wiki/Otto%27s_Irresistible_Dance_(condition)) across all nearby creatures.
+- **[Divine Revelry](../spells/level-9/divine-revelry.md) (Action)**: Conjure forth a barrel of Shadowdark Ale from the Yawning Portal and spread an [Irrestible Dance](ottos-irresistible-dance-condition.md) across all nearby creatures.
 
-- **[Formsculpt Tressym](https://bg3.wiki/wiki/Formsculpt:_Tressym) (Bonus Action)**: Rearrange a creature's very being into the image of Gale's darling pet.
+- **[Formsculpt Tressym](../spells/level-9/formsculpt-tressym.md) (Bonus Action)**: Rearrange a creature's very being into the image of Gale's darling pet.
 
-- **[Power Word: Ruin](https://bg3.wiki/wiki/Power_Word:_Ruin) (Action)**: Speak a word of disaster into the Galerian Weave, calling forth three beams of pure destruction that each deal 10d6+40 [Force](https://bg3.wiki/wiki/Force) damage.
+- **[Power Word: Ruin](../spells/level-9/power-word-ruin.md) (Action)**: Speak a word of disaster into the Galerian Weave, calling forth three beams of pure destruction that each deal 10d6+40 [Force](../core-rules/damage-types/force.md) damage.
 
 ## Condition: Aura of Possibility (aura)
 
-**[Aura of Possibility](https://bg3.wiki/wiki/Aura_of_Possibility_(aura))**
+**[Aura of Possibility](aura-of-possibility-aura.md)**
 
-- Any allies near Gale Dekarios, the God of Ambition, receive a +10 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+- Any allies near Gale Dekarios, the God of Ambition, receive a +10 bonus to all [Ability Checks](../core-rules/abilities.md).
 
 ## Sources of God of Ambition
 
-- [Gale](https://bg3.wiki/wiki/Gale) has this condition in the [Epilogue](https://bg3.wiki/wiki/Epilogue) if he managed to become a god.
+- [Gale](../creatures/gale.md) has this condition in the [Epilogue](../quests/acts/epilogue.md) if he managed to become a god.

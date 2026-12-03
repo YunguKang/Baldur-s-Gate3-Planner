@@ -24,7 +24,7 @@ uids:
 
 **Mark of Putrefaction**
 
-- Marked by the dead. Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, or loses its Necrotic [Resistance](https://bg3.wiki/wiki/Resistance).
+- Marked by the dead. Affected entity is [Vulnerable](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage, or loses its Necrotic [Resistance](../core-rules/resistances.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `SHA_SKELETON_WITHERING_MARK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHA_SKELETON_WITHERING_MARK`
+[Stack ID](../core-rules/conditions.md): `SHA_SKELETON_WITHERING_MARK`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Mark of Putrefaction
 
-- [Mark of Putrefaction](https://bg3.wiki/wiki/Mark_of_Putrefaction)
+- [Mark of Putrefaction](../spells/level-4/mark-of-putrefaction.md)

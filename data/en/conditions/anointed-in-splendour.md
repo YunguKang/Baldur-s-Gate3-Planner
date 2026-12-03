@@ -40,6 +40,6 @@ UID
 ## Notes
 
 - Obtained by making an offering to one of the deities at [Stormshore Tabernacle](../locations/stormshore-tabernacle.md).
-  - [Gale](https://bg3.wiki/wiki/Gale) can acquire this condition without donation during his personal quest [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) if he meets with [Mystra](../creatures/mystra.md) and asks her for forgiveness.
+  - [Gale](../creatures/gale.md) can acquire this condition without donation during his personal quest [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md) if he meets with [Mystra](../creatures/mystra.md) and asks her for forgiveness.
 - Will be replaced by [Castigated By Divinity](castigated-by-divinity.md) if an affected character does anything to acquire the curse. After the curse is lifted, this condition returns only after the affected character prays again at a shrine at the Stormshore Tabernacle.
 - As of Patch 6, this condition persists through long rests without needing to return to the Tabernacle to pray.

@@ -25,7 +25,7 @@ uids:
 
 **Hoots' Hooch: Gifted**
 
-- You can read minds, but become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- You can read minds, but become [Vulnerable](../core-rules/resistances.md) to [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `WYR_POTENTDRINK_DETECT_THOUGHTS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DETECT_THOUGHTS`
+[Stack ID](../core-rules/conditions.md): `DETECT_THOUGHTS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_DetectThoughts](https://bg3.wiki/wiki/SG_DetectThoughts), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_DetectThoughts](technical/sg-detectthoughts.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Hoots' Hooch: Gifted
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)
 
 ## Conditions with the same stack ID
 
@@ -53,5 +53,5 @@ DETECT_THOUGHTS
 
 | Condition | Effects |
 |---|---|
-| [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) | • The affected creature can read the thoughts of certain creatures while talking to them. |
-| Hoots' Hooch: Gifted | • You can read minds, but become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
+| [Detect Thoughts](detect-thoughts-condition.md) | • The affected creature can read the thoughts of certain creatures while talking to them. |
+| Hoots' Hooch: Gifted | • You can read minds, but become [Vulnerable](../core-rules/resistances.md) to [Psychic](../core-rules/damage-types/psychic.md) damage. |

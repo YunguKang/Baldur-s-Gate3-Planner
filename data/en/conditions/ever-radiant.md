@@ -24,7 +24,7 @@ uids:
 
 **Ever Radiant**
 
-- Deals an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant).
+- Deals an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md).
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `MAG_RADIANT_STRONG_RADIANCE_WEAPON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_RADIANT_RADIANCE_WEAPON`
+[Stack ID](../core-rules/conditions.md): `MAG_RADIANT_RADIANCE_WEAPON`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Due to the `DisablePortraitIndicator` flag, this condition is not visible on [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael) when applied.
+- Due to the `DisablePortraitIndicator` flag, this condition is not visible on [Gontr Mael](../equipment/weapons/gontr-mael.md) when applied.
 
 ## Sources of Ever Radiant
 
-- [Bolt of Celestial Light](https://bg3.wiki/wiki/Bolt_of_Celestial_Light)
+- [Bolt of Celestial Light](../features/actions/bolt-of-celestial-light.md)

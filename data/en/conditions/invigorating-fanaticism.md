@@ -23,7 +23,7 @@ uids:
 
 **Invigorating Fanaticism**
 
-- An unshakeable belief in its divine grants this creature [Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage and attacks that possibly [Bleed](https://bg3.wiki/wiki/Bleeding) targets.
+- An unshakeable belief in its divine grants this creature [Resistance](../core-rules/resistances.md) to all physical damage and attacks that possibly [Bleed](bleeding.md) targets.
 
 ## Technical details
 
@@ -33,20 +33,20 @@ UID
 
 ## Passive: Fishfolk Faithful
 
-[Fishfolk Faithful](https://bg3.wiki/wiki/Fishfolk_Faithful)
+[Fishfolk Faithful](../features/passive/fishfolk-faithful.md)
 
 Chance to apply Bleeding to targets.
 
 ## Notes
 
-- Added in [Patch #7](https://bg3.wiki/wiki/Patch_Notes).
+- Added in [Patch #7](../meta/patch-notes.md).
 
 ## Creatures with Invigorating Fanaticism
 
-- [Champion of Mahkloompah](https://bg3.wiki/wiki/Champion_of_Mahkloompah)
-- [Devotee of Mahkloompah](https://bg3.wiki/wiki/Devotee_of_Mahkloompah)
-- [Proselyte of Mahkloompah](https://bg3.wiki/wiki/Proselyte_of_Mahkloompah)
+- [Champion of Mahkloompah](../creatures/champion-of-mahkloompah.md)
+- [Devotee of Mahkloompah](../creatures/devotee-of-mahkloompah.md)
+- [Proselyte of Mahkloompah](../creatures/proselyte-of-mahkloompah.md)
 
 ## Brief preview
 
-[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](bleeding.md) upon hitting a target.

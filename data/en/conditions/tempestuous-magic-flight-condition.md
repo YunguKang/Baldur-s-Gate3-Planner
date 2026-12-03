@@ -24,18 +24,18 @@ uids:
 
 **Tempestuous Magic: Flight**
 
-- Can [Fly](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) as a bonus action.
+- Can [Fly](../features/actions/tempestuous-magic-flight.md) as a bonus action.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TEMPESTUOUS_MAGIC`
+[Stack ID](../core-rules/conditions.md): `TEMPESTUOUS_MAGIC`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight) (Bonus Action)**: Fly to a nearby spot without receiving [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks).
+- **[Tempestuous Magic: Flight](../features/actions/tempestuous-magic-flight.md) (Bonus Action)**: Fly to a nearby spot without receiving [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Sources of Tempestuous Magic: Flight
 
-- [Tempestuous Magic](https://bg3.wiki/wiki/Tempestuous_Magic)
+- [Tempestuous Magic](../features/passive/tempestuous-magic.md)

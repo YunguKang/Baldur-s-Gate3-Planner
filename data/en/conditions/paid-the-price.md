@@ -38,9 +38,9 @@ UID
 
 ## Sources of Paid the Price
 
-- Accept [Auntie Ethel's deal](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel) in Act 1, offering the player character's eye in an attempt to have their tadpole removed.
+- Accept [Auntie Ethel's deal](../quests/get-help-from-auntie-ethel.md) in Act 1, offering the player character's eye in an attempt to have their tadpole removed.
 
 ## Notes
 
 - This effect irrevocably changes the appearance of the chosen eye. It cannot be removed and its appearance cannot be changed with the [Magic Mirror](../world/magic-mirror.md).
-- Mutually exclusive with [Volo's Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)) and [Wyll's](../creatures/wyll.md) stone eye, the player character may only sacrifice one eye to highly suspicious surgeries.
+- Mutually exclusive with [Volo's Eye](../features/passive/volos-ersatz-eye-passive-feature.md) and [Wyll's](../creatures/wyll.md) stone eye, the player character may only sacrifice one eye to highly suspicious surgeries.

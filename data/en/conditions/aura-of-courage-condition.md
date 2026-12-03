@@ -25,7 +25,7 @@ uids:
 
 **Aura of Courage**
 
-- Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) within 3 m (10 ft) of the spellcaster.
+- Can't be [Frightened](technical/frightened-status-group.md) within 3 m (10 ft) of the spellcaster.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `AURA_OF_COURAGE_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_COURAGE`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_COURAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Aura of Courage
 
-- [Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage_(aura))
+- [Aura of Courage](aura-of-courage-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -57,8 +57,8 @@ AURA_OF_COURAGE
 
 | Condition | Effects |
 |---|---|
-| [Aura of Courage](https://bg3.wiki/wiki/Aura_of_Courage_(aura)) | • The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)). |
-| Aura of Courage | • Can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) within 3 m (10 ft) of the spellcaster. |
+| [Aura of Courage](aura-of-courage-aura.md) | • The paladin and any nearby allies can't be [Frightened](technical/frightened-status-group.md). |
+| Aura of Courage | • Can't be [Frightened](technical/frightened-status-group.md) within 3 m (10 ft) of the spellcaster. |
 
 ## Brief preview
 

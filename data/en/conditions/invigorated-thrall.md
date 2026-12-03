@@ -24,7 +24,7 @@ uids:
 
 **Invigorated Thrall**
 
-- Creatures created by [Invigorating Flame](https://bg3.wiki/wiki/Invigorating_Flame) will gain additional hit points based on summoner's wizard level and additional damage based on summoner's profiency bonus.
+- Creatures created by [Invigorating Flame](../spells/level-4/invigorating-flame.md) will gain additional hit points based on summoner's wizard level and additional damage based on summoner's profiency bonus.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `LOW_GREASEWIZARD_THRALL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UNDEADTHRALL_SUMMON`
+[Stack ID](../core-rules/conditions.md): `UNDEADTHRALL_SUMMON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Invigorated Thrall
 
-- [Invigorating Flame](https://bg3.wiki/wiki/Invigorating_Flame)
+- [Invigorating Flame](../spells/level-4/invigorating-flame.md)

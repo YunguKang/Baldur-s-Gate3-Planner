@@ -24,20 +24,20 @@ uids:
 
 **Undead Ward**
 
-- Affected entity is [Resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Slashing](https://bg3.wiki/wiki/Slashing), and [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Affected entity is [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MYRKULITES_UNDEAD_PRESENCE_BUFF`
+[Stack ID](../core-rules/conditions.md): `MAG_MYRKULITES_UNDEAD_PRESENCE_BUFF`
 
 ## Sources of Undead Ward
 
-- [Undead Ward Aura](https://bg3.wiki/wiki/Undead_Ward_Aura)
+- [Undead Ward Aura](undead-ward-aura.md)
 
 ## Creatures with Undead Ward
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Balthazar](../creatures/balthazar.md)
 
 ## Brief preview
 
-[Resistant](https://bg3.wiki/wiki/Resistant) to Bludgeoning, Slashing, and Piercing damage.
+[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.

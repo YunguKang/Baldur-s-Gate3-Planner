@@ -24,7 +24,7 @@ uids:
 
 **Selune's Blessing: Moonsnare**
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) halved.
+- [Movement speed](../core-rules/resources.md) halved.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ENEMY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ENEMY`
+[Stack ID](../core-rules/conditions.md): `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ENEMY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_DifficultTerrain](https://bg3.wiki/wiki/SG_DifficultTerrain)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
 
 ## Sources of Selune's Blessing: Moonsnare
 
-- [Moonmote](https://bg3.wiki/wiki/Moonmote)
+- [Moonmote](../spells/level-0/moonmote.md)

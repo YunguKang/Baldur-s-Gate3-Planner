@@ -23,7 +23,7 @@ uids:
 
 **Staggering Smite**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and can't take [reactions](https://bg3.wiki/wiki/Reaction).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md), and can't take [reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -31,12 +31,12 @@ UID
 
 `STAGGERING_SMITE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
-- Only blocks [Reactions](https://bg3.wiki/wiki/Resources#Reaction) that use the resource. Other [Reactions](https://bg3.wiki/wiki/Reactions) that don't cost the resource are unaffected.
+- Only blocks [Reactions](../core-rules/resources.md) that use the resource. Other [Reactions](../core-rules/reactions.md) that don't cost the resource are unaffected.
 
 ## Sources of Staggering Smite
 
-- [Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite)
+- [Staggering Smite](../spells/level-4/staggering-smite.md)

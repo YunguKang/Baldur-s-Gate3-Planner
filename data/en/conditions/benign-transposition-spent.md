@@ -24,7 +24,7 @@ uids:
 
 **Benign Transposition: Spent**
 
-- Affected entity has used its [Benign Transposition](https://bg3.wiki/wiki/Benign_Transposition:_Teleport) feature for the day. To replenish this feature, the entity must cast a Conjuration spell of Level 1 or higher.
+- Affected entity has used its [Benign Transposition](../features/actions/benign-transposition-teleport.md) feature for the day. To replenish this feature, the entity must cast a Conjuration spell of Level 1 or higher.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `BENIGN_TRANSPORT_USED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BENIGN_TRANSPORT_USED`
+[Stack ID](../core-rules/conditions.md): `BENIGN_TRANSPORT_USED`
 
 ## Sources of Benign Transposition: Spent
 
-- [Benign Transposition: Teleport](https://bg3.wiki/wiki/Benign_Transposition:_Teleport)
+- [Benign Transposition: Teleport](../features/actions/benign-transposition-teleport.md)

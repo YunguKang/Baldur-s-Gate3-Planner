@@ -25,7 +25,7 @@ uids:
 
 **Omen of Thunder**
 
-- If the affected entity is dealt 1 [Thunder](https://bg3.wiki/wiki/Thunder) damage, the owner of the hound will regain 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- If the affected entity is dealt 1 [Thunder](../core-rules/damage-types/thunder.md) damage, the owner of the hound will regain 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `OMEN_THUNDER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OMEN_THUNDER`
+[Stack ID](../core-rules/conditions.md): `OMEN_THUNDER`
 
 ## Sources of Omen of Thunder
 
-- [Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite)
+- [Ominous Bite](../features/actions/ominous-bite.md)

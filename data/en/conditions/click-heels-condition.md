@@ -25,8 +25,8 @@ uids:
 
 **Click Heels**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled.
-- Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity) against them.*[See: Bugs]*
+- [Movement Speed](../core-rules/resources.md) is doubled.
+- Enemies have [Disadvantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md) against them.*[See: Bugs]*
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `CLICK_HEELS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CLICK_HEELS`
+[Stack ID](../core-rules/conditions.md): `CLICK_HEELS`
 
 ## Bugs
 
-- This condition actually applies the [Disadvantage](https://bg3.wiki/wiki/Disadvantage) to the affected creature's [Reaction](https://bg3.wiki/wiki/Resources#Reaction) attacks, rather than reaction attacks targeting them.
+- This condition actually applies the [Disadvantage](../core-rules/advantage.md) to the affected creature's [Reaction](../core-rules/resources.md) attacks, rather than reaction attacks targeting them.
 
 ## Sources of Click Heels
 
-- [Click Heels](https://bg3.wiki/wiki/Click_Heels)
+- [Click Heels](../features/actions/click-heels.md)

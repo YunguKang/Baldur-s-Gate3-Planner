@@ -24,7 +24,7 @@ uids:
 
 **Evasive Footwork**
 
-Enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on melee attacks against the affected entity.
+Enemies have [Disadvantage](../core-rules/advantage.md) on melee attacks against the affected entity.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `EVASIVE_FOOTWORK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EVASIVE_FOOTWORK`
+[Stack ID](../core-rules/conditions.md): `EVASIVE_FOOTWORK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Evasive Footwork
 
-- [Evasive Footwork](https://bg3.wiki/wiki/Evasive_Footwork)
+- [Evasive Footwork](../features/actions/evasive-footwork.md)

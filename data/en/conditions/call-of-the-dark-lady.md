@@ -25,7 +25,7 @@ uids:
 
 **Call of the Dark Lady**
 
-- When it starts its turn in a Lightly or Heavily [Obscured](https://bg3.wiki/wiki/Obscurity) area, the affected entity takes 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic). Attacks made by the [Justiciar](https://bg3.wiki/wiki/Justiciar_Crusader) in its [Umbral Form](https://bg3.wiki/wiki/Umbral_Form) deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to the entity.
+- When it starts its turn in a Lightly or Heavily [Obscured](../core-rules/obscurity.md) area, the affected entity takes 1d4 [Necrotic](../core-rules/damage-types/necrotic.md). Attacks made by the [Justiciar](../creatures/justiciar-crusader.md) in its [Umbral Form](umbral-form.md) deal an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage to the entity.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `SHA_JUSTICIAR_CALLOFTHEDARK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHA_JUSTICIAR_CALLOFTHEDARK`
+[Stack ID](../core-rules/conditions.md): `SHA_JUSTICIAR_CALLOFTHEDARK`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Bugs
 
-- The description regarding the Justiciar is incorrect. Targets affected by Call of the Dark Lady take an additional 4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage when hit by Justiciar Crusaders in Umbral Form.
-- Only 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) is dealt to the affected creature each turn, and not 1d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) + 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) as stated in the damage tooltip.
+- The description regarding the Justiciar is incorrect. Targets affected by Call of the Dark Lady take an additional 4 [Necrotic](../core-rules/damage-types/necrotic.md) damage when hit by Justiciar Crusaders in Umbral Form.
+- Only 1d4 [Necrotic](../core-rules/damage-types/necrotic.md) is dealt to the affected creature each turn, and not 1d4 [Necrotic](../core-rules/damage-types/necrotic.md) + 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) as stated in the damage tooltip.
 
 ## Sources of Call of the Dark Lady
 
-- [Overwhelming Grief](https://bg3.wiki/wiki/Overwhelming_Grief)
+- [Overwhelming Grief](../spells/level-4/overwhelming-grief.md)

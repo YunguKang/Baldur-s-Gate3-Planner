@@ -25,7 +25,7 @@ uids:
 
 **Swift as Wind**
 
-- Your next weapon attack has [Advantage](https://bg3.wiki/wiki/Advantage). That attack deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force).
+- Your next weapon attack has [Advantage](../core-rules/advantage.md). That attack deals an additional 1d8 [Force](../core-rules/damage-types/force.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 `MAG_MONK_SWIFT_AS_THE_WIND`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MONK_SWIFT_AS_THE_WIND`
+[Stack ID](../core-rules/conditions.md): `MAG_MONK_SWIFT_AS_THE_WIND`
 
 ## Bugs
 
@@ -41,4 +41,4 @@ UID
 
 ## Sources of Swift as Wind
 
-- [Breezeswift Speed](https://bg3.wiki/wiki/Breezeswift_Speed)
+- [Breezeswift Speed](../features/passive/breezeswift-speed.md)

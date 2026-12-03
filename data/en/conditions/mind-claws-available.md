@@ -26,11 +26,11 @@ uids:
 
 # Mind-Claws Available
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Mind-Claws Available**
 
-- Inquisitor W'wargaz can use a Legendary Action to summon a [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath_(class_action)) twice in a round of combat after he or his allies are struck.
+- Inquisitor W'wargaz can use a Legendary Action to summon a [Mind-Claw of Tu'narath](../features/actions/mind-claw-of-tunarath-class-action.md) twice in a round of combat after he or his allies are struck.
 
 ## Technical details
 
@@ -40,9 +40,9 @@ UIDs
 
 `LEGENDARYACTION_CRE_GITHYANKIINQUISITOR_VLAAKITHSMINDSWORD_2`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_CRE_GITHYANKIINQUISITOR_VLAAKITHSMINDSWORD`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_CRE_GITHYANKIINQUISITOR_VLAAKITHSMINDSWORD`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Reaction: Mind-Claw of Tu'narath
 
@@ -54,7 +54,7 @@ Summon a vestigal echo of Vlaakith's ire as a wicked psionic blade.
 
 ## Creatures with Mind-Claws Available
 
-- [W'wargaz](https://bg3.wiki/wiki/W%27wargaz)
+- [W'wargaz](../creatures/wwargaz.md)
 
 ## Brief preview
 

@@ -33,4 +33,4 @@ UID
 
 ## Sources of Recharging
 
-- Gained by [Grenade Impeller](https://bg3.wiki/wiki/Grenade_Impeller), [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) and [Deranged Force Curtain](https://bg3.wiki/wiki/Deranged_Force_Curtain) after their active combat turn.
+- Gained by [Grenade Impeller](../world/grenade-impeller.md), [Micromodron Force Curtain](../world/micromodron-force-curtain.md) and [Deranged Force Curtain](../world/deranged-force-curtain.md) after their active combat turn.

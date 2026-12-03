@@ -22,7 +22,7 @@ uids:
 
 # Resistant to Fire Damage
 
-> Not to be confused with [Resistant to Fire Damage (Creation's Echo)](https://bg3.wiki/wiki/Resistant_to_Fire_Damage_(Creation%27s_Echo))
+> Not to be confused with [Resistant to Fire Damage (Creation's Echo)](resistant-to-fire-damage-creations-echo.md)
 
 **Resistant to Fire Damage**
 
@@ -34,12 +34,12 @@ UID
 
 `TWN_DISTILLERY_RESISTANCE_FIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_RESISTANCE_FIRE`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_RESISTANCE_FIRE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Resistant to Fire Damage
 
-- [Fire Resistance Aura](https://bg3.wiki/wiki/Fire_Resistance_Aura)
+- [Fire Resistance Aura](fire-resistance-aura.md)

@@ -44,75 +44,75 @@ Orpheus' transformation condition
 
 Karlach's transformation condition
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MINDFLAYERFORM`
+[Stack ID](../core-rules/conditions.md): `MINDFLAYERFORM`
 
 ## Passive: Ability Drain
 
-[Ability Drain](https://bg3.wiki/wiki/Ability_Drain)
+[Ability Drain](../features/illithid-powers/ability-drain.md)
 
-Once per turn, when you make an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), the attack reduces that target's corresponding [Ability](https://bg3.wiki/wiki/Ability) by 1. The reduced ability score cannot be decreased lower than 1.
+Once per turn, when you make an [Attack Roll](../core-rules/attacks.md), the attack reduces that target's corresponding [Ability](../core-rules/abilities.md) by 1. The reduced ability score cannot be decreased lower than 1.
 
 The Ability that is reduced is the same as the one used to make the Attack Roll.
 
-For melee weapons, this is usually [Strength](https://bg3.wiki/wiki/Strength), for ranged weapons usually [Dexterity](https://bg3.wiki/wiki/Dexterity), and for spells usually your [Spellcasting Ability](https://bg3.wiki/wiki/Spellcasting_Ability).
+For melee weapons, this is usually [Strength](../core-rules/abilities/strength.md), for ranged weapons usually [Dexterity](../core-rules/abilities/dexterity.md), and for spells usually your [Spellcasting Ability](https://bg3.wiki/wiki/Spellcasting_Ability).
 
 - Recharge: Per turn
 
 ## Passive: Charm
 
-[Charm](https://bg3.wiki/wiki/Charm)
+[Charm](../features/passive/charm.md)
 
-Channel the dark allure of the tadpole to [Charm](https://bg3.wiki/wiki/Charmed) an enemy that attacks you, preventing them from attacking you until their next turn.
+Channel the dark allure of the tadpole to [Charm](charmed.md) an enemy that attacks you, preventing them from attacking you until their next turn.
 
 ## Passive: Cull the Weak
 
-[Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak)
+[Cull the Weak](../features/illithid-powers/cull-the-weak.md)
 
-When you bring a creature down to fewer hit points than your number of evolved illithid powers, it dies and all nearby creatures take 1~4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+When you bring a creature down to fewer hit points than your number of evolved illithid powers, it dies and all nearby creatures take 1~4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 - Toggleable
 
 ## Passive: Favourable Beginnings
 
-[Favourable Beginnings](https://bg3.wiki/wiki/Favourable_Beginnings)
+[Favourable Beginnings](../features/illithid-powers/favourable-beginnings.md)
 
-The first [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) or [Ability Check](https://bg3.wiki/wiki/Ability_Check) you make against any target gains a bonus equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+The first [Attack Roll](../core-rules/attacks.md) or [Ability Check](../core-rules/abilities.md) you make against any target gains a bonus equal to your [Proficiency Bonus](../core-rules/proficiency.md).
 
 ## Passive: Luck of the Far Realms
 
-[Luck of the Far Realms](https://bg3.wiki/wiki/Luck_of_the_Far_Realms)
+[Luck of the Far Realms](../features/illithid-powers/luck-of-the-far-realms.md)
 
-Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest), you can change a successful [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) against a foe into a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Once per [Long Rest](../core-rules/resting.md), you can change a successful [Attack Roll](../core-rules/attacks.md) against a foe into a [Critical Hit](../core-rules/critical-hit.md).
 
 ## Passive: Permanent Mind Sanctuary
 
-[Permanent Mind Sanctuary](https://bg3.wiki/wiki/Permanent_Mind_Sanctuary)
+[Permanent Mind Sanctuary](../features/illithid-powers/permanent-mind-sanctuary.md)
 
 You can use actions and bonus actions interchangeably.
 
 ## Passive: Psionic Backlash
 
-[Psionic Backlash](https://bg3.wiki/wiki/Psionic_Backlash)
+[Psionic Backlash](../features/illithid-powers/psionic-backlash.md)
 
 When an enemy within 9 m (30 ft) casts a spell, you can use your reaction to inflict 1d4 Psychic damage to the caster per the spell's level.
 
 ## Passive: Psionic Dominance
 
-[Psionic Dominance](https://bg3.wiki/wiki/Psionic_Dominance)
+[Psionic Dominance](../features/illithid-powers/psionic-dominance.md)
 
-When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus), you can use your reaction to nullify the spell.
+When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](../core-rules/proficiency.md), you can use your reaction to nullify the spell.
 
 ## Condition: Permanent Mind Sanctuary
 
-**[Permanent Mind Sanctuary](https://bg3.wiki/wiki/Permanent_Mind_Sanctuary_(condition))**
+**[Permanent Mind Sanctuary](permanent-mind-sanctuary-condition.md)**
 
 - While in combat, Mind Flayers can use actions and bonus actions interchangeably.
 
 ## Sources of Mind Flayer Form
 
-- [Ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis)
+- [Ceremorphosis](../features/actions/ceremorphosis.md)
 
 ## Creatures with Mind Flayer Form
 
-- [Full-illithid](https://bg3.wiki/wiki/Full-illithid)
-- [Orpheus](https://bg3.wiki/wiki/Orpheus)
+- [Full-illithid](../races/full-illithid.md)
+- [Orpheus](../creatures/orpheus.md)

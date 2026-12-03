@@ -23,11 +23,11 @@ uids:
 
 # Legendary Action: Wretched Growth (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Wretched Growth**
 
-- If a creature ends its turn within 5 m (17 ft) of the Shambling Mound, it will take 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) will grow at its feet, possibly [Entangling](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) it.
+- If a creature ends its turn within 5 m (17 ft) of the Shambling Mound, it will take 3d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage and [Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md) will grow at its feet, possibly [Entangling](shadow-cursed-vines-condition.md) it.
 
 ## Technical details
 
@@ -35,21 +35,21 @@ UID
 
 `SCL_SHAMBLINGMOUND_ENTANGLE_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SCL_SHAMBLINGMOUND_ENTANGLE_AURA`
+[Stack ID](../core-rules/conditions.md): `SCL_SHAMBLINGMOUND_ENTANGLE_AURA`
 
 ## Condition: Wretched Growth
 
-**[Wretched Growth](https://bg3.wiki/wiki/Wretched_Growth)**
+**[Wretched Growth](wretched-growth.md)**
 
 Radius: 5 m (17 ft)
 
-- Affected entity will take 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and possibly become [Entangled](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) by [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) if it ends its turn within 5 m (17 ft) of the Shambling Mound.
-- On a successful [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 16 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), the [Necrotic](https://bg3.wiki/wiki/Necrotic) damage is halved.
+- Affected entity will take 3d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage and possibly become [Entangled](shadow-cursed-vines-condition.md) by [Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md) if it ends its turn within 5 m (17 ft) of the Shambling Mound.
+- On a successful [DC](../core-rules/dice-rolls.md) 16 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md), the [Necrotic](../core-rules/damage-types/necrotic.md) damage is halved.
 
 ## Notes
 
-- This is the condition provided by the passive [Legendary Action: Wretched Growth](https://bg3.wiki/wiki/Legendary_Action:_Wretched_Growth), not to be confused with the condition it inflicts on the victim, [Wretched Growth](https://bg3.wiki/wiki/Wretched_Growth).
+- This is the condition provided by the passive [Legendary Action: Wretched Growth](../features/passive/legendary-action-wretched-growth.md), not to be confused with the condition it inflicts on the victim, [Wretched Growth](wretched-growth.md).
 
 ## Sources of Legendary Action: Wretched Growth
 
-- [Legendary Action: Wretched Growth](https://bg3.wiki/wiki/Legendary_Action:_Wretched_Growth)
+- [Legendary Action: Wretched Growth](../features/passive/legendary-action-wretched-growth.md)

@@ -24,7 +24,7 @@ uids:
 
 **Brain-Starved**
 
-- The Creature's [Ability Scores](https://bg3.wiki/wiki/Ability_Scores) are reduced by 10 while wracked with a ravening hunger for brain matter.
+- The Creature's [Ability Scores](../core-rules/abilities.md) are reduced by 10 while wracked with a ravening hunger for brain matter.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `WYR_WINDMILL_MINDFLAYER_WEAK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_WINDMILL_MINDFLAYER_WEAK`
+[Stack ID](../core-rules/conditions.md): `WYR_WINDMILL_MINDFLAYER_WEAK`
 
 ## Creatures with Brain-Starved
 
-- [Mind Flayer (windmill)](https://bg3.wiki/wiki/Mind_Flayer_(windmill))
+- [Mind Flayer (windmill)](../creatures/mind-flayer-windmill.md)
 
 ## Brief preview
 
-[Ability Scores](https://bg3.wiki/wiki/Ability_Scores) are reduced by 10 while wracked with a ravening hunger for brain matter.
+[Ability Scores](../core-rules/abilities.md) are reduced by 10 while wracked with a ravening hunger for brain matter.

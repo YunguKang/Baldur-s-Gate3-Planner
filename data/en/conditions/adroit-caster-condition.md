@@ -24,7 +24,7 @@ uids:
 
 **Adroit Caster**
 
-- [Cantrips](https://bg3.wiki/wiki/Cantrip) targeting foes and allies can target an additional creature. The same target can be chosen twice.
+- [Cantrips](../spells/lists/list-of-cantrips.md) targeting foes and allies can target an additional creature. The same target can be chosen twice.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_EXTENDED_TARGET_CANTRIPS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_EXTENDED_TARGET_CANTRIPS`
+[Stack ID](../core-rules/conditions.md): `MAG_EXTENDED_TARGET_CANTRIPS`
 
 ## Sources of Adroit Caster
 
-- [Adroit Caster](https://bg3.wiki/wiki/Adroit_Caster)
+- [Adroit Caster](../features/passive/adroit-caster.md)

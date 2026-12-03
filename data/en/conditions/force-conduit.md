@@ -58,5 +58,5 @@ UID
 ## Sources of Force Conduit
 
 - [Force Absorption](../features/passive/force-absorption.md)
-- [Shield Conduit](https://bg3.wiki/wiki/Shield_Conduit)
+- [Shield Conduit](../features/passive/shield-conduit.md)
 - [Skinburster Force](../features/passive/skinburster-force.md)

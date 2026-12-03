@@ -23,10 +23,10 @@ uids:
 
 **Hypnotised**
 
-- Can't [Move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Removed by taking damage, being [Shoved](https://bg3.wiki/wiki/Shove), or [Helped](https://bg3.wiki/wiki/Help).
+- Can't [Move](../core-rules/resources.md) or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
+- Removed by taking damage, being [Shoved](../features/actions/shove.md), or [Helped](../features/actions/help.md).
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md), [Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -34,11 +34,11 @@ UID
 
 `HYPNOTIC_PATTERN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Hypnotised
 
-- [Scroll of Hypnotic Pattern](https://bg3.wiki/wiki/Scroll_of_Hypnotic_Pattern)
-- [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern)
+- [Scroll of Hypnotic Pattern](../items/consumables/scroll-of-hypnotic-pattern.md)
+- [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md)

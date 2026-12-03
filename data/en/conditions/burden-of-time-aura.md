@@ -24,7 +24,7 @@ uids:
 
 **Burden of Time Aura**
 
-- [Beasts](https://bg3.wiki/wiki/Beast) and [Humanoids](https://bg3.wiki/wiki/Humanoid) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
+- [Beasts](../creatures/beast.md) and [Humanoids](../races/humanoid.md) have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) while within 3 m (10 ft) of this creature. [Elves](https://bg3.wiki/wiki/Elves) are unaffected by this temporal magic.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `BURDEN_OF_TIME_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BURDEN_OF_TIME_AURA`
+[Stack ID](../core-rules/conditions.md): `BURDEN_OF_TIME_AURA`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Condition: Burden of Time
 
-**[Burden of Time](https://bg3.wiki/wiki/Burden_of_Time)**
+**[Burden of Time](burden-of-time.md)**
 
 Radius: 3 m (10 ft)
 
-- A nearby [shadar-kai](https://bg3.wiki/wiki/Shadar-kai) is imposing [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this creature's [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- A nearby [shadar-kai](../races/shadar-kai.md) is imposing [Disadvantage](../core-rules/advantage.md) on this creature's [Saving Throws](../core-rules/saving-throws.md).
 
 ## Creatures with Burden of Time Aura
 
-- [He Who Was](https://bg3.wiki/wiki/He_Who_Was)
+- [He Who Was](../creatures/he-who-was.md)

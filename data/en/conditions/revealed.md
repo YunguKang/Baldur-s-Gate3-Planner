@@ -24,7 +24,7 @@ uids:
 
 **Revealed**
 
-Affected entity lost its [Invisibility](https://bg3.wiki/wiki/Invisible) due to the effects of [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)).
+Affected entity lost its [Invisibility](invisible.md) due to the effects of [See Invisibility](see-invisibility-condition.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `SEE_INVISIBILITY_REVEAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SEE_INVISIBILITY_REVEAL`
+[Stack ID](../core-rules/conditions.md): `SEE_INVISIBILITY_REVEAL`
 
 ## Sources of Revealed
 
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility)
-- [See Invisibility (class action)](https://bg3.wiki/wiki/See_Invisibility_(class_action))
-- [Seeker Matrix](https://bg3.wiki/wiki/Seeker_Matrix)
+- [See Invisibility](../spells/level-2/see-invisibility.md)
+- [See Invisibility (class action)](../features/actions/see-invisibility-class-action.md)
+- [Seeker Matrix](../features/actions/seeker-matrix.md)

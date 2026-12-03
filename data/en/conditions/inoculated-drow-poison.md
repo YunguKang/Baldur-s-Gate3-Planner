@@ -24,7 +24,7 @@ uids:
 
 **Inoculated: Drow Poison**
 
-- You succeeded on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against [Drow Poison](https://bg3.wiki/wiki/Stricken_with_Drow_Poison) and can't be affected by it.
+- You succeeded on a [Saving Throw](../core-rules/saving-throws.md) against [Drow Poison](stricken-with-drow-poison.md) and can't be affected by it.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `POISON_DROW_IMMUNE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_DROW_IMMUNE`
+[Stack ID](../core-rules/conditions.md): `POISON_DROW_IMMUNE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Inoculated: Drow Poison
 
-- [Coated in Drow Poison](https://bg3.wiki/wiki/Coated_in_Drow_Poison)
+- [Coated in Drow Poison](coated-in-drow-poison.md)

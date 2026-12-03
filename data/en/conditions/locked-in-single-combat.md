@@ -33,4 +33,4 @@ UID
 
 ## Sources of Locked in Single Combat
 
-- Applies to [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) and her paramour when they engage in a romantic duel.
+- Applies to [Lae'zel](../creatures/laezel.md) and her paramour when they engage in a romantic duel.

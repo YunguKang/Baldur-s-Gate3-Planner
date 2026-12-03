@@ -31,8 +31,8 @@ UID
 
 `HAG_CORPSEROOT`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Tied Down
 
-- Applied to [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) when found inside his casket.
+- Applied to [Connor Vinderblad](../creatures/connor-vinderblad.md) when found inside his casket.

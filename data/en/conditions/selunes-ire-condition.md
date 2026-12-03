@@ -25,7 +25,7 @@ uids:
 
 **Selûne's Ire**
 
-- As a reaction, the Sliver can deal 12d12 [Radiant](https://bg3.wiki/wiki/Radiant) damage to an attacker. It can use [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Ire_(spell)) again after its next turn.
+- As a reaction, the Sliver can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) damage to an attacker. It can use [Selûne's Ire](../spells/level-5/selunes-ire-spell.md) again after its next turn.
 
 ## Technical details
 
@@ -33,30 +33,30 @@ UID
 
 `LOW_RAMAZITHSTOWER_DEVA_RETRIBUTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAMAZITHSTOWER_DEVA_RETRIBUTION`
+[Stack ID](../core-rules/conditions.md): `LOW_RAMAZITHSTOWER_DEVA_RETRIBUTION`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [ExcludeFromPortraitRendering](https://bg3.wiki/wiki/Status_properties/ExcludeFromPortraitRendering)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [ExcludeFromPortraitRendering](technical/status-properties-excludefromportraitrendering.md)
 
 ## Reaction: Interposing Protector
 
-[Interposing Protector](https://bg3.wiki/wiki/Interposing_Protector) (Reaction)
+[Interposing Protector](../features/actions/interposing-protector.md) (Reaction)
 
-Strike back with [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Ire_(spell)) at an attacker with holy righteousness.
+Strike back with [Selûne's Ire](../spells/level-5/selunes-ire-spell.md) at an attacker with holy righteousness.
 
 - UID `Interrupt_LOW_RamazithsTower_Deva_Flame`
 
 ## Sources of Selûne's Ire
 
-- [Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Ire)
+- [Selûne's Ire](../features/passive/selunes-ire.md)
 
 ## Creatures with Selûne's Ire
 
-- [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+- [Moonlight Sliver](../creatures/moonlight-sliver.md)
 
 ## Brief preview
 
-Can deal 12d12 [Radiant](https://bg3.wiki/wiki/Radiant) as a [reaction](https://bg3.wiki/wiki/Reaction) to an attacker.
+Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.

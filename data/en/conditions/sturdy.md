@@ -21,7 +21,7 @@ uids:
 
 # Sturdy
 
-> See also: [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness) and [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness)
+> See also: [Medium Toughness](medium-toughness.md) and [Greater Toughness](greater-toughness.md)
 
 **Sturdy**
 
@@ -33,38 +33,38 @@ UID
 
 `DEBRIS_THRESHOLD_LESSER`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- The damage threshold is evaluated for each individual hit. An attack with [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) where each missile deals its maximum of 5 [force](https://bg3.wiki/wiki/Force) will never deal any damage to an object or creature with this condition, even if the sum total exceeds the threshold.
+- The damage threshold is evaluated for each individual hit. An attack with [Magic Missile](../spells/level-1/magic-missile.md) where each missile deals its maximum of 5 [force](../core-rules/damage-types/force.md) will never deal any damage to an object or creature with this condition, even if the sum total exceeds the threshold.
 
 ## Sources of Sturdy
 
-- [Adventurer's Chest](https://bg3.wiki/wiki/Adventurer%27s_Chest)
-- [Bestowed Bounty](https://bg3.wiki/wiki/Bestowed_Bounty)
-- [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox)
-- [Cartilaginous Chest](https://bg3.wiki/wiki/Cartilaginous_Chest)
-- [Feast Supplies](https://bg3.wiki/wiki/Feast_Supplies)
-- [Grimy Chest](https://bg3.wiki/wiki/Grimy_Chest)
-- [Harper Stash](https://bg3.wiki/wiki/Harper_Stash)
-- [Moss-Covered Chest](https://bg3.wiki/wiki/Moss-Covered_Chest)
-- [Painted Chest](https://bg3.wiki/wiki/Painted_Chest)
-- [Rustic Chest](https://bg3.wiki/wiki/Rustic_Chest)
-- [Storage Box](https://bg3.wiki/wiki/Storage_Box)
-- [Traveller's Chest (small)](https://bg3.wiki/wiki/Traveller%27s_Chest_(small))
-- [Watertight Chest](https://bg3.wiki/wiki/Watertight_Chest)
-- [Wicker Chest](https://bg3.wiki/wiki/Wicker_Chest)
-- [Wooden Chest](https://bg3.wiki/wiki/Wooden_Chest)
+- [Adventurer's Chest](../items/other/adventurers-chest.md)
+- [Bestowed Bounty](../items/other/bestowed-bounty.md)
+- [Caravan Strongbox](../items/other/caravan-strongbox.md)
+- [Cartilaginous Chest](../items/other/cartilaginous-chest.md)
+- [Feast Supplies](../items/other/feast-supplies.md)
+- [Grimy Chest](../items/other/grimy-chest.md)
+- [Harper Stash](../items/other/harper-stash.md)
+- [Moss-Covered Chest](../items/other/moss-covered-chest.md)
+- [Painted Chest](../items/other/painted-chest.md)
+- [Rustic Chest](../items/other/rustic-chest.md)
+- [Storage Box](../items/other/storage-box.md)
+- [Traveller's Chest (small)](../items/other/travellers-chest-small.md)
+- [Watertight Chest](../items/other/watertight-chest.md)
+- [Wicker Chest](../items/other/wicker-chest.md)
+- [Wooden Chest](../items/other/wooden-chest.md)
 
 ## Creatures with Sturdy
 
-- [Arcane Turret](https://bg3.wiki/wiki/Arcane_Turret)
-- [Attuned Crystal](https://bg3.wiki/wiki/Attuned_Crystal)
-- [Blast Mine](https://bg3.wiki/wiki/Blast_Mine)
-- [Deranged Force Curtain](https://bg3.wiki/wiki/Deranged_Force_Curtain)
-- [Grenade Impeller](https://bg3.wiki/wiki/Grenade_Impeller)
-- [Incineration Caster](https://bg3.wiki/wiki/Incineration_Caster)
-- [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain)
-- [Peculiar Flower](https://bg3.wiki/wiki/Peculiar_Flower)
-- [Repulsion Mine](https://bg3.wiki/wiki/Repulsion_Mine)
+- [Arcane Turret](../creatures/arcane-turret.md)
+- [Attuned Crystal](../world/attuned-crystal.md)
+- [Blast Mine](../world/blast-mine.md)
+- [Deranged Force Curtain](../world/deranged-force-curtain.md)
+- [Grenade Impeller](../world/grenade-impeller.md)
+- [Incineration Caster](../world/incineration-caster.md)
+- [Micromodron Force Curtain](../world/micromodron-force-curtain.md)
+- [Peculiar Flower](../world/peculiar-flower.md)
+- [Repulsion Mine](../world/repulsion-mine.md)

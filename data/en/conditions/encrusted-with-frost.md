@@ -58,7 +58,7 @@ Duration: 2 turns
 
 ## Notes
 
-- [Markoheshkir's](../equipment/weapons/markoheshkir.md) Encrusted with Frost condition comes from the [Frost of Dark Winter](https://bg3.wiki/wiki/Frost_of_Dark_Winter) variant of [Kereska's Favour](../spells/level-4/kereskas-favour.md).
+- [Markoheshkir's](../equipment/weapons/markoheshkir.md) Encrusted with Frost condition comes from the [Frost of Dark Winter](../spells/level-4/frost-of-dark-winter.md) variant of [Kereska's Favour](../spells/level-4/kereskas-favour.md).
 - Testing as of Patch 7 confirms that the save is fixed DC 12, despite the combat log showing a variable DC calculation involving Proficiency and Spellcasting Ability Modifier bonuses.
 
 ## Bugs
@@ -67,8 +67,8 @@ Duration: 2 turns
 
 ## Sources of Encrusted with Frost
 
-- [Coated in Oil of Freezing](https://bg3.wiki/wiki/Coated_in_Oil_of_Freezing)
-- [Conduit of Kereska's Ice](https://bg3.wiki/wiki/Conduit_of_Kereska's_Ice)
+- [Coated in Oil of Freezing](coated-in-oil-of-freezing.md)
+- [Conduit of Kereska's Ice](conduit-of-kereskas-ice.md)
 - [Oil of Freezing](../items/consumables/oil-of-freezing.md)
 - [Coldbrim Chill](../features/passive/coldbrim-chill.md)
-- [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches_(passive_feature))
+- [Winter's Clutches](../features/passive/winters-clutches-passive-feature.md)

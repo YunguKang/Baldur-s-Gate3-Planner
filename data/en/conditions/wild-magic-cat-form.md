@@ -33,7 +33,7 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `WILDMAGIC_CAT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_RemoveOnRespec](technical/sg-removeonrespec.md), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
 ## Creature: Cat
 
@@ -43,7 +43,7 @@ uids:
 | Armour Class | Armour Class | 12 |
 | Size | Size | Tiny |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Cat)) (Action)**: Lash out with deadly claws.
+- **[Claws](../features/actions/claws-cat.md) (Action)**: Lash out with deadly claws.
 
 - **[Meow](../features/actions/meow.md) (Action)**: Attract the attention of nearby creatures to draw them closer to you.
 

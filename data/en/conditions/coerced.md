@@ -25,10 +25,10 @@ uids:
 
 **Coerced**
 
-- Forced to fight for Nere and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) each turn.
+- Forced to fight for Nere and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) each turn.
 - Ends upon taking any non-Psychic damage.
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -36,15 +36,15 @@ UID
 
 `UND_NERE_COERCION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DOWNED`
+[Stack ID](../core-rules/conditions.md): `DOWNED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -52,7 +52,7 @@ UID
 
 ## Sources of Coerced
 
-- [Wicked Coercion](https://bg3.wiki/wiki/Wicked_Coercion)
+- [Wicked Coercion](../spells/level-2/wicked-coercion.md)
 
 ## Conditions with the same stack ID
 
@@ -66,5 +66,5 @@ DOWNED
 
 | Condition | Effects |
 |---|---|
-| Coerced | • Forced to fight for Nere and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) each turn.<br>• Ends upon taking any non-Psychic damage. |
-| [Downed](https://bg3.wiki/wiki/Downed) | • If you reach 0 hit points, you fall Unconscious and must make [Death Saving Throws](https://bg3.wiki/wiki/Death_Saving_Throw). On 3 successes, you stop bleeding out and become Stable. On 3 failures, you [Die](https://bg3.wiki/wiki/Dead).<br>• Any damage you receive while unconscious counts as one failure.<br>• If you regain any [Hit Points](https://bg3.wiki/wiki/Hit_Points), the condition is removed. If an ally [helps](https://bg3.wiki/wiki/Help) you, you regain 1 hit point. |
+| Coerced | • Forced to fight for Nere and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) each turn.<br>• Ends upon taking any non-Psychic damage. |
+| [Downed](downed.md) | • If you reach 0 hit points, you fall Unconscious and must make [Death Saving Throws](../core-rules/death-saving-throw.md). On 3 successes, you stop bleeding out and become Stable. On 3 failures, you [Die](dead.md).<br>• Any damage you receive while unconscious counts as one failure.<br>• If you regain any [Hit Points](../core-rules/hit-points.md), the condition is removed. If an ally [helps](../features/actions/help.md) you, you regain 1 hit point. |

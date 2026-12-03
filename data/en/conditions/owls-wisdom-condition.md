@@ -24,7 +24,7 @@ uids:
 
 **Owl's Wisdom**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Advantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `OWLS_WISDOM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OWLS_WISDOM`
+[Stack ID](../core-rules/conditions.md): `OWLS_WISDOM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Owl's Wisdom
 
-- [Owl's Wisdom](https://bg3.wiki/wiki/Owl%27s_Wisdom)
+- [Owl's Wisdom](../spells/level-2/owls-wisdom.md)

@@ -24,7 +24,7 @@ uids:
 
 **Poison Resistance Aura**
 
-- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `TWN_DISTILLERY_AURA_POISON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_AURA_POISON`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_AURA_POISON`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Condition: Resistant to Poison Damage
 
-**[Resistant to Poison Damage](https://bg3.wiki/wiki/Resistant_to_Poison_Damage)**
+**[Resistant to Poison Damage](resistant-to-poison-damage.md)**
 
 Radius: 7 m (23 ft)
 
@@ -46,8 +46,8 @@ Radius: 7 m (23 ft)
 
 ## Sources of Poison Resistance Aura
 
-- [Dreamlike Aura: Poison](https://bg3.wiki/wiki/Dreamlike_Aura:_Poison)
+- [Dreamlike Aura: Poison](../features/passive/dreamlike-aura-poison.md)
 
 ## Creatures with Poison Resistance Aura
 
-- [Poison Hallucination (creature)](https://bg3.wiki/wiki/Poison_Hallucination_(creature))
+- [Poison Hallucination (creature)](../creatures/poison-hallucination-creature.md)

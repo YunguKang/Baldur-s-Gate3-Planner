@@ -29,22 +29,22 @@ uids:
 
 **Endless Rage**
 
-- Confers all the normal bonuses and resistances of the [Rage](https://bg3.wiki/wiki/Rage) variant of the [Barbarian](https://bg3.wiki/wiki/Barbarian)'s chosen subclass, plus:
-  - Deal an additional 1d4 [Physical](https://bg3.wiki/wiki/Physical) damage with weapon attacks (damage type inherited from equipped weapon)
-  - Suffer 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn
+- Confers all the normal bonuses and resistances of the [Rage](../features/actions/rage.md) variant of the [Barbarian](../classes/barbarian.md)'s chosen subclass, plus:
+  - Deal an additional 1d4 [Physical](../core-rules/damage.md) damage with weapon attacks (damage type inherited from equipped weapon)
+  - Suffer 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage per turn
 - Rage does not end until the Barbarian uses the **End Rage** Bonus Action or becomes incapacitated.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ENDLESS_RAGE`
+[Stack ID](../core-rules/conditions.md): `ENDLESS_RAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Endless Rage
 
-- [Endless Rage](https://bg3.wiki/wiki/Endless_Rage)
+- [Endless Rage](../features/actions/endless-rage.md)
 
 ## Conditions with the same stack ID
 
@@ -58,5 +58,5 @@ ENDLESS_RAGE
 
 | Condition | Effects |
 |---|---|
-| Endless Rage | • Confers all the normal bonuses and resistances of the [Rage](https://bg3.wiki/wiki/Rage) variant of the [Barbarian](https://bg3.wiki/wiki/Barbarian)'s chosen subclass, plus: • Deal an additional 1d4 [Physical](https://bg3.wiki/wiki/Physical) damage with weapon attacks (damage type inherited from equipped weapon)<br>• Suffer 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn<br>• Rage does not end until the Barbarian uses the **End Rage** Bonus Action or becomes incapacitated. |
-| [Overloaded With Synaptic Power](https://bg3.wiki/wiki/Overloaded_With_Synaptic_Power_(condition)) | • Affected entity deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage with its attacks, but also receives 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn. |
+| Endless Rage | • Confers all the normal bonuses and resistances of the [Rage](../features/actions/rage.md) variant of the [Barbarian](../classes/barbarian.md)'s chosen subclass, plus: • Deal an additional 1d4 [Physical](../core-rules/damage.md) damage with weapon attacks (damage type inherited from equipped weapon)<br>• Suffer 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage per turn<br>• Rage does not end until the Barbarian uses the **End Rage** Bonus Action or becomes incapacitated. |
+| [Overloaded With Synaptic Power](overloaded-with-synaptic-power-condition.md) | • Affected entity deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage with its attacks, but also receives 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage per turn. |

@@ -25,7 +25,7 @@ uids:
 
 **The Pain Maiden's Blessing**
 
-- Gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,16 +33,16 @@ UID
 
 `GOB_PAIN_PRIEST_DAGGER_BLESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLESS`
+[Stack ID](../core-rules/conditions.md): `BLESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of The Pain Maiden's Blessing
 
-- [The Pain Maiden's Blessing](https://bg3.wiki/wiki/The_Pain_Maiden%27s_Blessing)
-- [Blood Sacrifice](https://bg3.wiki/wiki/Blood_Sacrifice)
+- [The Pain Maiden's Blessing](../features/passive/the-pain-maidens-blessing.md)
+- [Blood Sacrifice](../features/actions/blood-sacrifice.md)
 
 ## Conditions with the same stack ID
 
@@ -56,7 +56,7 @@ BLESS
 
 | Condition | Effects |
 |---|---|
-| [Bless](https://bg3.wiki/wiki/Bless_(condition)) | • Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Lieges of the Underdark Blessing](https://bg3.wiki/wiki/Lieges_of_the_Underdark_Blessing) | • Gains a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Sweet Stone Features](https://bg3.wiki/wiki/Sweet_Stone_Features) | • Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). |
-| The Pain Maiden's Blessing | • Gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| [Bless](bless-condition.md) | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [Lieges of the Underdark Blessing](lieges-of-the-underdark-blessing.md) | • Gains a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [Sweet Stone Features](sweet-stone-features.md) | • Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| The Pain Maiden's Blessing | • Gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |

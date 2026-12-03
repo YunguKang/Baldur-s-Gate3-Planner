@@ -25,7 +25,7 @@ uids:
 
 **Soul Branding**
 
-- Creature's movement speed is increased by 1.5 m (5 ft), and its next weapon attack deals an additional 2d4 + 1 [Fire](https://bg3.wiki/wiki/Fire) damage. This condition ends upon landing a successful weapon attack.
+- Creature's movement speed is increased by 1.5 m (5 ft), and its next weapon attack deals an additional 2d4 + 1 [Fire](../core-rules/damage-types/fire.md) damage. This condition ends upon landing a successful weapon attack.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `GOB_DROWCOM_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GOB_DROWCOM_BUFF`
+[Stack ID](../core-rules/conditions.md): `GOB_DROWCOM_BUFF`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Bugs
 
 - The in-game tooltip states the effect provides a movement speed bonus of 1.5 m (5 ft), but it is actually 5 m (17 ft).
-- When applied to a weapon with the [Thrown](https://bg3.wiki/wiki/Thrown) property, the effect is not lost on hitting an enemy with a [Throw](https://bg3.wiki/wiki/Throw) attack, and remains for the full duration. The damage is still added.
+- When applied to a weapon with the [Thrown](../equipment/weapon-properties/thrown.md) property, the effect is not lost on hitting an enemy with a [Throw](../features/actions/throw.md) attack, and remains for the full duration. The damage is still added.
 
 ## Sources of Soul Branding
 
-- [Soul Branding](https://bg3.wiki/wiki/Soul_Branding)
+- [Soul Branding](../features/actions/soul-branding.md)

@@ -24,7 +24,7 @@ uids:
 
 **Ritual Drain: Yousen**
 
-- The creature gains 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) every turn while drawing on [Yousen's](https://bg3.wiki/wiki/Yousen) vitality.
+- The creature gains 3d8 [Hit Points](../core-rules/hit-points.md) every turn while drawing on [Yousen's](../creatures/yousen.md) vitality.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `LOW_CAZADORSPALACE_SPAWNBUFF_YOUSEN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_SPAWNBUFF_YOUSEN`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_SPAWNBUFF_YOUSEN`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Ritual Drain: Yousen
 
@@ -47,13 +47,13 @@ UID
 
 ## Notes
 
-- Occupying Yousen's ritual circle also grants one stack of [Ritual Sources](https://bg3.wiki/wiki/Ritual_Sources), depriving Cazador of it
-- Prior to [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this condition regained 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) instead.
+- Occupying Yousen's ritual circle also grants one stack of [Ritual Sources](ritual-sources.md), depriving Cazador of it
+- Prior to [Patch #7](../meta/patch-notes.md), this condition regained 2d8 [Hit Points](../core-rules/hit-points.md) instead.
 
 ## Creatures with Ritual Drain: Yousen
 
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Cazador Szarr](../creatures/cazador-szarr.md)
 
 ## Brief preview
 
-3d8 [Healing](https://bg3.wiki/wiki/Healing) per turn from draining [Yousen](https://bg3.wiki/wiki/Yousen).
+3d8 [Healing](../core-rules/healing.md) per turn from draining [Yousen](../creatures/yousen.md).

@@ -33,10 +33,10 @@ UID
 
 `PALADIN_OATH_BROKEN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PALADIN_OATH_BROKEN`
+[Stack ID](../core-rules/conditions.md): `PALADIN_OATH_BROKEN`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Oath Broken
 
-- Inflicted on a [Paladin](https://bg3.wiki/wiki/Paladin) who has [broken their Oath](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking).
+- Inflicted on a [Paladin](../classes/paladin.md) who has [broken their Oath](../classes/paladin.md).

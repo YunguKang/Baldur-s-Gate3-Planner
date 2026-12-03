@@ -24,15 +24,15 @@ wiki_categories:
 
 Not paying any attention to their surroundings.
 
-The distractor's allies have [Advantage](https://bg3.wiki/wiki/Advantage) on their next Attack Roll against the creature.
+The distractor's allies have [Advantage](../core-rules/advantage.md) on their next Attack Roll against the creature.
 
 ## Technical details
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Distracted
 
-- [Distracting Strike (Melee)](https://bg3.wiki/wiki/Distracting_Strike_(Melee))
-- [Distracting Strike (Ranged)](https://bg3.wiki/wiki/Distracting_Strike_(Ranged))
+- [Distracting Strike (Melee)](../features/actions/distracting-strike-melee.md)
+- [Distracting Strike (Ranged)](../features/actions/distracting-strike-ranged.md)

@@ -25,7 +25,7 @@ uids:
 
 # Restrained
 
-> This article is about the standard condition. For the condition applied to characters tied to chairs/tables, see [Restrained (chair)](https://bg3.wiki/wiki/Restrained_(chair)).
+> This article is about the standard condition. For the condition applied to characters tied to chairs/tables, see [Restrained (chair)](restrained-chair.md).
 
 **Restrained**
 
@@ -43,15 +43,15 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `RESTRAINED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Restrained
 
-- [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion's_Restraining_Curse)
-- [Whirlwind](https://bg3.wiki/wiki/Whirlwind_(condition))
-- [Launch Protocol: Bola](https://bg3.wiki/wiki/Launch_Protocol:_Bola)
+- [Mystic Carrion's Restraining Curse](mystic-carrions-restraining-curse.md)
+- [Whirlwind](whirlwind-condition.md)
+- [Launch Protocol: Bola](../features/actions/launch-protocol-bola.md)
 
 ## Conditions with the same stack ID
 
@@ -65,7 +65,7 @@ RESTRAINED
 
 | Condition | Effects |
 |---|---|
-| [Garrotted: Restrained](https://bg3.wiki/wiki/Garrotted:_Restrained) | • Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md) |
+| [Garrotted: Restrained](garrotted-restrained.md) | • Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md) |
 | Restrained | • Cannot move. [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's [Attack Rolls](../core-rules/attacks.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md) |
 
 ## Brief preview

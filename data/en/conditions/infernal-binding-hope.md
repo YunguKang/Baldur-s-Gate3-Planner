@@ -23,8 +23,8 @@ uids:
 
 **Infernal Binding**
 
-- Hope is [Immune](https://bg3.wiki/wiki/Immune) to all damage while imprisoned in the House of Hope.
-- Immune to [Banished](https://bg3.wiki/wiki/Banished).
+- Hope is [Immune](../core-rules/resistances.md) to all damage while imprisoned in the House of Hope.
+- Immune to [Banished](banished.md).
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 ## Notes
 
-- This condition can only be removed from [Hope](https://bg3.wiki/wiki/Hope) with [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer).
+- This condition can only be removed from [Hope](../creatures/hope.md) with [Orphic Hammer](../equipment/weapons/orphic-hammer.md).
 - The tooltip doesn't mention a hidden immunity to the Banished condition
 
 ## Creatures with Infernal Binding
 
-- [Hope](https://bg3.wiki/wiki/Hope)
+- [Hope](../creatures/hope.md)
 
 ## Brief preview
 
-Immune to all damage while imprisoned in the House of Hope. Immune to [Banished](https://bg3.wiki/wiki/Banished).
+Immune to all damage while imprisoned in the House of Hope. Immune to [Banished](banished.md).

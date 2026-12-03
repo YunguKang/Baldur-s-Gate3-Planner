@@ -24,7 +24,7 @@ uids:
 
 **Blurred**
 
-- Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature, unless they do not rely on sight or can see through illusions.
+- Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against this creature, unless they do not rely on sight or can see through illusions.
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `BLUR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLUR`
+[Stack ID](../core-rules/conditions.md): `BLUR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Blurred
 
-- [Scroll of Blur](https://bg3.wiki/wiki/Scroll_of_Blur)
-- [Hunter's Camouflage](https://bg3.wiki/wiki/Hunter%27s_Camouflage)
-- [Blur](https://bg3.wiki/wiki/Blur)
-- [Wild Magic: Blur](https://bg3.wiki/wiki/Wild_Magic:_Blur)
+- [Scroll of Blur](../items/consumables/scroll-of-blur.md)
+- [Hunter's Camouflage](../features/passive/hunters-camouflage.md)
+- [Blur](../spells/level-2/blur.md)
+- [Wild Magic: Blur](../features/actions/wild-magic-blur.md)
 
 ## Creatures with Blurred
 
-- [Aideen Ni Chuirc](https://bg3.wiki/wiki/Aideen_Ni_Chuirc)
+- [Aideen Ni Chuirc](../creatures/aideen-ni-chuirc.md)

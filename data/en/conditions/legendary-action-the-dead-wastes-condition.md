@@ -25,11 +25,11 @@ uids:
 
 # Legendary Action: The Dead Wastes (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: The Dead Wastes**
 
-- When a creature dies, Balthazar can create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) hit points and deals 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to living creatures at the start of their turns.
+- When a creature dies, Balthazar can create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](../core-rules/hit-points.md) hit points and deals 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage to living creatures at the start of their turns.
 
 ## Technical details
 
@@ -37,16 +37,16 @@ UID
 
 `LEGENDARYACTION_SHA_NECROMANCER_LANDOFTHEDEAD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_SHA_NECROMANCER_LANDOFTHEDEAD`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_SHA_NECROMANCER_LANDOFTHEDEAD`
 
 ## Reaction: The Dead Wastes
 
 The Dead Wastes
 
-[Open](https://bg3.wiki/wiki/The_Dead_Wastes) a necrotic rift from a new corpse that heals Undead 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) and deals 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to living creatures at the start of their turns.
+[Open](../spells/level-3/the-dead-wastes.md) a necrotic rift from a new corpse that heals Undead 4d6 [Hit Points](../core-rules/hit-points.md) and deals 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) to living creatures at the start of their turns.
 
 - UID `Interrupt_SHA_Necromancer_LandOfTheDead`
 
 ## Sources of Legendary Action: The Dead Wastes
 
-- [Legendary Action: The Dead Wastes](https://bg3.wiki/wiki/Legendary_Action:_The_Dead_Wastes)
+- [Legendary Action: The Dead Wastes](../features/passive/legendary-action-the-dead-wastes.md)

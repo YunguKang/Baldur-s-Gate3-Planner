@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Heartwrench (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Heartwrench**
 
-- Viconia can rend a target with a psychic barrage dealing 10d12 [Psychic](https://bg3.wiki/wiki/Psychic) after she or an ally is struck by a [Heartform Mapped](https://bg3.wiki/wiki/Heartform_Mapped) creature.
+- Viconia can rend a target with a psychic barrage dealing 10d12 [Psychic](../core-rules/damage-types/psychic.md) after she or an ally is struck by a [Heartform Mapped](heartform-mapped.md) creature.
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UID
 
 Heartwrench
 
-[Rend](https://bg3.wiki/wiki/Heartwrench) a target with a psychic barrage after you or an ally is struck by a [Heartform Mapped](https://bg3.wiki/wiki/Heartform_Mapped) creature.
+[Rend](../spells/level-4/heartwrench.md) a target with a psychic barrage after you or an ally is struck by a [Heartform Mapped](heartform-mapped.md) creature.
 
 - UID `Interrupt_LOW_Viconia_HeartWrench`
 
 ## Sources of Legendary Action: Heartwrench
 
-- [Legendary Action: Heartwrench](https://bg3.wiki/wiki/Legendary_Action:_Heartwrench)
+- [Legendary Action: Heartwrench](../features/passive/legendary-action-heartwrench.md)
 
 ## Creatures with Legendary Action: Heartwrench
 
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Viconia DeVir](../creatures/viconia-devir.md)

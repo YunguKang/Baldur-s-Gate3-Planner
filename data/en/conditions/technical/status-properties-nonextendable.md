@@ -21,8 +21,8 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Dash](https://bg3.wiki/wiki/Dash_(condition)) | • [Movement Speed](../../core-rules/resources.md) is doubled. |
-| [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition)) | • [Dash](../../features/actions/dash.md) available as a [Bonus Action](../../core-rules/resources.md). |
-| [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(source,_condition)) | • Can attack a second creature close to its first target. |
-| [Horde Breaker](https://bg3.wiki/wiki/Horde_Breaker_(target,_condition)) | • Creature is open to a follow-up attack. |
-| [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf's_Acid_Arrow_(condition)) | • Affected entity takes 2d4 [Acid](../../core-rules/damage-types/acid.md) damage at the end of their turn. |
+| [Dash](../dash-condition.md) | • [Movement Speed](../../core-rules/resources.md) is doubled. |
+| [Expeditious Retreat](../expeditious-retreat-condition.md) | • [Dash](../../features/actions/dash.md) available as a [Bonus Action](../../core-rules/resources.md). |
+| [Horde Breaker](../horde-breaker-source-condition.md) | • Can attack a second creature close to its first target. |
+| [Horde Breaker](../horde-breaker-target-condition.md) | • Creature is open to a follow-up attack. |
+| [Melf's Acid Arrow](../melfs-acid-arrow-condition.md) | • Affected entity takes 2d4 [Acid](../../core-rules/damage-types/acid.md) damage at the end of their turn. |

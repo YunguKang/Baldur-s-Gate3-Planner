@@ -25,7 +25,7 @@ uids:
 
 **Rolan's Mage Armour**
 
-- Grant a creature a rudimentary defensive boost, increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../core-rules/armour-class.md) by 2.
 
 ## Technical details
 
@@ -33,19 +33,19 @@ UID
 
 `LOW_ROLAN_MAGE_ARMOR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAGE_ARMOR`
+[Stack ID](../core-rules/conditions.md): `MAGE_ARMOR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
 ## Notes
 
-- Unlike the normal [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)) condition, this stacks with armour instead of setting a base Armour Class.
+- Unlike the normal [Mage Armour](mage-armour-condition.md) condition, this stacks with armour instead of setting a base Armour Class.
 
 ## Sources of Rolan's Mage Armour
 
-- [Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan%27s_Mage_Armour)
+- [Rolan's Mage Armour](../spells/level-1/rolans-mage-armour.md)
 
 ## Conditions with the same stack ID
 
@@ -59,9 +59,9 @@ MAGE_ARMOR
 
 | Condition | Effects |
 |---|---|
-| [Mage Armour](https://bg3.wiki/wiki/Mage_Armour_(condition)) | • Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13. |
-| Rolan's Mage Armour | • Grant a creature a rudimentary defensive boost, increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2. |
+| [Mage Armour](mage-armour-condition.md) | • Base [Armour Class](../core-rules/armour-class.md) is 13. |
+| Rolan's Mage Armour | • Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../core-rules/armour-class.md) by 2. |
 
 ## Brief preview
 
-Grant a creature a rudimentary defensive boost, increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../core-rules/armour-class.md) by 2.

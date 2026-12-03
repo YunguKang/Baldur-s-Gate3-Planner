@@ -30,24 +30,24 @@ The following passive features grant immunity to all conditions in this status g
 
 - [Advanced Unarmoured Movement](../../features/passive/advanced-unarmoured-movement.md)
 - [Land's Stride: Difficult Terrain](../../features/passive/lands-stride-difficult-terrain.md)
-- [Nature's Step](https://bg3.wiki/wiki/Nature's_Step)
+- [Nature's Step](../../features/passive/natures-step.md)
 
 The following conditions grant immunity to all conditions in this status group:
 
-- [Absorbed Essence: Illasera](https://bg3.wiki/wiki/Absorbed_Essence:_Illasera)
-- [Weavewalker](https://bg3.wiki/wiki/Weavewalker)
+- [Absorbed Essence: Illasera](../absorbed-essence-illasera.md)
+- [Weavewalker](../weavewalker.md)
 
 ## List of conditions in SG_DifficultTerrain
 
 | Condition | Effects |
 |---|---|
 | [Difficult Terrain](../difficult-terrain.md) | • [Movement Speed](../../core-rules/resources.md) halved |
-| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](../../core-rules/resources.md) halved. |
-| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](../../core-rules/resources.md) halved. |
-| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Deep Water](../difficult-terrain-deep-water.md) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Lava](../difficult-terrain-lava.md) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Difficult Terrain: Mud](../difficult-terrain-mud.md) | • [Movement speed](../../core-rules/resources.md) halved. |
 | [Difficult Terrain: Vines](../difficult-terrain-vines.md) | • [Movement speed](../../core-rules/resources.md) halved. |
-| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](../../core-rules/resources.md) halved. |
-| [Haunted Approach](https://bg3.wiki/wiki/Haunted_Approach) | • This creature's [Movement speed](../../core-rules/resources.md) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull) |
+| [Difficult Terrain: Web](../difficult-terrain-web.md) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Haunted Approach](../haunted-approach.md) | • This creature's [Movement speed](../../core-rules/resources.md) and jump distance is halved while within 3 m (10 ft) of a [Cursed Skull](../../world/cursed-skull.md) |
 | [Overgrown Foliage](../overgrown-foliage.md) | • Creatures move at quarter speed in the overgrown foliage. |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](../../core-rules/resources.md) is quartered. |
-| [Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune's_Blessing:_Moonsnare) | • [Movement speed](../../core-rules/resources.md) halved. |
+| [Plant Growth](../plant-growth-condition.md) | • The ground is covered with plants and weeds. [Movement Speed](../../core-rules/resources.md) is quartered. |
+| [Selune's Blessing: Moonsnare](../selunes-blessing-moonsnare.md) | • [Movement speed](../../core-rules/resources.md) halved. |

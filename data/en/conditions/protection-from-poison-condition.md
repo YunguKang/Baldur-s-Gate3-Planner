@@ -25,8 +25,8 @@ uids:
 **Protection from Poison**
 
 - All previous Poisonous effects afflicting the target are neutralized
-- Target gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being Poisoned
-- Target gains [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage
+- Target gains [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being Poisoned
+- Target gains [Resistance](../core-rules/damage.md) to [Poison](../core-rules/damage-types/poison.md) damage
 
 ## Technical details
 
@@ -34,10 +34,10 @@ UID
 
 `PROTECTION_FROM_POISON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROTECTION_FROM_POISON`
+[Stack ID](../core-rules/conditions.md): `PROTECTION_FROM_POISON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Protection from Poison
 
-- [Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison)
+- [Protection from Poison](../spells/level-2/protection-from-poison.md)

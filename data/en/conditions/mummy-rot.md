@@ -25,7 +25,7 @@ uids:
 
 - Your maximum hit points are reduced by 8. You cannot be healed.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 `CURSE_MUMMY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
 ## Notes
 
@@ -43,5 +43,5 @@ UID
 
 ## Sources of Mummy Rot
 
-- [Multiattack (Mummy)](https://bg3.wiki/wiki/Multiattack_(Mummy))
-- [Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist)
+- [Multiattack (Mummy)](../features/actions/multiattack-mummy.md)
+- [Rotting Fist](../features/actions/rotting-fist.md)

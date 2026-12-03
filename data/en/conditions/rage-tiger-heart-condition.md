@@ -25,10 +25,10 @@ uids:
 
 **Rage: Tiger Heart**
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance increased by 4.5 m (15 ft) and can use [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust).
+- [Jump](../features/actions/jump.md) distance increased by 4.5 m (15 ft) and can use [Tiger's Bloodlust](../features/actions/tigers-bloodlust.md).
 - Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.
-- Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).
-- Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells).
+- Also has [resistance](../core-rules/resistances.md) to [Physical](../core-rules/damage.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).
+- Cannot cast or concentrate on [spells](../spells/spells.md).
 
 Rage ends early if the barbarian hasn't attacked an enemy or taken damage since their last turn.
 
@@ -38,23 +38,23 @@ UID
 
 `RAGE_TOTEM_TIGER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RAGE`
+[Stack ID](../core-rules/conditions.md): `RAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [UnavailableInActiveRoll](https://bg3.wiki/wiki/Status_properties/UnavailableInActiveRoll)
+[More properties](../core-rules/conditions.md): [UnavailableInActiveRoll](technical/status-properties-unavailableinactiveroll.md)
 
 ## Grants:
 
-- **[End Rage](https://bg3.wiki/wiki/End_Rage) (Bonus Action)**: Use a bonus action to end your Rage.
+- **[End Rage](../features/actions/end-rage.md) (Bonus Action)**: Use a bonus action to end your Rage.
 
 ## Sources of Rage: Tiger Heart
 
-- [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart)
+- [Rage: Tiger Heart](../features/actions/rage-tiger-heart.md)
 
 ## Conditions with the same stack ID
 
@@ -68,11 +68,11 @@ RAGE
 
 | Condition | Effects |
 |---|---|
-| [Frenzied](https://bg3.wiki/wiki/Frenzied) | • Deal an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has Resistance to [physical damage](https://bg3.wiki/wiki/Damage_Types), and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells). |
-| [Rage](https://bg3.wiki/wiki/Rage_(condition)) | • Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, unarmed strikes, and while throwing objects.<br>• Has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [Spells](https://bg3.wiki/wiki/Spells). |
-| [Rage](https://bg3.wiki/wiki/Rage_(Boar,_condition)) | • Deals an additional 2 + 1d4 [Slashing](https://bg3.wiki/wiki/Slashing)*[[See Notes](https://bg3.wiki/wiki/Rage_(Boar,_condition)#Notes)]* damage with melee attacks.<br>• Is [Enlarged](https://bg3.wiki/wiki/Enlarged)*[[See Notes](https://bg3.wiki/wiki/Rage_(Boar,_condition)#Notes)]*.<br>• Has [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).<br>• Can use [Frenzied Strike (Boar)](https://bg3.wiki/wiki/Frenzied_Strike_(Boar)).<br>• Rage ends early if the boar didn't attack an enemy or take damage since its last turn. |
-| [Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart_(condition)) | • Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](https://bg3.wiki/wiki/Resistance) to all damage except [Psychic](https://bg3.wiki/wiki/Psychic) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells). |
-| [Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)) | • Can use [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)) as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), and foes have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells). |
-| [Rage: Elk Heart](https://bg3.wiki/wiki/Rage:_Elk_Heart_(condition)) | • [Movement speed](https://bg3.wiki/wiki/Movement_speed) increased by 4.5 m (15 ft) and can use [Primal Stampede](https://bg3.wiki/wiki/Primal_Stampede).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells). |
-| Rage: Tiger Heart | • [Jump](https://bg3.wiki/wiki/Jump) distance increased by 4.5 m (15 ft) and can use [Tiger's Bloodlust](https://bg3.wiki/wiki/Tiger%27s_Bloodlust).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells). |
-| [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) | • Can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl) and allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against enemies within 2 m (7 ft).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](https://bg3.wiki/wiki/Resistance) to [Physical](https://bg3.wiki/wiki/Physical) damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [checks](https://bg3.wiki/wiki/Ability_Check) and [saving throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Cannot cast or concentrate on [spells](https://bg3.wiki/wiki/Spells). |
+| [Frenzied](frenzied.md) | • Deal an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has Resistance to [physical damage](../core-rules/damage.md), and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [spells](../spells/spells.md). |
+| [Rage](rage-condition.md) | • Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, unarmed strikes, and while throwing objects.<br>• Has [resistance](../core-rules/resistances.md) to [Physical](../core-rules/damage.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [Spells](../spells/spells.md). |
+| [Rage](rage-boar-condition.md) | • Deals an additional 2 + 1d4 [Slashing](../core-rules/damage-types/slashing.md)*[[See Notes](rage-boar-condition.md)]* damage with melee attacks.<br>• Is [Enlarged](enlarged.md)*[[See Notes](rage-boar-condition.md)]*.<br>• Has [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).<br>• Can use [Frenzied Strike (Boar)](../features/actions/frenzied-strike-boar.md).<br>• Rage ends early if the boar didn't attack an enemy or take damage since its last turn. |
+| [Rage: Bear Heart](rage-bear-heart-condition.md) | • Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](../core-rules/resistances.md) to all damage except [Psychic](../core-rules/damage-types/psychic.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [spells](../spells/spells.md). |
+| [Rage: Eagle Heart](rage-eagle-heart-condition.md) | • Can use [Dash](../features/actions/dash-bonus-action.md) as a [Bonus Action](../core-rules/resources.md), and foes have [Disadvantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](../core-rules/resistances.md) to [Physical](../core-rules/damage.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [spells](../spells/spells.md). |
+| [Rage: Elk Heart](rage-elk-heart-condition.md) | • [Movement speed](../core-rules/resources.md) increased by 4.5 m (15 ft) and can use [Primal Stampede](../features/actions/primal-stampede.md).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](../core-rules/resistances.md) to [Physical](../core-rules/damage.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [spells](../spells/spells.md). |
+| Rage: Tiger Heart | • [Jump](../features/actions/jump.md) distance increased by 4.5 m (15 ft) and can use [Tiger's Bloodlust](../features/actions/tigers-bloodlust.md).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](../core-rules/resistances.md) to [Physical](../core-rules/damage.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [spells](../spells/spells.md). |
+| [Rage: Wolf Heart](rage-wolf-heart-condition.md) | • Can use [Inciting Howl](../features/actions/inciting-howl.md) and allies have [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against enemies within 2 m (7 ft).<br>• Deals an additional 2 (increased to 3 at level 9) damage with melee and improvised weapons, and when throwing objects.<br>• Also has [resistance](../core-rules/resistances.md) to [Physical](../core-rules/damage.md) damage, and [Advantage](../core-rules/advantage.md) on Strength [checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md).<br>• Cannot cast or concentrate on [spells](../spells/spells.md). |

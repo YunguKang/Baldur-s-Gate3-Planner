@@ -24,7 +24,7 @@ uids:
 
 **Lunar Protection**
 
-- You have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against spells - even when Wild-Shaped.
+- You have a +2 bonus to [Armour Class](../core-rules/armour-class.md) and [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against spells - even when Wild-Shaped.
 
 ## Technical details
 
@@ -32,7 +32,7 @@ UID
 
 `MAG_DRUID_WILDSHAPE_SPELL_RESISTANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DRUID_WILDSHAPE_SPELL_RESISTANCE`
+[Stack ID](../core-rules/conditions.md): `MAG_DRUID_WILDSHAPE_SPELL_RESISTANCE`
 
 ## Notes
 
@@ -40,4 +40,4 @@ UID
 
 ## Sources of Lunar Protection
 
-- [Lunar Bestial Fortitude](https://bg3.wiki/wiki/Lunar_Bestial_Fortitude)
+- [Lunar Bestial Fortitude](../features/passive/lunar-bestial-fortitude.md)

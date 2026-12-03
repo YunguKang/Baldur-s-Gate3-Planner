@@ -24,7 +24,7 @@ uids:
 
 **Incubating**
 
-Skeletal involucre will explode on its next turn, dealing 6~27 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and birthing a necromite.
+Skeletal involucre will explode on its next turn, dealing 6~27 [Necrotic](../core-rules/damage-types/necrotic.md) damage and birthing a necromite.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MOO_DEATHBLOOM_SPAWN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_DEATHBLOOM_SPAWN`
+[Stack ID](../core-rules/conditions.md): `MOO_DEATHBLOOM_SPAWN`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Sources of Incubating
 
-- [Incubate Death](https://bg3.wiki/wiki/Incubate_Death)
+- [Incubate Death](../features/actions/incubate-death.md)

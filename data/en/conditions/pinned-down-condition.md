@@ -24,7 +24,7 @@ uids:
 
 **Pinned Down**
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is reduced by 3 m (10 ft).
+- [Movement Speed](../core-rules/resources.md) is reduced by 3 m (10 ft).
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `PIN_DOWN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PIN_DOWN`
+[Stack ID](../core-rules/conditions.md): `PIN_DOWN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Pinned Down
 
-- [Debilitating Shot](https://bg3.wiki/wiki/Debilitating_Shot)
-- [Pin Down](https://bg3.wiki/wiki/Pin_Down)
+- [Debilitating Shot](../features/actions/debilitating-shot.md)
+- [Pin Down](../features/actions/pin-down.md)

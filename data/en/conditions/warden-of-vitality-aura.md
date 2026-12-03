@@ -24,30 +24,30 @@ uids:
 
 **Warden of Vitality**
 
-- Affected entity can use [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) to heal itself or nearby allies.
+- Affected entity can use [Restore Vitality](../spells/level-3/restore-vitality.md) to heal itself or nearby allies.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_VITALITY_AURA`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_VITALITY_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) (Bonus Action)**: Use a bonus action to heal yourself or a nearby ally.
+- **[Restore Vitality](../spells/level-3/restore-vitality.md) (Bonus Action)**: Use a bonus action to heal yourself or a nearby ally.
 
 ## Condition: Warden of Vitality
 
-**[Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality_(condition))**
+**[Warden of Vitality](warden-of-vitality-condition.md)**
 
 Radius: 9 m (30 ft)
 
-- Close enough to a friendly paladin to be healed with [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality).
+- Close enough to a friendly paladin to be healed with [Restore Vitality](../spells/level-3/restore-vitality.md).
 
 ## Sources of Warden of Vitality
 
-- [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality)
+- [Warden of Vitality](../spells/level-3/warden-of-vitality.md)
 
 ## Creatures with Warden of Vitality
 
-- [Zevlor](https://bg3.wiki/wiki/Zevlor)
+- [Zevlor](../creatures/zevlor.md)

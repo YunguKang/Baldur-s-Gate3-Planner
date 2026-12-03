@@ -24,10 +24,10 @@ uids:
 
 **Broken Promises**
 
-- [Strength](https://bg3.wiki/wiki/Strength) is increased by 2 until the next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- [Strength](../core-rules/abilities/strength.md) is increased by 2 until the next [Long Rest](../core-rules/resting.md).
 - Upon resting, Strength is indefinitely reduced by 1.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -37,12 +37,12 @@ UIDs
 
 `HAG_BROKEN_PROMISES_DRAWBACK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Notes
 
-Although the tooltip states the reduction is applied "after Long Rest", any method of removing the debuff, such as [Remove Curse](https://bg3.wiki/wiki/Remove_Curse), *immediately* activates the strength reduction. Although the reduction is stated to be indefinite, it can be removed by dying and using a [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify).
+Although the tooltip states the reduction is applied "after Long Rest", any method of removing the debuff, such as [Remove Curse](../spells/level-3/remove-curse.md), *immediately* activates the strength reduction. Although the reduction is stated to be indefinite, it can be removed by dying and using a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md).
 
 ## Sources of Broken Promises
 
-- [Broken Promises](https://bg3.wiki/wiki/Broken_Promises)
+- [Broken Promises](../items/consumables/broken-promises.md)

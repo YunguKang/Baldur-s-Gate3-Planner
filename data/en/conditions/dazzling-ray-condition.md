@@ -24,18 +24,18 @@ uids:
 
 **Dazzling Ray**
 
-- The affected creature can fire a [Dazzling Ray](https://bg3.wiki/wiki/Recast_Dazzling_Ray).
+- The affected creature can fire a [Dazzling Ray](../features/actions/recast-dazzling-ray.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_AUTOMATON_SUNBEAM_SHOT_OWNER`
+[Stack ID](../core-rules/conditions.md): `MAG_AUTOMATON_SUNBEAM_SHOT_OWNER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Recast Dazzling Ray](https://bg3.wiki/wiki/Recast_Dazzling_Ray) (Action)**: Unleash a beam of brilliant light that [Blinds](https://bg3.wiki/wiki/Blinded) all creatures in its path.
+- **[Recast Dazzling Ray](../features/actions/recast-dazzling-ray.md) (Action)**: Unleash a beam of brilliant light that [Blinds](blinded.md) all creatures in its path.
 
 ## Sources of Dazzling Ray
 
-- [Dazzling Ray](https://bg3.wiki/wiki/Dazzling_Ray)
+- [Dazzling Ray](../features/actions/dazzling-ray.md)

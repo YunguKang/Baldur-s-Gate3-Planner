@@ -28,7 +28,7 @@ This page is about content exclusive to [Honour mode](../core-rules/difficulty.m
 **Ptarian Pacifism**
 
 - Affected entity's Strength, Dexterity and Constitution scores have been reduced by 4.
-- It and nearby allies are [Pacified](https://bg3.wiki/wiki/Pacified_(Ptaris)). Unless the 50 [temporary hit points](../core-rules/hit-points.md) granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.
+- It and nearby allies are [Pacified](pacified-ptaris.md). Unless the 50 [temporary hit points](../core-rules/hit-points.md) granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.
 
 ## Technical details
 
@@ -40,7 +40,7 @@ UID
 
 ## Condition: Pacified (Ptaris)
 
-**[Pacified](https://bg3.wiki/wiki/Pacified_(Ptaris))**
+**[Pacified](pacified-ptaris.md)**
 
 Radius: 5 m (17 ft)
 
@@ -48,4 +48,4 @@ Radius: 5 m (17 ft)
 
 ## Sources of Ptarian Pacifism
 
-- [Pacify](https://bg3.wiki/wiki/Pacify)
+- [Pacify](../features/actions/pacify.md)

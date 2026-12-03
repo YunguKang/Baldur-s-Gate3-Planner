@@ -23,7 +23,7 @@ uids:
 
 # Threatened
 
-> This article is about the condition. For items that interact with it, see [Threatened set](https://bg3.wiki/wiki/Threatened_set).
+> This article is about the condition. For items that interact with it, see [Threatened set](../equipment/sets/threatened-set.md).
 
 **Threatened**
 
@@ -51,8 +51,8 @@ UID
 - The condition itself has no effect on attacks against the threatening enemy; the disadvantage only applies to ranged attacks against other creatures. If multiple enemies are in threatening range, then the Threatened creature will have disadvantage on ranged attacks against all creatures.
 - However, there is also a separate source of disadvantage ("Target is too close") when making a ranged attack from within 3 m (10 ft) of a target, meaning most creatures will have disadvantage on ranged attacks against a threatening creature.
   - This can be removed by [Crossbow Expert: Point-Blank](../features/passive/crossbow-expert-point-blank.md), making it possible to make crossbow attacks without disadvantage against an enemy at close range. This does not work, however, if one is Threatened by multiple creatures.
-  - Because of how the "Target is too close" effect is implemented, it is possible for a target to be within an aura with a range of 3 m (10 ft) (such as [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour))), while not being close enough to grant disadvantage on ranged attacks. This is because the effect measures the distance from the *centre* of the attacker to the target, while an aura accounts for the size of a creature's hitbox.
+  - Because of how the "Target is too close" effect is implemented, it is possible for a target to be within an aura with a range of 3 m (10 ft) (such as [Aura of Murder](aura-of-murder-bhaalist-armour.md)), while not being close enough to grant disadvantage on ranged attacks. This is because the effect measures the distance from the *centre* of the attacker to the target, while an aura accounts for the size of a creature's hitbox.
 
 ## Bugs
 
-- When attacking a very large target, like the [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon), multiple parts of it may threaten the attacker at once, as if surrounded by multiple enemies, causing all ranged attacks to have disadvantage. This makes [Crossbow Expert: Point-Blank](../features/passive/crossbow-expert-point-blank.md) useless against such targets.
+- When attacking a very large target, like the [Dominated Red Dragon](../creatures/dominated-red-dragon.md), multiple parts of it may threaten the attacker at once, as if surrounded by multiple enemies, causing all ranged attacks to have disadvantage. This makes [Crossbow Expert: Point-Blank](../features/passive/crossbow-expert-point-blank.md) useless against such targets.

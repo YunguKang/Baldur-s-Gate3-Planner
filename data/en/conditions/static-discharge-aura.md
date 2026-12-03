@@ -24,9 +24,9 @@ uids:
 
 **Static Discharge Aura**
 
-- All constructs near Bernard deal an additional 2d4 [Lightning](https://bg3.wiki/wiki/Lightning) to weapon attacks. All others take 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) each turn.
+- All constructs near Bernard deal an additional 2d4 [Lightning](../core-rules/damage-types/lightning.md) to weapon attacks. All others take 2d8 [Lightning](../core-rules/damage-types/lightning.md) each turn.
 
-- When the condition ends, Bernard is [Stunned](https://bg3.wiki/wiki/Stunned) for 2 turns.
+- When the condition ends, Bernard is [Stunned](stunned.md) for 2 turns.
 
 ## Technical details
 
@@ -34,32 +34,32 @@ UID
 
 `STATIC_DISCHARGE_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STATIC_DISCHARGE_AURA`
+[Stack ID](../core-rules/conditions.md): `STATIC_DISCHARGE_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Passive: Static Discharge
 
-[Static Discharge](https://bg3.wiki/wiki/Static_Discharge)
+[Static Discharge](../features/passive/static-discharge.md)
 
-Deal 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) to attackers if they are in the Static Discharge Aura.
+Deal 2d8 [Lightning](../core-rules/damage-types/lightning.md) to attackers if they are in the Static Discharge Aura.
 
 ## Condition: Static Discharge: Electroshock
 
-**[Static Discharge: Electroshock](https://bg3.wiki/wiki/Static_Discharge:_Electroshock)**
+**[Static Discharge: Electroshock](static-discharge-electroshock.md)**
 
 Radius: 6 m (20 ft)
 
-- Standing near a statically charged Bernard. Takes 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) each turn, can't take [reactions](https://bg3.wiki/wiki/Reaction) and will take an additional 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) if it attacks Bernard.
+- Standing near a statically charged Bernard. Takes 2d8 [Lightning](../core-rules/damage-types/lightning.md) each turn, can't take [reactions](../core-rules/resources.md) and will take an additional 2d8 [Lightning](../core-rules/damage-types/lightning.md) if it attacks Bernard.
 
 ## Condition: Static Discharge: Supercharge
 
-**[Static Discharge: Supercharge](https://bg3.wiki/wiki/Static_Discharge:_Supercharge)**
+**[Static Discharge: Supercharge](static-discharge-supercharge.md)**
 
 Radius: 6 m (20 ft)
 
-- Standing near a statically charged Bernard. Deals an additional 2d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+- Standing near a statically charged Bernard. Deals an additional 2d4 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Sources of Static Discharge Aura
 
-- [Static Overdrive](https://bg3.wiki/wiki/Static_Overdrive)
+- [Static Overdrive](../features/actions/static-overdrive.md)

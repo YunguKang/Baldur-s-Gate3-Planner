@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Blinding Ambush (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Blinding Ambush**
 
-- Once per round, Yurgir can strike a [Hunted](https://bg3.wiki/wiki/Hunted) creature when it attempts to attack or cast a spell, dealing 5d10 [Radiant](https://bg3.wiki/wiki/Radiant) damage and possibly [Blinding](https://bg3.wiki/wiki/Blinded) the target.
+- Once per round, Yurgir can strike a [Hunted](hunted.md) creature when it attempts to attack or cast a spell, dealing 5d10 [Radiant](../core-rules/damage-types/radiant.md) damage and possibly [Blinding](blinded.md) the target.
 
 ## Technical details
 
@@ -40,10 +40,10 @@ UID
 
 Blinding Ambush
 
-Try to [Blind](https://bg3.wiki/wiki/Blinded) and deal 5d10 [Radiant](https://bg3.wiki/wiki/Radiant) to a [Hunted](https://bg3.wiki/wiki/Hunted) creature when it attacks or casts a spell against you.
+Try to [Blind](blinded.md) and deal 5d10 [Radiant](../core-rules/damage-types/radiant.md) to a [Hunted](hunted.md) creature when it attacks or casts a spell against you.
 
 - UID `Interrupt_SHA_Orthon_BlindingPursuit_Melee`
 
 ## Sources of Legendary Action: Blinding Ambush
 
-- [Legendary Action: Blinding Ambush](https://bg3.wiki/wiki/Legendary_Action:_Blinding_Ambush)
+- [Legendary Action: Blinding Ambush](../features/passive/legendary-action-blinding-ambush.md)

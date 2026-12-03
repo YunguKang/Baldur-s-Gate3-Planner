@@ -24,7 +24,7 @@ uids:
 
 **Shredded Armour**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) has been reduced by 2.
+- [Armour Class](../core-rules/armour-class.md) has been reduced by 2.
 - Removed by healing.
 
 ## Technical details
@@ -33,12 +33,12 @@ UID
 
 `WEAKENED_ARMOR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WEAKENED_ARMOR`
+[Stack ID](../core-rules/conditions.md): `WEAKENED_ARMOR`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Shredded Armour
 
-- [Shred Armour](https://bg3.wiki/wiki/Shred_Armour)
+- [Shred Armour](../features/actions/shred-armour.md)

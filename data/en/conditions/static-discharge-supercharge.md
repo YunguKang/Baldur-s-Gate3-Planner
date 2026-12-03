@@ -24,7 +24,7 @@ uids:
 
 **Static Discharge: Supercharge**
 
-- Standing near a statically charged Bernard. Deals an additional 2d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+- Standing near a statically charged Bernard. Deals an additional 2d4 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 `STATIC_DISCHARGE_CONSTRUCT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STATIC_DISCHARGE_CONSTRUCT`
+[Stack ID](../core-rules/conditions.md): `STATIC_DISCHARGE_CONSTRUCT`
 
 ## Sources of Static Discharge: Supercharge
 
-- [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura)
-- [Static Overdrive](https://bg3.wiki/wiki/Static_Overdrive)
+- [Static Discharge Aura](static-discharge-aura.md)
+- [Static Overdrive](../features/actions/static-overdrive.md)

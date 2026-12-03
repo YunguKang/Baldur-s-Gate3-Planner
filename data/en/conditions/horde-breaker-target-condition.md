@@ -32,13 +32,13 @@ UID
 
 `HORDE_BREAKER_TARGET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HORDE_BREAKER_TARGET`
+[Stack ID](../core-rules/conditions.md): `HORDE_BREAKER_TARGET`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [NonExtendable](https://bg3.wiki/wiki/Status_properties/NonExtendable), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [NonExtendable](technical/status-properties-nonextendable.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Horde Breaker
 
-- [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee))
-- [Horde Breaker (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_(Ranged))
+- [Horde Breaker (Melee)](../features/actions/horde-breaker-melee.md)
+- [Horde Breaker (Ranged)](../features/actions/horde-breaker-ranged.md)

@@ -32,14 +32,14 @@ UID
 
 `LOW_MURDERTRIBUNAL_SOULOATH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_MURDERTRIBUNAL_SOULOATH`
+[Stack ID](../core-rules/conditions.md): `LOW_MURDERTRIBUNAL_SOULOATH`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [FreezeDuration](https://bg3.wiki/wiki/Status_properties/FreezeDuration), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [FreezeDuration](technical/status-properties-freezeduration.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Creatures with Soul Oath
 
-- [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
-- [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks)
-- [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches)
+- [That Which Guards](../creatures/that-which-guards.md)
+- [That Which Lurks](../creatures/that-which-lurks.md)
+- [That Which Watches](../creatures/that-which-watches.md)

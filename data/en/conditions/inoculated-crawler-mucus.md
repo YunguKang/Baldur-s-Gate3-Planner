@@ -24,7 +24,7 @@ uids:
 
 **Inoculated: Crawler Mucus**
 
-- You succeeded on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against [Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus) and can't be affected by it.
+- You succeeded on a [Saving Throw](../core-rules/saving-throws.md) against [Crawler Mucus](stricken-with-crawler-mucus.md) and can't be affected by it.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `POISON_CRAWLER_MUCUS_IMMUNE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_CRAWLER_MUCUS_IMMUNE`
+[Stack ID](../core-rules/conditions.md): `POISON_CRAWLER_MUCUS_IMMUNE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Inoculated: Crawler Mucus
 
-- [Coated in Crawler Mucus](https://bg3.wiki/wiki/Coated_in_Crawler_Mucus)
+- [Coated in Crawler Mucus](coated-in-crawler-mucus.md)

@@ -33,10 +33,10 @@ UID
 
 ## Grants:
 
-- **[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)**: The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+- **[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)**: The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
-- **[Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) (Action + Level 3 Spell Slot)**: Call forth spirits to protect you.
+- **[Spirit Guardians](../spells/level-3/spirit-guardians.md) (Action + Level 3 Spell Slot)**: Call forth spirits to protect you.
 
 ## Creatures with Retributive Justice
 
-- [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera)
+- [Echo of Illasera](../creatures/echo-of-illasera.md)

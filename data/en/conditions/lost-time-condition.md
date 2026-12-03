@@ -23,9 +23,9 @@ uids:
 
 **Lost Time**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 2. Can't take [reactions](https://bg3.wiki/wiki/Reactions).
+- [Armour Class](../core-rules/armour-class.md) is reduced by 2. Can't take [reactions](../core-rules/reactions.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `HAG_LOST_TIME`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Sources of Lost Time
 
-- [Lost Time](https://bg3.wiki/wiki/Lost_Time)
+- [Lost Time](../items/consumables/lost-time.md)

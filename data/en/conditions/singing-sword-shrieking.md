@@ -26,7 +26,7 @@ uids:
 
 **Singing Sword: Shrieking**
 
-- Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[See: Bugs]* [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and take an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[See: Bugs]* [Saving Throws](../core-rules/saving-throws.md) and [Attack Rolls](../core-rules/attacks.md) and take an additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Technical details
 
@@ -34,31 +34,31 @@ UID
 
 `MAG_HARPERS_SINGING_SWORD_SHRIEKING_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_SINGING_SWORD_SINGING_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_SINGING_SWORD_SINGING_AURA`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Singing Sword: Shriek
 
-**[Singing Sword: Shriek](https://bg3.wiki/wiki/Singing_Sword:_Shriek)**
+**[Singing Sword: Shriek](singing-sword-shriek.md)**
 
 Radius: 6 m (20 ft)
 
-- Affected entity has **1d4** penalty to all*[[See: Bugs](https://bg3.wiki/wiki/Singing_Sword:_Shriek#Bugs)]* [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). When it is damaged, it takes an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Affected entity has **1d4** penalty to all*[[See: Bugs](singing-sword-shriek.md)]* [Saving Throws](../core-rules/saving-throws.md) and [Attack Rolls](../core-rules/attacks.md). When it is damaged, it takes an additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Bugs
 
-- The in-game tooltip specifies that Shriek applies the penalty to mental [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) but it actually applies to all saving throws *and* attack rolls.
-- The 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage does not trigger items or effects which require thunder damage, such as [Hat of Storm Scion's Power](https://bg3.wiki/wiki/Hat_of_Storm_Scion%27s_Power), [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies), or [Prophecy: Thunderous Applause](https://bg3.wiki/wiki/Prophecy:_Thunderous_Applause) regardless of whether the character triggering the damage has the item/effect or is the character activating [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek). This is because the thunder damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger any such items or effect.
+- The in-game tooltip specifies that Shriek applies the penalty to mental [Saving Throws](../core-rules/saving-throws.md) but it actually applies to all saving throws *and* attack rolls.
+- The 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage does not trigger items or effects which require thunder damage, such as [Hat of Storm Scion's Power](../equipment/headwear/hat-of-storm-scions-power.md), [Gloves of Belligerent Skies](../equipment/handwear/gloves-of-belligerent-skies.md), or [Prophecy: Thunderous Applause](prophecy-thunderous-applause.md) regardless of whether the character triggering the damage has the item/effect or is the character activating [Phalar Aluve: Shriek](../features/actions/phalar-aluve-shriek.md). This is because the thunder damage dealt to the enemy is from a passive effect placed *on* the enemy, rather than originating from the attacker which is necessary to trigger any such items or effect.
   - This effect is changed in *Honour* difficulty, and functions as expected.
 
 ## Sources of Singing Sword: Shrieking
 
-- [Phalar Aluve: Shriek](https://bg3.wiki/wiki/Phalar_Aluve:_Shriek)
+- [Phalar Aluve: Shriek](../features/actions/phalar-aluve-shriek.md)
 
 ## Conditions with the same stack ID
 
@@ -72,5 +72,5 @@ MAG_HARPERS_SINGING_SWORD_SINGING_AURA
 
 | Condition | Effects |
 |---|---|
-| Singing Sword: Shrieking | • Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[See: Bugs]* [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and take an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
-| [Singing Sword: Singing](https://bg3.wiki/wiki/Singing_Sword:_Singing) | • All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| Singing Sword: Shrieking | • Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[See: Bugs]* [Saving Throws](../core-rules/saving-throws.md) and [Attack Rolls](../core-rules/attacks.md) and take an additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage. |
+| [Singing Sword: Singing](singing-sword-singing.md) | • All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |

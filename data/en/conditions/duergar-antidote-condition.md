@@ -24,14 +24,14 @@ uids:
 
 **Duergar Antidote**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being Poisoned and [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- Has [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being Poisoned and [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_INJUREDGNOME_DUERGARANTIDOTE`
+[Stack ID](../core-rules/conditions.md): `UND_INJUREDGNOME_DUERGARANTIDOTE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Duergar Antidote
 
-- [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote)
+- [Duergar Antidote](../items/consumables/duergar-antidote.md)

@@ -24,7 +24,7 @@ uids:
 
 **Feywild Sparks**
 
-- While [Tides of Chaos](https://bg3.wiki/wiki/Tides_of_Chaos_(condition)) is active, the affected entity will always trigger its [Wild Magic Surge](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)) when casting spells.
+- While [Tides of Chaos](tides-of-chaos-condition.md) is active, the affected entity will always trigger its [Wild Magic Surge](../features/passive/wild-magic-passive-feature.md) when casting spells.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_FEYWILD_SPARKS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FEYWILD_SPARKS`
+[Stack ID](../core-rules/conditions.md): `MAG_FEYWILD_SPARKS`
 
 ## Sources of Feywild Sparks
 
-- [Feywild Sparks](https://bg3.wiki/wiki/Feywild_Sparks)
+- [Feywild Sparks](../features/passive/feywild-sparks.md)

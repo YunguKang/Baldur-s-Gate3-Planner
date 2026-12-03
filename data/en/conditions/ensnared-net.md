@@ -22,13 +22,13 @@ uids:
 
 # Ensnared (Net)
 
-> This article is about the condition applied by the class action [Net](https://bg3.wiki/wiki/Net). For the condition applied by [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike), see [Ensnared (Ensnaring Strike)](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)). For the Ensnared condition applied by [Dryads](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)), see [Ensnared](https://bg3.wiki/wiki/Ensnared).
+> This article is about the condition applied by the class action [Net](../features/actions/net.md). For the condition applied by [Ensnaring Strike](../spells/level-1/ensnaring-strike.md), see [Ensnared (Ensnaring Strike)](ensnared-ensnaring-strike.md). For the Ensnared condition applied by [Dryads](../creatures/dryad-conjure-woodland-being.md), see [Ensnared](ensnared.md).
 
 **Ensnared**
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [Slashing](https://bg3.wiki/wiki/Slashing) and [Fire](https://bg3.wiki/wiki/Fire) damage remove the netting.
+- [Attack Rolls](../core-rules/attacks.md) against the affected entity have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and Dexterity [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
+- [Slashing](../core-rules/damage-types/slashing.md) and [Fire](../core-rules/damage-types/fire.md) damage remove the netting.
 
 ## Technical details
 
@@ -36,10 +36,10 @@ UID
 
 `NET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `NET`
+[Stack ID](../core-rules/conditions.md): `NET`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 ## Sources of Ensnared
 
-- [Net](https://bg3.wiki/wiki/Net)
+- [Net](../features/actions/net.md)

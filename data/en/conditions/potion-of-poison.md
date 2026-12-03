@@ -26,7 +26,7 @@ uids:
 
 **Potion of Poison**
 
-- Inflicts 3d6 [Poison](https://bg3.wiki/wiki/Poison) every turn until a successful [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Inflicts 3d6 [Poison](../core-rules/damage-types/poison.md) every turn until a successful [DC](../core-rules/dice-rolls.md) 13 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,14 +34,14 @@ UID
 
 `POTION_OF_POISON_DRINK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POTION_OF_POISON_DRINK`
+[Stack ID](../core-rules/conditions.md): `POTION_OF_POISON_DRINK`
 
 ## Condition: Poisoned (Suspicious Poison)
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned_(Suspicious_Poison))**
+**[Poisoned](poisoned-suspicious-poison.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 13)
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).

@@ -24,8 +24,8 @@ uids:
 
 **Crawling Gnaw**
 
-- Target is inflicted with zombie mucus. If the affected entity dies before the infection wears off, it will temporarily rise as a [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie).
-- Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](../core-rules/hit-points.md), and they have the condition [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie), causing them to take 1 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn.
+- Target is inflicted with zombie mucus. If the affected entity dies before the infection wears off, it will temporarily rise as a [Newborn Zombie](newborn-zombie.md).
+- Newborn Zombies are statistically the same as the Summoned Zombie, except that they only have 10 [Hit Points](../core-rules/hit-points.md), and they have the condition [Newborn Zombie](newborn-zombie.md), causing them to take 1 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn.
 - Newborn Zombies will follow the original Summoned Zombie.
 
 [Diseased](technical/diseased-status-group.md)
@@ -38,8 +38,8 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CRAWLING_GNAW_SWITCH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
 ## Sources of Crawling Gnaw
 
-- [Slam (Animate Dead Zombie)](https://bg3.wiki/wiki/Slam_(Animate_Dead_Zombie))
+- [Slam (Animate Dead Zombie)](../features/actions/slam-animate-dead-zombie.md)

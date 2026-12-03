@@ -26,7 +26,7 @@ uids:
 
 **Singing Sword: Singing**
 
-- All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,27 +34,27 @@ UID
 
 `MAG_HARPERS_SINGING_SWORD_SINGING_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_SINGING_SWORD_SINGING_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_SINGING_SWORD_SINGING_AURA`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Condition: Singing Sword: Song
 
-**[Singing Sword: Song](https://bg3.wiki/wiki/Singing_Sword:_Song)**
+**[Singing Sword: Song](singing-sword-song.md)**
 
 Radius: 6 m (20 ft)
 
-- Wielder has 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)*[[See: Bugs](https://bg3.wiki/wiki/Singing_Sword:_Song#Bugs)]*.
+- Wielder has 1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md)*[[See: Bugs](singing-sword-song.md)]*.
 
 ## Bugs
 
-- The tooltip specifies "mental" [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) but the bonus actually applies to all of them.
+- The tooltip specifies "mental" [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md) but the bonus actually applies to all of them.
 
 ## Sources of Singing Sword: Singing
 
-- [Phalar Aluve: Sing](https://bg3.wiki/wiki/Phalar_Aluve:_Sing)
+- [Phalar Aluve: Sing](../features/actions/phalar-aluve-sing.md)
 
 ## Conditions with the same stack ID
 
@@ -68,5 +68,5 @@ MAG_HARPERS_SINGING_SWORD_SINGING_AURA
 
 | Condition | Effects |
 |---|---|
-| [Singing Sword: Shrieking](https://bg3.wiki/wiki/Singing_Sword:_Shrieking) | • Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[[See: Bugs](https://bg3.wiki/wiki/Singing_Sword:_Shrieking#Bugs)]* [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and take an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage. |
-| Singing Sword: Singing | • All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
+| [Singing Sword: Shrieking](singing-sword-shrieking.md) | • Enemies within 6 m (20 ft) of range have **1d4** penalty to all*[[See: Bugs](singing-sword-shrieking.md)]* [Saving Throws](../core-rules/saving-throws.md) and [Attack Rolls](../core-rules/attacks.md) and take an additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) damage. |
+| Singing Sword: Singing | • All allies within 6 m (20 ft) of range have 1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md). |

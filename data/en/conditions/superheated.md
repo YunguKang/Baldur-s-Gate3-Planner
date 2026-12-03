@@ -34,14 +34,14 @@ UID
 
 `UND_ADAMANTINEGOLEM_SUPERHEATED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_ADAMANTINEGOLEM_STATE`
+[Stack ID](../core-rules/conditions.md): `UND_ADAMANTINEGOLEM_STATE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Superheated
 
-- [Grym](https://bg3.wiki/wiki/Grym) receives 2 turns of this condition when standing in lava.
+- [Grym](../creatures/grym.md) receives 2 turns of this condition when standing in lava.

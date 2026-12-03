@@ -23,11 +23,11 @@ uids:
 
 # Heat
 
-> This article is about the condition. For items that grant or interact with it, see [Heat set](https://bg3.wiki/wiki/Heat_set).
+> This article is about the condition. For items that grant or interact with it, see [Heat set](../equipment/sets/heat-set.md).
 
 **Heat**
 
-- Engulfed by a vengeful fire. Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence).
+- Engulfed by a vengeful fire. Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage each turn, but can use [Heat Convergence](../features/passive/heat-convergence.md).
 - **Heat Convergence** consumes all remaining turns of **Heat** to deal extra [Fire](../core-rules/damage-types/fire.md) damage on their next fire spell or attack.
 - **Heat** has a maximum Duration: 7 turns.
 
@@ -47,7 +47,7 @@ UID
 
 ## Passive: Heat Convergence
 
-[Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence)
+[Heat Convergence](../features/passive/heat-convergence.md)
 
 Consume your [Heat](heat.md) to fuel a powerful attack.
 
@@ -64,9 +64,9 @@ The next time you deal Fire damage, you deal an additional 1 [Fire](../core-rule
 
 ## Sources of Heat
 
-- [Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska's_Flame)
+- [Gripped by Kereska's Flame](gripped-by-kereskas-flame.md)
 - [Thermodynamo Axe](../equipment/weapons/thermodynamo-axe.md)
-- [Arcane Ashes](https://bg3.wiki/wiki/Arcane_Ashes)
+- [Arcane Ashes](../features/passive/arcane-ashes.md)
 - [Cinders](../features/passive/cinders.md)
 - [Fervent Flames](../features/passive/fervent-flames.md)
 - [Thermodynamo](../features/passive/thermodynamo.md)

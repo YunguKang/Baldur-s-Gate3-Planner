@@ -31,8 +31,8 @@ UID
 
 `HAG_DOUBLES`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Hag's Trickery
 
-- [Damsel in Distress](https://bg3.wiki/wiki/Damsel_in_Distress)
+- [Damsel in Distress](../features/actions/damsel-in-distress.md)

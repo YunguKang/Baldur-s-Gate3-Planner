@@ -24,7 +24,7 @@ uids:
 
 # Legendary Action: Call Consort (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Call Consort**
 
@@ -40,14 +40,14 @@ UID
 
 Call Consort
 
-[Summon your mate](https://bg3.wiki/wiki/Call_Consort) to protect you in battle.
+[Summon your mate](../features/actions/call-consort.md) to protect you in battle.
 
 - UID `Interrupt_FOR_Owlbear_CallConsort`
 
 ## Sources of Legendary Action: Call Consort
 
-- [Legendary Action: Call Consort](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort)
+- [Legendary Action: Call Consort](../features/passive/legendary-action-call-consort.md)
 
 ## Creatures with Legendary Action: Call Consort
 
-- [Owlbear](https://bg3.wiki/wiki/Owlbear)
+- [Owlbear](../creatures/owlbear.md)

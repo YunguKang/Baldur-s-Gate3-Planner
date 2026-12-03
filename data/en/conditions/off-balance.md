@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `OFF_BALANCED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -45,7 +45,7 @@ UID
 
 ## Sources of Off Balance
 
-- [Scroll of Gust of Wind](https://bg3.wiki/wiki/Scroll_of_Gust_of_Wind)
+- [Scroll of Gust of Wind](../items/consumables/scroll-of-gust-of-wind.md)
 - [Gust of Wind](../spells/level-2/gust-of-wind.md)
 - [Rush of the Gale Spirits](../features/actions/rush-of-the-gale-spirits.md)
 - [Flourish](../features/actions/flourish.md)

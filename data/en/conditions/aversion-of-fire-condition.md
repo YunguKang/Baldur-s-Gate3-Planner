@@ -24,7 +24,7 @@ uids:
 
 **Aversion of Fire**
 
-- Recently suffered [Fire](https://bg3.wiki/wiki/Fire) damage. Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+- Recently suffered [Fire](../core-rules/damage-types/fire.md) damage. Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `FIRE_AVERSION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FIRE_AVERSION`
+[Stack ID](../core-rules/conditions.md): `FIRE_AVERSION`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Aversion of Fire
 
-- [Aversion of Fire](https://bg3.wiki/wiki/Aversion_of_Fire)
+- [Aversion of Fire](../features/passive/aversion-of-fire.md)

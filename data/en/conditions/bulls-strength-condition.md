@@ -25,8 +25,8 @@ uids:
 
 **Bull's Strength**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check).
-- [Weight Limit](https://bg3.wiki/wiki/Carrying_Capacity) doubled.
+- Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md).
+- [Weight Limit](../core-rules/carrying-capacity.md) doubled.
 
 ## Technical details
 
@@ -34,19 +34,19 @@ UID
 
 `BULLS_STRENGTH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BULLS_STRENGTH`
+[Stack ID](../core-rules/conditions.md): `BULLS_STRENGTH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Notes
 
-- Functionally equivalent to [Aspect of the Beast: Bear](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Bear), and does not stack.
+- Functionally equivalent to [Aspect of the Beast: Bear](../features/passive/aspect-of-the-beast-bear.md), and does not stack.
 
 ## Sources of Bull's Strength
 
-- [Bull's Strength](https://bg3.wiki/wiki/Bull%27s_Strength)
+- [Bull's Strength](../spells/level-2/bulls-strength.md)
 
 ## Conditions with the same stack ID
 
@@ -60,5 +60,5 @@ BULLS_STRENGTH
 
 | Condition | Effects |
 |---|---|
-| Bull's Strength | • Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• [Weight Limit](https://bg3.wiki/wiki/Carrying_Capacity) doubled. |
-| [Bull's Strength](https://bg3.wiki/wiki/Bull%27s_Strength_(Mighty_Cloth)) | • Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• [Weight Limit](https://bg3.wiki/wiki/Carrying_Capacity) doubled. |
+| Bull's Strength | • Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md).<br>• [Weight Limit](../core-rules/carrying-capacity.md) doubled. |
+| [Bull's Strength](bulls-strength-mighty-cloth.md) | • Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md).<br>• [Weight Limit](../core-rules/carrying-capacity.md) doubled. |

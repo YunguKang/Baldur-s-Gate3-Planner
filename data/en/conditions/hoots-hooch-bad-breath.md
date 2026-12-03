@@ -26,7 +26,7 @@ uids:
 
 **Hoots' Hooch: Bad Breath**
 
-- Characters attacking you in melee become [Nauseous](https://bg3.wiki/wiki/Nauseous).
+- Characters attacking you in melee become [Nauseous](nauseous.md).
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 `WYR_POTENTDRINK_NAUSEOUS_FUMES`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_POTENTDRINK_NAUSEOUS_FUMES`
+[Stack ID](../core-rules/conditions.md): `WYR_POTENTDRINK_NAUSEOUS_FUMES`
 
 ## Condition: Nauseous
 
-**[Nauseous](https://bg3.wiki/wiki/Nauseous)**
+**[Nauseous](nauseous.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 15)
 
-- Can't take [Actions](https://bg3.wiki/wiki/Action)
+- Can't take [Actions](../core-rules/resources.md)
 
 ## Bugs
 
@@ -52,4 +52,4 @@ Duration: 1 turn
 
 ## Sources of Hoots' Hooch: Bad Breath
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)

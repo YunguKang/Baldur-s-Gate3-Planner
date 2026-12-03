@@ -24,14 +24,14 @@ uids:
 
 **Defensive Stance**
 
-- You have +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- You have +1 bonus to [Armour Class](../core-rules/armour-class.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_DEFENDER_WEAPON_ENCHANTMENT_TECHNICAL`
+[Stack ID](../core-rules/conditions.md): `MAG_DEFENDER_WEAPON_ENCHANTMENT_TECHNICAL`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Defensive Stance
 
-- [Defensive Attack](https://bg3.wiki/wiki/Defensive_Attack)
+- [Defensive Attack](../features/passive/defensive-attack.md)

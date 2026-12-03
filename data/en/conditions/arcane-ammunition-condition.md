@@ -24,7 +24,7 @@ uids:
 
 **Arcane Ammunition**
 
-- Ranged weapon attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force).
+- Ranged weapon attacks deal an additional 1d4 [Force](../core-rules/damage-types/force.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_WEAPON_ACTION_TELEKINETIC_BOLT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_MAG_TELEKINETIC_BOLT`
+[Stack ID](../core-rules/conditions.md): `CRE_MAG_TELEKINETIC_BOLT`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Arcane Ammunition
 
-- [Arcane Ammunition](https://bg3.wiki/wiki/Arcane_Ammunition)
+- [Arcane Ammunition](../features/actions/arcane-ammunition.md)

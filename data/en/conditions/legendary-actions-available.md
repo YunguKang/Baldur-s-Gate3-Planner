@@ -29,11 +29,11 @@ uids:
 
 # Legendary Actions Available
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Actions Available**
 
-- [Raphael](https://bg3.wiki/wiki/Raphael) has 1-4 use(s) of his [Legendary Action](https://bg3.wiki/wiki/Legendary_actions) remaining this round.
+- [Raphael](../creatures/raphael.md) has 1-4 use(s) of his [Legendary Action](../features/honour-mode/legendary-actions.md) remaining this round.
 
 ## Technical details
 
@@ -47,25 +47,25 @@ UIDs
 
 `LOW_RAPHAEL_LA_REMAINING_4`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_LA_REMAINING_4`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_LA_REMAINING_4`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Reaction: Beguiling Rebuke (reaction)
 
-[Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke_(reaction))
+[Beguiling Rebuke](../features/actions/beguiling-rebuke-reaction.md)
 
-[Beguile](https://bg3.wiki/wiki/Beguiled_(Condition)) your attacker and its nearby allies, possibly preventing them from attacking you again.
+[Beguile](beguiled.md) your attacker and its nearby allies, possibly preventing them from attacking you again.
 
-Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immune) to Fire damage.
+Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](../core-rules/resistances.md) and [Immunity](../core-rules/resistances.md) to Fire damage.
 
 - UID `Interrupt_LOW_Raphael_BeguilingRebuke`
 
 ## Reaction: Soul Ascension (reaction)
 
-[Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension_(reaction))
+[Soul Ascension](../features/actions/soul-ascension-reaction.md)
 
-[Ascends](https://bg3.wiki/wiki/Hellfire_Cambion_(Condition)) allied Cambions with a column of writhing souls that deals 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) to any non-fiend caught inside.
+[Ascends](hellfire-cambion.md) allied Cambions with a column of writhing souls that deals 6d10 [Necrotic](../core-rules/damage-types/necrotic.md) to any non-fiend caught inside.
 
 - UID `Interrupt_LOW_Raphael_CascadeOfSouls`
 

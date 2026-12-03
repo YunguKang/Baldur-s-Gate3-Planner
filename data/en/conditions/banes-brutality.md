@@ -23,7 +23,7 @@ uids:
 
 **Bane's Brutality**
 
-- Affected entity gains +1 to its [Strength](https://bg3.wiki/wiki/Strength) ability. This effect can stack.
+- Affected entity gains +1 to its [Strength](../core-rules/abilities/strength.md) ability. This effect can stack.
 
 ## Technical details
 
@@ -31,10 +31,10 @@ UID
 
 `WYR_GORTASH_MANIFESTATION_AURA_BUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): stack independently of duration
+[If already applied](../core-rules/conditions.md): stack independently of duration
 
 ## Sources of Bane's Brutality
 
-- [Aura of Brutality](https://bg3.wiki/wiki/Aura_of_Brutality)
+- [Aura of Brutality](aura-of-brutality.md)

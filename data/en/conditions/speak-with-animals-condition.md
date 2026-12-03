@@ -23,11 +23,11 @@ uids:
 
 # Speak with Animals (condition)
 
-> This article is about the condition. For the spell, see [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). For Wild Magic feature, see [Wild Magic: Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
+> This article is about the condition. For the spell, see [Speak with Animals](../spells/level-1/speak-with-animals.md). For Wild Magic feature, see [Wild Magic: Speak with Animals](../features/actions/wild-magic-speak-with-animals.md). For other uses, see [Speak with Animals (disambiguation)](../disambiguation/speak-with-animals-disambiguation.md).
 
 **Speak with Animals**
 
-- Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts).
+- Can comprehend and communicate with [beasts](../creatures/beast.md).
 
 ## Technical details
 
@@ -35,14 +35,14 @@ UID
 
 `PETPAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PETPAL`
+[Stack ID](../core-rules/conditions.md): `PETPAL`
 
 ## Sources of Speak with Animals
 
-- [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking)
-- [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals)
-- [Speak with Animals (cleric)](https://bg3.wiki/wiki/Speak_with_Animals_(cleric))
-- [Wild Magic: Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals)
+- [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md)
+- [Speak with Animals](../spells/level-1/speak-with-animals.md)
+- [Speak with Animals (cleric)](../features/actions/speak-with-animals-cleric.md)
+- [Wild Magic: Speak with Animals](../features/actions/wild-magic-speak-with-animals.md)
 
 ## Conditions with the same stack ID
 
@@ -56,5 +56,5 @@ PETPAL
 
 | Condition | Effects |
 |---|---|
-| [Hoots' Hooch: Beast Tongue](https://bg3.wiki/wiki/Hoots%27_Hooch:_Beast_Tongue) | • You're pretty sure you could speak to animals if you tried. |
-| Speak with Animals | • Can comprehend and communicate with [beasts](https://bg3.wiki/wiki/Beasts). |
+| [Hoots' Hooch: Beast Tongue](hoots-hooch-beast-tongue.md) | • You're pretty sure you could speak to animals if you tried. |
+| Speak with Animals | • Can comprehend and communicate with [beasts](../creatures/beast.md). |

@@ -40,7 +40,7 @@ Used by the Librarian
 
 [Stack ID](../core-rules/conditions.md): `SILENCED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
 [Stack priority](../core-rules/conditions.md): 1
 
@@ -48,19 +48,19 @@ Used by the Librarian
 
 ## Sources of Silenced
 
-- [Silence](https://bg3.wiki/wiki/Silence_(area))
-- [Profane Womb-Bound](https://bg3.wiki/wiki/Profane_Womb-Bound)
-- [Raging Vortex Aura](https://bg3.wiki/wiki/Raging_Vortex_Aura)
-- [Silence Aura](https://bg3.wiki/wiki/Silence_Aura)
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
+- [Silence](../spells/areas/silence-area.md)
+- [Profane Womb-Bound](profane-womb-bound.md)
+- [Raging Vortex Aura](raging-vortex-aura.md)
+- [Silence Aura](silence-aura.md)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
 - [Sussur Dagger](../equipment/weapons/sussur-dagger.md)
 - [Sussur Greatsword](../equipment/weapons/sussur-greatsword.md)
 - [Sussur Sickle](../equipment/weapons/sussur-sickle.md)
-- [Bomb (Brilliant Retort)](https://bg3.wiki/wiki/Bomb_(Brilliant_Retort))
-- [Fanatic Retaliation](https://bg3.wiki/wiki/Fanatic_Retaliation)
-- [Moral Confinement](https://bg3.wiki/wiki/Moral_Confinement)
-- [Psionic Suggestion: Hush](https://bg3.wiki/wiki/Psionic_Suggestion:_Hush)
-- [Throat Punch](https://bg3.wiki/wiki/Throat_Punch)
+- [Bomb (Brilliant Retort)](../features/actions/bomb-brilliant-retort.md)
+- [Fanatic Retaliation](../spells/level-3/fanatic-retaliation.md)
+- [Moral Confinement](../features/actions/moral-confinement.md)
+- [Psionic Suggestion: Hush](../spells/level-1/psionic-suggestion-hush.md)
+- [Throat Punch](../features/actions/throat-punch.md)
 - [Hush You!](../features/actions/hush-you.md)
 
 ## Conditions with the same stack ID
@@ -77,4 +77,4 @@ SILENCED
 |---|---|
 | [Garrotted](garrotted.md) | • Affected entity is being strangled by a garrotte. It is [Silenced](silenced.md) and takes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
 | Silenced | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../core-rules/damage-types/thunder.md) damage. |
-| [Singing](https://bg3.wiki/wiki/Singing) | • The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |
+| [Singing](singing.md) | • The harpy [Lures](luring-song-condition.md) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |

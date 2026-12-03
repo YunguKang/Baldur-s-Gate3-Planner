@@ -23,7 +23,7 @@ uids:
 
 **Possessing**
 
-- The affected entity cannot be targeted by spells or attacks until the creature it has [Possessed](https://bg3.wiki/wiki/Malefic_Possession) dies or is [Turned](https://bg3.wiki/wiki/Turned).
+- The affected entity cannot be targeted by spells or attacks until the creature it has [Possessed](malefic-possession.md) dies or is [Turned](turned.md).
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `LOW_GHOST_DISAPPEAR`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible)
+[More properties](../core-rules/conditions.md): [IsInvulnerable](technical/status-properties-isinvulnerable.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md)
 
 ## Sources of Possessing
 
-- [Possession](https://bg3.wiki/wiki/Possession)
+- [Possession](../spells/level-5/possession.md)

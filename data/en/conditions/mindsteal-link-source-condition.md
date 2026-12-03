@@ -26,7 +26,7 @@ uids:
 **Mindsteal Link**
 
 - Leeching the psychic energy of those around him.
-- Receives a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) per creature he's connected to.
+- Receives a +1 bonus to [Armour Class](../core-rules/armour-class.md) and deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) per creature he's connected to.
 
 ## Technical details
 
@@ -36,11 +36,11 @@ UIDs
 
 `CRE_MINDSTEAL_LINK_SOURCE_BONUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRE_MINDSTEAL_LINK_SOURCE_BONUS`
+[Stack ID](../core-rules/conditions.md): `CRE_MINDSTEAL_LINK_SOURCE_BONUS`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Mindsteal Link
 
-- [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link)
-- [Mindsteal Tempest](https://bg3.wiki/wiki/Mindsteal_Tempest)
+- [Mindsteal Link](../features/actions/mindsteal-link.md)
+- [Mindsteal Tempest](../features/actions/mindsteal-tempest.md)

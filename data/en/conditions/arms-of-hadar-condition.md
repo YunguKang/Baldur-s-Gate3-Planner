@@ -24,7 +24,7 @@ uids:
 
 **Arms of Hadar**
 
-- Can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Can't take [Reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `ARMS_OF_HADAR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ARMS_OF_HADAR`
+[Stack ID](../core-rules/conditions.md): `ARMS_OF_HADAR`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- Specifically blocks reactions that use a [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource. Other [Reactions](https://bg3.wiki/wiki/Reactions) are not affected.
+- Specifically blocks reactions that use a [Reaction](../core-rules/resources.md) resource. Other [Reactions](../core-rules/reactions.md) are not affected.
 
 ## Sources of Arms of Hadar
 
-- [Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar)
+- [Arms of Hadar](../spells/level-1/arms-of-hadar.md)

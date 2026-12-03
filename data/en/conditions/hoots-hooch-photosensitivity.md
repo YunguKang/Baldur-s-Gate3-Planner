@@ -24,19 +24,19 @@ uids:
 
 **Hoots' Hooch: Photosensitivity**
 
-- Become [Blind](https://bg3.wiki/wiki/Blinded) in direct sunlight but gain [Superior Darkvision](https://bg3.wiki/wiki/Superior_Darkvision).
+- Become [Blind](blinded.md) in direct sunlight but gain [Superior Darkvision](../features/passive/superior-darkvision.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_POTENTDRINK_SUNBLIND`
+[Stack ID](../core-rules/conditions.md): `WYR_POTENTDRINK_SUNBLIND`
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](blinded.md)**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Sources of Hoots' Hooch: Photosensitivity
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)

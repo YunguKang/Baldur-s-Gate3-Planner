@@ -27,7 +27,7 @@ uids:
 
 **Grasp Essence**
 
-- When you hit a creature with an unarmed attack, you can regain 10 [Hit Points](https://bg3.wiki/wiki/Hit_points) or choose to gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) or [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) before the end of your next turn.
+- When you hit a creature with an unarmed attack, you can regain 10 [Hit Points](../core-rules/hit-points.md) or choose to gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) or [Saving Throws](../core-rules/saving-throws.md) before the end of your next turn.
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `MAG_SOUL_CATCHING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SOUL_CATCHING`
+[Stack ID](../core-rules/conditions.md): `MAG_SOUL_CATCHING`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Grants:
 
-- **[Soul Snare: Heal](https://bg3.wiki/wiki/Soul_Snare:_Heal)**: Heal 10 [Hit Points](https://bg3.wiki/wiki/Hit_points) from catching a soul. (Recharge: Per turn.)
+- **[Soul Snare: Heal](../features/actions/soul-snare-heal.md)**: Heal 10 [Hit Points](../core-rules/hit-points.md) from catching a soul. (Recharge: Per turn.)
 
 ## Reaction: Soul Catching Boon
 
-[Soul Catching Boon](https://bg3.wiki/wiki/Soul_Catching_Boon)
+[Soul Catching Boon](../features/actions/soul-catching-boon.md)
 
-Gain +5 bonus on your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Gain +5 bonus on your next [Attack Roll](../core-rules/attacks.md).
 
 - Recharge: Per turn
 - Ask
@@ -55,9 +55,9 @@ Gain +5 bonus on your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
 
 ## Reaction: Soul Catching Prowess
 
-[Soul Catching Prowess](https://bg3.wiki/wiki/Soul_Catching_Prowess)
+[Soul Catching Prowess](../features/actions/soul-catching-prowess.md)
 
-Gain a +5 bonus on your next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Gain a +5 bonus on your next [Saving Throw](../core-rules/saving-throws.md).
 
 - Recharge: Per turn
 - Ask
@@ -74,4 +74,4 @@ Gain a +5 bonus on your next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
 
 ## Sources of Grasp Essence
 
-- [Soul Catching](https://bg3.wiki/wiki/Soul_Catching)
+- [Soul Catching](../features/passive/soul-catching.md)

@@ -24,8 +24,8 @@ uids:
 
 **Spider Queen's Wrath**
 
-- Creature is enraged! Gained an additional attack per turn. [Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Armour Class](https://bg3.wiki/wiki/Armour_Class) reduced by 1.
-- **Tactician Difficulty:** Creature is enraged! Gains an additional attack per turn. [Strength](https://bg3.wiki/wiki/Strength) is increased by 2 and has [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage.
+- Creature is enraged! Gained an additional attack per turn. [Strength](../core-rules/abilities/strength.md) increased by 2, [Armour Class](../core-rules/armour-class.md) reduced by 1.
+- **Tactician Difficulty:** Creature is enraged! Gains an additional attack per turn. [Strength](../core-rules/abilities/strength.md) is increased by 2 and has [Resistance](../core-rules/resistances.md) to physical damage.
 
 ## Technical details
 
@@ -37,16 +37,16 @@ UIDs
 
 Tactician and above
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Passive: Extra Attack
 
-[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)
+[Extra Attack](../features/passive/extra-attack.md)
 
 You can make an additional free attack after making an unarmed or weapon attack.
 
 ## Sources of Spider Queen's Wrath
 
-- [Spider Queen's Wrath](https://bg3.wiki/wiki/Spider_Queen%27s_Wrath)
+- [Spider Queen's Wrath](../features/actions/spider-queens-wrath.md)

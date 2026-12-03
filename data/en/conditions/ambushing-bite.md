@@ -24,7 +24,7 @@ uids:
 
 **Ambushing Bite**
 
-- The creature's next bite may [Ambush](https://bg3.wiki/wiki/Ambushed) its target.
+- The creature's next bite may [Ambush](ambushed.md) its target.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `WYR_DRIBBLES_DOG_AMBUSH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_DRIBBLES_DOG_AMBUSH`
+[Stack ID](../core-rules/conditions.md): `WYR_DRIBBLES_DOG_AMBUSH`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Ambushing Bite
 
-- [Blink (class action)](https://bg3.wiki/wiki/Blink_(class_action))
+- [Blink (class action)](../features/actions/blink-class-action.md)

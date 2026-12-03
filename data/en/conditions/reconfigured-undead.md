@@ -31,15 +31,15 @@ UID
 
 `COL_ZOMBIE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Notes
 
-- Affects entities that were captured and turned into zombies by [Balthazar](https://bg3.wiki/wiki/Balthazar), when fighting him in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
+- Affects entities that were captured and turned into zombies by [Balthazar](../creatures/balthazar.md), when fighting him in the [Mind Flayer Colony](../locations/mind-flayer-colony.md).
 
 ## Creatures with Reconfigured: Undead
 
-- [Dror Ragzlin/Zombie](https://bg3.wiki/wiki/Dror_Ragzlin)
-- [Minthara/Zombie](https://bg3.wiki/wiki/Minthara)
-- [Nere/Zombie](https://bg3.wiki/wiki/Nere)
-- [Wulbren Bongle/Zombie](https://bg3.wiki/wiki/Wulbren_Bongle)
+- [Dror Ragzlin/Zombie](../creatures/dror-ragzlin.md)
+- [Minthara/Zombie](../creatures/minthara.md)
+- [Nere/Zombie](../creatures/nere.md)
+- [Wulbren Bongle/Zombie](../creatures/wulbren-bongle.md)

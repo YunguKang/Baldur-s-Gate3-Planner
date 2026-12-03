@@ -32,8 +32,8 @@ UID
 
 `MAG_ZOC_FORCE_CONDUIT_IMMOVABLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ZOC_FORCE_CONDUIT_IMMOVABLE`
+[Stack ID](../core-rules/conditions.md): `MAG_ZOC_FORCE_CONDUIT_IMMOVABLE`
 
 ## Sources of Force Steadfast
 
-- [Stand Like Stone](https://bg3.wiki/wiki/Stand_Like_Stone)
+- [Stand Like Stone](../spells/level-0/stand-like-stone.md)

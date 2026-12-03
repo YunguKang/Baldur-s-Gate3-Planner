@@ -25,7 +25,7 @@ uids:
 
 **Marshalled Undead**
 
-- The affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned) while within 18 m (60 ft) of the spellcaster.
+- The affected entity has [Advantage](../core-rules/advantage.md) against being [Turned](turned.md) while within 18 m (60 ft) of the spellcaster.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `AURA_MARSHAL_UNDEAD_DEATHKNIGHT_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_MARSHAL_UNDEAD_DEATHKNIGHT`
+[Stack ID](../core-rules/conditions.md): `AURA_MARSHAL_UNDEAD_DEATHKNIGHT`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Marshalled Undead
 
-- [Marshal Undead](https://bg3.wiki/wiki/Marshal_Undead)
+- [Marshal Undead](marshal-undead.md)
 
 ## Conditions with the same stack ID
 
@@ -55,5 +55,5 @@ AURA_MARSHAL_UNDEAD_DEATHKNIGHT
 
 | Condition | Effects |
 |---|---|
-| [Marshal Undead](https://bg3.wiki/wiki/Marshal_Undead) | • An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned). |
-| Marshalled Undead | • The affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned) while within 18 m (60 ft) of the spellcaster. |
+| [Marshal Undead](marshal-undead.md) | • An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](turned.md). |
+| Marshalled Undead | • The affected entity has [Advantage](../core-rules/advantage.md) against being [Turned](turned.md) while within 18 m (60 ft) of the spellcaster. |

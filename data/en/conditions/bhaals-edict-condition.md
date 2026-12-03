@@ -22,7 +22,7 @@ uids:
 
 # Bhaal's Edict (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Bhaal's Edict**
 
@@ -34,13 +34,13 @@ UID
 
 `LOW_BHAALTEMPLE_MARKEDFORMURDER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Notes
 
-- [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) *does* protect party members from [Bhaal's Edict](https://bg3.wiki/wiki/Bhaal%27s_Edict), although in this case they lose all of their current buffs and conditions as if they'd briefly died.
-- The death effect appears to be applied during [Boon of Bhaal](https://bg3.wiki/wiki/Boon_of_Bhaal)'s turn, rather than when the affected party member's turn ends.
+- [Death Ward](death-ward-condition.md) *does* protect party members from [Bhaal's Edict](../features/actions/bhaals-edict.md), although in this case they lose all of their current buffs and conditions as if they'd briefly died.
+- The death effect appears to be applied during [Boon of Bhaal](../creatures/boon-of-bhaal.md)'s turn, rather than when the affected party member's turn ends.
 
 ## Sources of Bhaal's Edict
 
-- [Bhaal's Edict](https://bg3.wiki/wiki/Bhaal%27s_Edict)
+- [Bhaal's Edict](../features/actions/bhaals-edict.md)

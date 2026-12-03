@@ -31,8 +31,8 @@ UID
 
 `AURA_OF_VILEOBLIVION_FEEDBACK`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Extinguished
 
-- Received by light sources near creatures with [Extinguishing Malice](https://bg3.wiki/wiki/Extinguishing_Malice)
+- Received by light sources near creatures with [Extinguishing Malice](../features/passive/extinguishing-malice.md)

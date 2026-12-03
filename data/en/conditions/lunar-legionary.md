@@ -24,7 +24,7 @@ uids:
 
 **Lunar Legionary**
 
-- Entity grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance) to all foes within 18 m (60 ft).
+- Entity grants [Brand of the Silverlight](brand-of-the-silverlight.md) to all allies and [Lunar Radiance](lunar-radiance.md) to all foes within 18 m (60 ft).
 
 ## Technical details
 
@@ -32,35 +32,35 @@ UID
 
 `LOW_RAMAZITHSTOWER_DEVA_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAMAZITHSTOWER_DEVA_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_RAMAZITHSTOWER_DEVA_AURA`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ExcludeFromPortraitRendering](https://bg3.wiki/wiki/Status_properties/ExcludeFromPortraitRendering)
+[More properties](../core-rules/conditions.md): [ExcludeFromPortraitRendering](technical/status-properties-excludefromportraitrendering.md)
 
 ## Condition: Brand of the Silverlight
 
-**[Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight)**
+**[Brand of the Silverlight](brand-of-the-silverlight.md)**
 
 Radius: 18 m (60 ft)
 
-- This creature's weapon attacks deal an additional 5d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- This creature's weapon attacks deal an additional 5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Condition: Lunar Radiance
 
-**[Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance)**
+**[Lunar Radiance](lunar-radiance.md)**
 
 Radius: 18 m (60 ft)
 
-- Affected entity has -2 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It also sheds bright light in an area surrounding it.
+- Affected entity has -2 to [Attack Rolls](../core-rules/attacks.md). It also sheds bright light in an area surrounding it.
 
 ## Notes
 
-- Used by [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+- Used by [Moonlight Sliver](../creatures/moonlight-sliver.md)
 
 ## Creatures with Lunar Legionary
 
-- [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+- [Moonlight Sliver](../creatures/moonlight-sliver.md)
 
 ## Brief preview
 

@@ -24,9 +24,9 @@ uids:
 
 **Stricken With Mindfire**
 
-- Affected entity's brain is cooking in a stew of hot blood. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) [Checks](https://bg3.wiki/wiki/Ability_Check) and behaves as if [Confused](https://bg3.wiki/wiki/Confused) during combat.
+- Affected entity's brain is cooking in a stew of hot blood. It has [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) [Checks](../core-rules/abilities.md) and behaves as if [Confused](confused.md) during combat.
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `CONTAGION_MINDFIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_MINDFIRE`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_MINDFIRE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Stricken With Mindfire
 
-- [Contagion Poisoned: Stage 3](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_3_(Mindfire))
+- [Contagion Poisoned: Stage 3](contagion-poisoned-stage-3-mindfire.md)

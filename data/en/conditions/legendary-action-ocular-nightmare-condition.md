@@ -23,11 +23,11 @@ uids:
 
 # Legendary Action: Ocular Nightmare (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Ocular Nightmare**
 
-- After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare) when it is next struck.
+- After accumulating five [Paranoid Dreams](paranoid-dreams.md), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](../features/actions/ocular-nightmare.md) when it is next struck.
 
 ## Technical details
 
@@ -35,12 +35,12 @@ UID
 
 `LEGENDARYACTION_SPECTATOR_EYEBEAMNOVA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_SPECTATOR_EYEBEAMNOVA`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_SPECTATOR_EYEBEAMNOVA`
 
 ## Creatures with Legendary Action: Ocular Nightmare
 
-- [Spectator](https://bg3.wiki/wiki/Spectator)
+- [Spectator](../creatures/spectator.md)
 
 ## Brief preview
 
-Casts [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare) after it accumulates five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)).
+Casts [Ocular Nightmare](../features/actions/ocular-nightmare.md) after it accumulates five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)).

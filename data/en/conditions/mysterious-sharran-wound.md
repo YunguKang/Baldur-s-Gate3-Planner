@@ -34,20 +34,20 @@ UID
 
 ## Sources of Mysterious Sharran Wound
 
-- The Mysterious Sharran Wound is a condition exclusive to [Shadowheart](https://bg3.wiki/wiki/Shadowheart). The story events known to trigger it are:
-  - Convincing [Kagha](https://bg3.wiki/wiki/Kagha) to release [Arabella](https://bg3.wiki/wiki/Arabella).
-  - Shadowheart looking at the broken [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) statue in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) OR reading the [Old Schoolbook](https://bg3.wiki/wiki/Old_Schoolbook) (these are mutually exclusive).
-  - Opening the gilded chest in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest).
-  - Letting the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) live.
-  - Shadowheart revealing to the player character, that she worships [Shar](https://bg3.wiki/wiki/Shar), (only if she is persuaded or intimidated).
+- The Mysterious Sharran Wound is a condition exclusive to [Shadowheart](../creatures/shadowheart.md). The story events known to trigger it are:
+  - Convincing [Kagha](../creatures/kagha.md) to release [Arabella](../creatures/arabella.md).
+  - Shadowheart looking at the broken [Selûne](../creatures/selune.md) statue in the [Blighted Village](../meta/blighted-village.md) OR reading the [Old Schoolbook](../items/books/old-schoolbook.md) (these are mutually exclusive).
+  - Opening the gilded chest in the [Owlbear Nest](../locations/owlbear-nest.md).
+  - Letting the [Owlbear Cub](../creatures/owlbear-cub.md) live.
+  - Shadowheart revealing to the player character, that she worships [Shar](../creatures/shar.md), (only if she is persuaded or intimidated).
   - Shadowheart sharing the wolf vision.
-  - Convincing Shadowheart to use the [Noblestalk](https://bg3.wiki/wiki/Noblestalk) found in the [Underdark](https://bg3.wiki/wiki/Underdark), in order to attempt to heal her memories.
-  - Curing [Thulla's](https://bg3.wiki/wiki/Thulla) poison.
-  - Receiving [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne) from [Isobel](https://bg3.wiki/wiki/Isobel).
-  - Entering [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow%27s_Tombstones).
-  - Allowing a party member other than Shadowheart to complete the Soft-Step Trial in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar).
-  - Freeing [Yurgir](https://bg3.wiki/wiki/Yurgir) from his contract.
-  - Visiting the [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) room filled with corpses.
+  - Convincing Shadowheart to use the [Noblestalk](../items/other/noblestalk.md) found in the [Underdark](../locations/underdark.md), in order to attempt to heal her memories.
+  - Curing [Thulla's](../creatures/thulla.md) poison.
+  - Receiving [Blessing of Selûne](blessing-of-selune.md) from [Isobel](../creatures/isobel.md).
+  - Entering [Candulhallow's Tombstones](../locations/candulhallows-tombstones.md).
+  - Allowing a party member other than Shadowheart to complete the Soft-Step Trial in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
+  - Freeing [Yurgir](../creatures/yurgir.md) from his contract.
+  - Visiting the [Philgrave's Mansion](../locations/philgraves-mansion.md) room filled with corpses.
 
 ## Notes
 

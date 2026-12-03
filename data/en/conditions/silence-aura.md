@@ -23,7 +23,7 @@ uids:
 
 **Silence Aura**
 
-- While it remains in the aura, affected entity is [Silenced](https://bg3.wiki/wiki/Silenced).
+- While it remains in the aura, affected entity is [Silenced](silenced.md).
 
 ## Technical details
 
@@ -33,16 +33,16 @@ UID
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](silenced.md)**
 
 Radius: 6 m (20 ft)
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Sources of Silence Aura
 
-- [Aura of Penance](https://bg3.wiki/wiki/Aura_of_Penance)
+- [Aura of Penance](../features/actions/aura-of-penance.md)
 
 ## Creatures with Silence Aura
 
-- [The Librarian](https://bg3.wiki/wiki/The_Librarian)
+- [The Librarian](../creatures/the-librarian.md)

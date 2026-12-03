@@ -24,7 +24,7 @@ uids:
 
 **Spindleweb Fanatic**
 
-- Affected entity deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, as long as the source of [the aura](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(condition)) isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- Affected entity deals an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage, as long as the source of [the aura](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(condition)) isn't [Incapacitated](incapacitated-condition.md).
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `DRIDER_LEADERSHIP`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRIDER_LEADERSHIP`
+[Stack ID](../core-rules/conditions.md): `DRIDER_LEADERSHIP`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-- Applies to all of [Kar'niss'](https://bg3.wiki/wiki/Kar%27niss) allies within 6 m (20 ft), while he is not incapacitated.
+- Applies to all of [Kar'niss'](../creatures/karniss.md) allies within 6 m (20 ft), while he is not incapacitated.
 
 ## Sources of Spindleweb Fanatic
 
-- [Spindleweb Fanaticism](https://bg3.wiki/wiki/Spindleweb_Fanaticism)
-- [Spindleweb Fanaticism](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(Tactician))
+- [Spindleweb Fanaticism](spindleweb-fanaticism.md)
+- [Spindleweb Fanaticism](spindleweb-fanaticism-tactician.md)

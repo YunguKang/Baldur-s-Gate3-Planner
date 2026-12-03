@@ -25,11 +25,11 @@ uids:
 **Stricken with Malice**
 
 - Affected entity is Blinded and Poisoned.
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and its range of attacks and spells is reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md).
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Blinded](technical/blinded-status-group.md), [Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -37,18 +37,18 @@ UID
 
 `POISON_MALICE_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_MALICE_CONDITION`
+[Stack ID](../core-rules/conditions.md): `POISON_MALICE_CONDITION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Blind](https://bg3.wiki/wiki/Status_properties/Blind), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Stricken with Malice
 
-- [Malice](https://bg3.wiki/wiki/Malice_(cloud))
-- [Coated in Malice](https://bg3.wiki/wiki/Coated_in_Malice)
-- [Malice](https://bg3.wiki/wiki/Malice)
+- [Malice](../core-rules/surfaces/malice-cloud.md)
+- [Coated in Malice](coated-in-malice.md)
+- [Malice](../items/consumables/malice.md)

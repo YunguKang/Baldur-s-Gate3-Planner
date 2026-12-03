@@ -24,7 +24,7 @@ uids:
 
 **Eyebite: Sickened**
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check)
+- Affected entity has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md)
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `EYEBITE_SICKENED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EYEBITE_SICKENED`
+[Stack ID](../core-rules/conditions.md): `EYEBITE_SICKENED`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Eyebite: Sickened
 
-- [Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened)
+- [Eyebite: Sickened](../spells/level-6/eyebite-sickened.md)

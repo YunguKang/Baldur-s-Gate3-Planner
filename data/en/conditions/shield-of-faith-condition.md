@@ -39,7 +39,7 @@ Version used by Viconia
 
 [Stack ID](../core-rules/conditions.md): `SHIELD_OF_FAITH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 

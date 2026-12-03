@@ -39,20 +39,20 @@ The version provided by equipment
 
 [Stack ID](../core-rules/conditions.md): `LONGSTRIDER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Longstrider
 
 - [Blackguard's Greaves](../equipment/footwear/blackguards-greaves.md)
 - [Boots of Persistence](../equipment/footwear/boots-of-persistence.md)
-- [Scroll of Longstrider](https://bg3.wiki/wiki/Scroll_of_Longstrider)
+- [Scroll of Longstrider](../items/consumables/scroll-of-longstrider.md)
 - [Longstrider](../spells/level-1/longstrider.md)
 
 ## Creatures with Longstrider
 
-- [Gur Hunter Sharpshooter](https://bg3.wiki/wiki/Gur_Hunter_Sharpshooter)
-- [Gur Hunter Warrior (Handaxe)](https://bg3.wiki/wiki/Gur_Hunter_Warrior_(Handaxe))
-- [Gur Hunter Warrior (Scimitar)](https://bg3.wiki/wiki/Gur_Hunter_Warrior_(Scimitar))
+- [Gur Hunter Sharpshooter](../creatures/gur-hunter-sharpshooter.md)
+- [Gur Hunter Warrior (Handaxe)](../creatures/gur-hunter-warrior-handaxe.md)
+- [Gur Hunter Warrior (Scimitar)](../creatures/gur-hunter-warrior-scimitar.md)
 
 ## Brief preview
 

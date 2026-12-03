@@ -24,7 +24,7 @@ uids:
 
 **Martial Arts: Unarmed Strike**
 
-- You can make an unarmed attack as a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) this turn.
+- You can make an unarmed attack as a [Bonus Action](../core-rules/resources.md) this turn.
 
 ## Technical details
 
@@ -32,36 +32,36 @@ UID
 
 `MARTIAL_ARTS_BONUS_UNARMED_STRIKE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MARTIAL_ARTS_BONUS_UNARMED_STRIKE`
+[Stack ID](../core-rules/conditions.md): `MARTIAL_ARTS_BONUS_UNARMED_STRIKE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Grants:
 
-- **[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike_(Monk)) (Bonus Action)**: Swiftly strike an enemy as a bonus action.
+- **[Unarmed Strike](../features/actions/unarmed-strike-monk.md) (Bonus Action)**: Swiftly strike an enemy as a bonus action.
 
 ## Sources of Martial Arts: Unarmed Strike
 
-- [Martial Arts: Bonus Unarmed Strike](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)
-- [Blade of Rime](https://bg3.wiki/wiki/Blade_of_Rime)
-- [Chill of the Mountain](https://bg3.wiki/wiki/Chill_of_the_Mountain)
-- [Embrace of the Inferno](https://bg3.wiki/wiki/Embrace_of_the_Inferno)
-- [Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake)
-- [Fist of Unbroken Air](https://bg3.wiki/wiki/Fist_of_Unbroken_Air)
-- [Flames of the Phoenix](https://bg3.wiki/wiki/Flames_of_the_Phoenix)
-- [Gong of the Summit](https://bg3.wiki/wiki/Gong_of_the_Summit)
-- [Mist Stance](https://bg3.wiki/wiki/Mist_Stance)
-- [Ride the Wind](https://bg3.wiki/wiki/Ride_the_Wind)
-- [Rush of the Gale Spirits](https://bg3.wiki/wiki/Rush_of_the_Gale_Spirits)
-- [Shadow Strike: Unarmed](https://bg3.wiki/wiki/Shadow_Strike:_Unarmed)
-- [Sphere of Elemental Balance](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance)
-- [Sphere of Elemental Balance: Acid](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Acid)
-- [Sphere of Elemental Balance: Cold](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Cold)
-- [Sphere of Elemental Balance: Fire](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Fire)
-- [Sphere of Elemental Balance: Lightning](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Lightning)
-- [Sphere of Elemental Balance: Poison](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Poison)
-- [Sphere of Elemental Balance: Thunder](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Thunder)
-- [Sweeping Cinder Strike](https://bg3.wiki/wiki/Sweeping_Cinder_Strike)
-- [Touch of the Storm](https://bg3.wiki/wiki/Touch_of_the_Storm)
-- [Water Whip](https://bg3.wiki/wiki/Water_Whip)
-- [Shadow Strike](https://bg3.wiki/wiki/Shadow_Strike)
+- [Martial Arts: Bonus Unarmed Strike](../features/passive/martial-arts-bonus-unarmed-strike.md)
+- [Blade of Rime](../features/actions/blade-of-rime.md)
+- [Chill of the Mountain](../features/actions/chill-of-the-mountain.md)
+- [Embrace of the Inferno](../features/actions/embrace-of-the-inferno.md)
+- [Fangs of the Fire Snake](../features/actions/fangs-of-the-fire-snake.md)
+- [Fist of Unbroken Air](../features/actions/fist-of-unbroken-air.md)
+- [Flames of the Phoenix](../features/actions/flames-of-the-phoenix.md)
+- [Gong of the Summit](../features/actions/gong-of-the-summit.md)
+- [Mist Stance](../features/actions/mist-stance.md)
+- [Ride the Wind](../features/actions/ride-the-wind.md)
+- [Rush of the Gale Spirits](../features/actions/rush-of-the-gale-spirits.md)
+- [Shadow Strike: Unarmed](../features/actions/shadow-strike-unarmed.md)
+- [Sphere of Elemental Balance](../features/actions/sphere-of-elemental-balance.md)
+- [Sphere of Elemental Balance: Acid](../features/actions/sphere-of-elemental-balance-acid.md)
+- [Sphere of Elemental Balance: Cold](../features/actions/sphere-of-elemental-balance-cold.md)
+- [Sphere of Elemental Balance: Fire](../features/actions/sphere-of-elemental-balance-fire.md)
+- [Sphere of Elemental Balance: Lightning](../features/actions/sphere-of-elemental-balance-lightning.md)
+- [Sphere of Elemental Balance: Poison](../features/actions/sphere-of-elemental-balance-poison.md)
+- [Sphere of Elemental Balance: Thunder](../features/actions/sphere-of-elemental-balance-thunder.md)
+- [Sweeping Cinder Strike](../features/actions/sweeping-cinder-strike.md)
+- [Touch of the Storm](../features/actions/touch-of-the-storm.md)
+- [Water Whip](../features/actions/water-whip.md)
+- [Shadow Strike](../features/actions/shadow-strike.md)

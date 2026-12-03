@@ -40,7 +40,7 @@ UID
 
 ## Passive: Consume Life Essence
 
-[Consume Life Essence](https://bg3.wiki/wiki/Consume_Life_Essence)
+[Consume Life Essence](../features/passive/consume-life-essence.md)
 
 Consume the life essence that you have collected to cast any Necromancy spell without consuming a [spell slot](../spells/spells.md).
 

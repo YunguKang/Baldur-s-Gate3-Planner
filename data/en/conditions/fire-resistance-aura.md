@@ -24,7 +24,7 @@ uids:
 
 **Fire Resistance Aura**
 
-- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `TWN_DISTILLERY_AURA_FIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_AURA_FIRE`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_AURA_FIRE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Condition: Resistant to Fire Damage
 
-**[Resistant to Fire Damage](https://bg3.wiki/wiki/Resistant_to_Fire_Damage)**
+**[Resistant to Fire Damage](resistant-to-fire-damage.md)**
 
 Radius: 7 m (23 ft)
 
@@ -46,8 +46,8 @@ Radius: 7 m (23 ft)
 
 ## Sources of Fire Resistance Aura
 
-- [Dreamlike Aura: Fire](https://bg3.wiki/wiki/Dreamlike_Aura:_Fire)
+- [Dreamlike Aura: Fire](../features/passive/dreamlike-aura-fire.md)
 
 ## Creatures with Fire Resistance Aura
 
-- [Fire Hallucination (creature)](https://bg3.wiki/wiki/Fire_Hallucination_(creature))
+- [Fire Hallucination (creature)](../creatures/fire-hallucination-creature.md)

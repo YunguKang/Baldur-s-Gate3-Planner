@@ -26,19 +26,19 @@ uids:
 **Deadly Orders**
 
 - Affected entity was ordered to attack a specific enemy.
-- It is more likely to target this enemy, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the enemy have [Advantage](https://bg3.wiki/wiki/Advantage).
+- It is more likely to target this enemy, and [Attack Rolls](../core-rules/attacks.md) against the enemy have [Advantage](../core-rules/advantage.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_ADMANTINEGOLEM_TAUNT`
+[Stack ID](../core-rules/conditions.md): `UND_ADMANTINEGOLEM_TAUNT`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Deadly Orders
 
-- [Deadly Orders](https://bg3.wiki/wiki/Deadly_Orders)
+- [Deadly Orders](../features/actions/deadly-orders.md)
 
 ## Conditions with the same stack ID
 
@@ -52,5 +52,5 @@ UND_ADMANTINEGOLEM_TAUNT
 
 | Condition | Effects |
 |---|---|
-| Deadly Orders | • Affected entity was ordered to attack a specific enemy.<br>• It is more likely to target this enemy, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the enemy have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| [Prime Target](https://bg3.wiki/wiki/Prime_Target) | • You have drawn [Grym](https://bg3.wiki/wiki/Grym)'s ire.<br>• Grym will attempt to attack this creature if possible. |
+| Deadly Orders | • Affected entity was ordered to attack a specific enemy.<br>• It is more likely to target this enemy, and [Attack Rolls](../core-rules/attacks.md) against the enemy have [Advantage](../core-rules/advantage.md). |
+| [Prime Target](prime-target.md) | • You have drawn [Grym](../creatures/grym.md)'s ire.<br>• Grym will attempt to attack this creature if possible. |

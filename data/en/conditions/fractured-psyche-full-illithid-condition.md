@@ -23,7 +23,7 @@ uids:
 
 **Fractured Psyche**
 
-- Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 5 and you have a -5 penalty to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Your [Armour Class](../core-rules/armour-class.md) is reduced by 5 and you have a -5 penalty to [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -31,12 +31,12 @@ UID
 
 `MF_IMPERIL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-This is the more powerful [Full-illithid](https://bg3.wiki/wiki/Full-illithid) version of the ability.
+This is the more powerful [Full-illithid](../races/full-illithid.md) version of the ability.
 
 ## Sources of Fractured Psyche
 
-- [Fracture Psyche (Full-illithid)](https://bg3.wiki/wiki/Fracture_Psyche_(Full-illithid))
+- [Fracture Psyche (Full-illithid)](../features/illithid-powers/fracture-psyche-full-illithid.md)

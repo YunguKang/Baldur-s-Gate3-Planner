@@ -26,21 +26,21 @@ uids:
 
 **Weavewalker**
 
-- One must remove all obstacles to follow one's destiny - [Arabella's](https://bg3.wiki/wiki/Arabella) favour grants affected creatures the benefits of [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)).
-- The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or magical effects.
-- The affected creature cannot be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained).
+- One must remove all obstacles to follow one's destiny - [Arabella's](../creatures/arabella.md) favour grants affected creatures the benefits of [Freedom of Movement](freedom-of-movement-condition.md).
+- The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](difficult-terrain.md), spells or magical effects.
+- The affected creature cannot be [Paralysed](paralysed.md) or [Restrained](restrained.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FREEDOM_OF_MOVEMENT`
+[Stack ID](../core-rules/conditions.md): `FREEDOM_OF_MOVEMENT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Notes
 
-- This condition is granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), as a reward by gaining Arabella as an ally during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+- This condition is granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward by gaining Arabella as an ally during [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 ## Conditions with the same stack ID
 
@@ -54,5 +54,5 @@ FREEDOM_OF_MOVEMENT
 
 | Condition | Effects |
 |---|---|
-| [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)) | • The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)), spells or magical effects.<br>• The affected creature cannot be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)). |
-| Weavewalker | • One must remove all obstacles to follow one's destiny - [Arabella's](https://bg3.wiki/wiki/Arabella) favour grants affected creatures the benefits of [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement_(condition)).<br>• The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) cannot be reduced by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or magical effects.<br>• The affected creature cannot be [Paralysed](https://bg3.wiki/wiki/Paralysed) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)). |
+| [Freedom of Movement](freedom-of-movement-condition.md) | • The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](technical/difficult-terrain-status-group.md), spells or magical effects.<br>• The affected creature cannot be [Paralyzed](technical/paralyzed-status-group.md) or [Restrained](technical/restrained-status-group.md). |
+| Weavewalker | • One must remove all obstacles to follow one's destiny - [Arabella's](../creatures/arabella.md) favour grants affected creatures the benefits of [Freedom of Movement](freedom-of-movement-condition.md).<br>• The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](difficult-terrain.md), spells or magical effects.<br>• The affected creature cannot be [Paralysed](paralysed.md) or [Restrained](restrained.md). |

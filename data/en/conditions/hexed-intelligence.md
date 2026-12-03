@@ -23,10 +23,10 @@ uids:
 
 **Hexed: Intelligence**
 
-- Creature suffers an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage from the spellcaster.
-- It also has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Creature suffers an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage from the spellcaster.
+- It also has [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) [Checks](../core-rules/abilities.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,10 +34,10 @@ UID
 
 `HEX_INTELLIGENCE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Hexed: Intelligence
 
-- [Hex (Intelligence)](https://bg3.wiki/wiki/Hex_(Intelligence))
+- [Hex (Intelligence)](../spells/level-1/hex-intelligence.md)

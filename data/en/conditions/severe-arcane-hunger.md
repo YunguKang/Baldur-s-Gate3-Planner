@@ -24,7 +24,7 @@ uids:
 
 **Severe Arcane Hunger**
 
-- The Netherese Orb in Gale's body is severely weakening him. He has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). His [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved.
+- The Netherese Orb in Gale's body is severely weakening him. He has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and all [Saving Throws](../core-rules/saving-throws.md). His [movement speed](../core-rules/resources.md) is halved.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `ORI_GALE_BOMB3`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- This is the third stage of [Arcane Hunger](https://bg3.wiki/wiki/Arcane_Hunger).
+- This is the third stage of [Arcane Hunger](arcane-hunger.md).

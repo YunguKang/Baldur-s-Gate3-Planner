@@ -24,7 +24,7 @@ uids:
 
 **Psionic Ward Aura**
 
-- The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](technical/frightened-status-group.md).
 
 ## Technical details
 
@@ -32,21 +32,21 @@ UID
 
 `GISHPRESENCE_GITHYANKI_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GISHPRESENCE_GITHYANKI_AURA`
+[Stack ID](../core-rules/conditions.md): `GISHPRESENCE_GITHYANKI_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Psionic Ward
 
-**[Psionic Ward](https://bg3.wiki/wiki/Psionic_Ward_(condition))**
+**[Psionic Ward](psionic-ward-condition.md)**
 
 Radius: 3 m (10 ft)
 
-- Affected entity has a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) while within 3 m (10 ft) of the spellcaster.
+- Affected entity has a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](technical/frightened-status-group.md) while within 3 m (10 ft) of the spellcaster.
 
 ## Notes
 
@@ -54,9 +54,9 @@ Radius: 3 m (10 ft)
 
 ## Creatures with Psionic Ward Aura
 
-- [Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins)
-- [Zhendila](https://bg3.wiki/wiki/Zhendila)
+- [Ghush'ins](../creatures/ghushins.md)
+- [Zhendila](../creatures/zhendila.md)
 
 ## Brief preview
 
-The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](technical/frightened-status-group.md).

@@ -24,7 +24,7 @@ uids:
 
 **Bhaal's Murderous Mark**
 
-- Affected entity's death grants a +1 [Armour Class](https://bg3.wiki/wiki/Armour_Class) bonus to the Slayer.
+- Affected entity's death grants a +1 [Armour Class](../core-rules/armour-class.md) bonus to the Slayer.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MARKEDFORBHALL_SLAYER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MARKEDFORBHALL_SLAYER`
+[Stack ID](../core-rules/conditions.md): `MARKEDFORBHALL_SLAYER`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Bhaal's Murderous Mark
 
-- [Let the Slaughter Begin](https://bg3.wiki/wiki/Let_the_Slaughter_Begin)
+- [Let the Slaughter Begin](../features/actions/let-the-slaughter-begin.md)

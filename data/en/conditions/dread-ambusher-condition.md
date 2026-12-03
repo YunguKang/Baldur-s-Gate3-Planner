@@ -24,20 +24,20 @@ uids:
 
 **Dread Ambusher**
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_speed) increased by 3 m (10 ft). Affected entity can also make an extra weapon attack that deals an additional 1d8 damage.
+- [Movement speed](../core-rules/resources.md) increased by 3 m (10 ft). Affected entity can also make an extra weapon attack that deals an additional 1d8 damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DREAD_AMBUSHER`
+[Stack ID](../core-rules/conditions.md): `DREAD_AMBUSHER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Dread Ambusher (Melee)](https://bg3.wiki/wiki/Dread_Ambusher_(Melee))**: On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.)
+- **[Dread Ambusher (Melee)](../features/actions/dread-ambusher-melee.md)**: On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.)
 
-- **[Dread Ambusher (Ranged)](https://bg3.wiki/wiki/Dread_Ambusher_(Ranged))**: On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.)
+- **[Dread Ambusher (Ranged)](../features/actions/dread-ambusher-ranged.md)**: On the first turn of each combat, ambush a target with an additional swift and precise attack. (Recharge: Per combat.)
 
 ## Sources of Dread Ambusher
 
-- [Dread Ambusher](https://bg3.wiki/wiki/Dread_Ambusher)
+- [Dread Ambusher](../features/passive/dread-ambusher.md)

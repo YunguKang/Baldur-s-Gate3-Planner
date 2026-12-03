@@ -33,7 +33,7 @@ UID
 
 `UND_MONKAMULET_MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Prone](technical/prone-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Unconscious](technical/unconscious-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Prone](technical/prone-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Unconscious](technical/unconscious-status-group.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 

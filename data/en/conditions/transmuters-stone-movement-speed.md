@@ -24,14 +24,14 @@ uids:
 
 **Transmuter's Stone: Movement Speed**
 
-- Affected entity's [movement speed](https://bg3.wiki/wiki/Movement_Speed) is increased by 3 m (10 ft), as long as it carries the transmuter's stone.
+- Affected entity's [movement speed](../core-rules/resources.md) is increased by 3 m (10 ft), as long as it carries the transmuter's stone.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRANSMUTERS_STONE_MOVEMENTSPEED`
+[Stack ID](../core-rules/conditions.md): `TRANSMUTERS_STONE_MOVEMENTSPEED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Transmuter's Stone: Movement Speed
 
-- [Transmuter's Stone (Speed)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Speed))
+- [Transmuter's Stone (Speed)](../items/other/transmuters-stone-speed.md)

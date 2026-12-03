@@ -26,7 +26,7 @@ uids:
 
 **Absorbed Essence: Sendai**
 
-- Sarevok's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 6.
+- Sarevok's [Armour Class](../core-rules/armour-class.md) is increased by 6.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 `LOW_SAREVOK_ESSENCE_SENDAI_IMAGE1`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MIRROR_IMAGE_1`
+[Stack ID](../core-rules/conditions.md): `MIRROR_IMAGE_1`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Conditions with the same stack ID
 
@@ -50,5 +50,5 @@ MIRROR_IMAGE_1
 
 | Condition | Effects |
 |---|---|
-| Absorbed Essence: Sendai | • Sarevok's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 6. |
-| [Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition)) | • The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears. |
+| Absorbed Essence: Sendai | • Sarevok's [Armour Class](../core-rules/armour-class.md) is increased by 6. |
+| [Mirror Image](mirror-image-condition.md) | • The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears. |

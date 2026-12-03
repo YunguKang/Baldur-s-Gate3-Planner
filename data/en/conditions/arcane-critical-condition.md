@@ -28,7 +28,7 @@ uids:
 
 **Arcane Critical**
 
-- The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 2. This effect can stack.
+- The number you need to [roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 2. This effect can stack.
 
 ## Technical details
 
@@ -36,9 +36,9 @@ UID
 
 `MAG_CRITICAL_ARCANIC_CRITICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CRITICAL_ARCANIC_CRITICAL`
+[Stack ID](../core-rules/conditions.md): `MAG_CRITICAL_ARCANIC_CRITICAL`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Notes
 
@@ -46,4 +46,4 @@ UID
 
 ## Sources of Arcane Critical
 
-- [Arcane Critical](https://bg3.wiki/wiki/Arcane_Critical)
+- [Arcane Critical](../spells/level-1/arcane-critical.md)

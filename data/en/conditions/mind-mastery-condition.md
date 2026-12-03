@@ -26,7 +26,7 @@ uids:
 - Forced to make a weapon attack against one of its allies by a duergar mind master.
 - Ends after the attack, or when hit.
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 `MIND_MASTERY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -44,4 +44,4 @@ UID
 
 ## Sources of Mind Mastery
 
-- [Mind Mastery](https://bg3.wiki/wiki/Mind_Mastery)
+- [Mind Mastery](../spells/level-3/mind-mastery.md)

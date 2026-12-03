@@ -32,14 +32,14 @@ UID
 
 `TWN_ARMOUR_SHADOW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_ARMOUR_SHADOW`
+[Stack ID](../core-rules/conditions.md): `TWN_ARMOUR_SHADOW`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Notes
 
-- Affects [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour). Does not increase the statistics of the entity itself, but notably the baseline statistics are greater when compared to those of other [animated armours](https://bg3.wiki/wiki/Animated_armour).
+- Affects [Hollow Armour](../creatures/hollow-armour.md). Does not increase the statistics of the entity itself, but notably the baseline statistics are greater when compared to those of other [animated armours](../races/animated-armour.md).
 
 ## Creatures with Shadow-Animated
 
-- [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour)
+- [Hollow Armour](../creatures/hollow-armour.md)

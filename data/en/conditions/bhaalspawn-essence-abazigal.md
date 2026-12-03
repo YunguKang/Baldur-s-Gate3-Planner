@@ -33,10 +33,10 @@ UID
 
 ## Condition: Martialling Cry
 
-**[Martialling Cry](https://bg3.wiki/wiki/Martialling_Cry)**
+**[Martialling Cry](martialling-cry.md)**
 
 - You deal maximum damage on all your attacks.
 
 ## Creatures with Bhaalspawn Essence: Abazigal
 
-- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
+- [Echo of Abazigal](../creatures/echo-of-abazigal.md)

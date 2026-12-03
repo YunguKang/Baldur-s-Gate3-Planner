@@ -25,8 +25,8 @@ uids:
 
 **Stage Fright**
 
-- Creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll)
-- Takes 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage each time they miss an Attack Roll
+- Creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md)
+- Takes 2d6 [Psychic](../core-rules/damage-types/psychic.md) damage each time they miss an Attack Roll
 - Removed upon succeeding on an Attack Roll
 
 ## Technical details
@@ -35,8 +35,8 @@ UID
 
 `STAGE_FRIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `STAGE_FRIGHT`
+[Stack ID](../core-rules/conditions.md): `STAGE_FRIGHT`
 
 ## Sources of Stage Fright
 
-- [Stage Fright](https://bg3.wiki/wiki/Stage_Fright)
+- [Stage Fright](../features/illithid-powers/stage-fright.md)

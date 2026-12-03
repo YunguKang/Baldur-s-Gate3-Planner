@@ -28,7 +28,7 @@ uids:
 
 **Moonbeam**
 
-- Creature is engulfed by ghostly flames that inflict 2~20 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. On a successful save, the creature still takes half damage.
+- Creature is engulfed by ghostly flames that inflict 2~20 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. On a successful save, the creature still takes half damage.
 
 ## Technical details
 
@@ -44,13 +44,13 @@ UIDs
 
 `MOONBEAM_6`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOONBEAM`
+[Stack ID](../core-rules/conditions.md): `MOONBEAM`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Moonbeam
 
-- [Moonbeam](https://bg3.wiki/wiki/Moonbeam_(aura))
-- [Moonfire](https://bg3.wiki/wiki/Moonfire)
+- [Moonbeam](moonbeam-aura.md)
+- [Moonfire](moonfire.md)

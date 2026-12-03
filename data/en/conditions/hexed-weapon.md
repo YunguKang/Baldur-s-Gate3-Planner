@@ -38,7 +38,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `PACT_BLADE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 [More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
@@ -59,9 +59,9 @@ UID
 - [Pactbound Maul](../equipment/weapons/pactbound-maul.md)
 - [Pactbound Sickle](../equipment/weapons/pactbound-sickle.md)
 - [Bind Hexed Weapon](../features/actions/bind-hexed-weapon.md)
-- [Pact of the Blade: Flail](https://bg3.wiki/wiki/Pact_of_the_Blade:_Flail)
-- [Pact of the Blade: Maul](https://bg3.wiki/wiki/Pact_of_the_Blade:_Maul)
-- [Pact of the Blade: Sickle](https://bg3.wiki/wiki/Pact_of_the_Blade:_Sickle)
+- [Pact of the Blade: Flail](../features/actions/pact-of-the-blade-flail.md)
+- [Pact of the Blade: Maul](../features/actions/pact-of-the-blade-maul.md)
+- [Pact of the Blade: Sickle](../features/actions/pact-of-the-blade-sickle.md)
 
 ## Conditions with the same stack ID
 

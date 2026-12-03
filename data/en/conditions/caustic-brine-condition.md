@@ -25,7 +25,7 @@ uids:
 
 **Caustic Brine**
 
-- Takes 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.
+- Takes 1d4 [Acid](../core-rules/damage-types/acid.md) damage per turn.
 
 ## Technical details
 
@@ -33,14 +33,14 @@ UID
 
 `CAUSTIC_BRINE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CAUSTIC_BRINE`
+[Stack ID](../core-rules/conditions.md): `CAUSTIC_BRINE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 ## Sources of Caustic Brine
 
-- [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine)
-- [Nature's Vengeance](https://bg3.wiki/wiki/Nature%27s_Vengeance)
+- [Caustic Brine](../core-rules/surfaces/caustic-brine.md)
+- [Nature's Vengeance](../features/passive/natures-vengeance.md)
 
 ## Conditions with the same stack ID
 
@@ -54,5 +54,5 @@ CAUSTIC_BRINE
 
 | Condition | Effects |
 |---|---|
-| [Burning Acid](https://bg3.wiki/wiki/Burning_Acid) | • The hatchery waters burn through all those who'd intrude upon it. |
-| Caustic Brine | • Takes 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn. |
+| [Burning Acid](burning-acid.md) | • The hatchery waters burn through all those who'd intrude upon it. |
+| Caustic Brine | • Takes 1d4 [Acid](../core-rules/damage-types/acid.md) damage per turn. |

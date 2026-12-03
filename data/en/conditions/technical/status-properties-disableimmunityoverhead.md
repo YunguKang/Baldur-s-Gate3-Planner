@@ -22,4 +22,4 @@ wiki_categories:
 | Condition | Effects |
 |---|---|
 | [Banished](../banished.md) | • Banished from this plane of existence.<br>• Can't be targeted.<br>• Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md) |
-| [Ethereal Escape](https://bg3.wiki/wiki/Ethereal_Escape_(condition)) | • As a [Reaction](../../core-rules/resources.md) to receiving damage, the incubus has travelled to the Ethereal Plane and can't be damaged or targeted until it returns at the start of its next turn. |
+| [Ethereal Escape](../ethereal-escape-condition.md) | • As a [Reaction](../../core-rules/resources.md) to receiving damage, the incubus has travelled to the Ethereal Plane and can't be damaged or targeted until it returns at the start of its next turn. |

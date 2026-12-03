@@ -32,20 +32,20 @@ UID
 
 `LOW_ROLAN_MASTER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_ROLAN_MASTER`
+[Stack ID](../core-rules/conditions.md): `LOW_ROLAN_MASTER`
 
 ## Grants:
 
-- **[Rolan's Fireball](https://bg3.wiki/wiki/Rolan%27s_Fireball) (Action + Level 4 Spell Slot)**: Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity and [Heating](https://bg3.wiki/wiki/Heat_Metal_(Condition)) metal weapons and armour caught in the flames.
+- **[Rolan's Fireball](../spells/level-4/rolans-fireball.md) (Action + Level 4 Spell Slot)**: Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity and [Heating](https://bg3.wiki/wiki/Heat_Metal_(Condition)) metal weapons and armour caught in the flames.
 
 ## Notes
 
-- Granted automatically to Rolan if he survives to Act Three, sides with the party, and [Lorroakan](https://bg3.wiki/wiki/Lorroakan) is defeated.
+- Granted automatically to Rolan if he survives to Act Three, sides with the party, and [Lorroakan](../creatures/lorroakan.md) is defeated.
 - Despite the condition saying level 11, Rolan is actually leveled to 12 instead.
 
 ## Creatures with Arcane Inheritor
 
-- [Rolan](https://bg3.wiki/wiki/Rolan)
+- [Rolan](../creatures/rolan.md)
 
 ## Brief preview
 

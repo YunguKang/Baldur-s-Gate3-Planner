@@ -24,7 +24,7 @@ uids:
 
 **Halfling Luck**
 
-- The luck of the smallfolk grants the affected entity [Advantage](https://bg3.wiki/wiki/Advantage) on Skill [Checks](https://bg3.wiki/wiki/Ability_Check) until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- The luck of the smallfolk grants the affected entity [Advantage](../core-rules/advantage.md) on Skill [Checks](../core-rules/abilities.md) until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MOO_BLOODPOTION_HALFLING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_HALFING`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_HALFING`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Halfling Luck
 
-- [Elixir of Halfling Luck](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck)
+- [Elixir of Halfling Luck](../items/consumables/elixir-of-halfling-luck.md)

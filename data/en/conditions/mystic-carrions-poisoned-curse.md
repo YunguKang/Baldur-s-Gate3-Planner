@@ -24,10 +24,10 @@ uids:
 
 **Mystic Carrion's Poisoned Curse**
 
-- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](https://bg3.wiki/wiki/Poisoned).
-- It must succeed a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the end of its turn or become afflicted by [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Blinding_Curse_(condition)) and receive 2d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](poisoned.md).
+- It must succeed a Constitution [Saving Throw](../core-rules/saving-throws.md) at the end of its turn or become afflicted by [Mystic Carrion's Blinding Curse](mystic-carrions-blinding-curse-condition.md) and receive 2d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -35,27 +35,27 @@ UID
 
 `LOW_FATHERCARRION_GREATERCURSE_1`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Mystic Carrion's Blinding Curse
 
-**[Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Blinding_Curse_(condition))**
+**[Mystic Carrion's Blinding Curse](mystic-carrions-blinding-curse-condition.md)**
 
 Duration: 3 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
-- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Blinded](https://bg3.wiki/wiki/Blinded).
-- It must succeed a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the end of its turn or become afflicted with [Mystic Carrion's Restraining Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Restraining_Curse) and receive 4d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](poisoned.md) and [Blinded](blinded.md).
+- It must succeed a Constitution [Saving Throw](../core-rules/saving-throws.md) at the end of its turn or become afflicted with [Mystic Carrion's Restraining Curse](mystic-carrions-restraining-curse.md) and receive 4d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 ## Condition: Poisoned
 
-**[Poisoned](https://bg3.wiki/wiki/Poisoned)**
+**[Poisoned](poisoned.md)**
 
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
 ## Sources of Mystic Carrion's Poisoned Curse
 
-- [Mystic Carrion's Vile Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Vile_Curse)
+- [Mystic Carrion's Vile Curse](../spells/level-6/mystic-carrions-vile-curse.md)

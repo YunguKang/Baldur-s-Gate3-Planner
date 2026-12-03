@@ -24,7 +24,7 @@ wiki_categories:
 **Dying**
 
 - This creature is dying. It will not move, take actions, or respond to damage in any way.
-- Attacks at melee range are guaranteed to hit and be [critical hits](https://bg3.wiki/wiki/Critical_hit). Ranged attacks have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Attacks at melee range are guaranteed to hit and be [critical hits](../core-rules/critical-hit.md). Ranged attacks have [Advantage](../core-rules/advantage.md).
 
 ## Notes
 
@@ -33,4 +33,4 @@ wiki_categories:
 
 ## Creatures with Dying
 
-- [Mind Flayer (nautiloid wreck)](https://bg3.wiki/wiki/Mind_Flayer_(nautiloid_wreck))
+- [Mind Flayer (nautiloid wreck)](../creatures/mind-flayer-nautiloid-wreck.md)

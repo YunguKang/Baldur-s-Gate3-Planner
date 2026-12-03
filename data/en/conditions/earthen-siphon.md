@@ -24,24 +24,24 @@ uids:
 
 **Earthen Siphon**
 
-- A nearby earth myrmidon grants the affected entity [Immunity](https://bg3.wiki/wiki/Immune) to Poison damage and an additional 3d8 [Poison](https://bg3.wiki/wiki/Poison) damage to [Elemental Rebuke](https://bg3.wiki/wiki/Elemental_Retort).
+- A nearby earth myrmidon grants the affected entity [Immunity](../core-rules/resistances.md) to Poison damage and an additional 3d8 [Poison](../core-rules/damage-types/poison.md) damage to [Elemental Rebuke](../spells/level-5/elemental-retort.md).
 
-- The affected entity also gains temporary access to [Chromatic Orb: Poison](https://bg3.wiki/wiki/Chromatic_Orb:_Poison) and an additional [Reaction](https://bg3.wiki/wiki/Resources#Reaction) per turn.
+- The affected entity also gains temporary access to [Chromatic Orb: Poison](../spells/level-1/chromatic-orb-poison.md) and an additional [Reaction](../core-rules/resources.md) per turn.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_LORROAKAN_EARTH`
+[Stack ID](../core-rules/conditions.md): `LOW_LORROAKAN_EARTH`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Notes
 
-- Prior to [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this condition did not grant an extra reaction per turn.
+- Prior to [Patch #7](../meta/patch-notes.md), this condition did not grant an extra reaction per turn.
 
 ## Creatures with Earthen Siphon
 
-- [Lorroakan](https://bg3.wiki/wiki/Lorroakan)
+- [Lorroakan](../creatures/lorroakan.md)
 
 ## Brief preview
 
-Immunity to [poison](https://bg3.wiki/wiki/Poison) and additional poison damage to [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort).
+Immunity to [poison](../core-rules/damage-types/poison.md) and additional poison damage to [Elemental Retort](../spells/level-5/elemental-retort.md).

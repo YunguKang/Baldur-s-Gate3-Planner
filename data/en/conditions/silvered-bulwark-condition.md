@@ -25,7 +25,7 @@ uids:
 
 **Silvered Bulwark**
 
-- Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. This protection is shared by every creature and object within the barrier.
+- Affected entity is [Immune](../core-rules/resistances.md) to all damage. This protection is shared by every creature and object within the barrier.
 
 ## Technical details
 
@@ -33,19 +33,19 @@ UID
 
 `LOW_RAMAZITHSTOWER_NIGHTSONG_GLOBE_FUNCTIONAL_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INVULNERABLE`
+[Stack ID](../core-rules/conditions.md): `INVULNERABLE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible)
+[More properties](../core-rules/conditions.md): [IsInvulnerable](technical/status-properties-isinvulnerable.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md)
 
 ## Sources of Silvered Bulwark
 
-- [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark)
+- [Silvered Bulwark](../spells/level-6/silvered-bulwark.md)
 
 ## Conditions with the same stack ID
 
@@ -59,9 +59,9 @@ INVULNERABLE
 
 | Condition | Effects |
 |---|---|
-| [Eternally Bound](https://bg3.wiki/wiki/Eternally_Bound) | • Cazador will not let this spawn die - it is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Ketheric_Thorm)) | • Ketheric is [Immune](https://bg3.wiki/wiki/Immune) against all damage while he has the Nightsong imprisoned. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Globe_of_Invulnerability)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage.<br>• Grants [Advantage](https://bg3.wiki/wiki/Advantage) on all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Shadow Visage](https://bg3.wiki/wiki/Shadow_Visage_(condition)) | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
-| Silvered Bulwark | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. This protection is shared by every creature and object within the barrier. |
+| [Eternally Bound](eternally-bound.md) | • Cazador will not let this spawn die - it is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-ketheric-thorm.md) | • Ketheric is [Immune](../core-rules/resistances.md) against all damage while he has the Nightsong imprisoned. |
+| [Invulnerable](invulnerable.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-globe-of-invulnerability.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage.<br>• Grants [Advantage](../core-rules/advantage.md) on all [Saving Throws](../core-rules/saving-throws.md). |
+| [Shadow Visage](shadow-visage-condition.md) | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
+| Silvered Bulwark | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. This protection is shared by every creature and object within the barrier. |

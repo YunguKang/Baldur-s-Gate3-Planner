@@ -24,9 +24,9 @@ uids:
 
 **Faltering Will**
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Checks) until [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](../core-rules/abilities.md) until [Long Rest](../core-rules/resting.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `HAG_FALTERING_WILL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Bugs
 
-- The tooltip description in-game erroneously states disadvantage on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), rather than Ability Checks.
+- The tooltip description in-game erroneously states disadvantage on [Saving Throws](../core-rules/saving-throws.md), rather than Ability Checks.
 
 ## Sources of Faltering Will
 
-- [Faltering Will](https://bg3.wiki/wiki/Faltering_Will)
+- [Faltering Will](../items/consumables/faltering-will.md)

@@ -36,7 +36,7 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `DOWNED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Incapacitated](technical/incapacitated-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Incapacitated](technical/incapacitated-status-group.md)
 
 [More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
@@ -56,7 +56,7 @@ DOWNED
 
 | Condition | Effects |
 |---|---|
-| [Coerced](https://bg3.wiki/wiki/Coerced) | • Forced to fight for Nere and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) each turn.<br>• Ends upon taking any non-Psychic damage. |
+| [Coerced](coerced.md) | • Forced to fight for Nere and takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) each turn.<br>• Ends upon taking any non-Psychic damage. |
 | Downed | • If you reach 0 hit points, you fall Unconscious and must make [Death Saving Throws](../core-rules/death-saving-throw.md). On 3 successes, you stop bleeding out and become Stable. On 3 failures, you [Die](dead.md).<br>• Any damage you receive while unconscious counts as one failure.<br>• If you regain any [Hit Points](../core-rules/hit-points.md), the condition is removed. If an ally [helps](../features/actions/help.md) you, you regain 1 hit point. |
 
 ## Removal
@@ -78,10 +78,10 @@ Instead of being Downed, one can "cheat death" via the effects in the chart belo
 | Condition | Source | Replacement Effect | Condition Duration | Limitation |
 |---|---|---|---|---|
 | [After Death Do Us Part](../features/passive/after-death-do-us-part-passive-feature.md) | [After Death Do Us Part](../equipment/rings/after-death-do-us-part.md) Passive | 12 max [Hit Points](../core-rules/hit-points.md) | Duration: Permanent | Applies [Shadow Possession](shadow-possession.md)<br> Recharge: [Long rest](../core-rules/resting.md) |
-| [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) | [Death Ward](../spells/level-4/death-ward.md) Spell | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Until [long rest](../core-rules/resting.md) |  |
-| [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) | [Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: 2 turns | Applies to targets [Healed](../core-rules/healing.md) |
+| [Death Ward](death-ward-condition.md) | [Death Ward](../spells/level-4/death-ward.md) Spell | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Until [long rest](../core-rules/resting.md) |  |
+| [Death Ward](death-ward-condition.md) | [Aegis Palms](../features/passive/aegis-palms.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: 2 turns | Applies to targets [Healed](../core-rules/healing.md) |
 | [Lathander's Blessing](../features/passive/lathanders-blessing.md) | [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) Passive | 2d6 [Hit Points](../core-rules/hit-points.md) <br> +1d6 [Hit Points](../core-rules/hit-points.md) to allies within 9 m (30 ft) | Duration: Permanent | Recharge: [Long rest](../core-rules/resting.md) |
 | [Relentless Endurance](../features/passive/relentless-endurance.md) | Level 1 [Half-Orc](../races/half-orc.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Permanent | Recharge: [Long rest](../core-rules/resting.md) |
 | [Relentless Rage](../features/passive/relentless-rage.md) | Level 11 [Barbarian](../classes/barbarian.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Permanent | If [Enraged](rage-condition.md) <br> Recharge: [Short rest](../core-rules/resting.md) |
 | [Strength of the Grave](../features/passive/strength-of-the-grave.md) | Level 1 [Shadow Magic](../classes/subclasses/shadow-magic.md) [Sorcerer](../classes/sorcerer.md) Passive | 1 [Hit Point](../core-rules/hit-points.md) | Duration: Permanent | Recharge: [Long rest](../core-rules/resting.md) |
-| [Survival Instinct](https://bg3.wiki/wiki/Survival_Instinct_(condition)) | [Survival Instinct](../features/illithid-powers/survival-instinct.md) Action | 3d4 [Hit Points](../core-rules/hit-points.md) | Duration: 3 turns | Recharge: [Short rest](../core-rules/resting.md) |
+| [Survival Instinct](survival-instinct-condition.md) | [Survival Instinct](../features/illithid-powers/survival-instinct.md) Action | 3d4 [Hit Points](../core-rules/hit-points.md) | Duration: 3 turns | Recharge: [Short rest](../core-rules/resting.md) |

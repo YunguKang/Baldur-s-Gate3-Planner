@@ -39,21 +39,21 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `FREEDOM_OF_MOVEMENT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Freedom of Movement
 
 - [Boots of Persistence](../equipment/footwear/boots-of-persistence.md)
-- [Oil of Slipperiness](https://bg3.wiki/wiki/Oil_of_Slipperiness)
+- [Oil of Slipperiness](../items/consumables/oil-of-slipperiness.md)
 - [Freedom of Movement](../spells/level-4/freedom-of-movement.md)
 
 ## Creatures with Freedom of Movement
 
 - [Aelis Siryasius](../creatures/aelis-siryasius.md)
-- [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric)
-- [Leafsong](https://bg3.wiki/wiki/Leafsong)
-- [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
-- [Unnatural Blot](https://bg3.wiki/wiki/Unnatural_Blot)
+- [Hellrider Cleric](../creatures/hellrider-cleric.md)
+- [Leafsong](../creatures/leafsong.md)
+- [Lyrthindor](../creatures/lyrthindor.md)
+- [Unnatural Blot](../creatures/unnatural-blot.md)
 
 ## Conditions with the same stack ID
 
@@ -68,7 +68,7 @@ FREEDOM_OF_MOVEMENT
 | Condition | Effects |
 |---|---|
 | Freedom of Movement | • The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](technical/difficult-terrain-status-group.md), spells or magical effects.<br>• The affected creature cannot be [Paralyzed](technical/paralyzed-status-group.md) or [Restrained](technical/restrained-status-group.md). |
-| [Weavewalker](https://bg3.wiki/wiki/Weavewalker) | • One must remove all obstacles to follow one's destiny - [Arabella's](../creatures/arabella.md) favour grants affected creatures the benefits of Freedom of Movement.<br>• The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](difficult-terrain.md), spells or magical effects.<br>• The affected creature cannot be [Paralysed](paralysed.md) or [Restrained](restrained.md). |
+| [Weavewalker](weavewalker.md) | • One must remove all obstacles to follow one's destiny - [Arabella's](../creatures/arabella.md) favour grants affected creatures the benefits of Freedom of Movement.<br>• The affected creature's [Movement Speed](../core-rules/resources.md) cannot be reduced by [Difficult Terrain](difficult-terrain.md), spells or magical effects.<br>• The affected creature cannot be [Paralysed](paralysed.md) or [Restrained](restrained.md). |
 
 ## Brief preview
 

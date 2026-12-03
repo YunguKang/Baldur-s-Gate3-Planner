@@ -22,11 +22,11 @@ uids:
 
 # Fleeting Protection
 
-> Not to be confused with [Radiant Retort (condition)](https://bg3.wiki/wiki/Radiant_Retort_(condition))
+> Not to be confused with [Radiant Retort (condition)](radiant-retort-condition.md)
 
 **Fleeting Protection**
 
-- If the affected entity is attacked with [Radiant](https://bg3.wiki/wiki/Radiant) damage, Raphael's protection reflects twice that amount as [Fire](https://bg3.wiki/wiki/Fire) damage and this condition ends.
+- If the affected entity is attacked with [Radiant](../core-rules/damage-types/radiant.md) damage, Raphael's protection reflects twice that amount as [Fire](../core-rules/damage-types/fire.md) damage and this condition ends.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 `LOW_HOUSEOFHOPE_AEGIS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUSEOFHOPE_AEGIS`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUSEOFHOPE_AEGIS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Creatures with Fleeting Protection
 
-- [Vengeful Boar (creature)](https://bg3.wiki/wiki/Vengeful_Boar_(creature))
-- [Vengeful Cambion](https://bg3.wiki/wiki/Vengeful_Cambion)
-- [Vengeful Imp (creature)](https://bg3.wiki/wiki/Vengeful_Imp_(creature))
-- [Vengeful Merregon](https://bg3.wiki/wiki/Vengeful_Merregon)
+- [Vengeful Boar (creature)](../creatures/vengeful-boar-creature.md)
+- [Vengeful Cambion](../creatures/vengeful-cambion.md)
+- [Vengeful Imp (creature)](../creatures/vengeful-imp-creature.md)
+- [Vengeful Merregon](../creatures/vengeful-merregon.md)
 
 ## Brief preview
 
-Reflects [Radiant](https://bg3.wiki/wiki/Radiant) damage back to attacker as 2x [Fire](https://bg3.wiki/wiki/Fire) damage, only once.
+Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.

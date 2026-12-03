@@ -25,7 +25,7 @@ uids:
 
 **Slash the Weak**
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Slashing](https://bg3.wiki/wiki/Slashing) damage for 3 turns, or until it takes damage.
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage for 3 turns, or until it takes damage.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `MAG_GISH_SLASHING_VULNERABILITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_GISH_WEAKNESS_BRANDING`
+[Stack ID](../core-rules/conditions.md): `MAG_GISH_WEAKNESS_BRANDING`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Slash the Weak
 
-- [Slash the Weak](https://bg3.wiki/wiki/Slash_the_Weak)
+- [Slash the Weak](../spells/level-1/slash-the-weak.md)
 
 ## Conditions with the same stack ID
 
@@ -53,6 +53,6 @@ MAG_GISH_WEAKNESS_BRANDING
 
 | Condition | Effects |
 |---|---|
-| [Bludgeon the Weak](https://bg3.wiki/wiki/Bludgeon_the_Weak_(condition)) | • Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage for 3 turns, or until it takes damage. |
-| [Pierce the Weak](https://bg3.wiki/wiki/Pierce_the_Weak_(condition)) | • Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage for 3 turns, or until it takes damage. |
-| Slash the Weak | • Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Slashing](https://bg3.wiki/wiki/Slashing) damage for 3 turns, or until it takes damage. |
+| [Bludgeon the Weak](bludgeon-the-weak-condition.md) | • Affected entity is [Vulnerable](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage for 3 turns, or until it takes damage. |
+| [Pierce the Weak](pierce-the-weak-condition.md) | • Affected entity is [Vulnerable](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage for 3 turns, or until it takes damage. |
+| Slash the Weak | • Affected entity is [Vulnerable](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md) damage for 3 turns, or until it takes damage. |

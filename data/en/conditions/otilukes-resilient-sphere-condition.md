@@ -24,7 +24,7 @@ uids:
 
 **Otiluke's Resilient Sphere**
 
-- The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
+- The affected creature is enclosed in an arcane sphere and can neither be damaged by attacks or effects from outside the sphere, nor can it damage anything outside the sphere. The affected creature's [Movement Speed](../core-rules/resources.md) is halved.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `RESILIENT_SPHERE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RESILIENT_SPHERE`
+[Stack ID](../core-rules/conditions.md): `RESILIENT_SPHERE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableInteractions](https://bg3.wiki/wiki/Status_properties/DisableInteractions), [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable)
+[More properties](../core-rules/conditions.md): [DisableInteractions](technical/status-properties-disableinteractions.md), [IsInvulnerable](technical/status-properties-isinvulnerable.md)
 
 ## Sources of Otiluke's Resilient Sphere
 
-- [Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Otiluke%27s_Resilient_Sphere)
-- [Wild Magic: Resilient Sphere](https://bg3.wiki/wiki/Wild_Magic:_Resilient_Sphere)
+- [Otiluke's Resilient Sphere](../spells/level-4/otilukes-resilient-sphere.md)
+- [Wild Magic: Resilient Sphere](../features/actions/wild-magic-resilient-sphere.md)

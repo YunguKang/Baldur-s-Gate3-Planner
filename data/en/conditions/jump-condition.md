@@ -25,7 +25,7 @@ uids:
 
 **Jump**
 
-- [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
+- [Jump](../features/actions/jump.md) distance is tripled.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `LONG_JUMP`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LONG_JUMP`
+[Stack ID](../core-rules/conditions.md): `LONG_JUMP`
 
 ## Sources of Jump
 
-- [Scroll of Jump](https://bg3.wiki/wiki/Scroll_of_Jump)
-- [Enhance Leap](https://bg3.wiki/wiki/Enhance_Leap)
-- [Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump)
+- [Scroll of Jump](../items/consumables/scroll-of-jump.md)
+- [Enhance Leap](../spells/level-1/enhance-leap.md)
+- [Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md)
 
 ## Creatures with Jump
 
-- [The Darkening Hunt](https://bg3.wiki/wiki/The_Darkening_Hunt)
+- [The Darkening Hunt](../creatures/the-darkening-hunt.md)
 
 ## Conditions with the same stack ID
 
@@ -57,10 +57,10 @@ LONG_JUMP
 
 | Condition | Effects |
 |---|---|
-| [Astral Gravity](https://bg3.wiki/wiki/Astral_Gravity) | • Gravity on the Astral Plane is different than on Faerûn.<br>• The affected entity is [Immune](https://bg3.wiki/wiki/Immune) to [Falling damage](https://bg3.wiki/wiki/Falling_damage) and its [Jump](https://bg3.wiki/wiki/Jump) distance is tripled.<br>• [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is tripled. |
-| Jump | • [Jump](https://bg3.wiki/wiki/Jump) distance is tripled. |
-| [Potion of Glorious Vaulting](https://bg3.wiki/wiki/Potion_of_Glorious_Vaulting_(condition)) | • [Jump](https://bg3.wiki/wiki/Jump) distance is tripled |
+| [Astral Gravity](astral-gravity.md) | • Gravity on the Astral Plane is different than on Faerûn.<br>• The affected entity is [Immune](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md) and its [Jump](../features/actions/jump.md) distance is tripled.<br>• [Carrying capacity](../core-rules/carrying-capacity.md) is tripled. |
+| Jump | • [Jump](../features/actions/jump.md) distance is tripled. |
+| [Potion of Glorious Vaulting](potion-of-glorious-vaulting-condition.md) | • [Jump](../features/actions/jump.md) distance is tripled |
 
 ## Brief preview
 
-[Jump](https://bg3.wiki/wiki/Jump) distance is tripled.
+[Jump](../features/actions/jump.md) distance is tripled.

@@ -24,7 +24,7 @@ uids:
 
 **Nightbringer's Beloved**
 
-- Shar's ardent favour lets her chosen disciple regain 7d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) every time they use their [Channel Divinity Charges](https://bg3.wiki/wiki/Channel_Divinity_Charge).
+- Shar's ardent favour lets her chosen disciple regain 7d8 [Hit Points](../core-rules/hit-points.md) every time they use their [Channel Divinity Charges](../features/other/channel-divinity-charge.md).
 
 ## Technical details
 
@@ -32,21 +32,21 @@ UID
 
 `LOW_HOUSEOFGRIEF_SHARSFAVOUR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUSEOFGRIEF_SHARSFAVOUR`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUSEOFGRIEF_SHARSFAVOUR`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
-- If [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is on Dark Justiciar route, she gains this condition instead of [Viconia](https://bg3.wiki/wiki/Viconia).
-- Does not apply healing from using [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death), [Destructive Wrath](https://bg3.wiki/wiki/Destructive_Wrath), [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(cleric)), or [War God's Blessing](https://bg3.wiki/wiki/War_God%27s_Blessing).
+- If [Shadowheart](../creatures/shadowheart.md) is on Dark Justiciar route, she gains this condition instead of [Viconia](../creatures/viconia-devir.md).
+- Does not apply healing from using [Touch of Death](../features/actions/touch-of-death.md), [Destructive Wrath](../features/passive/destructive-wrath.md), [Speak with Animals](../features/actions/speak-with-animals-cleric.md), or [War God's Blessing](../features/actions/war-gods-blessing.md).
 
 ## Creatures with Nightbringer's Beloved
 
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+- [Viconia DeVir](../creatures/viconia-devir.md)
 
 ## Brief preview
 
-+7d8 HP when using [Channel Divinity](https://bg3.wiki/wiki/Channel_Divinity_Charge).
++7d8 HP when using [Channel Divinity](../features/other/channel-divinity-charge.md).

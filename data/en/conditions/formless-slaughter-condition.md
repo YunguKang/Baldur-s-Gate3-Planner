@@ -32,10 +32,10 @@ UID
 
 `MAG_ORIN_SHAPESHIFTER_GAMBIT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_ORIN_SHAPESHIFTER_GAMBIT`
+[Stack ID](../core-rules/conditions.md): `MAG_ORIN_SHAPESHIFTER_GAMBIT`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Formless Slaughter
 
-- [Formless Slaughter](https://bg3.wiki/wiki/Formless_Slaughter)
+- [Formless Slaughter](../features/passive/formless-slaughter.md)

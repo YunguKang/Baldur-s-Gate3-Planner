@@ -24,7 +24,7 @@ uids:
 
 **Acid Resistance Aura**
 
-- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `TWN_DISTILLERY_AURA_ACID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_AURA_ACID`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_AURA_ACID`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Condition: Resistant to Acid Damage
 
-**[Resistant to Acid Damage](https://bg3.wiki/wiki/Resistant_to_Acid_Damage)**
+**[Resistant to Acid Damage](resistant-to-acid-damage.md)**
 
 Radius: 7 m (23 ft)
 
@@ -46,8 +46,8 @@ Radius: 7 m (23 ft)
 
 ## Sources of Acid Resistance Aura
 
-- [Dreamlike Aura: Acid](https://bg3.wiki/wiki/Dreamlike_Aura:_Acid)
+- [Dreamlike Aura: Acid](../features/passive/dreamlike-aura-acid.md)
 
 ## Creatures with Acid Resistance Aura
 
-- [Acid Hallucination (creature)](https://bg3.wiki/wiki/Acid_Hallucination_(creature))
+- [Acid Hallucination (creature)](../creatures/acid-hallucination-creature.md)

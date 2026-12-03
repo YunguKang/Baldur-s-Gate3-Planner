@@ -23,7 +23,7 @@ uids:
 
 **Spreading Spores**
 
-- Affected entity is inhaling dry, throat-closing spores that deal 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn.
+- Affected entity is inhaling dry, throat-closing spores that deal 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn.
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `SPREADING_SPORES_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Spreading Spores
 
-- [Spreading Spores](https://bg3.wiki/wiki/Spreading_Spores_(area))
+- [Spreading Spores](../spells/areas/spreading-spores-area.md)

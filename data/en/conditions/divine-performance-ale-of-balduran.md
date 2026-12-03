@@ -33,13 +33,13 @@ UID
 
 `EPI_DIVINE_BARD_PERFORM_BALDURANALE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EPI_DIVINE_BARD_PERFORM`
+[Stack ID](../core-rules/conditions.md): `EPI_DIVINE_BARD_PERFORM`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [Performing](https://bg3.wiki/wiki/Status_properties/Performing), [UnsheathInstrument](https://bg3.wiki/wiki/Status_properties/UnsheathInstrument)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [Performing](technical/status-properties-performing.md), [UnsheathInstrument](technical/status-properties-unsheathinstrument.md)
 
 ## Sources of Divine Performance: Ale of Balduran
 
-- One of the songs [Milil](https://bg3.wiki/wiki/Milil) can perform during the [Epilogue](https://bg3.wiki/wiki/Epilogue)
+- One of the songs [Milil](../creatures/milil.md) can perform during the [Epilogue](../quests/acts/epilogue.md)
 
 ## Conditions with the same stack ID
 
@@ -54,8 +54,8 @@ EPI_DIVINE_BARD_PERFORM
 | Condition | Effects |
 |---|---|
 | Divine Performance: Ale of Balduran | • Playing a pretty song, reminiscent of days spent in a tavern. |
-| [Divine Performance: Bard Dance](https://bg3.wiki/wiki/Divine_Performance:_Bard_Dance) | • Playing a lively song that encourages dancing. |
-| [Divine Performance: Endless Spring](https://bg3.wiki/wiki/Divine_Performance:_Endless_Spring) | • Playing a new composition that tantalises the ears and reaches the soul. |
-| [Divine Performance: New Light](https://bg3.wiki/wiki/Divine_Performance:_New_Light) | • Playing a thoughtful song, a reminder that even in darkness, light can shine through. |
-| [Divine Performance: Streets and Faces](https://bg3.wiki/wiki/Divine_Performance:_Streets_and_Faces) | • Playing a rich and warm song, a reminder of bustling streets. |
-| [Divine Performance: We Live Another Day](https://bg3.wiki/wiki/Divine_Performance:_We_Live_Another_Day) | • Playing a nostalgic and gentle song, evoking fond memories of time on the road. |
+| [Divine Performance: Bard Dance](divine-performance-bard-dance.md) | • Playing a lively song that encourages dancing. |
+| [Divine Performance: Endless Spring](divine-performance-endless-spring.md) | • Playing a new composition that tantalises the ears and reaches the soul. |
+| [Divine Performance: New Light](divine-performance-new-light.md) | • Playing a thoughtful song, a reminder that even in darkness, light can shine through. |
+| [Divine Performance: Streets and Faces](divine-performance-streets-and-faces.md) | • Playing a rich and warm song, a reminder of bustling streets. |
+| [Divine Performance: We Live Another Day](divine-performance-we-live-another-day.md) | • Playing a nostalgic and gentle song, evoking fond memories of time on the road. |

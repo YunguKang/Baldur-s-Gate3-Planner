@@ -25,11 +25,11 @@ uids:
 
 # Legendary Action: Tyrannical Branding (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Tyrannical Branding**
 
-- Immediately after being struck, Gortash can [Brand](https://bg3.wiki/wiki/Tyrannical_Branding) his attacker.
+- Immediately after being struck, Gortash can [Brand](../features/actions/tyrannical-branding.md) his attacker.
 
 ## Technical details
 
@@ -37,16 +37,16 @@ UID
 
 `LEGENDARYACTION_WYR_DIVINEBECKONING_GORTASH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_WYR_DIVINEBECKONING_GORTASH`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_WYR_DIVINEBECKONING_GORTASH`
 
 ## Reaction: Tyrannical Branding
 
 Tyrannical Branding
 
-Place a [Tyrant's Curse](https://bg3.wiki/wiki/Tyrannical_Curse) on a target.
+Place a [Tyrant's Curse](tyrannical-curse.md) on a target.
 
 - UID `Interrupt_WYR_DivineBeckoning_Gortash`
 
 ## Sources of Legendary Action: Tyrannical Branding
 
-- [Legendary Action: Tyrannical Branding](https://bg3.wiki/wiki/Legendary_Action:_Tyrannical_Branding)
+- [Legendary Action: Tyrannical Branding](../features/passive/legendary-action-tyrannical-branding.md)

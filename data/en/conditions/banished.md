@@ -24,7 +24,7 @@ uids:
 
 # Banished
 
-> "Banished" redirects here. For the note by the same name, see [Banished (note)](https://bg3.wiki/wiki/Banished_(note)).
+> "Banished" redirects here. For the note by the same name, see [Banished (note)](../items/books/banished-note.md).
 
 **Banished**
 
@@ -46,15 +46,15 @@ UIDs
 
 `LOW_BANISHED_HOPE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md)
 
 [More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableImmunityOverhead](technical/status-properties-disableimmunityoverhead.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Banished
 
 - [Banishing Smite](../spells/level-5/banishing-smite.md)
-- [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee))
-- [Banishing Smite (Ranged)](https://bg3.wiki/wiki/Banishing_Smite_(Ranged))
+- [Banishing Smite (Melee)](../spells/level-5/banishing-smite-melee.md)
+- [Banishing Smite (Ranged)](../spells/level-5/banishing-smite-ranged.md)
 - [Banishment](../spells/level-4/banishment.md)
 - [Revoke Guest Status](../spells/level-5/revoke-guest-status.md)
 - [Arcane Shot: Banishing Arrow](../features/actions/arcane-shot-banishing-arrow.md)

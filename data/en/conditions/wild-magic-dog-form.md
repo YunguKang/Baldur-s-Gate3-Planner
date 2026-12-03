@@ -34,7 +34,7 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `WILDMAGIC_CAT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_RemoveOnRespec](technical/sg-removeonrespec.md), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
 ## Creature: Dog
 
@@ -43,7 +43,7 @@ uids:
 | Hit Points | Hit Points | 5 |
 | Armour Class | Armour Class | 14 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(dog)) (Action)**: Bite a target.
+- **[Bite](../features/actions/bite-dog.md) (Action)**: Bite a target.
 
 ## Conditions with the same stack ID
 

@@ -24,9 +24,9 @@ uids:
 
 **Miasmic Mists Aura**
 
-- At the start of Cazador's turns, this creature may become [Blinded](https://bg3.wiki/wiki/Blinded) and take 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) while within 4 m (13 ft) of the vampire.
+- At the start of Cazador's turns, this creature may become [Blinded](blinded.md) and take 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) while within 4 m (13 ft) of the vampire.
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
+[Blinded](technical/blinded-status-group.md)
 
 ## Technical details
 
@@ -34,14 +34,14 @@ UID
 
 `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_TACTICIAN_AURA_STATUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_TACTICIAN_AURA_STATUS`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_TACTICIAN_AURA_STATUS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Blind](https://bg3.wiki/wiki/Status_properties/Blind), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Miasmic Mists Aura
 
-- [Miasmic Mists](https://bg3.wiki/wiki/Miasmic_Mists)
+- [Miasmic Mists](miasmic-mists.md)

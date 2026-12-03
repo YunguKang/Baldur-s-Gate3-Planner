@@ -33,16 +33,16 @@ UID
 
 `GB_GUARDKILLER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- [Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition)) prevents guards from attacking characters with this condition.
+- [Disguise Self](disguise-self-condition.md) prevents guards from attacking characters with this condition.
 - This condition only upsets the faction whose guards you killed and clears when starting a new Act (Act One to Act Two or Act Two to Act Three).
-- If a character is forced to kill a guard, for example by [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness), they still receive this condition.
-- This condition is removed upon death, even upon a subsequent [Revivify](https://bg3.wiki/wiki/Revivify) or resurrection from [Withers](https://bg3.wiki/wiki/Withers).
+- If a character is forced to kill a guard, for example by [Crown of Madness](../spells/level-2/crown-of-madness.md), they still receive this condition.
+- This condition is removed upon death, even upon a subsequent [Revivify](../spells/level-3/revivify.md) or resurrection from [Withers](../creatures/withers.md).
 
 ## Bugs
 

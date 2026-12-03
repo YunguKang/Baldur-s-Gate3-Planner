@@ -35,17 +35,17 @@ UIDs
 
 `HAG_MASK_CONTROLLED_NPC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_MASK_CONTROLLED`
+[Stack ID](../core-rules/conditions.md): `HAG_MASK_CONTROLLED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Possessed](https://bg3.wiki/wiki/SG_Possessed), [SG_ScriptedPeaceBehaviour](https://bg3.wiki/wiki/SG_ScriptedPeaceBehaviour)
+[Status groups](../core-rules/status-groups.md): [SG_Possessed](https://bg3.wiki/wiki/SG_Possessed), [SG_ScriptedPeaceBehaviour](technical/sg-scriptedpeacebehaviour.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md)
 
 ## Notes
 
 - An affected party member is fully controlled by the game's AI, which may behave in unexpected ways.
-- Despite the tooltip description saying it lasts until mask removal or death, the condition can be suppressed each turn by a successful [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 19 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw)
+- Despite the tooltip description saying it lasts until mask removal or death, the condition can be suppressed each turn by a successful [DC](../core-rules/dice-rolls.md) 19 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md)
 
 ## Sources of Hag's Pawn
 
-- [Ephemeral Whispers](https://bg3.wiki/wiki/Ephemeral_Whispers)
+- [Ephemeral Whispers](ephemeral-whispers.md)

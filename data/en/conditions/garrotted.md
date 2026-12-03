@@ -46,7 +46,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `SILENCED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_Restrained](technical/restrained-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md), [SG_Restrained](technical/restrained-status-group.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -56,10 +56,10 @@ UIDs
 
 ## Sources of Garrotted
 
-- [Garrotte](https://bg3.wiki/wiki/Garrotte)
-- [Garrotte (Meazel)](https://bg3.wiki/wiki/Garrotte_(Meazel))
-- [Garrotte (Meazel, tactician)](https://bg3.wiki/wiki/Garrotte_(Meazel,_tactician))
-- [Garrotte (Sorn Orlith)](https://bg3.wiki/wiki/Garrotte_(Sorn_Orlith))
+- [Garrotte](../features/actions/garrotte.md)
+- [Garrotte (Meazel)](../features/actions/garrotte-meazel.md)
+- [Garrotte (Meazel, tactician)](../features/actions/garrotte-meazel-tactician.md)
+- [Garrotte (Sorn Orlith)](../features/actions/garrotte-sorn-orlith.md)
 
 ## Conditions with the same stack ID
 
@@ -75,4 +75,4 @@ SILENCED
 |---|---|
 | Garrotted | • Affected entity is being strangled by a garrotte. It is [Silenced](silenced.md) and takes 3d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn.<br>• Both the entity and the garrotter can't move until the condition ends.<br>• If the entity and the garrotter are forcibly moved more than 5 m (17 ft) apart, this condition ends. |
 | [Silenced](silenced.md) | • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../core-rules/damage-types/thunder.md) damage. |
-| [Singing](https://bg3.wiki/wiki/Singing) | • The harpy [Lures](https://bg3.wiki/wiki/Luring_Song_(condition)) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |
+| [Singing](singing.md) | • The harpy [Lures](luring-song-condition.md) nearby creatures with a magical melody.<br>• The song ends if she is incapacitated or loses concentration. |

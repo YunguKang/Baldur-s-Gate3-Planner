@@ -23,18 +23,18 @@ uids:
 
 # Tyrant's Edict
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Tyrant's Edict**
 
-- Bane is granting this creature an additional action and [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls.
+- Bane is granting this creature an additional action and [Advantage](../core-rules/advantage.md) on attack rolls.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_DIVINEBECKONING_BUFF_GORTASH`
+[Stack ID](../core-rules/conditions.md): `WYR_DIVINEBECKONING_BUFF_GORTASH`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Tyrant's Edict
 
-- [Tyrannical Curse](https://bg3.wiki/wiki/Tyrannical_Curse)
+- [Tyrannical Curse](tyrannical-curse.md)

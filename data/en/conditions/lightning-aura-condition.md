@@ -24,7 +24,7 @@ uids:
 
 **Lightning Aura**
 
-- [Jolts](https://bg3.wiki/wiki/Jolted) nearby enemies.
+- [Jolts](jolted.md) nearby enemies.
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `MAG_CHARGED_LIGHTNING_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CHARGED_LIGHTNING_AURA`
+[Stack ID](../core-rules/conditions.md): `MAG_CHARGED_LIGHTNING_AURA`
 
 ## Condition: Jolted
 
-**[Jolted](https://bg3.wiki/wiki/Jolted)**
+**[Jolted](jolted.md)**
 
 Radius: 6 m (20 ft)
 
-- Takes 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage each turn and can't take [reactions](https://bg3.wiki/wiki/Reaction). Removed upon leaving the Lightning Aura.
+- Takes 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage each turn and can't take [reactions](../core-rules/resources.md). Removed upon leaving the Lightning Aura.
 
 ## Sources of Lightning Aura
 
-- [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura)
+- [Lightning Aura](../features/actions/lightning-aura.md)

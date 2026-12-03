@@ -25,9 +25,9 @@ uids:
 
 **Meenlock Fear**
 
-- The affected creature's proximity to a Meenlock fills it with fear. It is [Frightened](https://bg3.wiki/wiki/Frightened) unless it succeeds a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- The affected creature's proximity to a Meenlock fills it with fear. It is [Frightened](frightened.md) unless it succeeds a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+[Frightened](technical/frightened-status-group.md)
 
 ## Technical details
 
@@ -35,28 +35,28 @@ UID
 
 `MEENLOCK_FEAR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MEENLOCK_FEAR`
+[Stack ID](../core-rules/conditions.md): `MEENLOCK_FEAR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](frightened.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
 ## Notes
 
-- Prior to [Patch #7](https://bg3.wiki/wiki/Patch_Notes), this condition's save was a Constitution save instead of a Wisdom save.
+- Prior to [Patch #7](../meta/patch-notes.md), this condition's save was a Constitution save instead of a Wisdom save.
 
 ## Sources of Meenlock Fear
 
-- [Fear Aura](https://bg3.wiki/wiki/Fear_Aura)
+- [Fear Aura](fear-aura.md)

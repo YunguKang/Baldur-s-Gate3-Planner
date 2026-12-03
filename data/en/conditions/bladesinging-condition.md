@@ -25,7 +25,7 @@ uids:
 
 **Bladesinging**
 
-- Invoking the Bladesong. You gain a +2/+3/+4 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and your [movement speed](https://bg3.wiki/wiki/Movement_speed) is increased by 3 m (10 ft). You also gain [Advantage](https://bg3.wiki/wiki/Advantage) in [Acrobatics](https://bg3.wiki/wiki/Acrobatics) and a +2/+3/+4 bonus to Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Invoking the Bladesong. You gain a +2/+3/+4 bonus to [Armour Class](../core-rules/armour-class.md) and your [movement speed](../core-rules/resources.md) is increased by 3 m (10 ft). You also gain [Advantage](../core-rules/advantage.md) in [Acrobatics](../core-rules/skills/acrobatics.md) and a +2/+3/+4 bonus to Constitution [Saving Throws](../core-rules/saving-throws.md).
 - The AC and saving throws bonus is +2, +3, or +4 at Bladesinger levels 2, 5, or 9 respectively.
 
 ## Technical details
@@ -34,8 +34,8 @@ UID
 
 `BLADESONG`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLADESONG`
+[Stack ID](../core-rules/conditions.md): `BLADESONG`
 
 ## Sources of Bladesinging
 
-- [Bladesong](https://bg3.wiki/wiki/Bladesong)
+- [Bladesong](../features/actions/bladesong.md)

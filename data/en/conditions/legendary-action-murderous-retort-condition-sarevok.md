@@ -24,13 +24,13 @@ uids:
 
 # Legendary Action: Murderous Retort (condition, Sarevok)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
-> This article is about the condition used by Sarevok Anchev. For the version used by Orin, see [Legendary Action: Murderous Retort (condition, Orin)](https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(condition,_Orin)).
+> This article is about the condition used by Sarevok Anchev. For the version used by Orin, see [Legendary Action: Murderous Retort (condition, Orin)](legendary-action-murderous-retort-condition-orin.md).
 
 **Legendary Action: Murderous Retort**
 
-- Sarevok can immediately strike back at his attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Sarevok)) is active, he uses [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok)) instead.
+- Sarevok can immediately strike back at his attacker. If [Deathbringer's Legacy](deathbringers-legacy-condition-sarevok.md) is active, he uses [Deathbringer's Assault](../features/actions/deathbringer-assault-sarevok.md) instead.
 
 ## Technical details
 
@@ -38,21 +38,21 @@ UID
 
 `LEGENDARYACTION_LOW_SAREVOK_BHAALSRETRIBUTION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_LOW_SAREVOK_BHAALSRETRIBUTION`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_LOW_SAREVOK_BHAALSRETRIBUTION`
 
 ## Reaction: Murderous Retort (Sarevok)
 
-[Murderous Retort](https://bg3.wiki/wiki/Murderous_Retort_(Sarevok))
+[Murderous Retort](../features/actions/murderous-retort-sarevok.md)
 
-Immediately strike back at an attacker. If [Deathbringer's Legacy](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Sarevok)) is active, use [Deathbringer's Assault](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok)) instead.
+Immediately strike back at an attacker. If [Deathbringer's Legacy](deathbringers-legacy-condition-sarevok.md) is active, use [Deathbringer's Assault](../features/actions/deathbringer-assault-sarevok.md) instead.
 
 - Recharge: Per turn
 - UID `Interrupt_LOW_BhaalsRetribution_Melee_Sarevok`
 
 ## Sources of Legendary Action: Murderous Retort
 
-- [Legendary Action: Murderous Retort](https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(passive_feature,_Sarevok))
+- [Legendary Action: Murderous Retort](../features/passive/legendary-action-murderous-retort-passive-feature-sarevok.md)
 
 ## Creatures with Legendary Action: Murderous Retort
 
-- [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev)
+- [Sarevok Anchev](../creatures/sarevok-anchev.md)

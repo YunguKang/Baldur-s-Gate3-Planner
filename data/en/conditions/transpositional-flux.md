@@ -34,4 +34,4 @@ UID
 
 ## Notes
 
-- Applies to certain entities within the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) to teleport characters.
+- Applies to certain entities within the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) to teleport characters.

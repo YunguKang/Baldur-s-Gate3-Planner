@@ -26,7 +26,7 @@ uids:
 
 - The more the creature rests, the worse it feels.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 `DEN_APPRENTICE_THORN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 ## Notes
 
-This condition refers to [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_1))
+This condition refers to [At Death's Door](at-deaths-door-stage-1.md)

@@ -21,7 +21,7 @@ uids:
 
 # Greater Toughness
 
-> See also: [Sturdy](https://bg3.wiki/wiki/Sturdy) and [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness)
+> See also: [Sturdy](sturdy.md) and [Medium Toughness](medium-toughness.md)
 
 **Greater Toughness**
 
@@ -33,7 +33,7 @@ UID
 
 `DEBRIS_THRESHOLD_GREATER`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Greater Toughness
 
@@ -41,4 +41,4 @@ UID
 
 ## Notes
 
-- The damage threshold is evaluated for each individual hit. An attack with [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) where each missile deals its maximum of 5 [force](https://bg3.wiki/wiki/Force) will never deal any damage to an object or creature with this condition, even if the sum total exceeds the threshold.
+- The damage threshold is evaluated for each individual hit. An attack with [Magic Missile](../spells/level-1/magic-missile.md) where each missile deals its maximum of 5 [force](../core-rules/damage-types/force.md) will never deal any damage to an object or creature with this condition, even if the sum total exceeds the threshold.

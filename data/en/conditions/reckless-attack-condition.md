@@ -24,7 +24,7 @@ uids:
 
 **Reckless Attack**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Melee and Throwing [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Enemies have Advantage on Attack Rolls against it.
+- Affected entity has [Advantage](../core-rules/advantage.md) on Melee and Throwing [Attack Rolls](../core-rules/attacks.md). Enemies have Advantage on Attack Rolls against it.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `RECKLESS_ATTACK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `RECKLESS_ATTACK`
+[Stack ID](../core-rules/conditions.md): `RECKLESS_ATTACK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Reckless Attack
 
-- [Corpulent Rage](https://bg3.wiki/wiki/Corpulent_Rage)
-- [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack)
+- [Corpulent Rage](../features/actions/corpulent-rage.md)
+- [Reckless Attack](../features/actions/reckless-attack.md)

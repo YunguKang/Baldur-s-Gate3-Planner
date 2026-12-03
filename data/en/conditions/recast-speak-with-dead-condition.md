@@ -24,7 +24,7 @@ uids:
 
 **Recast Speak with Dead**
 
-- Can recast Speak with Dead without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Can recast Speak with Dead without expending a [spell slot](../spells/spells.md).
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `SPEAK_WITH_DEAD_RECAST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SPEAK_WITH_DEAD_RECAST`
+[Stack ID](../core-rules/conditions.md): `SPEAK_WITH_DEAD_RECAST`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Grants:
 
-- **[Recast Speak with Dead](https://bg3.wiki/wiki/Recast_Speak_with_Dead) (Action)**: Cast [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on a different corpse without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- **[Recast Speak with Dead](../spells/level-3/recast-speak-with-dead.md) (Action)**: Cast [Speak with Dead](../spells/level-3/speak-with-dead.md) on a different corpse without expending a [spell slot](../spells/spells.md).
 
 ## Sources of Recast Speak with Dead
 
-- [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead)
+- [Speak with Dead](../spells/level-3/speak-with-dead.md)

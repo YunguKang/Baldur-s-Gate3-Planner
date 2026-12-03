@@ -29,15 +29,15 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DARKVISION`
+[Stack ID](../core-rules/conditions.md): `DARKVISION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Darkvision
 
-- [Scroll of Darkvision](https://bg3.wiki/wiki/Scroll_of_Darkvision)
-- [Darkvision (spell)](https://bg3.wiki/wiki/Darkvision_(spell))
-- [Shadow Arts: Darkvision](https://bg3.wiki/wiki/Shadow_Arts:_Darkvision)
+- [Scroll of Darkvision](../items/consumables/scroll-of-darkvision.md)
+- [Darkvision (spell)](../spells/level-2/darkvision-spell.md)
+- [Shadow Arts: Darkvision](../features/actions/shadow-arts-darkvision.md)
 
 ## Conditions with the same stack ID
 
@@ -51,5 +51,5 @@ DARKVISION
 
 | Condition | Effects |
 |---|---|
-| [Darkvision](https://bg3.wiki/wiki/Darkvision_(Third_Eye)) | • Can see in the dark out to the range of 24 m (80 ft). |
+| [Darkvision](darkvision-third-eye.md) | • Can see in the dark out to the range of 24 m (80 ft). |
 | Darkvision | • Can see in the dark out to the range of 12 m (40 ft). |

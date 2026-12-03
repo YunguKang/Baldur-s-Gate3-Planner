@@ -26,12 +26,12 @@ uids:
 **The Terazul Jitters**
 
 - You move faster but become exhausted after moving while under the frenetic influence of Terazul.
-- Creature has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft), and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
-- When the condition ends, the creature becomes [Lethargic](https://bg3.wiki/wiki/Lethargic).
+- Creature has a +2 bonus to [Armour Class](../core-rules/armour-class.md), [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md), its [Movement Speed](../core-rules/resources.md) increases by 9 m (30 ft), and it can take one additional [Action](../core-rules/resources.md) per turn.
+- When the condition ends, the creature becomes [Lethargic](lethargic.md).
 
 ### Honour mode
 
-- A hastened creature can not use [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) with its second action.
+- A hastened creature can not use [Extra Attack](../features/passive/extra-attack.md) with its second action.
 
 ## Technical details
 
@@ -39,27 +39,27 @@ UID
 
 `CONS_DRUG_STIMULANT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONS_DRUG_STIMULANT`
+[Stack ID](../core-rules/conditions.md): `CONS_DRUG_STIMULANT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
 ## Condition: Lethargic
 
-**[Lethargic](https://bg3.wiki/wiki/Lethargic)**
+**[Lethargic](lethargic.md)**
 
 Duration: 1 turn
 
-- Consumed by exhaustion in the aftermath of [Haste](https://bg3.wiki/wiki/Haste).
-- Can't [move](https://bg3.wiki/wiki/Movement_Speed) or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Consumed by exhaustion in the aftermath of [Haste](../spells/level-3/haste.md).
+- Can't [move](../core-rules/resources.md) or take [Actions](../core-rules/resources.md), [Bonus Actions](../core-rules/resources.md), or [Reactions](../core-rules/resources.md).
 
 ## Notes
 
-- This effect is equivalent to [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) and can stack with it.
+- This effect is equivalent to [Hastened](hastened-condition.md) and can stack with it.
 
 ## Sources of The Terazul Jitters
 
-- [Terazul](https://bg3.wiki/wiki/Terazul)
+- [Terazul](../items/consumables/terazul.md)

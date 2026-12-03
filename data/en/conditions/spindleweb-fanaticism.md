@@ -23,11 +23,11 @@ uids:
 
 # Spindleweb Fanaticism
 
-> See also: [Spindleweb Fanaticism (Tactician)](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(Tactician))
+> See also: [Spindleweb Fanaticism (Tactician)](spindleweb-fanaticism-tactician.md)
 
 **Spindleweb Fanaticism**
 
-- Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, as long as it isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage, as long as it isn't [Incapacitated](incapacitated-condition.md).
 - The entity's movement speed is also increased by 3 m (10 ft).
 
 ## Technical details
@@ -36,23 +36,23 @@ UID
 
 `DRIDER_LEADERSHIP_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRIDER_LEADERSHIP_AURA`
+[Stack ID](../core-rules/conditions.md): `DRIDER_LEADERSHIP_AURA`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Condition: Spindleweb Fanatic
 
-**[Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic)**
+**[Spindleweb Fanatic](spindleweb-fanatic.md)**
 
 Radius: 6 m (20 ft)
 
-- Affected entity deals an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, as long as the source of [the aura](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(condition)) isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- Affected entity deals an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage, as long as the source of [the aura](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(condition)) isn't [Incapacitated](incapacitated-condition.md).
 
 ## Creatures with Spindleweb Fanaticism
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+- [Kar'niss](../creatures/karniss.md)
 
 ## Conditions with the same stack ID
 
@@ -66,5 +66,5 @@ DRIDER_LEADERSHIP_AURA
 
 | Condition | Effects |
 |---|---|
-| [Spindleweb Fanaticism](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(Tactician)) | • Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.<br>• Nearby enemies receive [Spindleweb Skepticism](https://bg3.wiki/wiki/Spindleweb_Skepticism).<br>• The entity's movement speed is also increased by 3 m (10 ft). |
-| Spindleweb Fanaticism | • Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, as long as it isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).<br>• The entity's movement speed is also increased by 3 m (10 ft). |
+| [Spindleweb Fanaticism](spindleweb-fanaticism-tactician.md) | • Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage.<br>• Nearby enemies receive [Spindleweb Skepticism](spindleweb-skepticism.md).<br>• The entity's movement speed is also increased by 3 m (10 ft). |
+| Spindleweb Fanaticism | • Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage, as long as it isn't [Incapacitated](incapacitated-condition.md).<br>• The entity's movement speed is also increased by 3 m (10 ft). |

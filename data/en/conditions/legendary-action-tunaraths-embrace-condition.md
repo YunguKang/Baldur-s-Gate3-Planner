@@ -26,7 +26,7 @@ uids:
 
 **Legendary Action: Tu'narath's Embrace**
 
-- Paladin Har'rak can use a Legendary Action to cast [Tu'narath's Embrace](https://bg3.wiki/wiki/Tu%27narath%27s_Embrace) on an ally to prevent an [Incapacitating Condition](https://bg3.wiki/wiki/Incapacitated_(status_group)).
+- Paladin Har'rak can use a Legendary Action to cast [Tu'narath's Embrace](../features/actions/tunaraths-embrace.md) on an ally to prevent an [Incapacitating Condition](technical/incapacitated-status-group.md).
 
 ## Technical details
 
@@ -34,20 +34,20 @@ UID
 
 `LEGENDARYACTION_LOW_GITHYANKIPALADIN_VLAAKITHSCRY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_LOW_GITHYANKIPALADIN_VLAAKITHSCRY`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_LOW_GITHYANKIPALADIN_VLAAKITHSCRY`
 
 ## Reaction: Tu'narath's Embrace
 
 Tu'narath's Embrace
 
-Protect an ally that is targeted by an [Incapacitating Condition](https://bg3.wiki/wiki/Incapacitated_(status_group)) with an [Embrace](https://bg3.wiki/wiki/Tu%27narath%27s_Embrace_(condition)) that also grants 50 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Protect an ally that is targeted by an [Incapacitating Condition](technical/incapacitated-status-group.md) with an [Embrace](tunaraths-embrace-condition.md) that also grants 50 [temporary hit points](../core-rules/hit-points.md).
 
 - UID `Interrupt_LOW_GithyankiPaladin_VlaakithsCry`
 
 ## Sources of Legendary Action: Tu'narath's Embrace
 
-- [Legendary Action: Tu'narath's Embrace](https://bg3.wiki/wiki/Legendary_Action:_Tu%27narath%27s_Embrace)
+- [Legendary Action: Tu'narath's Embrace](../features/passive/legendary-action-tunaraths-embrace.md)
 
 ## Creatures with Legendary Action: Tu'narath's Embrace
 
-- [Har'rak](https://bg3.wiki/wiki/Har%27rak)
+- [Har'rak](../creatures/harrak.md)

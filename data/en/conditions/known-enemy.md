@@ -28,7 +28,7 @@ uids:
 
 **Known Enemy**
 
-- An observant enemy has [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against a creature after examining it.
+- An observant enemy has [Advantage](../core-rules/advantage.md) on attacks against a creature after examining it.
 
 ## Technical details
 
@@ -36,10 +36,10 @@ UID
 
 `KNOW_YOUR_ENEMY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `KNOW_YOUR_ENEMY`
+[Stack ID](../core-rules/conditions.md): `KNOW_YOUR_ENEMY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Known Enemy
 
-- [Know Your Enemy](https://bg3.wiki/wiki/Know_Your_Enemy)
+- [Know Your Enemy](../features/actions/know-your-enemy.md)

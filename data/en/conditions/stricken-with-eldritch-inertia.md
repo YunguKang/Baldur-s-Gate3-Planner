@@ -24,7 +24,7 @@ uids:
 
 **Stricken with Eldritch Inertia**
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against a spell cast by the source of the condition.
+- Affected entity has [Disadvantage](../core-rules/advantage.md) on its next [Saving Throw](../core-rules/saving-throws.md) against a spell cast by the source of the condition.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `ELDRITCH_STRIKE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ELDRITCH_STRIKE`
+[Stack ID](../core-rules/conditions.md): `ELDRITCH_STRIKE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Stricken with Eldritch Inertia
 
-- [Eldritch Strike](https://bg3.wiki/wiki/Eldritch_Strike)
+- [Eldritch Strike](../features/passive/eldritch-strike.md)

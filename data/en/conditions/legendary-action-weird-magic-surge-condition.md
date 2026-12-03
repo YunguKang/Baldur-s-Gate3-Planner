@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Weird Magic Surge (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Weird Magic Surge**
 
-- Auntie Ethel can use her [Weird Magic Surge](https://bg3.wiki/wiki/Weird_Magic_Surge) immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
+- Auntie Ethel can use her [Weird Magic Surge](../features/actions/weird-magic-surge.md) immediately after a spell is cast. A higher level spell will produce more illusory duplicates.
 
 ## Technical details
 
@@ -38,12 +38,12 @@ UIDs
 
 `LEGENDARYACTION_HAG_COUNTERSWAP_DOUBLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_HAG_COUNTERSWAP`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_HAG_COUNTERSWAP`
 
 ## Sources of Legendary Action: Weird Magic Surge
 
-- [Legendary Action: Weird Magic Surge](https://bg3.wiki/wiki/Legendary_Action:_Weird_Magic_Surge)
+- [Legendary Action: Weird Magic Surge](../features/passive/legendary-action-weird-magic-surge.md)
 
 ## Creatures with Legendary Action: Weird Magic Surge
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](../creatures/auntie-ethel.md)

@@ -44,7 +44,7 @@ UID
 
 ## Creatures with Ambushing
 
-- [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Yurgir](../creatures/yurgir.md)
 
 ## Brief preview
 

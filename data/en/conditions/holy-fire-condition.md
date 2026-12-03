@@ -25,7 +25,7 @@ uids:
 
 **Holy Fire**
 
-- Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn.
+- Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn.
 
 ## Technical details
 
@@ -33,18 +33,18 @@ UID
 
 `BURNING_HOLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BURNING`
+[Stack ID](../core-rules/conditions.md): `BURNING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Light](technical/sg-light.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Burning](https://bg3.wiki/wiki/Status_properties/Burning), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Burning](technical/status-properties-burning.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Holy Fire
 
-- [Holy Fire](https://bg3.wiki/wiki/Holy_Fire)
-- [Lunar Smite](https://bg3.wiki/wiki/Lunar_Smite)
+- [Holy Fire](../core-rules/surfaces/holy-fire.md)
+- [Lunar Smite](../spells/level-1/lunar-smite.md)
 
 ## Conditions with the same stack ID
 
@@ -58,10 +58,10 @@ BURNING
 
 | Condition | Effects |
 |---|---|
-| [Burning](https://bg3.wiki/wiki/Burning) | • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Burning](https://bg3.wiki/wiki/Burning_(Orthonic)) | • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely) | • Takes 1d10 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| Holy Fire | • Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. |
-| [Melting](https://bg3.wiki/wiki/Melting) | • Takes 10d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. |
-| [Scorching Aura](https://bg3.wiki/wiki/Scorching_Aura) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage unless it is made [Wet](https://bg3.wiki/wiki/Wet). |
+| [Burning](burning.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning](burning-orthonic.md) | • Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Burning Fiercely](burning-fiercely.md) | • Takes 1d10 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| Holy Fire | • Takes 1~4 [Radiant](../core-rules/damage-types/radiant.md) damage per turn. |
+| [Melting](melting.md) | • Takes 10d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Roiling Hellfire](roiling-hellfire.md) | • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../core-rules/damage-types/fire.md) damage per turn. |
+| [Scorching Aura](scorching-aura.md) | • Attacks dealt by this entity deal a bonus 1d6 [Fire](../core-rules/damage-types/fire.md) damage unless it is made [Wet](wet.md). |

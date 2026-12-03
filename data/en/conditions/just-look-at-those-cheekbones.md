@@ -24,7 +24,7 @@ uids:
 
 **Just Look At Those Cheekbones!**
 
-- Gazing upon this depiction of themselves will [bless](https://bg3.wiki/wiki/Sweet_Stone_Features_(condition)) the owner of this statue once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Gazing upon this depiction of themselves will [bless](https://bg3.wiki/wiki/Sweet_Stone_Features_(condition)) the owner of this statue once per [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -32,22 +32,22 @@ UID
 
 `WYR_CIRCUS_STATUEVISAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_CIRCUS_STATUEVISAGE`
+[Stack ID](../core-rules/conditions.md): `WYR_CIRCUS_STATUEVISAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Sweet Stone Features
 
-**[Sweet Stone Features](https://bg3.wiki/wiki/Sweet_Stone_Features)**
+**[Sweet Stone Features](sweet-stone-features.md)**
 
-- Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- Affected entity is blessed by their own depiction in stone. It gains a +1d4 bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Creatures with Just Look At Those Cheekbones!
 
-- [True Hero of Baldur's Gate](https://bg3.wiki/wiki/True_Hero_of_Baldur%27s_Gate)
+- [True Hero of Baldur's Gate](../creatures/true-hero-of-baldurs-gate.md)
 
 ## Brief preview
 
-Gazing upon this depiction of themselves will [bless](https://bg3.wiki/wiki/Sweet_Stone_Features_(condition)) the owner of this statue once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+Gazing upon this depiction of themselves will [bless](https://bg3.wiki/wiki/Sweet_Stone_Features_(condition)) the owner of this statue once per [Long Rest](../core-rules/resting.md).

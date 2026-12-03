@@ -32,9 +32,9 @@ UID
 
 `HP_REDUCTION_VAMPIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HP_REDUCTION_VAMPIRE`
+[Stack ID](../core-rules/conditions.md): `HP_REDUCTION_VAMPIRE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
 ## Notes
 
@@ -42,4 +42,4 @@ UID
 
 ## Sources of Blood-Sapped
 
-- [Bite (Vampire Spawn)](https://bg3.wiki/wiki/Bite_(Vampire_Spawn))
+- [Bite (Vampire Spawn)](../features/actions/bite-vampire-spawn.md)

@@ -23,7 +23,7 @@ uids:
 
 **Bend Luck: Ability Check Bonus**
 
-- Wild magic has twisted the affected entity's fate. It gained a +1d4 bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- Wild magic has twisted the affected entity's fate. It gained a +1d4 bonus to [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `BEND_LUCK_ABILITY_BONUS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Bend Luck: Ability Check Bonus
 
-- [Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus)
+- [Bend Luck: Ability Check Bonus](../features/actions/bend-luck-ability-check-bonus.md)

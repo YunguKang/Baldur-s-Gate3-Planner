@@ -24,7 +24,7 @@ uids:
 
 **Instrument of Loss: Syringe**
 
-- The Surgeon can use its implement to [Inject](https://bg3.wiki/wiki/This_Won%27t_Hurt_A_Bit) a patient.
+- The Surgeon can use its implement to [Inject](../features/actions/this-wont-hurt-a-bit.md) a patient.
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `SURGEON_ENABLE_ATTACK_SYRINGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SURGEON_ENABLE_ATTACK_SYRINGE`
+[Stack ID](../core-rules/conditions.md): `SURGEON_ENABLE_ATTACK_SYRINGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Grants:
 
-- **[This Won't Hurt A Bit](https://bg3.wiki/wiki/This_Won%27t_Hurt_A_Bit) (Action)**: Jab a foe with a syringe and [Poison](https://bg3.wiki/wiki/Poisoned_(Condition)) them.
+- **[This Won't Hurt A Bit](../features/actions/this-wont-hurt-a-bit.md) (Action)**: Jab a foe with a syringe and [Poison](poisoned.md) them.
 
 ## Sources of Instrument of Loss: Syringe
 
-- [Hand Me My Syringe](https://bg3.wiki/wiki/Hand_Me_My_Syringe)
+- [Hand Me My Syringe](../features/actions/hand-me-my-syringe.md)

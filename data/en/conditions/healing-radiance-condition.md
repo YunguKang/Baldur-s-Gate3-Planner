@@ -24,7 +24,7 @@ uids:
 
 **Healing Radiance**
 
-- Allies within 3 m (10 ft) will regain [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) + Paladin level + [Charisma modifier](https://bg3.wiki/wiki/Charisma#Charisma_modifier_chart) [Healing](https://bg3.wiki/wiki/Healing) at the start of the Paladin's next turn.
+- Allies within 3 m (10 ft) will regain [Proficiency bonus](../core-rules/proficiency.md) + Paladin level + [Charisma modifier](../core-rules/abilities/charisma.md) [Healing](../core-rules/healing.md) at the start of the Paladin's next turn.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `HEALING_RADIANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HEALING_RADIANCE`
+[Stack ID](../core-rules/conditions.md): `HEALING_RADIANCE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Healing Radiance
 
-- [Healing Radiance](https://bg3.wiki/wiki/Healing_Radiance)
+- [Healing Radiance](../features/actions/healing-radiance.md)

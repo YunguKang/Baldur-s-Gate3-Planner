@@ -22,11 +22,11 @@ uids:
 
 # Adamantine Reverberation (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Adamantine Reverberation**
 
-- While it has temporary hit points, this creature's movement speed is doubled. Immediately after losing these temporary hit points, the creature knocks back foes 4 m (13 ft) with a [Reverb Shockwave](https://bg3.wiki/wiki/Reverb_Shockwave) that deals 4d8 [Thunder](https://bg3.wiki/wiki/Thunder).
+- While it has temporary hit points, this creature's movement speed is doubled. Immediately after losing these temporary hit points, the creature knocks back foes 4 m (13 ft) with a [Reverb Shockwave](../features/actions/reverb-shockwave.md) that deals 4d8 [Thunder](../core-rules/damage-types/thunder.md).
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 `KINETICARMOR_ADAMANTINEGOLEM`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Adamantine Reverberation
 
-- [Adamantine Reverberation](https://bg3.wiki/wiki/Adamantine_Reverberation)
+- [Adamantine Reverberation](../features/honour-mode/adamantine-reverberation.md)

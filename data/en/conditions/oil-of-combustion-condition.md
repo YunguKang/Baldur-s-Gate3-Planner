@@ -24,7 +24,7 @@ uids:
 
 **Oil of Combustion**
 
-- If the affected entity takes [Fire](https://bg3.wiki/wiki/Fire) damage, it deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) in a 3 m (10 ft) radius.
+- If the affected entity takes [Fire](../core-rules/damage-types/fire.md) damage, it deals 3d6 [Fire](../core-rules/damage-types/fire.md) in a 3 m (10 ft) radius.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `ALCH_OIL_COMBUSTION_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ALCH_OIL_COMBUSTION_CONDITION`
+[Stack ID](../core-rules/conditions.md): `ALCH_OIL_COMBUSTION_CONDITION`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Sources of Oil of Combustion
 
-- [Coated in Oil of Combustion](https://bg3.wiki/wiki/Coated_in_Oil_of_Combustion)
+- [Coated in Oil of Combustion](coated-in-oil-of-combustion.md)

@@ -24,7 +24,7 @@ uids:
 
 **Mystra's Benevolence**
 
-- [Gale](https://bg3.wiki/wiki/Gale) has [Advantage](https://bg3.wiki/wiki/Advantage) on [Concentration](https://bg3.wiki/wiki/Concentration) checks.
+- [Gale](../creatures/gale.md) has [Advantage](../core-rules/advantage.md) on [Concentration](../core-rules/concentration.md) checks.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `ORI_GALE_MYSTRABLESSING_1`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
 - Lasts until long rest.
-- Obtained by destroying Balthazar's ritual circle during [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar%27s_Experiment).
-- Choosing [Consumed Shadow Weave](https://bg3.wiki/wiki/Consumed_Shadow_Weave) potentially locks the player out of receiving this buff despite the quest update saying Mystra offers a token of approval.[*verify*]
+- Obtained by destroying Balthazar's ritual circle during [Balthazar's Experiment](../quests/balthazars-experiment.md).
+- Choosing [Consumed Shadow Weave](../features/passive/consumed-shadow-weave.md) potentially locks the player out of receiving this buff despite the quest update saying Mystra offers a token of approval.[*verify*]

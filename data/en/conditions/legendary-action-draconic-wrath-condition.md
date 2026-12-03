@@ -24,7 +24,7 @@ uids:
 
 **Legendary Action: Draconic Wrath**
 
-- This great drake will use its [Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath_(Ansur)) on the next creature that attacks it.
+- This great drake will use its [Lightning Breath](../features/actions/lightning-breath-ansur.md) on the next creature that attacks it.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `DRAGON_SKELETAL_RETALIATE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRAGON_SKELETAL_RETALIATE`
+[Stack ID](../core-rules/conditions.md): `DRAGON_SKELETAL_RETALIATE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Legendary Action: Draconic Wrath
 
-- [Legendary Action: Draconic Wrath](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Wrath)
+- [Legendary Action: Draconic Wrath](../features/passive/legendary-action-draconic-wrath.md)
 
 ## Creatures with Legendary Action: Draconic Wrath
 
-- [Ansur](https://bg3.wiki/wiki/Ansur)
+- [Ansur](../creatures/ansur.md)
 
 ## Brief preview
 
-This great drake will use its [Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath_(Ansur)) on the next creature that attacks it.
+This great drake will use its [Lightning Breath](../features/actions/lightning-breath-ansur.md) on the next creature that attacks it.

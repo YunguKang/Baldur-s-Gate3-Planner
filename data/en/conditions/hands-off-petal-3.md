@@ -26,8 +26,8 @@ uids:
 **Hands Off, Petal**
 
 - Ethel disapproves, dearie.
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saves](https://bg3.wiki/wiki/Saving_throws).
-- Take 4d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage when condition is received.
+- [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](../core-rules/abilities.md) and [Saves](../core-rules/saving-throws.md).
+- Take 4d4 [Psychic](../core-rules/damage-types/psychic.md) damage when condition is received.
 
 ## Technical details
 
@@ -35,17 +35,17 @@ UID
 
 `HAG_FORCEFIELD_3`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_FORCEFIELD`
+[Stack ID](../core-rules/conditions.md): `HAG_FORCEFIELD`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 3
+[Stack priority](../core-rules/conditions.md): 3
 
 ## Notes
 
-- The Arcane Barrier vanishes after [Ethel](https://bg3.wiki/wiki/Auntie_Ethel) is defeated
+- The Arcane Barrier vanishes after [Ethel](../creatures/auntie-ethel.md) is defeated
 
 ## Sources of Hands Off, Petal
 
-- [Hands Off, Petal](https://bg3.wiki/wiki/Hands_Off,_Petal_(2))
+- [Hands Off, Petal](hands-off-petal-2.md)
 
 ## Conditions with the same stack ID
 
@@ -59,6 +59,6 @@ HAG_FORCEFIELD
 
 | Condition | Effects |
 |---|---|
-| Hands Off, Petal | • Ethel disapproves, dearie.<br>• [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saves](https://bg3.wiki/wiki/Saving_throws).<br>• Take 4d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage when condition is received. |
-| [Hands Off, Petal](https://bg3.wiki/wiki/Hands_Off,_Petal_(2)) | • Ethel disapproves, dearie.<br>• [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saves](https://bg3.wiki/wiki/Saving_throws).<br>• Take 3d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage when condition is received. |
-| [Hands Off, Petal](https://bg3.wiki/wiki/Hands_Off,_Petal) | • Ethel disapproves, dearie.<br>• [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saves](https://bg3.wiki/wiki/Saving_throws).<br>• Take 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage when condition is received. |
+| Hands Off, Petal | • Ethel disapproves, dearie.<br>• [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](../core-rules/abilities.md) and [Saves](../core-rules/saving-throws.md).<br>• Take 4d4 [Psychic](../core-rules/damage-types/psychic.md) damage when condition is received. |
+| [Hands Off, Petal](hands-off-petal-2.md) | • Ethel disapproves, dearie.<br>• [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](../core-rules/abilities.md) and [Saves](../core-rules/saving-throws.md).<br>• Take 3d4 [Psychic](../core-rules/damage-types/psychic.md) damage when condition is received. |
+| [Hands Off, Petal](hands-off-petal.md) | • Ethel disapproves, dearie.<br>• [Disadvantage](../core-rules/advantage.md) on Wisdom [Checks](../core-rules/abilities.md) and [Saves](../core-rules/saving-throws.md).<br>• Take 2d4 [Psychic](../core-rules/damage-types/psychic.md) damage when condition is received. |

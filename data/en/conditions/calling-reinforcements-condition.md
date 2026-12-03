@@ -42,21 +42,21 @@ UIDs
 
 ## Grants:
 
-- **[Hook Clacks](https://bg3.wiki/wiki/Hook_Clacks) (Action)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per combat.)
+- **[Hook Clacks](../features/actions/hook-clacks.md) (Action)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per combat.)
 
-- **[Psychic Resonance](https://bg3.wiki/wiki/Psychic_Resonance) (Action)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per turn.)
+- **[Psychic Resonance](../features/actions/psychic-resonance.md) (Action)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per turn.)
 
-- **[Signalling Cry](https://bg3.wiki/wiki/Signalling_Cry)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per combat.)
+- **[Signalling Cry](../features/actions/signalling-cry.md)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per combat.)
 
-- **[Strength in Numbers](https://bg3.wiki/wiki/Strength_in_Numbers) (Action)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per combat.)
+- **[Strength in Numbers](../features/actions/strength-in-numbers.md) (Action)**: As its allies draw near, the creature informs them of its exact location. (Recharge: Per combat.)
 
 ## Notes
 
-- Blocks usage of [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed), and [Reactions](https://bg3.wiki/wiki/Resources#Reaction) while this condition is active.
+- Blocks usage of [Bonus Actions](../core-rules/resources.md), [Movement Speed](../core-rules/resources.md), and [Reactions](../core-rules/resources.md) while this condition is active.
 
 ## Sources of Calling Reinforcements
 
-- [Calling for Help](https://bg3.wiki/wiki/Calling_for_Help)
-- [Cry for Help](https://bg3.wiki/wiki/Cry_for_Help)
-- [Echoes in the Dark](https://bg3.wiki/wiki/Echoes_in_the_Dark)
-- [Psychic Scream](https://bg3.wiki/wiki/Psychic_Scream)
+- [Calling for Help](../features/actions/calling-for-help.md)
+- [Cry for Help](../features/actions/cry-for-help.md)
+- [Echoes in the Dark](../features/actions/echoes-in-the-dark.md)
+- [Psychic Scream](../features/actions/psychic-scream.md)

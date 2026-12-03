@@ -24,7 +24,7 @@ uids:
 
 **Spindleweb Skepticism**
 
-- Affected entity has -6 to [Armour Class](https://bg3.wiki/wiki/Armour_Class), as long as the source of the aura isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- Affected entity has -6 to [Armour Class](../core-rules/armour-class.md), as long as the source of the aura isn't [Incapacitated](incapacitated-condition.md).
 
 ## Technical details
 
@@ -32,15 +32,15 @@ UID
 
 `DRIDER_LEADERSHIP_ENEMY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRIDER_LEADERSHIP_ENEMY`
+[Stack ID](../core-rules/conditions.md): `DRIDER_LEADERSHIP_ENEMY`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Notes
 
-- Applies to all of [Kar'niss'](https://bg3.wiki/wiki/Kar%27niss) enemies within 6 m (20 ft) on [Tactician](https://bg3.wiki/wiki/Tactician), while he is not incapacitated.
+- Applies to all of [Kar'niss'](../creatures/karniss.md) enemies within 6 m (20 ft) on [Tactician](../core-rules/difficulty.md), while he is not incapacitated.
 - In Patch 8, this penalty increased from -4 to -6.
 
 ## Sources of Spindleweb Skepticism
 
-- [Spindleweb Fanaticism](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(Tactician))
+- [Spindleweb Fanaticism](spindleweb-fanaticism-tactician.md)

@@ -33,7 +33,7 @@ UID
 
 `PETRIFIED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
 
 [Loses duration](../core-rules/conditions.md): N/A
 
@@ -49,7 +49,7 @@ UID
   - Cannot detect crimes such as theft and murder[*verify*]
   - Cannot be [pickpocketed](../core-rules/stealing.md)
   - Cannot be [Downed](downed.md), and instead disintegrate upon reaching 0 HP
-  - Are immune to [Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)
+  - Are immune to [Weapon Dropped!](weapon-dropped.md)
   - Cannot speak or participate in dialogue
   - Lose [concentration](../core-rules/concentration.md)
 - Petrified creatures can be cured by:
@@ -58,4 +58,4 @@ UID
 
 ## Sources of Petrified
 
-- [Flesh to Stone: Restrained Stage 3](https://bg3.wiki/wiki/Flesh_to_Stone:_Restrained_Stage_3)
+- [Flesh to Stone: Restrained Stage 3](flesh-to-stone-restrained-stage-3.md)

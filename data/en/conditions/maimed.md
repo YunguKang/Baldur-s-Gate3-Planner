@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CRIPPLED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -50,11 +50,11 @@ UID
 
 ## Bugs
 
-- This condition lacks a proper [Status Group](https://bg3.wiki/wiki/Status_groups), such as [SG_Restrained](technical/restrained-status-group.md), and thus can be applied to a creature that has [Freedom of Movement](freedom-of-movement-condition.md).
+- This condition lacks a proper [Status Group](../core-rules/status-groups.md), such as [SG_Restrained](technical/restrained-status-group.md), and thus can be applied to a creature that has [Freedom of Movement](freedom-of-movement-condition.md).
 
 ## Sources of Maimed
 
 - [Aspect of the Beast: Wolverine](../features/passive/aspect-of-the-beast-wolverine.md)
 - [Maiming Strike](../features/actions/maiming-strike.md)
-- [Main Hand Attack (Steel Watcher)](https://bg3.wiki/wiki/Main_Hand_Attack_(Steel_Watcher))
-- [Multiattack (Steel Watcher Titan)](https://bg3.wiki/wiki/Multiattack_(Steel_Watcher_Titan))
+- [Main Hand Attack (Steel Watcher)](../features/actions/main-hand-attack-steel-watcher.md)
+- [Multiattack (Steel Watcher Titan)](../features/actions/multiattack-steel-watcher-titan.md)

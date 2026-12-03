@@ -24,7 +24,7 @@ uids:
 
 **Ritual Drain: Violet**
 
-- The creature has an additional +5 to its [Armour Class](https://bg3.wiki/wiki/Armour_Class) after absorbing [Violet's](https://bg3.wiki/wiki/Violet) strength.
+- The creature has an additional +5 to its [Armour Class](../core-rules/armour-class.md) after absorbing [Violet's](../creatures/violet.md) strength.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `LOW_CAZADORSPALACE_SPAWNBUFF_VIOLET`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_SPAWNBUFF_VIOLET`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_SPAWNBUFF_VIOLET`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
 ## Sources of Ritual Drain: Violet
 
@@ -47,12 +47,12 @@ UID
 
 ## Notes
 
-- Occupying Violet's ritual circle also grants one stack of [Ritual Sources](https://bg3.wiki/wiki/Ritual_Sources), depriving Cazador of it
+- Occupying Violet's ritual circle also grants one stack of [Ritual Sources](ritual-sources.md), depriving Cazador of it
 
 ## Creatures with Ritual Drain: Violet
 
-- [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr)
+- [Cazador Szarr](../creatures/cazador-szarr.md)
 
 ## Brief preview
 
-+5 [AC](https://bg3.wiki/wiki/AC) from draining [Violet](https://bg3.wiki/wiki/Violet).
++5 [AC](../core-rules/armour-class.md) from draining [Violet](../creatures/violet.md).

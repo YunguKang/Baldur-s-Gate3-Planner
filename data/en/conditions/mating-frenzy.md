@@ -24,7 +24,7 @@ uids:
 **Mating Frenzy**
 
 - The alioramus has detected mating pheromones and is understandably a bit feral.
-- It deals 5 [Piercing](https://bg3.wiki/wiki/Piercing) damage additional damage, gains [Resistance](https://bg3.wiki/wiki/Resistance) to all damage except Psychic, and can't be [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened).
+- It deals 5 [Piercing](../core-rules/damage-types/piercing.md) damage additional damage, gains [Resistance](../core-rules/resistances.md) to all damage except Psychic, and can't be [Charmed](charmed.md) or [Frightened](frightened.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 ## Sources of Mating Frenzy
 
-- [Exude Mating Pheromones](https://bg3.wiki/wiki/Exude_Mating_Pheromones)
+- [Exude Mating Pheromones](../features/actions/exude-mating-pheromones.md)

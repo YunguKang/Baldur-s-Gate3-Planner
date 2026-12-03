@@ -28,7 +28,7 @@ uids:
 
 **Booming Blade**
 
-- Affected entity will take 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage when it moves.
+- Affected entity will take 1d8 [Thunder](../core-rules/damage-types/thunder.md) damage when it moves.
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UIDs
 
 `BOOMING_BLADE_11`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BOOMING_BLADE`
+[Stack ID](../core-rules/conditions.md): `BOOMING_BLADE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Bugs
 
-- [Thunder](https://bg3.wiki/wiki/Thunder) damage increases with the damage bonuses of the *affected creature* rather than the damage bonuses of the character who initially applied Booming Blade.
+- [Thunder](../core-rules/damage-types/thunder.md) damage increases with the damage bonuses of the *affected creature* rather than the damage bonuses of the character who initially applied Booming Blade.
 
 ## Sources of Booming Blade
 
-- [Booming Blade](https://bg3.wiki/wiki/Booming_Blade)
+- [Booming Blade](../spells/level-0/booming-blade.md)

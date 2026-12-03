@@ -25,8 +25,8 @@ uids:
 
 **Ready to Parry**
 
-- The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 20.
-- The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained).
+- The [Githyanki](../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 20.
+- The Githyanki can parry an attack as long as they have a [Reaction](../core-rules/resources.md), they wield a [greatsword](../equipment/other/greatswords.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md) or [Restrained](restrained.md).
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 `PARRY_GITHYANKI_SUPREME`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PARRY_GITHYANKI`
+[Stack ID](../core-rules/conditions.md): `PARRY_GITHYANKI`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Ready to Parry
 
-- [Supreme Githyanki Parry](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)
+- [Supreme Githyanki Parry](../features/passive/supreme-githyanki-parry.md)
 
 ## Creatures with Ready to Parry
 
-- [Voss](https://bg3.wiki/wiki/Voss)
+- [Voss](../creatures/voss.md)
 
 ## Conditions with the same stack ID
 
@@ -58,9 +58,9 @@ PARRY_GITHYANKI
 
 | Condition | Effects |
 |---|---|
-| [Ready to Parry](https://bg3.wiki/wiki/Ready_to_Parry) | • The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 10.<br>• The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)). |
-| Ready to Parry | • The [Githyanki](https://bg3.wiki/wiki/Githyanki) stands ready to parry the next weapon attack, reducing its incoming damage by 20.<br>• The Githyanki can parry an attack as long as they have a [Reaction](https://bg3.wiki/wiki/Resources#Reaction), they wield a [greatsword](https://bg3.wiki/wiki/Greatswords), and they aren't [Blinded](https://bg3.wiki/wiki/Blinded), [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)). |
+| [Ready to Parry](ready-to-parry.md) | • The [Githyanki](../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 10.<br>• The Githyanki can parry an attack as long as they have a [Reaction](../core-rules/resources.md), they wield a [greatsword](../equipment/other/greatswords.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md) or [Restrained](restrained.md). |
+| Ready to Parry | • The [Githyanki](../races/githyanki.md) stands ready to parry the next weapon attack, reducing its incoming damage by 20.<br>• The Githyanki can parry an attack as long as they have a [Reaction](../core-rules/resources.md), they wield a [greatsword](../equipment/other/greatswords.md), and they aren't [Blinded](blinded.md), [Incapacitated](incapacitated-condition.md) or [Restrained](restrained.md). |
 
 ## Brief preview
 
-Reduces next weapon attack damage by 20 using a reaction, provided they wield a [greatsword](https://bg3.wiki/wiki/Greatswords) and aren't blinded, incapacitated, or restrainted.
+Reduces next weapon attack damage by 20 using a reaction, provided they wield a [greatsword](../equipment/other/greatswords.md) and aren't blinded, incapacitated, or restrainted.

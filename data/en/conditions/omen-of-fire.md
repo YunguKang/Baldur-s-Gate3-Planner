@@ -25,7 +25,7 @@ uids:
 
 **Omen of Fire**
 
-- If the affected entity is dealt 1 [Fire](https://bg3.wiki/wiki/Fire) damage, the owner of the hound will regain 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- If the affected entity is dealt 1 [Fire](../core-rules/damage-types/fire.md) damage, the owner of the hound will regain 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `OMEN_FIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OMEN_FIRE`
+[Stack ID](../core-rules/conditions.md): `OMEN_FIRE`
 
 ## Sources of Omen of Fire
 
-- [Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite)
+- [Ominous Bite](../features/actions/ominous-bite.md)

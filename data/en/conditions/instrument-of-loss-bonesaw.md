@@ -24,7 +24,7 @@ uids:
 
 **Instrument of Loss: Bonesaw**
 
-- The Surgeon can use its implement to [Bonesaw](https://bg3.wiki/wiki/Bloody_Bonesaw) a patient.
+- The Surgeon can use its implement to [Bonesaw](../features/actions/bloody-bonesaw.md) a patient.
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `SURGEON_ENABLE_ATTACK_BONESAW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SURGEON_ENABLE_ATTACK_BONESAW`
+[Stack ID](../core-rules/conditions.md): `SURGEON_ENABLE_ATTACK_BONESAW`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Grants:
 
-- **[Bloody Bonesaw](https://bg3.wiki/wiki/Bloody_Bonesaw) (Action)**: Hack at a target and possibly [Slow](https://bg3.wiki/wiki/Slowed_(Condition)) it.
+- **[Bloody Bonesaw](../features/actions/bloody-bonesaw.md) (Action)**: Hack at a target and possibly [Slow](slowed.md) it.
 
 ## Sources of Instrument of Loss: Bonesaw
 
-- [Hand Me My Saw](https://bg3.wiki/wiki/Hand_Me_My_Saw)
+- [Hand Me My Saw](../features/actions/hand-me-my-saw.md)

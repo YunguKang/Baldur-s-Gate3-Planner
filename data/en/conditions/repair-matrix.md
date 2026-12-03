@@ -25,11 +25,11 @@ uids:
 
 **Repair Matrix**
 
-- At the start of its turn, restorative servos heal this Steel Watcher for 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- At the start of its turn, restorative servos heal this Steel Watcher for 3d8 [Hit Points](../core-rules/hit-points.md).
 
 ### Honour mode
 
-- Heals 6d8+14 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of its turn instead.
+- Heals 6d8+14 [Hit Points](../core-rules/hit-points.md) at the start of its turn instead.
 
 ## Technical details
 
@@ -37,15 +37,15 @@ UID
 
 `REPAIR_MATRIX`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `REPAIR_MATRIX`
+[Stack ID](../core-rules/conditions.md): `REPAIR_MATRIX`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- Prior to patch 8, the ingame tooltip incorrectly stated that this conditions heals for 6~4814 [Hit Points](https://bg3.wiki/wiki/Hit_points) hit points. Currently, the text does not mention the heal amount.
+- Prior to patch 8, the ingame tooltip incorrectly stated that this conditions heals for 6~4814 [Hit Points](../core-rules/hit-points.md) hit points. Currently, the text does not mention the heal amount.
 
 ## Sources of Repair Matrix
 
-- [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark_(condition))
-- [Defensive Protocol: Bulwark](https://bg3.wiki/wiki/Defensive_Protocol:_Bulwark)
+- [Defensive Protocol: Bulwark](defensive-protocol-bulwark-condition.md)
+- [Defensive Protocol: Bulwark](../features/actions/defensive-protocol-bulwark.md)

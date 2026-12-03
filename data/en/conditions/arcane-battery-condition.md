@@ -24,7 +24,7 @@ uids:
 
 **Arcane Battery**
 
-- Affected entity's next spell doesn't cost a [spell slot](https://bg3.wiki/wiki/Spell_Slot) in order to cast.
+- Affected entity's next spell doesn't cost a [spell slot](../spells/spells.md) in order to cast.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_MAGIC_ITEM_POWERED_CAST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_MAGIC_ITEM_POWERED_CAST`
+[Stack ID](../core-rules/conditions.md): `MAG_MAGIC_ITEM_POWERED_CAST`
 
 ## Sources of Arcane Battery
 
-- [Arcane Battery](https://bg3.wiki/wiki/Arcane_Battery)
+- [Arcane Battery](../features/passive/arcane-battery.md)

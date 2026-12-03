@@ -24,7 +24,7 @@ uids:
 
 **Psionic Ward**
 
-- Affected entity has a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)) while within 3 m (10 ft) of the spellcaster.
+- Affected entity has a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](technical/frightened-status-group.md) while within 3 m (10 ft) of the spellcaster.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `GISHPRESENCE_GITHYANKI_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GISHPRESENCE_GITHYANKI_BUFF`
+[Stack ID](../core-rules/conditions.md): `GISHPRESENCE_GITHYANKI_BUFF`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Notes
 
@@ -46,4 +46,4 @@ UID
 
 ## Sources of Psionic Ward
 
-- [Psionic Ward Aura](https://bg3.wiki/wiki/Psionic_Ward_Aura)
+- [Psionic Ward Aura](psionic-ward-aura.md)

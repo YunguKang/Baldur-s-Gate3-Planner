@@ -26,7 +26,7 @@ uids:
 **Continual Flame**
 
 - Enveloped in flames that produce no heat and never seem to die out.
-- Identical to the [Light](https://bg3.wiki/wiki/Light_(condition)) condition.
+- Identical to the [Light](light-condition.md) condition.
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 `SCL_MASTIFFPOACHERS_CONTINUALFLAME`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LIGHT`
+[Stack ID](../core-rules/conditions.md): `LIGHT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
-- Affects five [Standing Torches](https://bg3.wiki/wiki/Standing_Torch) on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) near X: -48 Y: 41
+- Affects five [Standing Torches](../world/standing-torch.md) on the [Ruined Battlefield](../locations/ruined-battlefield.md) near X: -48 Y: 41
 
 ## Creatures with Continual Flame
 
-- [Standing Torch](https://bg3.wiki/wiki/Standing_Torch)
+- [Standing Torch](../world/standing-torch.md)
 
 ## Conditions with the same stack ID
 
@@ -58,8 +58,8 @@ LIGHT
 
 | Condition | Effects |
 |---|---|
-| Continual Flame | • Enveloped in flames that produce no heat and never seem to die out.<br>• Identical to the [Light](https://bg3.wiki/wiki/Light_(condition)) condition. |
-| [Light](https://bg3.wiki/wiki/Light_(condition)) | • This object has an aura of light with a radius of 7.5 m (25 ft). |
+| Continual Flame | • Enveloped in flames that produce no heat and never seem to die out.<br>• Identical to the [Light](light-condition.md) condition. |
+| [Light](light-condition.md) | • This object has an aura of light with a radius of 7.5 m (25 ft). |
 
 ## Brief preview
 

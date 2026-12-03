@@ -24,14 +24,14 @@ uids:
 
 **Drunken Technique**
 
-- You gain an additional 3 m (10 ft) movement and can move without provoking [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- You gain an additional 3 m (10 ft) movement and can move without provoking [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRUNKEN_TECHNIQUE`
+[Stack ID](../core-rules/conditions.md): `DRUNKEN_TECHNIQUE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Drunken Technique
 
-- [Drunken Technique](https://bg3.wiki/wiki/Drunken_Technique)
+- [Drunken Technique](../features/actions/drunken-technique.md)

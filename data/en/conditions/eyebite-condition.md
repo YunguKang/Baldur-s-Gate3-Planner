@@ -24,7 +24,7 @@ uids:
 
 **Eyebite**
 
-- Entity can recast [Eyebite](https://bg3.wiki/wiki/Eyebite) without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Entity can recast [Eyebite](../spells/level-6/eyebite.md) without expending a [spell slot](../spells/spells.md).
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `EYEBITE_SELF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EYEBITE_SELF`
+[Stack ID](../core-rules/conditions.md): `EYEBITE_SELF`
 
 ## Grants:
 
-- **[Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep) (Action + Level 6 Spell Slot)**: Put a creature to [sleep](https://bg3.wiki/wiki/Sleeping).
+- **[Eyebite: Asleep](../spells/level-6/eyebite-asleep.md) (Action + Level 6 Spell Slot)**: Put a creature to [sleep](sleeping.md).
 
-- **[Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked) (Action + Level 6 Spell Slot)**: Strike [Fear](https://bg3.wiki/wiki/Fearful) deep into a creature's heart.
+- **[Eyebite: Panicked](../spells/level-6/eyebite-panicked.md) (Action + Level 6 Spell Slot)**: Strike [Fear](fearful.md) deep into a creature's heart.
 
-- **[Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened) (Action + Level 6 Spell Slot)**: Afflict a creature with [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- **[Eyebite: Sickened](../spells/level-6/eyebite-sickened.md) (Action + Level 6 Spell Slot)**: Afflict a creature with [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
 ## Sources of Eyebite
 
-- [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep)
-- [Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked)
-- [Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened)
+- [Eyebite: Asleep](../spells/level-6/eyebite-asleep.md)
+- [Eyebite: Panicked](../spells/level-6/eyebite-panicked.md)
+- [Eyebite: Sickened](../spells/level-6/eyebite-sickened.md)

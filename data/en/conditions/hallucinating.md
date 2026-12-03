@@ -23,7 +23,7 @@ uids:
 
 **Hallucinating**
 
-- Creature is hallucinating. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check), wanders around uncontrollably, and can't take [Actions](https://bg3.wiki/wiki/Resources#Action) or reactions.
+- Creature is hallucinating. It has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), wanders around uncontrollably, and can't take [Actions](../core-rules/resources.md) or reactions.
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Sources of Hallucinating
 
-- [Hallucination Spores](https://bg3.wiki/wiki/Hallucination_Spores)
+- [Hallucination Spores](../features/actions/hallucination-spores.md)

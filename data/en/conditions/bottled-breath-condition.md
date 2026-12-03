@@ -25,7 +25,7 @@ uids:
 
 **Bottled Breath**
 
-- Affected Entity is able to cast [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) once per long rest.
+- Affected Entity is able to cast [Gust of Wind](../spells/level-2/gust-of-wind.md) once per long rest.
 
 ## Technical details
 
@@ -33,16 +33,16 @@ UID
 
 `POTION_OF_BOTTLE_BREATH`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POTION_OF_BOTTLE_BREATH`
+[Stack ID](../core-rules/conditions.md): `POTION_OF_BOTTLE_BREATH`
 
 ## Grants:
 
-- **[Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) (Action + Level 2 Spell Slot)**: Summon a strong wind that clears all clouds. Any creatures caught in the gale who fail a [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) will be pushed back 5 m (17 ft) and be thrown [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)).
+- **[Gust of Wind](../spells/level-2/gust-of-wind.md) (Action + Level 2 Spell Slot)**: Summon a strong wind that clears all clouds. Any creatures caught in the gale who fail a [Strength](../core-rules/abilities/strength.md) [Saving Throw](../core-rules/saving-throws.md) will be pushed back 5 m (17 ft) and be thrown [Off Balance](https://bg3.wiki/wiki/Off_Balance_(Condition)).
 
 ## Bugs
 
-- Despite what the tooltip states, drinking this potion actually allows you cast [Gust of Wind](https://bg3.wiki/wiki/Gust_of_Wind) an unlimited number of times per Long Rest.
+- Despite what the tooltip states, drinking this potion actually allows you cast [Gust of Wind](../spells/level-2/gust-of-wind.md) an unlimited number of times per Long Rest.
 
 ## Sources of Bottled Breath
 
-- [Bottled Breath](https://bg3.wiki/wiki/Bottled_Breath)
+- [Bottled Breath](../items/consumables/bottled-breath.md)

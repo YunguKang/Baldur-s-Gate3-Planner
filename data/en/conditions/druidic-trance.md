@@ -33,4 +33,4 @@ UID
 
 ## Sources of Druidic Trance
 
-- This condition is applied to all Druids performing the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) at the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+- This condition is applied to all Druids performing the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) at the [Sacred Pool](../locations/sacred-pool.md) in the [Emerald Grove](../locations/emerald-grove.md).

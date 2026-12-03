@@ -32,21 +32,21 @@ UID
 
 `HORDE_BREAKER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HORDE_BREAKER`
+[Stack ID](../core-rules/conditions.md): `HORDE_BREAKER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [NonExtendable](https://bg3.wiki/wiki/Status_properties/NonExtendable)
+[More properties](../core-rules/conditions.md): [NonExtendable](technical/status-properties-nonextendable.md)
 
 ## Grants:
 
-- **[Horde Breaker Follow-Up (Melee)](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Melee))**: Follow up on your horde breaker with a second attack.
+- **[Horde Breaker Follow-Up (Melee)](../features/actions/horde-breaker-follow-up-melee.md)**: Follow up on your horde breaker with a second attack.
 
-- **[Horde Breaker Follow-Up (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_Follow-Up_(Ranged))**: Follow up on your horde breaker with a second attack.
+- **[Horde Breaker Follow-Up (Ranged)](../features/actions/horde-breaker-follow-up-ranged.md)**: Follow up on your horde breaker with a second attack.
 
 ## Sources of Horde Breaker
 
-- [Horde Breaker (Melee)](https://bg3.wiki/wiki/Horde_Breaker_(Melee))
-- [Horde Breaker (Ranged)](https://bg3.wiki/wiki/Horde_Breaker_(Ranged))
+- [Horde Breaker (Melee)](../features/actions/horde-breaker-melee.md)
+- [Horde Breaker (Ranged)](../features/actions/horde-breaker-ranged.md)

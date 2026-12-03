@@ -24,7 +24,7 @@ uids:
 
 **Miasmic Mists**
 
-- Possibly [Blind](https://bg3.wiki/wiki/Blinded) targets within 4 m (13 ft) and deal 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) at the start of Cazador's turns.
+- Possibly [Blind](blinded.md) targets within 4 m (13 ft) and deal 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) at the start of Cazador's turns.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_TACTICIAN_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_TACTICIAN_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_CAZADORSPALACE_CAZADOR_MISTY_ESCAPE_TACTICIAN_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md)
 
 ## Condition: Miasmic Mists Aura
 
-**[Miasmic Mists Aura](https://bg3.wiki/wiki/Miasmic_Mists_Aura)**
+**[Miasmic Mists Aura](miasmic-mists-aura.md)**
 
 Radius: 4 m (13 ft)
 
-- At the start of Cazador's turns, this creature may become [Blinded](https://bg3.wiki/wiki/Blinded) and take 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) while within 4 m (13 ft) of the vampire.
+- At the start of Cazador's turns, this creature may become [Blinded](blinded.md) and take 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) while within 4 m (13 ft) of the vampire.
 
 ## Sources of Miasmic Mists
 
-- [Potent Mist Form](https://bg3.wiki/wiki/Potent_Mist_Form)
+- [Potent Mist Form](potent-mist-form.md)

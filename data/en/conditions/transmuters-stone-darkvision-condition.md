@@ -28,10 +28,10 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TRANSMUTERS_STONE_DARKNESS`
+[Stack ID](../core-rules/conditions.md): `TRANSMUTERS_STONE_DARKNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Transmuter's Stone: Darkvision
 
-- [Transmuter's Stone (Darkvision)](https://bg3.wiki/wiki/Transmuter%27s_Stone_(Darkvision))
+- [Transmuter's Stone (Darkvision)](../items/other/transmuters-stone-darkvision.md)

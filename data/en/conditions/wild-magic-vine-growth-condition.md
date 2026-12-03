@@ -24,7 +24,7 @@ uids:
 **Wild Magic: Vine Growth**
 
 - Surrounded by flowers and vines
-- Until the end of the barbarian's [Rage](https://bg3.wiki/wiki/Rage), the ground within 5 m (17 ft) is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) for everyone other than the barbarian, halving [Movement Speed](https://bg3.wiki/wiki/Movement_Speed)
+- Until the end of the barbarian's [Rage](../features/actions/rage.md), the ground within 5 m (17 ft) is [Difficult Terrain](difficult-terrain.md) for everyone other than the barbarian, halving [Movement Speed](../core-rules/resources.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](difficult-terrain.md)**
 
 Radius: 5 m (17 ft)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../core-rules/resources.md) halved
 
 ## Sources of Wild Magic: Vine Growth
 
-- [Wild Magic: Vine Growth](https://bg3.wiki/wiki/Wild_Magic:_Vine_Growth)
+- [Wild Magic: Vine Growth](../features/actions/wild-magic-vine-growth.md)

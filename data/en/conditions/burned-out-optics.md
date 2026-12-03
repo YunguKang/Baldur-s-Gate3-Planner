@@ -24,7 +24,7 @@ uids:
 
 **Burned Out Optics**
 
-- Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+- Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -32,9 +32,9 @@ UID
 
 `SUNFLASH_DAMAGEDOPTICS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SUNFLASH_DAMAGEDOPTICS`
+[Stack ID](../core-rules/conditions.md): `SUNFLASH_DAMAGEDOPTICS`
 
 ## Sources of Burned Out Optics
 
-- [Malfunctioning](https://bg3.wiki/wiki/Malfunctioning)
-- [Flashblinder](https://bg3.wiki/wiki/Flashblinder)
+- [Malfunctioning](malfunctioning.md)
+- [Flashblinder](../items/consumables/flashblinder.md)

@@ -24,7 +24,7 @@ uids:
 
 **Guidance**
 
-- Gains a **+1d4** bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- Gains a **+1d4** bonus to [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `GUIDANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GUIDANCE`
+[Stack ID](../core-rules/conditions.md): `GUIDANCE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Guidance
 
-- [Guidance](https://bg3.wiki/wiki/Guidance)
+- [Guidance](../spells/level-0/guidance.md)

@@ -24,7 +24,7 @@ uids:
 
 **Half-Orcish Fury**
 
-- The next time the affected entity is [Downed](https://bg3.wiki/wiki/Downed), it instead drops to 1 hit point thanks to the relentless will roiling in its veins.
+- The next time the affected entity is [Downed](downed.md), it instead drops to 1 hit point thanks to the relentless will roiling in its veins.
 
 ## Technical details
 
@@ -32,18 +32,18 @@ UID
 
 `MOO_BLOODPOTION_HALFORC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_HALFORC`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_HALFORC`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Notes
 
-- Does not stack with [Relentless Endurance](https://bg3.wiki/wiki/Relentless_Endurance)
+- Does not stack with [Relentless Endurance](../features/passive/relentless-endurance.md)
 
 ## Sources of Half-Orcish Fury
 
-- [Elixir of Half-Orcish Fury](https://bg3.wiki/wiki/Elixir_of_Half-Orcish_Fury)
+- [Elixir of Half-Orcish Fury](../items/consumables/elixir-of-half-orcish-fury.md)

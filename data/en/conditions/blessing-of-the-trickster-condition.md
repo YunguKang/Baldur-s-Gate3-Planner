@@ -24,7 +24,7 @@ uids:
 
 **Blessing of the Trickster**
 
-Has [Advantage](https://bg3.wiki/wiki/Advantage) on Stealth [Checks](https://bg3.wiki/wiki/Checks).
+Has [Advantage](../core-rules/advantage.md) on Stealth [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `BLESSING_OF_THE_TRICKSTER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLESSING_OF_THE_TRICKSTER`
+[Stack ID](../core-rules/conditions.md): `BLESSING_OF_THE_TRICKSTER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Blessing of the Trickster
 
-- [Blessing of the Trickster](https://bg3.wiki/wiki/Blessing_of_the_Trickster)
+- [Blessing of the Trickster](../features/actions/blessing-of-the-trickster.md)

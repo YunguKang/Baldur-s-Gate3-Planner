@@ -36,7 +36,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `CATS_GRACE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 [Loses duration](../core-rules/conditions.md): N/A
 
@@ -56,5 +56,5 @@ CATS_GRACE
 
 | Condition | Effects |
 |---|---|
-| [Cat's Grace](https://bg3.wiki/wiki/Cat's_Grace_(Graceful_Cloth)) | • Has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).<br>• Only takes half damage from falling. |
+| [Cat's Grace](cats-grace-graceful-cloth.md) | • Has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).<br>• Only takes half damage from falling. |
 | Cat's Grace | • Has [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).<br>• Only takes half damage from falling. |

@@ -24,9 +24,9 @@ uids:
 
 **Simple Toxin**
 
-- Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Affected entity takes 1d4 [Poison](../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -34,13 +34,13 @@ UID
 
 `ALCH_TOXIN_BASIC_CONDITION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TOXIN_BASIC`
+[Stack ID](../core-rules/conditions.md): `TOXIN_BASIC`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Simple Toxin
 
-- [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface))
-- [Coated in Toxin](https://bg3.wiki/wiki/Coated_in_Toxin)
+- [Simple Toxin](../core-rules/surfaces/simple-toxin-surface.md)
+- [Coated in Toxin](coated-in-toxin.md)

@@ -24,7 +24,7 @@ uids:
 
 **Prophecy: Delivering Alms**
 
-- When you [Help](https://bg3.wiki/wiki/Help) an ally, you will gain a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- When you [Help](../features/actions/help.md) an ally, you will gain a new [Portent Die](../features/passive/portent.md).
 
 ## Technical details
 
@@ -34,7 +34,7 @@ UID
 
 ## Notes
 
-- This is one of the randomly selected prophecies to fulfill from [Expert Divination](https://bg3.wiki/wiki/Expert_Divination).
+- This is one of the randomly selected prophecies to fulfill from [Expert Divination](../features/passive/expert-divination.md).
 
 ## Bugs
 
@@ -42,4 +42,4 @@ UID
 
 ## Sources of Prophecy: Delivering Alms
 
-- [Expert Divination](https://bg3.wiki/wiki/Expert_Divination)
+- [Expert Divination](../features/passive/expert-divination.md)

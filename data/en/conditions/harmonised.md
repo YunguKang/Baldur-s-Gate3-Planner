@@ -24,7 +24,7 @@ uids:
 
 **Harmonised**
 
-- Affected entity's melee weapon attacks deal additional damage equal to its [Charisma](https://bg3.wiki/wiki/Charisma) [Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) (min.1).
+- Affected entity's melee weapon attacks deal additional damage equal to its [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) (min.1).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `MAG_HARPERS_HARMONIZING_RAPIER_HARMONY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_HARMONIZING_RAPIER_HARMONY`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_HARMONIZING_RAPIER_HARMONY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Harmonised
 
-- [Mellow Harmony](https://bg3.wiki/wiki/Mellow_Harmony)
+- [Mellow Harmony](../features/actions/mellow-harmony.md)

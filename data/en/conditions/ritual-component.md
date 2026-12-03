@@ -23,9 +23,9 @@ uids:
 
 **Ritual Component**
 
-- Astarion is [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) as part of a profane ritual until [Helped](https://bg3.wiki/wiki/Help).
+- Astarion is [Incapacitated](incapacitated-condition.md) as part of a profane ritual until [Helped](../features/actions/help.md).
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `LOW_CAZADORSPALACE_RITUAL_INCAPACITATED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Sources of Ritual Component
 
-- Applied to [Astarion](https://bg3.wiki/wiki/Astarion) by [Cazador](https://bg3.wiki/wiki/Cazador) during the Rite of Profane Ascension
+- Applied to [Astarion](../creatures/astarion.md) by [Cazador](../creatures/cazador-szarr.md) during the Rite of Profane Ascension

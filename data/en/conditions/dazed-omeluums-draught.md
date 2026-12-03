@@ -24,12 +24,12 @@ uids:
 
 **Dazed**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) and [Intelligence](https://bg3.wiki/wiki/Intelligence) [ability checks](https://bg3.wiki/wiki/Ability_check).
+- Has [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) and [Intelligence](../core-rules/abilities/intelligence.md) [ability checks](../core-rules/abilities.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_SOB_DAZED`
+[Stack ID](../core-rules/conditions.md): `UND_SOB_DAZED`
 
 ## Sources of Dazed
 
-- Applied if the player character fails the third saving throw when drinking the potion from [Omeluum](https://bg3.wiki/wiki/Omeluum).
+- Applied if the player character fails the third saving throw when drinking the potion from [Omeluum](../creatures/omeluum.md).

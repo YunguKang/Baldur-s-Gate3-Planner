@@ -24,7 +24,7 @@ uids:
 
 **Panache: Disadvantage**
 
-- You have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against all enemies except the caster of [Panache](https://bg3.wiki/wiki/Panache). You are also unable to make [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks) against enemies other than the caster.
+- You have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against all enemies except the caster of [Panache](../features/actions/panache.md). You are also unable to make [Opportunity Attacks](../features/passive/opportunity-attack.md) against enemies other than the caster.
 
 ## Technical details
 
@@ -35,8 +35,8 @@ UID
 ## Notes
 
 - The condition is removed if the creature is attacked by anyone other than the source of it. I.e., anyone who is not the rogue who disadvantaged the creature.
-- The flag [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) is checked to determine this. Some spells may apply damage while lacking that flag, which causes Panache: Disadvantage not to be removed.
+- The flag [IsHarmful](../spells/technical/isharmful-spell-flag.md) is checked to determine this. Some spells may apply damage while lacking that flag, which causes Panache: Disadvantage not to be removed.
 
 ## Sources of Panache: Disadvantage
 
-- [Panache](https://bg3.wiki/wiki/Panache)
+- [Panache](../features/actions/panache.md)

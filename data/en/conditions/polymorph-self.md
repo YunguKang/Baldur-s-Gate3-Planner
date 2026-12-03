@@ -25,9 +25,9 @@ uids:
 
 **Polymorph Self**
 
-- Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds.
+- Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds.
 
-[Polymorphed](https://bg3.wiki/wiki/Polymorphed_(status_group))
+[Polymorphed](technical/polymorphed-status-group.md)
 
 ## Technical details
 
@@ -35,21 +35,21 @@ UID
 
 `POLYMORPH_SHAPECHANGER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POLYMORPH`
+[Stack ID](../core-rules/conditions.md): `POLYMORPH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph)
 
 ## Creature: Blue Jay
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) |
+| [STR](../core-rules/abilities/strength.md) **2** (-4) | [DEX](../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../core-rules/abilities/constitution.md) **8** (-1) |
 |---|---|---|
 | Hit Points | Hit Points | 5 |
 | Armour Class | Armour Class | 12 |
 | Size | Size | Tiny |
 
-- **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)**: Peck at a target.
+- **[Beak Attack](../features/actions/beak-attack-dire-raven.md) (Action)**: Peck at a target.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## Notes
 
@@ -57,7 +57,7 @@ Due to a bug in the code, while in Blue Jay form, you cannot use the Beak Attack
 
 ## Sources of Polymorph Self
 
-- [Shapechanger](https://bg3.wiki/wiki/Shapechanger)
+- [Shapechanger](../features/actions/shapechanger.md)
 
 ## Conditions with the same stack ID
 
@@ -71,14 +71,14 @@ POLYMORPH
 
 | Condition | Effects |
 |---|---|
-| [Alternate Form: Dire Wolf](https://bg3.wiki/wiki/Alternate_Form:_Dire_Wolf_(condition)) | • Transformed into a Dire Wolf in all the ways that matter. |
-| [Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur_(condition)) | • Transformed into a Minotaur in all the ways that matter. |
-| [Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider_(condition)) | • Transformed into a Phase Spider in all the ways that matter. |
-| [Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff_(condition)) | • Transformed into a Shadow Mastiff in all the ways that matter. |
-| [Big Pig](https://bg3.wiki/wiki/Big_Pig) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
-| [Cattle Prattle](https://bg3.wiki/wiki/Cattle_Prattle) | • Want to converse like a cow? Dolly Thrice will show you how. |
-| [Polymorph](https://bg3.wiki/wiki/Polymorph_(condition)) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
-| Polymorph Self | • Transformed into a blue jay, able to [Fly](https://bg3.wiki/wiki/Fly_(class_action)) for 5 rounds. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed_(Tressym)) | • Changed into a beast. |
-| [Polymorphed](https://bg3.wiki/wiki/Polymorphed) | • Changed into a beast. |
-| [Toad Mode](https://bg3.wiki/wiki/Toad_Mode) | • If you do not want to think, Dolly Thrice will make you shrink. |
+| [Alternate Form: Dire Wolf](alternate-form-dire-wolf-condition.md) | • Transformed into a Dire Wolf in all the ways that matter. |
+| [Alternate Form: Minotaur](alternate-form-minotaur-condition.md) | • Transformed into a Minotaur in all the ways that matter. |
+| [Alternate Form: Phase Spider](alternate-form-phase-spider-condition.md) | • Transformed into a Phase Spider in all the ways that matter. |
+| [Alternate Form: Shadow Mastiff](alternate-form-shadow-mastiff-condition.md) | • Transformed into a Shadow Mastiff in all the ways that matter. |
+| [Big Pig](big-pig.md) | • Pigs are smart and pigs are fun - that's why Dolly made you one! |
+| [Cattle Prattle](cattle-prattle.md) | • Want to converse like a cow? Dolly Thrice will show you how. |
+| [Polymorph](polymorph-condition.md) | • You are now a particularly ripe wheel of cheese, unpleasant to the nostril. |
+| Polymorph Self | • Transformed into a blue jay, able to [Fly](../features/actions/fly-class-action.md) for 5 rounds. |
+| [Polymorphed](polymorphed-tressym.md) | • Changed into a beast. |
+| [Polymorphed](polymorphed.md) | • Changed into a beast. |
+| [Toad Mode](toad-mode.md) | • If you do not want to think, Dolly Thrice will make you shrink. |

@@ -22,11 +22,11 @@ uids:
 
 # Aura of Murder (Bhaalist Armour, debuff)
 
-> See also: [Aura of Murder (disambiguation)](https://bg3.wiki/wiki/Aura_of_Murder_(disambiguation))
+> See also: [Aura of Murder (disambiguation)](../disambiguation/aura-of-murder-disambiguation.md)
 
 **Aura of Murder**
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 `MAG_BHAALIST_AURA_OF_MURDER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BHAALIST_AURA_OF_MURDER`
+[Stack ID](../core-rules/conditions.md): `MAG_BHAALIST_AURA_OF_MURDER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Aura of Murder
 
-- [Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(Bhaalist_Armour))
-- [Exploit Weakness](https://bg3.wiki/wiki/Exploit_Weakness)
+- [Aura of Murder](aura-of-murder-bhaalist-armour.md)
+- [Exploit Weakness](../features/passive/exploit-weakness.md)

@@ -31,9 +31,9 @@ UID
 
 `REFLECTIVE_SHELL`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Reflective Shell
 
-- [Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell)
-- [Reflective Shell (Illithid Power)](https://bg3.wiki/wiki/Reflective_Shell_(Illithid_Power))
+- [Reflective Shell](../features/actions/reflective-shell.md)
+- [Reflective Shell (Illithid Power)](../features/actions/reflective-shell-illithid-power.md)

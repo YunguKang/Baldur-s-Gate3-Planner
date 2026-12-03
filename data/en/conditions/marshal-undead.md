@@ -25,7 +25,7 @@ uids:
 
 **Marshal Undead**
 
-- An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
+- An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](turned.md).
 
 ## Technical details
 
@@ -33,26 +33,26 @@ UID
 
 `AURA_MARSHAL_UNDEAD_DEATHKNIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_MARSHAL_UNDEAD_DEATHKNIGHT`
+[Stack ID](../core-rules/conditions.md): `AURA_MARSHAL_UNDEAD_DEATHKNIGHT`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Marshalled Undead
 
-**[Marshalled Undead](https://bg3.wiki/wiki/Marshalled_Undead)**
+**[Marshalled Undead](marshalled-undead.md)**
 
 Radius: 18 m (60 ft)
 
-- The affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned) while within 18 m (60 ft) of the spellcaster.
+- The affected entity has [Advantage](../core-rules/advantage.md) against being [Turned](turned.md) while within 18 m (60 ft) of the spellcaster.
 
 ## Creatures with Marshal Undead
 
-- [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee)
-- [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards)
-- [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks)
-- [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches)
+- [Stalker Svignee](../creatures/stalker-svignee.md)
+- [That Which Guards](../creatures/that-which-guards.md)
+- [That Which Lurks](../creatures/that-which-lurks.md)
+- [That Which Watches](../creatures/that-which-watches.md)
 
 ## Conditions with the same stack ID
 
@@ -66,5 +66,5 @@ AURA_MARSHAL_UNDEAD_DEATHKNIGHT
 
 | Condition | Effects |
 |---|---|
-| Marshal Undead | • An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned). |
-| [Marshalled Undead](https://bg3.wiki/wiki/Marshalled_Undead) | • The affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned) while within 18 m (60 ft) of the spellcaster. |
+| Marshal Undead | • An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](turned.md). |
+| [Marshalled Undead](marshalled-undead.md) | • The affected entity has [Advantage](../core-rules/advantage.md) against being [Turned](turned.md) while within 18 m (60 ft) of the spellcaster. |

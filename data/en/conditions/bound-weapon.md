@@ -42,7 +42,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `WEAPON_BOND`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Bugs
 
@@ -52,6 +52,6 @@ UIDs
 
 - [Bloodthirst](../equipment/weapons/bloodthirst.md)
 - [Netherstone-Pommelled Bloodthirst](../equipment/weapons/netherstone-pommelled-bloodthirst.md)
-- [Shield of Returning](https://bg3.wiki/wiki/Shield_of_Returning)
+- [Shield of Returning](../equipment/shields/shield-of-returning.md)
 - [Woe](../equipment/weapons/woe.md)
 - [Weapon Bond](../features/actions/weapon-bond.md)

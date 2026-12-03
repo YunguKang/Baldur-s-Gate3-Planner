@@ -24,7 +24,7 @@ uids:
 
 **Call Lightning**
 
-- Can [Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning) without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Can [Call Lightning](../spells/level-3/activate-call-lightning.md) without expending a [spell slot](../spells/spells.md).
 
 ## Technical details
 
@@ -32,11 +32,11 @@ UID
 
 `CALL_LIGHTNING_TECHNICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CALL_LIGHTNING_SPELL`
+[Stack ID](../core-rules/conditions.md): `CALL_LIGHTNING_SPELL`
 
 ## Grants:
 
-- **[Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning) (Action)**: Call down more lightning to hit all targets within the area of effect.
+- **[Activate Call Lightning](../spells/level-3/activate-call-lightning.md) (Action)**: Call down more lightning to hit all targets within the area of effect.
 
 ## Notes
 
@@ -45,4 +45,4 @@ UID
 
 ## Sources of Call Lightning
 
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
+- [Call Lightning](../spells/level-3/call-lightning.md)

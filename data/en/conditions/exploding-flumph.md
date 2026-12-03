@@ -23,7 +23,7 @@ uids:
 
 **Exploding Flumph**
 
-- This spirit will explode at the end of the turn. Each creature within 2 m (7 ft) must succeed a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d6 [Force](https://bg3.wiki/wiki/Force).
+- This spirit will explode at the end of the turn. Each creature within 2 m (7 ft) must succeed a Dexterity [Saving Throw](../core-rules/saving-throws.md) or take 1d6 [Force](../core-rules/damage-types/force.md).
 
 ## Technical details
 
@@ -31,9 +31,9 @@ UID
 
 `FLUMPH_EXPLODE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Notes
 
@@ -41,8 +41,8 @@ UID
 
 ## Creatures with Exploding Flumph
 
-- [Spectral Flumph](https://bg3.wiki/wiki/Spectral_Flumph)
+- [Spectral Flumph](../creatures/spectral-flumph.md)
 
 ## Brief preview
 
-Explodes at end of turn, dealing 1d6 [force](https://bg3.wiki/wiki/Force) to all within 2 m (7 ft) who fail a DEX [saving throw](https://bg3.wiki/wiki/Saving_throw).
+Explodes at end of turn, dealing 1d6 [force](../core-rules/damage-types/force.md) to all within 2 m (7 ft) who fail a DEX [saving throw](../core-rules/saving-throws.md).

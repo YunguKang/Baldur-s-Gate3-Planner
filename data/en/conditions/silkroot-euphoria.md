@@ -24,7 +24,7 @@ uids:
 
 **Silkroot Euphoria**
 
-- The creature suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) [checks](https://bg3.wiki/wiki/Checks).
+- The creature suffers [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) [checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `CONS_DRUG_EUPHORIC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONS_DRUG_EUPHORIC`
+[Stack ID](../core-rules/conditions.md): `CONS_DRUG_EUPHORIC`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
+[Status groups](../core-rules/status-groups.md): [SG_Drunk](technical/sg-drunk.md)
 
 ## Sources of Silkroot Euphoria
 
-- [Silkroot](https://bg3.wiki/wiki/Silkroot)
+- [Silkroot](../items/consumables/silkroot.md)

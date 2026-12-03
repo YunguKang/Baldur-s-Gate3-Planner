@@ -27,9 +27,9 @@ uids:
 
 Haunted by an echo of the last thing that attacked them.
 
-- Takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage each turn.
+- Takes 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage each turn.
 - When the target takes damage from another source, Phantasmal Force changes to that damage type.
-- At the end of each turn, the target makes an [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a success, the condition ends.
+- At the end of each turn, the target makes an [Intelligence](../core-rules/abilities/intelligence.md) [Saving Throw](../core-rules/saving-throws.md). On a success, the condition ends.
 
 ## Technical details
 
@@ -37,15 +37,15 @@ UID
 
 `PHANTASMAL_FORCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PHANTASMAL_FORCE`
+[Stack ID](../core-rules/conditions.md): `PHANTASMAL_FORCE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
-- The tooltip incorrectly states that the target makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- The tooltip incorrectly states that the target makes a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Sources of Phantasmal Force
 
-- [Scroll of Phantasmal Force](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force)
-- [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force)
+- [Scroll of Phantasmal Force](../items/consumables/scroll-of-phantasmal-force.md)
+- [Phantasmal Force](../spells/level-2/phantasmal-force.md)

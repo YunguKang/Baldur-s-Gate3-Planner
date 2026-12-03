@@ -22,12 +22,12 @@ wiki_categories:
 
 **Orphic Favour**
 
-- While within 18 m (60 ft) of Prince Orpheus, the affected entity has resistance to [Psychic](https://bg3.wiki/wiki/Psychic) and a +3 bonus to Intelligence, Wisdom, and Charisma saving throws.
+- While within 18 m (60 ft) of Prince Orpheus, the affected entity has resistance to [Psychic](../core-rules/damage-types/psychic.md) and a +3 bonus to Intelligence, Wisdom, and Charisma saving throws.
 
 ## Technical details
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Orphic Favour
 
-- [Orphic Favour Aura](https://bg3.wiki/wiki/Orphic_Favour_Aura)
+- [Orphic Favour Aura](orphic-favour-aura.md)

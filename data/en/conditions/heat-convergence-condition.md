@@ -24,7 +24,7 @@ uids:
 
 **Heat Convergence**
 
-- The next time the affected entity deals Fire damage, it deals an additional 1 for every turn of [Heat](https://bg3.wiki/wiki/Heat) still affecting them.
+- The next time the affected entity deals Fire damage, it deals an additional 1 for every turn of [Heat](heat.md) still affecting them.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_FIRE_HEAT_CONVERGENCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FIRE_HEAT_CONVERGENCE`
+[Stack ID](../core-rules/conditions.md): `MAG_FIRE_HEAT_CONVERGENCE`
 
 ## Sources of Heat Convergence
 
-- [Heat Convergence](https://bg3.wiki/wiki/Heat_Convergence)
+- [Heat Convergence](../features/passive/heat-convergence.md)

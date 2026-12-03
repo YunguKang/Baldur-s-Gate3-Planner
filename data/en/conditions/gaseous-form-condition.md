@@ -46,7 +46,7 @@ UIDs
 
 [Stack ID](../core-rules/conditions.md): `GASEOUS_FORM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](https://bg3.wiki/wiki/SG_DropForNonMutingDialog), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Creature: Gaseous Form (creature)
 
@@ -55,22 +55,22 @@ UIDs
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
-- **[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)**: Dismiss your gaseous shape and turn back into your original form.
+- **[Dismiss Gaseous Form](../features/actions/dismiss-gaseous-form.md)**: Dismiss your gaseous shape and turn back into your original form.
 
 - **[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Ethereal](https://bg3.wiki/wiki/Ethereal)**: Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
+- **[Ethereal](../features/passive/ethereal.md)**: Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
 
 ## Passive: Ethereal
 
-[Ethereal](https://bg3.wiki/wiki/Ethereal)
+[Ethereal](../features/passive/ethereal.md)
 
 Affected entity is incorporeal and can't be [Shoved](../features/actions/shove.md), [Thrown](../features/actions/throw.md), or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md)
 
 ## Sources of Gaseous Form
 
-- [Potion of Gaseous Form](https://bg3.wiki/wiki/Potion_of_Gaseous_Form)
-- [Scroll of Gaseous Form](https://bg3.wiki/wiki/Scroll_of_Gaseous_Form)
+- [Potion of Gaseous Form](../items/consumables/potion-of-gaseous-form.md)
+- [Scroll of Gaseous Form](../items/consumables/scroll-of-gaseous-form.md)
 - [Gaseous Form](../spells/level-3/gaseous-form.md)
 - [Mist Stance](../features/actions/mist-stance.md)
 - [Misty Escape (Vampire Ascendant)](../features/actions/misty-escape-vampire-ascendant.md)
@@ -89,5 +89,5 @@ GASEOUS_FORM
 
 | Condition | Effects |
 |---|---|
-| [Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane) | • Affected entity is in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), where it can't be harmed, seen, or affected.<br>• While in the Ethereal Plane, the entity can't move or interact with anything in the world. It can choose to teleport up to 6 m (20 ft).<br>• At the end of each turn, there is a chance it reappears in the Material Plane. When combat ends, so does this effect. |
+| [Blinked to the Ethereal Plane](blinked-to-the-ethereal-plane.md) | • Affected entity is in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), where it can't be harmed, seen, or affected.<br>• While in the Ethereal Plane, the entity can't move or interact with anything in the world. It can choose to teleport up to 6 m (20 ft).<br>• At the end of each turn, there is a chance it reappears in the Material Plane. When combat ends, so does this effect. |
 | Gaseous Form | • Transformed into a cloud of mist.<br>• [Resistant](../core-rules/damage.md) to all non-magical damage.<br>• Has [Advantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md), [Dexterity](../core-rules/abilities/dexterity.md), and [Strength](../core-rules/abilities/strength.md) [Saving Throws](../core-rules/saving-throws.md).<br>• Becomes [Tiny](https://bg3.wiki/wiki/Creature_Size) in size.<br>• Cannot attack, cast spells, or speak.<br>• The target's Strength and Dexterity scores are set to 10 while in this form.<br>• Immune to [Bleeding](bleeding.md). |

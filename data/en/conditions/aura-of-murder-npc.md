@@ -22,11 +22,11 @@ uids:
 
 # Aura of Murder (NPC)
 
-> See also: [Aura of Murder (disambiguation)](https://bg3.wiki/wiki/Aura_of_Murder_(disambiguation))
+> See also: [Aura of Murder (disambiguation)](../disambiguation/aura-of-murder-disambiguation.md)
 
 **Aura of Murder**
 
-- Nearby hostile creatures become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage, unless they are [Resistant](https://bg3.wiki/wiki/Resistant) or [Immune](https://bg3.wiki/wiki/Immune) to it.
+- Nearby hostile creatures become [Vulnerable](../core-rules/resistances.md) to Piercing damage, unless they are [Resistant](../core-rules/resistances.md) or [Immune](../core-rules/resistances.md) to it.
 
 ## Technical details
 
@@ -34,90 +34,90 @@ UID
 
 `AURA_OF_MURDER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_MURDER`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_MURDER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 10
+[Stack priority](../core-rules/conditions.md): 10
 
 ## Condition: Aura of Murder (NPC, debuff)
 
-**[Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(NPC,_debuff))**
+**[Aura of Murder](aura-of-murder-npc-debuff.md)**
 
 Radius: 2 m (7 ft)
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Sources of Aura of Murder
 
-- [Aura of Murder (action)](https://bg3.wiki/wiki/Aura_of_Murder_(action))
+- [Aura of Murder (action)](../features/actions/aura-of-murder-action.md)
 
 ## Creatures with Aura of Murder
 
-- [Abraxa](https://bg3.wiki/wiki/Abraxa)
-- [Barnz](https://bg3.wiki/wiki/Barnz)
-- [Bloodmopper](https://bg3.wiki/wiki/Bloodmopper)
-- [Blythe](https://bg3.wiki/wiki/Blythe)
-- [Cilarea](https://bg3.wiki/wiki/Cilarea)
-- [Clotilde](https://bg3.wiki/wiki/Clotilde)
-- [Comina](https://bg3.wiki/wiki/Comina)
-- [Corniche](https://bg3.wiki/wiki/Corniche)
-- [Death's Head of Bhaal](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal)
-- [Deera](https://bg3.wiki/wiki/Deera)
-- [Dellinjah Dax](https://bg3.wiki/wiki/Dellinjah_Dax)
-- [Derysia](https://bg3.wiki/wiki/Derysia)
-- [Dhoria](https://bg3.wiki/wiki/Dhoria)
-- [Dogaletto](https://bg3.wiki/wiki/Dogaletto)
-- [Eglantine](https://bg3.wiki/wiki/Eglantine)
-- [Elda (Night Blade)](https://bg3.wiki/wiki/Elda_(Night_Blade))
-- [Ellice](https://bg3.wiki/wiki/Ellice)
-- [Eni](https://bg3.wiki/wiki/Eni)
-- [Feona](https://bg3.wiki/wiki/Feona)
-- [Flange](https://bg3.wiki/wiki/Flange)
-- [Flo-Flo](https://bg3.wiki/wiki/Flo-Flo)
-- [Fustian](https://bg3.wiki/wiki/Fustian)
-- [Garithon](https://bg3.wiki/wiki/Garithon)
-- [Ghislev](https://bg3.wiki/wiki/Ghislev)
-- [Glyria](https://bg3.wiki/wiki/Glyria)
-- [Grice](https://bg3.wiki/wiki/Grice)
-- [Grimlark](https://bg3.wiki/wiki/Grimlark)
-- [Gruntman](https://bg3.wiki/wiki/Gruntman)
-- [Hervyl](https://bg3.wiki/wiki/Hervyl)
-- [Hiila](https://bg3.wiki/wiki/Hiila)
-- [Hivune](https://bg3.wiki/wiki/Hivune)
-- [Horriss](https://bg3.wiki/wiki/Horriss)
-- [Invoker of Bhaal](https://bg3.wiki/wiki/Invoker_of_Bhaal)
-- [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge)
-- [Klarv](https://bg3.wiki/wiki/Klarv)
-- [Kryss](https://bg3.wiki/wiki/Kryss)
-- [Liya](https://bg3.wiki/wiki/Liya)
-- [Luke](https://bg3.wiki/wiki/Luke)
-- [M'alice](https://bg3.wiki/wiki/M%27alice)
-- [Maireadh](https://bg3.wiki/wiki/Maireadh)
-- [Majjo](https://bg3.wiki/wiki/Majjo)
-- [Mitchia](https://bg3.wiki/wiki/Mitchia)
-- [Night Blade](https://bg3.wiki/wiki/Night_Blade)
-- [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
-- [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz)
-- [Ogga](https://bg3.wiki/wiki/Ogga)
-- [Onilla](https://bg3.wiki/wiki/Onilla)
-- [Phylle](https://bg3.wiki/wiki/Phylle)
-- [Reaper of Bhaal](https://bg3.wiki/wiki/Reaper_of_Bhaal)
-- [Rycke](https://bg3.wiki/wiki/Rycke)
-- [Shrev](https://bg3.wiki/wiki/Shrev)
-- [Sinister Hooded Man](https://bg3.wiki/wiki/Sinister_Hooded_Man)
-- [Skoan](https://bg3.wiki/wiki/Skoan)
-- [Snirr](https://bg3.wiki/wiki/Snirr)
-- [Spaulder](https://bg3.wiki/wiki/Spaulder)
-- [Vagga](https://bg3.wiki/wiki/Vagga)
-- [Varneela](https://bg3.wiki/wiki/Varneela)
-- [Velki](https://bg3.wiki/wiki/Velki)
-- [Vinnia](https://bg3.wiki/wiki/Vinnia)
-- [Zeironymous](https://bg3.wiki/wiki/Zeironymous)
-- [Zerillis](https://bg3.wiki/wiki/Zerillis)
+- [Abraxa](../creatures/abraxa.md)
+- [Barnz](../creatures/barnz.md)
+- [Bloodmopper](../creatures/bloodmopper.md)
+- [Blythe](../creatures/blythe.md)
+- [Cilarea](../creatures/cilarea.md)
+- [Clotilde](../creatures/clotilde.md)
+- [Comina](../creatures/comina.md)
+- [Corniche](../creatures/corniche.md)
+- [Death's Head of Bhaal](../creatures/deaths-head-of-bhaal.md)
+- [Deera](../creatures/deera.md)
+- [Dellinjah Dax](../creatures/dellinjah-dax.md)
+- [Derysia](../creatures/derysia.md)
+- [Dhoria](../creatures/dhoria.md)
+- [Dogaletto](../creatures/dogaletto.md)
+- [Eglantine](../creatures/eglantine.md)
+- [Elda (Night Blade)](../creatures/elda-night-blade.md)
+- [Ellice](../creatures/ellice.md)
+- [Eni](../creatures/eni.md)
+- [Feona](../creatures/feona.md)
+- [Flange](../creatures/flange.md)
+- [Flo-Flo](../creatures/flo-flo.md)
+- [Fustian](../creatures/fustian.md)
+- [Garithon](../creatures/garithon.md)
+- [Ghislev](../creatures/ghislev.md)
+- [Glyria](../creatures/glyria.md)
+- [Grice](../creatures/grice.md)
+- [Grimlark](../creatures/grimlark.md)
+- [Gruntman](../creatures/gruntman.md)
+- [Hervyl](../creatures/hervyl.md)
+- [Hiila](../creatures/hiila.md)
+- [Hivune](../creatures/hivune.md)
+- [Horriss](../creatures/horriss.md)
+- [Invoker of Bhaal](../creatures/invoker-of-bhaal.md)
+- [Kevo Phogge](../creatures/kevo-phogge.md)
+- [Klarv](../creatures/klarv.md)
+- [Kryss](../creatures/kryss.md)
+- [Liya](../creatures/liya.md)
+- [Luke](../creatures/luke.md)
+- [M'alice](../creatures/malice.md)
+- [Maireadh](../creatures/maireadh.md)
+- [Majjo](../creatures/majjo.md)
+- [Mitchia](../creatures/mitchia.md)
+- [Night Blade](../creatures/night-blade.md)
+- [Notar Esojac](../creatures/notar-esojac.md)
+- [Nov Shmoz](../creatures/nov-shmoz.md)
+- [Ogga](../creatures/ogga.md)
+- [Onilla](../creatures/onilla.md)
+- [Phylle](../creatures/phylle.md)
+- [Reaper of Bhaal](../creatures/reaper-of-bhaal.md)
+- [Rycke](../creatures/rycke.md)
+- [Shrev](../creatures/shrev.md)
+- [Sinister Hooded Man](../creatures/sinister-hooded-man.md)
+- [Skoan](../creatures/skoan.md)
+- [Snirr](../creatures/snirr.md)
+- [Spaulder](../creatures/spaulder.md)
+- [Vagga](../creatures/vagga.md)
+- [Varneela](../creatures/varneela.md)
+- [Velki](../creatures/velki.md)
+- [Vinnia](../creatures/vinnia.md)
+- [Zeironymous](../creatures/zeironymous.md)
+- [Zerillis](../creatures/zerillis.md)
 
 ## Brief preview
 
-Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.

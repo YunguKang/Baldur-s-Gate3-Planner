@@ -28,7 +28,7 @@ uids:
 
 **Shield Master: Shove**
 
-- Affected entity can [Shield Shove](https://bg3.wiki/wiki/Shield_Shove) a creature with its shield as a bonus action.
+- Affected entity can [Shield Shove](../features/actions/shield-shove.md) a creature with its shield as a bonus action.
 
 ## Technical details
 
@@ -36,14 +36,14 @@ UID
 
 `SHIELD_MASTER_SHOVE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHIELD_MASTER_SHOVE`
+[Stack ID](../core-rules/conditions.md): `SHIELD_MASTER_SHOVE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Grants:
 
-- **[Shield Shove](https://bg3.wiki/wiki/Shield_Shove) (Bonus Action)**: Shove a target with your shield to push it back.
+- **[Shield Shove](../features/actions/shield-shove.md) (Bonus Action)**: Shove a target with your shield to push it back.
 
 ## Sources of Shield Master: Shove
 
-- [Shield Master: Shove](https://bg3.wiki/wiki/Shield_Master:_Shove)
+- [Shield Master: Shove](../features/passive/shield-master-shove.md)

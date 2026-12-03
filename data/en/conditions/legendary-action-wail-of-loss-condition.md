@@ -22,11 +22,11 @@ uids:
 
 # Legendary Action: Wail of Loss (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Wail of Loss**
 
-- After being attacked, once per round, Malus Thorm can make every assistant cast [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) simultaneously.
+- After being attacked, once per round, Malus Thorm can make every assistant cast [Wail of Loss](../spells/level-4/wail-of-loss-assistant.md) simultaneously.
 
 ## Technical details
 
@@ -36,12 +36,12 @@ UID
 
 ## Reaction: Wail of Loss
 
-[Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss)
+[Wail of Loss](../features/actions/wail-of-loss.md)
 
-Malus Thorm has made all his assistants cast [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) simultaneously.
+Malus Thorm has made all his assistants cast [Wail of Loss](../spells/level-4/wail-of-loss-assistant.md) simultaneously.
 
 - Recharge: Per turn
 
 ## Sources of Legendary Action: Wail of Loss
 
-- [Legendary Action: Wail of Loss](https://bg3.wiki/wiki/Legendary_Action:_Wail_of_Loss)
+- [Legendary Action: Wail of Loss](../features/passive/legendary-action-wail-of-loss.md)

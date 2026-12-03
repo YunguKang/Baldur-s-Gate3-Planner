@@ -22,29 +22,29 @@ wiki_categories:
 
 # The Dead Wastes (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **The Dead Wastes**
 
-- This fragment of Myrkul's realm restores 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) to Undead and deals 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to living creatures at the end of their turns in the area.
+- This fragment of Myrkul's realm restores 4d6 [Hit Points](../core-rules/hit-points.md) to Undead and deals 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) to living creatures at the end of their turns in the area.
 
 ## Technical details
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Blooming Dead
 
-**[Blooming Dead](https://bg3.wiki/wiki/Blooming_Dead)**
+**[Blooming Dead](blooming-dead.md)**
 
 Radius: 3 m (10 ft)
 
-- This Undead heals 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of every turn while it is within The Dead Wastes.
+- This Undead heals 4d6 [Hit Points](../core-rules/hit-points.md) at the start of every turn while it is within The Dead Wastes.
 
 ## Condition: Wasting Mortal
 
-**[Wasting Mortal](https://bg3.wiki/wiki/Wasting_Mortal)**
+**[Wasting Mortal](wasting-mortal.md)**
 
 Radius: 3 m (10 ft)
 
-- This living creature takes 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) at the end of every turn while it is within The Dead Wastes.
-- Afflicted creatures also cannot regenerate [hit points](https://bg3.wiki/wiki/Hit_points) and their movement costs twice as much.
+- This living creature takes 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) at the end of every turn while it is within The Dead Wastes.
+- Afflicted creatures also cannot regenerate [hit points](../core-rules/hit-points.md) and their movement costs twice as much.

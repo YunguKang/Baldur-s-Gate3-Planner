@@ -25,17 +25,17 @@ uids:
 
 **Detecting Presence**
 
-- Searching for [Invisible](https://bg3.wiki/wiki/Invisible) creatures within 3 m (10 ft) that must make a [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) or be [Revealed](https://bg3.wiki/wiki/Revealed).
+- Searching for [Invisible](invisible.md) creatures within 3 m (10 ft) that must make a [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) or be [Revealed](revealed.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SEE_INVISIBILITY`
+[Stack ID](../core-rules/conditions.md): `SEE_INVISIBILITY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Detecting Presence
 
-- [Sense Hidden Presence](https://bg3.wiki/wiki/Sense_Hidden_Presence)
+- [Sense Hidden Presence](../features/actions/sense-hidden-presence.md)
 
 ## Conditions with the same stack ID
 
@@ -49,5 +49,5 @@ SEE_INVISIBILITY
 
 | Condition | Effects |
 |---|---|
-| Detecting Presence | • Searching for [Invisible](https://bg3.wiki/wiki/Invisible) creatures within 3 m (10 ft) that must make a [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) or be [Revealed](https://bg3.wiki/wiki/Revealed). |
-| [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)) | • Can see [Invisible](https://bg3.wiki/wiki/Invisible_(condition)) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or lose their Invisibility. |
+| Detecting Presence | • Searching for [Invisible](invisible.md) creatures within 3 m (10 ft) that must make a [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) or be [Revealed](revealed.md). |
+| [See Invisibility](see-invisibility-condition.md) | • Can see [Invisible](invisible.md) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) or lose their Invisibility. |

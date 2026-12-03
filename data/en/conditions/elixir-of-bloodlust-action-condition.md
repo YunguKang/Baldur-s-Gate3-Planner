@@ -24,7 +24,7 @@ uids:
 
 **Elixir of Bloodlust**
 
-- Affected entity has entered a murderous state of bloodlust. Once per turn, when it kills an enemy, it gains 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and an [Action](https://bg3.wiki/wiki/Resources#Action). Replaces effects from other elixirs when drunk.
+- Affected entity has entered a murderous state of bloodlust. Once per turn, when it kills an enemy, it gains 5 [temporary hit points](../core-rules/hit-points.md) and an [Action](../core-rules/resources.md). Replaces effects from other elixirs when drunk.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `ALCH_ELIXIR_BLOODLUST_TEMPAP`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ALCH_ELIXIR_BLOODLUST_TEMPAP`
+[Stack ID](../core-rules/conditions.md): `ALCH_ELIXIR_BLOODLUST_TEMPAP`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- In Honour Mode, this condition grants an extra action that does not function with [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) or any of its variants, similar to [Haste](https://bg3.wiki/wiki/Haste) in Honour Mode. On lower difficulties, it grants a regular action.
+- In Honour Mode, this condition grants an extra action that does not function with [Extra Attack](../features/passive/extra-attack.md) or any of its variants, similar to [Haste](../spells/level-3/haste.md) in Honour Mode. On lower difficulties, it grants a regular action.
 
 ## Sources of Elixir of Bloodlust
 
-- [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust_(condition))
+- [Elixir of Bloodlust](elixir-of-bloodlust-condition.md)

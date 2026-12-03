@@ -23,7 +23,7 @@ uids:
 
 **Prophecy: Guarded**
 
-- Casting an [Abjuration](https://bg3.wiki/wiki/Abjuration) spell will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Casting an [Abjuration](../lists/abjuration.md) spell will result in a new [Portent Die](../features/passive/portent.md).
 
 ## Technical details
 
@@ -31,12 +31,12 @@ UID
 
 `DIVINATION_SCHOOL_ABJURATION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
-- This is one of the randomly selected prophecies to fulfill from [Expert Divination](https://bg3.wiki/wiki/Expert_Divination).
+- This is one of the randomly selected prophecies to fulfill from [Expert Divination](../features/passive/expert-divination.md).
 
 ## Sources of Prophecy: Guarded
 
-- [Expert Divination](https://bg3.wiki/wiki/Expert_Divination)
+- [Expert Divination](../features/passive/expert-divination.md)

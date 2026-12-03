@@ -25,7 +25,7 @@ uids:
 
 **Crusader's Mantle**
 
-- Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `CRUSADERS_MANTLE_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CRUSADERS_MANTLE`
+[Stack ID](../core-rules/conditions.md): `CRUSADERS_MANTLE`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Crusader's Mantle
 
-- [Crusader's Mantle Aura](https://bg3.wiki/wiki/Crusader%27s_Mantle_Aura)
+- [Crusader's Mantle Aura](crusaders-mantle-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -53,5 +53,5 @@ CRUSADERS_MANTLE
 
 | Condition | Effects |
 |---|---|
-| Crusader's Mantle | • Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
-| [Crusader's Mantle Aura](https://bg3.wiki/wiki/Crusader%27s_Mantle_Aura) | • Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
+| Crusader's Mantle | • Near a paladin's holy aura. Weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage. |
+| [Crusader's Mantle Aura](crusaders-mantle-aura.md) | • Emitting a holy aura. You and your nearby allies' weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage. |

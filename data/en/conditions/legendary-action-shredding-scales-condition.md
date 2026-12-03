@@ -22,11 +22,11 @@ uids:
 
 # Legendary Action: Shredding Scales (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Shredding Scales**
 
-- While it has [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales), the Bulette can use [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales) immediately after being hit for the first time in a round.
+- While it has [Diamond Scales](diamond-scales.md), the Bulette can use [Shredding Scales](../features/actions/shredding-scales.md) immediately after being hit for the first time in a round.
 
 ## Technical details
 
@@ -36,8 +36,8 @@ UID
 
 ## Sources of Legendary Action: Shredding Scales
 
-- [Legendary Action: Shredding Scales](https://bg3.wiki/wiki/Legendary_Action:_Shredding_Scales)
+- [Legendary Action: Shredding Scales](../features/passive/legendary-action-shredding-scales.md)
 
 ## Creatures with Legendary Action: Shredding Scales
 
-- [Bulette (creature)](https://bg3.wiki/wiki/Bulette_(creature))
+- [Bulette (creature)](../creatures/bulette-creature.md)

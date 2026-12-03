@@ -36,7 +36,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `BLEEDING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -44,39 +44,39 @@ UID
 
 ## Notes
 
-- [constructs](../creatures/construct.md), [elementals](../races/elemental.md), [plants](../races/plant.md), [oozes](../creatures/ooze.md), and most [undead](../races/undead.md) creatures (except [Ghasts](https://bg3.wiki/wiki/Ghast_(creature)) and [Ghouls](https://bg3.wiki/wiki/Ghoul_(Animate_Dead))) are immune to Bleeding.[*verify*]
+- [constructs](../creatures/construct.md), [elementals](../races/elemental.md), [plants](../races/plant.md), [oozes](../creatures/ooze.md), and most [undead](../races/undead.md) creatures (except [Ghasts](../creatures/ghast-creature.md) and [Ghouls](../creatures/ghoul-animate-dead.md)) are immune to Bleeding.[*verify*]
 
 ## Sources of Bleeding
 
-- [Scrap and Shrapnel Grenade](https://bg3.wiki/wiki/Scrap_and_Shrapnel_Grenade)
-- [Spiked Bulb](https://bg3.wiki/wiki/Spiked_Bulb)
-- [BOOOAL's Faithful](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))
+- [Scrap and Shrapnel Grenade](../items/consumables/scrap-and-shrapnel-grenade.md)
+- [Spiked Bulb](../items/consumables/spiked-bulb.md)
+- [BOOOAL's Faithful](../features/passive/boooals-faithful-passive-feature.md)
 - [Deepflesh Slice](../features/passive/deepflesh-slice.md)
 - [Elegant Duellist](../features/passive/elegant-duellist.md)
 - [First Blood](../features/passive/first-blood.md)
-- [Fishfolk Faithful](https://bg3.wiki/wiki/Fishfolk_Faithful)
+- [Fishfolk Faithful](../features/passive/fishfolk-faithful.md)
 - [Infernal Touch](../features/passive/infernal-touch.md)
-- [Lesser Infernal Touch](https://bg3.wiki/wiki/Lesser_Infernal_Touch)
-- [Scar of Dark Thirst](https://bg3.wiki/wiki/Scar_of_Dark_Thirst)
+- [Lesser Infernal Touch](../features/passive/lesser-infernal-touch.md)
+- [Scar of Dark Thirst](../features/passive/scar-of-dark-thirst.md)
 - [Sweet Bloodletting](../features/passive/sweet-bloodletting.md)
-- [Bite (Alioramus)](https://bg3.wiki/wiki/Bite_(Alioramus))
-- [Blood Skeleton Slam](https://bg3.wiki/wiki/Blood_Skeleton_Slam)
-- [Hook (class action)](https://bg3.wiki/wiki/Hook_(class_action))
-- [Lethal Leech](https://bg3.wiki/wiki/Lethal_Leech)
-- [Multiattack (Cloaker)](https://bg3.wiki/wiki/Multiattack_(Cloaker))
-- [Multiattack (Hook Horror)](https://bg3.wiki/wiki/Multiattack_(Hook_Horror))
-- [Open Wounds](https://bg3.wiki/wiki/Open_Wounds)
+- [Bite (Alioramus)](../features/actions/bite-alioramus.md)
+- [Blood Skeleton Slam](../features/actions/blood-skeleton-slam.md)
+- [Hook (class action)](../features/actions/hook-class-action.md)
+- [Lethal Leech](../features/actions/lethal-leech.md)
+- [Multiattack (Cloaker)](../features/actions/multiattack-cloaker.md)
+- [Multiattack (Hook Horror)](../features/actions/multiattack-hook-horror.md)
+- [Open Wounds](../features/actions/open-wounds.md)
 - [Piercing Growl](../features/actions/piercing-growl.md)
-- [Razor Claw](https://bg3.wiki/wiki/Razor_Claw)
-- [Sanguine Lash](https://bg3.wiki/wiki/Sanguine_Lash)
-- [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales)
-- [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe)
-- [Spiritual Weapon: Greatsword](https://bg3.wiki/wiki/Spiritual_Weapon:_Greatsword)
-- [Spiritual Weapon: Halberd](https://bg3.wiki/wiki/Spiritual_Weapon:_Halberd)
-- [Sumptuous Blood Bath](https://bg3.wiki/wiki/Sumptuous_Blood_Bath)
+- [Razor Claw](../features/actions/razor-claw.md)
+- [Sanguine Lash](../features/actions/sanguine-lash.md)
+- [Shredding Scales](../features/actions/shredding-scales.md)
+- [Spiritual Weapon: Greataxe](../spells/level-2/spiritual-weapon-greataxe.md)
+- [Spiritual Weapon: Greatsword](../spells/level-2/spiritual-weapon-greatsword.md)
+- [Spiritual Weapon: Halberd](../spells/level-2/spiritual-weapon-halberd.md)
+- [Sumptuous Blood Bath](../features/actions/sumptuous-blood-bath.md)
 - [Bloodletting](../features/actions/bloodletting.md)
 - [Lacerate](../features/actions/lacerate.md)
-- [Lacerate (Spiritual Weapon)](https://bg3.wiki/wiki/Lacerate_(Spiritual_Weapon))
+- [Lacerate (Spiritual Weapon)](../features/actions/lacerate-spiritual-weapon.md)
 - [Searing Blood](../features/actions/searing-blood.md)
 - [Tiger's Bloodlust](../features/actions/tigers-bloodlust.md)
 - [Zephyr Flash](../features/actions/zephyr-flash.md)

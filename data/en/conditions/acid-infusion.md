@@ -25,7 +25,7 @@ uids:
 
 **Acid Infusion**
 
-- The affected entity deals an additional 1d4 [Acid](https://bg3.wiki/wiki/Acid) the next time it deals damage with a weapon.
+- The affected entity deals an additional 1d4 [Acid](../core-rules/damage-types/acid.md) the next time it deals damage with a weapon.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `MAG_SPELLBLADE_ACID_ENERGY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SPELLBLADE_ACID_ENERGY`
+[Stack ID](../core-rules/conditions.md): `MAG_SPELLBLADE_ACID_ENERGY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Acid Infusion
 
-- [Elemental Infusion](https://bg3.wiki/wiki/Elemental_Infusion)
+- [Elemental Infusion](../features/passive/elemental-infusion.md)
 
 ## Conditions with the same stack ID
 
@@ -55,8 +55,8 @@ MAG_SPELLBLADE_ACID_ENERGY
 
 | Condition | Effects |
 |---|---|
-| Acid Infusion | • The affected entity deals an additional 1d4 [Acid](https://bg3.wiki/wiki/Acid) the next time it deals damage with a weapon. |
-| [Cold Infusion](https://bg3.wiki/wiki/Cold_Infusion) | • The affected entity deals an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) the next time it deals damage with a weapon. |
-| [Fire Infusion](https://bg3.wiki/wiki/Fire_Infusion) | • The affected entity deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) the next time it deals damage with a weapon. |
-| [Lightning Infusion](https://bg3.wiki/wiki/Lightning_Infusion) | • The affected entity deals an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) the next time it deals damage with a weapon. |
-| [Thunder Infusion](https://bg3.wiki/wiki/Thunder_Infusion) | • The affected entity deals an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) the next time it deals damage with a weapon. |
+| Acid Infusion | • The affected entity deals an additional 1d4 [Acid](../core-rules/damage-types/acid.md) the next time it deals damage with a weapon. |
+| [Cold Infusion](cold-infusion.md) | • The affected entity deals an additional 1d4 [Cold](../core-rules/damage-types/cold.md) the next time it deals damage with a weapon. |
+| [Fire Infusion](fire-infusion.md) | • The affected entity deals an additional 1d4 [Fire](../core-rules/damage-types/fire.md) the next time it deals damage with a weapon. |
+| [Lightning Infusion](lightning-infusion.md) | • The affected entity deals an additional 1d4 [Lightning](../core-rules/damage-types/lightning.md) the next time it deals damage with a weapon. |
+| [Thunder Infusion](thunder-infusion.md) | • The affected entity deals an additional 1d4 [Thunder](../core-rules/damage-types/thunder.md) the next time it deals damage with a weapon. |

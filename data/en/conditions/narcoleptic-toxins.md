@@ -23,7 +23,7 @@ uids:
 
 **Narcoleptic Toxins**
 
-- Will explode upon death, releasing toxins that put nearby creatures to [Sleep](https://bg3.wiki/wiki/Sleeping).
+- Will explode upon death, releasing toxins that put nearby creatures to [Sleep](sleeping.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Notes
 
-- Negated by [Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry)
+- Negated by [Fey Ancestry](../features/passive/fey-ancestry.md)
 
 ## Creatures with Narcoleptic Toxins
 
-- [Soporific Rat](https://bg3.wiki/wiki/Soporific_Rat)
+- [Soporific Rat](../creatures/soporific-rat.md)

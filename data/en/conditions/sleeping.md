@@ -20,7 +20,7 @@ wiki_categories:
 
 # Sleeping
 
-> See also: [Sleeping (Eyebite)](https://bg3.wiki/wiki/Sleeping_(Eyebite))
+> See also: [Sleeping (Eyebite)](sleeping-eyebite.md)
 
 **Sleeping**
 
@@ -33,7 +33,7 @@ wiki_categories:
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Sleeping](technical/sg-sleeping.md)
+[Status groups](../core-rules/status-groups.md): [SG_Unconscious](technical/unconscious-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Sleeping](technical/sg-sleeping.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -41,25 +41,25 @@ wiki_categories:
 
 ## Sources of Sleeping
 
-- [Potion of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep)
-- [Scroll of Sleep](https://bg3.wiki/wiki/Scroll_of_Sleep)
-- [Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep)
-- [Glyph of Warding: Sleep](https://bg3.wiki/wiki/Glyph_of_Warding:_Sleep)
-- [Mummy's Lullaby](https://bg3.wiki/wiki/Mummy's_Lullaby)
-- [Narcoleptic Burst](https://bg3.wiki/wiki/Narcoleptic_Burst)
+- [Potion of Sleep](../items/consumables/potion-of-sleep.md)
+- [Scroll of Sleep](../items/consumables/scroll-of-sleep.md)
+- [Eyebite: Asleep](../spells/level-6/eyebite-asleep.md)
+- [Glyph of Warding: Sleep](../spells/level-3/glyph-of-warding-sleep.md)
+- [Mummy's Lullaby](../features/actions/mummys-lullaby.md)
+- [Narcoleptic Burst](../features/actions/narcoleptic-burst.md)
 - [Selûne's Dream](../spells/level-0/selunes-dream.md)
 - [Sleep](../spells/level-1/sleep.md)
 
 ## Creatures with Sleeping
 
-- [Breva Brightmoon](https://bg3.wiki/wiki/Breva_Brightmoon)
-- [Culk](https://bg3.wiki/wiki/Culk)
-- [Dullwill](https://bg3.wiki/wiki/Dullwill)
+- [Breva Brightmoon](../creatures/breva-brightmoon.md)
+- [Culk](../creatures/culk.md)
+- [Dullwill](../creatures/dullwill.md)
 - [Mind Flayer (windmill)](../creatures/mind-flayer-windmill.md)
-- [Raagg](https://bg3.wiki/wiki/Raagg)
-- [Scrawny Bugbear](https://bg3.wiki/wiki/Scrawny_Bugbear)
-- [Stimk](https://bg3.wiki/wiki/Stimk)
-- [Teghun](https://bg3.wiki/wiki/Teghun)
+- [Raagg](../creatures/raagg.md)
+- [Scrawny Bugbear](../creatures/scrawny-bugbear.md)
+- [Stimk](../creatures/stimk.md)
+- [Teghun](../creatures/teghun.md)
 
 ## Brief preview
 

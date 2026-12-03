@@ -32,12 +32,12 @@ UID
 
 `WARMAGIC_GITHYANKI`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WARMAGIC_GITHYANKI`
+[Stack ID](../core-rules/conditions.md): `WARMAGIC_GITHYANKI`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Githyanki War Magic
 
-- [Githyanki War Magic](https://bg3.wiki/wiki/Githyanki_War_Magic)
+- [Githyanki War Magic](../features/passive/githyanki-war-magic.md)

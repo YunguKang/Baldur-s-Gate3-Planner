@@ -41,8 +41,8 @@ UID
 ## Notes
 
 - Some characters are immune from this effect including:
-  - [Ketheric Thorm](../creatures/ketheric-thorm.md) during the fight on the [Moonrise Towers Rooftop](https://bg3.wiki/wiki/Moonrise_Towers_Rooftop)
-  - [Raphael](https://bg3.wiki/wiki/Raphael)
+  - [Ketheric Thorm](../creatures/ketheric-thorm.md) during the fight on the [Moonrise Towers Rooftop](../locations/moonrise-towers-rooftop.md)
+  - [Raphael](../creatures/raphael.md)
   - [Ansur](../creatures/ansur.md)
 
 ## Bugs
@@ -52,9 +52,9 @@ UID
   - [Absorbed Intellect](absorbed-intellect-stage-1.md)
   - [Devoured Intellect](devoured-intellect.md)
   - [Her Voice: the End of All](her-voice-the-end-of-all.md)
-  - [Infected](https://bg3.wiki/wiki/Infected)
-  - [Septic](https://bg3.wiki/wiki/Septic)
-  - [Strength Drain](https://bg3.wiki/wiki/Strength_Drain_(condition))
-  - [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering)
-  - [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs)
+  - [Infected](infected.md)
+  - [Septic](septic.md)
+  - [Strength Drain](strength-drain-condition.md)
+  - [Tharchiate Withering](tharchiate-withering.md)
+  - [Trembling Legs](trembling-legs.md)
 - This means a character is not killed by Atrophied if the condition that reduces the ability score to 0 is not on the list above. Other conditions, such as [Ability Drain](../features/illithid-powers/ability-drain.md), are still useful, as they can lower the ability score enough for one of the listed conditions to trigger Atrophied when applied last.

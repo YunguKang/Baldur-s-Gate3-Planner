@@ -22,12 +22,12 @@ uids:
 
 # Owlbear's Rage (Wild Shape)
 
-> See also: [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage) and [Owlbear's Rage (Tactician)](https://bg3.wiki/wiki/Owlbear%27s_Rage_(Tactician))
+> See also: [Owlbear's Rage](owlbears-rage.md) and [Owlbear's Rage (Tactician)](owlbears-rage-tactician.md)
 
 **Owlbear's Rage**
 
-- The owlbear is enraged! [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) are increased by 2.
-- The owlbear gains 12 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- The owlbear is enraged! [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) are increased by 2.
+- The owlbear gains 12 [temporary hit points](../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -35,16 +35,16 @@ UID
 
 `OWLBEAR_WILDSHAPE_ENRAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OWLBEAR_WILDSHAPE_ENRAGE`
+[Stack ID](../core-rules/conditions.md): `OWLBEAR_WILDSHAPE_ENRAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Notes
 
-- Owlbear's Rage can be removed with [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions).
+- Owlbear's Rage can be removed with [Calm Emotions](../spells/level-2/calm-emotions.md).
 
 ## Sources of Owlbear's Rage
 
-- [Enrage](https://bg3.wiki/wiki/Enrage)
+- [Enrage](../features/actions/enrage.md)

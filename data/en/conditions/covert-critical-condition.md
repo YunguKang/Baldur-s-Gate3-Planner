@@ -24,7 +24,7 @@ uids:
 
 **Covert Critical**
 
-- As long as the affected entity remains obscured, the number it needs to [Attack Roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
+- As long as the affected entity remains obscured, the number it needs to [Attack Roll](../core-rules/attacks.md) a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_SHADOW_OBSCURITY_CRITICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHADOW_OBSCURITY_CRITICAL`
+[Stack ID](../core-rules/conditions.md): `MAG_SHADOW_OBSCURITY_CRITICAL`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Covert Critical
 
-- [Covert Critical](https://bg3.wiki/wiki/Covert_Critical)
+- [Covert Critical](../features/passive/covert-critical.md)

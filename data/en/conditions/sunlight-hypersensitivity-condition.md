@@ -24,7 +24,7 @@ uids:
 
 **Sunlight Hypersensitivity**
 
-- This creature takes 20 Radiant damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- This creature takes 20 Radiant damage if it starts its turn in sunlight. While sunlit, it has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `SUNLIGHT_HYPERSENSITIVITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SUNLIGHT_HYPERSENSITIVITY`
+[Stack ID](../core-rules/conditions.md): `SUNLIGHT_HYPERSENSITIVITY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Sunlight Hypersensitivity
 
-- [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)
+- [Sunlight Hypersensitivity](../features/passive/sunlight-hypersensitivity.md)

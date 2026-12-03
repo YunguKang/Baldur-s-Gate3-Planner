@@ -25,7 +25,7 @@ uids:
 
 **Shadow Veil**
 
-- Because it is Lightly or Heavily Obscured, this entity is [Resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- Because it is Lightly or Heavily Obscured, this entity is [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `Shadow Veil`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHADOWVEIL_MASTIFF`
+[Stack ID](../core-rules/conditions.md): `SHADOWVEIL_MASTIFF`
 
 ## Sources of Shadow Veil
 
-- [Shadow Veil](https://bg3.wiki/wiki/Shadow_Veil)
+- [Shadow Veil](../features/passive/shadow-veil.md)

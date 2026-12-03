@@ -31,25 +31,25 @@ UID
 
 `DISARM`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Notes
 
-- Unlike the [Disarmed](https://bg3.wiki/wiki/Disarmed) condition, this condition actually makes a creature drop their weapon.
+- Unlike the [Disarmed](disarmed.md) condition, this condition actually makes a creature drop their weapon.
 
 ## Sources of Weapon Dropped!
 
-- [Command: Drop](https://bg3.wiki/wiki/Command:_Drop)
-- [Command: Drop (Undead)](https://bg3.wiki/wiki/Command:_Drop_(Undead))
-- [Fear](https://bg3.wiki/wiki/Fear)
-- [Heat Metal](https://bg3.wiki/wiki/Heat_Metal)
-- [Heat Metal: Reapply Damage](https://bg3.wiki/wiki/Heat_Metal:_Reapply_Damage)
-- [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws)
-- [Mantle of Majesty: Drop](https://bg3.wiki/wiki/Mantle_of_Majesty:_Drop)
-- [Psionic Suggestion: Drop](https://bg3.wiki/wiki/Psionic_Suggestion:_Drop)
-- [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o%27_the_Wrist)
-- [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee))
-- [Disarming Attack (Ranged)](https://bg3.wiki/wiki/Disarming_Attack_(Ranged))
-- [Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike)
+- [Command: Drop](../spells/level-1/command-drop.md)
+- [Command: Drop (Undead)](../spells/level-1/command-drop-undead.md)
+- [Fear](../spells/level-3/fear.md)
+- [Heat Metal](../spells/level-2/heat-metal.md)
+- [Heat Metal: Reapply Damage](../spells/level-2/heat-metal-reapply-damage.md)
+- [Honeyed Paws](../features/actions/honeyed-paws.md)
+- [Mantle of Majesty: Drop](../features/actions/mantle-of-majesty-drop.md)
+- [Psionic Suggestion: Drop](../spells/level-1/psionic-suggestion-drop.md)
+- [Dirty Trick: Flick o' the Wrist](../features/actions/dirty-trick-flick-o-the-wrist.md)
+- [Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md)
+- [Disarming Attack (Ranged)](../features/actions/disarming-attack-ranged.md)
+- [Disarming Strike](../features/actions/disarming-strike.md)

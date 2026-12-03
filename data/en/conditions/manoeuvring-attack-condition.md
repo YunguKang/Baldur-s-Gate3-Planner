@@ -24,7 +24,7 @@ uids:
 
 **Manoeuvring Attack**
 
-- Can use [Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre).
+- Can use [Forced Manoeuvre](../features/actions/forced-manoeuvre.md).
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `MANEUVERING_ATTACK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MANEUVERING_ATTACK`
+[Stack ID](../core-rules/conditions.md): `MANEUVERING_ATTACK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Grants:
 
-- **[Forced Manoeuvre](https://bg3.wiki/wiki/Forced_Manoeuvre)**: Increase an ally's movement speed by 4.5 m (15 ft). They don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+- **[Forced Manoeuvre](../features/actions/forced-manoeuvre.md)**: Increase an ally's movement speed by 4.5 m (15 ft). They don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 ## Sources of Manoeuvring Attack
 
-- [Manoeuvring Attack (Melee)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Melee))
-- [Manoeuvring Attack (Ranged)](https://bg3.wiki/wiki/Manoeuvring_Attack_(Ranged))
+- [Manoeuvring Attack (Melee)](../features/actions/manoeuvring-attack-melee.md)
+- [Manoeuvring Attack (Ranged)](../features/actions/manoeuvring-attack-ranged.md)

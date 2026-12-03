@@ -32,13 +32,13 @@ UID
 
 `UND_ANCIENTSUSSURTREEANTIMAGIC_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_ANCIENTSUSSURTREEANTIMAGIC_AURA`
+[Stack ID](../core-rules/conditions.md): `UND_ANCIENTSUSSURTREEANTIMAGIC_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Sussur Flower Antimagic Field
 
-**[Sussur Flower Antimagic Field](https://bg3.wiki/wiki/Sussur_Flower_Antimagic_Field)**
+**[Sussur Flower Antimagic Field](sussur-flower-antimagic-field.md)**
 
 Radius: 3 m (10 ft)
 
@@ -46,17 +46,17 @@ Radius: 3 m (10 ft)
 
 ## Condition: Incapacitated
 
-**[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition))**
+**[Incapacitated](incapacitated-condition.md)**
 
 Radius: 3 m (10 ft)
 
-- Cannot take [Actions](https://bg3.wiki/wiki/Action) or [Reactions](https://bg3.wiki/wiki/Reaction).
-- Lose [Concentration](https://bg3.wiki/wiki/Concentration), if maintaining a Concentration spell.
+- Cannot take [Actions](../core-rules/resources.md) or [Reactions](../core-rules/resources.md).
+- Lose [Concentration](../core-rules/concentration.md), if maintaining a Concentration spell.
 
 ## Notes
 
-- [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) is only applied to creatures with [Antimagic Susceptibility](https://bg3.wiki/wiki/Antimagic_Susceptibility).
+- [Incapacitated](incapacitated-condition.md) is only applied to creatures with [Antimagic Susceptibility](../features/passive/antimagic-susceptibility.md).
 
 ## Sources of Sussur Antimagic Field
 
-- [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom)
+- [Sussur Bloom](../items/other/sussur-bloom.md)

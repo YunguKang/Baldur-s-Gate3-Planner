@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `SEARING_SMITE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md)
 
 [Loses duration](../core-rules/conditions.md): start of turn
 
@@ -43,6 +43,6 @@ UID
 
 ## Sources of Searing Smite
 
-- [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite)
+- [Legacy of Avernus: Searing Smite](../spells/level-1/legacy-of-avernus-searing-smite.md)
 - [Searing Smite](../spells/level-1/searing-smite.md)
-- [Searing Smite (Azer)](https://bg3.wiki/wiki/Searing_Smite_(Azer))
+- [Searing Smite (Azer)](../spells/level-1/searing-smite-azer.md)

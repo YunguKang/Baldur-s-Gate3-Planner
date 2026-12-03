@@ -26,11 +26,11 @@ uids:
 
 # Legendary Action: Beguiling Rebuke (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Beguiling Rebuke**
 
-- Raphael can spend a Legendary Action to immediately [Beguile](https://bg3.wiki/wiki/Beguiling_Rebuke) a hostile creature and its allies after being attacked.
+- Raphael can spend a Legendary Action to immediately [Beguile](../spells/level-6/beguiling-rebuke.md) a hostile creature and its allies after being attacked.
 
 ## Technical details
 
@@ -46,18 +46,18 @@ UIDs
 
 ## Reaction: Beguiling Rebuke (reaction)
 
-[Beguiling Rebuke](https://bg3.wiki/wiki/Beguiling_Rebuke_(reaction))
+[Beguiling Rebuke](../features/actions/beguiling-rebuke-reaction.md)
 
-[Beguile](https://bg3.wiki/wiki/Beguiled_(Condition)) your attacker and its nearby allies, possibly preventing them from attacking you again.
+[Beguile](beguiled.md) your attacker and its nearby allies, possibly preventing them from attacking you again.
 
-Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immune) to Fire damage.
+Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](../core-rules/resistances.md) and [Immunity](../core-rules/resistances.md) to Fire damage.
 
 - UID `Interrupt_LOW_Raphael_BeguilingRebuke`
 
 ## Sources of Legendary Action: Beguiling Rebuke
 
-- [Legendary Action: Beguiling Rebuke](https://bg3.wiki/wiki/Legendary_Action:_Beguiling_Rebuke)
+- [Legendary Action: Beguiling Rebuke](../features/passive/legendary-action-beguiling-rebuke.md)
 
 ## Creatures with Legendary Action: Beguiling Rebuke
 
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](../creatures/raphael.md)

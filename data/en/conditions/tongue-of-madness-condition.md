@@ -24,16 +24,16 @@ uids:
 
 **Tongue of Madness**
 
-- Speaking aloud every thought, gain [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma [Checks](https://bg3.wiki/wiki/Checks).
+- Speaking aloud every thought, gain [Disadvantage](../core-rules/advantage.md) on Charisma [Checks](../core-rules/abilities.md).
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TONGUE_OF_MADNESS`
+[Stack ID](../core-rules/conditions.md): `TONGUE_OF_MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 ## Sources of Tongue of Madness
 
-- Applied if the player character fails the second saving throw when drinking the potion from [Omeluum](https://bg3.wiki/wiki/Omeluum).
+- Applied if the player character fails the second saving throw when drinking the potion from [Omeluum](../creatures/omeluum.md).

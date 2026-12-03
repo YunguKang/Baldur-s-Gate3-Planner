@@ -24,7 +24,7 @@ uids:
 
 **Countercharm**
 
-- You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened).
+- You have [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Charmed](charmed.md) or [Frightened](frightened.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `COUNTERCHARM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COUNTERCHARM`
+[Stack ID](../core-rules/conditions.md): `COUNTERCHARM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Countercharm
 
-- [Countercharm Aura](https://bg3.wiki/wiki/Countercharm_Aura)
+- [Countercharm Aura](countercharm-aura.md)

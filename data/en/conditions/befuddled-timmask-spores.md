@@ -21,7 +21,7 @@ uids:
 
 # Befuddled (Timmask Spores)
 
-> This article is about the condition applied by Timmask Spores. For the condition applied by [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray), see [Befuddled (Confusion Ray)](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)).
+> This article is about the condition applied by Timmask Spores. For the condition applied by [Confusion Ray](../features/actions/confusion-ray.md), see [Befuddled (Confusion Ray)](befuddled-confusion-ray.md).
 
 **Befuddled**
 
@@ -33,7 +33,7 @@ UID
 
 `TIMMASK_SPORES`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Confused](https://bg3.wiki/wiki/SG_Confused), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Confused](technical/sg-confused.md), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -42,10 +42,10 @@ UID
 ## Notes
 
 - An affected party member is fully controlled by the game's AI, which may behave in unexpected ways.
-- This condition shares the same name but is different from [Befuddled](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)).
+- This condition shares the same name but is different from [Befuddled](befuddled-confusion-ray.md).
 
 ## Sources of Befuddled
 
-- [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))
-- [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion)
+- [Timmask Spores](../core-rules/surfaces/timmask-spores-cloud.md)
+- [Merregon Potion](../items/consumables/merregon-potion.md)
 - [Timmask Spores (class action)](../features/actions/timmask-spores-class-action.md)

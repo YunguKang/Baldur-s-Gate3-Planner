@@ -24,7 +24,7 @@ uids:
 
 **Quickspell Flinger**
 
-- [Cantrips](https://bg3.wiki/wiki/Cantrip) that cost an [Action](https://bg3.wiki/wiki/Resources#Action) cost a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) instead.
+- [Cantrips](../spells/lists/list-of-cantrips.md) that cost an [Action](../core-rules/resources.md) cost a [Bonus Action](../core-rules/resources.md) instead.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `MAG_WARLOCK_QUICKENED_CANTRIPS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_WARLOCK_QUICKENED_CANTRIPS`
+[Stack ID](../core-rules/conditions.md): `MAG_WARLOCK_QUICKENED_CANTRIPS`
 
 ## Sources of Quickspell Flinger
 
-- [Quickspell Flinger](https://bg3.wiki/wiki/Quickspell_Flinger)
+- [Quickspell Flinger](../features/passive/quickspell-flinger.md)

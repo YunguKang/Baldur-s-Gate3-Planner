@@ -33,4 +33,4 @@ UID
 
 ## Creatures with Under Operation
 
-- [Myrnath](https://bg3.wiki/wiki/Myrnath)
+- [Myrnath](../creatures/myrnath.md)

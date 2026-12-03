@@ -31,11 +31,11 @@ UID
 
 `LOW_PHILGRAVESMANSION_UNDEADBEGGAR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md)
 
 ## Creatures with Stench of Death
 
-- [Lumbar](https://bg3.wiki/wiki/Lumbar)
-- [Morbus](https://bg3.wiki/wiki/Morbus)
-- [Sacrum](https://bg3.wiki/wiki/Sacrum)
-- [Thrumbo](https://bg3.wiki/wiki/Thrumbo)
+- [Lumbar](../creatures/lumbar.md)
+- [Morbus](../creatures/morbus.md)
+- [Sacrum](../creatures/sacrum.md)
+- [Thrumbo](../creatures/thrumbo.md)

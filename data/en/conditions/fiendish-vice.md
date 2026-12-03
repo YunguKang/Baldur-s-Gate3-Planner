@@ -24,7 +24,7 @@ uids:
 
 **Fiendish Vice**
 
-- Affected entity can call on diabolic arcana to cast [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy), [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke), [Burning Hands](https://bg3.wiki/wiki/Burning_Hands), and [Flame Blade](https://bg3.wiki/wiki/Flame_Blade) once each until the next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity can call on diabolic arcana to cast [Thaumaturgy](../spells/level-0/thaumaturgy.md), [Hellish Rebuke](../spells/level-1/hellish-rebuke.md), [Burning Hands](../spells/level-1/burning-hands.md), and [Flame Blade](../spells/level-2/flame-blade.md) once each until the next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `MOO_BLOODPOTION_TIEFLING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_TIEFLING`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_TIEFLING`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Grants:
 
-- **[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)**: Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)**: Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- **[Flame Blade](https://bg3.wiki/wiki/Flame_Blade) (Bonus Action + Level 2 Spell Slot)**: Conjure a flaming [Scimitar](https://bg3.wiki/wiki/Flame_Blade_(weapon)) in your hand for 10 turns that deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage. It sheds a bright light in a 3 m (10 ft) radius and a dim light in a 6 m (20 ft) radius.
+- **[Flame Blade](../spells/level-2/flame-blade.md) (Bonus Action + Level 2 Spell Slot)**: Conjure a flaming [Scimitar](../equipment/weapons/flame-blade-weapon.md) in your hand for 10 turns that deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage. It sheds a bright light in a 3 m (10 ft) radius and a dim light in a 6 m (20 ft) radius.
 
-- **[Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke) (Reaction + Level 1 Spell Slot)**: React to your next attacker with flames that deal 2d10 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Hellish Rebuke](../spells/level-1/hellish-rebuke.md) (Reaction + Level 1 Spell Slot)**: React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- **[Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy) (Action)**: Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Intimidation](https://bg3.wiki/wiki/Intimidation) and [Performance](https://bg3.wiki/wiki/Performance) [Checks](https://bg3.wiki/wiki/Skill_Check).
+- **[Thaumaturgy](../spells/level-0/thaumaturgy.md) (Action)**: Gain [Advantage](../core-rules/advantage.md) on [Intimidation](../core-rules/skills/intimidation.md) and [Performance](../core-rules/skills/performance.md) [Checks](https://bg3.wiki/wiki/Skill_Check).
 
 ## Sources of Fiendish Vice
 
-- [Elixir of Tiefling Vice](https://bg3.wiki/wiki/Elixir_of_Tiefling_Vice)
+- [Elixir of Tiefling Vice](../items/consumables/elixir-of-tiefling-vice.md)

@@ -31,13 +31,13 @@ UID
 
 `HAG_VICTIM2`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable)
+[More properties](../core-rules/conditions.md): [IsInvulnerable](technical/status-properties-isinvulnerable.md)
 
 ## Notes
 
-- Found affecting [Magron](https://bg3.wiki/wiki/Magron), the headless [Drow](https://bg3.wiki/wiki/Drow) in [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)'s lair.
+- Found affecting [Magron](../creatures/magron.md), the headless [Drow](../races/drow.md) in [Auntie Ethel](../creatures/auntie-ethel.md)'s lair.
 - There are currently no known methods, or reasons, for a player to obtain this condition.
 
 ## Creatures with Stasis
 
-- [Magron](https://bg3.wiki/wiki/Magron)
+- [Magron](../creatures/magron.md)

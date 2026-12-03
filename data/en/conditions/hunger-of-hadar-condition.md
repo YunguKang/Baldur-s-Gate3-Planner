@@ -24,15 +24,15 @@ uids:
 
 **Hunger of Hadar**
 
-2d6 (2~12) [Cold](https://bg3.wiki/wiki/Cold)
+2d6 (2~12) [Cold](../core-rules/damage-types/cold.md)
 
-2d6 (2~12) [Acid](https://bg3.wiki/wiki/Acid)
+2d6 (2~12) [Acid](../core-rules/damage-types/acid.md)
 
-([DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw))
+([DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md))
 
 - Standing near a portal to the dark between the stars, infested with unknown horrors.
-- Takes 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage at the start of their turn, and possibly 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of their turn, as long as they are in the area
-- They are [Blinded](https://bg3.wiki/wiki/Blinded) and the area is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- Takes 2d6 [Cold](../core-rules/damage-types/cold.md) damage at the start of their turn, and possibly 2d6 [Acid](../core-rules/damage-types/acid.md) damage at the end of their turn, as long as they are in the area
+- They are [Blinded](blinded.md) and the area is [Difficult Terrain](difficult-terrain.md).
 
 ## Technical details
 
@@ -42,17 +42,17 @@ UIDs
 
 `VOID_END`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](blinded.md)**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Sources of Hunger of Hadar
 
-- [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(aura))
+- [Hunger of Hadar](hunger-of-hadar-aura.md)

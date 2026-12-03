@@ -25,7 +25,7 @@ uids:
 
 **Abjure Enemy: Slow**
 
-- The affected creature's [Movement speed](https://bg3.wiki/wiki/Movement_speed) is halved. Taking damage ends this condition.
+- The affected creature's [Movement speed](../core-rules/resources.md) is halved. Taking damage ends this condition.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `ABJURE_ENEMY_SLOW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ABJURE_ENEMY`
+[Stack ID](../core-rules/conditions.md): `ABJURE_ENEMY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Bugs
 
@@ -48,4 +48,4 @@ UID
 
 ## Sources of Abjure Enemy: Slow
 
-- [Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy)
+- [Abjure Enemy](../features/actions/abjure-enemy.md)

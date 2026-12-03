@@ -25,15 +25,15 @@ uids:
 
 **Threat Assessment**
 
-- [Grym](https://bg3.wiki/wiki/Grym) has locked on to a new target.
+- [Grym](../creatures/grym.md) has locked on to a new target.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_ADMANTINEGOLEM_TAUNT_HELPER`
+[Stack ID](../core-rules/conditions.md): `UND_ADMANTINEGOLEM_TAUNT_HELPER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Notes
 

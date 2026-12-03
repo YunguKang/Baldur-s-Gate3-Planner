@@ -21,7 +21,7 @@ uids:
 
 # Hiding
 
-> This article is about the condition. For items that grant or interact with it, see [Hiding set](https://bg3.wiki/wiki/Hiding_set).
+> This article is about the condition. For items that grant or interact with it, see [Hiding set](../equipment/sets/hiding-set.md).
 
 **Hiding**
 
@@ -39,9 +39,9 @@ UID
 ## Sources of Hiding
 
 - [Cunning Action: Hide](../features/actions/cunning-action-hide.md)
-- [Darkness Cloak](https://bg3.wiki/wiki/Darkness_Cloak)
+- [Darkness Cloak](../features/actions/darkness-cloak.md)
 - [Dread Ambusher: Hide](../features/actions/dread-ambusher-hide.md)
 - [Hide](../features/actions/hide.md)
-- [Inkblot](https://bg3.wiki/wiki/Inkblot)
+- [Inkblot](../features/actions/inkblot.md)
 - [Shadow Arts: Hide](../features/actions/shadow-arts-hide.md)
-- [Twilit Shroud](https://bg3.wiki/wiki/Twilit_Shroud)
+- [Twilit Shroud](../features/actions/twilit-shroud.md)

@@ -24,7 +24,7 @@ uids:
 
 **Flame-Feeble**
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Fire damage.
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to Fire damage.
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `LOW_HOUSEOFHOPE_FIRE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUSEOFHOPE_FIRE`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUSEOFHOPE_FIRE`
 
 ## Sources of Flame-Feeble
 
-- [Flames of Avernus](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))
+- [Flames of Avernus](../features/passive/flames-of-avernus-passive-feature.md)

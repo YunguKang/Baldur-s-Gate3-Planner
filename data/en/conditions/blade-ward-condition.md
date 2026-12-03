@@ -52,13 +52,13 @@ UIDs
 ## Bugs
 
 - Resistance and vulnerability normally cancel each other out, but a character under **Blade Ward** is resistant to physical damage even if they would otherwise be vulnerable to it.
-  - For example, a character with [Stricken With Flesh Rot](https://bg3.wiki/wiki/Stricken_With_Flesh_Rot) is vulnerable to all damage, but becomes resistant to physical damage instead while under Blade Ward, rather than the two effects cancelling out (for physical damage).
+  - For example, a character with [Stricken With Flesh Rot](stricken-with-flesh-rot.md) is vulnerable to all damage, but becomes resistant to physical damage instead while under Blade Ward, rather than the two effects cancelling out (for physical damage).
   - Similarly, a [skeleton](../races/skeleton.md), which is normally vulnerable to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, becomes resistant to it instead while under Blade Ward, rather than the two effects cancelling out. Examining a skeleton like this, the UI states only the expected resistance [Slashing](../core-rules/damage-types/slashing.md) and [Piercing](../core-rules/damage-types/piercing.md).
 
 ## Sources of Blade Ward
 
 - [Armour of Persistence](../equipment/armour/armour-of-persistence.md)
-- [Aegis Palms](https://bg3.wiki/wiki/Aegis_Palms)
-- [Helm's Protection](https://bg3.wiki/wiki/Helm's_Protection)
+- [Aegis Palms](../features/passive/aegis-palms.md)
+- [Helm's Protection](../features/passive/helms-protection.md)
 - [Mountainous Poise](../features/passive/mountainous-poise.md)
 - [Blade Ward](../spells/level-0/blade-ward.md)

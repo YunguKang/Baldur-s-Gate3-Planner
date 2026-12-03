@@ -25,7 +25,7 @@ uids:
 
 **Lunar Radiance**
 
-- Affected entity has -2 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It also sheds bright light in an area surrounding it.
+- Affected entity has -2 to [Attack Rolls](../core-rules/attacks.md). It also sheds bright light in an area surrounding it.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `LOW_RAMAZITHSTOWER_DEVA_RADIATING_ORB`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_RADIANT_RADIATING_ORB`
+[Stack ID](../core-rules/conditions.md): `MAG_RADIANT_RADIATING_ORB`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Lunar Radiance
 
-- [Lunar Legionary](https://bg3.wiki/wiki/Lunar_Legionary)
+- [Lunar Legionary](lunar-legionary.md)
 
 ## Conditions with the same stack ID
 
@@ -55,5 +55,5 @@ MAG_RADIANT_RADIATING_ORB
 
 | Condition | Effects |
 |---|---|
-| Lunar Radiance | • Affected entity has -2 to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). It also sheds bright light in an area surrounding it. |
-| [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb) | • Affected entity has **-1** to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) per remaining turn. It also sheds bright light in an area surrounding it. • Reduce the duration by 2 each time the entity makes an attack. |
+| Lunar Radiance | • Affected entity has -2 to [Attack Rolls](../core-rules/attacks.md). It also sheds bright light in an area surrounding it. |
+| [Radiating Orb](radiating-orb.md) | • Affected entity has **-1** to [Attack Rolls](../core-rules/attacks.md) per remaining turn. It also sheds bright light in an area surrounding it. • Reduce the duration by 2 each time the entity makes an attack. |

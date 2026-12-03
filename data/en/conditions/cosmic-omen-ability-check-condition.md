@@ -24,7 +24,7 @@ uids:
 
 **Cosmic Omen: Ability Check**
 
-- Gains a **+1d6** bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- Gains a **+1d6** bonus to [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -34,4 +34,4 @@ UID
 
 ## Sources of Cosmic Omen: Ability Check
 
-- [Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check)
+- [Cosmic Omen: Ability Check](../spells/level-0/cosmic-omen-ability-check.md)

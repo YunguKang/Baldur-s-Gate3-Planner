@@ -32,7 +32,7 @@ uids:
 
 - Feeling extremely off - suspiciously so.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UID
 
 `CAMP_DAISY_SICK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISONED`
+[Stack ID](../core-rules/conditions.md): `POISONED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
 ## Notes
 
 - There is a vestigial check for this condition in `CAMP_Wyll`, `CAMP_Astarion`, and `CAMP_Gale`
-- Appears to be part of a cut progression with [Worn Out](https://bg3.wiki/wiki/Worn_Out)
+- Appears to be part of a cut progression with [Worn Out](worn-out.md)
 
 ## Conditions with the same stack ID
 
@@ -61,8 +61,8 @@ POISONED
 
 | Condition | Effects |
 |---|---|
-| [Assassin's Blood](https://bg3.wiki/wiki/Assassin%27s_Blood_(condition)) | • Creature must succeed a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take 1d12 [Poison](https://bg3.wiki/wiki/Poison) and get Poisoned until the next Long Rest.<br>• On a successful save, it still takes half damage. |
-| [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)) | • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) each turn. It must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take an additional 2d4 [Poison](https://bg3.wiki/wiki/Poison), taking half damage in a success. |
-| [Poisoned](https://bg3.wiki/wiki/Poisoned) | • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
-| [Poisonous Fumes](https://bg3.wiki/wiki/Poisonous_Fumes) | • Takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage per turn.<br>• Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
+| [Assassin's Blood](assassins-blood-condition.md) | • Creature must succeed a Constitution [Saving Throw](../core-rules/saving-throws.md) or take 1d12 [Poison](../core-rules/damage-types/poison.md) and get Poisoned until the next Long Rest.<br>• On a successful save, it still takes half damage. |
+| [Noxious Fumes](noxious-fumes-bibberbang-condition.md) | • Affected entity takes 1d4 [Poison](../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../core-rules/damage-types/poison.md), taking half damage in a success. |
+| [Poisoned](poisoned.md) | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
+| [Poisonous Fumes](poisonous-fumes.md) | • Takes 1d4 [Poison](../core-rules/damage-types/poison.md) damage per turn.<br>• Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |
 | Sickly | • Feeling extremely off - suspiciously so. |

@@ -26,16 +26,16 @@ uids:
 
 - Walking through a wall of pliable, twisted thorns.
 
-- While within the wall, the affected entity's [movement speed](https://bg3.wiki/wiki/Movement_Speed) is quartered, and it takes 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn.
+- While within the wall, the affected entity's [movement speed](../core-rules/resources.md) is quartered, and it takes 7d8 [Piercing](../core-rules/damage-types/piercing.md) damage per turn.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WALLOFTHORN`
+[Stack ID](../core-rules/conditions.md): `WALLOFTHORN`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Wall of Thorns
 
-- [Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(area))
+- [Wall of Thorns](../spells/areas/wall-of-thorns-area.md)

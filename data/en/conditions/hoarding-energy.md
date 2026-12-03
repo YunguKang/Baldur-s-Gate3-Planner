@@ -24,7 +24,7 @@ uids:
 
 **Hoarding Energy**
 
-- Ansur is gathering energy while airborne and is [Resistant](https://bg3.wiki/wiki/Resistant) to all damage.
+- Ansur is gathering energy while airborne and is [Resistant](../core-rules/resistances.md) to all damage.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `DRAGON_SKELETAL_FLIGHTSTATE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRAGON_SKELETAL_FLIGHTSTATE`
+[Stack ID](../core-rules/conditions.md): `DRAGON_SKELETAL_FLIGHTSTATE`
 
 ## Notes
 
-- While this condition is active, blocks usage of [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) and [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
-- Can be removed by applying any condition in the [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group)), [Prone](https://bg3.wiki/wiki/Prone_(status_group)), or [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) status groups.
+- While this condition is active, blocks usage of [Movement Speed](../core-rules/resources.md) and [Reactions](../core-rules/resources.md).
+- Can be removed by applying any condition in the [Incapacitated](technical/incapacitated-status-group.md), [Prone](technical/prone-status-group.md), or [Stunned](technical/stunned-status-group.md) status groups.
 
 ## Sources of Hoarding Energy
 
-- [Gather Power](https://bg3.wiki/wiki/Gather_Power)
+- [Gather Power](../features/actions/gather-power.md)

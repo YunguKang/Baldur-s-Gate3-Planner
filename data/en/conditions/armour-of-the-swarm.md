@@ -25,7 +25,7 @@ uids:
 
 **Armour of the Swarm**
 
-- Your swarm grants you a +2 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class) until the start of your next turn.
+- Your swarm grants you a +2 bonus to your [Armour Class](../core-rules/armour-class.md) until the start of your next turn.
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `SWARM_MIGHTYTELEPORT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SWARM_MIGHTYTELEPORT`
+[Stack ID](../core-rules/conditions.md): `SWARM_MIGHTYTELEPORT`
 
 ## Sources of Armour of the Swarm
 
-- [Flurry of Moths: Mighty Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport)
-- [Cloud of Jellyfish: Mighty Teleport (class action)](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action))
-- [Flurry of Moths: Mighty Teleport (class action)](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport_(class_action))
-- [Legion of Bees: Mighty Teleport (class action)](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport_(class_action))
+- [Flurry of Moths: Mighty Teleport](../features/actions/flurry-of-moths-mighty-teleport.md)
+- [Cloud of Jellyfish: Mighty Teleport (class action)](../features/actions/cloud-of-jellyfish-mighty-teleport-class-action.md)
+- [Flurry of Moths: Mighty Teleport (class action)](../features/actions/flurry-of-moths-mighty-teleport-class-action.md)
+- [Legion of Bees: Mighty Teleport (class action)](../features/actions/legion-of-bees-mighty-teleport-class-action.md)

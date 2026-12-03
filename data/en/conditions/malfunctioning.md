@@ -23,7 +23,7 @@ uids:
 
 **Malfunctioning**
 
-- The [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is [Stunned](https://bg3.wiki/wiki/Stunned)
+- The [Steel Watcher](../creatures/steel-watcher-creature.md) is [Stunned](stunned.md)
 
 ## Technical details
 
@@ -31,20 +31,20 @@ UID
 
 `SUNFLASHED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Condition: Burned Out Optics
 
-**[Burned Out Optics](https://bg3.wiki/wiki/Burned_Out_Optics)**
+**[Burned Out Optics](burned-out-optics.md)**
 
 Duration: Permanent
 
-- Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+- Affected entity's optical lens has been distorted, causing its vision become impaired. Entity recieves 1d6 penalty to [Attack Rolls](../core-rules/attacks.md).
 
 ## Sources of Malfunctioning
 
-- [Flashblinder](https://bg3.wiki/wiki/Flashblinder)
+- [Flashblinder](../items/consumables/flashblinder.md)

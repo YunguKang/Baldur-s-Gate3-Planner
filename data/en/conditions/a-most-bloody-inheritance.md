@@ -23,7 +23,7 @@ uids:
 
 **A Most Bloody Inheritance**
 
-- The Dread Lord Bhaal looks favourably on his chosen. You can cast [Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) and your [Critical Hit](../core-rules/critical-hit.md) [Attack Roll](../core-rules/attacks.md) requirement is reduced by 2. This effect can stack.
+- The Dread Lord Bhaal looks favourably on his chosen. You can cast [Stunning Gaze](../features/actions/stunning-gaze.md) and your [Critical Hit](../core-rules/critical-hit.md) [Attack Roll](../core-rules/attacks.md) requirement is reduced by 2. This effect can stack.
 
 ## Technical details
 
@@ -37,7 +37,7 @@ UID
 
 ## Grants:
 
-- **[Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (Bonus Action)**: Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be [Stunned](stunned.md) until the end of its next turn. **Tactician difficulty:** This action does not require [concentration](../core-rules/concentration.md). (Recharge: Per turn.)
+- **[Stunning Gaze](../features/actions/stunning-gaze.md) (Bonus Action)**: Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be [Stunned](stunned.md) until the end of its next turn. **Tactician difficulty:** This action does not require [concentration](../core-rules/concentration.md). (Recharge: Per turn.)
 
 ## Sources of A Most Bloody Inheritance
 

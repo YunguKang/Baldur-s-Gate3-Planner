@@ -25,7 +25,7 @@ uids:
 **Prowling**
 
 - Stalking its prey.
-- While [Invisible](https://bg3.wiki/wiki/Invisible), the affected entity's next attack deals additional 1d8 damage.
+- While [Invisible](invisible.md), the affected entity's next attack deals additional 1d8 damage.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `PROWL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROWL`
+[Stack ID](../core-rules/conditions.md): `PROWL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Prowling
 
-- [Prowl](https://bg3.wiki/wiki/Prowl)
+- [Prowl](../features/actions/prowl.md)

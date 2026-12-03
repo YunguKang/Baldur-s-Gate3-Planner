@@ -23,7 +23,7 @@ uids:
 
 **Prophecy: A Blunt Tool**
 
-- Deal at least 1 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) to an enemy to regain a [Portent Die](https://bg3.wiki/wiki/Portent).
+- Deal at least 1 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) to an enemy to regain a [Portent Die](../features/passive/portent.md).
 
 ## Technical details
 
@@ -31,12 +31,12 @@ UID
 
 `DIVINATION_DAMAGE_BLUDGEONING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Notes
 
-- This is one of the randomly selected prophecies to fulfill from [Expert Divination](https://bg3.wiki/wiki/Expert_Divination).
+- This is one of the randomly selected prophecies to fulfill from [Expert Divination](../features/passive/expert-divination.md).
 
 ## Sources of Prophecy: A Blunt Tool
 
-- [Expert Divination](https://bg3.wiki/wiki/Expert_Divination)
+- [Expert Divination](../features/passive/expert-divination.md)

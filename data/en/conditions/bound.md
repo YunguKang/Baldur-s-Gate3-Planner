@@ -32,8 +32,8 @@ UID
 
 `GLO_INFERNALBOX_BOUNDEDTO`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Sources of Bound
 
-- [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact)
+- [Mysterious Artefact](../items/other/mysterious-artefact.md)

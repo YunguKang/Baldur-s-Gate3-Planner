@@ -23,8 +23,8 @@ uids:
 
 **Test Subject**
 
-- You have ingested [Araj's](https://bg3.wiki/wiki/Araj_Oblodra) potion as part of an experiment.
-- You take 1d4 [slashing](https://bg3.wiki/wiki/Slashing) damage.
+- You have ingested [Araj's](../creatures/araj-oblodra.md) potion as part of an experiment.
+- You take 1d4 [slashing](../core-rules/damage-types/slashing.md) damage.
 
 ## Technical details
 
@@ -34,8 +34,8 @@ UID
 
 ## Notes
 
-- Gained after drinking the [Mysterious Potion](https://bg3.wiki/wiki/Mysterious_Potion) offered by [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in [Act Three](https://bg3.wiki/wiki/Act_Three). Immediately lost, after which the ingester gains [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood).
+- Gained after drinking the [Mysterious Potion](../items/consumables/mysterious-potion.md) offered by [Araj Oblodra](../creatures/araj-oblodra.md) in [Act Three](../quests/acts/act-three.md). Immediately lost, after which the ingester gains [Unstable Blood](../features/passive/unstable-blood.md).
 
 ## Sources of Test Subject
 
-- [Mysterious Potion](https://bg3.wiki/wiki/Mysterious_Potion)
+- [Mysterious Potion](../items/consumables/mysterious-potion.md)

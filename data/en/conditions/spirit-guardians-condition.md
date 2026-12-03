@@ -28,13 +28,13 @@ uids:
 
 # Spirit Guardians (condition)
 
-> This article is about the damaging condition. For other uses, see [Spirit Guardians (disambiguation)](https://bg3.wiki/wiki/Spirit_Guardians_(disambiguation)).
+> This article is about the damaging condition. For other uses, see [Spirit Guardians (disambiguation)](../disambiguation/spirit-guardians-disambiguation.md).
 
 **Spirit Guardians**
 
-- Spirits assail the affected entity, damaging it every turn and halving its [movement speed](https://bg3.wiki/wiki/Movement_speed).
-- Damage taken is 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) or 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) plus 1d8 per [upcast](https://bg3.wiki/wiki/Upcast) level.
-- Damage is halved on a successful [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Spirits assail the affected entity, damaging it every turn and halving its [movement speed](../core-rules/resources.md).
+- Damage taken is 3d8 [Radiant](../core-rules/damage-types/radiant.md) or 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) plus 1d8 per [upcast](../core-rules/upcasting.md) level.
+- Damage is halved on a successful [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -56,14 +56,14 @@ UIDs
 
 `SPIRIT_GUARDIANS_NECROTIC_6`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Spirit Guardians
 
-- [Spirit Guardians Aura](https://bg3.wiki/wiki/Spirit_Guardians_Aura)
+- [Spirit Guardians Aura](spirit-guardians-aura.md)
 
 ## Brief preview
 
-Takes damage every turn and [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved.
+Takes damage every turn and [movement speed](../core-rules/resources.md) is halved.

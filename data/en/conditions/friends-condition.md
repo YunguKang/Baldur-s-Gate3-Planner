@@ -24,11 +24,11 @@ uids:
 
 **Friends**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_check) directed at the target creature.
+- Has [Advantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md) directed at the target creature.
 
 In higher difficulty modes, the target might accuse you of enchanting them.
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
@@ -36,9 +36,9 @@ UID
 
 `FRIENDS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FRIENDS`
+[Stack ID](../core-rules/conditions.md): `FRIENDS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Charmed_Subtle](https://bg3.wiki/wiki/SG_Charmed_Subtle)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Condition](technical/sg-condition.md), [SG_Charmed_Subtle](technical/sg-charmed-subtle.md)
 
 ## Notes
 
@@ -46,4 +46,4 @@ UID
 
 ## Sources of Friends
 
-- [Friends](https://bg3.wiki/wiki/Friends)
+- [Friends](../spells/level-0/friends.md)

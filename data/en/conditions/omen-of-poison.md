@@ -25,7 +25,7 @@ uids:
 
 **Omen of Poison**
 
-- If the affected entity is dealt 1 [Poison](https://bg3.wiki/wiki/Poison) damage, the owner of the hound will regain 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- If the affected entity is dealt 1 [Poison](../core-rules/damage-types/poison.md) damage, the owner of the hound will regain 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `OMEN_POISON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OMEN_POISON`
+[Stack ID](../core-rules/conditions.md): `OMEN_POISON`
 
 ## Sources of Omen of Poison
 
-- [Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite)
+- [Ominous Bite](../features/actions/ominous-bite.md)

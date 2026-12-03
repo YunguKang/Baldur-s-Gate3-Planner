@@ -25,7 +25,7 @@ uids:
 
 **A Mist Most Scarlet**
 
-- [Orin](https://bg3.wiki/wiki/Orin) has gained 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points), a +2 bonus to [Strength](https://bg3.wiki/wiki/Strength), and [advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Orin](../creatures/orin.md) has gained 25 [temporary hit points](https://bg3.wiki/wiki/Temporary_hit_points), a +2 bonus to [Strength](../core-rules/abilities/strength.md), and [advantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `LOW_BHAALTEMPLE_ORINSLAYER_ENRAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_BHAALTEMPLE_ORINSLAYER_ENRAGE`
+[Stack ID](../core-rules/conditions.md): `LOW_BHAALTEMPLE_ORINSLAYER_ENRAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- If the player discovers that [Sarevok](https://bg3.wiki/wiki/Sarevok) betrayed Orin by encouraging [Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev) to kill her, they can tell Orin this and then taunt her further by succeeding a DC 25 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check), DC 25 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), or DC 25 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check). Succeeding on this roll will cause [Bhaal](https://bg3.wiki/wiki/Bhaal) to forcibly transform her into the [Slayer Form](https://bg3.wiki/wiki/Slayer_Form_(condition)), and she'll start the fight with this condition.
-- [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) removes the bonuses provided by this condition, including the temporary hit points, when cast on Orin.
+- If the player discovers that [Sarevok](../creatures/sarevok-anchev.md) betrayed Orin by encouraging [Helena Anchev](../creatures/helena-anchev.md) to kill her, they can tell Orin this and then taunt her further by succeeding a DC 25 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md), DC 25 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), or DC 25 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md). Succeeding on this roll will cause [Bhaal](../creatures/bhaal.md) to forcibly transform her into the [Slayer Form](https://bg3.wiki/wiki/Slayer_Form_(condition)), and she'll start the fight with this condition.
+- [Calm Emotions](../spells/level-2/calm-emotions.md) removes the bonuses provided by this condition, including the temporary hit points, when cast on Orin.

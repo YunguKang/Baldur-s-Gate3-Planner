@@ -22,18 +22,18 @@ wiki_categories:
 
 **Umbral Form**
 
-- On a hit, the affected entity deals an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic). It is [Immune](https://bg3.wiki/wiki/Immune) to non-magical damage, and can make an additional melee attack each turn. It cannot cast spells while maintaining this form.
+- On a hit, the affected entity deals an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md). It is [Immune](../core-rules/resistances.md) to non-magical damage, and can make an additional melee attack each turn. It cannot cast spells while maintaining this form.
 
 ## Technical details
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Passive: Extra Attack
 
-[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)
+[Extra Attack](../features/passive/extra-attack.md)
 
 You can make an additional free attack after making an unarmed or weapon attack.
 
 ## Sources of Umbral Form
 
-- [Subsume Shadow](https://bg3.wiki/wiki/Subsume_Shadow)
+- [Subsume Shadow](../features/actions/subsume-shadow.md)

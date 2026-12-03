@@ -25,7 +25,7 @@ uids:
 
 - This painting is obscured while within 6 m (20 ft) of the Judge.
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `WYR_PAINTINGPUZZLE_HIDDEN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 ## Sources of Shrouded
 
-- [Shrouded Sentence](https://bg3.wiki/wiki/Shrouded_Sentence)
+- [Shrouded Sentence](shrouded-sentence.md)

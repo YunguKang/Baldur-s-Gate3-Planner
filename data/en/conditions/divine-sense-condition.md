@@ -24,16 +24,16 @@ uids:
 
 **Divine Sense**
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against celestials, fiends, and undead.
+- Has [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against celestials, fiends, and undead.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIVINE_SENSE`
+[Stack ID](../core-rules/conditions.md): `DIVINE_SENSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Divine Sense
 
-- [Divine Sense](https://bg3.wiki/wiki/Divine_Sense)
+- [Divine Sense](../features/actions/divine-sense.md)

@@ -24,16 +24,16 @@ uids:
 
 **Darkveil Precision**
 
-- As long as it remains obscured, the affected entity has a +1d4 bonus to ranged [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- As long as it remains obscured, the affected entity has a +1d4 bonus to ranged [Attack Rolls](../core-rules/attacks.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHADOW_OBSCURITY_ATTACK_BONUS`
+[Stack ID](../core-rules/conditions.md): `MAG_SHADOW_OBSCURITY_ATTACK_BONUS`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Darkveil Precision
 
-- [Darkveil Precision](https://bg3.wiki/wiki/Darkveil_Precision)
+- [Darkveil Precision](../features/passive/darkveil-precision.md)

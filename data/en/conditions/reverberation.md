@@ -25,7 +25,7 @@ uids:
 
 # Reverberation
 
-> This article is about the condition. For items that grant or interact with it, see [Reverberation set](https://bg3.wiki/wiki/Reverberation_set).
+> This article is about the condition. For items that grant or interact with it, see [Reverberation set](../equipment/sets/reverberation-set.md).
 
 |  | This topic has a [community guide](https://bg3.wiki/wiki/Guide:Reverberation). |
 |---|---|
@@ -78,7 +78,7 @@ Duration: 2 turns
 
 ## Sources of Reverberation
 
-- [Rumbling with Kereska's Thunder](https://bg3.wiki/wiki/Rumbling_with_Kereska's_Thunder)
+- [Rumbling with Kereska's Thunder](rumbling-with-kereskas-thunder.md)
 - [Arcane Echomalefaction](../features/passive/arcane-echomalefaction.md)
 - [Crackling Resonance](../features/passive/crackling-resonance.md)
-- [Thunderous Conversion](https://bg3.wiki/wiki/Thunderous_Conversion)
+- [Thunderous Conversion](../features/passive/thunderous-conversion.md)

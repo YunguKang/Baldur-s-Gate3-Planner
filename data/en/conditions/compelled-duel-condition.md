@@ -25,7 +25,7 @@ uids:
 
 **Compelled Duel**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against anyone but the caster.
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `COMPELLED_DUEL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COMPELLED_DUEL`
+[Stack ID](../core-rules/conditions.md): `COMPELLED_DUEL`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Taunted](https://bg3.wiki/wiki/SG_Taunted)
+[Status groups](../core-rules/status-groups.md): [SG_Taunted](technical/sg-taunted.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -45,7 +45,7 @@ UID
 
 ## Sources of Compelled Duel
 
-- [Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel)
+- [Compelled Duel](../spells/level-1/compelled-duel.md)
 
 ## Conditions with the same stack ID
 
@@ -59,5 +59,5 @@ COMPELLED_DUEL
 
 | Condition | Effects |
 |---|---|
-| Compelled Duel | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster. |
-| [Compelled to Duel](https://bg3.wiki/wiki/Compelled_to_Duel) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against anyone but the caster. Might start [Bleeding](https://bg3.wiki/wiki/Bleeding) if struck by the Dueller. |
+| Compelled Duel | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against anyone but the caster. |
+| [Compelled to Duel](compelled-to-duel.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against anyone but the caster. Might start [Bleeding](bleeding.md) if struck by the Dueller. |

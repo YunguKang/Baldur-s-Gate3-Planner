@@ -25,9 +25,9 @@ uids:
 
 **Abjure Enemy: Frightened**
 
-- The affected creature cannot move. Frightened creatures also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-[Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
+[Frightened](technical/frightened-status-group.md)
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `ABJURE_ENEMY_FRIGHT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FRIGHTENED`
+[Stack ID](../core-rules/conditions.md): `FRIGHTENED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Frightened](https://bg3.wiki/wiki/SG_Frightened), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Frightened](technical/frightened-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Abjure Enemy: Frightened
 
-- [Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy)
+- [Abjure Enemy](../features/actions/abjure-enemy.md)
 
 ## Conditions with the same stack ID
 
@@ -61,6 +61,6 @@ FRIGHTENED
 
 | Condition | Effects |
 |---|---|
-| Abjure Enemy: Frightened | • The affected creature cannot move. Frightened creatures also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). |
-| [Frightened](https://bg3.wiki/wiki/Frightened_(Mortal_Reminder)) | • Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). |
-| [Frightened](https://bg3.wiki/wiki/Frightened) | • Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). |
+| Abjure Enemy: Frightened | • The affected creature cannot move. Frightened creatures also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Frightened](frightened-mortal-reminder.md) | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |
+| [Frightened](frightened.md) | • Cannot move. Frightened entities also have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md). |

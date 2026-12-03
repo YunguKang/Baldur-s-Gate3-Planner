@@ -28,4 +28,4 @@ wiki_categories:
 
 **Legendary Resistance: Crowd Control**
 
-- You have a +10 bonus to your next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) affecting multiple targets.
+- You have a +10 bonus to your next [Saving Throw](../core-rules/saving-throws.md) affecting multiple targets.

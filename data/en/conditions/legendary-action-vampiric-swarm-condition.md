@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Vampiric Swarm (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Vampiric Swarm**
 
-- Cazador can call forth a [Swarm of Vampire Bats](https://bg3.wiki/wiki/Vampiric_Swarm) to attack an enemy who steps within 6 m (20 ft) of him.
+- Cazador can call forth a [Swarm of Vampire Bats](../spells/level-6/vampiric-swarm.md) to attack an enemy who steps within 6 m (20 ft) of him.
 
 ## Technical details
 
@@ -40,10 +40,10 @@ UID
 
 Vampiric Swarm
 
-Call forth a swarm of vampire bats whenever a foe approaches you. Targets are pushed backwards and may become [Swarmed](https://bg3.wiki/wiki/Swarmed).
+Call forth a swarm of vampire bats whenever a foe approaches you. Targets are pushed backwards and may become [Swarmed](swarmed.md).
 
 - UID `Interrupt_LOW_Cazador_BatSwarm`
 
 ## Sources of Legendary Action: Vampiric Swarm
 
-- [Legendary Action: Vampiric Swarm](https://bg3.wiki/wiki/Legendary_Action:_Vampiric_Swarm)
+- [Legendary Action: Vampiric Swarm](../features/passive/legendary-action-vampiric-swarm.md)

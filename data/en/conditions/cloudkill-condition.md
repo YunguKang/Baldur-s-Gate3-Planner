@@ -24,9 +24,9 @@ uids:
 
 **Cloudkill**
 
-- While it remains in the cloud, affected entity takes 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage every turn.
+- While it remains in the cloud, affected entity takes 5d8 [Poison](../core-rules/damage-types/poison.md) damage every turn.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -36,10 +36,10 @@ UIDs
 
 `CLOUDKILL_6`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Cloudkill
 
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud))
+- [Cloudkill](../core-rules/surfaces/cloudkill-cloud.md)

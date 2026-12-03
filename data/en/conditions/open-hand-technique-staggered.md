@@ -23,7 +23,7 @@ uids:
 
 **Open Hand Technique: Staggered**
 
-- Took a powerful blow. Can't take [reactions](https://bg3.wiki/wiki/Reaction).
+- Took a powerful blow. Can't take [reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Notes
 
-- Only blocks the [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource. Other [Reactions](https://bg3.wiki/wiki/Reactions) that don't spend the resource are unaffected.
+- Only blocks the [Reaction](../core-rules/resources.md) resource. Other [Reactions](../core-rules/reactions.md) that don't spend the resource are unaffected.
 
 ## Sources of Open Hand Technique: Staggered
 
-- [Flurry of Blows: Stagger](https://bg3.wiki/wiki/Flurry_of_Blows:_Stagger)
+- [Flurry of Blows: Stagger](../features/actions/flurry-of-blows-stagger.md)

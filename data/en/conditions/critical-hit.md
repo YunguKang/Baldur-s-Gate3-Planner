@@ -28,7 +28,7 @@ uids:
 
 **Critical Hit!**
 
-- You've [critically hit](https://bg3.wiki/wiki/Critical_hit) an opponent, dealing more damage.
+- You've [critically hit](../core-rules/critical-hit.md) an opponent, dealing more damage.
 
 ## Technical details
 
@@ -36,12 +36,12 @@ UID
 
 `MAG_CRITICAL_DONE_CRITICAL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CRITICAL_DONE_CRITICAL`
+[Stack ID](../core-rules/conditions.md): `MAG_CRITICAL_DONE_CRITICAL`
 
 ## Grants:
 
-- **[Press the Advantage](https://bg3.wiki/wiki/Press_the_Advantage) (Bonus Action)**: After scoring a [critical hit](https://bg3.wiki/wiki/Critical_hit), use your [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) to make an additional attack.
+- **[Press the Advantage](../features/actions/press-the-advantage.md) (Bonus Action)**: After scoring a [critical hit](../core-rules/critical-hit.md), use your [Bonus Action](../core-rules/resources.md) to make an additional attack.
 
 ## Sources of Critical Hit!
 
-- [Critical Virtuoso](https://bg3.wiki/wiki/Critical_Virtuoso)
+- [Critical Virtuoso](../features/passive/critical-virtuoso.md)

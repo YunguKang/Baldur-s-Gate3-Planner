@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Vengeful Playmate (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Vengeful Playmate**
 
-- Once per round when one of Oliver's summoned shadows is destroyed, he can immediately envelop the nearby area in [The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(condition)).
+- Once per round when one of Oliver's summoned shadows is destroyed, he can immediately envelop the nearby area in [The Wasting Quiet](the-wasting-quiet-condition.md).
 
 ## Technical details
 
@@ -40,14 +40,14 @@ UID
 
 Vengeful Playmate
 
-[Envelop](https://bg3.wiki/wiki/Vengeful_Playmate) an area in [The Wasting Quiet](https://bg3.wiki/wiki/The_Wasting_Quiet_(condition)) after a summoned shadow is destroyed.
+[Envelop](../features/actions/vengeful-playmate.md) an area in [The Wasting Quiet](the-wasting-quiet-condition.md) after a summoned shadow is destroyed.
 
 - UID `Interrupt_Cursedome_Oliver`
 
 ## Notes
 
-- Affects [Shadowed Spirit of the Land](https://bg3.wiki/wiki/Shadowed_Spirit_of_the_Land) when he has [Vengeful Playmate](https://bg3.wiki/wiki/Vengeful_Playmate) available. Expires when used for the round.
+- Affects [Shadowed Spirit of the Land](https://bg3.wiki/wiki/Shadowed_Spirit_of_the_Land) when he has [Vengeful Playmate](../features/actions/vengeful-playmate.md) available. Expires when used for the round.
 
 ## Sources of Legendary Action: Vengeful Playmate
 
-- [Legendary Action: Vengeful Playmate](https://bg3.wiki/wiki/Legendary_Action:_Vengeful_Playmate)
+- [Legendary Action: Vengeful Playmate](../features/passive/legendary-action-vengeful-playmate.md)

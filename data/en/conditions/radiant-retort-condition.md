@@ -25,7 +25,7 @@ uids:
 
 **Radiant Retort**
 
-- Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+- Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -35,16 +35,16 @@ UID
 
 ## Creatures with Radiant Retort
 
-- [Justiciar Avenger](https://bg3.wiki/wiki/Justiciar_Avenger)
-- [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader)
-- [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver)
-- [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter)
-- [Mirie](https://bg3.wiki/wiki/Mirie)
-- [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian)
-- [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice)
-- [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
-- [Wilbur](https://bg3.wiki/wiki/Wilbur)
+- [Justiciar Avenger](../creatures/justiciar-avenger.md)
+- [Justiciar Crusader](../creatures/justiciar-crusader.md)
+- [Justiciar Nightweaver](../creatures/justiciar-nightweaver.md)
+- [Justiciar Soulhunter](../creatures/justiciar-soulhunter.md)
+- [Mirie](../creatures/mirie.md)
+- [Sharran Fidelian](../creatures/sharran-fidelian.md)
+- [Sharran Novice](../creatures/sharran-novice.md)
+- [Viconia DeVir](../creatures/viconia-devir.md)
+- [Wilbur](../creatures/wilbur.md)
 
 ## Brief preview
 
-Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.

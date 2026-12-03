@@ -25,7 +25,7 @@ uids:
 
 **Life of the Party**
 
-- Gain +1 to [Armour Class](https://bg3.wiki/wiki/Armour_Class) and +[Wisdom](https://bg3.wiki/wiki/Wisdom) modifier bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against [Drunk](https://bg3.wiki/wiki/Drunk) targets.
+- Gain +1 to [Armour Class](../core-rules/armour-class.md) and +[Wisdom](../core-rules/abilities/wisdom.md) modifier bonus to [Attack Rolls](../core-rules/attacks.md) against [Drunk](drunk.md) targets.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `LIFE_OF_THE_PARTY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LIFE_OF_THE_PARTY`
+[Stack ID](../core-rules/conditions.md): `LIFE_OF_THE_PARTY`
 
 ## Sources of Life of the Party
 
-- [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party)
+- [Life of the Party](../features/passive/life-of-the-party.md)

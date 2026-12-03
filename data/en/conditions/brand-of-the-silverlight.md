@@ -26,7 +26,7 @@ uids:
 
 **Brand of the Silverlight**
 
-- This creature's weapon attacks deal an additional 5d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- This creature's weapon attacks deal an additional 5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
@@ -36,27 +36,27 @@ UIDs
 
 `LOW_RAMAZITHSTOWER_DEVA_BLESSING_EASY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY`
+[Stack ID](../core-rules/conditions.md): `MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 1
+[Stack priority](../core-rules/conditions.md): 1
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ExcludeFromPortraitRendering](https://bg3.wiki/wiki/Status_properties/ExcludeFromPortraitRendering)
+[More properties](../core-rules/conditions.md): [ExcludeFromPortraitRendering](technical/status-properties-excludefromportraitrendering.md)
 
 ## Notes
 
-- On [Explorer](https://bg3.wiki/wiki/Difficulty#Explorer_mode) difficulty, the damage is reduced to 2d8 [Radiant](https://bg3.wiki/wiki/Radiant).
+- On [Explorer](../core-rules/difficulty.md) difficulty, the damage is reduced to 2d8 [Radiant](../core-rules/damage-types/radiant.md).
 
 ## Sources of Brand of the Silverlight
 
-- [Lunar Legionary](https://bg3.wiki/wiki/Lunar_Legionary)
+- [Lunar Legionary](lunar-legionary.md)
 
 ## Creatures with Brand of the Silverlight
 
-- [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+- [Moonlight Sliver](../creatures/moonlight-sliver.md)
 
 ## Conditions with the same stack ID
 
@@ -70,9 +70,9 @@ MAG_SHA_SELUNE_BLESSING_MOONMOTE_ALLY
 
 | Condition | Effects |
 |---|---|
-| Brand of the Silverlight | • This creature's weapon attacks deal an additional 5d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
-| [Selune's Blessing: Lunar Brand](https://bg3.wiki/wiki/Selune%27s_Blessing:_Lunar_Brand) | • Your attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage. |
+| Brand of the Silverlight | • This creature's weapon attacks deal an additional 5d8 [Radiant](../core-rules/damage-types/radiant.md) damage. |
+| [Selune's Blessing: Lunar Brand](selunes-blessing-lunar-brand.md) | • Your attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage. |
 
 ## Brief preview
 
-Weapon attacks deal +5d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.

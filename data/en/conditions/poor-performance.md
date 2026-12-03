@@ -33,19 +33,19 @@ UID
 
 `PERFORM_NEGATIVE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PERFORM`
+[Stack ID](../core-rules/conditions.md): `PERFORM`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [Performing](https://bg3.wiki/wiki/Status_properties/Performing), [UnsheathInstrument](https://bg3.wiki/wiki/Status_properties/UnsheathInstrument)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [Performing](technical/status-properties-performing.md), [UnsheathInstrument](technical/status-properties-unsheathinstrument.md)
 
 ## Sources of Poor Performance
 
-- [Perform 'Bard Dance'](https://bg3.wiki/wiki/Perform_%27Bard_Dance%27)
-- [Perform 'Of Divinity and Sin'](https://bg3.wiki/wiki/Perform_%27Of_Divinity_and_Sin%27)
-- [Perform 'Old Time Battles'](https://bg3.wiki/wiki/Perform_%27Old_Time_Battles%27)
-- [Perform 'Sing for Me'](https://bg3.wiki/wiki/Perform_%27Sing_for_Me%27)
-- [Perform 'The Power'](https://bg3.wiki/wiki/Perform_%27The_Power%27)
-- [Perform 'The Queen's High Seas'](https://bg3.wiki/wiki/Perform_%27The_Queen%27s_High_Seas%27)
-- [Play the Spider's Lyre](https://bg3.wiki/wiki/Play_the_Spider%27s_Lyre)
+- [Perform 'Bard Dance'](../features/actions/perform-bard-dance.md)
+- [Perform 'Of Divinity and Sin'](../features/actions/perform-of-divinity-and-sin.md)
+- [Perform 'Old Time Battles'](../features/actions/perform-old-time-battles.md)
+- [Perform 'Sing for Me'](../features/actions/perform-sing-for-me.md)
+- [Perform 'The Power'](../features/actions/perform-the-power.md)
+- [Perform 'The Queen's High Seas'](../features/actions/perform-the-queens-high-seas.md)
+- [Play the Spider's Lyre](../features/actions/play-the-spiders-lyre.md)
 
 ## Conditions with the same stack ID
 
@@ -59,10 +59,10 @@ PERFORM
 
 | Condition | Effects |
 |---|---|
-| [Performing 'Bard Dance'](https://bg3.wiki/wiki/Performing_%27Bard_Dance%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Of Divinity and Sin'](https://bg3.wiki/wiki/Performing_%27Of_Divinity_and_Sin%27) | • Playing a mysterious tune. Perform the same song nearby to join in. |
-| [Performing 'Old Time Battles'](https://bg3.wiki/wiki/Performing_%27Old_Time_Battles%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Sing for Me'](https://bg3.wiki/wiki/Performing_%27Sing_for_Me%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Power'](https://bg3.wiki/wiki/Performing_%27The_Power%27) | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Queen's High Seas'](https://bg3.wiki/wiki/Performing_%27The_Queen%27s_High_Seas%27) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Bard Dance'](performing-bard-dance.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Of Divinity and Sin'](performing-of-divinity-and-sin.md) | • Playing a mysterious tune. Perform the same song nearby to join in. |
+| [Performing 'Old Time Battles'](performing-old-time-battles.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Sing for Me'](performing-sing-for-me.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Power'](performing-the-power.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Queen's High Seas'](performing-the-queens-high-seas.md) | • Playing a tune. Perform the same song nearby to join in. |
 | Poor Performance | • Maybe you'd better stop, before anyone starts throwing rocks. |

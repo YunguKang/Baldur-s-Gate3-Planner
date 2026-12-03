@@ -25,7 +25,7 @@ uids:
 
 **Champion Challenge**
 
-- Affected entity is compelled to attack the paladin that challenged them. Any attacks they might make against targets other than the paladin have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- Affected entity is compelled to attack the paladin that challenged them. Any attacks they might make against targets other than the paladin have [Disadvantage](../core-rules/advantage.md).
 - Condition ends if the entity moves 9 m (30 ft) away from the paladin.
 
 ## Technical details
@@ -34,11 +34,11 @@ UID
 
 `CHAMPION_CHALLENGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CHAMPION_CHALLENGE`
+[Stack ID](../core-rules/conditions.md): `CHAMPION_CHALLENGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Taunted](https://bg3.wiki/wiki/SG_Taunted)
+[Status groups](../core-rules/status-groups.md): [SG_Taunted](technical/sg-taunted.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -46,4 +46,4 @@ UID
 
 ## Sources of Champion Challenge
 
-- [Champion Challenge](https://bg3.wiki/wiki/Champion_Challenge)
+- [Champion Challenge](../features/actions/champion-challenge.md)

@@ -25,7 +25,7 @@ uids:
 
 **Fetcher's Favour**
 
-- Equipped with [Mol's](https://bg3.wiki/wiki/Mol) tricks of the trade, affected creatures can cast [Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire), reduce all Fire damage by 5 and gain an additional 1d4 to Charisma Checks and Saving Throws.
+- Equipped with [Mol's](../creatures/mol.md) tricks of the trade, affected creatures can cast [Rays of Fire](../spells/level-2/rays-of-fire.md), reduce all Fire damage by 5 and gain an additional 1d4 to Charisma Checks and Saving Throws.
 
 ## Technical details
 
@@ -33,14 +33,14 @@ UID
 
 `END_ALLYABILITIES_MOLBUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `END_ALLYABILITES_MOLBUFF`
+[Stack ID](../core-rules/conditions.md): `END_ALLYABILITES_MOLBUFF`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md)
 
 ## Grants:
 
-- **[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire_(Mol)) (Action)**: Hurl 5 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Rays of Fire](../spells/level-4/rays-of-fire-mol.md) (Action)**: Hurl 5 rays of fire. Each ray deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage. (Recharge: [Short rest](../core-rules/resting.md).)
 
 ## Sources of Fetcher's Favour
 
-- Granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), as a reward by completing [Find Mol](https://bg3.wiki/wiki/Find_Mol) and gaining her as an ally in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+- Granted to the full party upon reaching the [High Hall Courtyard](https://bg3.wiki/wiki/High_Hall_Courtyard) during the final stages of the quest [Confront the Elder Brain](../quests/confront-the-elder-brain.md), as a reward by completing [Find Mol](../quests/find-mol.md) and gaining her as an ally in [Gather Your Allies](../quests/gather-your-allies-quest.md).

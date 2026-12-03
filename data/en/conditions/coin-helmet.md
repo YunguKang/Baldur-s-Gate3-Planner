@@ -33,13 +33,13 @@ UID
 
 ## Notes
 
-- The sixth and final [Grim Visage](https://bg3.wiki/wiki/Grim_Visage) destroyed will remove this piece of armour.
+- The sixth and final [Grim Visage](../races/grim-visage.md) destroyed will remove this piece of armour.
 - Alternatively, this condition will be removed after Gerringothe Thorm is reduced to less than 7 hit points.
-- Once this final piece of armour is removed, Thorm will no longer be tagged as "metal" for the purposes of spells like [Heat Metal](https://bg3.wiki/wiki/Heat_Metal) or [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp).
+- Once this final piece of armour is removed, Thorm will no longer be tagged as "metal" for the purposes of spells like [Heat Metal](../spells/level-2/heat-metal.md) or [Shocking Grasp](../spells/level-0/shocking-grasp.md).
 
 ## Creatures with Coin Helmet
 
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
 
 ## Brief preview
 

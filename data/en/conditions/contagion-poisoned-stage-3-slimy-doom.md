@@ -26,10 +26,10 @@ uids:
 
 **Contagion Poisoned: Stage 3**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).
-- Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast.
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).
+- Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Poisoned](technical/poisoned-status-group.md), [Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -37,20 +37,20 @@ UID
 
 `CONTAGION_SLIMY_DOOM_3`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_POISON_SLIMY_DOOM`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_POISON_SLIMY_DOOM`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Condition: Stricken With Slimy Doom
 
-**[Stricken With Slimy Doom](https://bg3.wiki/wiki/Stricken_With_Slimy_Doom)**
+**[Stricken With Slimy Doom](stricken-with-slimy-doom.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md))
 
-- Affected entity oozes waxy, globulous blood. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- In addition, whenever it takes damage, it is [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) until the end of its next turn.
+- Affected entity oozes waxy, globulous blood. It has [Disadvantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
+- In addition, whenever it takes damage, it is [Stunned](stunned.md) until the end of its next turn.
 
 ## Notes
 
@@ -58,7 +58,7 @@ UID
 
 ## Sources of Contagion Poisoned: Stage 3
 
-- [Contagion Poisoned: Stage 2](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_2_(Slimy_Doom))
+- [Contagion Poisoned: Stage 2](contagion-poisoned-stage-2-slimy-doom.md)
 
 ## Conditions with the same stack ID
 
@@ -72,6 +72,6 @@ CONTAGION_POISON_SLIMY_DOOM
 
 | Condition | Effects |
 |---|---|
-| [Contagion Poisoned: Stage 1](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_1_(Slimy_Doom)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast. |
-| [Contagion Poisoned: Stage 2](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_2_(Slimy_Doom)) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast. |
-| Contagion Poisoned: Stage 3 | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).<br>• Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast. |
+| [Contagion Poisoned: Stage 1](contagion-poisoned-stage-1-slimy-doom.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).<br>• Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast. |
+| [Contagion Poisoned: Stage 2](contagion-poisoned-stage-2-slimy-doom.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).<br>• Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast. |
+| Contagion Poisoned: Stage 3 | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Checks](../core-rules/abilities.md).<br>• Each turn, it must succeed on a [Saving Throw](../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../spells/level-5/contagion.md) that was cast. |

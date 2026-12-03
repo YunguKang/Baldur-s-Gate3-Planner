@@ -21,7 +21,7 @@ uids:
 
 # BOOOAL's Faithful (condition)
 
-> "BOOOAL's Faithful" redirects here. For the passive feature, see [BOOOAL's Faithful (passive feature)](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature)).
+> "BOOOAL's Faithful" redirects here. For the passive feature, see [BOOOAL's Faithful (passive feature)](../features/passive/boooals-faithful-passive-feature.md).
 
 **BOOOAL's Faithful**
 
@@ -35,14 +35,14 @@ UID
 
 ## Passive: BOOOAL's Faithful (passive feature)
 
-[BOOOAL's Faithful](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))
+[BOOOAL's Faithful](../features/passive/boooals-faithful-passive-feature.md)
 
 Chance to apply Bleeding to targets.
 
 ## Creatures with BOOOAL's Faithful
 
-- [Kuo-Toa (creature)](https://bg3.wiki/wiki/Kuo-Toa_(creature))
-- [Kuo-Toa Hunter](https://bg3.wiki/wiki/Kuo-Toa_Hunter)
+- [Kuo-Toa (creature)](../creatures/kuo-toa-creature.md)
+- [Kuo-Toa Hunter](../creatures/kuo-toa-hunter.md)
 - [Pooldripp](../creatures/pooldripp.md)
 
 ## Brief preview

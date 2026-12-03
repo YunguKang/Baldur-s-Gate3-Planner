@@ -35,17 +35,17 @@ UID
 
 `SHADOWINFUSION_SPECTER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHADOWINFUSION`
+[Stack ID](../core-rules/conditions.md): `SHADOWINFUSION`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Grants:
 
-- **[Splinter Shadow](https://bg3.wiki/wiki/Splinter_Shadow) (Reaction)**: When you are attacked by a melee attack that does not deal [Radiant damage](https://bg3.wiki/wiki/Radiant_damage), splinter off a piece of yourself to spawn a new version from the shadows.
+- **[Splinter Shadow](../features/actions/splinter-shadow.md) (Reaction)**: When you are attacked by a melee attack that does not deal [Radiant damage](https://bg3.wiki/wiki/Radiant_damage), splinter off a piece of yourself to spawn a new version from the shadows.
 
 ## Bugs
 
-- The description of this condition incorrectly states it provides the [Right Behind You](https://bg3.wiki/wiki/Right_Behind_You) reaction. It does not, and instead provides the [Splinter Shadow](https://bg3.wiki/wiki/Splinter_Shadow) reaction.
+- The description of this condition incorrectly states it provides the [Right Behind You](../features/actions/right-behind-you.md) reaction. It does not, and instead provides the [Splinter Shadow](../features/actions/splinter-shadow.md) reaction.
 
 ## Conditions with the same stack ID
 
@@ -60,4 +60,4 @@ SHADOWINFUSION
 | Condition | Effects |
 |---|---|
 | Shadow Infusion | • Close to another creature of the shadows. The Accursed Spectre has gained the Splinter Shadow reaction. |
-| [Shadow Infusion](https://bg3.wiki/wiki/Shadow_Infusion_(Hound_of_Ill_Omen)) | • Close to another creature of the shadows. The Hound of Ill Omen has gained the Right Behind You reaction. |
+| [Shadow Infusion](shadow-infusion-hound-of-ill-omen.md) | • Close to another creature of the shadows. The Hound of Ill Omen has gained the Right Behind You reaction. |

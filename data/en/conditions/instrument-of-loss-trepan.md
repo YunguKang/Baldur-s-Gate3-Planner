@@ -24,7 +24,7 @@ uids:
 
 **Instrument of Loss: Trepan**
 
-- The Surgeon can use its implement to [Trepan](https://bg3.wiki/wiki/Terror_Trepan) a patient.
+- The Surgeon can use its implement to [Trepan](../features/actions/terror-trepan.md) a patient.
 
 ## Technical details
 
@@ -32,20 +32,20 @@ UID
 
 `SURGEON_ENABLE_ATTACK_TREPAN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SURGEON_ENABLE_ATTACK_TREPAN`
+[Stack ID](../core-rules/conditions.md): `SURGEON_ENABLE_ATTACK_TREPAN`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Grants:
 
-- **[Terror Trepan](https://bg3.wiki/wiki/Terror_Trepan) (Action)**: Bore into a foe's brain and [Frighten](https://bg3.wiki/wiki/Frightened_(Condition)) them. (Recharge: Per turn.)
+- **[Terror Trepan](../features/actions/terror-trepan.md) (Action)**: Bore into a foe's brain and [Frighten](frightened.md) them. (Recharge: Per turn.)
 
 ## Sources of Instrument of Loss: Trepan
 
-- [Hand Me My Trepan](https://bg3.wiki/wiki/Hand_Me_My_Trepan)
+- [Hand Me My Trepan](../features/actions/hand-me-my-trepan.md)

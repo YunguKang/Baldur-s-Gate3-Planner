@@ -24,26 +24,26 @@ uids:
 
 **Dispel Evil and Good**
 
-- Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
-- Additionally, it can also break otherworldly Enchantments that [Charm](https://bg3.wiki/wiki/Charmed), [Frighten](https://bg3.wiki/wiki/Frightened), or [Possesses](https://bg3.wiki/wiki/Malefic_Possession) allies.
+- Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against this creature.
+- Additionally, it can also break otherworldly Enchantments that [Charm](charmed.md), [Frighten](frightened.md), or [Possesses](malefic-possession.md) allies.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DISPEL_EVIL_AND_GOOD`
+[Stack ID](../core-rules/conditions.md): `DISPEL_EVIL_AND_GOOD`
 
 ## Grants:
 
-- **[Dispel Evil And Good: Break Enchantment](https://bg3.wiki/wiki/Dispel_Evil_And_Good:_Break_Enchantment) (Action)**: Touch a creature that is [Charmed](https://bg3.wiki/wiki/Charmed_(Condition)), [Frightened](https://bg3.wiki/wiki/Frightened_(Condition))*[[See: Bugs](https://bg3.wiki/wiki/Dispel_Evil_And_Good:_Break_Enchantment#Bugs)]*, or [Possessed](https://bg3.wiki/wiki/Malefic_Possession_(Condition)) by an otherworldly entity to free its mind.
+- **[Dispel Evil And Good: Break Enchantment](../spells/level-5/dispel-evil-and-good-break-enchantment.md) (Action)**: Touch a creature that is [Charmed](charmed.md), [Frightened](frightened.md)*[[See: Bugs](../spells/level-5/dispel-evil-and-good-break-enchantment.md)]*, or [Possessed](https://bg3.wiki/wiki/Malefic_Possession_(Condition)) by an otherworldly entity to free its mind.
 
 ## Sources of Dispel Evil and Good
 
-- [Dispel Evil And Good](https://bg3.wiki/wiki/Dispel_Evil_And_Good)
+- [Dispel Evil And Good](../spells/level-5/dispel-evil-and-good.md)
 
 ## Creatures with Dispel Evil and Good
 
-- [Cirrus](https://bg3.wiki/wiki/Cirrus)
-- [Feena](https://bg3.wiki/wiki/Feena)
+- [Cirrus](../creatures/cirrus.md)
+- [Feena](../creatures/feena.md)
 
 ## Brief preview
 
-Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against this creature.

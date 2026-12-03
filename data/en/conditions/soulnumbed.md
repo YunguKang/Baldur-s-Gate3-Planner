@@ -24,9 +24,9 @@ uids:
 
 **Soulnumbed**
 
-- Can't take [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action) or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Can't take [Bonus Actions](../core-rules/resources.md) or [Reactions](../core-rules/resources.md).
 
-[Cursed](https://bg3.wiki/wiki/Cursed_(status_group))
+[Cursed](technical/cursed-status-group.md)
 
 ## Technical details
 
@@ -34,18 +34,18 @@ UID
 
 `GNOLL_CURSE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_CURSE`
+[Stack ID](../core-rules/conditions.md): `GNOLL_CURSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Notes
 
-- Only blocks the [Reaction](https://bg3.wiki/wiki/Resources#Reaction) resource. Does not block other [Reactions](https://bg3.wiki/wiki/Reactions) without the resource cost.
+- Only blocks the [Reaction](../core-rules/resources.md) resource. Does not block other [Reactions](../core-rules/reactions.md) without the resource cost.
 
 ## Sources of Soulnumbed
 
-- [Soul Offering](https://bg3.wiki/wiki/Soul_Offering)
+- [Soul Offering](../spells/level-3/soul-offering.md)

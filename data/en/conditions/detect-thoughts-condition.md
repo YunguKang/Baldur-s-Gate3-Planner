@@ -29,16 +29,16 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DETECT_THOUGHTS`
+[Stack ID](../core-rules/conditions.md): `DETECT_THOUGHTS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_DetectThoughts](https://bg3.wiki/wiki/SG_DetectThoughts), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_DetectThoughts](technical/sg-detectthoughts.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Detect Thoughts
 
-- [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading)
-- [Scroll of Detect Thoughts](https://bg3.wiki/wiki/Scroll_of_Detect_Thoughts)
-- [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts)
-- [Read Thoughts](https://bg3.wiki/wiki/Read_Thoughts)
+- [Potion of Mind Reading](../items/consumables/potion-of-mind-reading.md)
+- [Scroll of Detect Thoughts](../items/consumables/scroll-of-detect-thoughts.md)
+- [Detect Thoughts](../spells/level-2/detect-thoughts.md)
+- [Read Thoughts](../features/actions/read-thoughts.md)
 
 ## Conditions with the same stack ID
 
@@ -53,4 +53,4 @@ DETECT_THOUGHTS
 | Condition | Effects |
 |---|---|
 | Detect Thoughts | • The affected creature can read the thoughts of certain creatures while talking to them. |
-| [Hoots' Hooch: Gifted](https://bg3.wiki/wiki/Hoots%27_Hooch:_Gifted) | • You can read minds, but become [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Psychic](https://bg3.wiki/wiki/Psychic) damage. |
+| [Hoots' Hooch: Gifted](hoots-hooch-gifted.md) | • You can read minds, but become [Vulnerable](../core-rules/resistances.md) to [Psychic](../core-rules/damage-types/psychic.md) damage. |

@@ -23,7 +23,7 @@ uids:
 
 # See Invisibility (condition)
 
-> For other versions of this ability, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
+> For other versions of this ability, see [See Invisibility (disambiguation)](../disambiguation/see-invisibility-disambiguation.md).
 
 **See Invisibility**
 
@@ -34,24 +34,24 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `SEE_INVISIBILITY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of See Invisibility
 
-- [Scroll of See Invisibility](https://bg3.wiki/wiki/Scroll_of_See_Invisibility)
-- [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature))
+- [Scroll of See Invisibility](../items/consumables/scroll-of-see-invisibility.md)
+- [Volo's Ersatz Eye](../features/passive/volos-ersatz-eye-passive-feature.md)
 - [See Invisibility](../spells/level-2/see-invisibility.md)
 - [See Invisibility (class action)](../features/actions/see-invisibility-class-action.md)
-- [Seeker Matrix](https://bg3.wiki/wiki/Seeker_Matrix)
+- [Seeker Matrix](../features/actions/seeker-matrix.md)
 - [Third Eye: See Invisibility](../features/actions/third-eye-see-invisibility.md)
 
 ## Creatures with See Invisibility
 
-- [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly)
-- [Inquisitor of the Absolute](https://bg3.wiki/wiki/Inquisitor_of_the_Absolute)
-- [Phase Spider (creature)](https://bg3.wiki/wiki/Phase_Spider_(creature))
+- [Assassin's Folly](../creatures/assassins-folly.md)
+- [Inquisitor of the Absolute](../creatures/inquisitor-of-the-absolute.md)
+- [Phase Spider (creature)](../creatures/phase-spider-creature.md)
 - [Phase Spider Matriarch](../creatures/phase-spider-matriarch.md)
-- [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature))
+- [Scrying Eye (creature)](../creatures/scrying-eye-creature.md)
 
 ## Conditions with the same stack ID
 
@@ -65,7 +65,7 @@ SEE_INVISIBILITY
 
 | Condition | Effects |
 |---|---|
-| [Detecting Presence](https://bg3.wiki/wiki/Detecting_Presence) | • Searching for [Invisible](invisible.md) creatures within 3 m (10 ft) that must make a [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) or be [Revealed](https://bg3.wiki/wiki/Revealed). |
+| [Detecting Presence](detecting-presence.md) | • Searching for [Invisible](invisible.md) creatures within 3 m (10 ft) that must make a [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md) ([Spell save DC](../core-rules/dice-rolls.md)) or be [Revealed](revealed.md). |
 | See Invisibility | • Can see [Invisible](invisible.md) creatures within 9 m (30 ft).<br>• Creatures must succeed a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) or lose their Invisibility. |
 
 ## Brief preview

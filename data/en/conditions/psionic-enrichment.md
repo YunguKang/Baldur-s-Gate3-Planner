@@ -24,7 +24,7 @@ uids:
 
 **Psionic Enrichment**
 
-- After using a tadpole power, affected entity gains [Advantage](https://bg3.wiki/wiki/Advantage) on all attacks for 3 rounds.
+- After using a tadpole power, affected entity gains [Advantage](../core-rules/advantage.md) on all attacks for 3 rounds.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `ALCH_ELIXIR_TADPOLE_ADVANTAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ALCH_ELIXIR_TADPOLE_ADVANTAGE`
+[Stack ID](../core-rules/conditions.md): `ALCH_ELIXIR_TADPOLE_ADVANTAGE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Psionic Enrichment
 
-- [Tadpole Elixir](https://bg3.wiki/wiki/Tadpole_Elixir)
+- [Tadpole Elixir](../items/consumables/tadpole-elixir.md)

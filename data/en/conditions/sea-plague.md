@@ -25,9 +25,9 @@ uids:
 
 **Sea Plague**
 
-- Beaded and adrip with thick oily sweat, the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability](https://bg3.wiki/wiki/Ability) [Checks](https://bg3.wiki/wiki/Ability_check), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) using [Strength](https://bg3.wiki/wiki/Strength).
+- Beaded and adrip with thick oily sweat, the affected entity has [Disadvantage](../core-rules/advantage.md) on [Ability](../core-rules/abilities.md) [Checks](../core-rules/abilities.md), [Saving Throws](../core-rules/saving-throws.md), and [Attack Rolls](../core-rules/attacks.md) using [Strength](../core-rules/abilities/strength.md).
 
-[Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `LOW_PLAGUESHIP_SEAPLAGUE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_FILTH_FEVER`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_FILTH_FEVER`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- Possibly acquired when traversing the [Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass), quarantined ship by the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+- Possibly acquired when traversing the [Lustrous Lass](../locations/lustrous-lass.md), quarantined ship by the [Grey Harbour Docks](../locations/grey-harbour-docks.md), in the [Lower City](../locations/lower-city.md).
 
 ## Sources of Sea Plague
 
-- [Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass)
+- [Lustrous Lass](../locations/lustrous-lass.md)
 
 ## Conditions with the same stack ID
 
@@ -61,5 +61,5 @@ CONTAGION_FILTH_FEVER
 
 | Condition | Effects |
 |---|---|
-| Sea Plague | • Beaded and adrip with thick oily sweat, the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability](https://bg3.wiki/wiki/Ability) [Checks](https://bg3.wiki/wiki/Ability_check), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) using [Strength](https://bg3.wiki/wiki/Strength). |
-| [Stricken With Filth Fever](https://bg3.wiki/wiki/Stricken_With_Filth_Fever) | • Beaded and adrip with thick oily sweat, the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Checks](https://bg3.wiki/wiki/Ability_Check), [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) using [Strength](https://bg3.wiki/wiki/Strength). |
+| Sea Plague | • Beaded and adrip with thick oily sweat, the affected entity has [Disadvantage](../core-rules/advantage.md) on [Ability](../core-rules/abilities.md) [Checks](../core-rules/abilities.md), [Saving Throws](../core-rules/saving-throws.md), and [Attack Rolls](../core-rules/attacks.md) using [Strength](../core-rules/abilities/strength.md). |
+| [Stricken With Filth Fever](stricken-with-filth-fever.md) | • Beaded and adrip with thick oily sweat, the affected entity has [Disadvantage](../core-rules/advantage.md) on [Checks](../core-rules/abilities.md), [Saving Throws](../core-rules/saving-throws.md), and [Attack Rolls](../core-rules/attacks.md) using [Strength](../core-rules/abilities/strength.md). |

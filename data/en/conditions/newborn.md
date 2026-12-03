@@ -25,10 +25,10 @@ uids:
 
 **Newborn**
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) lowered by 5.
-- [hit points](https://bg3.wiki/wiki/Hit_points) lowered by 10.
-- Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
+- [Armour Class](../core-rules/armour-class.md) lowered by 5.
+- [hit points](../core-rules/hit-points.md) lowered by 10.
+- Cannot take [Reactions](../core-rules/resources.md).
 
 ## Technical details
 
@@ -36,17 +36,17 @@ UID
 
 `TUT_NEWBORN_INTDEV`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EXHAUSTED`
+[Stack ID](../core-rules/conditions.md): `EXHAUSTED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md)
 
 ## Notes
 
-- In-game descritption: *"Gathering its bearings. [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), lowered [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [hit points](https://bg3.wiki/wiki/Hit_points), and cannot take reactions."*
+- In-game descritption: *"Gathering its bearings. [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), lowered [Armour Class](../core-rules/armour-class.md) and [hit points](../core-rules/hit-points.md), and cannot take reactions."*
 
 ## Creatures with Newborn
 
-- [Us](https://bg3.wiki/wiki/Us)
+- [Us](../creatures/us.md)
 
 ## Conditions with the same stack ID
 
@@ -60,10 +60,10 @@ EXHAUSTED
 
 | Condition | Effects |
 |---|---|
-| [Exhausted](https://bg3.wiki/wiki/Exhausted) | Lack of rest has left you exhausted. There are six levels of exhaustion, and each level is worse than the last. Completing a [Long Rest](https://bg3.wiki/wiki/Long_Rest) reduces your exhaustion level by 1. |
-| Newborn | • [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).<br>• [Armour Class](https://bg3.wiki/wiki/Armour_Class) lowered by 5.<br>• [hit points](https://bg3.wiki/wiki/Hit_points) lowered by 10.<br>• Cannot take [Reactions](https://bg3.wiki/wiki/Resources#Reaction). |
-| [Worn Out](https://bg3.wiki/wiki/Worn_Out) | Feeling utterly exhausted. It could just be the long day... |
+| [Exhausted](exhausted.md) | Lack of rest has left you exhausted. There are six levels of exhaustion, and each level is worse than the last. Completing a [Long Rest](../core-rules/resting.md) reduces your exhaustion level by 1. |
+| Newborn | • [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• [Armour Class](../core-rules/armour-class.md) lowered by 5.<br>• [hit points](../core-rules/hit-points.md) lowered by 10.<br>• Cannot take [Reactions](../core-rules/resources.md). |
+| [Worn Out](worn-out.md) | Feeling utterly exhausted. It could just be the long day... |
 
 ## Brief preview
 
-Gathering its bearings. [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), lowered [Armour Class](https://bg3.wiki/wiki/Armour_Class) and [hit points](https://bg3.wiki/wiki/Hit_points), and cannot take reactions.
+Gathering its bearings. [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), lowered [Armour Class](../core-rules/armour-class.md) and [hit points](../core-rules/hit-points.md), and cannot take reactions.

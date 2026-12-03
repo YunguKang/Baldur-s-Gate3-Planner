@@ -33,10 +33,10 @@ UID
 
 ## Sources of Dominated Will
 
-- Inflicted by [Linsella](https://bg3.wiki/wiki/Linsella) on her [Gnolls](https://bg3.wiki/wiki/Gnoll).
+- Inflicted by [Linsella](../creatures/linsella.md) on her [Gnolls](../races/gnoll.md).
 
 ## Creatures with Dominated Will
 
-- ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27)
-- ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27)
-- ['Tomelia'](https://bg3.wiki/wiki/%27Tomelia%27)
+- ['Barnabus'](../creatures/barnabus.md)
+- ['Timothy'](../creatures/timothy.md)
+- ['Tomelia'](../creatures/tomelia.md)

@@ -24,7 +24,7 @@ uids:
 
 **Inoculated: Malice**
 
-- You succeeded on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against Malice and can't be affected by it.
+- You succeeded on a [Saving Throw](../core-rules/saving-throws.md) against Malice and can't be affected by it.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `POISON_MALICE_IMMUNE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_MALICE_IMMUNE`
+[Stack ID](../core-rules/conditions.md): `POISON_MALICE_IMMUNE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Inoculated: Malice
 
-- [Coated in Malice](https://bg3.wiki/wiki/Coated_in_Malice)
+- [Coated in Malice](coated-in-malice.md)

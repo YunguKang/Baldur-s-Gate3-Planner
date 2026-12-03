@@ -24,7 +24,7 @@ uids:
 
 **Absorbed Essence: Abazigal**
 
-- [Sarevok's](https://bg3.wiki/wiki/Sarevok_Anchev) attacks deal maximum damage.
+- [Sarevok's](../creatures/sarevok-anchev.md) attacks deal maximum damage.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `LOW_SAREVOK_ESSENCE_ABAZIGAL`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Condition: Martialling Cry
 
-**[Martialling Cry](https://bg3.wiki/wiki/Martialling_Cry)**
+**[Martialling Cry](martialling-cry.md)**
 
 - You deal maximum damage on all your attacks.

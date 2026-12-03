@@ -25,7 +25,7 @@ uids:
 
 **Omen of Cold**
 
-- If the affected entity is dealt 1 [Cold](https://bg3.wiki/wiki/Cold) damage, the owner of the hound will regain 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- If the affected entity is dealt 1 [Cold](../core-rules/damage-types/cold.md) damage, the owner of the hound will regain 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `OMEN_COLD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OMEN_COLD`
+[Stack ID](../core-rules/conditions.md): `OMEN_COLD`
 
 ## Sources of Omen of Cold
 
-- [Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite)
+- [Ominous Bite](../features/actions/ominous-bite.md)

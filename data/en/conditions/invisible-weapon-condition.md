@@ -34,7 +34,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `MAG_INVISIBLE_WEAPON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Invisible](technical/invisible-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Invisible](technical/invisible-status-group.md)
 
 [Stack priority](../core-rules/conditions.md): 1
 

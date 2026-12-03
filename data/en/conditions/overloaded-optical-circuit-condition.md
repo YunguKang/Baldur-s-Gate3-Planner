@@ -25,7 +25,7 @@ uids:
 
 **Overloaded Optical Circuit**
 
-- The [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher)'s scanner has been overloaded with light, and cannot scan citizens anymore.
+- The [Steel Watcher](../races/steel-watcher.md)'s scanner has been overloaded with light, and cannot scan citizens anymore.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `SUNFLASH_BROKENSCANNER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SUNFLASH_BROKENSCANNER`
+[Stack ID](../core-rules/conditions.md): `SUNFLASH_BROKENSCANNER`
 
 ## Notes
 
-- [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) at [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) will get affected by this condition after getting [Blinded](https://bg3.wiki/wiki/Blinded) by [Flashblinder](https://bg3.wiki/wiki/Flashblinder).
+- [Steel Watcher](../races/steel-watcher.md) at [South Span Checkpoint](../locations/south-span-checkpoint.md) will get affected by this condition after getting [Blinded](blinded.md) by [Flashblinder](../items/consumables/flashblinder.md).

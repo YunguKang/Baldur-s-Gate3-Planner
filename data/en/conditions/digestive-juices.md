@@ -24,17 +24,17 @@ uids:
 
 **Digestive Juices**
 
-- While doused in corrosive digestive juice, this creature takes 1d6 [Acid](https://bg3.wiki/wiki/Acid) per turn, is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing and Bludgeoning damage, and can be [Devoured](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) if it is also [Restrained](https://bg3.wiki/wiki/Restrained).
+- While doused in corrosive digestive juice, this creature takes 1d6 [Acid](../core-rules/damage-types/acid.md) per turn, is [Vulnerable](../core-rules/resistances.md) to Piercing and Bludgeoning damage, and can be [Devoured](../features/actions/devour-shambling-mound.md) if it is also [Restrained](restrained.md).
 
 - Water can wash off these juices.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIGESTIVE_SAP`
+[Stack ID](../core-rules/conditions.md): `DIGESTIVE_SAP`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Notes
 
@@ -42,4 +42,4 @@ uids:
 
 ## Sources of Digestive Juices
 
-- [Digestive Sap](https://bg3.wiki/wiki/Digestive_Sap)
+- [Digestive Sap](../features/actions/digestive-sap.md)

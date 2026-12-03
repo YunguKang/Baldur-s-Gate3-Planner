@@ -24,7 +24,7 @@ uids:
 
 # Drunk
 
-> This article is about the condition applied though spells and other features. For the equivalent condition applied by consuming alcohol, see [Alcohol (condition)](alcohol-condition.md). For the version used by Way of the Drunken Master, see [Drunk (Drunken Master)](https://bg3.wiki/wiki/Drunk_(Drunken_Master)).
+> This article is about the condition applied though spells and other features. For the equivalent condition applied by consuming alcohol, see [Alcohol (condition)](alcohol-condition.md). For the version used by Way of the Drunken Master, see [Drunk (Drunken Master)](drunk-drunken-master.md).
 
 **Drunk**
 
@@ -42,7 +42,7 @@ Failing Thisobald's drink check
 
 [Stack ID](../core-rules/conditions.md): `DRUNK`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Drunk](https://bg3.wiki/wiki/SG_Drunk)
+[Status groups](../core-rules/status-groups.md): [SG_Drunk](technical/sg-drunk.md)
 
 [More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
@@ -52,23 +52,23 @@ Failing Thisobald's drink check
 
 ## Sources of Drunk
 
-- [Drunken Inhale](https://bg3.wiki/wiki/Drunken_Inhale)
+- [Drunken Inhale](../spells/level-1/drunken-inhale.md)
 - [Intoxicating Strike](../features/actions/intoxicating-strike.md)
-- [Intoxicating Strike (Bonus Action)](https://bg3.wiki/wiki/Intoxicating_Strike_(Bonus_Action))
+- [Intoxicating Strike (Bonus Action)](../features/actions/intoxicating-strike-bonus-action.md)
 
 ## Creatures with Drunk
 
-- [Angevin Troy](https://bg3.wiki/wiki/Angevin_Troy)
-- [Bortun](https://bg3.wiki/wiki/Bortun)
-- [Culk](https://bg3.wiki/wiki/Culk)
-- [Dullwill](https://bg3.wiki/wiki/Dullwill)
-- [Kobold Looter](https://bg3.wiki/wiki/Kobold_Looter)
-- [Shekt](https://bg3.wiki/wiki/Shekt)
-- [Stimk](https://bg3.wiki/wiki/Stimk)
-- [Syllabub Fran](https://bg3.wiki/wiki/Syllabub_Fran)
-- [Taslim](https://bg3.wiki/wiki/Taslim)
-- [Teghun](https://bg3.wiki/wiki/Teghun)
-- [Vin Dorgo](https://bg3.wiki/wiki/Vin_Dorgo)
+- [Angevin Troy](../creatures/angevin-troy.md)
+- [Bortun](../creatures/bortun.md)
+- [Culk](../creatures/culk.md)
+- [Dullwill](../creatures/dullwill.md)
+- [Kobold Looter](../creatures/kobold-looter.md)
+- [Shekt](../creatures/shekt.md)
+- [Stimk](../creatures/stimk.md)
+- [Syllabub Fran](../creatures/syllabub-fran.md)
+- [Taslim](../creatures/taslim.md)
+- [Teghun](../creatures/teghun.md)
+- [Vin Dorgo](../creatures/vin-dorgo.md)
 
 ## Conditions with the same stack ID
 
@@ -83,9 +83,9 @@ DRUNK
 | Condition | Effects |
 |---|---|
 | Drunk | • Has [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md). |
-| [Firewine Belly](https://bg3.wiki/wiki/Firewine_Belly) | • Drunk on Firewine. Has [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md)<br>• If the drunk entity is killed with [Fire](../core-rules/damage-types/fire.md), a [Firewine Explosion](https://bg3.wiki/wiki/Firewine_Explosion) occurs. |
-| [Hungover](https://bg3.wiki/wiki/Hungover) | • You have [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md).<br>• You tell yourself 'I'm never drinking again'. You're a liar. |
-| [Ingested Karabasan's Gift](https://bg3.wiki/wiki/Ingested_Karabasan's_Gift) | • After 1 turn the affected entity will become [Paralysed](paralysed.md) |
+| [Firewine Belly](firewine-belly.md) | • Drunk on Firewine. Has [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md)<br>• If the drunk entity is killed with [Fire](../core-rules/damage-types/fire.md), a [Firewine Explosion](../features/actions/firewine-explosion.md) occurs. |
+| [Hungover](hungover.md) | • You have [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) [Checks](../core-rules/abilities.md).<br>• You tell yourself 'I'm never drinking again'. You're a liar. |
+| [Ingested Karabasan's Gift](ingested-karabasans-gift.md) | • After 1 turn the affected entity will become [Paralysed](paralysed.md) |
 
 ## Brief preview
 

@@ -58,4 +58,4 @@ OBSCURED
 | Clear Area | • Hiding in an [unobscured](../core-rules/obscurity.md) area. Will be caught on sight. |
 | [Heavily Obscured](heavily-obscured.md) | • Hiding in a Heavily [Obscured](../core-rules/obscurity.md) area. Will go undetected unless they get too close to another creature. |
 | [Lightly Obscured](lightly-obscured.md) | • Hiding in a Lightly [Obscured](../core-rules/obscurity.md) area. Has to make a [Stealth](../core-rules/skills/stealth.md) check when caught. |
-| [Sneaking](https://bg3.wiki/wiki/Sneaking) | • Hiding in an unobscured area. Will be caught on sight. |
+| [Sneaking](sneaking.md) | • Hiding in an unobscured area. Will be caught on sight. |

@@ -22,7 +22,7 @@ uids:
 
 # Dazed
 
-> See also: [Dazed (Omeluum's Draught)](https://bg3.wiki/wiki/Dazed_(Omeluum's_Draught))
+> See also: [Dazed (Omeluum's Draught)](dazed-omeluums-draught.md)
 
 **Dazed**
 
@@ -37,7 +37,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `DAZED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -53,15 +53,15 @@ UID
 - [Thunderskin Cloak](../equipment/cloaks/thunderskin-cloak.md)
 - [Dazing Echo](../features/passive/dazing-echo.md)
 - [Dazing Smite](../features/passive/dazing-smite.md)
-- [Inquisitor's Might](https://bg3.wiki/wiki/Inquisitor's_Might_(passive_feature))
+- [Inquisitor's Might](../features/passive/inquisitors-might-passive-feature.md)
 - [Spiteful Thunder](../features/passive/spiteful-thunder.md)
-- [Concussive Smash (Spiritual Weapon)](https://bg3.wiki/wiki/Concussive_Smash_(Spiritual_Weapon))
-- [Karsite Grip](https://bg3.wiki/wiki/Karsite_Grip)
-- [Let the Slaughter Begin](https://bg3.wiki/wiki/Let_the_Slaughter_Begin)
-- [Magic Allergy: Force explosion](https://bg3.wiki/wiki/Magic_Allergy:_Force_explosion)
-- [Rolan's Magic Missile](https://bg3.wiki/wiki/Rolan's_Magic_Missile)
-- [Spiritual Weapon: Maul](https://bg3.wiki/wiki/Spiritual_Weapon:_Maul)
-- [Throat Punch](https://bg3.wiki/wiki/Throat_Punch)
+- [Concussive Smash (Spiritual Weapon)](../features/actions/concussive-smash-spiritual-weapon.md)
+- [Karsite Grip](../spells/level-6/karsite-grip.md)
+- [Let the Slaughter Begin](../features/actions/let-the-slaughter-begin.md)
+- [Magic Allergy: Force explosion](../features/actions/magic-allergy-force-explosion.md)
+- [Rolan's Magic Missile](../spells/level-1/rolans-magic-missile.md)
+- [Spiritual Weapon: Maul](../spells/level-2/spiritual-weapon-maul.md)
+- [Throat Punch](../features/actions/throat-punch.md)
 - [Concussive Smash](../features/actions/concussive-smash.md)
 - [Headcrack](../features/actions/headcrack.md)
 - [Pommel Strike](../features/actions/pommel-strike.md)

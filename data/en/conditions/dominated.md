@@ -26,17 +26,17 @@ uids:
 **Dominated**
 
 - Affected entity will follow and fight alongside the caster of this spell.
-- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](../core-rules/saving-throws.md).
 
-[Charmed](https://bg3.wiki/wiki/Charmed_(status_group))
+[Charmed](technical/charmed-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DOMINATED`
+[Stack ID](../core-rules/conditions.md): `DOMINATED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Dominated](https://bg3.wiki/wiki/SG_Dominated)
+[Status groups](../core-rules/status-groups.md): [SG_Charmed](https://bg3.wiki/wiki/SG_Charmed), [SG_Dominated](technical/sg-dominated.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md)
 
 ## Notes
 
@@ -44,9 +44,9 @@ uids:
 
 ## Sources of Dominated
 
-- [Dominate Person](https://bg3.wiki/wiki/Dominate_Person)
-- [Mapped Terror: Betrayal](https://bg3.wiki/wiki/Mapped_Terror:_Betrayal)
-- [Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination)
+- [Dominate Person](../spells/level-5/dominate-person.md)
+- [Mapped Terror: Betrayal](../spells/level-4/mapped-terror-betrayal.md)
+- [Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md)
 
 ## Conditions with the same stack ID
 
@@ -60,7 +60,7 @@ DOMINATED
 
 | Condition | Effects |
 |---|---|
-| [Dominated](https://bg3.wiki/wiki/Dominated_(Dominate_Beast)) | • Affected entity will follow and fight alongside the caster of this spell.<br>• Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
-| Dominated | • Affected entity will follow and fight alongside the caster of this spell.<br>• Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
-| [Incubus Charmed](https://bg3.wiki/wiki/Incubus_Charmed) | • You are charmed by a devil and must support it in battle. You can make another [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against this effect after taking damage. |
-| [Seized By Planar Binding](https://bg3.wiki/wiki/Seized_By_Planar_Binding) | • Affected entity follows and fights for the one who has bound it.<br>• Every time it takes damage, it may break the caster's control over it with a successful [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
+| [Dominated](dominated-dominate-beast.md) | • Affected entity will follow and fight alongside the caster of this spell.<br>• Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](../core-rules/saving-throws.md). |
+| Dominated | • Affected entity will follow and fight alongside the caster of this spell.<br>• Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](../core-rules/saving-throws.md). |
+| [Incubus Charmed](incubus-charmed.md) | • You are charmed by a devil and must support it in battle. You can make another [Saving Throw](../core-rules/saving-throws.md) against this effect after taking damage. |
+| [Seized By Planar Binding](seized-by-planar-binding.md) | • Affected entity follows and fights for the one who has bound it.<br>• Every time it takes damage, it may break the caster's control over it with a successful [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md). |

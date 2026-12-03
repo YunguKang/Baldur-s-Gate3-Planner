@@ -25,8 +25,8 @@ uids:
 **Hunger of Hadar**
 
 - A sphere of cold blackness, teeming with unknown horrors.
-- Creatures starting their turn in the area take 2d6 [Cold](https://bg3.wiki/wiki/Cold). Creatures ending their turn in the area possibly take 2d6 [Acid](https://bg3.wiki/wiki/Acid).
-- The area is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and creatures within are [Blinded](https://bg3.wiki/wiki/Blinded).
+- Creatures starting their turn in the area take 2d6 [Cold](../core-rules/damage-types/cold.md). Creatures ending their turn in the area possibly take 2d6 [Acid](../core-rules/damage-types/acid.md).
+- The area is [Difficult Terrain](difficult-terrain.md), and creatures within are [Blinded](blinded.md).
 
 ## Technical details
 
@@ -34,34 +34,34 @@ UID
 
 `VOID_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `VOID_AURA`
+[Stack ID](../core-rules/conditions.md): `VOID_AURA`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Condition: Hunger of Hadar
 
-**[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(condition))**
+**[Hunger of Hadar](hunger-of-hadar-condition.md)**
 
 Radius: 6 m (20 ft)
 
-2d6 (2~12) [Cold](https://bg3.wiki/wiki/Cold)
+2d6 (2~12) [Cold](../core-rules/damage-types/cold.md)
 
-2d6 (2~12) [Acid](https://bg3.wiki/wiki/Acid)
+2d6 (2~12) [Acid](../core-rules/damage-types/acid.md)
 
-([DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw))
+([DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md))
 
 - Standing near a portal to the dark between the stars, infested with unknown horrors.
-- Takes 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage at the start of their turn, and possibly 2d6 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of their turn, as long as they are in the area
-- They are [Blinded](https://bg3.wiki/wiki/Blinded) and the area is [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- Takes 2d6 [Cold](../core-rules/damage-types/cold.md) damage at the start of their turn, and possibly 2d6 [Acid](../core-rules/damage-types/acid.md) damage at the end of their turn, as long as they are in the area
+- They are [Blinded](blinded.md) and the area is [Difficult Terrain](difficult-terrain.md).
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](difficult-terrain.md)**
 
 Radius: 6 m (20 ft)
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../core-rules/resources.md) halved
 
 ## Sources of Hunger of Hadar
 
-- [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area))
+- [Hunger of Hadar](../spells/areas/hunger-of-hadar-area.md)

@@ -28,7 +28,7 @@ uids:
 
 **Arcanely Honed**
 
-- Deal additional damage equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus).
+- Deal additional damage equal to your [Proficiency Bonus](../core-rules/proficiency.md).
 
 ## Technical details
 
@@ -36,16 +36,16 @@ UID
 
 `MAG_WEAPON_PROFICIENCY_BONUS_DAMAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_WEAPON_PROFICIENCY_BONUS_DAMAGE`
+[Stack ID](../core-rules/conditions.md): `MAG_WEAPON_PROFICIENCY_BONUS_DAMAGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- The tooltip does not specify that the extra damage is [Force](https://bg3.wiki/wiki/Force) damage.
+- The tooltip does not specify that the extra damage is [Force](../core-rules/damage-types/force.md) damage.
 
 ## Sources of Arcanely Honed
 
-- [Synchronicity](https://bg3.wiki/wiki/Synchronicity)
+- [Synchronicity](../features/passive/synchronicity.md)

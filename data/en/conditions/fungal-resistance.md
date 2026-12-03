@@ -23,12 +23,12 @@ wiki_categories:
 
 **Fungal Resistance**
 
-- The hag has a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) for each nearby [Pearlspore Bell](https://bg3.wiki/wiki/Pearlspore_Bell).
+- The hag has a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) for each nearby [Pearlspore Bell](../world/pearlspore-bell.md).
 
 ## Sources of Fungal Resistance
 
-- [Fungal Resistance](https://bg3.wiki/wiki/Fungal_Resistance_(aura))
+- [Fungal Resistance](fungal-resistance-aura.md)
 
 ## Creatures with Fungal Resistance
 
-- [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+- [Auntie Ethel](../creatures/auntie-ethel.md)

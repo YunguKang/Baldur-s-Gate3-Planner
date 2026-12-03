@@ -25,9 +25,9 @@ uids:
 **Lobotomised**
 
 - Us is still suffering from the crippling injury you inflicted all that time ago...
-- [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) reduced by 3 m (10 ft)
-- [Intelligence](https://bg3.wiki/wiki/Intelligence) reduced by 4
-- [Wisdom](https://bg3.wiki/wiki/Wisdom) reduced by 3
+- [Movement Speed](../core-rules/resources.md) reduced by 3 m (10 ft)
+- [Intelligence](../core-rules/abilities/intelligence.md) reduced by 4
+- [Wisdom](../core-rules/abilities/wisdom.md) reduced by 3
 
 ## Technical details
 
@@ -35,19 +35,19 @@ UID
 
 `LOBOTOMIZED_US`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOBOTOMIZED_US`
+[Stack ID](../core-rules/conditions.md): `LOBOTOMIZED_US`
 
 ## Grants:
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)) (Action)**: Lash out with deadly claws.
+- **[Claws](../features/actions/claws-intellect-devourer.md) (Action)**: Lash out with deadly claws.
 
-- **[Devour Intellect](https://bg3.wiki/wiki/Devour_Intellect) (Action)**: Consume a creature's mind. If its [Intelligence](https://bg3.wiki/wiki/Intelligence) is below 4, it takes damage and is [Stunned](https://bg3.wiki/wiki/Stunned_(Condition)). Otherwise, its Intelligence is reduced by 3.
+- **[Devour Intellect](../features/actions/devour-intellect.md) (Action)**: Consume a creature's mind. If its [Intelligence](../core-rules/abilities/intelligence.md) is below 4, it takes damage and is [Stunned](stunned.md). Otherwise, its Intelligence is reduced by 3.
 
-- **[Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge) (Action)**: Expel a wave of telepathic energy. (Recharge: Per turn.)
+- **[Synaptic Discharge](../features/actions/synaptic-discharge.md) (Action)**: Expel a wave of telepathic energy. (Recharge: Per turn.)
 
 ## Creatures with Lobotomised
 
-- [Us](https://bg3.wiki/wiki/Us)
+- [Us](../creatures/us.md)
 
 ## Brief preview
 

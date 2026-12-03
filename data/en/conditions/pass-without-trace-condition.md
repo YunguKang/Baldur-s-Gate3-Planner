@@ -25,7 +25,7 @@ uids:
 
 **Pass Without Trace**
 
-- Veiled by an ally. +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Veiled by an ally. +10 bonus to [Stealth](../core-rules/skills/stealth.md) [Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `PASS_WITHOUT_TRACE_AURA`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PASS_WITHOUT_TRACE`
+[Stack ID](../core-rules/conditions.md): `PASS_WITHOUT_TRACE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Sources of Pass Without Trace
 
-- [Pass Without Trace Aura](https://bg3.wiki/wiki/Pass_Without_Trace_Aura)
+- [Pass Without Trace Aura](pass-without-trace-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -55,5 +55,5 @@ PASS_WITHOUT_TRACE
 
 | Condition | Effects |
 |---|---|
-| Pass Without Trace | • Veiled by an ally. +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_Check). |
-| [Pass Without Trace Aura](https://bg3.wiki/wiki/Pass_Without_Trace_Aura) | • This entity and nearby allies have a +10 bonus to [Stealth](https://bg3.wiki/wiki/Stealth) [Checks](https://bg3.wiki/wiki/Ability_check). |
+| Pass Without Trace | • Veiled by an ally. +10 bonus to [Stealth](../core-rules/skills/stealth.md) [Checks](../core-rules/abilities.md). |
+| [Pass Without Trace Aura](pass-without-trace-aura.md) | • This entity and nearby allies have a +10 bonus to [Stealth](../core-rules/skills/stealth.md) [Checks](../core-rules/abilities.md). |

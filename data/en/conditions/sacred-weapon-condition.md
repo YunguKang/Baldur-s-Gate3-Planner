@@ -24,7 +24,7 @@ uids:
 
 **Sacred Weapon**
 
-- Wielder's [Charisma Modifier](https://bg3.wiki/wiki/Ability_Modifier) is added to [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made with this weapon.
+- Wielder's [Charisma Modifier](../core-rules/abilities.md) is added to [Attack Rolls](../core-rules/attacks.md) made with this weapon.
 - The weapon has become magical and emits light.
 
 ## Technical details
@@ -33,10 +33,10 @@ UID
 
 `SACRED_WEAPON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SACRED_WEAPON`
+[Stack ID](../core-rules/conditions.md): `SACRED_WEAPON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Sacred Weapon
 
-- [Sacred Weapon](https://bg3.wiki/wiki/Sacred_Weapon)
+- [Sacred Weapon](../features/actions/sacred-weapon.md)

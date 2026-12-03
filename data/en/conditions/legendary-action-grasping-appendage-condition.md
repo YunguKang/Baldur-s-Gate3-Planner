@@ -23,11 +23,11 @@ uids:
 
 # Legendary Action: Grasping Appendage (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Grasping Appendage**
 
-- Once per round, Malus Thorm can spend a Legendary Action to use [Grasping Appendage](https://bg3.wiki/wiki/Grasping_Appendage).
+- Once per round, Malus Thorm can spend a Legendary Action to use [Grasping Appendage](../features/actions/grasping-appendage.md).
 
 ## Technical details
 
@@ -35,8 +35,8 @@ UID
 
 `LEGENDARYACTION_TWN_GRAPPLINGARM_SURGEON`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_TWN_GRAPPLINGARM_SURGEON`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_TWN_GRAPPLINGARM_SURGEON`
 
 ## Sources of Legendary Action: Grasping Appendage
 
-- [Legendary Action: Grasping Appendage](https://bg3.wiki/wiki/Legendary_Action:_Grasping_Appendage)
+- [Legendary Action: Grasping Appendage](../features/passive/legendary-action-grasping-appendage.md)

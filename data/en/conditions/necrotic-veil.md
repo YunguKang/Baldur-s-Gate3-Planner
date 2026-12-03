@@ -24,8 +24,8 @@ uids:
 
 **Necrotic Veil**
 
-- A deathly miasma grants the affected entity 20 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points).
-- While the affected entity has temporary hit points, it is [Resistant](https://bg3.wiki/wiki/Resistant) to all damage except [Radiant](https://bg3.wiki/wiki/Radiant) and cannot be [Turned](https://bg3.wiki/wiki/Turned).
+- A deathly miasma grants the affected entity 20 [Temporary Hit Points](../core-rules/hit-points.md).
+- While the affected entity has temporary hit points, it is [Resistant](../core-rules/resistances.md) to all damage except [Radiant](../core-rules/damage-types/radiant.md) and cannot be [Turned](turned.md).
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `LOW_RISENSKELETON_MYRKULVEIL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RISENSKELETON_MYRKULVEIL`
+[Stack ID](../core-rules/conditions.md): `LOW_RISENSKELETON_MYRKULVEIL`
 
 ## Sources of Necrotic Veil
 
-- [Edict of the Old Lord Skull](https://bg3.wiki/wiki/Edict_of_the_Old_Lord_Skull)
+- [Edict of the Old Lord Skull](edict-of-the-old-lord-skull.md)
 
 ## Creatures with Necrotic Veil
 
-- [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd)
-- [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell)
+- [Death Shepherd](../creatures/death-shepherd.md)
+- [Garret Dortmell](../creatures/garret-dortmell.md)
 
 ## Brief preview
 
-Grants 20 Temp HP, resistance to all damage except [Radiant](https://bg3.wiki/wiki/Radiant), and cannot be [Turned](https://bg3.wiki/wiki/Turned).
+Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](turned.md).

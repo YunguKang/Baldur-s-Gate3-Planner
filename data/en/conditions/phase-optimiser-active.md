@@ -32,10 +32,10 @@ UID
 
 `WYR_GORTASH_PHASE_OPTIMIZER_EFFECT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_GORTASH_PHASE_OPTIMIZER_EFFECT`
+[Stack ID](../core-rules/conditions.md): `WYR_GORTASH_PHASE_OPTIMIZER_EFFECT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Phase Optimiser Active
 
-- [Phase Optimiser](https://bg3.wiki/wiki/Phase_Optimiser)
+- [Phase Optimiser](../items/consumables/phase-optimiser.md)

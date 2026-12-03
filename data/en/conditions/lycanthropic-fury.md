@@ -26,7 +26,7 @@ uids:
 
 **Lycanthropic Fury**
 
-- Your [Strength](https://bg3.wiki/wiki/Strength) is increased by 4 and [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 2.
+- Your [Strength](../core-rules/abilities/strength.md) is increased by 4 and [Armour Class](../core-rules/armour-class.md) is reduced by 2.
 
 Rage ends early if the barbarian hasn't attacked an enemy or taken damage since their last turn.
 
@@ -36,15 +36,15 @@ UID
 
 `WEREWOLF_RAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WEREWOLF_RAGE`
+[Stack ID](../core-rules/conditions.md): `WEREWOLF_RAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Rage](https://bg3.wiki/wiki/SG_Rage), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Rage](technical/sg-rage.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [UnavailableInActiveRoll](https://bg3.wiki/wiki/Status_properties/UnavailableInActiveRoll)
+[More properties](../core-rules/conditions.md): [UnavailableInActiveRoll](technical/status-properties-unavailableinactiveroll.md)
 
 ## Bugs
 
-- [Werewolves](https://bg3.wiki/wiki/Werewolf_(creature)) are supposed to receive this condition when they are damaged and reduced below 30% hit points, but due to a context error, it instead requires the *attacker* to be below 30% hit points.
-- The tooltip references [barbarians](https://bg3.wiki/wiki/Barbarians) and ending [Rage](https://bg3.wiki/wiki/Rage_(condition)) early, none of which apply to this condition.
+- [Werewolves](../creatures/werewolf-creature.md) are supposed to receive this condition when they are damaged and reduced below 30% hit points, but due to a context error, it instead requires the *attacker* to be below 30% hit points.
+- The tooltip references [barbarians](https://bg3.wiki/wiki/Barbarians) and ending [Rage](rage-condition.md) early, none of which apply to this condition.

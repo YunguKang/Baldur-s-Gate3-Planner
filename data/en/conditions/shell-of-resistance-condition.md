@@ -55,7 +55,7 @@ UID
 
 ## Sources of Shell of Resistance
 
-- [Shell of Resistance](https://bg3.wiki/wiki/Shell_of_Resistance)
+- [Shell of Resistance](../features/actions/shell-of-resistance.md)
 
 ## Conditions with the same stack ID
 
@@ -69,5 +69,5 @@ WYR_GORTASH_SHIELD
 
 | Condition | Effects |
 |---|---|
-| [Malfunctioning Shell of Resistance](malfunctioning-shell-of-resistance-condition.md) | • The [Micromodron Force Curtain](https://bg3.wiki/wiki/Micromodron_Force_Curtain) malfunctioned, making this character [vulnerable](../core-rules/resistances.md) to elemental damage for one turn. |
+| [Malfunctioning Shell of Resistance](malfunctioning-shell-of-resistance-condition.md) | • The [Micromodron Force Curtain](../world/micromodron-force-curtain.md) malfunctioned, making this character [vulnerable](../core-rules/resistances.md) to elemental damage for one turn. |
 | Shell of Resistance | • Gortash has [Immunity](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage, [Resistance](../core-rules/resistances.md) to physical and elemental damage for one turn,*[See: Bugs]* an extra [Bonus Action](../core-rules/resources.md) and 3 m (10 ft) extra [Movement Speed](../core-rules/resources.md). |

@@ -26,10 +26,10 @@ uids:
 
 **Muddy**
 
-- Affect entity is covered in hardened mud and its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against it have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Affect entity is covered in hardened mud and its [Movement Speed](../core-rules/resources.md) is halved.
+- [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md), while the entity's Attack Rolls and [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md) have [Disadvantage](../core-rules/advantage.md).
+- [Immune](../core-rules/resistances.md) to [Burning](burning.md) and [Wild Magic: Burning](wild-magic-burning-condition.md).
+- [Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
@@ -37,19 +37,19 @@ UID
 
 `MEPHIT_MUD_RESTRAINED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MEPHIT_MUD_RESTRAINED`
+[Stack ID](../core-rules/conditions.md): `MEPHIT_MUD_RESTRAINED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Restrained](https://bg3.wiki/wiki/SG_Restrained), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Restrained](technical/restrained-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
 - Muddy creatures cannot make an Attack of Opportunity despite the game warning of it with the red arrow.
-- [Wet](https://bg3.wiki/wiki/Wet) does not remove or prevent Muddy.
+- [Wet](wet.md) does not remove or prevent Muddy.
 
 ## Sources of Muddy
 
-- [Death Burst (Mud)](https://bg3.wiki/wiki/Death_Burst_(Mud))
-- [Mud Breath](https://bg3.wiki/wiki/Mud_Breath)
-- [Slam (Mud Elemental)](https://bg3.wiki/wiki/Slam_(Mud_Elemental))
+- [Death Burst (Mud)](../features/actions/death-burst-mud.md)
+- [Mud Breath](../features/actions/mud-breath.md)
+- [Slam (Mud Elemental)](../features/actions/slam-mud-elemental.md)

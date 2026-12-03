@@ -25,35 +25,35 @@ uids:
 
 **Leadership Aura**
 
-- Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) on their attacks.
-- Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](https://bg3.wiki/wiki/Absolute%27s_Enemy).TTactician
-- These effects end if [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) is incapacitated.
+- Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](../core-rules/damage-types/force.md) on their attacks.
+- Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](absolutes-enemy.md).TTactician
+- These effects end if [Dror Ragzlin](../creatures/dror-ragzlin.md) is incapacitated.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HOBGOBLIN_LEADERSHIP`
+[Stack ID](../core-rules/conditions.md): `HOBGOBLIN_LEADERSHIP`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 2
+[Stack priority](../core-rules/conditions.md): 2
 
 ## Condition: Leadership
 
-**[Leadership](https://bg3.wiki/wiki/Leadership_(condition))**
+**[Leadership](leadership-condition.md)**
 
 Radius: 6 m (20 ft)
 
-- Bolstered with supernatural resolve. Attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force).
+- Bolstered with supernatural resolve. Attacks deal an additional 1d4 [Force](../core-rules/damage-types/force.md).
 
 ## Condition: Absolute's Enemy
 
-**[Absolute's Enemy](https://bg3.wiki/wiki/Absolute%27s_Enemy)**
+**[Absolute's Enemy](absolutes-enemy.md)**
 
 Radius: 6 m (20 ft)
 
-- Enemies have [Advantage](https://bg3.wiki/wiki/Advantage) on attacks against you.
+- Enemies have [Advantage](../core-rules/advantage.md) on attacks against you.
 
 ## Sources of Leadership Aura
 
-- [Leadership (tactician)](https://bg3.wiki/wiki/Leadership_(tactician))
+- [Leadership (tactician)](../features/actions/leadership-tactician.md)
 
 ## Conditions with the same stack ID
 
@@ -67,6 +67,6 @@ HOBGOBLIN_LEADERSHIP
 
 | Condition | Effects |
 |---|---|
-| [Leadership](https://bg3.wiki/wiki/Leadership_(condition)) | • Bolstered with supernatural resolve. Attacks deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force). |
-| Leadership Aura | • Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force) on their attacks.<br>• Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](https://bg3.wiki/wiki/Absolute%27s_Enemy).TTactician<br>• These effects end if [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) is incapacitated. |
-| [Leadership Aura](https://bg3.wiki/wiki/Leadership_Aura) | • Nearby allies deal an additional 1d4 [Force](https://bg3.wiki/wiki/Force), as long as the hobgoblin isn't incapacitated. |
+| [Leadership](leadership-condition.md) | • Bolstered with supernatural resolve. Attacks deal an additional 1d4 [Force](../core-rules/damage-types/force.md). |
+| Leadership Aura | • Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](../core-rules/damage-types/force.md) on their attacks.<br>• Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](absolutes-enemy.md).TTactician<br>• These effects end if [Dror Ragzlin](../creatures/dror-ragzlin.md) is incapacitated. |
+| [Leadership Aura](leadership-aura.md) | • Nearby allies deal an additional 1d4 [Force](../core-rules/damage-types/force.md), as long as the hobgoblin isn't incapacitated. |

@@ -30,9 +30,9 @@ uids:
 
 **Combat Inspiration**
 
-- Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](https://bg3.wiki/wiki/Armour_Class) for one attack
-- Bonus depends on the originating [Bard's](https://bg3.wiki/wiki/Bard) level
+- Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
+- They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](../core-rules/armour-class.md) for one attack
+- Bonus depends on the originating [Bard's](../classes/bard.md) level
 
 ## Technical details
 
@@ -44,15 +44,15 @@ UIDs
 
 `BARDIC_INSPIRATION_COMBAT_D10`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BARDIC_INSPIRATION`
+[Stack ID](../core-rules/conditions.md): `BARDIC_INSPIRATION`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Passive: Valiant Roll
 
-[Valiant Roll](https://bg3.wiki/wiki/Valiant_Roll)
+[Valiant Roll](../features/passive/valiant-roll.md)
 
-Add a +1d6 bonus to your next [Ability Check](https://bg3.wiki/wiki/Ability_Check).
+Add a +1d6 bonus to your next [Ability Check](../core-rules/abilities.md).
 
 You expend your Combat Inspiration when the effect triggers.
 
@@ -60,9 +60,9 @@ You expend your Combat Inspiration when the effect triggers.
 
 ## Reaction: Valiant Attack
 
-[Valiant Attack](https://bg3.wiki/wiki/Valiant_Attack) (Bardic Inspiration)
+[Valiant Attack](../features/actions/valiant-attack.md) (Bardic Inspiration)
 
-Add a +1d6 bonus to your [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Add a +1d6 bonus to your [Attack Roll](../core-rules/attacks.md).
 
 You will expend your Combat Inspiration when the effect triggers.
 
@@ -70,9 +70,9 @@ You will expend your Combat Inspiration when the effect triggers.
 
 ## Reaction: Valiant Defence
 
-[Valiant Defence](https://bg3.wiki/wiki/Valiant_Defence) (Bardic Inspiration)
+[Valiant Defence](../features/actions/valiant-defence.md) (Bardic Inspiration)
 
-Add a +1d6 bonus to your [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Add a +1d6 bonus to your [Saving Throw](../core-rules/saving-throws.md) or [Armour Class](../core-rules/armour-class.md).
 
 You will expend your Combat Inspiration when the effect triggers.
 
@@ -80,7 +80,7 @@ You will expend your Combat Inspiration when the effect triggers.
 
 ## Reaction: Valiant Damage
 
-[Valiant Damage](https://bg3.wiki/wiki/Valiant_Damage) (Bardic Inspiration)
+[Valiant Damage](../features/actions/valiant-damage.md) (Bardic Inspiration)
 
 Add an additional +1d6 damage to your weapon attack.
 
@@ -90,7 +90,7 @@ You will expend your Combat Inspiration when the effect triggers.
 
 ## Sources of Combat Inspiration
 
-- [Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration)
+- [Combat Inspiration](../features/actions/combat-inspiration.md)
 
 ## Conditions with the same stack ID
 
@@ -104,6 +104,6 @@ BARDIC_INSPIRATION
 
 | Condition | Effects |
 |---|---|
-| [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(condition)) | • Can use their Bardic Inspiration to add a +1d6 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).<br>• Bonus depends on originating [Bard's](https://bg3.wiki/wiki/Bard) level |
-| Combat Inspiration | • Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).<br>• They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](https://bg3.wiki/wiki/Armour_Class) for one attack<br>• Bonus depends on the originating [Bard's](https://bg3.wiki/wiki/Bard) level |
-| [Improved Bardic Inspiration](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(condition)) | • Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). |
+| [Bardic Inspiration](bardic-inspiration-condition.md) | • Can use their Bardic Inspiration to add a +1d6 bonus to the next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).<br>• Bonus depends on originating [Bard's](../classes/bard.md) level |
+| Combat Inspiration | • Can use their Bardic Inspiration to add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).<br>• They can also choose a +1d6 bonus to the damage their next weapon attack deals, or to their [Armour Class](../core-rules/armour-class.md) for one attack<br>• Bonus depends on the originating [Bard's](../classes/bard.md) level |
+| [Improved Bardic Inspiration](improved-bardic-inspiration-condition.md) | • Can use their Bardic Inspiration to add a +1d12 bonus to the next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md). |

@@ -24,7 +24,7 @@ uids:
 
 **Inoculated: Basic Poison**
 
-- You succeeded on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against [Poisoned](https://bg3.wiki/wiki/Poisoned_(Basic_Poison)) and can't be affected by it.
+- You succeeded on a [Saving Throw](../core-rules/saving-throws.md) against [Poisoned](poisoned-basic-poison.md) and can't be affected by it.
 
 ## Technical details
 
@@ -32,14 +32,14 @@ UID
 
 `POISON_SIMPLE_IMMUNE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POISON_SIMPLE_IMMUNE`
+[Stack ID](../core-rules/conditions.md): `POISON_SIMPLE_IMMUNE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Notes
 
-- This condition only grants immunity to the version of poison granted by [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) and not other Poisoned conditions.
+- This condition only grants immunity to the version of poison granted by [Basic Poison](../items/consumables/basic-poison.md) and not other Poisoned conditions.
 
 ## Sources of Inoculated: Basic Poison
 
-- [Coated in Basic Poison](https://bg3.wiki/wiki/Coated_in_Basic_Poison)
+- [Coated in Basic Poison](coated-in-basic-poison.md)

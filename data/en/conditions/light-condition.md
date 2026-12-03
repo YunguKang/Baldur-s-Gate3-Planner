@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `LIGHT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Light](https://bg3.wiki/wiki/SG_Light), [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_Light](technical/sg-light.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Light
 
@@ -57,5 +57,5 @@ LIGHT
 
 | Condition | Effects |
 |---|---|
-| [Continual Flame](https://bg3.wiki/wiki/Continual_Flame) | • Enveloped in flames that produce no heat and never seem to die out.<br>• Identical to the Light condition. |
+| [Continual Flame](continual-flame.md) | • Enveloped in flames that produce no heat and never seem to die out.<br>• Identical to the Light condition. |
 | Light | • This object has an aura of light with a radius of 7.5 m (25 ft). |

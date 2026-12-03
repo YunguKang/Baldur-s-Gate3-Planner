@@ -24,7 +24,7 @@ uids:
 
 **Protection from Energy: Acid**
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage
+- Has [Resistance](../core-rules/damage.md) to [Acid](../core-rules/damage-types/acid.md) damage
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `PROTECTION_FROM_ENERGY_ACID`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROTECTION_FROM_ENERGY_ACID`
+[Stack ID](../core-rules/conditions.md): `PROTECTION_FROM_ENERGY_ACID`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Protection from Energy: Acid
 
-- [Protection from Energy: Acid](https://bg3.wiki/wiki/Protection_from_Energy:_Acid)
+- [Protection from Energy: Acid](../spells/level-3/protection-from-energy-acid.md)

@@ -24,22 +24,22 @@ wiki_categories:
 
 - The affected creature is turned into gold. It cannot move or take actions, bonus actions, or reactions.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Notes
 
-- Identical in effect to [Petrified](https://bg3.wiki/wiki/Petrified). This version is applied by the [Flesh to Gold](https://bg3.wiki/wiki/Flesh_to_Gold) spell.
+- Identical in effect to [Petrified](petrified.md). This version is applied by the [Flesh to Gold](../spells/level-6/flesh-to-gold.md) spell.
 - Goldified creatures are coated in a unique gold texture.
 
 ## Sources of Turned to Gold
 
-- [Flesh to Gold: Stage 3](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_3)
-- [Sublimation](https://bg3.wiki/wiki/Sublimation)
+- [Flesh to Gold: Stage 3](flesh-to-gold-stage-3.md)
+- [Sublimation](../features/actions/sublimation.md)

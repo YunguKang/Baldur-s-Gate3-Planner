@@ -24,7 +24,7 @@ uids:
 
 **Expeditious Retreat**
 
-- [Dash](https://bg3.wiki/wiki/Dash) available as a [Bonus Action](https://bg3.wiki/wiki/Bonus_Action).
+- [Dash](../features/actions/dash.md) available as a [Bonus Action](../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,17 +32,17 @@ UID
 
 `EXPEDITIOUS_RETREAT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EXPEDITIOUS_RETREAT`
+[Stack ID](../core-rules/conditions.md): `EXPEDITIOUS_RETREAT`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [NonExtendable](https://bg3.wiki/wiki/Status_properties/NonExtendable)
+[More properties](../core-rules/conditions.md): [NonExtendable](technical/status-properties-nonextendable.md)
 
 ## Grants:
 
-- **[Dash](https://bg3.wiki/wiki/Dash_(bonus_action)) (Bonus Action)**: Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+- **[Dash](../features/actions/dash-bonus-action.md) (Bonus Action)**: Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 ## Sources of Expeditious Retreat
 
-- [Scroll of Expeditious Retreat](https://bg3.wiki/wiki/Scroll_of_Expeditious_Retreat)
-- [Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat)
+- [Scroll of Expeditious Retreat](../items/consumables/scroll-of-expeditious-retreat.md)
+- [Expeditious Retreat](../spells/level-1/expeditious-retreat.md)

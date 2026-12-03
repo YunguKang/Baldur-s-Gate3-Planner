@@ -25,7 +25,7 @@ uids:
 
 **Omen of Lightning**
 
-- If the affected entity is dealt 1 [Lightning](https://bg3.wiki/wiki/Lightning) damage, the owner of the hound will regain 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- If the affected entity is dealt 1 [Lightning](../core-rules/damage-types/lightning.md) damage, the owner of the hound will regain 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `OMEN_LIGHTNING`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `OMEN_LIGHTNING`
+[Stack ID](../core-rules/conditions.md): `OMEN_LIGHTNING`
 
 ## Sources of Omen of Lightning
 
-- [Ominous Bite](https://bg3.wiki/wiki/Ominous_Bite)
+- [Ominous Bite](../features/actions/ominous-bite.md)

@@ -24,14 +24,14 @@ uids:
 
 **Draconic Prowess: Poison**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [checks](https://bg3.wiki/wiki/Ability_Check), [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage, and can use [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../core-rules/advantage.md) on Intimidation and Persuasion [checks](../core-rules/abilities.md), [resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage, and can use [Ray of Sickness](../spells/level-1/ray-of-sickness.md) once until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_DRAGONBORN_POISON`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_DRAGONBORN_POISON`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Draconic Prowess: Poison
 
-- [Elixir of Dragonborn Prowess: Poison](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Poison)
+- [Elixir of Dragonborn Prowess: Poison](../items/consumables/elixir-of-dragonborn-prowess-poison.md)

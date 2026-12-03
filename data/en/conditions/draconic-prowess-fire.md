@@ -24,18 +24,18 @@ uids:
 
 **Draconic Prowess: Fire**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on Intimidation and Persuasion [checks](https://bg3.wiki/wiki/Ability_Check), [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage, and can use [Fireball](https://bg3.wiki/wiki/Fireball) once until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Advantage](../core-rules/advantage.md) on Intimidation and Persuasion [checks](../core-rules/abilities.md), [resistance](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage, and can use [Fireball](../spells/level-3/fireball.md) once until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_DRAGONBORN_FIRE`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_DRAGONBORN_FIRE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Grants:
 
-- **[Fireball](https://bg3.wiki/wiki/Fireball) (Action + Level 3 Spell Slot)**: Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- **[Fireball](../spells/level-3/fireball.md) (Action + Level 3 Spell Slot)**: Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Sources of Draconic Prowess: Fire
 
-- [Elixir of Dragonborn Prowess: Fire](https://bg3.wiki/wiki/Elixir_of_Dragonborn_Prowess:_Fire)
+- [Elixir of Dragonborn Prowess: Fire](../items/consumables/elixir-of-dragonborn-prowess-fire.md)

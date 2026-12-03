@@ -24,7 +24,7 @@ uids:
 
 **Boon of Servitude**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 2. Regains 2d4+Spellcasting Modifier [Hit Points](https://bg3.wiki/wiki/Hit_points) each turn.
+- [Armour Class](../core-rules/armour-class.md) increased by 2. Regains 2d4+Spellcasting Modifier [Hit Points](../core-rules/hit-points.md) each turn.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `HAG_MASKOFSERVITUDE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_MASKOFSERVITUDE`
+[Stack ID](../core-rules/conditions.md): `HAG_MASKOFSERVITUDE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Boon of Servitude
 
-- [Boon of Servitude](https://bg3.wiki/wiki/Boon_of_Servitude)
+- [Boon of Servitude](../spells/level-1/boon-of-servitude.md)

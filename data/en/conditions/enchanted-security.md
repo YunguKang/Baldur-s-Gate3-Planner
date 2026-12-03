@@ -23,7 +23,7 @@ uids:
 
 **Enchanted Security**
 
-- Intricate arcane lockmaking prevents [Knock](https://bg3.wiki/wiki/Knock) spells from opening this safe.
+- Intricate arcane lockmaking prevents [Knock](../spells/level-2/knock.md) spells from opening this safe.
 
 ## Technical details
 
@@ -33,5 +33,5 @@ UID
 
 ## Sources of Enchanted Security
 
-- Affects the high security vaults in [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
-- Affects the main doors of [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery)
+- Affects the high security vaults in [The Counting House](../locations/the-counting-house.md)
+- Affects the main doors of [Rosymorn Monastery](../locations/rosymorn-monastery.md)

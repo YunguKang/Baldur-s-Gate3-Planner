@@ -26,7 +26,7 @@ uids:
 
 **Rejuvenating Miasma**
 
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) doesn't require a corpse in this area due to a lingering necrotic stench.
+- [Animate Dead](../spells/level-3/animate-dead.md) doesn't require a corpse in this area due to a lingering necrotic stench.
 
 ## Technical details
 
@@ -34,16 +34,16 @@ UID
 
 `ANIMATEDEAD_ZONE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ANIMATEDEAD_ZONE`
+[Stack ID](../core-rules/conditions.md): `ANIMATEDEAD_ZONE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): N/A
+[Loses duration](../core-rules/conditions.md): N/A
 
 ## Sources of Rejuvenating Miasma
 
-- Passively affects creatures in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony)[*verify*]
+- Passively affects creatures in the [Mind Flayer Colony](../locations/mind-flayer-colony.md)[*verify*]
 
 ## Notes
 
-- This condition is similar to but not the same as the [Glutted Catacombs](https://bg3.wiki/wiki/Glutted_Catacombs) condition in the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum).
-- This also applies to the [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) ability from the [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) [Druid](https://bg3.wiki/wiki/Druid) subclass, allowing the creation of Fungal Zombies without a corpse.
-- Due to the presence of a [Restoration](https://bg3.wiki/wiki/Restoration) device in this area, which will fully recharge the resources needed to use either Animate Dead or Fungal Infestation, a theoretically unbounded number of undead followers can be created (except on [Honour mode](https://bg3.wiki/wiki/Honour_mode), where each Restoration device can only be used once).
+- This condition is similar to but not the same as the [Glutted Catacombs](glutted-catacombs.md) condition in the [Grand Mausoleum](../locations/grand-mausoleum.md).
+- This also applies to the [Fungal Infestation](../features/actions/fungal-infestation.md) ability from the [Circle of Spores](https://bg3.wiki/wiki/Circle_of_Spores) [Druid](../classes/druid.md) subclass, allowing the creation of Fungal Zombies without a corpse.
+- Due to the presence of a [Restoration](../world/restoration.md) device in this area, which will fully recharge the resources needed to use either Animate Dead or Fungal Infestation, a theoretically unbounded number of undead followers can be created (except on [Honour mode](../core-rules/difficulty.md), where each Restoration device can only be used once).

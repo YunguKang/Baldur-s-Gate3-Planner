@@ -25,7 +25,7 @@ uids:
 
 **Qua'nith: Alert Active**
 
-- Voss's psionic detector has warned you of an imminent githyanki attack. You gain a +5 bonus to your [initiative](https://bg3.wiki/wiki/Initiative) check and have [Advantage](https://bg3.wiki/wiki/Advantage) on your next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- Voss's psionic detector has warned you of an imminent githyanki attack. You gain a +5 bonus to your [initiative](../core-rules/initiative.md) check and have [Advantage](../core-rules/advantage.md) on your next [Attack Roll](../core-rules/attacks.md).
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 `TWN_GITHRADAR_ALERT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_GITHRADAR_ALERT`
+[Stack ID](../core-rules/conditions.md): `TWN_GITHRADAR_ALERT`
 
 ## Sources of Qua'nith: Alert Active
 
-- Affects all party members when the [Qua'nith Psionic Detector](https://bg3.wiki/wiki/Qua%27nith_Psionic_Detector) discovers a nearby githyanki ambush.
+- Affects all party members when the [Qua'nith Psionic Detector](../items/other/quanith-psionic-detector.md) discovers a nearby githyanki ambush.
 
 ## Bugs
 

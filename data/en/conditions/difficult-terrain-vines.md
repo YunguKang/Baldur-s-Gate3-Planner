@@ -31,14 +31,14 @@ uids:
 
 [Stack ID](../core-rules/conditions.md): `DIFFICULT_TERRAIN`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_DifficultTerrain](technical/difficult-terrain-status-group.md)
 
 [More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Difficult Terrain: Vines
 
-- [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines)
-- [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines)
+- [Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md)
+- [Twisting Vines](../core-rules/surfaces/twisting-vines.md)
 
 ## Conditions with the same stack ID
 
@@ -53,9 +53,9 @@ DIFFICULT_TERRAIN
 | Condition | Effects |
 |---|---|
 | [Difficult Terrain](difficult-terrain.md) | • [Movement Speed](../core-rules/resources.md) halved |
-| [Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Deep Water](difficult-terrain-deep-water.md) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Lava](difficult-terrain-lava.md) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Difficult Terrain: Mud](difficult-terrain-mud.md) | • [Movement speed](../core-rules/resources.md) halved. |
 | Difficult Terrain: Vines | • [Movement speed](../core-rules/resources.md) halved. |
-| [Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web) | • [Movement speed](../core-rules/resources.md) halved. |
-| [Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition)) | • The ground is covered with plants and weeds. [Movement Speed](../core-rules/resources.md) is quartered. |
+| [Difficult Terrain: Web](difficult-terrain-web.md) | • [Movement speed](../core-rules/resources.md) halved. |
+| [Plant Growth](plant-growth-condition.md) | • The ground is covered with plants and weeds. [Movement Speed](../core-rules/resources.md) is quartered. |

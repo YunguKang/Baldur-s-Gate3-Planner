@@ -32,14 +32,14 @@ UID
 
 `LOW_RAPHAEL_WILLPOWER`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_WILLPOWER`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_WILLPOWER`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Inevitable Resolve
 
-- [Inevitable Resolve](https://bg3.wiki/wiki/Inevitable_Resolve)
+- [Inevitable Resolve](../features/passive/inevitable-resolve.md)

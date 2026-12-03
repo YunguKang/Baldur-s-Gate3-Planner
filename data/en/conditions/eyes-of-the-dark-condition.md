@@ -22,7 +22,7 @@ uids:
 
 # Eyes of the Dark (condition)
 
-> This article is about the condition. For the passive feature, see [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark). For the spell, see [Eyes of the Dark: Darkness](https://bg3.wiki/wiki/Eyes_of_the_Dark:_Darkness).
+> This article is about the condition. For the passive feature, see [Eyes of the Dark](../features/passive/eyes-of-the-dark.md). For the spell, see [Eyes of the Dark: Darkness](../spells/level-2/eyes-of-the-dark-darkness.md).
 
 **Eyes of the Dark**
 
@@ -34,13 +34,13 @@ UID
 
 `EYESOFTHEDARK_DARKNESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EYESOFTHEDARK_DARKNESS`
+[Stack ID](../core-rules/conditions.md): `EYESOFTHEDARK_DARKNESS`
 
 ## Notes
 
-- This condition works similar to the [Devil's Sight](https://bg3.wiki/wiki/Devil%27s_Sight) Eldritch Invocation, and thus the affected party member can see in magical darkness as well as regular darkness.
-- This unique condition can be gained *only* when casting [Eyes of the Dark: Darkness](https://bg3.wiki/wiki/Eyes_of_the_Dark:_Darkness) using 2 Sorcery Points. [Darkness](https://bg3.wiki/wiki/Darkness) cast by other party members, or by the Sorcerer using a 2nd Level spell slot still causes the affected party member to be [Blinded](https://bg3.wiki/wiki/Blinded).
+- This condition works similar to the [Devil's Sight](../features/passive/devils-sight.md) Eldritch Invocation, and thus the affected party member can see in magical darkness as well as regular darkness.
+- This unique condition can be gained *only* when casting [Eyes of the Dark: Darkness](../spells/level-2/eyes-of-the-dark-darkness.md) using 2 Sorcery Points. [Darkness](../spells/level-2/darkness.md) cast by other party members, or by the Sorcerer using a 2nd Level spell slot still causes the affected party member to be [Blinded](blinded.md).
 
 ## Sources of Eyes of the Dark
 
-- [Eyes of the Dark: Darkness](https://bg3.wiki/wiki/Eyes_of_the_Dark:_Darkness)
+- [Eyes of the Dark: Darkness](../spells/level-2/eyes-of-the-dark-darkness.md)

@@ -23,7 +23,7 @@ uids:
 
 **Edict of the Old Lord Skull**
 
-- The Deathless One protects his fetid flock. Myrkul grants the affected entity [Necrotic Veil](https://bg3.wiki/wiki/Necrotic_Veil) every turn.
+- The Deathless One protects his fetid flock. Myrkul grants the affected entity [Necrotic Veil](necrotic-veil.md) every turn.
 
 ## Technical details
 
@@ -33,11 +33,11 @@ UID
 
 ## Condition: Necrotic Veil
 
-**[Necrotic Veil](https://bg3.wiki/wiki/Necrotic_Veil)**
+**[Necrotic Veil](necrotic-veil.md)**
 
-- A deathly miasma grants the affected entity 20 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points).
-- While the affected entity has temporary hit points, it is [Resistant](https://bg3.wiki/wiki/Resistant) to all damage except [Radiant](https://bg3.wiki/wiki/Radiant) and cannot be [Turned](https://bg3.wiki/wiki/Turned).
+- A deathly miasma grants the affected entity 20 [Temporary Hit Points](../core-rules/hit-points.md).
+- While the affected entity has temporary hit points, it is [Resistant](../core-rules/resistances.md) to all damage except [Radiant](../core-rules/damage-types/radiant.md) and cannot be [Turned](turned.md).
 
 ## Creatures with Edict of the Old Lord Skull
 
-- [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell)
+- [Garret Dortmell](../creatures/garret-dortmell.md)

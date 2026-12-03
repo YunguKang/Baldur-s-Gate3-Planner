@@ -23,14 +23,14 @@ uids:
 
 # Blinded (Sunbeam)
 
-> Not to be confused with [Blinded](https://bg3.wiki/wiki/Blinded)
+> Not to be confused with [Blinded](blinded.md)
 
 **Blinded**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
+[Blinded](technical/blinded-status-group.md)
 
 ## Technical details
 
@@ -38,20 +38,20 @@ UID
 
 `SUNBEAM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `BLINDED`
+[Stack ID](../core-rules/conditions.md): `BLINDED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Blinded
 
-- [Recast Sunbeam](https://bg3.wiki/wiki/Recast_Sunbeam)
-- [Sunbeam](https://bg3.wiki/wiki/Sunbeam)
-- [Dazzling Ray](https://bg3.wiki/wiki/Dazzling_Ray)
-- [Recast Dazzling Ray](https://bg3.wiki/wiki/Recast_Dazzling_Ray)
+- [Recast Sunbeam](../spells/level-6/recast-sunbeam.md)
+- [Sunbeam](../spells/level-6/sunbeam.md)
+- [Dazzling Ray](../features/actions/dazzling-ray.md)
+- [Recast Dazzling Ray](../features/actions/recast-dazzling-ray.md)
 
 ## Conditions with the same stack ID
 
@@ -65,6 +65,6 @@ BLINDED
 
 | Condition | Effects |
 |---|---|
-| [Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) | • The affected creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](https://bg3.wiki/wiki/Advantage).<br>• At the end of each turn, the affected creature makes a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). If successful, the condition is removed. |
-| Blinded | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
-| [Blinded](https://bg3.wiki/wiki/Blinded) | • Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage). |
+| [Blinded](blinded-blinding-smite.md) | • The affected creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).<br>• Ranged attacks and spells of the affected creature have a range of 3 m (10 ft).<br>• Attack Rolls against affected creatures have [Advantage](../core-rules/advantage.md).<br>• At the end of each turn, the affected creature makes a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). If successful, the condition is removed. |
+| Blinded | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |
+| [Blinded](blinded.md) | • Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md). |

@@ -34,12 +34,12 @@ UIDs
 
 `LOW_STEELWATCHFOUNDRY_UNDEROPERATION`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Notes
 
-- Found on the [Distressed Patient](https://bg3.wiki/wiki/Distressed_Patient) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and a [Zombie](https://bg3.wiki/wiki/Zombie) in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+- Found on the [Distressed Patient](../creatures/distressed-patient.md) in the [House of Healing](../locations/house-of-healing.md) and a [Zombie](../races/zombie.md) in the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
 ## Creatures with In Surgery
 
-- [Distressed Patient](https://bg3.wiki/wiki/Distressed_Patient)
+- [Distressed Patient](../creatures/distressed-patient.md)

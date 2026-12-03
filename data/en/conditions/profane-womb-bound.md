@@ -23,7 +23,7 @@ uids:
 
 **Profane Womb-Bound**
 
-- [Silenced](https://bg3.wiki/wiki/Silenced) and held in place by a [Profane Womb](https://bg3.wiki/wiki/Profane_Womb).
+- [Silenced](silenced.md) and held in place by a [Profane Womb](../world/profane-womb.md).
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](silenced.md)**
 
 Radius: 1 m (3 ft)
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 ## Condition: Necromantic Restraints
 
-**[Necromantic Restraints](https://bg3.wiki/wiki/Necromantic_Restraints)**
+**[Necromantic Restraints](necromantic-restraints.md)**
 
 Radius: 1 m (3 ft)
 
@@ -49,4 +49,4 @@ Radius: 1 m (3 ft)
 
 ## Creatures with Profane Womb-Bound
 
-- [Profane Womb](https://bg3.wiki/wiki/Profane_Womb)
+- [Profane Womb](../world/profane-womb.md)

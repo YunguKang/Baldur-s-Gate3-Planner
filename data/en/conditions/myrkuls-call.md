@@ -33,8 +33,8 @@ UID
 
 `MOO_NECROMITE_OFFERSELF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_NECROMITE_OFFERSELF`
+[Stack ID](../core-rules/conditions.md): `MOO_NECROMITE_OFFERSELF`
 
 ## Grants:
 
-- **[For the Lord of Bones!](https://bg3.wiki/wiki/For_the_Lord_of_Bones!) (Action)**: Grants the Apostle [Reaper's Reward](https://bg3.wiki/wiki/Reaper%27s_Rewards).
+- **[For the Lord of Bones!](../features/actions/for-the-lord-of-bones.md) (Action)**: Grants the Apostle [Reaper's Reward](reapers-rewards.md).

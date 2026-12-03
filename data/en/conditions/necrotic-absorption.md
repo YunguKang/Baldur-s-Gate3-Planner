@@ -24,7 +24,7 @@ uids:
 **Necrotic Absorption**
 
 - The cage is draining this creature.
-- Deals 10d4 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn this condition is active.
+- Deals 10d4 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn this condition is active.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 ## Sources of Necrotic Absorption
 
-- Being captured and imprisoned in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory) by [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- Being captured and imprisoned in the [Necrotic Laboratory](../locations/necrotic-laboratory.md) by [Balthazar](../creatures/balthazar.md)
 
 ## Notes
 
 - After a brief moment where a zombie lights all the candles, the party members receive this condition until they break out of their prisons.
-- If a companion dies and becomes a Zombie from this debuff, that companion cannot be resurrected until the zombie is killed. If the party leaves said companion behind in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), they will be permanently removed from the game.
+- If a companion dies and becomes a Zombie from this debuff, that companion cannot be resurrected until the zombie is killed. If the party leaves said companion behind in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), they will be permanently removed from the game.

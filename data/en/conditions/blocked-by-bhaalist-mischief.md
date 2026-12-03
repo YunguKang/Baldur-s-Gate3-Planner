@@ -34,7 +34,7 @@ UID
 
 `LOW_BHAALCULTIST_BLOCKEDDOOR`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ARCANE_LOCK`
+[Stack ID](../core-rules/conditions.md): `ARCANE_LOCK`
 
 ## Conditions with the same stack ID
 
@@ -48,5 +48,5 @@ ARCANE_LOCK
 
 | Condition | Effects |
 |---|---|
-| [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock_(condition)) | • Locked through magical means. Can't be opened by lockpicking or the use of [Knock](https://bg3.wiki/wiki/Knock). |
+| [Arcane Lock](arcane-lock-condition.md) | • Locked through magical means. Can't be opened by lockpicking or the use of [Knock](../spells/level-2/knock.md). |
 | Blocked by Bhaalist Mischief | • This door cannot be opened until the Farslayer is defeated. |

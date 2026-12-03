@@ -25,8 +25,8 @@ uids:
 
 **Shillelagh**
 
-- Creature's weapon is magical and deals 4d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) use the wielder's [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier).
-- This condition is only available to the summoned [Dryad](https://bg3.wiki/wiki/Dryad)
+- Creature's weapon is magical and deals 4d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. [Attack Rolls](../core-rules/attacks.md) use the wielder's [Spellcasting Ability Modifier](../core-rules/abilities.md).
+- This condition is only available to the summoned [Dryad](../creatures/dryad.md)
 
 ## Technical details
 
@@ -34,15 +34,15 @@ UID
 
 `SHILLELAGH_DRYAD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHILLELAGH`
+[Stack ID](../core-rules/conditions.md): `SHILLELAGH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Sources of Shillelagh
 
-- [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh)
+- [Strengthened Shillelagh](../spells/level-0/strengthened-shillelagh.md)
 
 ## Conditions with the same stack ID
 
@@ -56,5 +56,5 @@ SHILLELAGH
 
 | Condition | Effects |
 |---|---|
-| Shillelagh | • Creature's weapon is magical and deals 4d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) use the wielder's [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier).<br>• This condition is only available to the summoned [Dryad](https://bg3.wiki/wiki/Dryad) |
-| [Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition)) | Creature's weapon is magical and deals 1d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) use the wielder's [Spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier). |
+| Shillelagh | • Creature's weapon is magical and deals 4d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. [Attack Rolls](../core-rules/attacks.md) use the wielder's [Spellcasting Ability Modifier](../core-rules/abilities.md).<br>• This condition is only available to the summoned [Dryad](../creatures/dryad.md) |
+| [Shillelagh](shillelagh-condition.md) | Creature's weapon is magical and deals 1d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. [Attack Rolls](../core-rules/attacks.md) use the wielder's [Spellcasting modifier](../spells/spells.md). |

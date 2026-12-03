@@ -22,23 +22,23 @@ uids:
 
 # Drunk (Drunken Master)
 
-> See also: [Drunk](https://bg3.wiki/wiki/Drunk)
+> See also: [Drunk](drunk.md)
 
 **Drunk**
 
-- Although drunk, you are immune to the negative effects of alcohol, thanks to your training in the [Way of the Drunken Master](https://bg3.wiki/wiki/Way_of_the_Drunken_Master).
+- Although drunk, you are immune to the negative effects of alcohol, thanks to your training in the [Way of the Drunken Master](../classes/subclasses/way-of-the-drunken-master.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DRUNK_DRUNKEN_MASTER`
+[Stack ID](../core-rules/conditions.md): `DRUNK_DRUNKEN_MASTER`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Notes
 
-- [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple) will remove any other drunk condition such as [Alcohol](https://bg3.wiki/wiki/Alcohol_(condition)) and apply this condition for 5 turns. This duration does not depend on the duration of the replaced drunk condition.
-- This condition triggers the effects of [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard), [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth), and [Amulet of the Drunkard](https://bg3.wiki/wiki/Amulet_of_the_Drunkard).
+- [Cheeky Tipple](../features/passive/cheeky-tipple.md) will remove any other drunk condition such as [Alcohol](alcohol-condition.md) and apply this condition for 5 turns. This duration does not depend on the duration of the replaced drunk condition.
+- This condition triggers the effects of [Punch-Drunk Bastard](../equipment/weapons/punch-drunk-bastard.md), [Drunken Cloth](../equipment/armour/drunken-cloth.md), and [Amulet of the Drunkard](../equipment/amulets/amulet-of-the-drunkard.md).
 
 ## Sources of Drunk
 
-- [Cheeky Tipple](https://bg3.wiki/wiki/Cheeky_Tipple)
+- [Cheeky Tipple](../features/passive/cheeky-tipple.md)

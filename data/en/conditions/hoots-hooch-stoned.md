@@ -23,9 +23,9 @@ uids:
 
 **Hoots' Hooch: Stoned**
 
-- Temporarily [Petrified](https://bg3.wiki/wiki/Petrified) - perhaps with lingering side-effects.
+- Temporarily [Petrified](petrified.md) - perhaps with lingering side-effects.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -33,16 +33,16 @@ UID
 
 `WYR_POTENTDRINK_PETRIFIED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Petrified](https://bg3.wiki/wiki/SG_Petrified)
 
 ## Condition: Stoneskin
 
-**[Stoneskin](https://bg3.wiki/wiki/Stoneskin_(condition))**
+**[Stoneskin](stoneskin-condition.md)**
 
 Duration: 10 turns
 
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to non-magical Bludgeoning, Piercing, and Slashing damage.
+- Has [Resistance](../core-rules/resistances.md) to non-magical Bludgeoning, Piercing, and Slashing damage.
 
 ## Sources of Hoots' Hooch: Stoned
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)

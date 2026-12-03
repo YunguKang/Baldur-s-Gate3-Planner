@@ -25,7 +25,7 @@ uids:
 
 **Madness**
 
-- [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity.
+- [Hostile](../core-rules/hostile.md) to everyone in the vicinity.
 
 ## Technical details
 
@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `MADNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Mad](https://bg3.wiki/wiki/SG_Mad)
+[Status groups](../core-rules/status-groups.md): [SG_Mad](technical/sg-mad.md)
 
 [More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [InitiateCombat](technical/status-properties-initiatecombat.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
@@ -45,11 +45,11 @@ UID
 
 ## Sources of Madness
 
-- [Yeenoghu's Gift](https://bg3.wiki/wiki/Yeenoghu's_Gift_(condition))
+- [Yeenoghu's Gift](yeenoghus-gift-condition.md)
 - [Flail of Dread Skulls](../equipment/weapons/flail-of-dread-skulls.md)
-- [Toxic Secretions](https://bg3.wiki/wiki/Toxic_Secretions)
-- [Multiattack (Flind)](https://bg3.wiki/wiki/Multiattack_(Flind))
-- [Flail of Madness](https://bg3.wiki/wiki/Flail_of_Madness)
+- [Toxic Secretions](../features/passive/toxic-secretions.md)
+- [Multiattack (Flind)](../features/actions/multiattack-flind.md)
+- [Flail of Madness](../features/actions/flail-of-madness.md)
 
 ## Conditions with the same stack ID
 
@@ -63,6 +63,6 @@ MADNESS
 
 | Condition | Effects |
 |---|---|
-| [Confused](https://bg3.wiki/wiki/Confused) | • Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
-| [Insanity's Kiss](https://bg3.wiki/wiki/Insanity's_Kiss_(condition)) | • [Hostile](https://bg3.wiki/wiki/Hostile) to all other creatures for the condition's duration. |
-| Madness | • [Hostile](https://bg3.wiki/wiki/Hostile) to everyone in the vicinity. |
+| [Confused](confused.md) | • Affected entity is [hostile](../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor |
+| [Insanity's Kiss](insanitys-kiss-condition.md) | • [Hostile](../core-rules/hostile.md) to all other creatures for the condition's duration. |
+| Madness | • [Hostile](../core-rules/hostile.md) to everyone in the vicinity. |

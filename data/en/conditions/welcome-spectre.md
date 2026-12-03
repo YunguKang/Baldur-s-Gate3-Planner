@@ -33,6 +33,6 @@ UID
 
 `EPI_AVATAR_GHOST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EPI_AVATAR_GHOST`
+[Stack ID](../core-rules/conditions.md): `EPI_AVATAR_GHOST`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [IsInvulnerable](technical/status-properties-isinvulnerable.md)

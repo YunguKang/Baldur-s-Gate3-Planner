@@ -23,7 +23,7 @@ uids:
 
 **Shadow Step**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) on their next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+- Affected entity has [Advantage](../core-rules/advantage.md) on their next melee [Attack Roll](../core-rules/attacks.md)
 
 ## Technical details
 
@@ -31,8 +31,8 @@ UID
 
 `SHADOW_STEP`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Shadow Step
 
-- [Shadow Step](https://bg3.wiki/wiki/Shadow_Step)
+- [Shadow Step](../features/actions/shadow-step.md)

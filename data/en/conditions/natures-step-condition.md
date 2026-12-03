@@ -24,8 +24,8 @@ uids:
 
 **Nature's Step**
 
-- Nearby allies have [Resistance](https://bg3.wiki/wiki/Resistant) against [Poison](https://bg3.wiki/wiki/Poison) damage.
-- Immune to all conditions in the [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)), [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)), and [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(status_group)) status groups.
+- Nearby allies have [Resistance](../core-rules/resistances.md) against [Poison](../core-rules/damage-types/poison.md) damage.
+- Immune to all conditions in the [Paralyzed](technical/paralyzed-status-group.md), [Restrained](technical/restrained-status-group.md), and [Difficult Terrain](technical/difficult-terrain-status-group.md) status groups.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `NATURES_STEP_AURA_DRYAD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `NATURES_STEP_AURA_DRYAD`
+[Stack ID](../core-rules/conditions.md): `NATURES_STEP_AURA_DRYAD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Condition: Resistant to Poison Damage (Nature's Step)
 
-**[Resistant to Poison Damage](https://bg3.wiki/wiki/Resistant_to_Poison_Damage_(Nature%27s_Step))**
+**[Resistant to Poison Damage](resistant-to-poison-damage-natures-step.md)**
 
 Radius: 4 m (13 ft)
 
@@ -47,4 +47,4 @@ Radius: 4 m (13 ft)
 
 ## Sources of Nature's Step
 
-- [Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step)
+- [Nature's Step](../features/passive/natures-step.md)

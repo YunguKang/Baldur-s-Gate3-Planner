@@ -33,8 +33,8 @@ UID
 
 `HAV_SHIELDSHADOWBURN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAV_SHIELDSHADOWBURN`
+[Stack ID](../core-rules/conditions.md): `HAV_SHIELDSHADOWBURN`
 
 ## Notes
 
-- Deals 2d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage to undead creatures if they come too close to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) barriers when defending [Shadow Crossing](https://bg3.wiki/wiki/Shadow_Crossing).
+- Deals 2d4 [Radiant](../core-rules/damage-types/radiant.md) damage to undead creatures if they come too close to [Last Light Inn](../locations/last-light-inn.md) barriers when defending [Shadow Crossing](../world/shadow-crossing.md).

@@ -53,8 +53,8 @@ UID
 ## Sources of Mental Fatigue
 
 - [Braindrain Cape](../equipment/cloaks/braindrain-cape.md)
-- [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves)
+- [Braindrain Gloves](../equipment/handwear/braindrain-gloves.md)
 - [Ring of Mental Inhibition](../equipment/rings/ring-of-mental-inhibition.md)
-- [Mental Debilitation](https://bg3.wiki/wiki/Mental_Debilitation)
+- [Mental Debilitation](../features/passive/mental-debilitation.md)
 - [Mental Inhibition](../features/passive/mental-inhibition.md)
-- [Mental Interference](https://bg3.wiki/wiki/Mental_Interference)
+- [Mental Interference](../features/passive/mental-interference.md)

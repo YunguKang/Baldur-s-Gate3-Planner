@@ -23,7 +23,7 @@ uids:
 
 **Mother's Loathing**
 
-- Gains [Bite](https://bg3.wiki/wiki/Bite_(Mother%27s_Loathing)) until next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Gains [Bite](../features/actions/bite-mothers-loathing.md) until next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Grants:
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Mother%27s_Loathing)) (Action)**: Bite a target. (Recharge: Once per turn.)
+- **[Bite](../features/actions/bite-mothers-loathing.md) (Action)**: Bite a target. (Recharge: Once per turn.)
 
 ## Sources of Mother's Loathing
 
-- [A Mother's Loathing](https://bg3.wiki/wiki/A_Mother%27s_Loathing)
+- [A Mother's Loathing](../items/consumables/a-mothers-loathing.md)

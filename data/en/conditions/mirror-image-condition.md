@@ -25,7 +25,7 @@ uids:
 
 **Mirror Image**
 
-- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears.
+- The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears.
 
 ## Technical details
 
@@ -33,19 +33,19 @@ UID
 
 `MIRROR_IMAGE_1`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MIRROR_IMAGE_1`
+[Stack ID](../core-rules/conditions.md): `MIRROR_IMAGE_1`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Mirror Image
 
-- [Scroll of Mirror Image](https://bg3.wiki/wiki/Scroll_of_Mirror_Image)
-- [Magic Allergy: Chaotic Offence](https://bg3.wiki/wiki/Magic_Allergy:_Chaotic_Offence)
-- [Mirror Image](https://bg3.wiki/wiki/Mirror_Image)
+- [Scroll of Mirror Image](../items/consumables/scroll-of-mirror-image.md)
+- [Magic Allergy: Chaotic Offence](../features/actions/magic-allergy-chaotic-offence.md)
+- [Mirror Image](../spells/level-2/mirror-image.md)
 
 ## Creatures with Mirror Image
 
-- [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter)
+- [Pactsplitter](../creatures/pactsplitter.md)
 
 ## Conditions with the same stack ID
 
@@ -59,9 +59,9 @@ MIRROR_IMAGE_1
 
 | Condition | Effects |
 |---|---|
-| [Absorbed Essence: Sendai](https://bg3.wiki/wiki/Absorbed_Essence:_Sendai) | • Sarevok's [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 6. |
-| Mirror Image | • The mirror image distracts attackers, increasing the spellcaster's [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3. When the caster successfully evades an attack, one of the images disappears. |
+| [Absorbed Essence: Sendai](absorbed-essence-sendai.md) | • Sarevok's [Armour Class](../core-rules/armour-class.md) is increased by 6. |
+| Mirror Image | • The mirror image distracts attackers, increasing the spellcaster's [Armour Class](../core-rules/armour-class.md) by 3. When the caster successfully evades an attack, one of the images disappears. |
 
 ## Brief preview
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
+[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.

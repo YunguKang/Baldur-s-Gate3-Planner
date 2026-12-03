@@ -25,7 +25,7 @@ uids:
 **Shield of Screams**
 
 - Protected by the screams of his enemies.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3, and attackers take 2d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage when they hit [Nere](https://bg3.wiki/wiki/Nere) with a melee attack.
+- [Armour Class](../core-rules/armour-class.md) increased by 3, and attackers take 2d6 [Psychic](../core-rules/damage-types/psychic.md) damage when they hit [Nere](../creatures/nere.md) with a melee attack.
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 `UND_NERE_SHIELDOFSCREAMS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `UND_NERE_SHIELDOFSCREAMS`
+[Stack ID](../core-rules/conditions.md): `UND_NERE_SHIELDOFSCREAMS`
 
 ## Sources of Shield of Screams
 
-- [Shield of Screams](https://bg3.wiki/wiki/Shield_of_Screams)
+- [Shield of Screams](../spells/level-3/shield-of-screams.md)

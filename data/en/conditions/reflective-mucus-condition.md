@@ -24,7 +24,7 @@ uids:
 
 **Reflective Mucus**
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 2, and reflects the first projectile flying towards it back at the attacker, after which the mucus is removed.
+- [Armour Class](../core-rules/armour-class.md) is increased by 2, and reflects the first projectile flying towards it back at the attacker, after which the mucus is removed.
 
 ## Technical details
 
@@ -32,16 +32,16 @@ UID
 
 `FROG_REFLECTIVEMUCUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `FROG_REFLECTIVEMUCUS`
+[Stack ID](../core-rules/conditions.md): `FROG_REFLECTIVEMUCUS`
 
 ## Sources of Reflective Mucus
 
-- [Reflective Mucus](https://bg3.wiki/wiki/Reflective_Mucus)
+- [Reflective Mucus](../features/actions/reflective-mucus.md)
 
 ## Creatures with Reflective Mucus
 
-- [Addled Frog](https://bg3.wiki/wiki/Addled_Frog)
+- [Addled Frog](../creatures/addled-frog.md)
 
 ## Brief preview
 
-[Armour Class](https://bg3.wiki/wiki/Armour_Class) +2, reflects the first projectile back to the attacker and the mucus is removed.
+[Armour Class](../core-rules/armour-class.md) +2, reflects the first projectile back to the attacker and the mucus is removed.

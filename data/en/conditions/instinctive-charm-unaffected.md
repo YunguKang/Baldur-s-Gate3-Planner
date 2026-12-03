@@ -25,7 +25,7 @@ uids:
 
 **Instinctive Charm: Unaffected**
 
-- Cannot be affected by [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm) until after a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Cannot be affected by [Instinctive Charm](../features/passive/instinctive-charm.md) until after a [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -33,7 +33,7 @@ UID
 
 `INSTINCTIVE_CHARM_UNTARGETABLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INSTINCTIVE_CHARM_UNTARGETABLE`
+[Stack ID](../core-rules/conditions.md): `INSTINCTIVE_CHARM_UNTARGETABLE`
 
 ## Bugs
 
@@ -41,4 +41,4 @@ UID
 
 ## Sources of Instinctive Charm: Unaffected
 
-- [Instinctive Charm](https://bg3.wiki/wiki/Instinctive_Charm)
+- [Instinctive Charm](../features/passive/instinctive-charm.md)

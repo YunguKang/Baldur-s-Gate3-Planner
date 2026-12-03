@@ -31,12 +31,12 @@ UID
 
 `LOW_HOH_ALARMED`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Notes
 
-- Gained by [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) on discovering intruders in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+- Gained by [Eternal Debtors](../creatures/eternal-debtor.md) on discovering intruders in the [House of Hope](../locations/house-of-hope.md).
 
 ## Creatures with Alarmed Debtor
 
-- [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor)
+- [Eternal Debtor](../creatures/eternal-debtor.md)

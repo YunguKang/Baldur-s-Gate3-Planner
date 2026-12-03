@@ -34,6 +34,6 @@ UID
 
 `LOW_CAZADORSPALACE_PRISONERSCURSE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
+[Status groups](../core-rules/status-groups.md): [SG_Cursed](https://bg3.wiki/wiki/SG_Cursed)
 
 [More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)

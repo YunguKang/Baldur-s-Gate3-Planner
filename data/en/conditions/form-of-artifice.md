@@ -24,7 +24,7 @@ uids:
 
 **Form of Artifice**
 
-- Your constructed form grants you [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [resistance](https://bg3.wiki/wiki/Resistance) to [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+- Your constructed form grants you [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [resistance](../core-rules/resistances.md) to [Lightning](../core-rules/damage-types/lightning.md) damage.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_CONSTRUCT_MODE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_CONSTRUCT_MODE`
+[Stack ID](../core-rules/conditions.md): `MAG_CONSTRUCT_MODE`
 
 ## Grants:
 
-- **[Dismiss Construct Mode](https://bg3.wiki/wiki/Dismiss_Construct_Mode) (Bonus Action)**: Return to normal state.
+- **[Dismiss Construct Mode](../features/actions/dismiss-construct-mode.md) (Bonus Action)**: Return to normal state.
 
 ## Sources of Form of Artifice
 
-- [Circuitry Interface](https://bg3.wiki/wiki/Circuitry_Interface)
+- [Circuitry Interface](../features/actions/circuitry-interface.md)

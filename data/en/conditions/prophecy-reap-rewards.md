@@ -23,7 +23,7 @@ uids:
 
 **Prophecy: Reap Rewards**
 
-- Dealing the killing blow to an enemy will result in a new [Portent Die](https://bg3.wiki/wiki/Portent).
+- Dealing the killing blow to an enemy will result in a new [Portent Die](../features/passive/portent.md).
 
 ## Technical details
 
@@ -33,9 +33,9 @@ UID
 
 ## Notes
 
-- This is one of the randomly selected prophecies to fulfill from [Expert Divination](https://bg3.wiki/wiki/Expert_Divination).
-- Eliminating enemies via abilities like [Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak) and [Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) will not fulfill this prophecy.
+- This is one of the randomly selected prophecies to fulfill from [Expert Divination](../features/passive/expert-divination.md).
+- Eliminating enemies via abilities like [Cull the Weak](../features/illithid-powers/cull-the-weak.md) and [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) will not fulfill this prophecy.
 
 ## Sources of Prophecy: Reap Rewards
 
-- [Expert Divination](https://bg3.wiki/wiki/Expert_Divination)
+- [Expert Divination](../features/passive/expert-divination.md)

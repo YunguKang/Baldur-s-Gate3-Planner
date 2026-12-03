@@ -34,7 +34,7 @@ UID
 
 `LOW_BHAALTEMPLE_RITUALCHANNEL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_BHAALTEMPLE_RITUALCHANNEL`
+[Stack ID](../core-rules/conditions.md): `LOW_BHAALTEMPLE_RITUALCHANNEL`
 
 ## Conditions with the same stack ID
 
@@ -49,4 +49,4 @@ LOW_BHAALTEMPLE_RITUALCHANNEL
 | Condition | Effects |
 |---|---|
 | Bloody Favour | • Bhaal's Chosen will be granted a profane boon at the start of every turn. |
-| [Ritual Chant: Bhaal's Power Word Kill](https://bg3.wiki/wiki/Ritual_Chant:_Bhaal%27s_Power_Word_Kill) | • As part of the challenge to enter the temple, the [Farslayer](https://bg3.wiki/wiki/Ghislev) has begun chanting. It can cast [Bhaal's Power Word Kill](https://bg3.wiki/wiki/Bhaal%27s_Power_Word_Kill_Ritual) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict. |
+| [Ritual Chant: Bhaal's Power Word Kill](ritual-chant-bhaals-power-word-kill.md) | • As part of the challenge to enter the temple, the [Farslayer](../creatures/ghislev.md) has begun chanting. It can cast [Bhaal's Power Word Kill](../features/actions/bhaals-power-word-kill-ritual.md) once its profane ritual ends. Exiting the Farslayer's chanting range of 55 m (183 ft) makes its enemies invulnerable to the effect. Slaying the Farslayer stops the ritual and wins the conflict. |

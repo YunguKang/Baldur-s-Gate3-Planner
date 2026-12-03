@@ -32,9 +32,9 @@ UID
 
 `SWARM_RAVEN`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SWARM_RAVEN`
+[Stack ID](../core-rules/conditions.md): `SWARM_RAVEN`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md)
 
 ## Notes
 
@@ -42,4 +42,4 @@ UID
 
 ## Sources of On Black Wings
 
-- [On Black Wings](https://bg3.wiki/wiki/On_Black_Wings)
+- [On Black Wings](../features/actions/on-black-wings.md)

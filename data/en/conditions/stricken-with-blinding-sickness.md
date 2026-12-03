@@ -24,9 +24,9 @@ uids:
 
 **Stricken With Blinding Sickness**
 
-- Fingernails of searing pain dig into the affected entity's eyes. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), and is also [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
+- Fingernails of searing pain dig into the affected entity's eyes. It has [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md), and is also [Blinded](blinded.md).
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group)), [Diseased](https://bg3.wiki/wiki/Diseased_(status_group))
+[Blinded](technical/blinded-status-group.md), [Diseased](technical/diseased-status-group.md)
 
 ## Technical details
 
@@ -34,12 +34,12 @@ UID
 
 `CONTAGION_BLINDING_SICKNESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTAGION_BLINDING_SICKNESS`
+[Stack ID](../core-rules/conditions.md): `CONTAGION_BLINDING_SICKNESS`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Disease](https://bg3.wiki/wiki/SG_Disease)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Stricken With Blinding Sickness
 
-- [Contagion Poisoned: Stage 3](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_3_(Blinding_Sickness))
+- [Contagion Poisoned: Stage 3](contagion-poisoned-stage-3-blinding-sickness.md)

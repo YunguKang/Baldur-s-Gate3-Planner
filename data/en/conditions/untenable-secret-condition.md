@@ -23,7 +23,7 @@ uids:
 
 **Untenable Secret**
 
-- Ravaged by a monstrous secret. Affected entity must cast [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret) on an ally or suffer debilitating [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- Ravaged by a monstrous secret. Affected entity must cast [Share Untenable Secret](../spells/level-4/share-untenable-secret.md) on an ally or suffer debilitating [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 ## Technical details
 
@@ -31,29 +31,29 @@ UID
 
 `SHA_JUSTICIAR_UNTENABLESECRET`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Grants:
 
-- **[Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret) (Bonus Action)**: Share a secret with an ally to prevent the damage caused by [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret). The ally must pass a Wisdom [Saving throw](https://bg3.wiki/wiki/Saving_throw) or is forced to pass on the secret to another ally.
+- **[Share Untenable Secret](../spells/level-4/share-untenable-secret.md) (Bonus Action)**: Share a secret with an ally to prevent the damage caused by [Untenable Secret](../spells/level-4/untenable-secret.md). The ally must pass a Wisdom [Saving throw](../core-rules/saving-throws.md) or is forced to pass on the secret to another ally.
 
 ## Condition: Untenable Secret: Effect
 
-**[Untenable Secret: Effect](https://bg3.wiki/wiki/Untenable_Secret:_Effect)**
+**[Untenable Secret: Effect](untenable-secret-effect.md)**
 
 Duration: Permanent
 
-- Affected entity is suffering as they hold an [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret) behind their lips.
+- Affected entity is suffering as they hold an [Untenable Secret](../spells/level-4/untenable-secret.md) behind their lips.
 
 ## Notes
 
-- The condition deals 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) damage at the start of each turn of the creature that inflicted the condition.
+- The condition deals 3d8 [Psychic](../core-rules/damage-types/psychic.md) damage at the start of each turn of the creature that inflicted the condition.
 
 ## Sources of Untenable Secret
 
-- [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret)
-- [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret)
+- [Share Untenable Secret](../spells/level-4/share-untenable-secret.md)
+- [Untenable Secret](../spells/level-4/untenable-secret.md)

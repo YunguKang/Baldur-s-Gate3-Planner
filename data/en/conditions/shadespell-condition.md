@@ -24,7 +24,7 @@ uids:
 
 **Shadespell**
 
-- As long as it remains obscured, the affected entity has +1 to spell save [DC](https://bg3.wiki/wiki/Difficulty_Class).
+- As long as it remains obscured, the affected entity has +1 to spell save [DC](../core-rules/dice-rolls.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `MAG_SHADOW_OBSCURITY_SPELL_DC`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_SHADOW_OBSCURITY_SPELL_DC`
+[Stack ID](../core-rules/conditions.md): `MAG_SHADOW_OBSCURITY_SPELL_DC`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Shadespell
 
-- [Shadespell](https://bg3.wiki/wiki/Shadespell)
+- [Shadespell](../features/passive/shadespell.md)

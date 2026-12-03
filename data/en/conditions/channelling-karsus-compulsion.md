@@ -24,8 +24,8 @@ uids:
 
 **Channelling Karsus' Compulsion**
 
-- Affected entity is focussing all their magic and effort on casting [Karsus' Compulsion](https://bg3.wiki/wiki/Karsus%27_Compulsion) until their next turn.
-- Becoming [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)), [Stunned](https://bg3.wiki/wiki/Stunned), [Polymorphed](https://bg3.wiki/wiki/Polymorphed), or [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) ends the spell.
+- Affected entity is focussing all their magic and effort on casting [Karsus' Compulsion](../spells/level-9/karsus-compulsion.md) until their next turn.
+- Becoming [Incapacitated](incapacitated-condition.md), [Stunned](stunned.md), [Polymorphed](polymorphed.md), or [Knocked Out](knocked-out.md) ends the spell.
 
 ## Technical details
 
@@ -33,10 +33,10 @@ UID
 
 `END_KARSUSCOMPULSION_CHANNEL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `Target_END_Mindflayer_CrownDomination`
+[Stack ID](../core-rules/conditions.md): `Target_END_Mindflayer_CrownDomination`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Channelling Karsus' Compulsion
 
-- [Karsus' Compulsion](https://bg3.wiki/wiki/Karsus%27_Compulsion)
+- [Karsus' Compulsion](../spells/level-9/karsus-compulsion.md)

@@ -24,7 +24,7 @@ uids:
 
 **Controlled**
 
-- This [undead](https://bg3.wiki/wiki/Undead) is under the control of a [Paladin](https://bg3.wiki/wiki/Paladin). It will follow the Paladin and attack their enemies.
+- This [undead](../races/undead.md) is under the control of a [Paladin](../classes/paladin.md). It will follow the Paladin and attack their enemies.
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `CONTROL_UNDEAD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `CONTROL_UNDEAD`
+[Stack ID](../core-rules/conditions.md): `CONTROL_UNDEAD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Dominated](https://bg3.wiki/wiki/SG_Dominated)
+[Status groups](../core-rules/status-groups.md): [SG_Dominated](technical/sg-dominated.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Controlled
 
-- [Control Undead](https://bg3.wiki/wiki/Control_Undead)
+- [Control Undead](../features/actions/control-undead.md)

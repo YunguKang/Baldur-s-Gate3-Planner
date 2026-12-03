@@ -23,11 +23,11 @@ uids:
 
 # Legendary Action: Spectral Aspect (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Spectral Aspect**
 
-- Balthazar can adopt his [Spectral Aspect](https://bg3.wiki/wiki/Spectral_Aspect_(condition)) after being struck.
+- Balthazar can adopt his [Spectral Aspect](spectral-aspect-condition.md) after being struck.
 
 ## Technical details
 
@@ -35,16 +35,16 @@ UID
 
 `LEGENDARYACTION_SHA_NECROMANCER_SPECTRALFORM`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LEGENDARYACTION_SHA_NECROMANCER_SPECTRALFORM`
+[Stack ID](../core-rules/conditions.md): `LEGENDARYACTION_SHA_NECROMANCER_SPECTRALFORM`
 
 ## Sources of Legendary Action: Spectral Aspect
 
-- [Legendary Action: Spectral Aspect](https://bg3.wiki/wiki/Legendary_Action:_Spectral_Aspect)
+- [Legendary Action: Spectral Aspect](../features/passive/legendary-action-spectral-aspect.md)
 
 ## Creatures with Legendary Action: Spectral Aspect
 
-- [Balthazar](https://bg3.wiki/wiki/Balthazar)
+- [Balthazar](../creatures/balthazar.md)
 
 ## Brief preview
 
-Balthazar can adopt his [Spectral Aspect](https://bg3.wiki/wiki/Spectral_Aspect_(condition)) after being struck.
+Balthazar can adopt his [Spectral Aspect](spectral-aspect-condition.md) after being struck.

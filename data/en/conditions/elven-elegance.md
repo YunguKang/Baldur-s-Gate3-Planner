@@ -24,14 +24,14 @@ uids:
 
 **Elven Elegance**
 
-- Noble elven arcana grants the affected entity an additional 10 m (33 ft) movement speed, [Superior Darkvision](https://bg3.wiki/wiki/Superior_Darkvision), and can't be [Charmed](https://bg3.wiki/wiki/Charmed) until its next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Noble elven arcana grants the affected entity an additional 10 m (33 ft) movement speed, [Superior Darkvision](../features/passive/superior-darkvision.md), and can't be [Charmed](charmed.md) until its next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_ELF`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_ELF`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Elven Elegance
 
-- [Elixir of Elven Elegance](https://bg3.wiki/wiki/Elixir_of_Elven_Elegance)
+- [Elixir of Elven Elegance](../items/consumables/elixir-of-elven-elegance.md)

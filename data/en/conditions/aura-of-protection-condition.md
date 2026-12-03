@@ -25,7 +25,7 @@ uids:
 
 **Aura of Protection**
 
-- Gains a bonus to [saving throws](https://bg3.wiki/wiki/Saving_throw) equal to the [charisma modifier](https://bg3.wiki/wiki/Charisma) of the creature emanating the aura.
+- Gains a bonus to [saving throws](../core-rules/saving-throws.md) equal to the [charisma modifier](../core-rules/abilities/charisma.md) of the creature emanating the aura.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `AURA_OF_PROTECTION_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_PROTECTION`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_PROTECTION`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Aura of Protection
 
-- [Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection_(aura))
+- [Aura of Protection](aura-of-protection-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -57,9 +57,9 @@ AURA_OF_PROTECTION
 
 | Condition | Effects |
 |---|---|
-| [Aura of Protection](https://bg3.wiki/wiki/Aura_of_Protection_(aura)) | • The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw). |
-| Aura of Protection | • Gains a bonus to [saving throws](https://bg3.wiki/wiki/Saving_throw) equal to the [charisma modifier](https://bg3.wiki/wiki/Charisma) of the creature emanating the aura. |
+| [Aura of Protection](aura-of-protection-aura.md) | • The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md). |
+| Aura of Protection | • Gains a bonus to [saving throws](../core-rules/saving-throws.md) equal to the [charisma modifier](../core-rules/abilities/charisma.md) of the creature emanating the aura. |
 
 ## Brief preview
 
-Gains a bonus to [saving throws](https://bg3.wiki/wiki/Saving_throw) equal to the [charisma modifier](https://bg3.wiki/wiki/Charisma) of the creature emanating the aura.
+Gains a bonus to [saving throws](../core-rules/saving-throws.md) equal to the [charisma modifier](../core-rules/abilities/charisma.md) of the creature emanating the aura.

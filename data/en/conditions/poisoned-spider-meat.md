@@ -23,15 +23,15 @@ uids:
 
 # Poisoned (Spider Meat)
 
-> This article is about the condition granted by licking the [spider meat](https://bg3.wiki/wiki/Spider_meat) in Act Two. For the generic poison condition, see [Poisoned](https://bg3.wiki/wiki/Poisoned). For other uses, see [Poisoned (disambiguation)](https://bg3.wiki/wiki/Poisoned_(disambiguation)).
+> This article is about the condition granted by licking the [spider meat](../meta/spider-meat.md) in Act Two. For the generic poison condition, see [Poisoned](poisoned.md). For other uses, see [Poisoned (disambiguation)](../disambiguation/poisoned-disambiguation.md).
 
 **Poisoned**
 
-- Deals 3d6 [Poison](https://bg3.wiki/wiki/Poison) per turn
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).
-- At the beginning of the turn, makes a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end the condition on success.
+- Deals 3d6 [Poison](../core-rules/damage-types/poison.md) per turn
+- Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
+- At the beginning of the turn, makes a [DC](../core-rules/dice-rolls.md) 13 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to end the condition on success.
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
@@ -39,17 +39,17 @@ UID
 
 `SHA_SPIDERMEAT_POISONED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `POTION_OF_POISON`
+[Stack ID](../core-rules/conditions.md): `POTION_OF_POISON`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Poisoned
 
-- [Spider meat](https://bg3.wiki/wiki/Spider_meat)
+- [Spider meat](../meta/spider-meat.md)
 
 ## Conditions with the same stack ID
 
@@ -63,5 +63,5 @@ POTION_OF_POISON
 
 | Condition | Effects |
 |---|---|
-| Poisoned | • Deals 3d6 [Poison](https://bg3.wiki/wiki/Poison) per turn<br>• Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks).<br>• At the beginning of the turn, makes a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end the condition on success. |
-| [Poisoned](https://bg3.wiki/wiki/Poisoned_(Suspicious_Poison)) | • Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Checks). |
+| Poisoned | • Deals 3d6 [Poison](../core-rules/damage-types/poison.md) per turn<br>• Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).<br>• At the beginning of the turn, makes a [DC](../core-rules/dice-rolls.md) 13 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) to end the condition on success. |
+| [Poisoned](poisoned-suspicious-poison.md) | • Suffers [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md). |

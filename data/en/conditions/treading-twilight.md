@@ -24,14 +24,14 @@ uids:
 
 **Treading Twilight**
 
-- While remaining obscured, affected entity has a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+- While remaining obscured, affected entity has a +1 bonus to [Armour Class](../core-rules/armour-class.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_HARPERS_TWILIGHT_HIDE`
+[Stack ID](../core-rules/conditions.md): `MAG_HARPERS_TWILIGHT_HIDE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Treading Twilight
 
-- [Treader by Twilight](https://bg3.wiki/wiki/Treader_by_Twilight)
+- [Treader by Twilight](../features/passive/treader-by-twilight.md)

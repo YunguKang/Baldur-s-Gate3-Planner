@@ -24,7 +24,7 @@ uids:
 
 **Protection from Energy: Cold**
 
-- Has [Resistance](https://bg3.wiki/wiki/Damage_Types#Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage
+- Has [Resistance](../core-rules/damage.md) to [Cold](../core-rules/damage-types/cold.md) damage
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `PROTECTION_FROM_ENERGY_COLD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `PROTECTION_FROM_ENERGY_COLD`
+[Stack ID](../core-rules/conditions.md): `PROTECTION_FROM_ENERGY_COLD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Protection from Energy: Cold
 
-- [Protection from Energy: Cold](https://bg3.wiki/wiki/Protection_from_Energy:_Cold)
+- [Protection from Energy: Cold](../spells/level-3/protection-from-energy-cold.md)

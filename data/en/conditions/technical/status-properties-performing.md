@@ -21,16 +21,16 @@ wiki_categories:
 
 | Condition | Effects |
 |---|---|
-| [Divine Performance: Ale of Balduran](https://bg3.wiki/wiki/Divine_Performance:_Ale_of_Balduran) | • Playing a pretty song, reminiscent of days spent in a tavern. |
-| [Divine Performance: Bard Dance](https://bg3.wiki/wiki/Divine_Performance:_Bard_Dance) | • Playing a lively song that encourages dancing. |
-| [Divine Performance: Endless Spring](https://bg3.wiki/wiki/Divine_Performance:_Endless_Spring) | • Playing a new composition that tantalises the ears and reaches the soul. |
-| [Divine Performance: New Light](https://bg3.wiki/wiki/Divine_Performance:_New_Light) | • Playing a thoughtful song, a reminder that even in darkness, light can shine through. |
-| [Divine Performance: Streets and Faces](https://bg3.wiki/wiki/Divine_Performance:_Streets_and_Faces) | • Playing a rich and warm song, a reminder of bustling streets. |
-| [Divine Performance: We Live Another Day](https://bg3.wiki/wiki/Divine_Performance:_We_Live_Another_Day) | • Playing a nostalgic and gentle song, evoking fond memories of time on the road. |
-| [Performing 'Bard Dance'](https://bg3.wiki/wiki/Performing_'Bard_Dance') | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Of Divinity and Sin'](https://bg3.wiki/wiki/Performing_'Of_Divinity_and_Sin') | • Playing a mysterious tune. Perform the same song nearby to join in. |
-| [Performing 'Old Time Battles'](https://bg3.wiki/wiki/Performing_'Old_Time_Battles') | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'Sing for Me'](https://bg3.wiki/wiki/Performing_'Sing_for_Me') | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Power'](https://bg3.wiki/wiki/Performing_'The_Power') | • Playing a tune. Perform the same song nearby to join in. |
-| [Performing 'The Queen's High Seas'](https://bg3.wiki/wiki/Performing_'The_Queen's_High_Seas') | • Playing a tune. Perform the same song nearby to join in. |
-| [Poor Performance](https://bg3.wiki/wiki/Poor_Performance) | • Maybe you'd better stop, before anyone starts throwing rocks. |
+| [Divine Performance: Ale of Balduran](../divine-performance-ale-of-balduran.md) | • Playing a pretty song, reminiscent of days spent in a tavern. |
+| [Divine Performance: Bard Dance](../divine-performance-bard-dance.md) | • Playing a lively song that encourages dancing. |
+| [Divine Performance: Endless Spring](../divine-performance-endless-spring.md) | • Playing a new composition that tantalises the ears and reaches the soul. |
+| [Divine Performance: New Light](../divine-performance-new-light.md) | • Playing a thoughtful song, a reminder that even in darkness, light can shine through. |
+| [Divine Performance: Streets and Faces](../divine-performance-streets-and-faces.md) | • Playing a rich and warm song, a reminder of bustling streets. |
+| [Divine Performance: We Live Another Day](../divine-performance-we-live-another-day.md) | • Playing a nostalgic and gentle song, evoking fond memories of time on the road. |
+| [Performing 'Bard Dance'](../performing-bard-dance.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Of Divinity and Sin'](../performing-of-divinity-and-sin.md) | • Playing a mysterious tune. Perform the same song nearby to join in. |
+| [Performing 'Old Time Battles'](../performing-old-time-battles.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'Sing for Me'](../performing-sing-for-me.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Power'](../performing-the-power.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Performing 'The Queen's High Seas'](../performing-the-queens-high-seas.md) | • Playing a tune. Perform the same song nearby to join in. |
+| [Poor Performance](../poor-performance.md) | • Maybe you'd better stop, before anyone starts throwing rocks. |

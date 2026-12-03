@@ -24,7 +24,7 @@ uids:
 
 **Hoots' Hooch: Size Instability**
 
-- [Reduce](https://bg3.wiki/wiki/Reduced_(Size_Instability)) and [Enlarge](https://bg3.wiki/wiki/Enlarged_(Size_Instability)) each turn.
+- [Reduce](reduced-size-instability.md) and [Enlarge](enlarged-size-instability.md) each turn.
 
 ## Technical details
 
@@ -32,23 +32,23 @@ UID
 
 `WYR_POTENTDRINK_SIZECHANGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_POTENTDRINK_SIZECHANGE`
+[Stack ID](../core-rules/conditions.md): `WYR_POTENTDRINK_SIZECHANGE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Condition: Enlarged (Size Instability)
 
-**[Enlarged](https://bg3.wiki/wiki/Enlarged_(Size_Instability))**
+**[Enlarged](enlarged-size-instability.md)**
 
 Duration: 1 turn
 
-- [Size](https://bg3.wiki/wiki/Size) is increased.
-- Weapon attacks deal **1d4** more damage. Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Size](../core-rules/creature-size.md) is increased.
+- Weapon attacks deal **1d4** more damage. Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Notes
 
-- After [Enlarged](https://bg3.wiki/wiki/Enlarged_(Size_Instability)) runs out, [Reduced](https://bg3.wiki/wiki/Reduced_(Size_Instability)) is applied for 1 turn, after which Enlarged is applied again in a cyclical fashion until the duration of Size Instability runs out.
+- After [Enlarged](enlarged-size-instability.md) runs out, [Reduced](reduced-size-instability.md) is applied for 1 turn, after which Enlarged is applied again in a cyclical fashion until the duration of Size Instability runs out.
 
 ## Sources of Hoots' Hooch: Size Instability
 
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)

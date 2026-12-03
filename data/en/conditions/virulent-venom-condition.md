@@ -24,12 +24,12 @@ uids:
 
 **Virulent Venom**
 
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [Vulnerable](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_POISON_POISON_LETHALITY`
+[Stack ID](../core-rules/conditions.md): `MAG_POISON_POISON_LETHALITY`
 
 ## Sources of Virulent Venom
 
-- [Virulent Venom](https://bg3.wiki/wiki/Virulent_Venom)
+- [Virulent Venom](../features/actions/virulent-venom.md)

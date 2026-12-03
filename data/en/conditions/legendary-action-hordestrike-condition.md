@@ -24,11 +24,11 @@ uids:
 
 # Legendary Action: Hordestrike (condition)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 **Legendary Action: Hordestrike**
 
-- Ketheric can [Hordestrike](https://bg3.wiki/wiki/Hordestrike) a foe when it is attacked by a minion under [Deadly Orders](https://bg3.wiki/wiki/Deadly_Orders_(condition))
+- Ketheric can [Hordestrike](../spells/level-4/hordestrike.md) a foe when it is attacked by a minion under [Deadly Orders](deadly-orders-condition.md)
 
 ## Technical details
 
@@ -40,15 +40,15 @@ UID
 
 Hordestrike
 
-Launch a spectral hammer that inflicts [Bane](https://bg3.wiki/wiki/Bane_(condition)) and deals 4d8 [Force](https://bg3.wiki/wiki/Force) when your minions attack on your command.
+Launch a spectral hammer that inflicts [Bane](bane-condition.md) and deals 4d8 [Force](../core-rules/damage-types/force.md) when your minions attack on your command.
 
 - Recharge: Per turn
 - UID `Interrupt_MOO_Ketheric_GeneralsWrath`
 
 ## Sources of Legendary Action: Hordestrike
 
-- [Legendary Action: Hordestrike](https://bg3.wiki/wiki/Legendary_Action:_Hordestrike)
+- [Legendary Action: Hordestrike](../features/passive/legendary-action-hordestrike.md)
 
 ## Creatures with Legendary Action: Hordestrike
 
-- [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+- [Ketheric Thorm](../creatures/ketheric-thorm.md)

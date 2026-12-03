@@ -24,7 +24,7 @@ uids:
 
 **Rampage**
 
-- When a gnoll Downs a creature with a melee attack on its turn, it regains 1 bonus action and half of its [movement speed](https://bg3.wiki/wiki/Movement_speed).
+- When a gnoll Downs a creature with a melee attack on its turn, it regains 1 bonus action and half of its [movement speed](../core-rules/resources.md).
 
 ## Technical details
 
@@ -32,8 +32,8 @@ UID
 
 `GNOLL_RAMPAGE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_RAMPAGE`
+[Stack ID](../core-rules/conditions.md): `GNOLL_RAMPAGE`
 
 ## Sources of Rampage
 
-- [Rampage](https://bg3.wiki/wiki/Rampage)
+- [Rampage](../features/passive/rampage.md)

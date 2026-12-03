@@ -25,7 +25,7 @@ uids:
 
 **Bladesong Healing Charge**
 
-- A charge that increases how much you heal yourself and your allies by 1d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) when using [Bladesong Climax](https://bg3.wiki/wiki/Bladesong_Climax).
+- A charge that increases how much you heal yourself and your allies by 1d6 [Hit Points](../core-rules/hit-points.md) when using [Bladesong Climax](../features/actions/bladesong-climax.md).
 - You can accumulate these charges by attacking with weapons.
 
 ## Technical details
@@ -34,14 +34,14 @@ UID
 
 `BLADESONG_HEALING_CHARGE`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): add to duration
+[If already applied](../core-rules/conditions.md): add to duration
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [FreezeDuration](https://bg3.wiki/wiki/Status_properties/FreezeDuration)
+[More properties](../core-rules/conditions.md): [FreezeDuration](technical/status-properties-freezeduration.md)
 
 ## Bugs
 
-- A charge is not granted when attacking with an equipped [Flame Blade](https://bg3.wiki/wiki/Flame_Blade), unless it has been summoned by a [Mephistopheles Tiefling](https://bg3.wiki/wiki/Mephistopheles_Tiefling).
+- A charge is not granted when attacking with an equipped [Flame Blade](../spells/level-2/flame-blade.md), unless it has been summoned by a [Mephistopheles Tiefling](../races/tiefling.md).
 
 ## Sources of Bladesong Healing Charge
 
-- [Bladesong](https://bg3.wiki/wiki/Bladesong)
+- [Bladesong](../features/actions/bladesong.md)

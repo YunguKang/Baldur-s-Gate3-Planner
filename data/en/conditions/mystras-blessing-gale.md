@@ -31,13 +31,13 @@ UID
 
 `ORI_GALE_MYSTRABLESSING_2`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Mystra's Blessing
 
-- Origin [Gale](https://bg3.wiki/wiki/Gale) can choose to cleanse the Shadow Weave after defeating [Malus Thorm](../creatures/malus-thorm.md), [Gerringothe Thorm](../creatures/gerringothe-thorm.md) or [Thisobald Thorm](../creatures/thisobald-thorm.md)
+- Origin [Gale](../creatures/gale.md) can choose to cleanse the Shadow Weave after defeating [Malus Thorm](../creatures/malus-thorm.md), [Gerringothe Thorm](../creatures/gerringothe-thorm.md) or [Thisobald Thorm](../creatures/thisobald-thorm.md)
 
 ## Notes
 
 - This condition can only be acquired once, and lasts until long rest.
-- Incompatible with the passive [Consumed Shadow Weave](../features/passive/consumed-shadow-weave.md) and crafting the [Shadow Lantern](../equipment/weapons/shadow-lantern.md) during [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar's_Experiment) – see `ORI_GALE_MYSTRABLESSING_2` in `Script.GustavDev.Act2_ORI_Gale`
+- Incompatible with the passive [Consumed Shadow Weave](../features/passive/consumed-shadow-weave.md) and crafting the [Shadow Lantern](../equipment/weapons/shadow-lantern.md) during [Balthazar's Experiment](../quests/balthazars-experiment.md) – see `ORI_GALE_MYSTRABLESSING_2` in `Script.GustavDev.Act2_ORI_Gale`

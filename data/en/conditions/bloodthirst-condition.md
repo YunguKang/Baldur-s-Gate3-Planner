@@ -22,11 +22,11 @@ uids:
 
 # Bloodthirst (condition)
 
-> For the legendary dagger, see [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst).
+> For the legendary dagger, see [Bloodthirst](../equipment/weapons/bloodthirst.md).
 
 **Bloodthirst**
 
-- Gains [Bite](https://bg3.wiki/wiki/Bite_(Gnoll)) as a bonus action.
+- Gains [Bite](../features/actions/bite-gnoll.md) as a bonus action.
 
 ## Technical details
 
@@ -34,14 +34,14 @@ UID
 
 `GNOLL_AURABLOODTHIRST`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `GNOLL_AURABLOODTHIRST`
+[Stack ID](../core-rules/conditions.md): `GNOLL_AURABLOODTHIRST`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Grants:
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Gnoll)) (Action)**: Bite a target.
+- **[Bite](../features/actions/bite-gnoll.md) (Action)**: Bite a target.
 
 ## Sources of Bloodthirst
 
-- [Aura of Bloodthirst](https://bg3.wiki/wiki/Aura_of_Bloodthirst)
+- [Aura of Bloodthirst](aura-of-bloodthirst.md)

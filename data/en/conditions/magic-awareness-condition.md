@@ -26,7 +26,7 @@ uids:
 
 **Magic Awareness**
 
-- The barbarian and all creatures within 3 m (10 ft) add a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- The barbarian and all creatures within 3 m (10 ft) add a 1d4 bonus to [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -34,20 +34,20 @@ UID
 
 `MAGIC_AWARENESS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAGIC_AWARENESS`
+[Stack ID](../core-rules/conditions.md): `MAGIC_AWARENESS`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Condition: Magic Awareness Aura
 
-**[Magic Awareness Aura](https://bg3.wiki/wiki/Magic_Awareness_Aura)**
+**[Magic Awareness Aura](magic-awareness-aura.md)**
 
 Radius: 3 m (10 ft)
 
 - A nearby barbarian is visualising the Weave.
-- Adds a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), as long as they stay within 3 m (10 ft) of the barbarian.
+- Adds a 1d4 bonus to [Saving Throws](../core-rules/saving-throws.md), as long as they stay within 3 m (10 ft) of the barbarian.
 
 ## Bugs
 
@@ -55,7 +55,7 @@ Radius: 3 m (10 ft)
 
 ## Sources of Magic Awareness
 
-- [Magic Awareness](https://bg3.wiki/wiki/Magic_Awareness)
+- [Magic Awareness](../features/actions/magic-awareness.md)
 
 ## Conditions with the same stack ID
 
@@ -69,5 +69,5 @@ MAGIC_AWARENESS
 
 | Condition | Effects |
 |---|---|
-| Magic Awareness | • The barbarian and all creatures within 3 m (10 ft) add a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Magic Awareness Aura](https://bg3.wiki/wiki/Magic_Awareness_Aura) | • A nearby barbarian is visualising the Weave.<br>• Adds a 1d4 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), as long as they stay within 3 m (10 ft) of the barbarian. |
+| Magic Awareness | • The barbarian and all creatures within 3 m (10 ft) add a 1d4 bonus to [Saving Throws](../core-rules/saving-throws.md). |
+| [Magic Awareness Aura](magic-awareness-aura.md) | • A nearby barbarian is visualising the Weave.<br>• Adds a 1d4 bonus to [Saving Throws](../core-rules/saving-throws.md), as long as they stay within 3 m (10 ft) of the barbarian. |

@@ -32,10 +32,10 @@ UID
 
 `MAG_FIGHTER_ACTION_SURGE_ACCURACY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FIGHTER_ACTION_SURGE_ACCURACY`
+[Stack ID](../core-rules/conditions.md): `MAG_FIGHTER_ACTION_SURGE_ACCURACY`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
 ## Sources of Burst of Accuracy
 
-- [Surge Accuracy](https://bg3.wiki/wiki/Surge_Accuracy)
+- [Surge Accuracy](../features/passive/surge-accuracy.md)

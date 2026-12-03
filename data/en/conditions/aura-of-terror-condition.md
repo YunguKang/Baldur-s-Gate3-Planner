@@ -25,7 +25,7 @@ uids:
 
 **Aura of Terror**
 
-- Bane's oppressive aura gives the affected entity [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while within 3 m (10 ft) of the spellcaster.
+- Bane's oppressive aura gives the affected entity [Disadvantage](../core-rules/advantage.md) on attack rolls and [Saving Throws](../core-rules/saving-throws.md) while within 3 m (10 ft) of the spellcaster.
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `AURA_OF_TERROR_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_TERROR`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_TERROR`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Aura of Terror
 
-- [Aura of Terror](https://bg3.wiki/wiki/Aura_of_Terror_(aura))
+- [Aura of Terror](aura-of-terror-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -55,5 +55,5 @@ AURA_OF_TERROR
 
 | Condition | Effects |
 |---|---|
-| [Aura of Terror](https://bg3.wiki/wiki/Aura_of_Terror_(aura)) | • Nearby enemies have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).<br>• Creatures that can't be [Frightened](https://bg3.wiki/wiki/Frightened) are immune to this aura. |
-| Aura of Terror | • Bane's oppressive aura gives the affected entity [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) while within 3 m (10 ft) of the spellcaster. |
+| [Aura of Terror](aura-of-terror-aura.md) | • Nearby enemies have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).<br>• Creatures that can't be [Frightened](frightened.md) are immune to this aura. |
+| Aura of Terror | • Bane's oppressive aura gives the affected entity [Disadvantage](../core-rules/advantage.md) on attack rolls and [Saving Throws](../core-rules/saving-throws.md) while within 3 m (10 ft) of the spellcaster. |

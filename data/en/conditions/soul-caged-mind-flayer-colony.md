@@ -24,10 +24,10 @@ uids:
 
 **Soul Caged**
 
-- A Soul Cage binds the [Nightsong](https://bg3.wiki/wiki/Aylin) as an engine for Ketheric's [Immunity](https://bg3.wiki/wiki/Immunity) to all damage.
-- The Nightsong can be [Helped](https://bg3.wiki/wiki/Help) out of the Soul Cage.
+- A Soul Cage binds the [Nightsong](../creatures/aylin.md) as an engine for Ketheric's [Immunity](../core-rules/resistances.md) to all damage.
+- The Nightsong can be [Helped](../features/actions/help.md) out of the Soul Cage.
 
-[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(status_group))
+[Incapacitated](technical/incapacitated-status-group.md)
 
 ## Technical details
 
@@ -35,6 +35,6 @@ UID
 
 `COL_NIGHTSONG_SOULCAGE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Incapacitated](https://bg3.wiki/wiki/SG_Incapacitated), [SG_Condition](https://bg3.wiki/wiki/SG_Condition), [SG_Paralyzed](https://bg3.wiki/wiki/SG_Paralyzed), [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Incapacitated](technical/incapacitated-status-group.md), [SG_Condition](technical/sg-condition.md), [SG_Paralyzed](technical/paralyzed-status-group.md), [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableInteractions](https://bg3.wiki/wiki/Status_properties/DisableInteractions), [ExcludeFromPortraitRendering](https://bg3.wiki/wiki/Status_properties/ExcludeFromPortraitRendering), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableInteractions](technical/status-properties-disableinteractions.md), [ExcludeFromPortraitRendering](technical/status-properties-excludefromportraitrendering.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)

@@ -25,9 +25,9 @@ uids:
 
 **Jealous Heart**
 
-- Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md).
 
-- To end this effect, the creature must deny its Jealous Heart by [Helping](https://bg3.wiki/wiki/Help) an ally.
+- To end this effect, the creature must deny its Jealous Heart by [Helping](../features/actions/help.md) an ally.
 
 ## Technical details
 
@@ -35,11 +35,11 @@ UID
 
 `LOW_HOUSEOFGRIEF_HEART_CURSE_JEALOUS`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_HOUSEOFGRIEF_HEART_CURSE`
+[Stack ID](../core-rules/conditions.md): `LOW_HOUSEOFGRIEF_HEART_CURSE`
 
 ## Sources of Jealous Heart
 
-- [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform)
+- [Castigate Heartform](../spells/level-4/castigate-heartform.md)
 
 ## Conditions with the same stack ID
 
@@ -53,10 +53,10 @@ LOW_HOUSEOFGRIEF_HEART_CURSE
 
 | Condition | Effects |
 |---|---|
-| [Craven Heart](https://bg3.wiki/wiki/Craven_Heart) | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_Hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its Craven Heart by bravely ending its turn within 3 m (10 ft) of Viconia without using any actions or bonus actions. |
-| [False Heart](https://bg3.wiki/wiki/False_Heart) | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_Hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its False Heart by [Silencing](https://bg3.wiki/wiki/Silenced) itself. |
-| Jealous Heart | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its Jealous Heart by [Helping](https://bg3.wiki/wiki/Help) an ally. |
-| [Melancholy Heart](https://bg3.wiki/wiki/Melancholy_Heart) | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its Melancholy Heart by [Performing](https://bg3.wiki/wiki/Perform), hearing a performance, or witnessing another act that brings them joy. |
-| [Prying Heart](https://bg3.wiki/wiki/Prying_Heart) | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its Prying Heart by [Poisoning](https://bg3.wiki/wiki/Poisoned) itself. |
-| [Violent Heart](https://bg3.wiki/wiki/Violent_Heart) | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_Hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its Violent Heart by healing an enemy. |
-| [Wayward Heart](https://bg3.wiki/wiki/Wayward_Heart) | • Affected entity will be automatically [Critically Hit](https://bg3.wiki/wiki/Critical_Hit) by Viconia's attacks, and it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). • To end this effect, the creature must deny its Wayward Heart by acquiescing to Shar and aiding Viconia in combat. |
+| [Craven Heart](craven-heart.md) | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its Craven Heart by bravely ending its turn within 3 m (10 ft) of Viconia without using any actions or bonus actions. |
+| [False Heart](false-heart.md) | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its False Heart by [Silencing](silenced.md) itself. |
+| Jealous Heart | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its Jealous Heart by [Helping](../features/actions/help.md) an ally. |
+| [Melancholy Heart](melancholy-heart.md) | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its Melancholy Heart by [Performing](../disambiguation/perform-disambiguation.md), hearing a performance, or witnessing another act that brings them joy. |
+| [Prying Heart](prying-heart.md) | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its Prying Heart by [Poisoning](poisoned.md) itself. |
+| [Violent Heart](violent-heart.md) | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its Violent Heart by healing an enemy. |
+| [Wayward Heart](wayward-heart.md) | • Affected entity will be automatically [Critically Hit](../core-rules/critical-hit.md) by Viconia's attacks, and it has [Disadvantage](../core-rules/advantage.md) on [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](../core-rules/saving-throws.md). • To end this effect, the creature must deny its Wayward Heart by acquiescing to Shar and aiding Viconia in combat. |

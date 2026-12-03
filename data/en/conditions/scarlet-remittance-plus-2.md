@@ -23,11 +23,11 @@ uids:
 
 # Scarlet Remittance (+2)
 
-> Also see [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance) for the passive feature
+> Also see [Scarlet Remittance](../features/passive/scarlet-remittance.md) for the passive feature
 
 **Scarlet Remittance**
 
-- Affected entity has +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws).
+- Affected entity has +2 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md).
 
 ## Technical details
 
@@ -35,11 +35,11 @@ UID
 
 `MAG_BLOODFEEDER_SCARLET_REMITTANCE_2`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_BLOODFEEDER_SCARLET_REMITTANCE_1`
+[Stack ID](../core-rules/conditions.md): `MAG_BLOODFEEDER_SCARLET_REMITTANCE_1`
 
 ## Sources of Scarlet Remittance
 
-- [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance)
+- [Scarlet Remittance](../features/passive/scarlet-remittance.md)
 
 ## Conditions with the same stack ID
 
@@ -53,6 +53,6 @@ MAG_BLOODFEEDER_SCARLET_REMITTANCE_1
 
 | Condition | Effects |
 |---|---|
-| [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B1)) | • Affected entity has +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws). |
-| Scarlet Remittance | • Affected entity has +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws). |
-| [Scarlet Remittance](https://bg3.wiki/wiki/Scarlet_Remittance_(%2B3)) | • Affected entity has +3 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), damage, and [Spell Save DC](https://bg3.wiki/wiki/Saving_throw#The_Difficulty_Class_of_Saving_Throws). |
+| [Scarlet Remittance](scarlet-remittance-plus-1.md) | • Affected entity has +1 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |
+| Scarlet Remittance | • Affected entity has +2 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |
+| [Scarlet Remittance](scarlet-remittance-plus-3.md) | • Affected entity has +3 bonus to [Attack Rolls](../core-rules/attacks.md), damage, and [Spell Save DC](../core-rules/saving-throws.md). |

@@ -22,14 +22,14 @@ wiki_categories:
 
 **Vampire Regeneration**
 
-- The vampire regains 20 [hit points](https://bg3.wiki/wiki/Hit_points) at the start of its turn, unless it is in sunlight, or has taken radiant damage or damage from holy water.
+- The vampire regains 20 [hit points](../core-rules/hit-points.md) at the start of its turn, unless it is in sunlight, or has taken radiant damage or damage from holy water.
 
 ## Technical details
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [TickingWithSource](https://bg3.wiki/wiki/Status_properties/TickingWithSource)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [ForceOverhead](technical/status-properties-forceoverhead.md), [TickingWithSource](technical/status-properties-tickingwithsource.md)
 
 ## Sources of Vampire Regeneration
 
-- [Vampire Regeneration](https://bg3.wiki/wiki/Vampire_Regeneration)
+- [Vampire Regeneration](../features/passive/vampire-regeneration.md)

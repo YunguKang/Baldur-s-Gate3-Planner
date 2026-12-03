@@ -23,7 +23,7 @@ uids:
 
 **Caustic Retort**
 
-- Whenever you take damage, reflect it back at your attacker threefold as [Acid](https://bg3.wiki/wiki/Acid) damage.
+- Whenever you take damage, reflect it back at your attacker threefold as [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Technical details
 
@@ -37,4 +37,4 @@ UID
 
 ## Creatures with Caustic Retort
 
-- [Cursed Imp](https://bg3.wiki/wiki/Cursed_Imp)
+- [Cursed Imp](../creatures/cursed-imp.md)

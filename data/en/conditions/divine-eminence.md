@@ -29,11 +29,11 @@ uids:
 
 **Divine Eminence**
 
-- Melee attacks deal an additional 3d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+- Melee attacks deal an additional 3d6 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DIVINE_EMINENCE`
+[Stack ID](../core-rules/conditions.md): `DIVINE_EMINENCE`
 
 ## Notes
 

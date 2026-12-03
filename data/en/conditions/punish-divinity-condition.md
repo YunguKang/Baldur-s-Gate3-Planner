@@ -24,7 +24,7 @@ uids:
 
 **Punish Divinity**
 
-- When hit with [Radiant](https://bg3.wiki/wiki/Radiant) damage, Raphael can use a reaction to stun the attacker, leaving the impudent creature [Soul Wrenched](https://bg3.wiki/wiki/Infernal_Stun)
+- When hit with [Radiant](../core-rules/damage-types/radiant.md) damage, Raphael can use a reaction to stun the attacker, leaving the impudent creature [Soul Wrenched](infernal-stun.md)
 
 After using this feature, Raphael must consume from a Soul Pillar to do so again.
 
@@ -34,10 +34,10 @@ UID
 
 `LOW_RAPHAEL_REPELLING_DIVINITY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_RAPHAEL_REPELLING_DIVINITY`
+[Stack ID](../core-rules/conditions.md): `LOW_RAPHAEL_REPELLING_DIVINITY`
 
 ## Sources of Punish Divinity
 
-- [Consume Souls](https://bg3.wiki/wiki/Consume_Souls)
-- [Consume Souls](https://bg3.wiki/wiki/Consume_Souls_(explorer))
-- [Consume Souls](https://bg3.wiki/wiki/Consume_Souls_(tactician))
+- [Consume Souls](../features/actions/consume-souls.md)
+- [Consume Souls](../features/actions/consume-souls-explorer.md)
+- [Consume Souls](../features/actions/consume-souls-tactician.md)

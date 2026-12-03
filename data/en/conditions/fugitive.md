@@ -45,7 +45,7 @@ Generic condition
 
 `GB_FUGITIVE_MOO`
 
-[Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
+[Moonrise Towers Prison](../locations/moonrise-towers-prison.md)
 
 `GB_FUGITIVE_DEN`
 
@@ -53,23 +53,23 @@ Generic condition
 
 `GB_FUGITIVE_HAV`
 
-[Last Light Inn - Cellar](https://bg3.wiki/wiki/Last_Light_Inn_-_Cellar)
+[Last Light Inn - Cellar](../locations/last-light-inn.md)
 
 `GB_FUGITIVE_GOB`
 
-[Worg Pens](https://bg3.wiki/wiki/Worg_Pens)
+[Worg Pens](../locations/worg-pens.md)
 
 `GB_FUGITIVE_WYR`
 
-[Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison)
+[Wyrm's Rock Prison](../locations/wyrms-rock-prison.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Notes
 
-- Only applies to the area where the character is escaping from. For example, a character who is a fugitive from the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) will not be arrested by guards from the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+- Only applies to the area where the character is escaping from. For example, a character who is a fugitive from the [Goblin Camp](../locations/goblin-camp.md) will not be arrested by guards from the [Druid Grove](../locations/emerald-grove.md).
   - `GB_FUGITIVE_RED` – Red War College - – this is cut content relating to Wyll according to a [Reddit AMA](https://www.reddit.com/r/Games/comments/1q870w5/comment/nylf1wn/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1) with [Kevin VanOrd](https://www.imdb.com/name/nm9936345)
 
 ## Sources of Fugitive
 
-- [Crime](https://bg3.wiki/wiki/Crime)
+- [Crime](../core-rules/crime.md)

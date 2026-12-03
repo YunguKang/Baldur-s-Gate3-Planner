@@ -26,8 +26,8 @@ uids:
 
 **Hound's Omen**
 
-- A dark omen that can be of [Acid](https://bg3.wiki/wiki/Acid), [Cold](https://bg3.wiki/wiki/Cold), [Fire](https://bg3.wiki/wiki/Fire), [Lightning](https://bg3.wiki/wiki/Lightning), [Poison](https://bg3.wiki/wiki/Poison), or [Thunder](https://bg3.wiki/wiki/Thunder).
-- When damage of that type is dealt to the affected entity, the owner of the hound regains 1 [Sorcery Point](https://bg3.wiki/wiki/Sorcery_Point).
+- A dark omen that can be of [Acid](../core-rules/damage-types/acid.md), [Cold](../core-rules/damage-types/cold.md), [Fire](../core-rules/damage-types/fire.md), [Lightning](../core-rules/damage-types/lightning.md), [Poison](../core-rules/damage-types/poison.md), or [Thunder](../core-rules/damage-types/thunder.md).
+- When damage of that type is dealt to the affected entity, the owner of the hound regains 1 [Sorcery Point](../core-rules/sorcery-point.md).
 
 ## Technical details
 
@@ -45,20 +45,20 @@ This quirk reduces the entire calculation to a flat 50/50 coin toss. Because the
 
 | Condition | Percentage of Application | Compounded Probability |
 |---|---|---|
-| [Omen of Acid](https://bg3.wiki/wiki/Omen_of_Acid) | 50% | 50% |
-| [Omen of Cold](https://bg3.wiki/wiki/Omen_of_Cold) | 50% | 25% |
-| [Omen of Fire](https://bg3.wiki/wiki/Omen_of_Fire) | 50% | 12.5% |
-| [Omen of Lightning](https://bg3.wiki/wiki/Omen_of_Lightning) | 50% | 6.25% |
-| [Omen of Thunder](https://bg3.wiki/wiki/Omen_of_Thunder) | 50% | 3.125% |
-| [Omen of Poison](https://bg3.wiki/wiki/Omen_of_Poison) | 100% | 3.125% |
+| [Omen of Acid](omen-of-acid.md) | 50% | 50% |
+| [Omen of Cold](omen-of-cold.md) | 50% | 25% |
+| [Omen of Fire](omen-of-fire.md) | 50% | 12.5% |
+| [Omen of Lightning](omen-of-lightning.md) | 50% | 6.25% |
+| [Omen of Thunder](omen-of-thunder.md) | 50% | 3.125% |
+| [Omen of Poison](omen-of-poison.md) | 100% | 3.125% |
 
 ### Intended Ominous Bite
 
 | Condition | Percentage of Application | Compounded Probability |
 |---|---|---|
-| [Omen of Acid](https://bg3.wiki/wiki/Omen_of_Acid) | 16.7% | 16.7% |
-| [Omen of Cold](https://bg3.wiki/wiki/Omen_of_Cold) | 20% | 16.7% |
-| [Omen of Fire](https://bg3.wiki/wiki/Omen_of_Fire) | 25% | 16.7% |
-| [Omen of Lightning](https://bg3.wiki/wiki/Omen_of_Lightning) | 33% | 16.7% |
-| [Omen of Thunder](https://bg3.wiki/wiki/Omen_of_Thunder) | 50% | 16.7% |
-| [Omen of Poison](https://bg3.wiki/wiki/Omen_of_Poison) | 100% | 16.7% |
+| [Omen of Acid](omen-of-acid.md) | 16.7% | 16.7% |
+| [Omen of Cold](omen-of-cold.md) | 20% | 16.7% |
+| [Omen of Fire](omen-of-fire.md) | 25% | 16.7% |
+| [Omen of Lightning](omen-of-lightning.md) | 33% | 16.7% |
+| [Omen of Thunder](omen-of-thunder.md) | 50% | 16.7% |
+| [Omen of Poison](omen-of-poison.md) | 100% | 16.7% |

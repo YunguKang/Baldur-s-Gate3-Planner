@@ -27,7 +27,7 @@ uids:
 **Shadow-Cursed Undead**
 
 - Those who die in the shadows are cursed to remain there forever.
-- These undead have reduced [Hit Points](https://bg3.wiki/wiki/Hit_Points) and [Strength](https://bg3.wiki/wiki/Strength), are [Resistant](https://bg3.wiki/wiki/Damage_Types) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and cannot use [Spells](https://bg3.wiki/wiki/Spell) or [Weapon Actions](https://bg3.wiki/wiki/Weapon_Actions).
+- These undead have reduced [Hit Points](../core-rules/hit-points.md) and [Strength](../core-rules/abilities/strength.md), are [Resistant](../core-rules/damage.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage and cannot use [Spells](../spells/spells.md) or [Weapon Actions](../features/actions/weapon-actions.md).
 
 ## Technical details
 
@@ -39,35 +39,35 @@ UIDs
 
 `SCL_SHADOW_CURSE_UNDEAD_NEW`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SCL_SHADOW_CURSE_UNDEAD`
+[Stack ID](../core-rules/conditions.md): `SCL_SHADOW_CURSE_UNDEAD`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [DisablePortraitIndicator](https://bg3.wiki/wiki/Status_properties/DisablePortraitIndicator), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [DisablePortraitIndicator](technical/status-properties-disableportraitindicator.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [LoseControl](technical/status-properties-losecontrol.md)
 
 ## Notes
 
 - An affected party member is fully controlled by the game's AI, which may behave in unexpected ways.
-- Attacks by affected entities deal an additional 2d4+2 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- Creature type and race are changed to [undead](https://bg3.wiki/wiki/Undead) [zombie](https://bg3.wiki/wiki/Zombie). Reverts back to original type and race when creature loses this condition.
-- ⚠️This condition is removed along with the [Polymorphed_(condition)](https://bg3.wiki/wiki/Polymorphed_(condition)) condition if you damage an object that has been transformed into a sheep (works in patch #6).
+- Attacks by affected entities deal an additional 2d4+2 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- Creature type and race are changed to [undead](../races/undead.md) [zombie](../races/zombie.md). Reverts back to original type and race when creature loses this condition.
+- ⚠️This condition is removed along with the [Polymorphed_(condition)](polymorphed.md) condition if you damage an object that has been transformed into a sheep (works in patch #6).
 
 ## Sources of Shadow-Cursed Undead
 
-- [Umbral Influx](https://bg3.wiki/wiki/Umbral_Influx)
-- [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse)
+- [Umbral Influx](umbral-influx.md)
+- [Shadow Curse](../lore/shadow-curse.md)
 
 ## Creatures with Shadow-Cursed Undead
 
-- [Cursed Kuo-Toa (melee)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(melee))
-- [Cursed Kuo-Toa (ranged)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(ranged))
-- [Cursed Kuo-Toa Chief](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief)
-- [Shadow-Cursed Flaming Fist](https://bg3.wiki/wiki/Shadow-Cursed_Flaming_Fist)
-- [Shadow-Cursed Githyanki Warrior](https://bg3.wiki/wiki/Shadow-Cursed_Githyanki_Warrior)
-- [Shadow-Cursed Harper](https://bg3.wiki/wiki/Shadow-Cursed_Harper)
-- [Shadow-Cursed Pilgrim](https://bg3.wiki/wiki/Shadow-Cursed_Pilgrim)
-- [Shadow-Cursed Raven](https://bg3.wiki/wiki/Shadow-Cursed_Raven)
-- [Shadow-Cursed Zealot](https://bg3.wiki/wiki/Shadow-Cursed_Zealot)
+- [Cursed Kuo-Toa (melee)](../creatures/cursed-kuo-toa-melee.md)
+- [Cursed Kuo-Toa (ranged)](../creatures/cursed-kuo-toa-ranged.md)
+- [Cursed Kuo-Toa Chief](../creatures/cursed-kuo-toa-chief.md)
+- [Shadow-Cursed Flaming Fist](../creatures/shadow-cursed-flaming-fist.md)
+- [Shadow-Cursed Githyanki Warrior](../creatures/shadow-cursed-githyanki-warrior.md)
+- [Shadow-Cursed Harper](../creatures/shadow-cursed-harper.md)
+- [Shadow-Cursed Pilgrim](../creatures/shadow-cursed-pilgrim.md)
+- [Shadow-Cursed Raven](../creatures/shadow-cursed-raven.md)
+- [Shadow-Cursed Zealot](../creatures/shadow-cursed-zealot.md)
 
 ## Brief preview
 

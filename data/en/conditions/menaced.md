@@ -24,7 +24,7 @@ uids:
 
 **Menaced**
 
-- The next attack against this creature will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+- The next attack against this creature will be a [Critical Hit](../core-rules/critical-hit.md).
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `WYR_DRIBBLES_HOWL_CRIT`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WYR_DRIBBLES_HOWL_CRIT`
+[Stack ID](../core-rules/conditions.md): `WYR_DRIBBLES_HOWL_CRIT`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
 ## Sources of Menaced
 
-- [Menacing Howl](https://bg3.wiki/wiki/Menacing_Howl)
+- [Menacing Howl](../features/actions/menacing-howl.md)

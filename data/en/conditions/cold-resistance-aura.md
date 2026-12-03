@@ -24,7 +24,7 @@ uids:
 
 **Cold Resistance Aura**
 
-- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Technical details
 
@@ -32,13 +32,13 @@ UID
 
 `TWN_DISTILLERY_AURA_COLD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_AURA_COLD`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_AURA_COLD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Condition: Resistant to Cold Damage
 
-**[Resistant to Cold Damage](https://bg3.wiki/wiki/Resistant_to_Cold_Damage)**
+**[Resistant to Cold Damage](resistant-to-cold-damage.md)**
 
 Radius: 7 m (23 ft)
 
@@ -46,8 +46,8 @@ Radius: 7 m (23 ft)
 
 ## Sources of Cold Resistance Aura
 
-- [Dreamlike Aura: Cold](https://bg3.wiki/wiki/Dreamlike_Aura:_Cold)
+- [Dreamlike Aura: Cold](../features/passive/dreamlike-aura-cold.md)
 
 ## Creatures with Cold Resistance Aura
 
-- [Cold Hallucination (creature)](https://bg3.wiki/wiki/Cold_Hallucination_(creature))
+- [Cold Hallucination (creature)](../creatures/cold-hallucination-creature.md)

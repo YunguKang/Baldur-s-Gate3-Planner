@@ -28,7 +28,7 @@ uids:
 
 **For Vlaakith!**
 
-- A githyanki raider marked you in Vlaakith's name to gain [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against you.
+- A githyanki raider marked you in Vlaakith's name to gain [Advantage](../core-rules/advantage.md) on attack rolls against you.
 
 ## Technical details
 
@@ -36,14 +36,14 @@ UID
 
 `COMBAT_MARK`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COMBAT_MARK`
+[Stack ID](../core-rules/conditions.md): `COMBAT_MARK`
 
 ## Passive: Marked
 
-[Marked](https://bg3.wiki/wiki/Marked)
+[Marked](../features/passive/marked.md)
 
-Attacker has [Advantage](https://bg3.wiki/wiki/Advantage) on its next attack against the [Marked](https://bg3.wiki/wiki/For_Vlaakith!_(condition)) target.
+Attacker has [Advantage](../core-rules/advantage.md) on its next attack against the [Marked](https://bg3.wiki/wiki/For_Vlaakith!_(condition)) target.
 
 ## Sources of For Vlaakith!
 
-- [Mental Mark](https://bg3.wiki/wiki/Mental_Mark)
+- [Mental Mark](../features/actions/mental-mark.md)

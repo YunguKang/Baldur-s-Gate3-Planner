@@ -32,10 +32,10 @@ Character can detect aberration, celestial, elemental, fey, fiend, and undead.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DETECT_EVIL_GOOD`
+[Stack ID](../core-rules/conditions.md): `DETECT_EVIL_GOOD`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Sources of Detect Evil and Good
 
-- [Detect Evil and Good](https://bg3.wiki/wiki/Detect_Evil_and_Good)
+- [Detect Evil and Good](../spells/level-1/detect-evil-and-good.md)

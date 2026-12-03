@@ -23,7 +23,7 @@ uids:
 
 **Overheating**
 
-- This overheating device will explode the next time it's used, dealing 8d8 [Fire](https://bg3.wiki/wiki/Fire) to all nearby creatures. Find a way to cool it or stay away!
+- This overheating device will explode the next time it's used, dealing 8d8 [Fire](../core-rules/damage-types/fire.md) to all nearby creatures. Find a way to cool it or stay away!
 
 ## Technical details
 
@@ -33,8 +33,8 @@ UID
 
 ## Notes
 
-- Removed by applying the [Wet](https://bg3.wiki/wiki/Wet) condition.
+- Removed by applying the [Wet](wet.md) condition.
 
 ## Sources of Overheating
 
-- [Incinerate](https://bg3.wiki/wiki/Incinerate_(Incineration_Caster))
+- [Incinerate](../features/actions/incinerate-incineration-caster.md)

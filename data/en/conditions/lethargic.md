@@ -32,7 +32,7 @@ UID
 
 `HASTE_LETHARGY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Stunned](https://bg3.wiki/wiki/SG_Stunned), [SG_Condition](technical/sg-condition.md)
 
 [Loses duration](../core-rules/conditions.md): end of turn
 
@@ -45,5 +45,5 @@ UID
 ## Sources of Lethargic
 
 - [Hastened](hastened-condition.md)
-- [The Terazul Jitters](https://bg3.wiki/wiki/The_Terazul_Jitters)
+- [The Terazul Jitters](the-terazul-jitters.md)
 - [Haste](../spells/level-3/haste.md)

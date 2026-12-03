@@ -25,7 +25,7 @@ uids:
 **Shield**
 
 - Immune to Magic Missile.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) is increased by 5.
+- [Armour Class](../core-rules/armour-class.md) is increased by 5.
 
 ## Technical details
 
@@ -33,13 +33,13 @@ UID
 
 `SHIELD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `SHIELD`
+[Stack ID](../core-rules/conditions.md): `SHIELD`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): do not apply
+[If already applied](../core-rules/conditions.md): do not apply
 
 ## Sources of Shield
 
-- [Shield](https://bg3.wiki/wiki/Shield_(spell))
-- [Wild Magic: Shield](https://bg3.wiki/wiki/Wild_Magic:_Shield)
+- [Shield](../spells/level-1/shield-spell.md)
+- [Wild Magic: Shield](../features/actions/wild-magic-shield.md)

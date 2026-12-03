@@ -23,7 +23,7 @@ uids:
 
 **Living Shadow**
 
-- While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Resistance) to all damage except Force, Psychic, or Radiant.
+- While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/resistances.md) to all damage except Force, Psychic, or Radiant.
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Sources of Living Shadow
 
-- [Living Shadow](https://bg3.wiki/wiki/Living_Shadow)
+- [Living Shadow](../features/passive/living-shadow.md)

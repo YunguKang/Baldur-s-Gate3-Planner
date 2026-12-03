@@ -35,7 +35,7 @@ UID
 
 [Stack ID](../core-rules/conditions.md): `WEB`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Surface](https://bg3.wiki/wiki/SG_Surface), [SG_Restrained](technical/restrained-status-group.md)
+[Status groups](../core-rules/status-groups.md): [SG_Surface](technical/sg-surface.md), [SG_Restrained](technical/restrained-status-group.md)
 
 [Stack priority](../core-rules/conditions.md): 0
 

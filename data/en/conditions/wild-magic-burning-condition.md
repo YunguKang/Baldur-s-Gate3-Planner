@@ -24,18 +24,18 @@ uids:
 
 **Wild Magic: Burning**
 
-- Takes 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage at the start of each turn.
+- Takes 1d6 [Fire](../core-rules/damage-types/fire.md) damage at the start of each turn.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `WILD_MAGIC_BURNING`
+[Stack ID](../core-rules/conditions.md): `WILD_MAGIC_BURNING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Helpable_Condition](https://bg3.wiki/wiki/SG_Helpable_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Helpable_Condition](technical/sg-helpable-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [BringIntoCombat](https://bg3.wiki/wiki/Status_properties/BringIntoCombat), [Burning](https://bg3.wiki/wiki/Status_properties/Burning), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [BringIntoCombat](technical/status-properties-bringintocombat.md), [Burning](technical/status-properties-burning.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Wild Magic: Burning
 
-- [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning)
+- [Wild Magic: Burning](../features/actions/wild-magic-burning.md)

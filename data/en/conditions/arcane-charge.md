@@ -48,6 +48,6 @@ UID
 
 - [Bided Time](../equipment/armour/bided-time.md)
 - [Boots of Arcane Bolstering](../equipment/footwear/boots-of-arcane-bolstering.md)
-- [Accretion](https://bg3.wiki/wiki/Accretion)
+- [Accretion](../features/passive/accretion.md)
 - [Rapid Caster](../features/passive/rapid-caster.md)
 - [Time Thoroughly Bided](../features/passive/time-thoroughly-bided.md)

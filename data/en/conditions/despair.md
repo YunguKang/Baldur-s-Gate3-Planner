@@ -29,21 +29,21 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `DESPAIR`
+[Stack ID](../core-rules/conditions.md): `DESPAIR`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Condition: Despair: Apathy
 
-**[Despair: Apathy](https://bg3.wiki/wiki/Despair:_Apathy)**
+**[Despair: Apathy](despair-apathy.md)**
 
 Duration: 2 turns
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using Dexterity.
+- [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using Dexterity.
 
 ## Sources of Despair
 
-- [Black Puddle](https://bg3.wiki/wiki/Black_Puddle_(surface))
+- [Black Puddle](../core-rules/surfaces/black-puddle-surface.md)
 
 ## Conditions with the same stack ID
 
@@ -58,6 +58,6 @@ DESPAIR
 | Condition | Effects |
 |---|---|
 | Despair | • Despondency from deep within the Shadowfell has perforated your very being. |
-| [Despair: Apathy](https://bg3.wiki/wiki/Despair:_Apathy) | • [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) using Dexterity. |
-| [Despair: Dread](https://bg3.wiki/wiki/Despair:_Dread) | • [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on all [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). |
-| [Despair: Madness](https://bg3.wiki/wiki/Despair:_Madness) | • You are wracked with despondent madness that imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity [Checks](https://bg3.wiki/wiki/Checks) and Wisdom, Intelligence, Charisma, and Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). |
+| [Despair: Apathy](despair-apathy.md) | • [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using Dexterity. |
+| [Despair: Dread](despair-dread.md) | • [Disadvantage](../core-rules/advantage.md) on all [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md). |
+| [Despair: Madness](despair-madness.md) | • You are wracked with despondent madness that imposes [Disadvantage](../core-rules/advantage.md) on Dexterity [Checks](../core-rules/abilities.md) and Wisdom, Intelligence, Charisma, and Dexterity [Saving Throws](../core-rules/saving-throws.md). |

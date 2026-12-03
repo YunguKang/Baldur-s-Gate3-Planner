@@ -26,30 +26,30 @@ uids:
 **Upset Stomach**
 
 - Something was off about that apple.
-- When the duration ends, make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). Failing will inflict the condition [Feverish](https://bg3.wiki/wiki/Feverish).
+- When the duration ends, make a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). Failing will inflict the condition [Feverish](feverish.md).
 
-[Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group))
+[Poisoned](technical/poisoned-status-group.md)
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HAG_UPSETSTOMACH`
+[Stack ID](../core-rules/conditions.md): `HAG_UPSETSTOMACH`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+[Status groups](../core-rules/status-groups.md): [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting)
+[More properties](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
 ## Condition: Feverish
 
-**[Feverish](https://bg3.wiki/wiki/Feverish)**
+**[Feverish](feverish.md)**
 
 Duration: 25 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 15)
 
-- Increasingly feverish. [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using Strength.
-- When the duration ends, make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). Failing will inflict the condition [Filth Fever](https://bg3.wiki/wiki/Filth_Fever_(condition)).
+- Increasingly feverish. [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using Strength.
+- When the duration ends, make a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). Failing will inflict the condition [Filth Fever](filth-fever-condition.md).
 
 ## Sources of Upset Stomach
 
-- [Juicy Apple](https://bg3.wiki/wiki/Juicy_Apple)
-- [Poisoned Apple](https://bg3.wiki/wiki/Poisoned_Apple)
+- [Juicy Apple](../items/other/juicy-apple.md)
+- [Poisoned Apple](../items/other/poisoned-apple.md)

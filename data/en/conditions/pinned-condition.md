@@ -31,8 +31,8 @@ UID
 
 `PLA_PINNEDUNDERBEAM`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Creatures with Pinned
 
-- [Benryn](https://bg3.wiki/wiki/Benryn)
+- [Benryn](../creatures/benryn.md)

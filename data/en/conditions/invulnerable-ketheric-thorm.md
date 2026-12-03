@@ -24,11 +24,11 @@ uids:
 
 # Invulnerable (Ketheric Thorm)
 
-> This article is about the condition granted to Ketheric Thorm. For the standard condition, see [Invulnerable](https://bg3.wiki/wiki/Invulnerable). For the condition granted by the spell [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability), see [Invulnerable (Globe of Invulnerability)](https://bg3.wiki/wiki/Invulnerable_(Globe_of_Invulnerability)).
+> This article is about the condition granted to Ketheric Thorm. For the standard condition, see [Invulnerable](invulnerable.md). For the condition granted by the spell [Globe of Invulnerability](../spells/level-6/globe-of-invulnerability.md), see [Invulnerable (Globe of Invulnerability)](invulnerable-globe-of-invulnerability.md).
 
 **Invulnerable**
 
-- Ketheric is [Immune](https://bg3.wiki/wiki/Immune) against all damage while he has the Nightsong imprisoned.
+- Ketheric is [Immune](../core-rules/resistances.md) against all damage while he has the Nightsong imprisoned.
 
 ## Technical details
 
@@ -36,11 +36,11 @@ UID
 
 `MOO_KETHERIC_INVULNERABLE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `INVULNERABLE`
+[Stack ID](../core-rules/conditions.md): `INVULNERABLE`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec), [SG_Ignore_AOO](https://bg3.wiki/wiki/SG_Ignore_AOO)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md), [SG_Ignore_AOO](technical/sg-ignore-aoo.md)
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable), [IsInvulnerableVisible](https://bg3.wiki/wiki/Status_properties/IsInvulnerableVisible)
+[More properties](../core-rules/conditions.md): [IsInvulnerable](technical/status-properties-isinvulnerable.md), [IsInvulnerableVisible](technical/status-properties-isinvulnerablevisible.md)
 
 ## Conditions with the same stack ID
 
@@ -54,9 +54,9 @@ INVULNERABLE
 
 | Condition | Effects |
 |---|---|
-| [Eternally Bound](https://bg3.wiki/wiki/Eternally_Bound) | • Cazador will not let this spawn die - it is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| Invulnerable | • Ketheric is [Immune](https://bg3.wiki/wiki/Immune) against all damage while he has the Nightsong imprisoned. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. |
-| [Invulnerable](https://bg3.wiki/wiki/Invulnerable_(Globe_of_Invulnerability)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage.<br>• Grants [Advantage](https://bg3.wiki/wiki/Advantage) on all [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| [Shadow Visage](https://bg3.wiki/wiki/Shadow_Visage_(condition)) | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
-| [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark_(condition)) | • Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. This protection is shared by every creature and object within the barrier. |
+| [Eternally Bound](eternally-bound.md) | • Cazador will not let this spawn die - it is [Immune](../core-rules/resistances.md) to all damage. |
+| Invulnerable | • Ketheric is [Immune](../core-rules/resistances.md) against all damage while he has the Nightsong imprisoned. |
+| [Invulnerable](invulnerable.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. |
+| [Invulnerable](invulnerable-globe-of-invulnerability.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage.<br>• Grants [Advantage](../core-rules/advantage.md) on all [Saving Throws](../core-rules/saving-throws.md). |
+| [Shadow Visage](shadow-visage-condition.md) | • This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat. |
+| [Silvered Bulwark](silvered-bulwark-condition.md) | • Affected entity is [Immune](../core-rules/resistances.md) to all damage. This protection is shared by every creature and object within the barrier. |

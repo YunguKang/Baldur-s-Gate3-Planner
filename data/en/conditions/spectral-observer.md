@@ -34,9 +34,9 @@ UID
 
 `EPI_DARKURGE_JAIL`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EPI_DARKURGE_JAIL`
+[Stack ID](../core-rules/conditions.md): `EPI_DARKURGE_JAIL`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ApplyToDead](https://bg3.wiki/wiki/Status_properties/ApplyToDead), [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead), [IgnoreResting](https://bg3.wiki/wiki/Status_properties/IgnoreResting), [IsInvulnerable](https://bg3.wiki/wiki/Status_properties/IsInvulnerable)
+[More properties](../core-rules/conditions.md): [ApplyToDead](technical/status-properties-applytodead.md), [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [IsInvulnerable](technical/status-properties-isinvulnerable.md)
 
 ## Conditions with the same stack ID
 
@@ -50,5 +50,5 @@ EPI_DARKURGE_JAIL
 
 | Condition | Effects |
 |---|---|
-| [Astrally Projected](https://bg3.wiki/wiki/Astrally_Projected) | • While your body resides in the cold expanses of the Astral Sea, you have projected a likeness of yourself here for the evening. |
+| [Astrally Projected](astrally-projected.md) | • While your body resides in the cold expanses of the Astral Sea, you have projected a likeness of yourself here for the evening. |
 | Spectral Observer | • Though you are too dangerous to mingle in person, Withers has allowed you to observe this gathering - but only observe. |

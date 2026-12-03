@@ -25,21 +25,21 @@ uids:
 
 **Elemental Affinity: Fire Resistance**
 
-- You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+- You are [Resistant](../core-rules/damage.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `ELEMENTALAFFINITY`
+[Stack ID](../core-rules/conditions.md): `ELEMENTALAFFINITY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
 ## Sources of Elemental Affinity: Fire Resistance
 
-- [Elemental Affinity: Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Resistance)
+- [Elemental Affinity: Resistance](../features/passive/elemental-affinity-resistance.md)
 
 ## Creatures with Elemental Affinity: Fire Resistance
 
-- [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
+- [Aelis Siryasius](../creatures/aelis-siryasius.md)
 
 ## Conditions with the same stack ID
 
@@ -53,12 +53,12 @@ ELEMENTALAFFINITY
 
 | Condition | Effects |
 |---|---|
-| [Elemental Affinity: Acid Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Acid_Resistance) | • You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Acid](https://bg3.wiki/wiki/Acid) damage. |
-| [Elemental Affinity: Cold Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Cold_Resistance) | • You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Cold](https://bg3.wiki/wiki/Cold) damage. |
-| Elemental Affinity: Fire Resistance | • You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage. |
-| [Elemental Affinity: Lightning Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Lightning_Resistance) | • You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Lightning](https://bg3.wiki/wiki/Lightning) damage. |
-| [Elemental Affinity: Poison Resistance](https://bg3.wiki/wiki/Elemental_Affinity:_Poison_Resistance) | • You are [Resistant](https://bg3.wiki/wiki/Damage_Types#Resistant) to [Poison](https://bg3.wiki/wiki/Poison) damage. |
+| [Elemental Affinity: Acid Resistance](elemental-affinity-acid-resistance.md) | • You are [Resistant](../core-rules/damage.md) to [Acid](../core-rules/damage-types/acid.md) damage. |
+| [Elemental Affinity: Cold Resistance](elemental-affinity-cold-resistance.md) | • You are [Resistant](../core-rules/damage.md) to [Cold](../core-rules/damage-types/cold.md) damage. |
+| Elemental Affinity: Fire Resistance | • You are [Resistant](../core-rules/damage.md) to [Fire](../core-rules/damage-types/fire.md) damage. |
+| [Elemental Affinity: Lightning Resistance](elemental-affinity-lightning-resistance.md) | • You are [Resistant](../core-rules/damage.md) to [Lightning](../core-rules/damage-types/lightning.md) damage. |
+| [Elemental Affinity: Poison Resistance](elemental-affinity-poison-resistance.md) | • You are [Resistant](../core-rules/damage.md) to [Poison](../core-rules/damage-types/poison.md) damage. |
 
 ## Brief preview
 
-[Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.

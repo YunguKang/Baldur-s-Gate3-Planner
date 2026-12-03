@@ -33,4 +33,4 @@ UID
 
 ## Sources of Pursuit Protocol
 
-- Defeating a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) or fleeing from combat with one inflicts this condition for 20 turns.
+- Defeating a [Steel Watcher](../races/steel-watcher.md) or fleeing from combat with one inflicts this condition for 20 turns.

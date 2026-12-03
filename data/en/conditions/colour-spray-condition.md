@@ -24,11 +24,11 @@ uids:
 
 **Colour Spray**
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
+- Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
 
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
-[Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
+[Blinded](technical/blinded-status-group.md)
 
 ## Technical details
 
@@ -36,19 +36,19 @@ UID
 
 `COLOR_SPRAY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `COLOR_SPRAY`
+[Stack ID](../core-rules/conditions.md): `COLOR_SPRAY`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Blinded](https://bg3.wiki/wiki/SG_Blinded), [SG_Condition](https://bg3.wiki/wiki/SG_Condition)
+[Status groups](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [Blind](https://bg3.wiki/wiki/Status_properties/Blind), [InitiateCombat](https://bg3.wiki/wiki/Status_properties/InitiateCombat)
+[More properties](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## Sources of Colour Spray
 
-- [Box of Fireworks](https://bg3.wiki/wiki/Box_of_Fireworks)
-- [Box of Oddfire Fireworks](https://bg3.wiki/wiki/Box_of_Oddfire_Fireworks)
-- [Popdrakes](https://bg3.wiki/wiki/Popdrakes)
-- [Squidjins](https://bg3.wiki/wiki/Squidjins)
-- [Wogglims](https://bg3.wiki/wiki/Wogglims)
-- [Colour Spray](https://bg3.wiki/wiki/Colour_Spray)
+- [Box of Fireworks](../items/consumables/box-of-fireworks.md)
+- [Box of Oddfire Fireworks](../items/consumables/box-of-oddfire-fireworks.md)
+- [Popdrakes](../items/consumables/popdrakes.md)
+- [Squidjins](../items/consumables/squidjins.md)
+- [Wogglims](../items/consumables/wogglims.md)
+- [Colour Spray](../spells/level-1/colour-spray.md)

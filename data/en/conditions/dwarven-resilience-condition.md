@@ -22,18 +22,18 @@ uids:
 
 # Dwarven Resilience (condition)
 
-> This article is about the condition. For the passive feature all dwarves have, see [Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience).
+> This article is about the condition. For the passive feature all dwarves have, see [Dwarven Resilience](../features/passive/dwarven-resilience.md).
 
 **Dwarven Resilience**
 
-- Affected entity has [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) until it makes three successful Saving Throws or until it takes a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Affected entity has [Proficiency](../core-rules/proficiency.md) in [Saving Throws](../core-rules/saving-throws.md) until it makes three successful Saving Throws or until it takes a [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MOO_BLOODPOTION_DWARF`
+[Stack ID](../core-rules/conditions.md): `MOO_BLOODPOTION_DWARF`
 
-[If already applied](https://bg3.wiki/wiki/Conditions#Stack_type): replace current
+[If already applied](../core-rules/conditions.md): replace current
 
 ## Sources of Dwarven Resilience
 
-- [Elixir of Dwarven Resilience](https://bg3.wiki/wiki/Elixir_of_Dwarven_Resilience)
+- [Elixir of Dwarven Resilience](../items/consumables/elixir-of-dwarven-resilience.md)

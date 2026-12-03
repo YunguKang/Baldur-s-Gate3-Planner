@@ -24,7 +24,7 @@ uids:
 **Coin Vambrace (L)**
 
 - Cursed coins have gathered around the Toll Collector's left arm, increasing her overall health by 100.
-- Additionally, she can use [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip).
+- Additionally, she can use [Left Coin Whip](../features/actions/left-coin-whip.md).
 
 ## Technical details
 
@@ -34,17 +34,17 @@ UID
 
 ## Grants:
 
-- **[Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip) (Bonus Action)**: Whip a target with jingle-jangling fury. (Recharge: Per turn.)
+- **[Left Coin Whip](../features/actions/left-coin-whip.md) (Bonus Action)**: Whip a target with jingle-jangling fury. (Recharge: Per turn.)
 
 ## Notes
 
-- The first [Grim Visage](https://bg3.wiki/wiki/Grim_Visage) destroyed will remove this piece of armour.
+- The first [Grim Visage](../races/grim-visage.md) destroyed will remove this piece of armour.
 - Alternatively, this condition will be removed after Gerringothe Thorm is reduced to less than 507 hit points.
 
 ## Creatures with Coin Vambrace (L)
 
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
+- [Gerringothe Thorm](../creatures/gerringothe-thorm.md)
 
 ## Brief preview
 
-Increase overall health by 100 and gain [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip)
+Increase overall health by 100 and gain [Left Coin Whip](../features/actions/left-coin-whip.md)

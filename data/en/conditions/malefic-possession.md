@@ -25,7 +25,7 @@ uids:
 
 **Malefic Possession**
 
-- The affected entity acts according to the [Possessing](https://bg3.wiki/wiki/Possession) ghost's will and takes 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn until it dies or is [Turned](https://bg3.wiki/wiki/Turned).
+- The affected entity acts according to the [Possessing](../spells/level-5/possession.md) ghost's will and takes 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn until it dies or is [Turned](turned.md).
 
 ## Technical details
 
@@ -33,15 +33,15 @@ UID
 
 `LOW_GHOST_POSSESSED`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `LOW_OSKARSBELOVED_AURA`
+[Stack ID](../core-rules/conditions.md): `LOW_OSKARSBELOVED_AURA`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Possessed](https://bg3.wiki/wiki/SG_Possessed)
+[Status groups](../core-rules/status-groups.md): [SG_Possessed](https://bg3.wiki/wiki/SG_Possessed)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 8
+[Stack priority](../core-rules/conditions.md): 8
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead), [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md), [LoseControl](technical/status-properties-losecontrol.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -49,7 +49,7 @@ UID
 
 ## Sources of Malefic Possession
 
-- [Possession](https://bg3.wiki/wiki/Possession)
+- [Possession](../spells/level-5/possession.md)
 
 ## Conditions with the same stack ID
 
@@ -63,5 +63,5 @@ LOW_OSKARSBELOVED_AURA
 
 | Condition | Effects |
 |---|---|
-| [Harrowed](https://bg3.wiki/wiki/Harrowed) | • The affected entity is psychically oppressed by a powerful ghost. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma and Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). |
-| Malefic Possession | • The affected entity acts according to the [Possessing](https://bg3.wiki/wiki/Possession) ghost's will and takes 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn until it dies or is [Turned](https://bg3.wiki/wiki/Turned). |
+| [Harrowed](harrowed.md) | • The affected entity is psychically oppressed by a powerful ghost. It has [Disadvantage](../core-rules/advantage.md) on Charisma and Wisdom [Saving Throws](../core-rules/saving-throws.md). |
+| Malefic Possession | • The affected entity acts according to the [Possessing](../spells/level-5/possession.md) ghost's will and takes 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn until it dies or is [Turned](turned.md). |

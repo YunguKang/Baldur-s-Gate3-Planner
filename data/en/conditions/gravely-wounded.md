@@ -33,8 +33,8 @@ UID
 
 ## Notes
 
-- Affects the [Dying Stone Lord Thug](https://bg3.wiki/wiki/Dying_Stone_Lord_Thug) at [Western Beach](https://bg3.wiki/wiki/Western_Beach) X: -135 Y: 71.
+- Affects the [Dying Stone Lord Thug](../creatures/dying-stone-lord-thug.md) at [Western Beach](../locations/western-beach.md) X: -135 Y: 71.
 
 ## Creatures with Gravely Wounded
 
-- [Dying Stone Lord Thug](https://bg3.wiki/wiki/Dying_Stone_Lord_Thug)
+- [Dying Stone Lord Thug](../creatures/dying-stone-lord-thug.md)

@@ -24,7 +24,7 @@ uids:
 
 **Perilous Stakes**
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to all damage, but when it attacks it heals 2d8 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- Affected entity is [Vulnerable](../core-rules/resistances.md) to all damage, but when it attacks it heals 2d8 [Hit Points](../core-rules/hit-points.md).
 
 ## Technical details
 
@@ -38,4 +38,4 @@ UID
 
 ## Sources of Perilous Stakes
 
-- [Perilous Stakes](https://bg3.wiki/wiki/Perilous_Stakes)
+- [Perilous Stakes](../features/illithid-powers/perilous-stakes.md)

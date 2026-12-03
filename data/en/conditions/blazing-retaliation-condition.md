@@ -24,9 +24,9 @@ uids:
 
 **Blazing Retaliation**
 
-- Affected entity has a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class)
+- Affected entity has a +1 bonus to [Armour Class](../core-rules/armour-class.md)
 
-- When a melee attack misses it, deal 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage to the attacker.
+- When a melee attack misses it, deal 1d6 [Fire](../core-rules/damage-types/fire.md) damage to the attacker.
 
 ## Technical details
 
@@ -34,9 +34,9 @@ UID
 
 `MAG_FLAMING_FIST_BLAZING_RETALIATION`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FLAMING_FIST_BLAZING_RETALIATION`
+[Stack ID](../core-rules/conditions.md): `MAG_FLAMING_FIST_BLAZING_RETALIATION`
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 0
+[Stack priority](../core-rules/conditions.md): 0
 
 ## Notes
 
@@ -44,4 +44,4 @@ UID
 
 ## Sources of Blazing Retaliation
 
-- [Blazing Retaliation](https://bg3.wiki/wiki/Blazing_Retaliation)
+- [Blazing Retaliation](../features/actions/blazing-retaliation.md)

@@ -28,7 +28,7 @@ uids:
 
 **Chilling Grace**
 
-- Has Resistance to [Fire](https://bg3.wiki/wiki/Fire) damage as long as you have 50% [hit points](https://bg3.wiki/wiki/Hit_Points) or less.
+- Has Resistance to [Fire](../core-rules/damage-types/fire.md) damage as long as you have 50% [hit points](../core-rules/hit-points.md) or less.
 
 ## Technical details
 
@@ -36,10 +36,10 @@ UID
 
 `MAG_FIRE_RESISTANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `MAG_FIRE_RESISTANCE`
+[Stack ID](../core-rules/conditions.md): `MAG_FIRE_RESISTANCE`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
 ## Sources of Chilling Grace
 
-- [Chilling Grace](https://bg3.wiki/wiki/Chilling_Grace)
+- [Chilling Grace](../features/passive/chilling-grace.md)

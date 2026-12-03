@@ -23,7 +23,7 @@ uids:
 
 **Heart of Stone**
 
-- Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) until next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Gain [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) until next [Long Rest](../core-rules/resting.md).
 
 ## Technical details
 
@@ -33,4 +33,4 @@ UID
 
 ## Sources of Heart of Stone
 
-- [Heart of Stone](https://bg3.wiki/wiki/Heart_of_Stone)
+- [Heart of Stone](../items/consumables/heart-of-stone.md)

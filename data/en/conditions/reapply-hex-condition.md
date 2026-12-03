@@ -24,7 +24,7 @@ uids:
 
 **Reapply Hex**
 
-- Can cast Hex without expending a new [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Can cast Hex without expending a new [spell slot](../spells/spells.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `HEX_REAPPLY`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `HEX_REAPPLY`
+[Stack ID](../core-rules/conditions.md): `HEX_REAPPLY`
 
 ## Grants:
 
-- **[Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex) (Bonus Action)**: Curse a new creature without expending an extra [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+- **[Reapply Hex](../features/actions/reapply-hex.md) (Bonus Action)**: Curse a new creature without expending an extra [Spell Slot](../spells/spells.md).
 
 ## Sources of Reapply Hex
 
-- [Hex](https://bg3.wiki/wiki/Hex)
+- [Hex](../spells/level-1/hex.md)

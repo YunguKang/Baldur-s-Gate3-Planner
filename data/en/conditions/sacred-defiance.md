@@ -24,7 +24,7 @@ uids:
 
 **Sacred Defiance**
 
-- Affected entity has [Advantage](https://bg3.wiki/wiki/Advantage) against the effects of [Turn Undead](https://bg3.wiki/wiki/Turn_Undead) while near the spellcaster.
+- Affected entity has [Advantage](../core-rules/advantage.md) against the effects of [Turn Undead](../features/actions/turn-undead.md) while near the spellcaster.
 
 ## Technical details
 
@@ -32,10 +32,10 @@ UID
 
 `TURNINGDEFIANCE_GHAST_RESISTANCE`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TURNINGDEFIANCE_GHAST_RESISTANCE`
+[Stack ID](../core-rules/conditions.md): `TURNINGDEFIANCE_GHAST_RESISTANCE`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md)
 
 ## Sources of Sacred Defiance
 
-- [Sacred Defiance Aura](https://bg3.wiki/wiki/Sacred_Defiance_Aura)
+- [Sacred Defiance Aura](sacred-defiance-aura.md)

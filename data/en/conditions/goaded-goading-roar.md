@@ -23,7 +23,7 @@ uids:
 
 # Goaded (Goading Roar)
 
-> "Goaded" redirects here. For the version using by Goading Attack actions, see [Goaded (Goading Attack)](https://bg3.wiki/wiki/Goaded_(Goading_Attack)).
+> "Goaded" redirects here. For the version using by Goading Attack actions, see [Goaded (Goading Attack)](goaded-goading-attack.md).
 
 **Goaded**
 
@@ -31,13 +31,13 @@ uids:
 
 ## Technical details
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TAUNTED`
+[Stack ID](../core-rules/conditions.md): `TAUNTED`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_Taunted](https://bg3.wiki/wiki/SG_Taunted)
+[Status groups](../core-rules/status-groups.md): [SG_Taunted](technical/sg-taunted.md)
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): end of turn
+[Loses duration](../core-rules/conditions.md): end of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [LoseControl](https://bg3.wiki/wiki/Status_properties/LoseControl), [LoseControlFriendly](https://bg3.wiki/wiki/Status_properties/LoseControlFriendly), [OverheadOnTurn](https://bg3.wiki/wiki/Status_properties/OverheadOnTurn)
+[More properties](../core-rules/conditions.md): [LoseControl](technical/status-properties-losecontrol.md), [LoseControlFriendly](technical/status-properties-losecontrolfriendly.md), [OverheadOnTurn](technical/status-properties-overheadonturn.md)
 
 ## Notes
 
@@ -51,5 +51,5 @@ uids:
 
 ## Sources of Goaded
 
-- [Goading Blast](https://bg3.wiki/wiki/Goading_Blast)
-- [Goading Roar](https://bg3.wiki/wiki/Goading_Roar)
+- [Goading Blast](../features/actions/goading-blast.md)
+- [Goading Roar](../features/actions/goading-roar.md)

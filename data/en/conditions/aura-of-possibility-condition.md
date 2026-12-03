@@ -24,7 +24,7 @@ uids:
 
 **Aura of Possibility**
 
-- While near the God of Ambition, this creature has a +10 bonus to all [Ability Checks](https://bg3.wiki/wiki/Ability_Checks).
+- While near the God of Ambition, this creature has a +10 bonus to all [Ability Checks](../core-rules/abilities.md).
 
 ## Technical details
 
@@ -32,12 +32,12 @@ UID
 
 `EPI_GALEGOD_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `EPI_GALEGOD_BUFF`
+[Stack ID](../core-rules/conditions.md): `EPI_GALEGOD_BUFF`
 
-[Loses duration](https://bg3.wiki/wiki/Conditions#Duration): start of turn
+[Loses duration](../core-rules/conditions.md): start of turn
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Aura of Possibility
 
-- [Aura of Possibility](https://bg3.wiki/wiki/Aura_of_Possibility_(aura))
+- [Aura of Possibility](aura-of-possibility-aura.md)

@@ -25,7 +25,7 @@ uids:
 
 **Aura of Warding**
 
-- [Resistant](https://bg3.wiki/wiki/Resistant) to damage from spells within 3 m (10 ft) of the spellcaster.
+- [Resistant](../core-rules/resistances.md) to damage from spells within 3 m (10 ft) of the spellcaster.
 
 ## Technical details
 
@@ -33,17 +33,17 @@ UID
 
 `AURA_OF_WARDING_BUFF`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `AURA_OF_WARDING`
+[Stack ID](../core-rules/conditions.md): `AURA_OF_WARDING`
 
-[Status groups](https://bg3.wiki/wiki/Status_groups): [SG_RemoveOnRespec](https://bg3.wiki/wiki/SG_RemoveOnRespec)
+[Status groups](../core-rules/status-groups.md): [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-[Stack priority](https://bg3.wiki/wiki/Stack_priority): 5
+[Stack priority](../core-rules/conditions.md): 5
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [DisableCombatlog](https://bg3.wiki/wiki/Status_properties/DisableCombatlog), [DisableOverhead](https://bg3.wiki/wiki/Status_properties/DisableOverhead)
+[More properties](../core-rules/conditions.md): [DisableCombatlog](technical/status-properties-disablecombatlog.md), [DisableOverhead](technical/status-properties-disableoverhead.md)
 
 ## Sources of Aura of Warding
 
-- [Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding_(aura))
+- [Aura of Warding](aura-of-warding-aura.md)
 
 ## Conditions with the same stack ID
 
@@ -57,5 +57,5 @@ AURA_OF_WARDING
 
 | Condition | Effects |
 |---|---|
-| Aura of Warding | • [Resistant](https://bg3.wiki/wiki/Resistant) to damage from spells within 3 m (10 ft) of the spellcaster. |
-| [Aura of Warding](https://bg3.wiki/wiki/Aura_of_Warding_(aura)) | • The paladin and any nearby allies have [Resistance](https://bg3.wiki/wiki/Resistant) to damage from spells. |
+| Aura of Warding | • [Resistant](../core-rules/resistances.md) to damage from spells within 3 m (10 ft) of the spellcaster. |
+| [Aura of Warding](aura-of-warding-aura.md) | • The paladin and any nearby allies have [Resistance](../core-rules/resistances.md) to damage from spells. |

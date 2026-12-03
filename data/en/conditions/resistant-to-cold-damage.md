@@ -32,10 +32,10 @@ UID
 
 `TWN_DISTILLERY_AURA_COLD`
 
-[Stack ID](https://bg3.wiki/wiki/Stack_ID): `TWN_DISTILLERY_RESISTANCE_COLD`
+[Stack ID](../core-rules/conditions.md): `TWN_DISTILLERY_RESISTANCE_COLD`
 
-[More properties](https://bg3.wiki/wiki/Status_properties): [ForceOverhead](https://bg3.wiki/wiki/Status_properties/ForceOverhead)
+[More properties](../core-rules/conditions.md): [ForceOverhead](technical/status-properties-forceoverhead.md)
 
 ## Sources of Resistant to Cold Damage
 
-- [Cold Resistance Aura](https://bg3.wiki/wiki/Cold_Resistance_Aura)
+- [Cold Resistance Aura](cold-resistance-aura.md)

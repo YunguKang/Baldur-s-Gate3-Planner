@@ -44,7 +44,7 @@ UIDs
 
 ## Creatures with Infernal Legion
 
-- [Merregon Legionnaire](https://bg3.wiki/wiki/Merregon_Legionnaire)
+- [Merregon Legionnaire](../creatures/merregon-legionnaire.md)
 
 ## Brief preview
 
