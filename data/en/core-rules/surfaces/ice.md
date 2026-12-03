@@ -60,28 +60,28 @@ This area can be created by the following:
 ### Spells and actions
 
 - [Blade of Rime](../../features/actions/blade-of-rime.md)
-- [Chromatic Orb: Cold](https://bg3.wiki/wiki/Chromatic_Orb:_Cold)
-- [Death Burst (Cold)](https://bg3.wiki/wiki/Death_Burst_(Cold))
-- [Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle)
+- [Chromatic Orb: Cold](../../spells/level-1/chromatic-orb-cold.md)
+- [Death Burst (Cold)](../../features/actions/death-burst-cold.md)
+- [Explosive Icicle](../../features/actions/explosive-icicle.md)
 - [Ice Knife](../../spells/level-1/ice-knife.md)
 - [Ice Storm](../../spells/level-4/ice-storm.md)
-- [Icy Regurgitation](https://bg3.wiki/wiki/Icy_Regurgitation)
-- [Magic Allergy: Ice Bloom](https://bg3.wiki/wiki/Magic_Allergy:_Ice_Bloom)
-- [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke's_Freezing_Sphere_(Launch))
+- [Icy Regurgitation](../../features/actions/icy-regurgitation.md)
+- [Magic Allergy: Ice Bloom](../../features/actions/magic-allergy-ice-bloom.md)
+- [Otiluke's Freezing Sphere (Launch)](../../spells/level-6/otilukes-freezing-sphere-launch.md)
 - [Sleet Storm](../../spells/level-3/sleet-storm.md)
-- [Sphere of Elemental Balance: Cold](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Cold)
+- [Sphere of Elemental Balance: Cold](../../features/actions/sphere-of-elemental-balance-cold.md)
 
 ## Interactions
 
 - Ice can be formed when many "wet" surfaces are exposed to [Cold](../damage-types/cold.md) damage. Ice formed this way lasts for 2 turns and melts into water afterwards. These surfaces include:
-  - [Blood](https://bg3.wiki/wiki/Blood_(surface))
+  - [Blood](blood-surface.md)
   - [Water](water-surface.md)
-  - [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface))
+  - [Alcohol](alcohol-surface.md)
   - [Acid](acid-surface.md)
-  - [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface)) and other coatings
+  - [Simple Toxin](simple-toxin-surface.md) and other coatings
 - Ice melts into [Water](water-surface.md) when exposed to [Fire](../damage-types/fire.md) damage.
 - Ice surfaces created (by any method) on top of existing surfaces behave differently from those made on normal ground. Ice surfaces on normal ground instantly trigger a saving throw to fall Prone on creation, while those made on other surfaces do not.
-  - [Blood](https://bg3.wiki/wiki/Blood_(surface)) surfaces are produced by most instances of [physical damage](https://bg3.wiki/wiki/Physical_damage), so to ensure that creatures make an initial save to fall Prone when creating an ice surface beneath them, avoid dealing physical damage.
+  - [Blood](blood-surface.md) surfaces are produced by most instances of [physical damage](https://bg3.wiki/wiki/Physical_damage), so to ensure that creatures make an initial save to fall Prone when creating an ice surface beneath them, avoid dealing physical damage.
 
 ## Notes
 

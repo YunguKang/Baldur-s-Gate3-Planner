@@ -41,22 +41,22 @@ This area can be created by the following:
 
 - [Alchemist's Fire](../../items/consumables/alchemists-fire.md)
 - [Arrow of Fire](../../items/consumables/arrow-of-fire.md)
-- [Concussion Grenade](https://bg3.wiki/wiki/Concussion_Grenade)
-- [Flammable Slime Bomb](https://bg3.wiki/wiki/Flammable_Slime_Bomb)
-- [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial)
-- [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel)
+- [Concussion Grenade](../../items/consumables/concussion-grenade.md)
+- [Flammable Slime Bomb](../../items/consumables/flammable-slime-bomb.md)
+- [Runepowder Vial](../../items/consumables/runepowder-vial.md)
+- [Runepowder Barrel](../../items/consumables/runepowder-barrel.md)
 
 ### Spells and actions
 
-- [Chromatic Orb: Fire](https://bg3.wiki/wiki/Chromatic_Orb:_Fire)
-- [Death Burst (Fire)](https://bg3.wiki/wiki/Death_Burst_(Fire))
-- [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder)
-- [Fiery Regurgitation](https://bg3.wiki/wiki/Fiery_Regurgitation)
-- [Firewine Explosion](https://bg3.wiki/wiki/Firewine_Explosion)
+- [Chromatic Orb: Fire](../../spells/level-1/chromatic-orb-fire.md)
+- [Death Burst (Fire)](../../features/actions/death-burst-fire.md)
+- [Erupting Cinder](../../features/actions/erupting-cinder.md)
+- [Fiery Regurgitation](../../features/actions/fiery-regurgitation.md)
+- [Firewine Explosion](../../features/actions/firewine-explosion.md)
 - [Incinerate](../../spells/level-6/incinerate.md)
 - [Self Immolation](../../features/actions/self-immolation.md)
-- [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch)
-- [Sphere of Elemental Balance: Fire](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Fire)
+- [Smouldering Touch](../../features/actions/smouldering-touch.md)
+- [Sphere of Elemental Balance: Fire](../../features/actions/sphere-of-elemental-balance-fire.md)
 
 ## Interactions
 
@@ -64,9 +64,9 @@ This area can be created by the following:
 
 A Fire surface can also be created by:
 
-- Exploding a [Oil](https://bg3.wiki/wiki/Oil_Barrel), [Smokepowder](https://bg3.wiki/wiki/Smokepowder_Barrel) and/or [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel).
-- Igniting an [Oil](https://bg3.wiki/wiki/Oil), [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)), [Grease](grease-surface.md), [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)), and/or [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)).
+- Exploding a [Oil](../../items/consumables/oil-barrel.md), [Smokepowder](../../items/consumables/smokepowder-barrel.md) and/or [Firewine Barrel](../../items/consumables/firewine-barrel.md).
+- Igniting an [Oil](oil.md), [Smokepowder](smokepowder-surface.md), [Grease](grease-surface.md), [Unstable Blood](unstable-blood-surface.md), and/or [Alcohol](alcohol-surface.md).
 
-When the fire burns out, it leaves behind an [Ash](https://bg3.wiki/wiki/Ash) surface.
+When the fire burns out, it leaves behind an [Ash](ash.md) surface.
 
-- Turns into a [Steam Cloud](https://bg3.wiki/wiki/Steam_Cloud) for Duration: 10 turns after being exposed to water surface.
+- Turns into a [Steam Cloud](steam-cloud.md) for Duration: 10 turns after being exposed to water surface.

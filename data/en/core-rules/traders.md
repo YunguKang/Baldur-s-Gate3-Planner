@@ -13,16 +13,16 @@ wiki_categories:
 
 # Traders
 
-> See also: [List of traders](https://bg3.wiki/wiki/List_of_traders)
+> See also: [List of traders](../lists/list-of-traders.md)
 
 **Traders** are characters who have an expanded set of items and extra money. They are marked with a on the minimap. Talking to a trader often leads to a dialogue option which opens the trading interface, Some traders have no role in the game beyond their trade inventory.
 
 ## Trade inventory
 
-In addition to the normal inventory of items most characters have, each trader also has a set of items they can sell, called a trade inventory. Some items are guaranteed – usually unique magic items – while most items are picked from [Treasure Tables](https://bg3.wiki/wiki/Treasure_Table). Certain items in these tables are based on the [character level](character-level.md) of the first party member who trades with (or pickpockets) the merchant after their inventory has refreshed. Merchant inventory is refreshed at each long rest or upon any character level-up, although items previously sold or traded to them usually remain available. Unique equipment for sale is not refreshed, and some items are available only at specific [levels](../classes/classes.md), for example:
+In addition to the normal inventory of items most characters have, each trader also has a set of items they can sell, called a trade inventory. Some items are guaranteed – usually unique magic items – while most items are picked from [Treasure Tables](../items/tables/treasure-table.md). Certain items in these tables are based on the [character level](character-level.md) of the first party member who trades with (or pickpockets) the merchant after their inventory has refreshed. Merchant inventory is refreshed at each long rest or upon any character level-up, although items previously sold or traded to them usually remain available. Unique equipment for sale is not refreshed, and some items are available only at specific [levels](../classes/classes.md), for example:
 
-- A trader whose inventory rolls five times on the [Healing Potion Table](../unsorted/healing-potion-table.md) is effectively guaranteed to have five [Potions of Healing](../items/consumables/potion-of-healing.md) at level 3, but might have a mix of [Potions of Healing](../items/consumables/potion-of-healing.md) and [Potions of Greater Healing](../items/consumables/potion-of-greater-healing.md) at level 5.
-- The first party member to speak with a merchant who [sells armour](../unsorted/armour-trader-table.md) is character level 4; they may be able to purchase (or [steal](skills/sleight-of-hand.md)) [Ring Mail Armour](../equipment/armour/ring-mail-armour.md).
+- A trader whose inventory rolls five times on the [Healing Potion Table](../items/tables/healing-potion-table.md) is effectively guaranteed to have five [Potions of Healing](../items/consumables/potion-of-healing.md) at level 3, but might have a mix of [Potions of Healing](../items/consumables/potion-of-healing.md) and [Potions of Greater Healing](../items/consumables/potion-of-greater-healing.md) at level 5.
+- The first party member to speak with a merchant who [sells armour](../items/tables/armour-trader-table.md) is character level 4; they may be able to purchase (or [steal](skills/sleight-of-hand.md)) [Ring Mail Armour](../equipment/armour/ring-mail-armour.md).
 - Immediately after the level 4 character, another party member advances to character level 5 and speaks with the same merchant; this may unlock the availability of [Scale Mail](../equipment/armour/scale-mail.md) until the next refresh. The level 4 character may now also purchase this armour.
   - After this, another party member levels up to 6 and speaks with the same merchant; they may be able to purchase [Half Plate Armour](../equipment/armour/half-plate-armour.md). The level 4 and level 5 characters may now also purchase this armour (at least until the next long rest).
 
@@ -36,7 +36,7 @@ Traders can use consumables from their trade inventory during combat encounters.
 
 Traders have a set *wealth level* that, in combination with player level, determines how much gold they can have. Wealth can be poor, modest, normal, wealthy, or extremely rich.
 
-For a more detailed breakdown, see [Trader gold tables](https://bg3.wiki/wiki/Trader_gold_tables).
+For a more detailed breakdown, see [Trader gold tables](../items/tables/trader-gold-tables.md).
 
 ## Trading
 

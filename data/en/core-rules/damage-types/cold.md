@@ -13,7 +13,7 @@ wiki_categories:
 
 # Cold
 
-> This article is about the damage type. For other uses, see [Cold (disambiguation)](https://bg3.wiki/wiki/Cold_(disambiguation)).
+> This article is about the damage type. For other uses, see [Cold (disambiguation)](../../disambiguation/cold-disambiguation.md).
 
 **Cold** is one of the [damage types](../damage.md) in the game.
 
@@ -31,16 +31,16 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 ### Spells
 
 - [Armour of Agathys](../../spells/level-1/armour-of-agathys.md)
-- [Chromatic Orb: Cold](https://bg3.wiki/wiki/Chromatic_Orb:_Cold)
+- [Chromatic Orb: Cold](../../spells/level-1/chromatic-orb-cold.md)
 - [Cone of Cold](../../spells/level-5/cone-of-cold.md)
-- [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill)
-- [Glyph of Warding: Cold](https://bg3.wiki/wiki/Glyph_of_Warding:_Cold)
+- [Fire Shield: Chill](../../spells/level-4/fire-shield-chill.md)
+- [Glyph of Warding: Cold](../../spells/level-3/glyph-of-warding-cold.md)
 - [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md)
 - [Ice Knife](../../spells/level-1/ice-knife.md)
 - [Ice Storm](../../spells/level-4/ice-storm.md)
-- [Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke's_Conveniently_Portable_Freezing_Sphere)
+- [Otiluke's Conveniently Portable Freezing Sphere](../../spells/level-6/otilukes-conveniently-portable-freezing-sphere.md)
 - [Otiluke's Freezing Sphere](../../spells/level-6/otilukes-freezing-sphere.md)
-- [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke's_Freezing_Sphere_(Launch))
+- [Otiluke's Freezing Sphere (Launch)](../../spells/level-6/otilukes-freezing-sphere-launch.md)
 - [Ray of Frost](../../spells/level-0/ray-of-frost.md)
 - [Wall of Ice](../../spells/level-6/wall-of-ice.md)
 
@@ -48,20 +48,20 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 - [Blade of Rime](../../features/actions/blade-of-rime.md)
 - [Chill of the Mountain](../../features/actions/chill-of-the-mountain.md)
-- [Sphere of Elemental Balance: Cold](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Cold)
+- [Sphere of Elemental Balance: Cold](../../features/actions/sphere-of-elemental-balance-cold.md)
 
 ### Special actions
 
 - [Divine Strike: Cold (Melee)](../../features/actions/divine-strike-cold-melee.md)
 - [Divine Strike: Cold (Ranged)](../../features/actions/divine-strike-cold-ranged.md)
-- [Elemental Cleaver (cold)](https://bg3.wiki/wiki/Elemental_Cleaver_(cold))
-- [Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle)
+- [Elemental Cleaver (cold)](../../features/actions/elemental-cleaver-cold.md)
+- [Explosive Icicle](../../features/actions/explosive-icicle.md)
 - [Frigid Blade](../../features/actions/frigid-blade.md)
 - [Frost Breath](../../features/actions/frost-breath.md)
 - [Hiemal Strike](../../features/actions/hiemal-strike.md)
-- [Multiattack (Water Elemental)](https://bg3.wiki/wiki/Multiattack_(Water_Elemental))
-- [Slam (Water Elemental)](https://bg3.wiki/wiki/Slam_(Water_Elemental))
-- [Winter's Breath](https://bg3.wiki/wiki/Winter's_Breath)
+- [Multiattack (Water Elemental)](../../features/actions/multiattack-water-elemental.md)
+- [Slam (Water Elemental)](../../features/actions/slam-water-elemental.md)
+- [Winter's Breath](../../features/actions/winters-breath.md)
 
 ### Weapons
 
@@ -82,8 +82,8 @@ The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used t
 ## Interactions
 
 - [Snowburst Ring](../../equipment/rings/snowburst-ring.md): Upon dealing cold damage, create [Ice](../surfaces/ice.md) around the target.
-- [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches): Upon dealing cold damage, inflict [Encrusted with Frost](../../conditions/encrusted-with-frost.md).
+- [Winter's Clutches](../../equipment/handwear/winters-clutches.md): Upon dealing cold damage, inflict [Encrusted with Frost](../../conditions/encrusted-with-frost.md).
 - [Robe of Summer](../../equipment/armour/robe-of-summer.md), [Icebite Robe](../../equipment/armour/icebite-robe.md), and [Wavemother's Robe](../../equipment/armour/wavemothers-robe.md): Gain [resistance](../resistances.md) to cold.
 - [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md): When dealing cold damage with a [cantrip](../../spells/lists/list-of-cantrips.md), adds the [spellcasting modifier](../../spells/spells.md) to the damage.
 - [Mourning Frost](../../equipment/weapons/mourning-frost.md): When dealing Cold damage, the wielder deals an additional 1 Cold.
-- Wet surfaces such as [Water](../surfaces/water-surface.md), [Oil](https://bg3.wiki/wiki/Oil), [Acid](../surfaces/acid-surface.md), etc. temporarily become [Ice](../surfaces/ice.md) upon receiving cold damage, but it always melts back into [Water](../surfaces/water-surface.md).
+- Wet surfaces such as [Water](../surfaces/water-surface.md), [Oil](../surfaces/oil.md), [Acid](../surfaces/acid-surface.md), etc. temporarily become [Ice](../surfaces/ice.md) upon receiving cold damage, but it always melts back into [Water](../surfaces/water-surface.md).

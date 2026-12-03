@@ -13,7 +13,7 @@ wiki_categories:
 
 # Fire
 
-> This article is about the damage type. For other uses, see [Fire (disambiguation)](https://bg3.wiki/wiki/Fire_(disambiguation)).
+> This article is about the damage type. For other uses, see [Fire (disambiguation)](../../disambiguation/fire-disambiguation.md).
 
 **Fire** is one of the [damage types](../damage.md) in the game.
 
@@ -31,27 +31,27 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 ### Spells
 
 - [Burning Hands](../../spells/level-1/burning-hands.md)
-- [Chromatic Orb: Fire](https://bg3.wiki/wiki/Chromatic_Orb:_Fire)
+- [Chromatic Orb: Fire](../../spells/level-1/chromatic-orb-fire.md)
 - [Fire Bolt](../../spells/level-0/fire-bolt.md)
 - [Fire Shield: Warm](../../spells/level-4/fire-shield-warm.md)
 - [Fireball](../../spells/level-3/fireball.md)
 - [Firebolt?](../../spells/level-0/firebolt.md)
 - [Flame Strike](../../spells/level-5/flame-strike.md)
 - [Flaming Sphere](../../spells/level-2/flaming-sphere.md)
-- [Glyph of Warding: Fire](https://bg3.wiki/wiki/Glyph_of_Warding:_Fire)
+- [Glyph of Warding: Fire](../../spells/level-3/glyph-of-warding-fire.md)
 - [Heat Metal](../../spells/level-2/heat-metal.md)
 - [Heat Metal: Reapply Damage](../../spells/level-2/heat-metal-reapply-damage.md)
 - [Hellflame Cleave](../../spells/level-0/hellflame-cleave.md)
 - [Hellish Rebuke](../../spells/level-1/hellish-rebuke.md)
-- [Incongruent Splash](https://bg3.wiki/wiki/Incongruent_Splash)
-- [Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke)
-- [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite)
-- [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands)
+- [Incongruent Splash](../../spells/level-1/incongruent-splash.md)
+- [Infernal Legacy: Hellish Rebuke](../../spells/level-1/infernal-legacy-hellish-rebuke.md)
+- [Legacy of Avernus: Searing Smite](../../spells/level-1/legacy-of-avernus-searing-smite.md)
+- [Legacy of Cania: Burning Hands](../../spells/level-1/legacy-of-cania-burning-hands.md)
 - [Produce Flame](../../spells/level-0/produce-flame.md)
-- [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl)
+- [Produce Flame: Hurl](../../spells/level-0/produce-flame-hurl.md)
 - [Rays of Fire (Cantrip)](../../spells/level-0/rays-of-fire-cantrip.md)
-- [Rays of Fire (Mol)](https://bg3.wiki/wiki/Rays_of_Fire_(Mol))
-- [Rolan's Fireball](https://bg3.wiki/wiki/Rolan's_Fireball)
+- [Rays of Fire (Mol)](../../spells/level-4/rays-of-fire-mol.md)
+- [Rolan's Fireball](../../spells/level-4/rolans-fireball.md)
 - [Scorching Ray](../../spells/level-2/scorching-ray.md)
 - [Searing Smite](../../spells/level-1/searing-smite.md)
 - [Wall of Fire](../../spells/level-4/wall-of-fire.md)
@@ -61,40 +61,40 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 - [Embrace of the Inferno](../../features/actions/embrace-of-the-inferno.md)
 - [Fangs of the Fire Snake](../../features/actions/fangs-of-the-fire-snake.md)
 - [Flames of the Phoenix](../../features/actions/flames-of-the-phoenix.md)
-- [Sphere of Elemental Balance: Fire](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Fire)
+- [Sphere of Elemental Balance: Fire](../../features/actions/sphere-of-elemental-balance-fire.md)
 - [Sweeping Cinder Strike](../../features/actions/sweeping-cinder-strike.md)
 
 ### Special actions
 
-- [Blazing Retaliation](https://bg3.wiki/wiki/Blazing_Retaliation)
-- [Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe)
+- [Blazing Retaliation](../../features/actions/blazing-retaliation.md)
+- [Cinderous Swipe](../../features/actions/cinderous-swipe.md)
 - [Divine Strike: Fire (Melee)](../../features/actions/divine-strike-fire-melee.md)
 - [Divine Strike: Fire (Ranged)](../../features/actions/divine-strike-fire-ranged.md)
-- [Elemental Cleaver (fire)](https://bg3.wiki/wiki/Elemental_Cleaver_(fire))
-- [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder)
-- [Explosion (Firewine Barrel)](https://bg3.wiki/wiki/Explosion_(Firewine_Barrel))
-- [Explosion (Oil Barrel)](https://bg3.wiki/wiki/Explosion_(Oil_Barrel))
-- [Explosion (Trap)](https://bg3.wiki/wiki/Explosion_(Trap))
-- [Fiendish Flameblast](https://bg3.wiki/wiki/Fiendish_Flameblast)
+- [Elemental Cleaver (fire)](../../features/actions/elemental-cleaver-fire.md)
+- [Erupting Cinder](../../features/actions/erupting-cinder.md)
+- [Explosion (Firewine Barrel)](../../features/actions/explosion-firewine-barrel.md)
+- [Explosion (Oil Barrel)](../../features/actions/explosion-oil-barrel.md)
+- [Explosion (Trap)](../../features/actions/explosion-trap.md)
+- [Fiendish Flameblast](../../features/actions/fiendish-flameblast.md)
 - [Fire Breath (Cone)](../../features/actions/fire-breath-cone.md)
 - [Fire Breath (Line)](../../features/actions/fire-breath-line.md)
-- [Flaming Blade](https://bg3.wiki/wiki/Flaming_Blade)
-- [Flammable Slime Bomb (action)](https://bg3.wiki/wiki/Flammable_Slime_Bomb_(action))
-- [Hell's Furnace](https://bg3.wiki/wiki/Hell's_Furnace)
+- [Flaming Blade](../../features/actions/flaming-blade.md)
+- [Flammable Slime Bomb (action)](../../features/actions/flammable-slime-bomb-action.md)
+- [Hell's Furnace](../../features/actions/hells-furnace.md)
 - [Hellcrawler](../../features/actions/hellcrawler.md)
 - [Immolating Gaze](../../features/actions/immolating-gaze.md)
-- [Kith'raki Inferno](https://bg3.wiki/wiki/Kith'raki_Inferno)
-- [Lorroakan's Firestorm](https://bg3.wiki/wiki/Lorroakan's_Firestorm)
-- [Multiattack (Fire Elemental)](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental))
-- [Nautiloid Airstrike](https://bg3.wiki/wiki/Nautiloid_Airstrike)
+- [Kith'raki Inferno](../../features/actions/kithraki-inferno.md)
+- [Lorroakan's Firestorm](../../features/actions/lorroakans-firestorm.md)
+- [Multiattack (Fire Elemental)](../../features/actions/multiattack-fire-elemental.md)
+- [Nautiloid Airstrike](../../features/actions/nautiloid-airstrike.md)
 - [Overheat](../../features/actions/overheat.md)
-- [Ram](https://bg3.wiki/wiki/Ram)
-- [Really Warm Hug](https://bg3.wiki/wiki/Really_Warm_Hug)
-- [Rolan's Firestorm](https://bg3.wiki/wiki/Rolan's_Firestorm)
+- [Ram](../../features/actions/ram.md)
+- [Really Warm Hug](../../features/actions/really-warm-hug.md)
+- [Rolan's Firestorm](../../features/actions/rolans-firestorm.md)
 - [Scorching Strike](../../features/actions/scorching-strike.md)
 - [Searing Blood](../../features/actions/searing-blood.md)
 - [Self Immolation](../../features/actions/self-immolation.md)
-- [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch)
+- [Smouldering Touch](../../features/actions/smouldering-touch.md)
 
 ### Weapons
 
@@ -119,8 +119,8 @@ The following weapons deal Fire damage as part of their regular attacks.
 The following equipment adds Fire damage to the wearer's attacks or deals Fire damage through other means.
 
 - [Exterminator's Axe](../../equipment/weapons/exterminators-axe.md): Deals an additional 1d6 Fire damage to [Plants](../../races/plant.md), [Myconids](../../races/myconid.md)*[[See: Bugs](../../features/passive/scourge-of-pests.md)]*, and [Small](../creature-size.md) creatures.
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves): Your weapon attacks deal an additional 1d4 Fire damage. Your unarmed attacks deal an additional 1d4 [Necrotic](necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
-- [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle): Your unarmed attacks deal an additional 1d4 Fire.
+- [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md): Your weapon attacks deal an additional 1d4 Fire damage. Your unarmed attacks deal an additional 1d4 [Necrotic](necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
+- [Gloves of Cinder and Sizzle](../../equipment/handwear/gloves-of-cinder-and-sizzle.md): Your unarmed attacks deal an additional 1d4 Fire.
 - [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md): Your weapon attacks deal an additional 1d6 Fire damage. Your unarmed attacks deal an additional 1d6 [Necrotic](necrotic.md) damage, and can possibly inflict [Bleeding](../../conditions/bleeding.md).
 
 ### Consumables
@@ -132,12 +132,12 @@ The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used t
 
 ## Interactions
 
-- [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves): Whenever you deal Fire damage, you gain 2 turns of [Heat](../../conditions/heat.md).
+- [Thermoarcanic Gloves](../../equipment/handwear/thermoarcanic-gloves.md): Whenever you deal Fire damage, you gain 2 turns of [Heat](../../conditions/heat.md).
 - [Hat of Fire Acuity](../../equipment/headwear/hat-of-fire-acuity.md): Whenever you deal Fire damage, you gain [Arcane Acuity](../../conditions/arcane-acuity.md) for 2 turns.
 - [Pyroquickness Hat](../../equipment/headwear/pyroquickness-hat.md): When you deal Fire damage with a levelled spell, you [Burn](../../conditions/burning.md) yourself and gain an additional [Bonus Action](../resources.md) this round.
 - [Grymskull Helm](../../equipment/headwear/grymskull-helm.md): Gain [resistance](../resistances.md) to fire.
 - [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md): When one of your [cantrips](../../spells/lists/list-of-cantrips.md) deals [Acid](acid.md), [Cold](cold.md), Fire, [Lightning](lightning.md), or [Thunder](thunder.md) damage, add your [Spellcasting Modifier](../../spells/spells.md) to the damage dealt.
 - [Ice](../surfaces/ice.md) surfaces turn into [Water](../surfaces/water-surface.md) upon receiving fire damage.
 - Torches and similar interactive environment items that can [Burn](../../conditions/burning.md) will light up upon receiving fire damage.
-- Explosive items such as the [Firewine Barrel](https://bg3.wiki/wiki/Firewine_Barrel) and [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel) explode upon receiving fire damage.
-- Flammable surfaces such as [Oil](https://bg3.wiki/wiki/Oil) and [Alcohol](https://bg3.wiki/wiki/Alcohol_(surface)) turn into [Fire](../surfaces/fire-surface.md) upon receiving fire damage.
+- Explosive items such as the [Firewine Barrel](../../items/consumables/firewine-barrel.md) and [Oil Barrel](../../items/consumables/oil-barrel.md) explode upon receiving fire damage.
+- Flammable surfaces such as [Oil](../surfaces/oil.md) and [Alcohol](../surfaces/alcohol-surface.md) turn into [Fire](../surfaces/fire-surface.md) upon receiving fire damage.

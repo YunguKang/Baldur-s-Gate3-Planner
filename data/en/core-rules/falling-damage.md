@@ -53,16 +53,16 @@ Any source of resistance to bludgeoning damage will grant the creature resistanc
 - [Slow Fall](../features/passive/slow-fall.md): Reaction granted to monks at level 4.
 - [Aspect of the Beast: Chimpanzee](../features/passive/aspect-of-the-beast-chimpanzee.md): Class feature that can be taken by barbarians at level 6 or 10 if they chose the [Wildheart](../classes/subclasses/wildheart.md) subclass.
 - [Cat's Grace](../spells/level-2/cats-grace.md): Variant of [Enhance Ability](../spells/level-2/enhance-ability.md) availiable to bards, clerics, druids, and sorcerers at level 3 or from [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md).
-- [Feline Fall](https://bg3.wiki/wiki/Feline_Fall): Passive feature unique to [Cats](../races/cat.md).
+- [Feline Fall](../features/passive/feline-fall.md): Passive feature unique to [Cats](../races/cat.md).
 - [Wild Shape: Cat](../conditions/wild-shape-cat-condition.md): Cat wildshape
 
 ### Sources of immunity
 
-- [Feather Fall](../conditions/feather-fall-condition.md): Condition granted by [Feather Fall](../spells/level-1/feather-fall.md), [Potion of Feather Fall](../items/consumables/potion-of-feather-fall.md), [Scroll of Feather Fall](https://bg3.wiki/wiki/Scroll_of_Feather_Fall), and [Corvid Token](../equipment/amulets/corvid-token.md).
+- [Feather Fall](../conditions/feather-fall-condition.md): Condition granted by [Feather Fall](../spells/level-1/feather-fall.md), [Potion of Feather Fall](../items/consumables/potion-of-feather-fall.md), [Scroll of Feather Fall](../items/consumables/scroll-of-feather-fall.md), and [Corvid Token](../equipment/amulets/corvid-token.md).
 - [Web](../spells/level-2/web.md): Landing in the [Web](surfaces/web-surface.md) surface created by this spell nullifies all fall damage from any height.
 - [Veil of the Wind](../features/passive/veil-of-the-wind.md): Passive feature granted by [Nyrulna](../equipment/weapons/nyrulna.md).
-- [Astral Gravity](https://bg3.wiki/wiki/Astral_Gravity): Condition granted in the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) and the [Shadowfell](https://bg3.wiki/wiki/Shadowfell).
-- [Unearthly](https://bg3.wiki/wiki/Unearthly): Passive feature unique to [Poltergeists](../creatures/poltergeist.md).
+- [Astral Gravity](../conditions/astral-gravity.md): Condition granted in the [Astral Plane](../locations/astral-plane.md) and the [Shadowfell](../locations/shadowfell.md).
+- [Unearthly](../features/passive/unearthly.md): Passive feature unique to [Poltergeists](../creatures/poltergeist.md).
 - [Wild Shape: Dire Raven](../conditions/wild-shape-dire-raven-condition.md): Dire raven wild shape.
 - [Wild Shape: Giant Spider](../conditions/wild-shape-giant-spider-condition.md): Giant spider wild shape.
 
@@ -78,7 +78,7 @@ Crushing damage=round((Weight⋅0.000005+1)⋅Fall Height−1)
 
 ## Notes and references
 
-1. ↑ The abilities which can cause fall damage have the [AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)) spell flag.
+1. ↑ The abilities which can cause fall damage have the [AddFallDamageOnLand](../spells/technical/addfalldamageonland-spell-flag.md) spell flag.
 
 1. ↑ [https://www.dndbeyond.com/sources/basic-rules/adventuring#Falling](https://www.dndbeyond.com/sources/basic-rules/adventuring#Falling)
 2. ↑ This extra damage is only added from passives or conditions that use DamageBonus() but do not require the source to be an unarmed, weapon, or spell attack to trigger.[*verify*]

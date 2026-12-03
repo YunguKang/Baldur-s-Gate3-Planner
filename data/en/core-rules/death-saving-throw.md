@@ -13,7 +13,7 @@ wiki_categories:
 
 # Death saving throw
 
-A **death saving throw** is a special type of [saving throw](saving-throws.md) that a [Downed](../conditions/downed.md) creature must make to avoid dying. Typically, death saving throws are only performed by player characters, [companions](../characters/companions.md), and certain notable [non-player characters](non-player-characters.md). Most enemy creatures simply die when reduced to 0 [hit points](hit-points.md) from [damage](damage.md) that is not [non-lethal](https://bg3.wiki/wiki/Non-Lethal_Damage).
+A **death saving throw** is a special type of [saving throw](saving-throws.md) that a [Downed](../conditions/downed.md) creature must make to avoid dying. Typically, death saving throws are only performed by player characters, [companions](../characters/companions.md), and certain notable [non-player characters](non-player-characters.md). Most enemy creatures simply die when reduced to 0 [hit points](hit-points.md) from [damage](damage.md) that is not [non-lethal](../conditions/non-lethal-damage.md).
 
 ## Rolling death saving throws
 
@@ -24,7 +24,7 @@ The die rolled is a d20 and the [Difficulty Class](dice-rolls.md) of the roll is
 - Bonuses to saving throws from conditions (e.g. [Bless](../spells/level-1/bless.md) or [Aura of Protection](../features/actions/aura-of-protection.md)) and bonuses from items that specifically add to death saving throw (e.g. [Family Ring](../equipment/rings/family-ring.md)) are added to this roll.
 - [Proficiency bonus](proficiency.md) is *not* added to the roll, as characters cannot be proficient in death saving throws.
 - [Ability score modifiers](abilities.md) are *not* added to the roll as a death saving throw is not tied to any [ability score](abilities.md).
-- As of Hotfix #6, bonuses to generic saving throws from items (e.g. [Safeguard Shield](https://bg3.wiki/wiki/Safeguard_Shield)) are *not* added to the roll.
+- As of Hotfix #6, bonuses to generic saving throws from items (e.g. [Safeguard Shield](../equipment/shields/safeguard-shield.md)) are *not* added to the roll.
 
 If the Downed creature rolls a total of three failures, they die. If the creature rolls three successes *before* rolling three failures, they become **Stable** - though still unconscious - and no longer need to make death saving throws.
 
@@ -48,5 +48,5 @@ A critical hit against a Downed target results in 2 failed saves. Further, melee
 
 - [Revivify](../spells/level-3/revivify.md)
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
-- [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
+- [Scroll of True Resurrection](../items/consumables/scroll-of-true-resurrection.md)
 - Revival through [Withers'](../creatures/withers.md) services for 200 gold

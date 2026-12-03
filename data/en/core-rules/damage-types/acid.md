@@ -13,7 +13,7 @@ wiki_categories:
 
 # Acid
 
-> This article is about the damage type. For other uses, see [Acid (disambiguation)](https://bg3.wiki/wiki/Acid_(disambiguation)).
+> This article is about the damage type. For other uses, see [Acid (disambiguation)](../../disambiguation/acid-disambiguation.md).
 
 **Acid** is one of the [damage types](../damage.md) in the game.
 
@@ -31,23 +31,23 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 ### Spells
 
 - [Acid Splash](../../spells/level-0/acid-splash.md)
-- [Chromatic Orb: Acid](https://bg3.wiki/wiki/Chromatic_Orb:_Acid)
-- [Glyph of Warding: Acid](https://bg3.wiki/wiki/Glyph_of_Warding:_Acid)
+- [Chromatic Orb: Acid](../../spells/level-1/chromatic-orb-acid.md)
+- [Glyph of Warding: Acid](../../spells/level-3/glyph-of-warding-acid.md)
 - [Hunger of Hadar](../../spells/level-3/hunger-of-hadar.md)
 - [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)
 
 ### Class actions
 
-- [Bite (Dilophosaurus)](https://bg3.wiki/wiki/Bite_(Dilophosaurus))
+- [Bite (Dilophosaurus)](../../features/actions/bite-dilophosaurus.md)
 - [Corrosive Spit](../../features/actions/corrosive-spit.md)
-- [Sphere of Elemental Balance: Acid](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Acid)
+- [Sphere of Elemental Balance: Acid](../../features/actions/sphere-of-elemental-balance-acid.md)
 
 ### Special actions
 
 - [Acid Breath](../../features/actions/acid-breath.md)
-- [Bufotoxin](https://bg3.wiki/wiki/Bufotoxin)
+- [Bufotoxin](../../features/actions/bufotoxin.md)
 - [Corrosive Strike](../../features/actions/corrosive-strike.md)
-- [Elemental Cleaver (acid)](https://bg3.wiki/wiki/Elemental_Cleaver_(acid))
+- [Elemental Cleaver (acid)](../../features/actions/elemental-cleaver-acid.md)
 
 ### Weapons
 
@@ -66,17 +66,17 @@ The following equipment adds Acid damage to the wearer's attacks or deals Acid d
 
 The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Acid damage. In the case of [arrows](../../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial): Deal 2d6 Acid in an area. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 13) to negate.
+- [Acid Vial](../../items/consumables/acid-vial.md): Deal 2d6 Acid in an area. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 13) to negate.
 - [Arrow of Acid](../../items/consumables/arrow-of-acid.md): Deal +2d4 Acid in an area. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 12) to negate.
-- [Brine Barrel](https://bg3.wiki/wiki/Brine_Barrel): Creates a [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine) surface dealing 1d4 Acid per turn.
-- [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb): Creates a [Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine) surface dealing 1d4 Acid per turn.
+- [Brine Barrel](../../items/consumables/brine-barrel.md): Creates a [Caustic Brine](../surfaces/caustic-brine.md) surface dealing 1d4 Acid per turn.
+- [Caustic Bulb](../../items/consumables/caustic-bulb.md): Creates a [Caustic Brine](../surfaces/caustic-brine.md) surface dealing 1d4 Acid per turn.
 
 ## Interactions
 
-- [Ichorous Gloves](https://bg3.wiki/wiki/Ichorous_Gloves): Upon dealing acid damage, also inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition)) on the target(s).
+- [Ichorous Gloves](../../equipment/handwear/ichorous-gloves.md): Upon dealing acid damage, also inflict [Noxious Fumes](../../conditions/noxious-fumes-acid-condition.md) on the target(s).
 - [Varsh Ko'kuu's Boots](../../equipment/footwear/varsh-kokuus-boots.md): [Acid](../surfaces/acid-surface.md) surfaces do not affect the wearer, and they are [resistant](../resistances.md) to Acid damage.
 - [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md): When dealing acid damage with a [cantrip](../../spells/lists/list-of-cantrips.md), adds the [spellcasting modifier](../../spells/spells.md) to the damage.
 
 ## Notes
 
-- [Acid Barrel](https://bg3.wiki/wiki/Acid_Barrel): Creates an [Acid](../surfaces/acid-surface.md) surface upon destruction, but doesn't deal any damage.
+- [Acid Barrel](../../items/consumables/acid-barrel.md): Creates an [Acid](../surfaces/acid-surface.md) surface upon destruction, but doesn't deal any damage.

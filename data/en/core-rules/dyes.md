@@ -21,61 +21,61 @@ wiki_categories:
 - While in the inventory screen, right-click the dye you want to use and select **Combine** in the list of options. Then drag the item that you want to be dyed into the empty box on the right side of the **Combine Items** menu and click on the **Combine** button.
 - The same dye can look wildly different when used on different kinds of equipment.
 - Dyeing an item that has already been dyed replaces the original dye; there is no means of combining multiple dyes on the same item.
-- Items that have a colour variant in the name (e.g., [Cosy Blue Shirt](https://bg3.wiki/wiki/Cosy_Blue_Shirt)) do not change names when dyed a different colour.
-- Dye can be removed from an item using [Dye Remover](https://bg3.wiki/wiki/Dye_Remover). Only one remover is needed per item, regardless of how many times it has been dyed.
+- Items that have a colour variant in the name (e.g., [Cosy Blue Shirt](../items/other/cosy-blue-shirt.md)) do not change names when dyed a different colour.
+- Dye can be removed from an item using [Dye Remover](../items/other/dye-remover.md). Only one remover is needed per item, regardless of how many times it has been dyed.
 
 ## Uncommon Dyes
 
 ### List of dyes
 
-- [Blue Dye](https://bg3.wiki/wiki/Blue_Dye)
-- [Green Dye](https://bg3.wiki/wiki/Green_Dye)
-- [Light Blue Dye](https://bg3.wiki/wiki/Light_Blue_Dye)
-- [Muddy Red Dye](https://bg3.wiki/wiki/Muddy_Red_Dye)
-- [Ocean Dye](https://bg3.wiki/wiki/Ocean_Dye)
-- [Orange Dye](https://bg3.wiki/wiki/Orange_Dye)
-- [Pale Green Dye](https://bg3.wiki/wiki/Pale_Green_Dye)
-- [Pale Orange Dye](https://bg3.wiki/wiki/Pale_Orange_Dye)
-- [Purple Dye](https://bg3.wiki/wiki/Purple_Dye)
-- [Red Dye](https://bg3.wiki/wiki/Red_Dye)
-- [Sea Green Dye](https://bg3.wiki/wiki/Sea_Green_Dye)
-- [Swamp Green Dye](https://bg3.wiki/wiki/Swamp_Green_Dye)
-- [Yellow Dye](https://bg3.wiki/wiki/Yellow_Dye)
+- [Blue Dye](../items/dyes/blue-dye.md)
+- [Green Dye](../items/dyes/green-dye.md)
+- [Light Blue Dye](../items/dyes/light-blue-dye.md)
+- [Muddy Red Dye](../items/dyes/muddy-red-dye.md)
+- [Ocean Dye](../items/dyes/ocean-dye.md)
+- [Orange Dye](../items/dyes/orange-dye.md)
+- [Pale Green Dye](../items/dyes/pale-green-dye.md)
+- [Pale Orange Dye](../items/dyes/pale-orange-dye.md)
+- [Purple Dye](../items/dyes/purple-dye.md)
+- [Red Dye](../items/dyes/red-dye.md)
+- [Sea Green Dye](../items/dyes/sea-green-dye.md)
+- [Swamp Green Dye](../items/dyes/swamp-green-dye.md)
+- [Yellow Dye](../items/dyes/yellow-dye.md)
 
 ## Rare Dyes
 
 ### List of dyes
 
-- [Baby Blue and Gold Dye](https://bg3.wiki/wiki/Baby_Blue_and_Gold_Dye)
-- [Black and Azure Dye](https://bg3.wiki/wiki/Black_and_Azure_Dye)
-- [Black and Furnace Red Dye](https://bg3.wiki/wiki/Black_and_Furnace_Red_Dye)
-- [Bloody Plum Dye](https://bg3.wiki/wiki/Bloody_Plum_Dye)
-- [Brown Alabaster Dye](https://bg3.wiki/wiki/Brown_Alabaster_Dye)
-- [Black and Jade Green Dye](https://bg3.wiki/wiki/Black_and_Jade_Green_Dye)
-- [Black and Summer Green Dye](https://bg3.wiki/wiki/Black_and_Summer_Green_Dye)
-- [Deep Lilac Dye](https://bg3.wiki/wiki/Deep_Lilac_Dye)
-- [Harlequin Black and White Dye](https://bg3.wiki/wiki/Harlequin_Black_and_White_Dye)
-- [Indigo Dye](https://bg3.wiki/wiki/Indigo_Dye)
-- [Lavender Dye](https://bg3.wiki/wiki/Lavender_Dye)
-- [Lime, Lemon, and Lichen Dye](https://bg3.wiki/wiki/Lime,_Lemon,_and_Lichen_Dye)
-- [Mellow Fruit Dye](https://bg3.wiki/wiki/Mellow_Fruit_Dye)
-- [Pale Pink Dye](https://bg3.wiki/wiki/Pale_Pink_Dye)
-- [Pink and Leaf Green Dye](https://bg3.wiki/wiki/Pink_and_Leaf_Green_Dye)
-- [Sage Green Dye](https://bg3.wiki/wiki/Sage_Green_Dye)
-- [White and Scarlet Dye](https://bg3.wiki/wiki/White_and_Scarlet_Dye)
+- [Baby Blue and Gold Dye](../items/dyes/baby-blue-and-gold-dye.md)
+- [Black and Azure Dye](../items/dyes/black-and-azure-dye.md)
+- [Black and Furnace Red Dye](../items/dyes/black-and-furnace-red-dye.md)
+- [Bloody Plum Dye](../items/dyes/bloody-plum-dye.md)
+- [Brown Alabaster Dye](../items/dyes/brown-alabaster-dye.md)
+- [Black and Jade Green Dye](../items/dyes/black-and-jade-green-dye.md)
+- [Black and Summer Green Dye](../items/dyes/black-and-summer-green-dye.md)
+- [Deep Lilac Dye](../items/dyes/deep-lilac-dye.md)
+- [Harlequin Black and White Dye](../items/dyes/harlequin-black-and-white-dye.md)
+- [Indigo Dye](../items/dyes/indigo-dye.md)
+- [Lavender Dye](../items/dyes/lavender-dye.md)
+- [Lime, Lemon, and Lichen Dye](../items/dyes/lime-lemon-and-lichen-dye.md)
+- [Mellow Fruit Dye](../items/dyes/mellow-fruit-dye.md)
+- [Pale Pink Dye](../items/dyes/pale-pink-dye.md)
+- [Pink and Leaf Green Dye](../items/dyes/pink-and-leaf-green-dye.md)
+- [Sage Green Dye](../items/dyes/sage-green-dye.md)
+- [White and Scarlet Dye](../items/dyes/white-and-scarlet-dye.md)
 
 ## Very Rare Dyes
 
 ### List of dyes
 
-- [Boreal Blue Dye](https://bg3.wiki/wiki/Boreal_Blue_Dye)
-- [Cobalt Dye](https://bg3.wiki/wiki/Cobalt_Dye)
-- [Custard and Pink Rose Dye](https://bg3.wiki/wiki/Custard_and_Pink_Rose_Dye)
-- [Dark Amethyst Dye](https://bg3.wiki/wiki/Dark_Amethyst_Dye)
-- [Drake General Dye](https://bg3.wiki/wiki/Drake_General_Dye)
-- [Faewild Green and Dun Dye](https://bg3.wiki/wiki/Faewild_Green_and_Dun_Dye)
-- [Gorgeous Maroon Dye](https://bg3.wiki/wiki/Gorgeous_Maroon_Dye)
-- [Jet and Pink Rose Dye](https://bg3.wiki/wiki/Jet_and_Pink_Rose_Dye)
-- [Lush Burgundy](https://bg3.wiki/wiki/Lush_Burgundy)
-- [Peach and Apricot Dye](https://bg3.wiki/wiki/Peach_and_Apricot_Dye)
-- [Sinful Red on Bone White](https://bg3.wiki/wiki/Sinful_Red_on_Bone_White)
+- [Boreal Blue Dye](../items/dyes/boreal-blue-dye.md)
+- [Cobalt Dye](../items/dyes/cobalt-dye.md)
+- [Custard and Pink Rose Dye](../items/dyes/custard-and-pink-rose-dye.md)
+- [Dark Amethyst Dye](../items/dyes/dark-amethyst-dye.md)
+- [Drake General Dye](../items/dyes/drake-general-dye.md)
+- [Faewild Green and Dun Dye](../items/dyes/faewild-green-and-dun-dye.md)
+- [Gorgeous Maroon Dye](../items/dyes/gorgeous-maroon-dye.md)
+- [Jet and Pink Rose Dye](../items/dyes/jet-and-pink-rose-dye.md)
+- [Lush Burgundy](../items/dyes/lush-burgundy.md)
+- [Peach and Apricot Dye](../items/dyes/peach-and-apricot-dye.md)
+- [Sinful Red on Bone White](../items/dyes/sinful-red-on-bone-white.md)

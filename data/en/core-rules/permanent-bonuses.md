@@ -165,7 +165,7 @@ Insert the [Waking Mind](../items/other/waking-mind.md) (found at X: 750 Y: -139
 
 ### Consumed Shadow Weave
 
-Level 3 Shadow Spell Slot [Level 3 Shadow Spell Slot](../features/passive/consumed-shadow-weave.md) - [Gale](https://bg3.wiki/wiki/Gale) gains an additional level three spell slot, separate from normal spell slots. Recharges per long rest.
+Level 3 Shadow Spell Slot [Level 3 Shadow Spell Slot](../features/passive/consumed-shadow-weave.md) - [Gale](../creatures/gale.md) gains an additional level three spell slot, separate from normal spell slots. Recharges per long rest.
 
 #### How to unlock
 
@@ -217,7 +217,7 @@ The following permanent character bonuses can be obtained in [Act Three](../ques
 
 Offer enough gold to one of the [deities](../lore/deities.md) in the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) to ask for a blessing. The exact amount of gold required depends on the [character's level](character-level.md) and the [difficulty](difficulty.md) settings. This can be done for every character, but an offering must be made for each of them.
 
-Alternatively, [Gale](https://bg3.wiki/wiki/Gale) can get this permanent bonus through dialogue. If Gale chooses to ask for [Mystra's](../creatures/mystra.md) forgiveness during their meeting at the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) in the [Lower City](../locations/lower-city.md), she grants him [Anointed in Splendour](../conditions/anointed-in-splendour.md).
+Alternatively, [Gale](../creatures/gale.md) can get this permanent bonus through dialogue. If Gale chooses to ask for [Mystra's](../creatures/mystra.md) forgiveness during their meeting at the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) in the [Lower City](../locations/lower-city.md), she grants him [Anointed in Splendour](../conditions/anointed-in-splendour.md).
 
 ### Partial Ceremorphosis
 

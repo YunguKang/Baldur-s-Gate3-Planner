@@ -14,7 +14,7 @@ wiki_categories:
 
 # Steam Cloud
 
-**Steam Cloud** is a type of [cloud](https://bg3.wiki/wiki/Cloud) that applies [Wet](https://bg3.wiki/wiki/Wet) to creatures residing within.
+**Steam Cloud** is a type of [cloud](https://bg3.wiki/wiki/Cloud) that applies [Wet](../../conditions/wet.md) to creatures residing within.
 
 ## Description
 
@@ -22,15 +22,15 @@ Applies Wet.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../resistances.md) to [Fire](../damage-types/fire.md) damage.
+- [Vulnerable](../resistances.md) to [Lightning](../damage-types/lightning.md) and [Cold](../damage-types/cold.md) damage.
 
 ## Creation
 
@@ -38,8 +38,8 @@ This area can be created by the following:
 
 ## Interactions
 
-- Turns into an [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam) for Duration: 2 turns after being exposed to lightning damage.
+- Turns into an [Electrified Steam](electrified-steam.md) for Duration: 2 turns after being exposed to lightning damage.
 
 ## Notes
 
-- Results from overlapping [Water](https://bg3.wiki/wiki/Water_(surface)) and [Fire](https://bg3.wiki/wiki/Fire_(surface)) surfaces.
+- Results from overlapping [Water](water-surface.md) and [Fire](fire-surface.md) surfaces.

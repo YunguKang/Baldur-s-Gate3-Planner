@@ -37,7 +37,7 @@ Some ways to become Tiny:
 
 - [Wild Shape: Cat](../features/actions/wild-shape-cat.md)
 - [Gaseous Form](../spells/level-3/gaseous-form.md)
-- [Reduce](https://bg3.wiki/wiki/Reduce) (if already being Small).
+- [Reduce](../spells/level-2/reduce.md) (if already being Small).
 
 ## Notes
 

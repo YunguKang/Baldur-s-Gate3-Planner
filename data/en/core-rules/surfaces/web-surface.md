@@ -39,7 +39,7 @@ Duration: 1 turn
 
 ## Condition: Difficult Terrain: Web
 
-**[Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)**
+**[Difficult Terrain: Web](../../conditions/difficult-terrain-web.md)**
 
 Duration: Whilst on surface
 
@@ -56,15 +56,15 @@ This area can be created by the following:
 ### Spells and actions
 
 - [Web](../../spells/level-2/web.md)
-- [Web (Spider Wild Shape)](https://bg3.wiki/wiki/Web_(Spider_Wild_Shape))
+- [Web (Spider Wild Shape)](../../features/actions/web-spider-wild-shape.md)
 - [Web (Spider)](../../features/actions/web-spider.md)
-- [Web (Phase Spider)](https://bg3.wiki/wiki/Web_(Phase_Spider))
+- [Web (Phase Spider)](../../features/actions/web-phase-spider.md)
 
 ## Notes
 
 - Prevents fall damage.
 - Contact with Fire turns it into a [Fire](fire-surface.md) surface.
-- Contact with [Blood](https://bg3.wiki/wiki/Blood) turns it into a [Blood](https://bg3.wiki/wiki/Blood_(surface)) surface.
+- Contact with [Blood](https://bg3.wiki/wiki/Blood) turns it into a [Blood](blood-surface.md) surface.
 - The DC for the Enwebbed condition depends on the caster, if created by a character, or DC 12 for [Web Grenade](../../items/consumables/web-grenade.md).
 - When a **Web (surface)** is applied, it can immediately [enweb](../../conditions/enwebbed.md) creatures. Enwebbed creatures are released at the begininng of their turn, and only when they creatures on the web area can become [Enwebbed](../../conditions/enwebbed.md) only when they walk on the web at least 1m, not when they [Jump](../../features/actions/jump.md), [Fly](../../disambiguation/fly.md), or take any other kind of bonus action or action. For enwebbed creatures there is a saving throw at the beginning of the next turn, but they are released no matter whether they succeed or fail the save.
 - Throwing a character onto this surface does not cause them to make the Dexterity saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](../../conditions/prone.md) is applied before the Dexterity saving throw.

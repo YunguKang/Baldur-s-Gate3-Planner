@@ -13,7 +13,7 @@ wiki_categories:
 
 # Poison
 
-> This article is about the damage type. For other uses, see [Poison (disambiguation)](https://bg3.wiki/wiki/Poison_(disambiguation)).
+> This article is about the damage type. For other uses, see [Poison (disambiguation)](../../disambiguation/poison-disambiguation.md).
 
 **Poison** is one of the [damage types](../damage.md) in the game.
 
@@ -30,7 +30,7 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 ### Spells
 
-- [Chromatic Orb: Poison](https://bg3.wiki/wiki/Chromatic_Orb:_Poison)
+- [Chromatic Orb: Poison](../../spells/level-1/chromatic-orb-poison.md)
 - [Cloudkill](../../spells/level-5/cloudkill.md)
 - [Poison Spray](../../spells/level-0/poison-spray.md)
 - [Ray of Sickness](../../spells/level-1/ray-of-sickness.md)
@@ -38,29 +38,29 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 ### Class actions
 
 - [Arcane Shot: Grasping Arrow](../../features/actions/arcane-shot-grasping-arrow.md)
-- [Sphere of Elemental Balance: Poison](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Poison)
+- [Sphere of Elemental Balance: Poison](../../features/actions/sphere-of-elemental-balance-poison.md)
 
 ### Special actions
 
 - [Bibberbang Spores](../../features/actions/bibberbang-spores.md)
-- [Bite (Spider)](https://bg3.wiki/wiki/Bite_(Spider))
+- [Bite (Spider)](../../features/actions/bite-spider.md)
 - [Divine Strike: Poison](../../features/actions/divine-strike-poison.md)
 - [Divine Strike: Poison (Melee)](../../features/actions/divine-strike-poison-melee.md)
 - [Divine Strike: Poison (Ranged)](../../features/actions/divine-strike-poison-ranged.md)
-- [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours)
+- [Healing Vapours](../../features/actions/healing-vapours.md)
 - [Poison Breath](../../features/actions/poison-breath.md)
 - [Poison Mist](../../features/actions/poison-mist.md)
-- [Sting (Imp)](https://bg3.wiki/wiki/Sting_(Imp))
+- [Sting (Imp)](../../features/actions/sting-imp.md)
 - [Timmask Spores (class action)](../../features/actions/timmask-spores-class-action.md)
-- [Venom Claws](https://bg3.wiki/wiki/Venom_Claws)
-- [Venomous Bite (Phase Spider Matriarch)](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider_Matriarch))
-- [Venomous Bite (Phase Spider)](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider))
-- [Venomous Discharge (Addled Frog)](https://bg3.wiki/wiki/Venomous_Discharge_(Addled_Frog))
-- [Venomous Discharge (Phase Spider Matriarch)](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider_Matriarch))
-- [Venomous Discharge (Phase Spider)](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider))
-- [Venomous Guilt](https://bg3.wiki/wiki/Venomous_Guilt)
-- [Venomous Overflow](https://bg3.wiki/wiki/Venomous_Overflow)
-- [Venomous Regurgitation](https://bg3.wiki/wiki/Venomous_Regurgitation)
+- [Venom Claws](../../features/actions/venom-claws.md)
+- [Venomous Bite (Phase Spider Matriarch)](../../features/actions/venomous-bite-phase-spider-matriarch.md)
+- [Venomous Bite (Phase Spider)](../../features/actions/venomous-bite-phase-spider.md)
+- [Venomous Discharge (Addled Frog)](../../features/actions/venomous-discharge-addled-frog.md)
+- [Venomous Discharge (Phase Spider Matriarch)](../../features/actions/venomous-discharge-phase-spider-matriarch.md)
+- [Venomous Discharge (Phase Spider)](../../features/actions/venomous-discharge-phase-spider.md)
+- [Venomous Guilt](../../features/actions/venomous-guilt.md)
+- [Venomous Overflow](../../features/honour-mode/venomous-overflow.md)
+- [Venomous Regurgitation](../../features/actions/venomous-regurgitation.md)
 
 ### Weapons
 
@@ -78,7 +78,7 @@ The following weapons deal Poison damage as part of their regular attacks.
 
 The following equipment adds Poison damage to the wearer's attacks or deals Poison damage through other means.
 
-- [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md): Whenever healed, gain [Venomous Revenge](https://bg3.wiki/wiki/Venomous_Revenge_(condition)) for 2 turns, gaining +1d6 Poison.
+- [Broodmother's Revenge](../../equipment/amulets/broodmothers-revenge.md): Whenever healed, gain [Venomous Revenge](../../conditions/venomous-revenge-condition.md) for 2 turns, gaining +1d6 Poison.
 - [Poisoner's Robe](../../equipment/armour/poisoners-robe.md): When dealing poison damage with a spell, deal +1d4 Poison.
 - [Thorn Blade](../../equipment/weapons/thorn-blade.md): While concentrating, your melee weapon attacks deal an additional +1d4 Poison.
 
@@ -88,22 +88,22 @@ The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used t
 
 *See [coatings](../../items/consumables/coatings.md) for details on the general mechanics of toxins.*
 
-- [Simple Toxin](../../items/consumables/simple-toxin.md): Applies [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition)) dealing 1d4 Poison.
-- [Serpent Fang Toxin](../../items/consumables/serpent-fang-toxin.md): Applies [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)) dealing 1d6 Poison.
-- [Wyvern Toxin](../../items/consumables/wyvern-toxin.md): Applies [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin_(condition)) dealing 1d8 Poison.
-- [Purple Worm Toxin](../../items/consumables/purple-worm-toxin.md): Applies [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition)) dealing 1d10 Poison.
-- [Thisobald's Brewed-Up Bellyglummer](../../items/consumables/thisobalds-brewed-up-bellyglummer.md): Applies [Brewed-Up Bellyglummer](https://bg3.wiki/wiki/Brewed-Up_Bellyglummer) dealing 1d6 Poison.
-- [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md), [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md), [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion): Deal 2d4+1 Poison in an area on a successful [attack roll](../attacks.md).
-- [Poisonous Slime Bomb](https://bg3.wiki/wiki/Poisonous_Slime_Bomb): Deal 1d4+1 Poison in an area.
-- [Suspicious Poison](https://bg3.wiki/wiki/Suspicious_Poison): Deals 3d6 Poison repeatedly. Disguised as a potion, but can be [thrown](../../features/actions/throw.md) to affect an area.
+- [Simple Toxin](../../items/consumables/simple-toxin.md): Applies [Simple Toxin](../../conditions/simple-toxin-condition.md) dealing 1d4 Poison.
+- [Serpent Fang Toxin](../../items/consumables/serpent-fang-toxin.md): Applies [Serpent Fang Toxin](../../conditions/serpent-fang-toxin-condition.md) dealing 1d6 Poison.
+- [Wyvern Toxin](../../items/consumables/wyvern-toxin.md): Applies [Wyvern Toxin](../../conditions/wyvern-toxin-condition.md) dealing 1d8 Poison.
+- [Purple Worm Toxin](../../items/consumables/purple-worm-toxin.md): Applies [Purple Worm Toxin](../../conditions/purple-worm-toxin-condition.md) dealing 1d10 Poison.
+- [Thisobald's Brewed-Up Bellyglummer](../../items/consumables/thisobalds-brewed-up-bellyglummer.md): Applies [Brewed-Up Bellyglummer](../../conditions/brewed-up-bellyglummer.md) dealing 1d6 Poison.
+- [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md), [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md), [Merregon Potion](../../items/consumables/merregon-potion.md): Deal 2d4+1 Poison in an area on a successful [attack roll](../attacks.md).
+- [Poisonous Slime Bomb](../../items/consumables/poisonous-slime-bomb.md): Deal 1d4+1 Poison in an area.
+- [Suspicious Poison](../../items/other/suspicious-poison.md): Deals 3d6 Poison repeatedly. Disguised as a potion, but can be [thrown](../../features/actions/throw.md) to affect an area.
 
 ## Interactions
 
-- [Poisoner's Gloves](https://bg3.wiki/wiki/Poisoner's_Gloves): When dealing poison damage, target may become [Poisoned](../../conditions/poisoned.md).
+- [Poisoner's Gloves](../../equipment/handwear/poisoners-gloves.md): When dealing poison damage, target may become [Poisoned](../../conditions/poisoned.md).
 - [Poisoner's Ring](../../equipment/rings/poisoners-ring.md): Can make a target [vulnerable](../resistances.md) to poison via [Virulent Venom](../../features/actions/virulent-venom.md).
 - [Ring of Poison Resistance](../../equipment/rings/ring-of-poison-resistance.md): Gain [resistance](../resistances.md) to poison.
 - [Protection from Poison](../../spells/level-2/protection-from-poison.md): Gain resistance to poison.
-- [Nature's Step](https://bg3.wiki/wiki/Nature's_Step): Gain resistance to poison.
+- [Nature's Step](../../features/passive/natures-step.md): Gain resistance to poison.
 
 ## Notes
 

@@ -15,15 +15,15 @@ wiki_categories:
 
 # Nightsong Point
 
-> For the quest, see [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), for other approval systems, see [Approval](https://bg3.wiki/wiki/Approval).
+> For the quest, see [Find the Nightsong](../quests/find-the-nightsong.md), for other approval systems, see [Approval](approval.md).
 
 ## About Nightsong Points
 
-**Nightsong Points** is a special approval system, exclusive to [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Nightsong Points** is a special approval system, exclusive to [Shadowheart](../creatures/shadowheart.md).
 
-This system influences how the encounter with [Dame Aylin](https://bg3.wiki/wiki/Aylin) unfolds during the final stages of [Act Two](https://bg3.wiki/wiki/Act_Two) in the quest [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong). They also affect the final decision in [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) personal quest, [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
+This system influences how the encounter with [Dame Aylin](../creatures/aylin.md) unfolds during the final stages of [Act Two](../quests/acts/act-two.md) in the quest [Find the Nightsong](../quests/find-the-nightsong.md). They also affect the final decision in [Shadowheart's](../creatures/shadowheart.md) personal quest, [Daughter of Darkness](../quests/daughter-of-darkness.md).
 
-There are a total of six Nightsong Points available during the first two acts. Obtaining at least four makes Shadowheart start to doubt her devotion to [Shar](https://bg3.wiki/wiki/Shar) and unlocks otherwise hidden dialogue when encountering the Nightsong.
+There are a total of six Nightsong Points available during the first two acts. Obtaining at least four makes Shadowheart start to doubt her devotion to [Shar](../creatures/shar.md) and unlocks otherwise hidden dialogue when encountering the Nightsong.
 
 The internal flag for the Nightsong Points is `ORI_Shadowheart_State_NightsongPoint`.
 
@@ -46,8 +46,8 @@ To unlock this event, at least three **Wolf Dream Points** must be obtained. The
 3. During Camp Conversation, asking Shadowheart if you can help with her hand. (`ORI_Shadowheart_State_WolfDreamPoint_WoundFlarePositive`)
 4. During Camp Conversation, asking Shadowheart to tell you more about herself. (`ORI_Shadowheart_State_WolfDreamPoint_LearnedPersonalKnowledge`)
 5. During Camp Conversation, finding out about her suppressed memories. (`ORI_Shadowheart_State_WolfDreamPoint_MissingMemories`)
-6. Giving Shadowheart the [Idol of Shar](https://bg3.wiki/wiki/Idol_of_Shar) (`ORI_Shadowheart_State_WolfDreamPoint_FoundIdolOfShar`)
-7. Supporting Shadowheart during her fight with [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) (`ORI_Shadowheart_State_WolfDreamPoint_LaezelFight`)
+6. Giving Shadowheart the [Idol of Shar](../items/other/idol-of-shar.md) (`ORI_Shadowheart_State_WolfDreamPoint_FoundIdolOfShar`)
+7. Supporting Shadowheart during her fight with [Lae'zel](../creatures/laezel.md) (`ORI_Shadowheart_State_WolfDreamPoint_LaezelFight`)
 
 Moreover, the player character must know about Shadowheart wanting to become a Dark Justiciar and she must be in the active party when leaving camp or the dream trigger fails (checked in the game code).
 
@@ -71,13 +71,13 @@ To gain these two Nightsong Points, the correct choices must be made in the corr
 
 #### Point 1
 
-Option 1: During the conversation with Shadowheart, after her flashback, succeeding a passive DC 18 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) using the following conversation option:
+Option 1: During the conversation with Shadowheart, after her flashback, succeeding a passive DC 18 [Religion](skills/religion.md) [Check](abilities.md) using the following conversation option:
 
 - *"You looked like you were wearing a Moonstone...isn't that commonly worn by Selûnites?"*
 
-Option 2: Reading the [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite) in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) before triggering this conversation reveals the knowledge to skip the passive ability check. (`ORI_Shadowheart_State_NightsongPoint_MadeSeluniteConnection`)
+Option 2: Reading the [Selûnite Rite](../items/books/selunite-rite.md) in the [Owlbear Nest](../locations/owlbear-nest.md) before triggering this conversation reveals the knowledge to skip the passive ability check. (`ORI_Shadowheart_State_NightsongPoint_MadeSeluniteConnection`)
 
-Option 3: [Clerics](https://bg3.wiki/wiki/Cleric) of Selûne who do not read the [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite) also skip the passive ability check and receive a slightly different narration line.
+Option 3: [Clerics](../classes/cleric.md) of Selûne who do not read the [Selûnite Rite](../items/books/selunite-rite.md) also skip the passive ability check and receive a slightly different narration line.
 
 #### Point 2
 
@@ -94,7 +94,7 @@ Now picking
 
 #### The right order of acquiring points 1 and 2
 
-If choosing the conversation paths required for Point 2 before Point 1, then Point 1 becomes unobtainable. The dialogue tree for Clerics of Selûne who have not read the [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite) does **not** have this dialogue option, making this point unobtainable by Selûnite characters unless they also read it before initiating the flashback.
+If choosing the conversation paths required for Point 2 before Point 1, then Point 1 becomes unobtainable. The dialogue tree for Clerics of Selûne who have not read the [Selûnite Rite](../items/books/selunite-rite.md) does **not** have this dialogue option, making this point unobtainable by Selûnite characters unless they also read it before initiating the flashback.
 
 ### Point 3
 
@@ -102,19 +102,19 @@ This point is only available after Shadowheart's wound has flared up four times.
 
 - *"Your wound is causing you too much pain, Shadowheart. There must be a way to heal it."*
 
-With approval of at least 20 (Medium), the player character can either pass a DC 10 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 12 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) to gain the Nightsong point. (`ORI_Shadowheart_State_NightsongPoint_CureIncurableWound`)
+With approval of at least 20 (Medium), the player character can either pass a DC 10 [Religion](skills/religion.md) [Check](abilities.md) or DC 12 [Persuasion](skills/persuasion.md) [Check](abilities.md) to gain the Nightsong point. (`ORI_Shadowheart_State_NightsongPoint_CureIncurableWound`)
 
 ### Point 4
 
-Convincing Shadowheart to eat the [Noblestalk](https://bg3.wiki/wiki/Noblestalk), triggering [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face) and awarding the fourth point. (`ORI_Shadowheart_State_NightsongPoint_AteNoblestalk`)
+Convincing Shadowheart to eat the [Noblestalk](../items/other/noblestalk.md), triggering [A Familiar Face](../quests/a-familiar-face.md) and awarding the fourth point. (`ORI_Shadowheart_State_NightsongPoint_AteNoblestalk`)
 
 ### Point 5
 
-Giving Shadowheart a [Night Orchid](https://bg3.wiki/wiki/Night_Orchid) attributes another point. (`ORI_Shadowheart_State_NightsongPoint_GaveNightOrchid`)
+Giving Shadowheart a [Night Orchid](../items/other/night-orchid.md) attributes another point. (`ORI_Shadowheart_State_NightsongPoint_GaveNightOrchid`)
 
 ### Point 6
 
-This point can be acquired through the following dialogue, while the party is in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar):
+This point can be acquired through the following dialogue, while the party is in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md):
 
 - Shadowheart: *"I've dreamed of this place. This is my destiny - I must complete the trials."*
 - Player character: *"All right, I'll help if I can."*
@@ -142,8 +142,8 @@ If long resting or leaving camp before talking to her here, her in-camp postures
 During the encounter with the Nightsong, the following conditions determine which conversation options are available:
 
 - 4 or more Nightsong Points
-- 20-39 [approval](https://bg3.wiki/wiki/Shadowheart/Approval)
-- 40 or more [approval](https://bg3.wiki/wiki/Shadowheart/Approval)
+- 20-39 [approval](../characters/subpages/shadowheart-approval.md)
+- 40 or more [approval](../characters/subpages/shadowheart-approval.md)
 
 Shadowheart's current approval can be checked by choosing *"Is this truly what you want?"* in the first set of dialogue choices:
 
@@ -181,10 +181,10 @@ All of the following dialogue options result in Shadowheart killing the Nightson
 
 ## See also
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart)
-- [Shadowheart/Approval](https://bg3.wiki/wiki/Shadowheart/Approval)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
+- [Shadowheart](../creatures/shadowheart.md)
+- [Shadowheart/Approval](../characters/subpages/shadowheart-approval.md)
 
 ## Notes and references
 

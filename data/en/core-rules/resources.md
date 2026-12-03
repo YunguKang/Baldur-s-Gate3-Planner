@@ -87,7 +87,7 @@ Spell slots come in three variants:
 
 - **[Spell slots](../spells/spells.md)**: Recharge: long rest (spell levels 1-6) Casters with the [Spellcasting feature](../spells/spells.md) expend spell slots to cast any spells they know.
 
-- **[Level 3 Shadow Spell Slots](permanent-bonuses.md)**: Recharge: long rest (spell levels 3) Only [Gale](https://bg3.wiki/wiki/Gale) as [Origin](../character-creation/origins.md) has the option to unlock a level 3 shadow spell slot. Shadow spell slots can only be used if not having any other spell slots. They can be used to cast both normal and warlock spells.
+- **[Level 3 Shadow Spell Slots](permanent-bonuses.md)**: Recharge: long rest (spell levels 3) Only [Gale](../creatures/gale.md) as [Origin](../character-creation/origins.md) has the option to unlock a level 3 shadow spell slot. Shadow spell slots can only be used if not having any other spell slots. They can be used to cast both normal and warlock spells.
 
 - **[Warlock Spell Slots](../spells/spells.md)**: Recharge: short rest (spell levels 1-5) Expended by [warlocks](../classes/warlock.md) to cast any spells they know. Warlock spell slots are all the same level, and any spells casted by expending them are [upcast](upcasting.md) accordingly.
 

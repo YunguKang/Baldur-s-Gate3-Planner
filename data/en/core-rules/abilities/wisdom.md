@@ -83,7 +83,7 @@ The following items grant [Advantage](../advantage.md) on Wisdom saving throws:
 
 The following items grant [Disadvantage](../advantage.md) on Wisdom saving throws:
 
-- [Resonance Stone](../../unsorted/resonance-stone.md)
+- [Resonance Stone](../../items/other/resonance-stone.md)
 
 Other effects:
 

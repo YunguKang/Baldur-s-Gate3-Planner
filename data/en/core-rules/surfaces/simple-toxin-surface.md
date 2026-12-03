@@ -14,7 +14,7 @@ wiki_categories:
 
 # Simple Toxin (surface)
 
-**Simple Toxin** is a [surface](https://bg3.wiki/wiki/Surface) that deals light poison damage.
+**Simple Toxin** is a [surface](surfaces.md) that deals light poison damage.
 
 ## Description
 
@@ -22,18 +22,18 @@ Applies Poisoned.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
-- [Dippable](https://bg3.wiki/wiki/Dip)
+- Type: [Surface](../areas.md)
+- [Dippable](../../features/actions/dip.md)
 
 ## Condition: Simple Toxin
 
-**[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition))**
+**[Simple Toxin](../../conditions/simple-toxin-condition.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 11)
 
-- Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Affected entity takes 1d4 [Poison](../damage-types/poison.md) damage at the end of its next turn.
 
 ## Creation
 
@@ -41,15 +41,15 @@ This area can be created by the following:
 
 ### Items
 
-- [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin)
+- [Simple Toxin](../../items/consumables/simple-toxin.md)
 
 ### Spells and actions
 
-- [Chromatic Orb: Poison](https://bg3.wiki/wiki/Chromatic_Orb:_Poison)
-- [Sphere of Elemental Balance: Poison](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Poison)
-- [Venomous Discharge (Addled Frog)](https://bg3.wiki/wiki/Venomous_Discharge_(Addled_Frog))
-- [Venomous Discharge (Phase Spider)](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider))
-- [Venomous Discharge (Phase Spider Matriarch)](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider_Matriarch))
+- [Chromatic Orb: Poison](../../spells/level-1/chromatic-orb-poison.md)
+- [Sphere of Elemental Balance: Poison](../../features/actions/sphere-of-elemental-balance-poison.md)
+- [Venomous Discharge (Addled Frog)](../../features/actions/venomous-discharge-addled-frog.md)
+- [Venomous Discharge (Phase Spider)](../../features/actions/venomous-discharge-phase-spider.md)
+- [Venomous Discharge (Phase Spider Matriarch)](../../features/actions/venomous-discharge-phase-spider-matriarch.md)
 
 ### Other
 
@@ -57,4 +57,4 @@ This area can be created by the following:
 
 ## Notes
 
-- [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) leave behind simple toxin surfaces when struck, instead of blood. It is also spread through their [Venomous Discharge](https://bg3.wiki/wiki/Venomous_Discharge) attack.
+- [Phase Spiders](../../creatures/phase-spider-creature.md) leave behind simple toxin surfaces when struck, instead of blood. It is also spread through their [Venomous Discharge](../../disambiguation/venomous-discharge.md) attack.

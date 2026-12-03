@@ -13,7 +13,7 @@ wiki_categories:
 
 # Multiplayer
 
-**Multiplayer** is a mode of play in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) that allows cooperative gameplay with up to four players.
+**Multiplayer** is a mode of play in [Baldur's Gate 3](../meta/baldurs-gate-3.md) that allows cooperative gameplay with up to four players.
 
 ## Multiplayer game options
 
@@ -29,9 +29,9 @@ You can either create a new game that is multiplayer enabled from the beginning,
 
 Note that the creator of a multiplayer save must host any additional sessions; multiplayer games may be run with any of the other players absent, or even in single player, but may not be run without the host. The host will also be the sole player responsible for saving and loading (although any player may trigger autosaves.) Absent players may be used as companions or stored in Withers' Wardrobe of Wayward Friends.
 
-After navigating to **Multiplayer**, then to **Create**, configuring settings, and having the desired number of players join, the host may **Launch** the game, which will function much the same as beginning a solo campaign. While additional players (up to four total -- the host and three more) may join the game at any time, [Origin Characters](https://bg3.wiki/wiki/Origin), including the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge), may only be selected during this initial [Character Creation](https://bg3.wiki/wiki/Character_Creation) when the save is first being created. It is not possible for multiple players to select the same Origin Character, including the Dark Urge.
+After navigating to **Multiplayer**, then to **Create**, configuring settings, and having the desired number of players join, the host may **Launch** the game, which will function much the same as beginning a solo campaign. While additional players (up to four total -- the host and three more) may join the game at any time, [Origin Characters](../character-creation/origins.md), including the [Dark Urge](../creatures/the-dark-urge-origin.md), may only be selected during this initial [Character Creation](../character-creation/character-creation.md) when the save is first being created. It is not possible for multiple players to select the same Origin Character, including the Dark Urge.
 
-Multiplayer has the same [Difficulty](https://bg3.wiki/wiki/Difficulty) options as single player, as well as four multiplayer specific options.
+Multiplayer has the same [Difficulty](difficulty.md) options as single player, as well as four multiplayer specific options.
 
 **Options for multiplayer:**
 
@@ -44,9 +44,9 @@ Multiplayer has the same [Difficulty](https://bg3.wiki/wiki/Difficulty) options 
 
 The player will be prompted to create a character, just like in single player. As long as this player is connected to the game, their character will be a mandatory character in the party. As long as players are connected to the game, player generated characters may not be left at camp (such as to switch them out for companions.) However, offline players' characters may be dismissed to Withers' Wardrobe of Wayward Friends via dialogue. A player rejoining will automatically put their character back in the party.
 
-While [Origin Characters](https://bg3.wiki/wiki/Origin) may be selected by any player during initial game creation, players who join after the game is started may only create a custom character.
+While [Origin Characters](../character-creation/origins.md) may be selected by any player during initial game creation, players who join after the game is started may only create a custom character.
 
-If the party is full (which cannot happen during the [prologue](https://bg3.wiki/wiki/Prologue)) and no companion can be dismissed to make room (such as if camp is inaccessible), then it is not possible for another player to join the game. Another player may be able to join the game later, once room can be made for them in the party.
+If the party is full (which cannot happen during the [prologue](../quests/escape-the-nautiloid.md)) and no companion can be dismissed to make room (such as if camp is inaccessible), then it is not possible for another player to join the game. Another player may be able to join the game later, once room can be made for them in the party.
 
 ### Preventing others from joining your game
 
@@ -64,16 +64,16 @@ To modify the multiplayer settings of your game after creation, go to the Menu a
 
 ### Converting a single player game to multiplayer
 
-While playing in single player, open the menu and click on Session. Set your 'Online Visibility' to the appropriate setting for the type of players you want to join. Any players joining at this point may only create custom characters, and may not select any [Origin Characters](https://bg3.wiki/wiki/Origin).
+While playing in single player, open the menu and click on Session. Set your 'Online Visibility' to the appropriate setting for the type of players you want to join. Any players joining at this point may only create custom characters, and may not select any [Origin Characters](../character-creation/origins.md).
 
 ### Player characters
 
-> See also: [Withers' Wardrobe of Wayward Friends](https://bg3.wiki/wiki/Withers%27_Wardrobe_of_Wayward_Friends)
+> See also: [Withers' Wardrobe of Wayward Friends](https://bg3.wiki/wiki/Withers'_Wardrobe_of_Wayward_Friends)
 
-As long as their players are connected to the multiplayer game, player characters cannot be grouped with each other, spoken to, or controlled by other players. When players are not connected to the game, however, their characters may be used by other players like companions. To dismiss an absent player's character, simply speak to them and send them to camp; they will be stored in [Withers' Wardrobe of Wayward Friends](https://bg3.wiki/wiki/Withers%27_Wardrobe_of_Wayward_Friends) at the [Campsite](https://bg3.wiki/wiki/Campsite), which they can be removed from manually (by dragging their icon out onto the ground, like an item) or automatically, which happens when the player rejoins the game.
+As long as their players are connected to the multiplayer game, player characters cannot be grouped with each other, spoken to, or controlled by other players. When players are not connected to the game, however, their characters may be used by other players like companions. To dismiss an absent player's character, simply speak to them and send them to camp; they will be stored in [Withers' Wardrobe of Wayward Friends](https://bg3.wiki/wiki/Withers'_Wardrobe_of_Wayward_Friends) at the [Campsite](../locations/campsite.md), which they can be removed from manually (by dragging their icon out onto the ground, like an item) or automatically, which happens when the player rejoins the game.
 
 ### Companions
 
-[Companions](https://bg3.wiki/wiki/Companions) are only controlled by one player at a time. In order to reassign which character is controlled by which player, go to the menu and then click Session. Here you can reassign characters to different players. While companions in camp may be interacted with freely, companions in the party may only be spoken to by the player who controls them. While, in rare cases, some plot events may briefly add a fifth member to a four-player multiplayer party, such as meeting [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), players do count towards your maximum party size of four; companions will refuse to join a party of four players (or a party of two players and two companions, etc.)
+[Companions](../characters/companions.md) are only controlled by one player at a time. In order to reassign which character is controlled by which player, go to the menu and then click Session. Here you can reassign characters to different players. While companions in camp may be interacted with freely, companions in the party may only be spoken to by the player who controls them. While, in rare cases, some plot events may briefly add a fifth member to a four-player multiplayer party, such as meeting [Lae'zel](../creatures/laezel.md) on the [Nautiloid](../locations/nautiloid.md), players do count towards your maximum party size of four; companions will refuse to join a party of four players (or a party of two players and two companions, etc.)
 
-Companions will have separate [Approval](https://bg3.wiki/wiki/Approval) ratings for each player.
+Companions will have separate [Approval](approval.md) ratings for each player.

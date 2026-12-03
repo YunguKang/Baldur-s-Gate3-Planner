@@ -14,9 +14,9 @@ wiki_categories:
 
 # Mind Flayer Blood
 
-> "Mind Flayer Blood" redirects here. For other uses, see [Blood (disambiguation)](https://bg3.wiki/wiki/Blood_(disambiguation)).
+> "Mind Flayer Blood" redirects here. For other uses, see [Blood (disambiguation)](../../disambiguation/blood-disambiguation.md).
 
-**Mind Flayer Blood** is a [surface](https://bg3.wiki/wiki/Surface) that is created when Mind Flayers receive damage.
+**Mind Flayer Blood** is a [surface](surfaces.md) that is created when Mind Flayers receive damage.
 
 ## Description
 
@@ -24,7 +24,7 @@ The viscous, silvery ichor that flows through a mind flayer's veins.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Creation
 
@@ -32,7 +32,7 @@ This area can be created by the following:
 
 ## Interactions
 
-- Will freeze over into [Ice](https://bg3.wiki/wiki/Ice) when exposed to cold damage. After Duration: 2 turns, thaws into [Water](https://bg3.wiki/wiki/Water_(surface)).
+- Will freeze over into [Ice](ice.md) when exposed to cold damage. After Duration: 2 turns, thaws into [Water](water-surface.md).
 
 ## Notes
 

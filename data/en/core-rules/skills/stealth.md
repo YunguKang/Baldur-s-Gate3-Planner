@@ -64,7 +64,7 @@ When hiding within the range of a creature's [Darkvision](../../features/passive
 - [Heavily Obscured](../../conditions/heavily-obscured.md) creatures count as being [Lightly Obscured](../../conditions/lightly-obscured.md) instead.
 - Creatures within [Fog Cloud](../../spells/level-1/fog-cloud.md) or [Darkness](../../spells/level-2/darkness.md) continue to count as being [Heavily Obscured](../../conditions/heavily-obscured.md).
 
-When hiding within the range of a creature's [Devil's Sight](../../features/passive/devils-sight.md) or [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness):
+When hiding within the range of a creature's [Devil's Sight](../../features/passive/devils-sight.md) or [Born into Darkness](../../features/passive/born-into-darkness.md):
 
 - Creatures within [Fog Cloud](../../spells/level-1/fog-cloud.md) or [Darkness](../../spells/level-2/darkness.md) count as being [Lightly Obscured](../../conditions/lightly-obscured.md) instead.
 
@@ -99,7 +99,7 @@ Stealth checks are used to maintain [Greater Invisibility](../../conditions/grea
 - Outside of [Honour](../difficulty.md) mode, the DC scales *linearly*: DC=15+(number of previous successful Stealth checks)
 - In Honour mode, the DC scales *quadratically*: DC=15+(number of previous successful Stealth checks)2
 
-Actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) flag can be performed without this Stealth check. They also do not increase the Stealth check DC of subsequent actions.
+Actions with the [Invisible](../../spells/technical/invisible-spell-flag.md) flag can be performed without this Stealth check. They also do not increase the Stealth check DC of subsequent actions.
 
 ## Ways to boost or penalize
 
@@ -110,16 +110,16 @@ Actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) flag 
 | [Dark Justiciar Half-Plate (Very Rare)](../../equipment/armour/dark-justiciar-half-plate-very-rare.md) | Advantage | (while obscured)[1] |
 | [Drow Studded Leather Armour](../../equipment/armour/drow-studded-leather-armour.md) | +1 |  |
 | [Elegant Studded Leather](../../equipment/armour/elegant-studded-leather.md) | Advantage |  |
-| [Elixir of Halfling Luck](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | Advantage | All ability checks |
-| [Elixir of Human Versatility](https://bg3.wiki/wiki/Elixir_of_Human_Versatility) | Proficiency | All skills |
-| [Gloomstrand Shield](https://bg3.wiki/wiki/Gloomstrand_Shield) | +1 |  |
+| [Elixir of Halfling Luck](../../items/consumables/elixir-of-halfling-luck.md) | Advantage | All ability checks |
+| [Elixir of Human Versatility](../../items/consumables/elixir-of-human-versatility.md) | Proficiency | All skills |
+| [Gloomstrand Shield](../../equipment/shields/gloomstrand-shield.md) | +1 |  |
 | [Hedge Wanderer Armour](../../equipment/armour/hedge-wanderer-armour.md) | +1 | All Dexterity ability checks |
 | [Hide Armour +1](../../equipment/armour/hide-armour-plus-1.md) | +1 | All Dexterity ability checks |
 | [Hide Armour +2](../../equipment/armour/hide-armour-plus-2.md) | +1 | All Dexterity ability checks |
 | [Leather Armour +1](../../equipment/armour/leather-armour-plus-1.md) | +1 | All Dexterity ability checks |
 | [Leather Armour +2](../../equipment/armour/leather-armour-plus-2.md) | +2 | +1 to other Dexterity ability checks |
 | [Penumbral Armour](../../equipment/armour/penumbral-armour.md) | +3 | (while obscured) |
-| [Resonance Stone](../../unsorted/resonance-stone.md) | Advantage | All physical ability checks |
+| [Resonance Stone](../../items/other/resonance-stone.md) | Advantage | All physical ability checks |
 | [Ring of Shadows](../../equipment/rings/ring-of-shadows.md) | +10 | (via [Pass Without Trace](../../spells/level-2/pass-without-trace.md)) |
 | [Scarlet Leather Armour](../../equipment/armour/scarlet-leather-armour.md) | +1 |  |
 | [Shadeclinger Armour](../../equipment/armour/shadeclinger-armour.md) | +1 |  |
@@ -145,35 +145,35 @@ With the exception of the following items, all [Heavy Armour](../../equipment/ar
 | Name | Bonus or<br> Penalty | Notes |
 |---|---|---|
 | [Ascendant Bite](../../features/actions/ascendant-bite.md) | -1 (target)<br>+1 (user) | All ability checks |
-| [Aspect of the Wolf](https://bg3.wiki/wiki/Aspect_of_the_Wolf) | +DEX mod | Dexterity modifier of the user |
-| [Astral Knowledge: Dexterity](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity) | Proficiency | All Dexterity skills |
+| [Aspect of the Wolf](../../features/actions/aspect-of-the-wolf.md) | +DEX mod | Dexterity modifier of the user |
+| [Astral Knowledge: Dexterity](../../features/actions/astral-knowledge-dexterity.md) | Proficiency | All Dexterity skills |
 | [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md)<br> [Combat Inspiration](../../features/actions/combat-inspiration.md) | +1d6<br>+1d8<br>+1d10 | Next ability check |
-| [Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | All ability checks |
-| [Bend Luck: Ability Check Penalty](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Penalty) | -1d4 | All ability checks |
-| [Bestow Curse: Dexterity Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Dexterity_Disadvantage) | Disadvantage | All Dexterity ability checks |
+| [Bend Luck: Ability Check Bonus](../../features/actions/bend-luck-ability-check-bonus.md) | +1d4 | All ability checks |
+| [Bend Luck: Ability Check Penalty](../../features/actions/bend-luck-ability-check-penalty.md) | -1d4 | All ability checks |
+| [Bestow Curse: Dexterity Disadvantage](../../spells/level-3/bestow-curse-dexterity-disadvantage.md) | Disadvantage | All Dexterity ability checks |
 | [Blessing of the Trickster](../../features/actions/blessing-of-the-trickster.md) | Advantage |  |
 | [Bolstering Magic: Boon](../../features/actions/bolstering-magic-boon.md) | +1d4 | All ability checks |
 | [Cat's Grace](../../spells/level-2/cats-grace.md) | Advantage | All Dexterity ability checks |
-| [Contagion: Seizure](https://bg3.wiki/wiki/Contagion:_Seizure) | Disadvantage | All Dexterity ability checks |
-| [Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | All ability checks |
+| [Contagion: Seizure](../../spells/level-5/contagion-seizure.md) | Disadvantage | All Dexterity ability checks |
+| [Cosmic Omen: Ability Check](../../spells/level-0/cosmic-omen-ability-check.md) | +1d6 | All ability checks |
 | [Cutting Words](../../features/passive/cutting-words.md) | -1d6 | All ability checks |
 | [Guidance](../../spells/level-0/guidance.md) | +1d4 | All ability checks |
-| [Hex (Dexterity)](https://bg3.wiki/wiki/Hex_(Dexterity)) | Disadvantage | All Dexterity ability checks |
+| [Hex (Dexterity)](../../spells/level-1/hex-dexterity.md) | Disadvantage | All Dexterity ability checks |
 | [Hide in Plain Sight](../../features/actions/hide-in-plain-sight.md) | +10 |  |
 | [Improved Bardic Inspiration](../../features/actions/improved-bardic-inspiration-class-action.md) | +1d12 | Next ability check |
-| [Knowledge of the Ages: Dexterity](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Dexterity) | Proficiency | All Dexterity skills |
+| [Knowledge of the Ages: Dexterity](../../features/actions/knowledge-of-the-ages-dexterity.md) | Proficiency | All Dexterity skills |
 | [Pass Without Trace](../../spells/level-2/pass-without-trace.md) | +10 |  |
-| [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) | -1 (target)<br>+1 (user) | All ability checks |
+| [Vampire Bite](../../features/actions/vampire-bite.md) | -1 (target)<br>+1 (user) | All ability checks |
 
 | Name | Bonus or<br> Penalty | Notes |
 |---|---|---|
-| [Aura of Possibility](https://bg3.wiki/wiki/Aura_of_Possibility_(condition)) | +10 | All ability checks |
-| [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | All ability checks |
-| [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
+| [Aura of Possibility](../../conditions/aura-of-possibility-condition.md) | +10 | All ability checks |
+| [Bliss Spores](../../conditions/bliss-spores.md) | +1d6 | All ability checks |
+| [Blood-draw Sickness](../../conditions/blood-draw-sickness.md) | -1 | All ability checks |
 | [Dark One's Own Luck](../../features/passive/dark-ones-own-luck.md) | +1d10 | All ability checks once per short rest |
 | [Drunk](../../conditions/drunk.md) | Disadvantage | All Dexterity ability checks |
 | [Jack of All Trades](../../features/passive/jack-of-all-trades.md) | Proficiency bonus/2 | All skills not proficient in |
 | [Off Balance](../../conditions/off-balance.md) | Disadvantage | All Dexterity ability checks |
 | [Remarkable Athlete: Proficiency](../../features/passive/remarkable-athlete-proficiency.md) | Proficiency bonus/2 | All Strength/Dexterity/Constitution skills not proficient in |
 | [Shocked](../../conditions/shocked.md) | Disadvantage | All Dexterity ability checks |
-| [Slightly Drunk](https://bg3.wiki/wiki/Slightly_Drunk) | Disadvantage | All Dexterity ability checks |
+| [Slightly Drunk](../../conditions/slightly-drunk.md) | Disadvantage | All Dexterity ability checks |

@@ -46,7 +46,7 @@ See each individual background's page for a list of actions which grant Inspirat
 - [Haunted One](../backgrounds/haunted-one.md) - [The Dark Urge](../creatures/the-dark-urge-origin.md) only
 - [Noble](../backgrounds/noble.md) - [Minthara](../creatures/minthara.md) and [Kerz](../creatures/kerz.md)
 - [Outlander](../backgrounds/outlander.md) - [Karlach](../creatures/karlach.md), [Halsin](../creatures/halsin.md), [Eldra Luthrinn](../creatures/eldra-luthrinn.md) and [Sina'zith](../creatures/sinazith.md)
-- [Sage](../backgrounds/sage.md) - [Gale](https://bg3.wiki/wiki/Gale) and [Sir Fuzzalump](../creatures/sir-fuzzalump.md)
+- [Sage](../backgrounds/sage.md) - [Gale](../creatures/gale.md) and [Sir Fuzzalump](../creatures/sir-fuzzalump.md)
 - [Soldier](../backgrounds/soldier.md) - [Lae'zel](../creatures/laezel.md), [Jaheira](../creatures/jaheira.md) and [Varanna Sunblossom](../creatures/varanna-sunblossom.md)
 - [Urchin](../backgrounds/urchin.md) - [Maddala Deadeye](../creatures/maddala-deadeye.md)
 

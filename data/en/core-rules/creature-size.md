@@ -89,31 +89,31 @@ Furthermore, additional modifications can be made to a creature's size to shift 
 - Reduced weight=original weight2.35 or the maximum weight of the new size, whichever is smaller.
 - Conditions with the *same* [Stack ID](conditions.md) (see table below) are replaced if another one is applied; they do not stack.
   - For instance, a [duergar](../races/dwarf.md) inflicted with [Enlarged](../conditions/enlarged-duergar.md) is Large, and using [Whossa Large Fellow?](../spells/level-2/whossa-large-fellow.md) first cancels Enlarged, then applies it anew.
-  - Using [Enlarge](../spells/level-2/enlarge.md) on a [Reduced](https://bg3.wiki/wiki/Reduced) creature first cancels Reduced (regardless of initial source), then applies Enlarged, changing their overall size by 2 categories. Using [Reduce](https://bg3.wiki/wiki/Reduce) on an Enlarged creature does the opposite, reducing a creature's size by 2 categories.
-  - Despite being separate conditions with additional effects, [Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition)) and [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)) still overwrite Enlarged and Reduced.
+  - Using [Enlarge](../spells/level-2/enlarge.md) on a [Reduced](../conditions/reduced.md) creature first cancels Reduced (regardless of initial source), then applies Enlarged, changing their overall size by 2 categories. Using [Reduce](../spells/level-2/reduce.md) on an Enlarged creature does the opposite, reducing a creature's size by 2 categories.
+  - Despite being separate conditions with additional effects, [Giant Form](../conditions/giant-form-condition.md) and [Giant's Rage](../conditions/giants-rage-condition.md) still overwrite Enlarged and Reduced.
 - Conditions with *different* Stack IDs *can* stack, changing a creature's size as appropriate.
   - An Enlarged creature that uses an [Elixir of the Colossus](../items/consumables/elixir-of-the-colossus.md) increases an additional size category. This increase seems to be more unstable than a normal single size increase.*[See: Bugs]*
-  - A creature with [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) that is then Reduced returns back to its original size. It then changes again as appropriate when either effect ends or is replaced.
+  - A creature with [Elixir of The Colossus](../conditions/elixir-of-the-colossus-condition.md) that is then Reduced returns back to its original size. It then changes again as appropriate when either effect ends or is replaced.
 - These changes apply *after* taking into account a form change, such as [Wild Shape](../features/actions/wild-shape.md).
-  - As such, a Medium [Cat](https://bg3.wiki/wiki/Cat_(wild_shape)), Gargantuan [Owlbear](../creatures/owlbear.md), or Tiny [Sheep](../creatures/sheep.md) are all possibilities, amongst other combinations.
-- In Honour Mode, [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) is mutually exclusive with [Reduced](https://bg3.wiki/wiki/Reduced), [Enlarged](https://bg3.wiki/wiki/Enlarged), and [Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition)), but it can still stack with [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)).
+  - As such, a Medium [Cat](../creatures/cat-wild-shape.md), Gargantuan [Owlbear](../creatures/owlbear.md), or Tiny [Sheep](../creatures/sheep.md) are all possibilities, amongst other combinations.
+- In Honour Mode, [Elixir of The Colossus](../conditions/elixir-of-the-colossus-condition.md) is mutually exclusive with [Reduced](../conditions/reduced.md), [Enlarged](../conditions/enlarged.md), and [Giant Form](../conditions/giant-form-condition.md), but it can still stack with [Giant's Rage](../conditions/giants-rage-condition.md).
 
 | [Stack ID](conditions.md) | Condition | Size change | Source | Duration |
 |---|---|---|---|---|
-| `SIZE` | [Reduced](https://bg3.wiki/wiki/Reduced) | -1 | [Oil of Diminution](../items/consumables/oil-of-diminution.md) | Duration: 2 turns |
-| `SIZE` | [Reduced](https://bg3.wiki/wiki/Reduced) | -1 | [Sethan](../equipment/weapons/sethan.md) ([Sethan: Reduce](../spells/level-2/sethan-reduce.md)) | Duration: 5 turns |
-| `SIZE` | [Reduced](https://bg3.wiki/wiki/Reduced) | -1 | [Reduce](https://bg3.wiki/wiki/Reduce) | Duration: 10 turns |
-| `SIZE` | [Enlarged](https://bg3.wiki/wiki/Enlarged) | +1 | [Enlarge](../spells/level-2/enlarge.md) | Duration: 10 turns |
-| `SIZE` | [Enlarged](https://bg3.wiki/wiki/Enlarged) | +1 | [Enlarge (duergar)](../spells/level-0/enlarge-duergar.md) | Duration: 10 turns |
-| `SIZE` | [Enlarged](https://bg3.wiki/wiki/Enlarged) | +1 | [Bigboy's Chew Toy](../equipment/weapons/bigboys-chew-toy.md) ([Whossa Large Fellow?](../spells/level-2/whossa-large-fellow.md)) | Duration: 10 turns |
-| `SIZE` | [Giant's Rage](https://bg3.wiki/wiki/Giant's_Rage_(condition)) | +1 | [Giant Barbarian](../classes/subclasses/giant-barbarian-subclass.md)'s [Giant's Rage](../features/actions/giants-rage.md) | Duration: 10 turns |
-| `SIZE` | [Giant Form](https://bg3.wiki/wiki/Giant_Form_(condition)) | +1 | [Balduran's Giantslayer](../equipment/weapons/baldurans-giantslayer.md) ([Giant Form](../features/actions/giant-form.md)) | Duration: 10 turns |
-| `ALCH_ELIXIR` | [Elixir of The Colossus](https://bg3.wiki/wiki/Elixir_of_The_Colossus_(condition)) | +1 | [Elixir of the Colossus](../items/consumables/elixir-of-the-colossus.md) | Duration: Until [long rest](resting.md) |
+| `SIZE` | [Reduced](../conditions/reduced.md) | -1 | [Oil of Diminution](../items/consumables/oil-of-diminution.md) | Duration: 2 turns |
+| `SIZE` | [Reduced](../conditions/reduced.md) | -1 | [Sethan](../equipment/weapons/sethan.md) ([Sethan: Reduce](../spells/level-2/sethan-reduce.md)) | Duration: 5 turns |
+| `SIZE` | [Reduced](../conditions/reduced.md) | -1 | [Reduce](../spells/level-2/reduce.md) | Duration: 10 turns |
+| `SIZE` | [Enlarged](../conditions/enlarged.md) | +1 | [Enlarge](../spells/level-2/enlarge.md) | Duration: 10 turns |
+| `SIZE` | [Enlarged](../conditions/enlarged.md) | +1 | [Enlarge (duergar)](../spells/level-0/enlarge-duergar.md) | Duration: 10 turns |
+| `SIZE` | [Enlarged](../conditions/enlarged.md) | +1 | [Bigboy's Chew Toy](../equipment/weapons/bigboys-chew-toy.md) ([Whossa Large Fellow?](../spells/level-2/whossa-large-fellow.md)) | Duration: 10 turns |
+| `SIZE` | [Giant's Rage](../conditions/giants-rage-condition.md) | +1 | [Giant Barbarian](../classes/subclasses/giant-barbarian-subclass.md)'s [Giant's Rage](../features/actions/giants-rage.md) | Duration: 10 turns |
+| `SIZE` | [Giant Form](../conditions/giant-form-condition.md) | +1 | [Balduran's Giantslayer](../equipment/weapons/baldurans-giantslayer.md) ([Giant Form](../features/actions/giant-form.md)) | Duration: 10 turns |
+| `ALCH_ELIXIR` | [Elixir of The Colossus](../conditions/elixir-of-the-colossus-condition.md) | +1 | [Elixir of the Colossus](../items/consumables/elixir-of-the-colossus.md) | Duration: Until [long rest](resting.md) |
 
 ## Bugs
 
-- The increase in weight (but not size) caused by any of the 4 enlarging conditions ([Enlarged](https://bg3.wiki/wiki/Enlarged), etc.) on a creature that ends up as Huge or Gargantuan is unstable; it may be lost or regained in response to performing actions or gaining or losing conditions.
-- [Polymorphed](../conditions/technical/polymorphed-status-group.md) other than Starry Forms double all adjustments to size category (but not weight or visual size) from [Reduced](https://bg3.wiki/wiki/Reduced) and pre-existing enlarging conditions. For example, a reduced character [Disguised](../conditions/disguise-self-condition.md) as an elf is Tiny, not Small, but still weighs 32 kg (64 lb).
+- The increase in weight (but not size) caused by any of the 4 enlarging conditions ([Enlarged](../conditions/enlarged.md), etc.) on a creature that ends up as Huge or Gargantuan is unstable; it may be lost or regained in response to performing actions or gaining or losing conditions.
+- [Polymorphed](../conditions/technical/polymorphed-status-group.md) other than Starry Forms double all adjustments to size category (but not weight or visual size) from [Reduced](../conditions/reduced.md) and pre-existing enlarging conditions. For example, a reduced character [Disguised](../conditions/disguise-self-condition.md) as an elf is Tiny, not Small, but still weighs 32 kg (64 lb).
 
 ## Notes and references
 

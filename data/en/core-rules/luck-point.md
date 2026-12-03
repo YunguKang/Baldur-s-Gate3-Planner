@@ -41,5 +41,5 @@ Luck Points are fully restored on a [Long Rest](resting.md) or respeccing with [
 | Name | Cost | Effect |
 |---|---|---|
 | [Lucky (ability check)](../features/passive/lucky-ability-check.md) | Luck Point | Toggleable passive. Toggle on to spend a Luck Point to gain [Advantage](advantage.md) on your next [ability check](abilities.md). |
-| [Lucky: Reroll Attacker's Die](https://bg3.wiki/wiki/Lucky:_Reroll_Attacker's_Die) | Luck Point | Spend a Luck Point to force a creature to reroll its [Attack Roll](attacks.md). |
-| [Lucky: Reroll with Advantage](https://bg3.wiki/wiki/Lucky:_Reroll_with_Advantage) | Luck Point | Spend a Luck Point to gain [Advantage](advantage.md) on your [Attack Roll](attacks.md) or [Saving Throw](saving-throws.md). |
+| [Lucky: Reroll Attacker's Die](../features/actions/lucky-reroll-attackers-die.md) | Luck Point | Spend a Luck Point to force a creature to reroll its [Attack Roll](attacks.md). |
+| [Lucky: Reroll with Advantage](../features/actions/lucky-reroll-with-advantage.md) | Luck Point | Spend a Luck Point to gain [Advantage](advantage.md) on your [Attack Roll](attacks.md) or [Saving Throw](saving-throws.md). |

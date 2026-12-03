@@ -14,25 +14,25 @@ wiki_categories:
 
 # Plant Growth (surface)
 
-> See also: [Plant Growth](https://bg3.wiki/wiki/Plant_Growth)
+> See also: [Plant Growth](../../spells/level-3/plant-growth.md)
 
-**Plant Growth** is an [area](https://bg3.wiki/wiki/Area) that significantly slows creatures passing through it.
+**Plant Growth** is an [area](../areas.md) that significantly slows creatures passing through it.
 
 ## Description
 
-Covered by weeds. Quarters [movement speed](https://bg3.wiki/wiki/Movement_speed).
+Covered by weeds. Quarters [movement speed](../resources.md).
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Plant Growth
 
-**[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))**
+**[Plant Growth](../../conditions/plant-growth-condition.md)**
 
 Duration: Whilst on surface
 
-- The ground is covered with plants and weeds. [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered.
+- The ground is covered with plants and weeds. [Movement Speed](../resources.md) is quartered.
 
 ## Creation
 
@@ -40,4 +40,4 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Plant Growth](https://bg3.wiki/wiki/Plant_Growth)
+- [Plant Growth](../../spells/level-3/plant-growth.md)

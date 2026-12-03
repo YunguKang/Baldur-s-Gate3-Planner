@@ -14,30 +14,30 @@ wiki_categories:
 
 # Malice (cloud)
 
-> See also: [Malice](https://bg3.wiki/wiki/Malice)
+> See also: [Malice](../../items/consumables/malice.md)
 
 **Malice** is a [cloud](https://bg3.wiki/wiki/Cloud) that pacifies creatures within, preventing them from taking actions.
 
 ## Description
 
-[Poisons](https://bg3.wiki/wiki/Poisoned) and [Blinds](https://bg3.wiki/wiki/Blinded).
+[Poisons](../../conditions/poisoned.md) and [Blinds](../../conditions/blinded.md).
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Stricken with Malice
 
-**[Stricken with Malice](https://bg3.wiki/wiki/Stricken_with_Malice)**
+**[Stricken with Malice](../../conditions/stricken-with-malice.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 10)
 
 - Affected entity is Blinded and Poisoned.
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and its range of attacks and spells is reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
-- Suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Checks).
+- Has [Disadvantage](../advantage.md) on [Attack Rolls](../attacks.md) and its range of attacks and spells is reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../advantage.md).
+- Suffers [Disadvantage](../advantage.md) on [Ability Checks](../abilities.md).
 
 ## Creation
 
@@ -45,4 +45,4 @@ This area can be created by the following:
 
 ### Items
 
-- [Malice](https://bg3.wiki/wiki/Malice)
+- [Malice](../../items/consumables/malice.md)

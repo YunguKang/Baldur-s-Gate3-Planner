@@ -13,7 +13,7 @@ wiki_categories:
 
 # Obscurity
 
-**Obscurity** defines the visibility of creatures and objects based on environmental lighting and magical effects. A location is categorized as a Clear Area, Lightly Obscured, or Heavily Obscured depending on factors like ambient light, shadows, or spells which create areas such as [Fog](https://bg3.wiki/wiki/Fog), [Darkness](surfaces/darkness-cloud.md), and [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud)). For example, in many cases the obscurity of an area can be increased – going from clear area to lightly obscured – by snuffing out a light source such as a candle. While a creature is simply standing in these areas, they are 'obscured' by the environment, but they only gain the specific [Clear Area](../conditions/clear-area.md), [Lightly Obscured](../conditions/lightly-obscured.md), or [Heavily Obscured](../conditions/heavily-obscured.md) status conditions if they successfully use the [Hide](../features/actions/hide.md) action.
+**Obscurity** defines the visibility of creatures and objects based on environmental lighting and magical effects. A location is categorized as a Clear Area, Lightly Obscured, or Heavily Obscured depending on factors like ambient light, shadows, or spells which create areas such as [Fog](surfaces/fog.md), [Darkness](surfaces/darkness-cloud.md), and [Cloudkill](surfaces/cloudkill-cloud.md). For example, in many cases the obscurity of an area can be increased – going from clear area to lightly obscured – by snuffing out a light source such as a candle. While a creature is simply standing in these areas, they are 'obscured' by the environment, but they only gain the specific [Clear Area](../conditions/clear-area.md), [Lightly Obscured](../conditions/lightly-obscured.md), or [Heavily Obscured](../conditions/heavily-obscured.md) status conditions if they successfully use the [Hide](../features/actions/hide.md) action.
 
 It is important to distinguish between the environmental state of an area and the status condition of a creature. Many pieces of [equipment](../equipment/equipment.md) grant bonuses – such as increased [Critical Hit](critical-hit.md) chances or damage [resistances](resistances.md) – whenever the wearer is 'obscured.' Unless the item's description specifically requires the user to be Hiding, these benefits apply as long as the character is standing in a Lightly or Heavily Obscured space. If an item does not specify a level of obscurity, both Lightly and Heavily Obscured environments will trigger its effects.
 
@@ -54,7 +54,7 @@ Environmental obscurity is the primary factor in determining whether a hidden ch
 
 | Item | Effects |
 |---|---|
-| [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare)) | [Beckoning Darkness](../spells/level-4/beckoning-darkness.md) Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area. |
+| [Dark Justiciar Gauntlets (Rare)](../equipment/handwear/dark-justiciar-gauntlets-rare.md) | [Beckoning Darkness](../spells/level-4/beckoning-darkness.md) Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area. |
 
 ### Footwear
 

@@ -14,31 +14,31 @@ wiki_categories:
 
 # Spikes
 
-**Spikes** is a [surface](https://bg3.wiki/wiki/Surface) that deals Piercing damage based on how far a creature moves through the spikes.
+**Spikes** is a [surface](surfaces.md) that deals Piercing damage based on how far a creature moves through the spikes.
 
 ## Description
 
-Deals 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage every time a creature moves on top of the spikes.
+Deals 2d4 [Piercing](../damage-types/piercing.md) damage every time a creature moves on top of the spikes.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Spike Growth
 
-**[Spike Growth](https://bg3.wiki/wiki/Spike_Growth_(condition))**
+**[Spike Growth](../../conditions/spike-growth-condition.md)**
 
 Duration: Whilst on surface
 
-- Take 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) for every 1.5 m (5 ft) moved on the spikes.
+- Take 2d4 [Piercing](../damage-types/piercing.md) for every 1.5 m (5 ft) moved on the spikes.
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](../../conditions/difficult-terrain.md)**
 
 Duration: Whilst on surface
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../resources.md) halved
 
 ## Creation
 
@@ -46,5 +46,5 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Spike Growth](https://bg3.wiki/wiki/Spike_Growth)
-- [Wild Magic: Spike Growth](https://bg3.wiki/wiki/Wild_Magic:_Spike_Growth)
+- [Spike Growth](../../spells/level-2/spike-growth.md)
+- [Wild Magic: Spike Growth](../../features/actions/wild-magic-spike-growth.md)

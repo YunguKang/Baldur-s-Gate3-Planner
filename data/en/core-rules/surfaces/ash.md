@@ -14,7 +14,7 @@ wiki_categories:
 
 # Ash
 
-**Ash** is a type of [surface](https://bg3.wiki/wiki/Surface) that appears after a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface has burned out.
+**Ash** is a type of [surface](surfaces.md) that appears after a [Fire](fire-surface.md) surface has burned out.
 
 ## Description
 
@@ -22,7 +22,7 @@ Fine and formless dust. Whether treasure or trinket before is lost to the flames
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Creation
 

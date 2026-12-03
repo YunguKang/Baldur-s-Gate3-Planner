@@ -14,7 +14,7 @@ wiki_categories:
 
 # Mysterious Liquid
 
-**Mysterious Liquid** is a [surface](https://bg3.wiki/wiki/Surface) created by breaking a [Nautiloid Tank](https://bg3.wiki/wiki/Nautiloid_Tank).
+**Mysterious Liquid** is a [surface](surfaces.md) created by breaking a [Nautiloid Tank](../../items/consumables/nautiloid-tank.md).
 
 ## Description
 
@@ -22,7 +22,7 @@ This vivid, briny fluid reacts to any heat that comes near it.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Creation
 
@@ -30,8 +30,8 @@ This area can be created by the following:
 
 ### Items
 
-- [Nautiloid Tank](https://bg3.wiki/wiki/Nautiloid_Tank)
+- [Nautiloid Tank](../../items/consumables/nautiloid-tank.md)
 
 ## Interactions
 
-- Explodes when exposed to [fire](https://bg3.wiki/wiki/Fire) damage, inflicting [Burning](https://bg3.wiki/wiki/Burning) to entities within the area and leaving behind a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface.
+- Explodes when exposed to [fire](../damage-types/fire.md) damage, inflicting [Burning](../../conditions/burning.md) to entities within the area and leaving behind a [Fire](fire-surface.md) surface.

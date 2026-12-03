@@ -14,7 +14,7 @@ wiki_categories:
 
 # Fog
 
-> See also: [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)
+> See also: [Fog Cloud](../../spells/level-1/fog-cloud.md)
 
 **Fog** is a [cloud](https://bg3.wiki/wiki/Cloud) that blinds and obscures creatures within, and blocks sight, blocking NPC sight cones and preventing attacks and spells which require sight.
 
@@ -24,16 +24,16 @@ Heavily Obscures and Blinds creatures within.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: Whilst on surface
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../advantage.md) on [Attack Rolls](../attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../advantage.md).
 
 ## Creation
 
@@ -41,16 +41,16 @@ This area can be created by the following:
 
 ### Items
 
-- [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume)
-- [Hammergrim Mist Amulet](https://bg3.wiki/wiki/Hammergrim_Mist_Amulet)
+- [Cloak of Cunning Brume](../../equipment/cloaks/cloak-of-cunning-brume.md)
+- [Hammergrim Mist Amulet](../../equipment/amulets/hammergrim-mist-amulet.md)
 
 ### Spells and actions
 
-- [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)
-- [Wild Magic: Fog](https://bg3.wiki/wiki/Wild_Magic:_Fog)
+- [Fog Cloud](../../spells/level-1/fog-cloud.md)
+- [Wild Magic: Fog](../../features/actions/wild-magic-fog.md)
 
 ## Notes
 
-- There is a known bug regarding the `IgnoreSurfaceCover` internal boost which manifests with **Fog**. Specifically, if a surface has the property `CanSeeThrough = false` but `CanShootThrough = true` (like [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)), *any* active `IgnoreSurfaceCover` boost allows a creature to see through it. Conversely, if `CanShootThrough = false` (like [Darkness](https://bg3.wiki/wiki/Darkness)), the creature must have the specific `IgnoreSurfaceCover(SurfaceDarknessCloud)` boost to see through it. The result is that features which grant sight through Magical Darkness (e.g., [Devil's Sight](https://bg3.wiki/wiki/Devil%27s_Sight)) implicitly grant sight through Fog, but Fog-specific protections do not work against Darkness.
+- There is a known bug regarding the `IgnoreSurfaceCover` internal boost which manifests with **Fog**. Specifically, if a surface has the property `CanSeeThrough = false` but `CanShootThrough = true` (like [Fog Cloud](../../spells/level-1/fog-cloud.md)), *any* active `IgnoreSurfaceCover` boost allows a creature to see through it. Conversely, if `CanShootThrough = false` (like [Darkness](../../spells/level-2/darkness.md)), the creature must have the specific `IgnoreSurfaceCover(SurfaceDarknessCloud)` boost to see through it. The result is that features which grant sight through Magical Darkness (e.g., [Devil's Sight](../../features/passive/devils-sight.md)) implicitly grant sight through Fog, but Fog-specific protections do not work against Darkness.
 
-- The [Sight mechanics](https://bg3.wiki/wiki/Sight_mechanics) page explains this bug in further detail.
+- The [Sight mechanics](../sight-mechanics.md) page explains this bug in further detail.

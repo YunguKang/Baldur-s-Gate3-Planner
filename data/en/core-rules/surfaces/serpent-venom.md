@@ -14,7 +14,7 @@ wiki_categories:
 
 # Serpent Venom
 
-**Serpent Venom** is a [surface](https://bg3.wiki/wiki/Surface) that potentially poisons those that travel through it.
+**Serpent Venom** is a [surface](surfaces.md) that potentially poisons those that travel through it.
 
 ## Description
 
@@ -22,18 +22,18 @@ Deals poison damage.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
-- [Dippable](https://bg3.wiki/wiki/Dip)
+- Type: [Surface](../areas.md)
+- [Dippable](../../features/actions/dip.md)
 
 ## Condition: Serpent Fang Toxin
 
-**[Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition))**
+**[Serpent Fang Toxin](../../conditions/serpent-fang-toxin-condition.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 13)
 
-- Affected entity takes 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Affected entity takes 1d6 [Poison](../damage-types/poison.md) damage at the end of its next turn.
 
 ## Creation
 
@@ -41,4 +41,4 @@ This area can be created by the following:
 
 ### Items
 
-- [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin)
+- [Serpent Fang Toxin](../../items/consumables/serpent-fang-toxin.md)

@@ -29,7 +29,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](environmental-object.md)
 
 ## Technical
 
@@ -91,20 +91,20 @@ wiki_categories:
 
 `335e0fc6-6d92-4ade-b730-b3ba1af2d18d`
 
-A **Dirt Mound** is a kind of environmental object in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+A **Dirt Mound** is a kind of environmental object in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Dirt Mounds can get discovered at various places throughout the game, if a party member succeeds a passive skill check (typically a [Survival](https://bg3.wiki/wiki/Survival) [Check](https://bg3.wiki/wiki/Ability_check) or a [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)). When [Dig](https://bg3.wiki/wiki/Dig) is used on the dirt mound, a treasure chest appears after an animation showing a few seconds of digging. In order to dig a [Shovel](https://bg3.wiki/wiki/Shovel_(item)) must be in the inventory of the character performing this action.
+Dirt Mounds can get discovered at various places throughout the game, if a party member succeeds a passive skill check (typically a [Survival](skills/survival.md) [Check](abilities.md) or a [Perception](skills/perception.md) [Check](abilities.md)). When [Dig](../features/actions/dig.md) is used on the dirt mound, a treasure chest appears after an animation showing a few seconds of digging. In order to dig a [Shovel](../items/other/shovel-item.md) must be in the inventory of the character performing this action.
 
 ## Notable places
 
-- At a house between [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and the road to Baldur's Gate, contains an alchemist stash filled with alchemical ingredients intended for [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm). The location is marked on the map after reading [Research Notes](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon)) and succeeding a DC 14 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Check](https://bg3.wiki/wiki/Ability_check). Spotting it without the notes requires a high DC 21 [Survival](https://bg3.wiki/wiki/Survival) [Check](https://bg3.wiki/wiki/Ability_check).
-- At the [Lower City graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) at X: 8 Y: 24, containing a [kobold](https://bg3.wiki/wiki/Kobold) called [Bugthimble](https://bg3.wiki/wiki/Bugthimble)
-- At the Lower City graveyard at X: 17 Y: 24, containing [Gothric Rillyn](https://bg3.wiki/wiki/Gothric_Rillyn), who rewards the party in case they dig him up
-- At [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) of the Lower City at X: -179 Y: -101, labelled as Pile of Rotten Fish, a unique model, containing a [Key to Buried Treasure](https://bg3.wiki/wiki/Key_to_Buried_Treasure) and a [Map to Buried Treasure](https://bg3.wiki/wiki/Map_to_Buried_Treasure) which leads to another dirt mound containing treasure
-  - Digging it requires a rare DC 15 [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check)
+- At a house between [House of Healing](../locations/house-of-healing.md) and the road to Baldur's Gate, contains an alchemist stash filled with alchemical ingredients intended for [Thisobald Thorm](../creatures/thisobald-thorm.md). The location is marked on the map after reading [Research Notes](../items/books/research-notes-waning-moon.md) and succeeding a DC 14 [Intelligence](abilities/intelligence.md) [Check](abilities.md). Spotting it without the notes requires a high DC 21 [Survival](skills/survival.md) [Check](abilities.md).
+- At the [Lower City graveyard](../locations/graveyard-lower-city.md) at X: 8 Y: 24, containing a [kobold](../races/kobold.md) called [Bugthimble](../creatures/bugthimble.md)
+- At the Lower City graveyard at X: 17 Y: 24, containing [Gothric Rillyn](../creatures/gothric-rillyn.md), who rewards the party in case they dig him up
+- At [Grey Harbour Docks](../locations/grey-harbour-docks.md) of the Lower City at X: -179 Y: -101, labelled as Pile of Rotten Fish, a unique model, containing a [Key to Buried Treasure](../items/other/key-to-buried-treasure.md) and a [Map to Buried Treasure](../items/books/map-to-buried-treasure.md) which leads to another dirt mound containing treasure
+  - Digging it requires a rare DC 15 [Strength](abilities/strength.md) [Check](abilities.md)
 
 ## Notes
 
-- It is still possible to reveal a dirt mound by using [dig](https://bg3.wiki/wiki/Dig) even though the passive skill check has failed.
+- It is still possible to reveal a dirt mound by using [dig](../features/actions/dig.md) even though the passive skill check has failed.

@@ -13,7 +13,7 @@ wiki_categories:
 
 # Radiant
 
-> This article is about the damage type. For other uses, see [Radiant (disambiguation)](https://bg3.wiki/wiki/Radiant_(disambiguation)).
+> This article is about the damage type. For other uses, see [Radiant (disambiguation)](../../disambiguation/radiant-disambiguation.md).
 
 **Radiant** is one of the [damage types](../damage.md) in the game.
 
@@ -32,26 +32,26 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 - [Blinding Smite](../../spells/level-3/blinding-smite.md)
 - [Branding Smite](../../spells/level-2/branding-smite.md)
-- [Branding Smite (Melee)](https://bg3.wiki/wiki/Branding_Smite_(Melee))
-- [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged))
+- [Branding Smite (Melee)](../../spells/level-2/branding-smite-melee.md)
+- [Branding Smite (Ranged)](../../spells/level-2/branding-smite-ranged.md)
 - [Crusader's Mantle](../../spells/level-3/crusaders-mantle.md)
 - [Destructive Wave](../../spells/level-5/destructive-wave.md)
-- [Destructive Wave: Radiant](https://bg3.wiki/wiki/Destructive_Wave:_Radiant)
+- [Destructive Wave: Radiant](../../spells/level-5/destructive-wave-radiant.md)
 - [Flame Strike](../../spells/level-5/flame-strike.md)
 - [Guiding Bolt](../../spells/level-1/guiding-bolt.md)
-- [Legacy of Avernus: Branding Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Branding_Smite)
-- [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow)
+- [Legacy of Avernus: Branding Smite](../../spells/level-2/legacy-of-avernus-branding-smite.md)
+- [Luminous Arrow](../../spells/level-1/luminous-arrow.md)
 - [Moonbeam](../../spells/level-2/moonbeam.md)
-- [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam)
+- [Move Moonbeam](../../spells/level-2/move-moonbeam.md)
 - [Recast Sunbeam](../../spells/level-6/recast-sunbeam.md)
 - [Sacred Flame](../../spells/level-0/sacred-flame.md)
-- [Spirit Guardians (Radiant)](https://bg3.wiki/wiki/Spirit_Guardians_(Radiant))
+- [Spirit Guardians (Radiant)](../../spells/level-3/spirit-guardians-radiant.md)
 - [Star Map: Guiding Bolt](../../spells/level-1/star-map-guiding-bolt.md)
 - [Sunbeam](../../spells/level-6/sunbeam.md)
 
 ### Class actions
 
-- [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath)
+- [Dazzling Breath](../../features/actions/dazzling-breath.md)
 - [Divine Smite](../../features/actions/divine-smite.md)
 - [Holy Rebuke](../../features/actions/holy-rebuke.md)
 - [Radiance of the Dawn](../../features/actions/radiance-of-the-dawn.md)
@@ -65,7 +65,7 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 ### Special actions
 
 - [Blinding Ambush (melee)](../../features/actions/blinding-ambush-melee.md)
-- [Blinding Ambush (ranged)](https://bg3.wiki/wiki/Blinding_Ambush_(ranged))
+- [Blinding Ambush (ranged)](../../features/actions/blinding-ambush-ranged.md)
 - [Bolt of Celestial Light](../../features/actions/bolt-of-celestial-light.md)
 - [Dawnburst Strike](../../features/actions/dawnburst-strike.md)
 - [Dazzling Ray](../../features/actions/dazzling-ray.md)
@@ -73,9 +73,9 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 - [Divine Strike: Radiant](../../features/actions/divine-strike-radiant.md)
 - [Divine Strike: Radiant (Melee)](../../features/actions/divine-strike-radiant-melee.md)
 - [Divine Strike: Radiant (Ranged)](../../features/actions/divine-strike-radiant-ranged.md)
-- [Recast Dazzling Ray](https://bg3.wiki/wiki/Recast_Dazzling_Ray)
-- [Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian)
-- [Wild Magic: Bolt of Light (Activate)](https://bg3.wiki/wiki/Wild_Magic:_Bolt_of_Light_(Activate))
+- [Recast Dazzling Ray](../../features/actions/recast-dazzling-ray.md)
+- [Strike of the Guardian](../../features/actions/strike-of-the-guardian.md)
+- [Wild Magic: Bolt of Light (Activate)](../../features/actions/wild-magic-bolt-of-light-activate.md)
 
 ### Weapons
 
@@ -96,18 +96,18 @@ The following equipment adds Radiant damage to the wearer's attacks or deals Rad
 - [Callous Glow Ring](../../equipment/rings/callous-glow-ring.md): Deal +2 Radiant to illuminated (non-[obscured](../obscurity.md)) creatures.
 - [Holy Lance Helm](../../equipment/headwear/holy-lance-helm.md): Deal 1d4 Radiant to any attacker who misses. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 14) to negate.
 - [Moon Devotion Robe](../../equipment/armour/moon-devotion-robe.md): While affected by [Mage Armour](../../conditions/mage-armour-condition.md), a successful [save](../saving-throws.md) deals 1d4 Radiant to the attacker.
-- [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves): Unarmed attacks deal +1d4 Radiant.
+- [Seraphic Pugilist Gloves](../../equipment/handwear/seraphic-pugilist-gloves.md): Unarmed attacks deal +1d4 Radiant.
 - [The Oak Father's Embrace](../../equipment/armour/the-oak-fathers-embrace.md): Deal +1d6 Radiant to [undead](../../races/undead.md).
 
 ### Consumables
 
 The following [consumable](https://bg3.wiki/wiki/Consumable) items can be used to deal Radiant damage. In the case of [arrows](../../items/consumables/arrows.md), the damage is in addition to the attacker's regular ranged weapon damage.
 
-- [Holy Water](https://bg3.wiki/wiki/Holy_Water): Deal 3d6 Radiant to [fiends](../../races/fiend.md) and [undead](../../races/undead.md) in an area. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 13) to halve damage.
+- [Holy Water](../../items/consumables/holy-water.md): Deal 3d6 Radiant to [fiends](../../races/fiend.md) and [undead](../../races/undead.md) in an area. [DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 13) to halve damage.
 
 ## Interactions
 
-- [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies): When dealing [Thunder](thunder.md), [Lightning](lightning.md) or Radiant damage, inflict [Reverberation](../../conditions/reverberation.md).
+- [Gloves of Belligerent Skies](../../equipment/handwear/gloves-of-belligerent-skies.md): When dealing [Thunder](thunder.md), [Lightning](lightning.md) or Radiant damage, inflict [Reverberation](../../conditions/reverberation.md).
 - [Luminous Armour](../../equipment/armour/luminous-armour.md): Upon dealing radiant damage, cause a [Radiant Shockwave](../../features/actions/radiant-shockwave.md).
-- [Luminous Gloves](https://bg3.wiki/wiki/Luminous_Gloves): When dealing radiant damage, inflict [Radiating Orb](../../conditions/radiating-orb.md).
+- [Luminous Gloves](../../equipment/handwear/luminous-gloves.md): When dealing radiant damage, inflict [Radiating Orb](../../conditions/radiating-orb.md).
 - [The Oak Father's Embrace](../../equipment/armour/the-oak-fathers-embrace.md): Any [beast](../../creatures/beast.md) attacking the wearer deals +1d6 Radiant.

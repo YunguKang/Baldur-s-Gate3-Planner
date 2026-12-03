@@ -14,35 +14,35 @@ wiki_categories:
 
 # Black Tentacles
 
-**Black Tentacles** is a [surface](https://bg3.wiki/wiki/Surface) that significantly slows creatures passing through it.
+**Black Tentacles** is a [surface](surfaces.md) that significantly slows creatures passing through it.
 
 ## Description
 
-Squirming, ebony tentacles fill the area, turning it into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and dealing 3~18 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage to all creatures entering it and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) them.
+Squirming, ebony tentacles fill the area, turning it into [Difficult Terrain](../../conditions/difficult-terrain.md), and dealing 3~18 [Bludgeoning](../damage-types/bludgeoning.md) damage to all creatures entering it and [Smothering](../../conditions/black-tentacles-condition.md) them.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Black Tentacles
 
-**[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition))**
+**[Black Tentacles](../../conditions/black-tentacles-condition.md)**
 
 Duration: Whilst on surface
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+[STR](../abilities/strength.md) [Save](../saving-throws.md)
 
-- Restrained by dark tendrils. Affected entity can't move and takes 3d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn.
+- Restrained by dark tendrils. Affected entity can't move and takes 3d6 [Bludgeoning](../damage-types/bludgeoning.md) damage per turn.
 
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the affected entity have [Advantage](https://bg3.wiki/wiki/Advantage), while the entity's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage)
+- [Attack Rolls](../attacks.md) against the affected entity have [Advantage](../advantage.md), while the entity's Attack Rolls and [Dexterity](../abilities/dexterity.md) [Saving Throws](../saving-throws.md) have [Disadvantage](../advantage.md)
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](../../conditions/difficult-terrain.md)**
 
 Duration: Whilst on surface
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../resources.md) halved
 
 ## Creation
 
@@ -50,8 +50,8 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles)
+- [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
 
 ## Notes
 
-- Throwing a character onto this surface does not cause them to make the Strength saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](https://bg3.wiki/wiki/Prone) is applied before the Strength saving throw.
+- Throwing a character onto this surface does not cause them to make the Strength saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](../../conditions/prone.md) is applied before the Strength saving throw.

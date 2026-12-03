@@ -54,14 +54,14 @@ The following classes can choose to select **Athletics** as a proficient skill a
 | [Boots of Elemental Momentum](../../equipment/footwear/boots-of-elemental-momentum.md) | +1 |  |
 | [Boots of Striding](../../equipment/footwear/boots-of-striding.md) | +1 |  |
 | [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md) | +1 | All Strength ability checks |
-| [Elixir of Halfling Luck](https://bg3.wiki/wiki/Elixir_of_Halfling_Luck) | Advantage | All ability checks |
-| [Elixir of Human Versatility](https://bg3.wiki/wiki/Elixir_of_Human_Versatility) | Proficiency | All skills |
+| [Elixir of Halfling Luck](../../items/consumables/elixir-of-halfling-luck.md) | Advantage | All ability checks |
+| [Elixir of Human Versatility](../../items/consumables/elixir-of-human-versatility.md) | Proficiency | All skills |
 | [Githyanki Boots](../../equipment/footwear/githyanki-boots.md) | +1 |  |
-| [Juicy Apple](https://bg3.wiki/wiki/Juicy_Apple) | Disadvantage | All Strength ability checks |
+| [Juicy Apple](../../items/other/juicy-apple.md) | Disadvantage | All Strength ability checks |
 | [Metallic Boots](../../equipment/footwear/metallic-boots.md) | +1 |  |
-| [Poisoned Apple](https://bg3.wiki/wiki/Poisoned_Apple) | Disadvantage | All Strength ability checks |
+| [Poisoned Apple](../../items/other/poisoned-apple.md) | Disadvantage | All Strength ability checks |
 | [Shapeshifter's Boon Ring](../../equipment/rings/shapeshifters-boon-ring.md) | +1d4 | All ability checks while shapeshifted/disguised |
-| [Resonance Stone](../../unsorted/resonance-stone.md) | Advantage | All physical ability checks |
+| [Resonance Stone](../../items/other/resonance-stone.md) | Advantage | All physical ability checks |
 | [Ring Mail Armour +1](../../equipment/armour/ring-mail-armour-plus-1.md) | +1 | All Strength ability checks |
 | [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md) | +1 | All Strength ability checks |
 | [Splint Armour +2](../../equipment/armour/splint-armour-plus-2.md) | +1 | All Strength ability checks |
@@ -73,21 +73,21 @@ The following classes can choose to select **Athletics** as a proficient skill a
 | Name | Bonus or<br> Penalty | Notes |
 |---|---|---|
 | [Ascendant Bite](../../features/actions/ascendant-bite.md) | -1 (target)<br>+1 (user) | All ability checks |
-| [Astral Knowledge: Strength](https://bg3.wiki/wiki/Astral_Knowledge:_Strength) | Proficiency |  |
+| [Astral Knowledge: Strength](../../features/actions/astral-knowledge-strength.md) | Proficiency |  |
 | [Bardic Inspiration](../../features/actions/bardic-inspiration-class-action.md)<br> [Combat Inspiration](../../features/actions/combat-inspiration.md) | +1d6<br>+1d8<br>+1d10 | Next ability check |
-| [Bend Luck: Ability Check Bonus](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | All ability checks |
-| [Bestow Curse: Strength Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Strength_Disadvantage) | Disadvantage | All Strength ability checks |
+| [Bend Luck: Ability Check Bonus](../../features/actions/bend-luck-ability-check-bonus.md) | +1d4 | All ability checks |
+| [Bestow Curse: Strength Disadvantage](../../spells/level-3/bestow-curse-strength-disadvantage.md) | Disadvantage | All Strength ability checks |
 | [Bolstering Magic: Boon](../../features/actions/bolstering-magic-boon.md) | +1d4 | All ability checks |
 | [Bull's Strength](../../spells/level-2/bulls-strength.md) | Advantage | All Strength ability checks |
-| [Contagion: Filth Fever](https://bg3.wiki/wiki/Contagion:_Filth_Fever) | Disadvantage | All Strength ability checks |
-| [Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check) | +1d6 | All ability checks |
+| [Contagion: Filth Fever](../../spells/level-5/contagion-filth-fever.md) | Disadvantage | All Strength ability checks |
+| [Cosmic Omen: Ability Check](../../spells/level-0/cosmic-omen-ability-check.md) | +1d6 | All ability checks |
 | [Cutting Words](../../features/passive/cutting-words.md) | -1d6 | All ability checks |
 | [Enlarge](../../spells/level-2/enlarge.md) | Advantage | All Strength ability checks |
 | [Frenzy](../../features/actions/frenzy.md) | Advantage | All Strength ability checks |
 | [Giant's Rage](../../features/actions/giants-rage.md) | Advantage | All Strength ability checks |
 | [Guidance](../../spells/level-0/guidance.md) | +1d4 | All ability checks |
-| [Hex (Strength)](https://bg3.wiki/wiki/Hex_(Strength)) | Disadvantage | All Strength ability checks |
-| [Knowledge of the Ages: Strength](https://bg3.wiki/wiki/Knowledge_of_the_Ages:_Strength) | Proficiency |  |
+| [Hex (Strength)](../../spells/level-1/hex-strength.md) | Disadvantage | All Strength ability checks |
+| [Knowledge of the Ages: Strength](../../features/actions/knowledge-of-the-ages-strength.md) | Proficiency |  |
 | [Improved Bardic Inspiration](../../features/actions/improved-bardic-inspiration-class-action.md) | +1d12 | Next ability check |
 | [Rage](../../features/actions/rage.md) | Advantage | All Strength ability checks |
 | [Rage: Bear Heart](../../features/actions/rage-bear-heart.md) | Advantage | All Strength ability checks |
@@ -96,16 +96,16 @@ The following classes can choose to select **Athletics** as a proficient skill a
 | [Rage: Tiger Heart](../../features/actions/rage-tiger-heart.md) | Advantage | All Strength ability checks |
 | [Rage: Wolf Heart](../../features/actions/rage-wolf-heart.md) | Advantage | All Strength ability checks |
 | [Rage: Wild Magic](../../features/actions/rage-wild-magic.md) | Advantage | All Strength ability checks |
-| [Reduce](https://bg3.wiki/wiki/Reduce) | Disadvantage | All Strength ability checks |
-| [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) | -1 (target)<br>+1 (user) | All ability checks |
+| [Reduce](../../spells/level-2/reduce.md) | Disadvantage | All Strength ability checks |
+| [Vampire Bite](../../features/actions/vampire-bite.md) | -1 (target)<br>+1 (user) | All ability checks |
 
 | Name | Bonus or<br> Penalty | Notes |
 |---|---|---|
 | [Aspect of the Beast: Bear](../../features/passive/aspect-of-the-beast-bear.md) | Advantage | All Strength ability checks |
-| [Aura of Possibility](https://bg3.wiki/wiki/Aura_of_Possibility_(condition)) | +10 | All ability checks |
-| [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) | +1d6 | All ability checks |
-| [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness) | -1 | All ability checks |
-| [Cocooned](https://bg3.wiki/wiki/Cocooned) | Disadvantage | All Strength ability checks |
+| [Aura of Possibility](../../conditions/aura-of-possibility-condition.md) | +10 | All ability checks |
+| [Bliss Spores](../../conditions/bliss-spores.md) | +1d6 | All ability checks |
+| [Blood-draw Sickness](../../conditions/blood-draw-sickness.md) | -1 | All ability checks |
+| [Cocooned](../../conditions/cocooned.md) | Disadvantage | All Strength ability checks |
 | [Dark One's Own Luck](../../features/passive/dark-ones-own-luck.md) | +1d10 | All ability checks once per short rest |
 | [Jack of All Trades](../../features/passive/jack-of-all-trades.md) | Proficiency bonus/2 | All skills not proficient in |
 | [Off Balance](../../conditions/off-balance.md) | Disadvantage | All Strength ability checks |

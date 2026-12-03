@@ -41,12 +41,12 @@ This area can be created by the following:
 ### Items
 
 - [Basic Poison](../../items/consumables/basic-poison.md)
-- [Poisonous Slime Bomb](https://bg3.wiki/wiki/Poisonous_Slime_Bomb)
+- [Poisonous Slime Bomb](../../items/consumables/poisonous-slime-bomb.md)
 
 ### Spells and actions
 
 - [Poison Mist](../../features/actions/poison-mist.md)
-- [Venomous Discharge (Addled Frog)](https://bg3.wiki/wiki/Venomous_Discharge_(Addled_Frog))
+- [Venomous Discharge (Addled Frog)](../../features/actions/venomous-discharge-addled-frog.md)
 
 ### Other
 
@@ -57,5 +57,5 @@ This area can be created by the following:
 - Poisoned condition from this source loses duration at the beginning of the turn, which together with duration 1 means that poisoned enemies are longer poisoned during their turn.
 - The DC depends on the source:
   - For [Basic Poison](../../items/consumables/basic-poison.md) it is 11.
-  - For [Poisonous Slime Bomb](https://bg3.wiki/wiki/Poisonous_Slime_Bomb) it's the DC of the player character.
+  - For [Poisonous Slime Bomb](../../items/consumables/poisonous-slime-bomb.md) it's the DC of the player character.
   - If the cloud was created by a [character](../non-player-characters.md), the [DC](../dice-rolls.md) to save against [Poisoned](../../conditions/poisoned.md) becomes 8 + [Proficiency Bonus](../proficiency.md) + [Spellcasting Modifier](../../spells/spells.md) of the creator.[*verify*]

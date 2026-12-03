@@ -59,7 +59,7 @@ The following sources can permanently increase a character's Intelligence score:
 - [Cerebral Citadel Armour](../../equipment/armour/cerebral-citadel-armour.md) grants +1 to Intelligence saves (must have parasite)
 - [Fey Semblance Amulet](../../equipment/amulets/fey-semblance-amulet.md) provides [Advantage](../advantage.md) on Intelligence saves
 - [Githzerai Mind Barrier](../../conditions/githzerai-mind-barrier.md) provides [Advantage](../advantage.md) on Intelligence saves
-- [Resonance Stone](../../unsorted/resonance-stone.md) provides [Disadvantage](../advantage.md) on Intelligence saves
+- [Resonance Stone](../../items/other/resonance-stone.md) provides [Disadvantage](../advantage.md) on Intelligence saves
 
 For [githyanki](../../races/githyanki.md) characters only:
 

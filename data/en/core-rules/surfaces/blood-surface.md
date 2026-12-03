@@ -14,9 +14,9 @@ wiki_categories:
 
 # Blood (surface)
 
-> "Blood" redirects here. For other uses, see [Blood (disambiguation)](https://bg3.wiki/wiki/Blood_(disambiguation)).
+> "Blood" redirects here. For other uses, see [Blood (disambiguation)](../../disambiguation/blood-disambiguation.md).
 
-**Blood** is a [surface](https://bg3.wiki/wiki/Surface) that is commonly created when living creatures receive damage.
+**Blood** is a [surface](surfaces.md) that is commonly created when living creatures receive damage.
 
 ## Description
 
@@ -24,7 +24,7 @@ Douses unprotected flames. Can be frozen.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Creation
 
@@ -32,9 +32,9 @@ This area can be created by the following:
 
 ### Items
 
-- [Bloodbank Bottle](https://bg3.wiki/wiki/Bloodbank_Bottle)
-- [Jar of Coagulated Blood](https://bg3.wiki/wiki/Jar_of_Coagulated_Blood)
-- [Vial of Blood](https://bg3.wiki/wiki/Vial_of_Blood)
+- [Bloodbank Bottle](../../items/other/bloodbank-bottle.md)
+- [Jar of Coagulated Blood](../../items/other/jar-of-coagulated-blood.md)
+- [Vial of Blood](../../items/other/vial-of-blood.md)
 
 ## Interactions
 

@@ -14,29 +14,29 @@ wiki_categories:
 
 # Electrified Steam
 
-**Electrified Steam** is a type of [cloud](https://bg3.wiki/wiki/Cloud) that applies [Wet](https://bg3.wiki/wiki/Wet) and [Electrocuted](https://bg3.wiki/wiki/Electrocuted) to creatures residing within.
+**Electrified Steam** is a type of [cloud](https://bg3.wiki/wiki/Cloud) that applies [Wet](../../conditions/wet.md) and [Electrocuted](../../conditions/electrocuted.md) to creatures residing within.
 
 ## Description
 
-Deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage per turn.
+Deals 1d4 [Lightning](../damage-types/lightning.md) damage per turn.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Electrocuted
 
-**[Electrocuted](https://bg3.wiki/wiki/Electrocuted)**
+**[Electrocuted](../../conditions/electrocuted.md)**
 
-- Takes 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage at the start of each turn.
+- Takes 1d4 [Lightning](../damage-types/lightning.md) damage at the start of each turn.
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../resistances.md) to [Fire](../damage-types/fire.md) damage.
+- [Vulnerable](../resistances.md) to [Lightning](../damage-types/lightning.md) and [Cold](../damage-types/cold.md) damage.
 
 ## Creation
 
@@ -44,4 +44,4 @@ This area can be created by the following:
 
 ## Notes
 
-- The vulnerability to [Lightning](https://bg3.wiki/wiki/Lightning) from [Wet](https://bg3.wiki/wiki/Wet) applies to the damage caused by [Electrocuted](https://bg3.wiki/wiki/Electrocuted).
+- The vulnerability to [Lightning](../damage-types/lightning.md) from [Wet](../../conditions/wet.md) applies to the damage caused by [Electrocuted](../../conditions/electrocuted.md).

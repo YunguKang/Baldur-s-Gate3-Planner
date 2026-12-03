@@ -30,7 +30,7 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 
 - [Evard's Black Tentacles](../../spells/level-4/evards-black-tentacles.md)
 - [Ice Storm](../../spells/level-4/ice-storm.md)
-- [Woad's Ensnaring Strike](https://bg3.wiki/wiki/Woad's_Ensnaring_Strike)
+- [Woad's Ensnaring Strike](../../spells/level-1/woads-ensnaring-strike.md)
 
 ### Weapon types
 

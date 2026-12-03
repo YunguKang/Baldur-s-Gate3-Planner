@@ -47,7 +47,7 @@ There are no preset racial [ability score](abilities.md) bonuses. All playable c
 
 > See also: [Drow](../races/drow.md)
 
-- Drow player characters do not have [Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity), though some Drow NPCs do.
+- Drow player characters do not have [Sunlight Sensitivity](../features/passive/sunlight-sensitivity.md), though some Drow NPCs do.
 - [Superior Darkvision](../features/passive/superior-darkvision.md) has a range of 24m (80ft) rather than 120 ft.
 - The Trance feature is only present as a different posture while resting in camp, and does not have any material benefit.
 

@@ -27,8 +27,8 @@ The best way to improve trader attitude seems to be gifting coins rather than it
 
 In some cases, a trader's attitude can be raised to maximum instantly due to the choices made by the party while interacting with them, for example:
 
-- In [Act Two](../quests/acts/act-two.md) - convincing [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) of the party member's worthiness via any available ability check
-- In [Act Three](../quests/acts/act-three.md) - saving [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) from the serial killer
+- In [Act Two](../quests/acts/act-two.md) - convincing [Lann Tarv](../creatures/lann-tarv.md) of the party member's worthiness via any available ability check
+- In [Act Three](../quests/acts/act-three.md) - saving [Figaro Pennygood](../creatures/figaro-pennygood.md) from the serial killer
 
 Trading with someone who has a High level of attitude towards the player character for the first time in a playthrough awards the [Valued Customer](../backgrounds/guild-artisan.md) to characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background.[1]
 

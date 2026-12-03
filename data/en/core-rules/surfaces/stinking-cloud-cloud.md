@@ -22,15 +22,15 @@ Creatures caught in this cloud might be prevented from taking actions due to its
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Nauseous
 
-**[Nauseous](https://bg3.wiki/wiki/Nauseous)**
+**[Nauseous](../../conditions/nauseous.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 13)
 
-- Can't take [Actions](https://bg3.wiki/wiki/Action)
+- Can't take [Actions](../resources.md)
 
 ## Creation
 
@@ -38,9 +38,9 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Stench](https://bg3.wiki/wiki/Stench)
-- [Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud)
+- [Stench](../../features/actions/stench.md)
+- [Stinking Cloud](../../spells/level-3/stinking-cloud.md)
 
 ### Conditions
 
-- [Ghastly Fume](https://bg3.wiki/wiki/Ghastly_Fume)
+- [Ghastly Fume](../../conditions/ghastly-fume.md)

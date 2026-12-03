@@ -18,20 +18,20 @@ wiki_categories:
 
 ## Description
 
-[Poisons](https://bg3.wiki/wiki/Poisoned) and [Paralyses](https://bg3.wiki/wiki/Paralysed).
+[Poisons](../../conditions/poisoned.md) and [Paralyses](../../conditions/paralysed.md).
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Stricken with Crawler Mucus
 
-**[Stricken with Crawler Mucus](https://bg3.wiki/wiki/Stricken_with_Crawler_Mucus)**
+**[Stricken with Crawler Mucus](../../conditions/stricken-with-crawler-mucus.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 11)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 11)
 
-- Affected entity is [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Paralysed](https://bg3.wiki/wiki/Paralysed)
-- Lasts until affected entity has made a successful [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Affected entity is [Poisoned](../../conditions/poisoned.md) and [Paralysed](../../conditions/paralysed.md)
+- Lasts until affected entity has made a successful [Constitution](../abilities/constitution.md) [Saving Throw](../saving-throws.md).
 
 ## Creation
 
@@ -39,5 +39,5 @@ This area can be created by the following:
 
 ### Items
 
-- [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus)
-- [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan%27s_Poison)
+- [Crawler Mucus](../../items/consumables/crawler-mucus.md)
+- [Karabasan's Poison](../../items/consumables/karabasans-poison.md)

@@ -37,10 +37,10 @@ Some ways to become Small:
 
 - [Disguise Self](../spells/level-1/disguise-self.md)
 - [Shapeshift](../spells/level-1/disguise-self.md)Unknown action
-- [Reduce](https://bg3.wiki/wiki/Reduce)
+- [Reduce](../spells/level-2/reduce.md)
 
 Some ways to become Tiny:
 
 - [Wild Shape: Cat](../features/actions/wild-shape-cat.md)
 - [Gaseous Form](../spells/level-3/gaseous-form.md)
-- [Reduce](https://bg3.wiki/wiki/Reduce) (If the creature is already Small).
+- [Reduce](../spells/level-2/reduce.md) (If the creature is already Small).

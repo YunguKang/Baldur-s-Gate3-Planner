@@ -13,7 +13,7 @@ wiki_categories:
 
 # Bosses
 
-> See also: [List of Bosses](https://bg3.wiki/wiki/List_of_Bosses)
+> See also: [List of Bosses](../lists/list-of-bosses.md)
 
 **Bosses** are a special type of [NPCs](non-player-characters.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md), describing unique, particularly strong enemies. The informal term *Boss* is used by the community to describe those NPCs, but is not mentioned in [Quests](../quests/quests.md) or in the Journal.
 
@@ -35,14 +35,14 @@ Bosses in [Baldur's Gate 3](../meta/baldurs-gate-3.md) can be divided in three c
 - These are powerful enemies that players can choose to fight for additional rewards, lore, or challenges.
 - They are not mandatory for completing the main story but often finish optional quest lines.
 
-- Example: [Grym](https://bg3.wiki/wiki/Grym)
+- Example: [Grym](../creatures/grym.md)
 
 ### Mini-Bosses
 
 - These are stronger than regular enemies but not as formidable as main story bosses.
 - They often serve as gatekeepers to important areas or significant loot.
 
-- Example: [Bulette (creature)](https://bg3.wiki/wiki/Bulette_(creature))
+- Example: [Bulette (creature)](../creatures/bulette-creature.md)
 
 ## Unique Characteristics of Bosses
 
@@ -51,21 +51,21 @@ Bosses in [Baldur's Gate 3](../meta/baldurs-gate-3.md) can be divided in three c
 - Bosses have higher health, stronger attacks, and better defenses compared to regular enemies.
 - They often have unique abilities or [resistances](resistances.md) that require strategic planning to overcome.
 
-- Example: [Call of the Damned](https://bg3.wiki/wiki/Call_of_the_Damned) used by [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
+- Example: [Call of the Damned](../features/actions/call-of-the-damned.md) used by [Apostle of Myrkul](../creatures/apostle-of-myrkul.md)
 
 ### Unique Rewards
 
 - Defeating bosses typically yields rare or powerful loot, such as unique weapons, armor, or items.
 - Some bosses drop key items necessary for quest and story progression.
 
-- Example: [Ketheric's Netherstone](https://bg3.wiki/wiki/Ketheric's_Netherstone)
+- Example: [Ketheric's Netherstone](../items/other/ketherics-netherstone.md)
 
 ### Environmental and Encounter Design
 
 - Boss fights often take place in specially designed arenas that complement the boss’s abilities.
 - The environment might provide hazards, cover, or interactive elements that influence the battle dynamics.
 
-- Example: [Lava](https://bg3.wiki/wiki/Lava) during the [Grym](https://bg3.wiki/wiki/Grym) fight
+- Example: [Lava](surfaces/lava.md) during the [Grym](../creatures/grym.md) fight
 
 ## Notes
 

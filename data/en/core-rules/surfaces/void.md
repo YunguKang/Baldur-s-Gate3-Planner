@@ -14,40 +14,40 @@ wiki_categories:
 
 # Void
 
-**Void** is a [cloud](https://bg3.wiki/wiki/Cloud) that [blinds](https://bg3.wiki/wiki/Blinded) those that travel through it. While inside the cloud. Characters will also take [Cold](https://bg3.wiki/wiki/Cold) damage at the end of each turn.
+**Void** is a [cloud](https://bg3.wiki/wiki/Cloud) that [blinds](../../conditions/blinded.md) those that travel through it. While inside the cloud. Characters will also take [Cold](../damage-types/cold.md) damage at the end of each turn.
 
 ## Description
 
-[Blinds](https://bg3.wiki/wiki/Blinded) creatures and deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage at the end of the turn.
+[Blinds](../../conditions/blinded.md) creatures and deals 2d8 [Cold](../damage-types/cold.md) damage at the end of the turn.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Blinded
 
-**[Blinded](https://bg3.wiki/wiki/Blinded)**
+**[Blinded](../../conditions/blinded.md)**
 
 Duration: Whilst on surface
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).
-- Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- Has [Disadvantage](../advantage.md) on [Attack Rolls](../attacks.md). Range of attacks and spells reduced to 3 m (10 ft).
+- Attack Rolls against Blinded creatures have [Advantage](../advantage.md).
 
 ## Condition: Void Cloud
 
-**[Void Cloud](https://bg3.wiki/wiki/Void_Cloud)**
+**[Void Cloud](../../conditions/void-cloud.md)**
 
 Duration: Whilst on surface
 
-- Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage at the end of the turn.
+- Deals 2d8 [Cold](../damage-types/cold.md) damage at the end of the turn.
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](../../conditions/difficult-terrain.md)**
 
 Duration: Whilst on surface
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../resources.md) halved
 
 ## Creation
 

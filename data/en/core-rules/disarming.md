@@ -16,14 +16,14 @@ wiki_categories:
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Disarming** is an action that, when taken, can force the target to drop their [weapon](https://bg3.wiki/wiki/Weapon).
+**Disarming** is an action that, when taken, can force the target to drop their [weapon](../equipment/weapons/weapons.md).
 
 The following methods of disarming exist in the game:
 
-- [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee))
-- [Disarming Attack (Ranged)](https://bg3.wiki/wiki/Disarming_Attack_(Ranged))
-- [Disarming Strike](https://bg3.wiki/wiki/Disarming_Strike)
-- [Command: Drop](https://bg3.wiki/wiki/Command:_Drop)
-- [Heat Metal](https://bg3.wiki/wiki/Heat_Metal)
-- [Honeyed Paws](https://bg3.wiki/wiki/Honeyed_Paws)
-- [Dirty Trick: Flick o' the Wrist](https://bg3.wiki/wiki/Dirty_Trick:_Flick_o%27_the_Wrist)
+- [Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md)
+- [Disarming Attack (Ranged)](../features/actions/disarming-attack-ranged.md)
+- [Disarming Strike](../features/actions/disarming-strike.md)
+- [Command: Drop](../spells/level-1/command-drop.md)
+- [Heat Metal](../spells/level-2/heat-metal.md)
+- [Honeyed Paws](../features/actions/honeyed-paws.md)
+- [Dirty Trick: Flick o' the Wrist](../features/actions/dirty-trick-flick-o-the-wrist.md)

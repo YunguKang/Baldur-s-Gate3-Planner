@@ -39,14 +39,14 @@ This area can be created by the following:
 
 ### Items
 
-- [Arrow of Darkness](https://bg3.wiki/wiki/Arrow_of_Darkness)
+- [Arrow of Darkness](../../items/consumables/arrow-of-darkness.md)
 
 ### Spells and actions
 
 - [Darkness](../../spells/level-2/darkness.md)
-- [Darkness Cloak](https://bg3.wiki/wiki/Darkness_Cloak)
+- [Darkness Cloak](../../features/actions/darkness-cloak.md)
 - [Edge of Darkness](../../features/actions/edge-of-darkness.md)
-- [Fly (Dire Raven Companion)](https://bg3.wiki/wiki/Fly_(Dire_Raven_Companion))
-- [Inkblot](https://bg3.wiki/wiki/Inkblot)
-- [Sanctuary of Loss](https://bg3.wiki/wiki/Sanctuary_of_Loss)
+- [Fly (Dire Raven Companion)](../../features/actions/fly-dire-raven-companion.md)
+- [Inkblot](../../features/actions/inkblot.md)
+- [Sanctuary of Loss](../../spells/level-1/sanctuary-of-loss.md)
 - [Shar's Darkness](../../spells/level-2/shars-darkness.md)

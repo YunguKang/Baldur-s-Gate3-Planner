@@ -14,25 +14,25 @@ wiki_categories:
 
 # Noxious Fumes
 
-> Not to be confused with [Noxious Fumes (acid, condition)](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition))
+> Not to be confused with [Noxious Fumes (acid, condition)](../../conditions/noxious-fumes-acid-condition.md)
 
 **Noxious Fumes** is a [cloud](https://bg3.wiki/wiki/Cloud) that inflicts poison damage on any character that enters or begins their turn within it.
 
 ## Description
 
-Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)).
+Chance to affect creatures with [Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md).
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Noxious Fumes (Bibberbang, condition)
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**
+**[Noxious Fumes](../../conditions/noxious-fumes-bibberbang-condition.md)**
 
 Duration: Whilst on surface
 
-- Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) each turn. It must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take an additional 2d4 [Poison](https://bg3.wiki/wiki/Poison), taking half damage in a success.
+- Affected entity takes 1d4 [Poison](../damage-types/poison.md) each turn. It must succeed a [DC](../dice-rolls.md) 15 [Constitution](../abilities/constitution.md) [Saving Throw](../saving-throws.md) or take an additional 2d4 [Poison](../damage-types/poison.md), taking half damage in a success.
 
 ## Creation
 
@@ -40,14 +40,14 @@ This area can be created by the following:
 
 ### Items
 
-- [Noxious Spore Grenade](https://bg3.wiki/wiki/Noxious_Spore_Grenade)
+- [Noxious Spore Grenade](../../items/consumables/noxious-spore-grenade.md)
 
 ### Spells and actions
 
-- [Bibberbang Spores](https://bg3.wiki/wiki/Bibberbang_Spores)
+- [Bibberbang Spores](../../features/actions/bibberbang-spores.md)
 
 ## Notes
 
-- This cloud is flammable and will explode when exposed to flames, leaving behind [Burning](https://bg3.wiki/wiki/Burning) ground.
-- Encountered emanating from trapped vents in several locations, including [Auntie Ethel's lair](https://bg3.wiki/wiki/Overgrown_Tunnel) and the [Underdark](https://bg3.wiki/wiki/Underdark).
-- Created by exploding [bibberbang](https://bg3.wiki/wiki/Bibberbang) mushrooms.
+- This cloud is flammable and will explode when exposed to flames, leaving behind [Burning](../../conditions/burning.md) ground.
+- Encountered emanating from trapped vents in several locations, including [Auntie Ethel's lair](../../locations/overgrown-tunnel.md) and the [Underdark](../../locations/underdark.md).
+- Created by exploding [bibberbang](../../world/bibberbang.md) mushrooms.

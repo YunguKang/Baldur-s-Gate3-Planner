@@ -83,14 +83,14 @@ The following wizard spells do not have an acquirable scroll, and thus cannot be
 
 [Wizards](../classes/wizard.md) cannot transcribe scrolls containing spells that do not belong to their class, such as spells exclusive to [druid](../classes/druid.md), [cleric](../classes/cleric.md), [paladin](../classes/paladin.md), or [ranger](../classes/ranger.md). In the rare cases where the party finds scrolls containing spells exclusive to other classes, wizards may still cast them, but cannot transcribe them to their spellbook for future use. Below is a list of scrolls not native to the wizard class:
 
-- [Scroll of Aid](https://bg3.wiki/wiki/Scroll_of_Aid)
-- [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)
-- [Scroll of Flame Blade](https://bg3.wiki/wiki/Scroll_of_Flame_Blade)
-- [Scroll of Goodberry](https://bg3.wiki/wiki/Scroll_of_Goodberry)
+- [Scroll of Aid](../items/consumables/scroll-of-aid.md)
+- [Scroll of Animal Friendship](../items/consumables/scroll-of-animal-friendship.md)
+- [Scroll of Flame Blade](../items/consumables/scroll-of-flame-blade.md)
+- [Scroll of Goodberry](../items/consumables/scroll-of-goodberry.md)
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
-- [Scroll of Speak with Dead](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)
-- [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection)
-- [Signed Trade Visa](https://bg3.wiki/wiki/Signed_Trade_Visa)
+- [Scroll of Speak with Dead](../items/consumables/scroll-of-speak-with-dead.md)
+- [Scroll of True Resurrection](../items/consumables/scroll-of-true-resurrection.md)
+- [Signed Trade Visa](../items/consumables/signed-trade-visa.md)
 
 ## Unavailable scrolls
 
@@ -98,15 +98,15 @@ The following wizard spells do not have an acquirable scroll, and thus cannot be
 
 Scrolls that cannot be obtained in the game, but can still be spawned by using 3rd party tools.
 
-- [Scroll of Arcane Eye](https://bg3.wiki/wiki/Scroll_of_Arcane_Eye)
-- [Scroll of Counterspell](https://bg3.wiki/wiki/Scroll_of_Counterspell)
-- [Scroll of Dispel Magic](https://bg3.wiki/wiki/Scroll_of_Dispel_Magic)
-- [Scroll of Find Familiar](https://bg3.wiki/wiki/Scroll_of_Find_Familiar)
-- [Scroll of Fire Shield: Chill](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)
-- [Scroll of Jump](https://bg3.wiki/wiki/Scroll_of_Jump)
-- [Scroll of Longstrider](https://bg3.wiki/wiki/Scroll_of_Longstrider)
-- [Scroll of Otiluke's Resilient Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Resilient_Sphere)
-- [Scroll of Phantasmal Force](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force)
+- [Scroll of Arcane Eye](../items/consumables/scroll-of-arcane-eye.md)
+- [Scroll of Counterspell](../items/consumables/scroll-of-counterspell.md)
+- [Scroll of Dispel Magic](../items/consumables/scroll-of-dispel-magic.md)
+- [Scroll of Find Familiar](../items/consumables/scroll-of-find-familiar.md)
+- [Scroll of Fire Shield: Chill](../items/consumables/scroll-of-fire-shield-chill.md)
+- [Scroll of Jump](../items/consumables/scroll-of-jump.md)
+- [Scroll of Longstrider](../items/consumables/scroll-of-longstrider.md)
+- [Scroll of Otiluke's Resilient Sphere](../items/consumables/scroll-of-otilukes-resilient-sphere.md)
+- [Scroll of Phantasmal Force](../items/consumables/scroll-of-phantasmal-force.md)
 
 ## See Also
 

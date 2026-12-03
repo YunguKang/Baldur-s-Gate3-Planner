@@ -13,13 +13,13 @@ wiki_categories:
 
 # Environmental object
 
-**Environmental objects** are game objects that are neither [characters](https://bg3.wiki/wiki/Characters) nor [items](https://bg3.wiki/wiki/Items).
+**Environmental objects** are game objects that are neither [characters](https://bg3.wiki/wiki/Category:Characters) nor [items](../items/items.md).
 
 ## Involvement
 
-Environmental objects can be interactable and sometimes capable of taking actions or triggering effects. However, they generally lack the full qualities of characters or items, such as [ability blocks](https://bg3.wiki/wiki/Abilities) for the former, or being able to be placed in an inventory for the latter.
+Environmental objects can be interactable and sometimes capable of taking actions or triggering effects. However, they generally lack the full qualities of characters or items, such as [ability blocks](abilities.md) for the former, or being able to be placed in an inventory for the latter.
 
-[Traps](https://bg3.wiki/wiki/Trap) are the most common and instructive example of environmental objects.
+[Traps](trap.md) are the most common and instructive example of environmental objects.
 
 ## See also
 

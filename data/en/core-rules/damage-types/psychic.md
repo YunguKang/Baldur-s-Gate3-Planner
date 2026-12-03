@@ -13,7 +13,7 @@ wiki_categories:
 
 # Psychic
 
-> This article is about the damage type. For other uses, see [Psychic (disambiguation)](https://bg3.wiki/wiki/Psychic_(disambiguation)).
+> This article is about the damage type. For other uses, see [Psychic (disambiguation)](../../disambiguation/psychic-disambiguation.md).
 
 **Psychic** is one of the [damage types](../damage.md) in the game.
 
@@ -34,7 +34,7 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 - [Dissonant Whispers](../../spells/level-1/dissonant-whispers.md)
 - [Phantasmal Killer](../../spells/level-4/phantasmal-killer.md)
 - [Shadow Blade](../../spells/level-2/shadow-blade.md)
-- [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret)
+- [Share Untenable Secret](../../spells/level-4/share-untenable-secret.md)
 - [Staggering Smite](../../spells/level-4/staggering-smite.md)
 - [Vicious Mockery](../../spells/level-0/vicious-mockery.md)
 - [Wrathful Smite](../../spells/level-1/wrathful-smite.md)
@@ -57,18 +57,18 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 - [Crowning Strike](../../features/actions/crowning-strike.md)
 - [Devour Intellect](../../features/actions/devour-intellect.md)
 - [Displace (Displacer Beast)](../../features/actions/displace-displacer-beast.md)
-- [Flail of Pain](https://bg3.wiki/wiki/Flail_of_Pain)
-- [Horrific Visage](https://bg3.wiki/wiki/Horrific_Visage)
+- [Flail of Pain](../../features/actions/flail-of-pain.md)
+- [Horrific Visage](../../features/actions/horrific-visage.md)
 - [Mind Blast](../../features/illithid-powers/mind-blast.md)
-- [Mind Tax](https://bg3.wiki/wiki/Mind_Tax)
+- [Mind Tax](../../features/actions/mind-tax.md)
 - [Moonlight Butterflies](../../features/actions/moonlight-butterflies.md)
 - [Potent Concentrated Blast](../../features/illithid-powers/potent-concentrated-blast.md)
 - [Psionic Overload](../../features/illithid-powers/psionic-overload.md)
 - [Shadowsoaked Blow](../../features/actions/shadowsoaked-blow.md)
 - [Soulbreaker](../../features/actions/soulbreaker.md)
 - [Stage Fright](../../features/illithid-powers/stage-fright.md)
-- [Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge)
-- [Synaptic Discharge (Us)](https://bg3.wiki/wiki/Synaptic_Discharge_(Us))
+- [Synaptic Discharge](../../features/actions/synaptic-discharge.md)
+- [Synaptic Discharge (Us)](../../features/actions/synaptic-discharge-us.md)
 - [Tentacle Whip (Full-illithid)](../../features/actions/tentacle-whip-full-illithid.md)
 
 ### Weapons
@@ -98,7 +98,7 @@ The following equipment adds Psychic damage to the wearer's attacks or deals Psy
 
 ## Interactions
 
-- [Braindrain Gloves](https://bg3.wiki/wiki/Braindrain_Gloves): Inflict [Mental Fatigue](../../conditions/mental-fatigue.md) upon dealing Psychic damage.
+- [Braindrain Gloves](../../equipment/handwear/braindrain-gloves.md): Inflict [Mental Fatigue](../../conditions/mental-fatigue.md) upon dealing Psychic damage.
 - [Psionic Ward Armour](../../equipment/armour/psionic-ward-armour.md): A [githyanki](../../races/githyanki.md) wearer gains [resistance](../resistances.md) to psychic damage.
 - [Silver Sword of the Astral Plane](../../equipment/weapons/silver-sword-of-the-astral-plane.md): A githyanki wielder gains [resistance](../resistances.md) to psychic damage.
-- [Resonance Stone](../../unsorted/resonance-stone.md): The wielder and those around gain the [Steeped In Bliss](https://bg3.wiki/wiki/Steeped_In_Bliss) condition, making them [vulnerable](https://bg3.wiki/wiki/Damage_types#Vulnerability) to psychic damage.
+- [Resonance Stone](../../items/other/resonance-stone.md): The wielder and those around gain the [Steeped In Bliss](../../conditions/steeped-in-bliss.md) condition, making them [vulnerable](https://bg3.wiki/wiki/Damage_types#Vulnerability) to psychic damage.

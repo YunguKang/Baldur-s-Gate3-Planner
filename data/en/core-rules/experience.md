@@ -225,7 +225,7 @@ Some steps reward experience but do not appear in the Quest Journal. They are in
 
 Some steps also override the level of the area which triggers the completion (internally referenced as "LevelOverride"). For example, in the last objective of the quest [Discover the Artefact's Secrets](../quests/discover-the-artefacts-secrets.md), there are three mutually exclusive steps. Two of them override the area level, which is 5, to 6. Their reward category is "CloseMajor" and the override changes the reward from 120 to 145 experience. There are 21 steps in total in the game that override their area level: 4 steps that override it to level 2 and 17 steps that override it to level 6.
 
-There is actually a 12th reward category, "RecruitCompanion", which is rewarded for recruiting the following companions: [Shadowheart](../creatures/shadowheart.md), [Astarion](../creatures/astarion.md), [Gale](https://bg3.wiki/wiki/Gale), [Wyll](../creatures/wyll.md) and [Karlach](../creatures/karlach.md). Each recruitment rewards 30 xp. However, recruiting [Lae'zel](../creatures/laezel.md) and non [origin](../character-creation/origins.md) companions does not reward any experience.
+There is actually a 12th reward category, "RecruitCompanion", which is rewarded for recruiting the following companions: [Shadowheart](../creatures/shadowheart.md), [Astarion](../creatures/astarion.md), [Gale](../creatures/gale.md), [Wyll](../creatures/wyll.md) and [Karlach](../creatures/karlach.md). Each recruitment rewards 30 xp. However, recruiting [Lae'zel](../creatures/laezel.md) and non [origin](../character-creation/origins.md) companions does not reward any experience.
 
 There are also 2,731 quest steps without any reward category. They effectively grant 0 experience on completion.
 

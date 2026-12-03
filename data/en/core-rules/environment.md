@@ -67,13 +67,13 @@ Surfaces cover portions of the ground and apply effects to creatures that enter 
 
 > Main article: [Trap](trap.md)
 
-Traps are environmental objects that trigger harmful effects when detected characters interact with or enter their trigger area. They can deal damage, apply conditions, alter the terrain, or otherwise hinder creatures. Common examples include [Tripwires](https://bg3.wiki/wiki/Tripwire), [Blast Mines](https://bg3.wiki/wiki/Blast_Mine), [Vents](https://bg3.wiki/wiki/Vent), and trapped statues. Certain traps are integrated into their surroundings and can interact with other environmental effects, making them a significant consideration when navigating dangerous areas or controlling the battlefield.
+Traps are environmental objects that trigger harmful effects when detected characters interact with or enter their trigger area. They can deal damage, apply conditions, alter the terrain, or otherwise hinder creatures. Common examples include [Tripwires](../world/tripwire.md), [Blast Mines](../world/blast-mine.md), [Vents](../world/vent.md), and trapped statues. Certain traps are integrated into their surroundings and can interact with other environmental effects, making them a significant consideration when navigating dangerous areas or controlling the battlefield.
 
 ## Interactions and strategy
 
 Environmental systems frequently overlap to alter the battlefield. A single location can simultaneously feature a hazardous surface, an obscuring cloud, and difficult terrain. Furthermore, surfaces and clouds interact dynamically with elemental damage types:
 
-- *Chain Reactions:* Applying [Fire](damage-types/fire.md) damage to a [Grease](surfaces/grease-surface.md) or [Oil](https://bg3.wiki/wiki/Oil) surface ignites it into [Fire](surfaces/fire-surface.md), while [Cold](damage-types/cold.md) damage applied to [Water](surfaces/water-surface.md) freezes it into [Ice](surfaces/ice.md).
+- *Chain Reactions:* Applying [Fire](damage-types/fire.md) damage to a [Grease](surfaces/grease-surface.md) or [Oil](surfaces/oil.md) surface ignites it into [Fire](surfaces/fire-surface.md), while [Cold](damage-types/cold.md) damage applied to [Water](surfaces/water-surface.md) freezes it into [Ice](surfaces/ice.md).
 - *Tactical Control:* Restricting sightlines with clouds forces ranged combatants into melee range, while layering difficult terrain with hazardous surfaces prevents enemies from closing distance effectively.
 
 Using the environment effectively is crucial both before and during combat. Controlling creature movement, restricting sightlines, and managing hazards can offer tactical advantages just as valuable as dealing direct damage – if not more so.

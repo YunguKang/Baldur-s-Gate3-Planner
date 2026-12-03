@@ -14,23 +14,23 @@ wiki_categories:
 
 # Holy Fire
 
-**Holy Fire** is a [surface](https://bg3.wiki/wiki/Surface) that burns creatures with holy fire if they stand on it.
+**Holy Fire** is a [surface](surfaces.md) that burns creatures with holy fire if they stand on it.
 
 ## Description
 
-Deals 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn.
+Deals 1d6 [Radiant](../damage-types/radiant.md) damage per turn.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Holy Fire
 
-**[Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition))**
+**[Holy Fire](../../conditions/holy-fire-condition.md)**
 
 Duration: Whilst on surface
 
-- Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn.
+- Takes 1~4 [Radiant](../damage-types/radiant.md) damage per turn.
 
 ## Creation
 
@@ -38,4 +38,4 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Lunar Flare](https://bg3.wiki/wiki/Lunar_Flare)
+- [Lunar Flare](../../spells/level-2/lunar-flare.md)

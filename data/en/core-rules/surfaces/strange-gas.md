@@ -14,29 +14,29 @@ wiki_categories:
 
 # Strange Gas
 
-**Strange Gas** is an [area](https://bg3.wiki/wiki/Area). It is a gas sublimate of [githyanki](https://bg3.wiki/wiki/Githyanki) pheromones. Exposure to this cloud requires passing a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of each turn within it, unless you are a githyanki.
+**Strange Gas** is an [area](../areas.md). It is a gas sublimate of [githyanki](../../races/githyanki.md) pheromones. Exposure to this cloud requires passing a [Saving Throw](../saving-throws.md) at the start of each turn within it, unless you are a githyanki.
 
 ## Description
 
-A strange gas of [githyanki](https://bg3.wiki/wiki/Githyanki) origin.
+A strange gas of [githyanki](../../races/githyanki.md) origin.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Otherworldly Miasma (non-githyanki)
 
-**[Otherworldly Miasma](https://bg3.wiki/wiki/Otherworldly_Miasma_(non-githyanki))**
+**[Otherworldly Miasma](../../conditions/otherworldly-miasma-non-githyanki.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 15)
 
-- Weakened by [alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)). [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- Weakened by [alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)). [Vulnerable](../resistances.md) to [Bludgeoning](../damage-types/bludgeoning.md), [Piercing](../damage-types/piercing.md), and [Slashing](../damage-types/slashing.md) damage.
 
 ## Condition: Otherworldly Miasma (githyanki)
 
-**[Otherworldly Miasma](https://bg3.wiki/wiki/Otherworldly_Miasma_(githyanki))**
+**[Otherworldly Miasma](../../conditions/otherworldly-miasma-githyanki.md)**
 
-- [Alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)) have hardened this [githyanki](https://bg3.wiki/wiki/Githyanki)'s skin. It is [resistant](https://bg3.wiki/wiki/Resistant) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+- [Alien fumes](https://bg3.wiki/wiki/Strange_Gas_(area)) have hardened this [githyanki](../../races/githyanki.md)'s skin. It is [resistant](../resistances.md) to [Bludgeoning](../damage-types/bludgeoning.md), [Piercing](../damage-types/piercing.md), and [Slashing](../damage-types/slashing.md) damage.
 
 ## Creation
 

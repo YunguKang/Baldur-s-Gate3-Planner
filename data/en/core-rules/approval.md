@@ -64,33 +64,33 @@ Approval values are divided into broad categories. When not using a mouse (on co
 
 ## Approval by character
 
-[Astarion](https://bg3.wiki/wiki/Astarion/Approval)
+[Astarion](../characters/subpages/astarion-approval.md)
 
-[Gale](https://bg3.wiki/wiki/Gale/Approval)
+[Gale](../characters/subpages/gale-approval.md)
 
-[Halsin](../unsorted/halsin-approval.md)
+[Halsin](../characters/subpages/halsin-approval.md)
 
-[Jaheira](https://bg3.wiki/wiki/Jaheira/Approval)
+[Jaheira](../characters/subpages/jaheira-approval.md)
 
-[Karlach](https://bg3.wiki/wiki/Karlach/Approval)
+[Karlach](../characters/subpages/karlach-approval.md)
 
-[Laezel](https://bg3.wiki/wiki/Lae'zel/Approval)
+[Laezel](../characters/subpages/laezel-approval.md)
 
-[Minsc](https://bg3.wiki/wiki/Minsc/Approval)
+[Minsc](../characters/subpages/minsc-approval.md)
 
-[Minthara](https://bg3.wiki/wiki/Minthara/Approval)
+[Minthara](../characters/subpages/minthara-approval.md)
 
-[Shadowheart](https://bg3.wiki/wiki/Shadowheart/Approval)
+[Shadowheart](../characters/subpages/shadowheart-approval.md)
 
-[Wyll](https://bg3.wiki/wiki/Wyll/Approval)
+[Wyll](../characters/subpages/wyll-approval.md)
 
 ## Approval by act
 
-[Act One](https://bg3.wiki/wiki/Act_One/Approval)
+[Act One](../characters/subpages/act-one-approval.md)
 
-[Act Two](https://bg3.wiki/wiki/Act_Two/Approval)
+[Act Two](../characters/subpages/act-two-approval.md)
 
-[Act Three](https://bg3.wiki/wiki/Act_Three/Approval)
+[Act Three](../characters/subpages/act-three-approval.md)
 
 ## See Also
 
@@ -101,5 +101,5 @@ Approval values are divided into broad categories. When not using a mouse (on co
 
 1. ↑ Approval typically changes based on the proximity of eligible companions to the player character during qualifying events. If a companion's distance from the player character is great enough when an eligible event occurs, approval does not change. The [condition](conditions.md) of the companion does not matter. For example, being [asleep](../conditions/sleeping.md) or [dead](../conditions/dead.md) has no bearing on changes in approval, though it does prevent certain conversations from taking place that otherwise result in such changes.
 2. ↑ It is well documented that there are numerous instances in the game where changes in approval likely *should* fire, but do not. This [Nexusmods page](https://www.nexusmods.com/baldursgate3/mods/17297) explains the problem and offers a solution via a mod.
-3. ↑ Companions who join the party later in the game sometimes have opportunities for large shifts in approval based on the player character's choices. For example, being kind or magnanimous with [Thaniel](https://bg3.wiki/wiki/Thaniel) after lifting the [Shadow Curse](../lore/shadow-curse.md) from the land in [Act Two](../quests/acts/act-two.md) results in a gain of 20 approval with [Halsin](../unsorted/halsin-approval.md) from that conversation event alone.
+3. ↑ Companions who join the party later in the game sometimes have opportunities for large shifts in approval based on the player character's choices. For example, being kind or magnanimous with [Thaniel](../creatures/thaniel.md) after lifting the [Shadow Curse](../lore/shadow-curse.md) from the land in [Act Two](../quests/acts/act-two.md) results in a gain of 20 approval with [Halsin](../characters/subpages/halsin-approval.md) from that conversation event alone.
 4. ↑ Once maximum approval is obtained with a companion, the only ("vanilla") way to continue seeing positive approval messages for them is by first reducing their approval below maximum, such as via [Friends](../spells/level-0/friends.md). A [mod](https://www.nexusmods.com/baldursgate3/mods/4675/) is also available.

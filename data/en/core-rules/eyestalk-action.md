@@ -28,7 +28,7 @@ Eyestalk action**Eyestalk Action** is a special type of action only used by [Spe
 
 ## Overview
 
-Eyestalk Actions are a special resource, used in lieu of normal actions by Spectators to utilize their [Beholder Ray](https://bg3.wiki/wiki/Beholder_Ray) abilities. Each eyestalk action casts a ray from an eye towards an enemy.
+Eyestalk Actions are a special resource, used in lieu of normal actions by Spectators to utilize their [Beholder Ray](../features/actions/beholder-ray.md) abilities. Each eyestalk action casts a ray from an eye towards an enemy.
 
 While a spectator can perform two eyestalk actions per turn it cannot use the same ray ability more than once per turn.
 
@@ -36,8 +36,8 @@ While a spectator can perform two eyestalk actions per turn it cannot use the sa
 
 | Name | Cost/Recharge | Range/Area | Roll | Effect |
 |---|---|---|---|---|
-| [Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](abilities/wisdom.md) [Save](saving-throws.md) | Shoot an eye ray that [Befuddles](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)) its target. |
-| [Fear Ray](https://bg3.wiki/wiki/Fear_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](abilities/wisdom.md) [Save](saving-throws.md) | Shoot an eye ray that [Frightens](../conditions/frightened.md) its target. |
-| [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Shoot an eye ray that [Paralyses](../conditions/paralysed.md) its target. |
-| [Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Turn a [Petrified](../conditions/petrified.md) creature back to its organic form. |
-| [Wounding Ray (Spectator)](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Shoot an eye ray that deals 4d8 + 3 [Necrotic](damage-types/necrotic.md) damage. |
+| [Confusion Ray](../features/actions/confusion-ray.md) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](abilities/wisdom.md) [Save](saving-throws.md) | Shoot an eye ray that [Befuddles](../conditions/befuddled-confusion-ray.md) its target. |
+| [Fear Ray](../features/actions/fear-ray.md) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [WIS](abilities/wisdom.md) [Save](saving-throws.md) | Shoot an eye ray that [Frightens](../conditions/frightened.md) its target. |
+| [Paralysing Ray](../features/actions/paralysing-ray.md) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Shoot an eye ray that [Paralyses](../conditions/paralysed.md) its target. |
+| [Unpetrification Ray](../features/actions/unpetrification-ray.md) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Turn a [Petrified](../conditions/petrified.md) creature back to its organic form. |
+| [Wounding Ray (Spectator)](../features/actions/wounding-ray-spectator.md) | Eyestalk action<br> Per turn | Range: 18 m (60 ft) | [CON](abilities/constitution.md) [Save](saving-throws.md) | Shoot an eye ray that deals 4d8 + 3 [Necrotic](damage-types/necrotic.md) damage. |

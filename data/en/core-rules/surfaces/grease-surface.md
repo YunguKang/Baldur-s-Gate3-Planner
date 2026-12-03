@@ -55,7 +55,7 @@ This area can be created by the following:
 ### Spells and actions
 
 - [Grease](../../spells/level-1/grease.md)
-- [Ochre Sputum (grease)](https://bg3.wiki/wiki/Ochre_Sputum_(grease))
+- [Ochre Sputum (grease)](../../features/actions/ochre-sputum-grease.md)
 
 ### Other
 

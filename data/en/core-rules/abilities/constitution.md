@@ -63,7 +63,7 @@ The following items increase Constitution while equipped:
 
 - [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md) increases Constitution by +2 *(up to 20)*
 - [Enraging Heart Garb](../../equipment/armour/enraging-heart-garb.md) increases Constitution by +2 *(up to 20)*
-- [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching) increases Constitution by +2 *(up to 20)*
+- [Gloves of Soul Catching](../../equipment/handwear/gloves-of-soul-catching.md) increases Constitution by +2 *(up to 20)*
 
 ### Affecting Constitution saving throws
 
@@ -73,8 +73,8 @@ The following grant [proficiency](../proficiency.md) in Constitution saving thro
 - [Fighter](../../classes/fighter.md) *(when taken at level 1)*
 - [Sorcerer](../../classes/sorcerer.md) *(when taken at level 1)*
 - [Resilient: Constitution](../../features/passive/resilient-constitution.md)
-- [Elixir of Dwarven Resilience](https://bg3.wiki/wiki/Elixir_of_Dwarven_Resilience)
-- [Transmuter's Stone (Constitution)](https://bg3.wiki/wiki/Transmuter's_Stone_(Constitution))
+- [Elixir of Dwarven Resilience](../../items/consumables/elixir-of-dwarven-resilience.md)
+- [Transmuter's Stone (Constitution)](../../items/other/transmuters-stone-constitution.md)
 
 The following class features give a bonus to Constitution saving throws:
 
@@ -120,7 +120,7 @@ The following items grant [Advantage](../advantage.md) on [Concentration](../con
 
 ### Benefiting from Constitution
 
-- [Elixir of Half-Elven Healing](https://bg3.wiki/wiki/Elixir_of_Half-Elven_Healing): Regain hit points equal to your Constitution score.
+- [Elixir of Half-Elven Healing](../../items/consumables/elixir-of-half-elven-healing.md): Regain hit points equal to your Constitution score.
 
 ## Related conditions
 
@@ -135,30 +135,30 @@ The following conditions and passives affect a character's Constitution score:
 - [At Death's Door](../../conditions/at-deaths-door-stage-2.md) (stage 2) -4
 - [At Death's Door](../../conditions/at-deaths-door-stage-3.md) (stage 3) -6
 - [Cheater's Folly](../../conditions/cheaters-folly.md) between -1 and -4
-- [Infected](https://bg3.wiki/wiki/Infected) -1
-- [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape)) +2
+- [Infected](../../conditions/infected.md) -1
+- [Owlbear's Rage](../../conditions/owlbears-rage-wild-shape.md) +2
 - [Ptarian Pacifism](../../conditions/ptarian-pacifism.md) -4
-- [Septic](https://bg3.wiki/wiki/Septic) -1
+- [Septic](../../conditions/septic.md) -1
 - [Spirit of the Land](../../conditions/spirit-of-the-land.md) +1
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Constitution)) -2
-- [Tharchiate Withering](https://bg3.wiki/wiki/Tharchiate_Withering) -5
-- [Weakened Constitution](https://bg3.wiki/wiki/Weakened_Constitution) -2
+- [Stolen Vigour](../../conditions/stolen-vigour-constitution.md) -2
+- [Tharchiate Withering](../../conditions/tharchiate-withering.md) -5
+- [Weakened Constitution](../../features/passive/weakened-constitution.md) -2
 
 The following conditions incur a -1 penalty to saving throws:
 
-- [Bloodless](https://bg3.wiki/wiki/Bloodless)
+- [Bloodless](../../conditions/bloodless.md)
 - [Reverberation](../../conditions/reverberation.md)
 
 The following conditions incur [Disadvantage](../advantage.md) on Constitution saving throws:
 
-- [Arcane Hunger](https://bg3.wiki/wiki/Arcane_Hunger)
+- [Arcane Hunger](../../conditions/arcane-hunger.md)
 - [Bleeding](../../conditions/bleeding.md)
 - [Chest Trauma](../../conditions/chest-trauma.md)
-- [Cursed: Constitution](https://bg3.wiki/wiki/Cursed:_Constitution)
+- [Cursed: Constitution](../../conditions/cursed-constitution.md)
 - [Heavily Encumbered](../../conditions/heavily-encumbered.md)
-- [Hellfire Curse](https://bg3.wiki/wiki/Hellfire_Curse_(condition))
-- [Infected](https://bg3.wiki/wiki/Infected)
-- [Psionic Weakening](https://bg3.wiki/wiki/Psionic_Weakening)
-- [Septic](https://bg3.wiki/wiki/Septic)
-- [Stricken With Slimy Doom](https://bg3.wiki/wiki/Stricken_With_Slimy_Doom)
-- [Tortured](https://bg3.wiki/wiki/Tortured)
+- [Hellfire Curse](../../conditions/hellfire-curse-condition.md)
+- [Infected](../../conditions/infected.md)
+- [Psionic Weakening](../../conditions/psionic-weakening.md)
+- [Septic](../../conditions/septic.md)
+- [Stricken With Slimy Doom](../../conditions/stricken-with-slimy-doom.md)
+- [Tortured](../../conditions/tortured.md)

@@ -14,31 +14,31 @@ wiki_categories:
 
 # Deep Water
 
-**Deep Water** is a type of map terrain that acts as [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), slowing movement.
+**Deep Water** is a type of map terrain that acts as [Difficult Terrain](../../conditions/difficult-terrain.md), slowing movement.
 
 ## Description
 
-Walking into Deep Water removes [Burning](https://bg3.wiki/wiki/Burning) and makes the character [Wet](https://bg3.wiki/wiki/Wet), removing dirt and blood.
+Walking into Deep Water removes [Burning](../../conditions/burning.md) and makes the character [Wet](../../conditions/wet.md), removing dirt and blood.
 
-Unlike [Water](https://bg3.wiki/wiki/Water) surfaces, Deep Water cannot be frozen, electrified or removed.
+Unlike [Water](../../items/other/water.md) surfaces, Deep Water cannot be frozen, electrified or removed.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../resistances.md) to [Fire](../damage-types/fire.md) damage.
+- [Vulnerable](../resistances.md) to [Lightning](../damage-types/lightning.md) and [Cold](../damage-types/cold.md) damage.
 
 ## Condition: Difficult Terrain: Deep Water
 
-**[Difficult Terrain: Deep Water](https://bg3.wiki/wiki/Difficult_Terrain:_Deep_Water)**
+**[Difficult Terrain: Deep Water](../../conditions/difficult-terrain-deep-water.md)**
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- [Movement speed](../resources.md) halved.
 
 ## Creation
 

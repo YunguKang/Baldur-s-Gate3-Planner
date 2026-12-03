@@ -18,11 +18,11 @@ wiki_categories:
 
 ## Description
 
-Recover 2d4+2 [Hit Points](https://bg3.wiki/wiki/Hit_points) and stop [Burning](https://bg3.wiki/wiki/Burning).
+Recover 2d4+2 [Hit Points](../hit-points.md) and stop [Burning](../../conditions/burning.md).
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Creation
 
@@ -30,4 +30,4 @@ This area can be created by the following:
 
 ### Items
 
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
+- [Potion of Healing](../../items/consumables/potion-of-healing.md)

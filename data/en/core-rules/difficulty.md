@@ -64,7 +64,7 @@ Players who beat the game in Tactician Mode earn the **Critical Hit** [achieveme
 |  | Honour mode has a [community guide](https://bg3.wiki/wiki/Guide:Circumventing_Honour_Mode_Save_File_Restrictions) about circumventing the save file restriction. |
 |---|---|
 
-- 30 tweaks to boss fights, giving bosses [Legendary Actions](../unsorted/legendary-actions.md): actions that the boss can take at the end of another creature's turn.
+- 30 tweaks to boss fights, giving bosses [Legendary Actions](../features/honour-mode/legendary-actions.md): actions that the boss can take at the end of another creature's turn.
 - Stricter action economy and [damage bonuses](damage-mechanics.md) as the game progresses.
 - The player only gets a *single save file* for the entire campaign, with many special conditions:
   - The save file cannot be loaded outside the main menu.

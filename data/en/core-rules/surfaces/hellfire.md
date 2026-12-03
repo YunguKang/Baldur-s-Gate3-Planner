@@ -14,7 +14,7 @@ wiki_categories:
 
 # Hellfire
 
-> This article is about the special hellfire surface. For the regular fire surface, see [Fire (surface)](fire-surface.md). For other uses, see [Hellfire (disambiguation)](https://bg3.wiki/wiki/Hellfire_(disambiguation)).
+> This article is about the special hellfire surface. For the regular fire surface, see [Fire (surface)](fire-surface.md). For other uses, see [Hellfire (disambiguation)](../../disambiguation/hellfire-disambiguation.md).
 
 **Hellfire** is a type of [surface](surfaces.md). When stepped on, characters will catch on fire and take Fire damage every round that ignores any fire [resistances](../resistances.md). Unlike regular fire surfaces, Hellfire surfaces cannot be extinguished with Ice.
 
@@ -41,11 +41,11 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Hellfire Exhaust](https://bg3.wiki/wiki/Hellfire_Exhaust)
-- [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles)
-- [Igniting Spark](https://bg3.wiki/wiki/Igniting_Spark)
-- [Diabolic Chains](https://bg3.wiki/wiki/Diabolic_Chains)
-- [Ravaging Inferno](https://bg3.wiki/wiki/Ravaging_Inferno)
+- [Hellfire Exhaust](../../features/actions/hellfire-exhaust.md)
+- [Hellfire Missiles](../../features/actions/hellfire-missiles.md)
+- [Igniting Spark](../../spells/level-4/igniting-spark.md)
+- [Diabolic Chains](../../spells/level-6/diabolic-chains.md)
+- [Ravaging Inferno](../../spells/level-6/ravaging-inferno.md)
 - [Hellflame Cleave](../../spells/level-0/hellflame-cleave.md)
 
 ## Interactions

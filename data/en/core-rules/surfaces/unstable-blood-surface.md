@@ -14,9 +14,9 @@ wiki_categories:
 
 # Unstable Blood (surface)
 
-> See also: [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood)
+> See also: [Unstable Blood](../../features/passive/unstable-blood.md)
 
-**Unstable Blood** is a [surface](https://bg3.wiki/wiki/Surface) created when a creature with the passive feature [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood) is damaged and bleeds. Instead of [Blood](https://bg3.wiki/wiki/Blood_(surface)), they will create an Unstable Blood surface.
+**Unstable Blood** is a [surface](surfaces.md) created when a creature with the passive feature [Unstable Blood](../../features/passive/unstable-blood.md) is damaged and bleeds. Instead of [Blood](blood-surface.md), they will create an Unstable Blood surface.
 
 ## Description
 
@@ -24,7 +24,7 @@ Explodes on contact with fire.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Creation
 
@@ -32,12 +32,12 @@ This area can be created by the following:
 
 ### Other
 
-- [Sanguine Vent](https://bg3.wiki/wiki/Sanguine_Vent)
+- [Sanguine Vent](../../world/sanguine-vent.md)
 
 ## Interactions
 
-- When hit with [Fire](https://bg3.wiki/wiki/Fire) damage, explodes in a cloud of fire, which deals [Burning](https://bg3.wiki/wiki/Burning) for three turns.
+- When hit with [Fire](../damage-types/fire.md) damage, explodes in a cloud of fire, which deals [Burning](../../conditions/burning.md) for three turns.
 
 ## Notes
 
-- Becomes a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface when hit with [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Becomes a [Fire](fire-surface.md) surface when hit with [Fire](../damage-types/fire.md) damage.

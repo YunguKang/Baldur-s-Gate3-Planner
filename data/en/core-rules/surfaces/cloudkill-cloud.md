@@ -22,15 +22,15 @@ Creatures who remain in the cloud take heavy poison damage. The cloud also heavi
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Cloudkill
 
-**[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition))**
+**[Cloudkill](../../conditions/cloudkill-condition.md)**
 
 Duration: Whilst on surface
 
-- While it remains in the cloud, affected entity takes 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage every turn.
+- While it remains in the cloud, affected entity takes 5d8 [Poison](../damage-types/poison.md) damage every turn.
 
 ## Creation
 
@@ -38,4 +38,4 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill)
+- [Cloudkill](../../spells/level-5/cloudkill.md)

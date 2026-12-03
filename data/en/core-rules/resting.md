@@ -50,7 +50,7 @@ Short rests are *not* restored when performing a partial long rest.
 
 > See also: [Camp Events](../world/camp-events.md)
 
-Many [origin](../character-creation/origins.md), [companion](../characters/companions.md) and [camp follower](../characters/camp-followers.md) interactions occur on long resting. Long rests can also advance certain [time-sensitive content](../unsorted/time-sensitive-activities.md); additionally each act has a handful of [quests](../quests/quests.md) which advance upon long resting.
+Many [origin](../character-creation/origins.md), [companion](../characters/companions.md) and [camp follower](../characters/camp-followers.md) interactions occur on long resting. Long rests can also advance certain [time-sensitive content](../quests/time-sensitive-activities.md); additionally each act has a handful of [quests](../quests/quests.md) which advance upon long resting.
 
 Any [Temporary bonuses](temporary-bonuses.md) with "Duration: Until Long rest" end.
 

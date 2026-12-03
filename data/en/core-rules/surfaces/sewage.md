@@ -14,37 +14,37 @@ wiki_categories:
 
 # Sewage
 
-**Sewage** is a [surface](https://bg3.wiki/wiki/Surface) that halves movement speed and may cause you to slip. It can be found in abundance in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+**Sewage** is a [surface](surfaces.md) that halves movement speed and may cause you to slip. It can be found in abundance in the [Lower City Sewers](../../locations/lower-city-sewers.md).
 
 ## Description
 
-Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved and creatures may fall Prone. Flammable.
+Difficult terrain - [movement speed](../resources.md) is halved and creatures may fall Prone. Flammable.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[DEX](../abilities/dexterity.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 12)
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../resources.md), [Bonus Actions](../resources.md), or [Reactions](../resources.md), and has [Disadvantage](../advantage.md) on [Strength](../abilities/strength.md) and [Dexterity](../abilities/dexterity.md) [Saving Throws](../saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## Condition: Difficult Terrain
 
-**[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)**
+**[Difficult Terrain](../../conditions/difficult-terrain.md)**
 
 Duration: Whilst on surface
 
-- [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) halved
+- [Movement Speed](../resources.md) halved
 
 ## Creation
 

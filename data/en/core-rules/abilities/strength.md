@@ -88,12 +88,12 @@ The following items set the user's Strength score to the specified value. They w
 - [Club of Hill Giant Strength](../../equipment/weapons/club-of-hill-giant-strength.md) sets Strength to 19
 - [Elixir of Cloud Giant Strength](../../items/consumables/elixir-of-cloud-giant-strength.md) sets Strength to 27
 - [Elixir of Hill Giant Strength](../../items/consumables/elixir-of-hill-giant-strength.md) sets Strength to 21
-- [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength) sets Strength to 23
+- [Gauntlets of Hill Giant Strength](../../equipment/handwear/gauntlets-of-hill-giant-strength.md) sets Strength to 23
 - [Handmaiden's Mace](../../equipment/weapons/handmaidens-mace.md) sets Strength to 18
 
 The following items increase Strength while equipped, or until the effect wears off.
 
-- [Broken Promises](https://bg3.wiki/wiki/Broken_Promises) increases Strength by +2 until long rest, and then permanently reduces it by -1
+- [Broken Promises](../../items/consumables/broken-promises.md) increases Strength by +2 until long rest, and then permanently reduces it by -1
 - [Devilfoil Mask](../../equipment/headwear/devilfoil-mask.md) increases Strength by +1 per nearby creature also wearing a mask
 - [Harmonium Halberd](../../equipment/weapons/harmonium-halberd.md) increases Strength by +2 *(up to 23)*
 - [The Mighty Cloth](../../equipment/armour/the-mighty-cloth.md) increases Strength by +2 *(up to 20)*
@@ -102,30 +102,30 @@ The following items increase Strength while equipped, or until the effect wears 
 
 The following items grant a +1 bonus to Strength saving throws:
 
-- [Blackguard's Gauntlets](https://bg3.wiki/wiki/Blackguard's_Gauntlets)
-- [Cerebral Citadel Gloves](https://bg3.wiki/wiki/Cerebral_Citadel_Gloves)
+- [Blackguard's Gauntlets](../../equipment/handwear/blackguards-gauntlets.md)
+- [Cerebral Citadel Gloves](../../equipment/handwear/cerebral-citadel-gloves.md)
 - [Craterflesh Gloves](../../equipment/handwear/craterflesh-gloves.md)
-- [Dark Justiciar Gauntlets (Uncommon)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon))
-- [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
+- [Dark Justiciar Gauntlets (Uncommon)](../../equipment/handwear/dark-justiciar-gauntlets-uncommon.md)
+- [Dark Justiciar Gauntlets (Rare)](../../equipment/handwear/dark-justiciar-gauntlets-rare.md)
 - [Dwarven Splintmail](../../equipment/armour/dwarven-splintmail.md)
-- [Flawed Helldusk Gloves](https://bg3.wiki/wiki/Flawed_Helldusk_Gloves)
-- [Gauntlets of Hill Giant Strength](https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength)
-- [Gloves of Battlemage's Power](https://bg3.wiki/wiki/Gloves_of_Battlemage's_Power)
-- [Gloves of Heroism](https://bg3.wiki/wiki/Gloves_of_Heroism)
-- [Gloves of Succour](https://bg3.wiki/wiki/Gloves_of_Succour)
-- [Gloves of the Growling Underdog](https://bg3.wiki/wiki/Gloves_of_the_Growling_Underdog)
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride)
+- [Flawed Helldusk Gloves](../../equipment/handwear/flawed-helldusk-gloves.md)
+- [Gauntlets of Hill Giant Strength](../../equipment/handwear/gauntlets-of-hill-giant-strength.md)
+- [Gloves of Battlemage's Power](../../equipment/handwear/gloves-of-battlemages-power.md)
+- [Gloves of Heroism](../../equipment/handwear/gloves-of-heroism.md)
+- [Gloves of Succour](../../equipment/handwear/gloves-of-succour.md)
+- [Gloves of the Growling Underdog](../../equipment/handwear/gloves-of-the-growling-underdog.md)
+- [Hellrider's Pride](../../equipment/handwear/hellriders-pride.md)
 - [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md)
-- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers)
-- [Legacy of the Masters](https://bg3.wiki/wiki/Legacy_of_the_Masters)
-- [Luminous Gloves](https://bg3.wiki/wiki/Luminous_Gloves)
-- [Metallic Gloves](https://bg3.wiki/wiki/Metallic_Gloves)
+- [Hr'a'cknir Bracers](../../equipment/handwear/hracknir-bracers.md)
+- [Legacy of the Masters](../../equipment/handwear/legacy-of-the-masters.md)
+- [Luminous Gloves](../../equipment/handwear/luminous-gloves.md)
+- [Metallic Gloves](../../equipment/handwear/metallic-gloves.md)
 - [Ring Mail Armour](../../equipment/armour/ring-mail-armour.md)
 - [Ring Mail Armour +1](../../equipment/armour/ring-mail-armour-plus-1.md)
 - [Ring Mail Armour +2](../../equipment/armour/ring-mail-armour-plus-2.md)
 - [Splint Armour +2](../../equipment/armour/splint-armour-plus-2.md)
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands)
-- [Unwanted Masterwork Gauntlets](https://bg3.wiki/wiki/Unwanted_Masterwork_Gauntlets)
+- [The Reviving Hands](../../equipment/handwear/the-reviving-hands.md)
+- [Unwanted Masterwork Gauntlets](../../equipment/handwear/unwanted-masterwork-gauntlets.md)
 
 ### Affecting ability checks
 
@@ -138,7 +138,7 @@ The following items grant the passive feature [Body Aid](../../features/passive/
 
 The following items grant [Advantage](../advantage.md) on Strength ability checks:
 
-- [Resonance Stone](../../unsorted/resonance-stone.md)
+- [Resonance Stone](../../items/other/resonance-stone.md)
 
 ### Benefiting from Strength
 
@@ -149,7 +149,7 @@ The following items grant [Advantage](../advantage.md) on Strength ability check
 
 The following conditions affect a character's Strength score:
 
-- [Ability Drain: Strength](https://bg3.wiki/wiki/Ability_Drain:_Strength) -1 per stack, down to 1
+- [Ability Drain: Strength](../../conditions/ability-drain-strength.md) -1 per stack, down to 1
 - [Absolute Consumption](../../conditions/absolute-consumption-stage-1.md) (stage 1) -5
 - [Absolute Consumption](../../conditions/absolute-consumption-stage-2.md) (stage 2) -6
 - [Absolute Consumption](../../conditions/absolute-consumption-stage-3.md) (stage 3) -7
@@ -159,8 +159,8 @@ The following conditions affect a character's Strength score:
 - [At Death's Door](../../conditions/at-deaths-door-stage-2.md) (stage 2) -4
 - [At Death's Door](../../conditions/at-deaths-door-stage-3.md) (stage 3) -6
 - [Cheater's Folly](../../conditions/cheaters-folly.md) between -1 and -4
-- [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape)) +2
+- [Owlbear's Rage](../../conditions/owlbears-rage-wild-shape.md) +2
 - [Ptarian Pacifism](../../conditions/ptarian-pacifism.md) -4
 - [Spirit of the Land](../../conditions/spirit-of-the-land.md) +1
-- [Strength Drain](https://bg3.wiki/wiki/Strength_Drain_(condition)) -4
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Strength)) -2
+- [Strength Drain](../../conditions/strength-drain-condition.md) -4
+- [Stolen Vigour](../../conditions/stolen-vigour-strength.md) -2

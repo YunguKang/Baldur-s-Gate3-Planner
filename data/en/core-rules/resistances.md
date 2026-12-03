@@ -49,9 +49,9 @@ Fire damage from **Non-Magical** sources reduced by 100%.‎<br>Fire damage from
 
 *Toughness* is a special property of some doors, chests, and breakable walls that requires a hit to exceed a certain damage threshold in order to deal any damage. The possible levels of Toughness are:
 
-- [Sturdy](https://bg3.wiki/wiki/Sturdy): Only a hit that deals at least **10** damage can damage this material.
-- [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness): Only a hit that deals at least **22** damage can damage this material.
-- [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness): Only a hit that deals at least **50** damage can damage this material.
+- [Sturdy](../conditions/sturdy.md): Only a hit that deals at least **10** damage can damage this material.
+- [Medium Toughness](../conditions/medium-toughness.md): Only a hit that deals at least **22** damage can damage this material.
+- [Greater Toughness](../conditions/greater-toughness.md): Only a hit that deals at least **50** damage can damage this material.
 
 All modifiers of the hit and vulnerabilities/resistances of the object are calculated first and then checked against the **Toughness** damage threshold.
 
@@ -60,8 +60,8 @@ There are several ways to beat the **Toughness** threshold of an object. Here ar
 - Exploiting any specific damage **Vulnerability** of the material (typically [Fire](damage-types/fire.md) for wood, [Force](damage-types/force.md) for stone, and [Acid](damage-types/acid.md) for metal)
 - Attacking with a [Maul](../equipment/weapons/maul.md) using [Great Weapon Master: All In](../features/passive/great-weapon-master-all-in.md) to deal high [Bludgeoning](damage-types/bludgeoning.md) damage.
 - Using the [Shatter](../spells/level-2/shatter.md) spell or another source of high [Thunder](damage-types/thunder.md) damage.
-- Igniting [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) or other explosives.
+- Igniting [Smokepowder Barrel](../items/consumables/smokepowder-barrel.md) or other explosives.
 
 ## See Also
 
-- [List of sources of resistances](https://bg3.wiki/wiki/List_of_sources_of_resistances)
+- [List of sources of resistances](../lists/list-of-sources-of-resistances.md)

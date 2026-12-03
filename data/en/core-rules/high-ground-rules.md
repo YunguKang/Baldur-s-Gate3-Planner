@@ -43,5 +43,5 @@ A ranged weapon's *maximum effective range* is its *normal attack range*. Beyond
 
 ## Notes and references
 
-1. ↑ For most ranged abilities, the height of this cylinder is infinite (either `TargetFloor` and `TargetCeiling` values are `-1`, or it has the [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)) spell flag). For melee ranged abilities, the height of this cylinder usually does not extend above the height of the character (`TargetCeiling` value of `0`).
-2. ↑ These are all abilities with the [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)) spell flag.
+1. ↑ For most ranged abilities, the height of this cylinder is infinite (either `TargetFloor` and `TargetCeiling` values are `-1`, or it has the [RangeIgnoreVerticalThreshold](../spells/technical/rangeignoreverticalthreshold-spell-flag.md) spell flag). For melee ranged abilities, the height of this cylinder usually does not extend above the height of the character (`TargetCeiling` value of `0`).
+2. ↑ These are all abilities with the [HasHighGroundRangeExtension](../spells/technical/hashighgroundrangeextension-spell-flag.md) spell flag.

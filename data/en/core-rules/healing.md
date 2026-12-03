@@ -34,7 +34,7 @@ There are many ways to heal creatures:
 - **[Healing potions](../items/consumables/potions.md)** - these are frequently for sale from vendors and found as loot, and can be crafted via [alchemy](alchemy.md). Rarer versions restore more hit points. A character can drink one to heal themselves, or throw one to heal creatures in a small area of effect.
 - **Miscellaneous items** - some items can be consumed for a healing effect, similar to a healing potion but without expending a bonus action; see below for a list.
 - **Class features** - many classes and subclasses have features that can heal themselves (like [Second Wind](../features/actions/second-wind.md)) or others (like [Lay on Hands](../features/actions/lay-on-hands.md)).
-- **Creature actions** - some creatures have inherent healing abilities, such as the [Water Myrmidon](../creatures/water-myrmidon.md)'s [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours).
+- **Creature actions** - some creatures have inherent healing abilities, such as the [Water Myrmidon](../creatures/water-myrmidon.md)'s [Healing Vapours](../features/actions/healing-vapours.md).
 - Some **magic items** provide healing, usually through granting access to a healing spell or improving the character's existing ability to heal. Some rare items may automatically heal the bearer in certain circumstances.
 - Some **[conditions](conditions.md)**, especially those provided by buff spells, improve healing from other sources, and in rare cases provide some healing each turn they are active.
 
@@ -44,22 +44,22 @@ Some items can be used for healing as a free action, even in combat, which is pr
 
 Camp supplies:
 
-- [Gruel](https://bg3.wiki/wiki/Gruel) (3d4 [Hit Points](hit-points.md))
-- [Milk bowl](https://bg3.wiki/wiki/Milk_bowl) (1d4 [Hit Points](hit-points.md))
-- [Raspberry](https://bg3.wiki/wiki/Raspberry) (1d4 [Hit Points](hit-points.md))
-- [Red Apple](https://bg3.wiki/wiki/Red_Apple) (1d4 [Hit Points](hit-points.md)) (only some)
-- [Spoiled Treacle Tart](https://bg3.wiki/wiki/Spoiled_Treacle_Tart) (1d4 [Hit Points](hit-points.md))
-- [Suspicious Meat](https://bg3.wiki/wiki/Suspicious_Meat) (4d4 [Hit Points](hit-points.md))
+- [Gruel](../items/consumables/gruel.md) (3d4 [Hit Points](hit-points.md))
+- [Milk bowl](../items/consumables/milk-bowl.md) (1d4 [Hit Points](hit-points.md))
+- [Raspberry](../items/consumables/raspberry.md) (1d4 [Hit Points](hit-points.md))
+- [Red Apple](../items/consumables/red-apple.md) (1d4 [Hit Points](hit-points.md)) (only some)
+- [Spoiled Treacle Tart](../items/consumables/spoiled-treacle-tart.md) (1d4 [Hit Points](hit-points.md))
+- [Suspicious Meat](../items/consumables/suspicious-meat.md) (4d4 [Hit Points](hit-points.md))
 
 Items with no other use:
 
-- [Cup of Water](https://bg3.wiki/wiki/Cup_of_Water) (1d4 [Hit Points](hit-points.md))
+- [Cup of Water](../items/consumables/cup-of-water.md) (1d4 [Hit Points](hit-points.md))
 
 The following can be used exclusively by [The Dark Urge](../creatures/the-dark-urge-origin.md):
 
-- [Roasted Dwarf Belly](https://bg3.wiki/wiki/Roasted_Dwarf_Belly) (4d4 [Hit Points](hit-points.md))
-- [Roasted Dwarf Leg](https://bg3.wiki/wiki/Roasted_Dwarf_Leg) (4d4 [Hit Points](hit-points.md))
-- [Roasted Dwarf Ribs](https://bg3.wiki/wiki/Roasted_Dwarf_Ribs) (4d4 [Hit Points](hit-points.md))
+- [Roasted Dwarf Belly](../items/other/roasted-dwarf-belly.md) (4d4 [Hit Points](hit-points.md))
+- [Roasted Dwarf Leg](../items/other/roasted-dwarf-leg.md) (4d4 [Hit Points](hit-points.md))
+- [Roasted Dwarf Ribs](../items/other/roasted-dwarf-ribs.md) (4d4 [Hit Points](hit-points.md))
 
 ## Notes
 

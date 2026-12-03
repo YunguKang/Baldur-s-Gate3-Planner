@@ -38,20 +38,20 @@ This area can be created by the following:
 
 ### Items
 
-- [Acid Barrel](https://bg3.wiki/wiki/Acid_Barrel)
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial)
+- [Acid Barrel](../../items/consumables/acid-barrel.md)
+- [Acid Vial](../../items/consumables/acid-vial.md)
 - [Arrow of Acid](../../items/consumables/arrow-of-acid.md)
 
 ### Spells and actions
 
-- [Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation)
-- [Chromatic Orb: Acid](https://bg3.wiki/wiki/Chromatic_Orb:_Acid)
-- [Corrosive Phlegm](https://bg3.wiki/wiki/Corrosive_Phlegm)
+- [Acidic Regurgitation](../../features/actions/acidic-regurgitation.md)
+- [Chromatic Orb: Acid](../../spells/level-1/chromatic-orb-acid.md)
+- [Corrosive Phlegm](../../features/actions/corrosive-phlegm.md)
 - [Corrosive Strike](../../features/actions/corrosive-strike.md)
 - [Melf's Acid Arrow](../../spells/level-2/melfs-acid-arrow.md)
-- [Ochre Sputum (acid)](https://bg3.wiki/wiki/Ochre_Sputum_(acid))
-- [Sphere of Elemental Balance: Acid](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Acid)
+- [Ochre Sputum (acid)](../../features/actions/ochre-sputum-acid.md)
+- [Sphere of Elemental Balance: Acid](../../features/actions/sphere-of-elemental-balance-acid.md)
 
 ## Interactions
 
-- Acid surfaces created on top of [Blood](https://bg3.wiki/wiki/Blood_(surface)) surfaces will *not* apply the [Acid](../../conditions/acid-condition.md) condition to creatures.
+- Acid surfaces created on top of [Blood](blood-surface.md) surfaces will *not* apply the [Acid](../../conditions/acid-condition.md) condition to creatures.

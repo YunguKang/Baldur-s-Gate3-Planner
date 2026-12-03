@@ -18,20 +18,20 @@ wiki_categories:
 
 ## Description
 
-Deals 10d6 [Cold](https://bg3.wiki/wiki/Cold) damage per turn.
+Deals 10d6 [Cold](../damage-types/cold.md) damage per turn.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Icy Cloud
 
-**[Icy Cloud](https://bg3.wiki/wiki/Icy_Cloud)**
+**[Icy Cloud](../../conditions/icy-cloud.md)**
 
 Duration: 1 turn
 
-- A sheet of frigid air dealing 10d6 [Cold](https://bg3.wiki/wiki/Cold) to all that walk through it.
-- Affected entities can make a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 16 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to take half damage instead.
+- A sheet of frigid air dealing 10d6 [Cold](../damage-types/cold.md) to all that walk through it.
+- Affected entities can make a [DC](../dice-rolls.md) 16 [Constitution](../abilities/constitution.md) [Saving Throw](../saving-throws.md) to take half damage instead.
 
 ## Creation
 
@@ -39,8 +39,8 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice)
+- [Wall of Ice](../../spells/level-6/wall-of-ice.md)
 
 ## Notes
 
-- Appears when a [Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice_(area)) breaks.
+- Appears when a [Wall of Ice](../../spells/areas/wall-of-ice-area.md) breaks.

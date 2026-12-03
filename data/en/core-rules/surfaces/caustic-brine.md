@@ -14,23 +14,23 @@ wiki_categories:
 
 # Caustic Brine
 
-**Caustic Brine** is a type of [surface](https://bg3.wiki/wiki/Surface) created by throwing or breaking a [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb). It also appears after destroying some environmental clutter found on [Nautiloid](https://bg3.wiki/wiki/Nautiloid) such as [Brine Bulb](https://bg3.wiki/wiki/Brine_Bulb) and [Brain Jar](https://bg3.wiki/wiki/Brain_Jar).
+**Caustic Brine** is a type of [surface](surfaces.md) created by throwing or breaking a [Caustic Bulb](../../items/consumables/caustic-bulb.md). It also appears after destroying some environmental clutter found on [Nautiloid](../../locations/nautiloid.md) such as [Brine Bulb](../../world/brine-bulb.md) and [Brain Jar](../../world/brain-jar.md).
 
 ## Description
 
-A pungent odour and acidic heat rise from this peculiar liquid. Deals 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.
+A pungent odour and acidic heat rise from this peculiar liquid. Deals 1d4 [Acid](../damage-types/acid.md) damage per turn.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Caustic Brine
 
-**[Caustic Brine](https://bg3.wiki/wiki/Caustic_Brine_(condition))**
+**[Caustic Brine](../../conditions/caustic-brine-condition.md)**
 
 Duration: Whilst on surface
 
-- Takes 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage per turn.
+- Takes 1d4 [Acid](../damage-types/acid.md) damage per turn.
 
 ## Creation
 
@@ -38,19 +38,19 @@ This area can be created by the following:
 
 ### Items
 
-- [Brine Barrel](https://bg3.wiki/wiki/Brine_Barrel)
-- [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb)
+- [Brine Barrel](../../items/consumables/brine-barrel.md)
+- [Caustic Bulb](../../items/consumables/caustic-bulb.md)
 
 ### Spells and actions
 
-- [Morphic Brine Explosion](https://bg3.wiki/wiki/Morphic_Brine_Explosion)
+- [Morphic Brine Explosion](../../features/actions/morphic-brine-explosion.md)
 
 ## Interactions
 
 Creatures stepping on the surface suffer:
 
-- 1d4 [Acid](https://bg3.wiki/wiki/Acid) damage (no [Saving Throw](https://bg3.wiki/wiki/Saving_Throw))
+- 1d4 [Acid](../damage-types/acid.md) damage (no [Saving Throw](../saving-throws.md))
 
-Can be turned into a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface, which causes a harmless explosion if hit with Fire or exposed to a [Burning](https://bg3.wiki/wiki/Burning_(condition)) object and / or character.
+Can be turned into a [Fire](fire-surface.md) surface, which causes a harmless explosion if hit with Fire or exposed to a [Burning](../../conditions/burning.md) object and / or character.
 
 Potions dropped (not thrown) on the caustic brine will shatter instantly but their effects will still remain on the ground.

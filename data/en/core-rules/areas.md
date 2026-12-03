@@ -23,7 +23,7 @@ There are different types of areas, which have different properties and interact
 
 > Main article: [Surfaces](surfaces/surfaces.md)
 
-An area that exists as a flat layer on the floor. The effects of surfaces can be avoided by flying over them with things like [Fly](../features/actions/fly-class-action.md) or [Tempestuous Magic: Flight](https://bg3.wiki/wiki/Tempestuous_Magic:_Flight). Surfaces include [Acid](surfaces/acid-surface.md) surface or [Ice](surfaces/ice.md) surface, and can also include spells such as [Web](../spells/level-2/web.md). These areas can be examined in-game and will display as a Surface.
+An area that exists as a flat layer on the floor. The effects of surfaces can be avoided by flying over them with things like [Fly](../features/actions/fly-class-action.md) or [Tempestuous Magic: Flight](../features/actions/tempestuous-magic-flight.md). Surfaces include [Acid](surfaces/acid-surface.md) surface or [Ice](surfaces/ice.md) surface, and can also include spells such as [Web](../spells/level-2/web.md). These areas can be examined in-game and will display as a Surface.
 
 Examples of surfaces are:
 
@@ -39,8 +39,8 @@ An area that exists as a cloud above the floor. They can be blown away with [Gus
 
 Examples of clouds are:
 
-- [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud))
-- [Fog](https://bg3.wiki/wiki/Fog)
+- [Cloudkill](surfaces/cloudkill-cloud.md)
+- [Fog](surfaces/fog.md)
 
 ### Summoned
 
@@ -48,7 +48,7 @@ Areas that show up in the combat log as being summoned. Summoned areas generally
 
 Examples of summoned areas are:
 
-- [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area)).
+- [Hunger of Hadar](../spells/areas/hunger-of-hadar-area.md).
 
 ## Area interactions
 
@@ -64,12 +64,12 @@ These values are from `ValueLists.txt`:
 | CreateWater | Extinguishes fire | Can remove Fire | [Create Water](../spells/level-1/create-water.md) |
 | Daylight |  |  | [Daylight](../spells/level-3/daylight.md) |
 | Deelectrify |  |  |  |
-| DestroyWater | Destroys water | Removes Water | [Destroy Water](https://bg3.wiki/wiki/Destroy_Water) |
+| DestroyWater | Destroys water | Removes Water | [Destroy Water](../spells/level-1/destroy-water.md) |
 | Douse | Extinguishes fire | Can remove Fire | [Ray of Frost](../spells/level-0/ray-of-frost.md) |
 | Electrify | Makes the surface electric | Can turn Water into Electrified Water | [Shocking Grasp](../spells/level-0/shocking-grasp.md) |
 | Freeze | Freezes the area | Can turn Water to Ice | [Ray of Frost](../spells/level-0/ray-of-frost.md) |
 | Ignite | Explodes the area or sets it on fire | Can explode Smokepowder and turn multiple surfaces into Fire | [Fireball](../spells/level-3/fireball.md), [Fire Bolt](../spells/level-0/fire-bolt.md) |
 | Melt | Melt a surface | Can turn Ice to Water | [Fireball](../spells/level-3/fireball.md), [Fire Bolt](../spells/level-0/fire-bolt.md) |
-| TurnHellfire |  |  | [Hellfire Exhaust](https://bg3.wiki/wiki/Hellfire_Exhaust), [Hellfire Missiles](https://bg3.wiki/wiki/Hellfire_Missiles), [Igniting Spark](https://bg3.wiki/wiki/Igniting_Spark), [Diabolic Chains](https://bg3.wiki/wiki/Diabolic_Chains), [Ravaging Inferno](https://bg3.wiki/wiki/Ravaging_Inferno) |
+| TurnHellfire |  |  | [Hellfire Exhaust](../features/actions/hellfire-exhaust.md), [Hellfire Missiles](../features/actions/hellfire-missiles.md), [Igniting Spark](../spells/level-4/igniting-spark.md), [Diabolic Chains](../spells/level-6/diabolic-chains.md), [Ravaging Inferno](../spells/level-6/ravaging-inferno.md) |
 | UnturnHellfire |  |  |  |
 | Vaporize | Vaporizes a surface |  |  |

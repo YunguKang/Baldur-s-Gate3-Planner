@@ -14,23 +14,23 @@ wiki_categories:
 
 # Mud
 
-**Mud** is a [surface](https://bg3.wiki/wiki/Surface) that halves the movement of creatures passing through it.
+**Mud** is a [surface](surfaces.md) that halves the movement of creatures passing through it.
 
 ## Description
 
-Difficult terrain - [movement speed](https://bg3.wiki/wiki/Movement_speed) is halved.
+Difficult terrain - [movement speed](../resources.md) is halved.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Difficult Terrain: Mud
 
-**[Difficult Terrain: Mud](https://bg3.wiki/wiki/Difficult_Terrain:_Mud)**
+**[Difficult Terrain: Mud](../../conditions/difficult-terrain-mud.md)**
 
 Duration: Whilst on surface
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- [Movement speed](../resources.md) halved.
 
 ## Creation
 
@@ -38,7 +38,7 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Death Burst (Mud)](https://bg3.wiki/wiki/Death_Burst_(Mud))
-- [Kick Up Muck](https://bg3.wiki/wiki/Kick_Up_Muck)
-- [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling)
-- [Soil-Clogged Slam](https://bg3.wiki/wiki/Soil-Clogged_Slam)
+- [Death Burst (Mud)](../../features/actions/death-burst-mud.md)
+- [Kick Up Muck](../../features/actions/kick-up-muck.md)
+- [Sludgy Sling](../../features/actions/sludgy-sling.md)
+- [Soil-Clogged Slam](../../features/actions/soil-clogged-slam.md)

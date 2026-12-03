@@ -150,7 +150,7 @@ Additionally, characters multiclassed into both cleric *and* paladin receive ano
 All [origin](../character-creation/origins.md) characters and [companions](../characters/companions.md) have a tag specific to them.
 
 - [Astarion](../creatures/astarion.md)
-- [Gale](https://bg3.wiki/wiki/Gale)
+- [Gale](../creatures/gale.md)
 - [Lae'zel](../creatures/laezel.md)
 - [Halsin](../creatures/halsin.md)
 - [Jaheira](../creatures/jaheira.md)
@@ -165,18 +165,18 @@ All [origin](../character-creation/origins.md) characters and [companions](../ch
 
 Outside of the tags mentioned above, additional tags exist which do not fall into any category.
 
-- Baldurian – granted if a character's race is not from the [Underdark](../locations/underdark.md) ([Deep Gnome](../races/gnome.md), [Drow](../races/drow.md), [Drow Half-Elf](../races/half-elf.md), [Duergar](../races/dwarf.md)) or [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) ([Githyanki](../races/githyanki.md))
+- Baldurian – granted if a character's race is not from the [Underdark](../locations/underdark.md) ([Deep Gnome](../races/gnome.md), [Drow](../races/drow.md), [Drow Half-Elf](../races/half-elf.md), [Duergar](../races/dwarf.md)) or [Astral Plane](../locations/astral-plane.md) ([Githyanki](../races/githyanki.md))
 - [Branded](../features/passive/brand-of-the-absolute.md) – getting branded by [Gut](../creatures/gut.md) or [Greez](../creatures/greez.md) in the [Shattered Sanctum](../locations/shattered-sanctum.md)
 - [Dark Justiciar](../races/dark-justiciar.md) – given to [Shadowheart](../creatures/shadowheart.md) upon staying loyal to Shar and killing the [Nightsong](../creatures/aylin.md)
   - This can also be acquired by any character for attacking Nightsong from beyond normal [Ranged Attack](../features/actions/ranged-attack.md) distance while she is still caged.
 - [Detect Thoughts](../spells/level-2/detect-thoughts.md) – while under the effects of the spell or having the means to cast it
-- Faithwarden – completing [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha) as a druid, if [Kagha](../creatures/kagha.md) survives
+- Faithwarden – completing [Investigate Kagha](../quests/investigate-kagha.md) as a druid, if [Kagha](../creatures/kagha.md) survives
 - [Forbidden Knowledge](../features/passive/forbidden-knowledge.md) – upon partially deciphering the [Necromancy of Thay](../items/books/necromancy-of-thay.md)
-- [Hag-Eyed](../conditions/paid-the-price.md) – accepting [Auntie Ethel's deal](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel) in Act One
+- [Hag-Eyed](../conditions/paid-the-price.md) – accepting [Auntie Ethel's deal](../quests/get-help-from-auntie-ethel.md) in Act One
 - [Humanoid](../races/humanoid.md) – always granted, but can be (temporarily) removed, see shapeshifting
 - One-Eyed – granted if:
   - Character is [Wyll](../creatures/wyll.md) (he has one stone eye that is actually a [sending stone](https://forgottenrealms.fandom.com/wiki/sending_stones))
-  - Character has [Volo's Eye](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)) after agreeing to [Volo's](../creatures/volo.md) surgery during Act One or Act Two
+  - Character has [Volo's Eye](../features/passive/volos-ersatz-eye-passive-feature.md) after agreeing to [Volo's](../creatures/volo.md) surgery during Act One or Act Two
 - [True Soul](../unsorted/absolute.md) – granted after using [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) seven times[*verify*]
 - [Underdark](../locations/underdark.md) – granted if a character's race is from the Underdark ([Deep Gnome](../races/gnome.md), [Drow](../races/drow.md), [Drow Half-Elf](../races/half-elf.md), [Duergar](../races/dwarf.md))
 
@@ -184,9 +184,9 @@ Outside of the tags mentioned above, additional tags exist which do not fall int
 
 ### Disguise self
 
-While using [Disguise Self](../spells/level-1/disguise-self.md) or similar effects, tags granted by race and subrace will be removed and replaced by the race of the chosen disguise. The subrace of the disguise is predetermined and cannot be changed. For instance, [Disguise Self: Masc Dwarf](https://bg3.wiki/wiki/Disguise_Self:_Masc_Dwarf) turns the player into a [Gold Dwarf](../races/dwarf.md), granting both the Dwarf and Gold Dwarf tags.
+While using [Disguise Self](../spells/level-1/disguise-self.md) or similar effects, tags granted by race and subrace will be removed and replaced by the race of the chosen disguise. The subrace of the disguise is predetermined and cannot be changed. For instance, [Disguise Self: Masc Dwarf](../spells/level-1/disguise-self-masc-dwarf.md) turns the player into a [Gold Dwarf](../races/dwarf.md), granting both the Dwarf and Gold Dwarf tags.
 
-Similarly, disguise effects temporarily remove the Branded tag, causing effects which require the Brand of the Absolute to no longer work, such as the [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power).
+Similarly, disguise effects temporarily remove the Branded tag, causing effects which require the Brand of the Absolute to no longer work, such as the [Gloves of Power](../equipment/handwear/gloves-of-power.md).
 
 ### Shapeshifting
 

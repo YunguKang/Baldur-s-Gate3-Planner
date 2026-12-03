@@ -63,7 +63,7 @@ The following item sets the user's Dexterity score to the specified value. It wi
 
 The following items increase Dexterity while equipped:
 
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves) increase Dexterity by +2 for [gnomes](../../races/gnome.md), and +1 for [halflings](../../races/halfling.md) and [dwarves](../../races/dwarf.md).
+- [Nimblefinger Gloves](../../equipment/handwear/nimblefinger-gloves.md) increase Dexterity by +2 for [gnomes](../../races/gnome.md), and +1 for [halflings](../../races/halfling.md) and [dwarves](../../races/dwarf.md).
 - [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md) increases Dexterity by +2 *(up to 20)* and grants advantage on Dexterity checks.
 
 ### Affecting saving throws
@@ -90,7 +90,7 @@ The following items grant [Advantage](../advantage.md) on Dexterity saving throw
 
 - [Acrobat Shoes](../../equipment/footwear/acrobat-shoes.md)
 - [Elven Chain](../../equipment/armour/elven-chain.md)
-- [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield)
+- [Ketheric's Shield](../../equipment/shields/ketherics-shield.md)
 - [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md) if the wielder is [Obscured](../obscurity.md)
 
 The following items grant [Disadvantage](../advantage.md) on Dexterity saving throws:
@@ -110,7 +110,7 @@ The following items grant the passive feature [Balance](../../features/passive/b
 
 The following items grant [Advantage](../advantage.md) on Dexterity ability checks:
 
-- [Resonance Stone](../../unsorted/resonance-stone.md)
+- [Resonance Stone](../../items/other/resonance-stone.md)
 - [The Graceful Cloth](../../equipment/armour/the-graceful-cloth.md)
 
 }}
@@ -126,13 +126,13 @@ The following pieces of [medium armour](../../equipment/armour/armour.md) have t
 
 The following magic items have effects which can be improved or boosted by dexterity:
 
-- [Gloves of Missile Snaring](https://bg3.wiki/wiki/Gloves_of_Missile_Snaring)
+- [Gloves of Missile Snaring](../../equipment/handwear/gloves-of-missile-snaring.md)
 
 ## Related conditions
 
 The following conditions affect a character's Dexterity score:
 
-- [Ability Drain: Dexterity](https://bg3.wiki/wiki/Ability_Drain:_Dexterity) -1 per stack, down to 1
+- [Ability Drain: Dexterity](../../conditions/ability-drain-dexterity.md) -1 per stack, down to 1
 - [Absolute Consumption](../../conditions/absolute-consumption-stage-1.md) (stage 1) -5
 - [Absolute Consumption](../../conditions/absolute-consumption-stage-2.md) (stage 2) -6
 - [Absolute Consumption](../../conditions/absolute-consumption-stage-3.md) (stage 3) -7
@@ -144,5 +144,5 @@ The following conditions affect a character's Dexterity score:
 - [Cheater's Folly](../../conditions/cheaters-folly.md) between -1 and -4
 - [Ptarian Pacifism](../../conditions/ptarian-pacifism.md) -4
 - [Spirit of the Land](../../conditions/spirit-of-the-land.md) +1
-- [Stolen Vigour](https://bg3.wiki/wiki/Stolen_Vigour_(Dexterity)) -2
-- [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs) -1
+- [Stolen Vigour](../../conditions/stolen-vigour-dexterity.md) -2
+- [Trembling Legs](../../conditions/trembling-legs.md) -1

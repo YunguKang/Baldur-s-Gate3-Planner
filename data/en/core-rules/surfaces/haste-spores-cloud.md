@@ -14,25 +14,25 @@ wiki_categories:
 
 # Haste Spores (cloud)
 
-> See also: [Haste Spores](https://bg3.wiki/wiki/Haste_Spores)
+> See also: [Haste Spores](../../features/actions/haste-spores.md)
 
 **Haste Spores** is a [cloud](https://bg3.wiki/wiki/Cloud). Standing within these spores hastens a character for one turn.
 
 ## Description
 
-Creatures have a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throws), their [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled, and they can take one additional [action](https://bg3.wiki/wiki/Action) per turn.
+Creatures have a +2 bonus to [Armour Class](../armour-class.md), [Advantage](../advantage.md) on Dexterity [Saving Throws](../saving-throws.md), their [movement speed](../resources.md) is doubled, and they can take one additional [action](../resources.md) per turn.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Haste Spores
 
-**[Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition))**
+**[Haste Spores](../../conditions/haste-spores-condition.md)**
 
 Duration: 1 turn
 
-- Affected entity has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) increases by 9 m (30 ft),*[[See: Bugs](https://bg3.wiki/wiki/Haste_Spores_(condition)#Bugs)]* and it can take one additional [Action](https://bg3.wiki/wiki/Resources#Action) per turn.
+- Affected entity has a +2 bonus to [Armour Class](../armour-class.md), [Advantage](../advantage.md) on [Dexterity](../abilities/dexterity.md) [Saving Throws](../saving-throws.md), its [Movement Speed](../resources.md) increases by 9 m (30 ft),*[[See: Bugs](../../conditions/haste-spores-condition.md)]* and it can take one additional [Action](../resources.md) per turn.
 
 ## Creation
 
@@ -40,9 +40,9 @@ This area can be created by the following:
 
 ### Items
 
-- [Haste Spore Flask](https://bg3.wiki/wiki/Haste_Spore_Flask)
-- [Haste Spore Grenade](https://bg3.wiki/wiki/Haste_Spore_Grenade)
+- [Haste Spore Flask](../../items/consumables/haste-spore-flask.md)
+- [Haste Spore Grenade](../../items/consumables/haste-spore-grenade.md)
 
 ### Spells and actions
 
-- [Haste Spores](https://bg3.wiki/wiki/Haste_Spores)
+- [Haste Spores](../../features/actions/haste-spores.md)

@@ -14,7 +14,7 @@ wiki_categories:
 
 # Purple Worm Poison
 
-**Purple Worm Poison** is a [surface](https://bg3.wiki/wiki/Surface) that deals poison damage.
+**Purple Worm Poison** is a [surface](surfaces.md) that deals poison damage.
 
 ## Description
 
@@ -22,18 +22,18 @@ Deals Poisoned damage.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
-- [Dippable](https://bg3.wiki/wiki/Dip)
+- Type: [Surface](../areas.md)
+- [Dippable](../../features/actions/dip.md)
 
 ## Condition: Purple Worm Toxin
 
-**[Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin_(condition))**
+**[Purple Worm Toxin](../../conditions/purple-worm-toxin-condition.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 19)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 19)
 
-- Affected entity takes 1d10 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+- Affected entity takes 1d10 [Poison](../damage-types/poison.md) damage at the end of its next turn.
 
 ## Creation
 
@@ -41,4 +41,4 @@ This area can be created by the following:
 
 ### Items
 
-- [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin)
+- [Purple Worm Toxin](../../items/consumables/purple-worm-toxin.md)

@@ -18,13 +18,13 @@ wiki_categories:
 
 **Alcohol** commonly refers to:
 
-- List of alcoholic drinks - a common chemical item that can be consumed, thrown, or used as [camp supplies](https://bg3.wiki/wiki/Camp_supplies)
-- [Alcohol (condition)](https://bg3.wiki/wiki/Alcohol_(condition)) - a condition granted by drinking an alcoholic item
-- [Alcohol (surface)](https://bg3.wiki/wiki/Alcohol_(surface)) - an ignitable surface created by throwing or destroying an item containing alcohol
+- List of alcoholic drinks - a common chemical item that can be consumed, thrown, or used as [camp supplies](../items/consumables/camp-supplies.md)
+- [Alcohol (condition)](../conditions/alcohol-condition.md) - a condition granted by drinking an alcoholic item
+- [Alcohol (surface)](surfaces/alcohol-surface.md) - an ignitable surface created by throwing or destroying an item containing alcohol
 
 ## See also
 
-- [Hungover](https://bg3.wiki/wiki/Hungover) - a condition granted by consuming only alcoholic camp supplies during a [long rest](https://bg3.wiki/wiki/Long_rest)
+- [Hungover](../conditions/hungover.md) - a condition granted by consuming only alcoholic camp supplies during a [long rest](resting.md)
 
 ## Achievements
 

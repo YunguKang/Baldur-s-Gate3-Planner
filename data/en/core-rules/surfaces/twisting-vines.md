@@ -14,7 +14,7 @@ wiki_categories:
 
 # Twisting Vines
 
-**Twisting Vines** is an [area](https://bg3.wiki/wiki/Area) that entangles those who stand above it.
+**Twisting Vines** is an [area](../areas.md) that entangles those who stand above it.
 
 ## Description
 
@@ -22,26 +22,26 @@ Difficult terrain - movement speed is halved and creatures may become Entangled.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Condition: Entangled
 
-**[Entangled](https://bg3.wiki/wiki/Entangled)**
+**[Entangled](../../conditions/entangled.md)**
 
 Duration: 1 turn
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[STR](../abilities/strength.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 12)
 
 - Cannot move.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [Attack Rolls](../attacks.md) against the creature have [Advantage](../advantage.md), while the creature's Attack Rolls and [Dexterity](../abilities/dexterity.md) [Saving Throws](../saving-throws.md) have [Disadvantage](../advantage.md).
 
 ## Condition: Difficult Terrain: Vines
 
-**[Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)**
+**[Difficult Terrain: Vines](../../conditions/difficult-terrain-vines.md)**
 
 Duration: Whilst on surface
 
-- [Movement speed](https://bg3.wiki/wiki/Movement_Speed) halved.
+- [Movement speed](../resources.md) halved.
 
 ## Creation
 
@@ -49,13 +49,13 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Arabella's Shadow Entangle](https://bg3.wiki/wiki/Arabella%27s_Shadow_Entangle)
-- [Entangle](https://bg3.wiki/wiki/Entangle)
-- [Entangle (Dryad)](https://bg3.wiki/wiki/Entangle_(Dryad))
-- [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine)
-- [Wild Magic: Entangle](https://bg3.wiki/wiki/Wild_Magic:_Entangle)
+- [Arabella's Shadow Entangle](../../spells/level-1/arabellas-shadow-entangle.md)
+- [Entangle](../../spells/level-1/entangle.md)
+- [Entangle (Dryad)](../../spells/level-0/entangle-dryad.md)
+- [Grasping Vine](../../spells/level-4/grasping-vine.md)
+- [Wild Magic: Entangle](../../features/actions/wild-magic-entangle.md)
 
 ## Notes
 
 - Fire damage will destroy this surface and replace it with a [Fire Surface](https://bg3.wiki/wiki/Fire_Surface).
-- Throwing a character onto this surface does not cause them to make the Strength saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](https://bg3.wiki/wiki/Prone) is applied before the Strength saving throw.
+- Throwing a character onto this surface does not cause them to make the Strength saving throw with disadvantage, despite the fact that, according to the battle log, [Prone](../../conditions/prone.md) is applied before the Strength saving throw.

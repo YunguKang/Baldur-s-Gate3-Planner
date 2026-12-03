@@ -13,12 +13,12 @@ wiki_categories:
 
 # Hostile
 
-**Hostile** is the state of a [creature](https://bg3.wiki/wiki/Creatures) where they automatically [attack](https://bg3.wiki/wiki/Attacks) [party members](https://bg3.wiki/wiki/Companions) observed in their line of sight. A creature can be neutral or ally at first, then turn hostile in reaction to a party member's actions ([dialogue](https://bg3.wiki/wiki/Dialogue), attacking, picking/looting/lockpicking red objects, [stealing](https://bg3.wiki/wiki/Stealing), etc).
+**Hostile** is the state of a [creature](creatures.md) where they automatically [attack](attacks.md) [party members](../characters/companions.md) observed in their line of sight. A creature can be neutral or ally at first, then turn hostile in reaction to a party member's actions ([dialogue](../world/dialogue.md), attacking, picking/looting/lockpicking red objects, [stealing](stealing.md), etc).
 
-While hostile, a creature is highlighted in red (neutral is highlighted in yellow, ally in green, main character in blue and other party members in white) and during combat, their portrait has a red border. Holding Left Shift or entering [stealth](https://bg3.wiki/wiki/Hide) mode reveals a (hostile) creature's line of sight – also known as "red vision cones" or "Sneak Cones".
+While hostile, a creature is highlighted in red (neutral is highlighted in yellow, ally in green, main character in blue and other party members in white) and during combat, their portrait has a red border. Holding Left Shift or entering [stealth](../features/actions/hide.md) mode reveals a (hostile) creature's line of sight – also known as "red vision cones" or "Sneak Cones".
 
-Outside of combat, hostile creatures often do not attack certain [familiars](https://bg3.wiki/wiki/Find_Familiar) of party members, even while plainly visible, or [Jaheira](https://bg3.wiki/wiki/Jaheira) – if she is [bugged](https://bg3.wiki/wiki/Jaheira#Bugs).
+Outside of combat, hostile creatures often do not attack certain [familiars](../spells/level-1/find-familiar.md) of party members, even while plainly visible, or [Jaheira](../creatures/jaheira.md) – if she is [bugged](../creatures/jaheira.md).
 
 ## See also
 
-- [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile)
+- [Temporarily Hostile](../conditions/temporarily-hostile.md)

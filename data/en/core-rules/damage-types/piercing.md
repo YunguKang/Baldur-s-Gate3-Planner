@@ -35,7 +35,7 @@ Actions, spells, and other features that are exclusively accessible to non-playe
 - [Hail of Thorns](../../spells/level-1/hail-of-thorns.md)
 - [Ice Knife](../../spells/level-1/ice-knife.md)
 - [Insect Plague](../../spells/level-5/insect-plague.md)
-- [Pulling Web](https://bg3.wiki/wiki/Pulling_Web)
+- [Pulling Web](../../spells/level-0/pulling-web.md)
 - [Sorrowful Lash](../../spells/level-0/sorrowful-lash.md)
 - [Spike Growth](../../spells/level-2/spike-growth.md)
 - [Thorn Whip](../../spells/level-0/thorn-whip.md)

@@ -14,25 +14,25 @@ wiki_categories:
 
 # Timmask Spores (cloud)
 
-> See also: [Timmask Spores (disambiguation)](https://bg3.wiki/wiki/Timmask_Spores_(disambiguation))
+> See also: [Timmask Spores (disambiguation)](../../disambiguation/timmask-spores-disambiguation.md)
 
-**Timmask Spores** is a [cloud](https://bg3.wiki/wiki/Cloud) that briefly befuddles all who pass through. Can be created by approaching or destroying a [Timmask](https://bg3.wiki/wiki/Timmask).
+**Timmask Spores** is a [cloud](https://bg3.wiki/wiki/Cloud) that briefly befuddles all who pass through. Can be created by approaching or destroying a [Timmask](../../world/timmask.md).
 
 ## Description
 
-Chance to [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures.
+Chance to [Befuddle](../../conditions/befuddled-timmask-spores.md) creatures.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Befuddled (Timmask Spores)
 
-**[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**
+**[Befuddled](../../conditions/befuddled-timmask-spores.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 10)
 
 - Affected entity can't control its actions and wanders around without direction.
 
@@ -42,13 +42,13 @@ This area can be created by the following:
 
 ### Items
 
-- [Fungal Bamboozler](https://bg3.wiki/wiki/Fungal_Bamboozler)
-- [Merregon Potion](https://bg3.wiki/wiki/Merregon_Potion)
-- [Timmask Spores (ingredient)](https://bg3.wiki/wiki/Timmask_Spores_(ingredient))
+- [Fungal Bamboozler](../../items/consumables/fungal-bamboozler.md)
+- [Merregon Potion](../../items/consumables/merregon-potion.md)
+- [Timmask Spores (ingredient)](../../items/other/timmask-spores-ingredient.md)
 
 ### Spells and actions
 
-- [Timmask Spores (class action)](https://bg3.wiki/wiki/Timmask_Spores_(class_action))
+- [Timmask Spores (class action)](../../features/actions/timmask-spores-class-action.md)
 
 ## Notes
 

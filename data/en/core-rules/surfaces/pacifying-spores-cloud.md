@@ -14,23 +14,23 @@ wiki_categories:
 
 # Pacifying Spores (cloud)
 
-> See also: [Pacifying Spores](https://bg3.wiki/wiki/Pacifying_Spores)
+> See also: [Pacifying Spores](../../features/actions/pacifying-spores.md)
 
 **Pacifying Spores** is a [cloud](https://bg3.wiki/wiki/Cloud) that pacifies creatures within, preventing them from taking actions.
 
 ## Description
 
-Creatures submerged in the spores cannot take [actions](https://bg3.wiki/wiki/Actions) or reactions.
+Creatures submerged in the spores cannot take [actions](../actions.md) or reactions.
 
 ## Properties
 
-- Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud)
+- Type: [Cloud](../areas.md)
 
 ## Condition: Pacified
 
-**[Pacified](https://bg3.wiki/wiki/Pacified)**
+**[Pacified](../../conditions/pacified.md)**
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10)
+[CON](../abilities/constitution.md) [Save](../saving-throws.md) ([DC](../dice-rolls.md) 10)
 
 - Incapacitated. Can't move or take actions, bonus actions, or reactions.
 

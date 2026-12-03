@@ -42,9 +42,9 @@ This area can be created by the following:
 
 ### Spells and actions
 
-- [Chromatic Orb: Lightning](https://bg3.wiki/wiki/Chromatic_Orb:_Lightning)
-- [Sphere of Elemental Balance: Lightning](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Lightning)
-- [Electrified Regurgitation](https://bg3.wiki/wiki/Electrified_Regurgitation)
+- [Chromatic Orb: Lightning](../../spells/level-1/chromatic-orb-lightning.md)
+- [Sphere of Elemental Balance: Lightning](../../features/actions/sphere-of-elemental-balance-lightning.md)
+- [Electrified Regurgitation](../../features/actions/electrified-regurgitation.md)
 
 ## Interactions
 

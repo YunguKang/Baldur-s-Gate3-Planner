@@ -14,9 +14,9 @@ wiki_categories:
 
 # Oil
 
-> This article is about the slick surface that can be ignited. For other uses, see [Oil (disambiguation)](https://bg3.wiki/wiki/Oil_(disambiguation)).
+> This article is about the slick surface that can be ignited. For other uses, see [Oil (disambiguation)](../../disambiguation/oil-disambiguation.md).
 
-**Oil** is a type of [surface](https://bg3.wiki/wiki/Surface). Oil surfaces have no effects while stepping on them, however will ignite and turn into a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface when in contact with flame, such as from a [Fireball](https://bg3.wiki/wiki/Fireball) spell or a lit [Candle](https://bg3.wiki/wiki/Candle).
+**Oil** is a type of [surface](surfaces.md). Oil surfaces have no effects while stepping on them, however will ignite and turn into a [Fire](fire-surface.md) surface when in contact with flame, such as from a [Fireball](../../spells/level-3/fireball.md) spell or a lit [Candle](../../items/other/candle.md).
 
 ## Description
 
@@ -24,7 +24,7 @@ Flammable.
 
 ## Properties
 
-- Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+- Type: [Surface](../areas.md)
 
 ## Creation
 
@@ -32,9 +32,9 @@ This area can be created by the following:
 
 ### Items
 
-- [Oil Barrel](https://bg3.wiki/wiki/Oil_Barrel)
-- [Oil Flask](https://bg3.wiki/wiki/Oil_Flask)
+- [Oil Barrel](../../items/consumables/oil-barrel.md)
+- [Oil Flask](../../items/consumables/oil-flask.md)
 
 ## Interactions
 
-- Turns into a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface when hit with Fire damage.
+- Turns into a [Fire](fire-surface.md) surface when hit with Fire damage.
