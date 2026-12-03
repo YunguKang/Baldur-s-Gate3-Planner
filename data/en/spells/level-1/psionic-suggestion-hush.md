@@ -24,17 +24,17 @@ properties:
 
 # Psionic Suggestion: Hush
 
-**Psionic Suggestion: Hush** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to silence their target temporarily, preventing them from casting spells with a verbal component. It cannot be learned by party members.
+**Psionic Suggestion: Hush** is a [level 1 enchantment spell](../spells.md). This spell allows spellcasters to silence their target temporarily, preventing them from casting spells with a verbal component. It cannot be learned by party members.
 
 ## Description
 
-[Silence](https://bg3.wiki/wiki/Silenced) a creature with a psionic command.
+[Silence](../../conditions/silenced.md) a creature with a psionic command.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -49,18 +49,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
-Used by creatures: [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian)
+Used by creatures: [Dream Guardian](../../creatures/dream-guardian.md)

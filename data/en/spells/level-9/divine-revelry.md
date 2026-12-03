@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-Conjure forth a barrel of Shadowdark Ale from the Yawning Portal and spread an [Irrestible Dance](https://bg3.wiki/wiki/Otto's_Irresistible_Dance_(condition)) across all nearby creatures.
+Conjure forth a barrel of Shadowdark Ale from the Yawning Portal and spread an [Irrestible Dance](../../conditions/ottos-irresistible-dance-condition.md) across all nearby creatures.
 
 ## Properties
 
@@ -48,11 +48,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## Condition: Galerian Revelry
 
-**[Galerian Revelry](https://bg3.wiki/wiki/Galerian_Revelry)**
+**[Galerian Revelry](../../conditions/galerian-revelry.md)**
 
 Duration: 1 turn
 
@@ -63,4 +63,4 @@ Duration: 1 turn
 
 Other ways to learn:
 
-- Only [Gale](https://bg3.wiki/wiki/Gale) can have this spell during certain outcomes in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+- Only [Gale](../../creatures/gale.md) can have this spell during certain outcomes in the [Epilogue](../../quests/acts/epilogue.md).

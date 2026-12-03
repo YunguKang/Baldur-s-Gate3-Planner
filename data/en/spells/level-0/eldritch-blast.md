@@ -63,7 +63,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), DisplayDamageModifiers, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), DisplayDamageModifiers, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -75,7 +75,7 @@ Classes:
 
 Granted by feats: [Magic Initiate: Warlock](../../features/passive/magic-initiate-warlock.md) and [Spell Sniper](../../features/passive/spell-sniper.md)
 
-Used by creatures: [Absolute Questioner](https://bg3.wiki/wiki/Absolute_Questioner), [Bolt](https://bg3.wiki/wiki/Bolt), [Delverdenn](../../creatures/delverdenn.md), [Goblin Warlock](https://bg3.wiki/wiki/Goblin_Warlock), [Greez](../../creatures/greez.md), [Gurk](https://bg3.wiki/wiki/Gurk), [Helsik](../../creatures/helsik.md), [Jasin](https://bg3.wiki/wiki/Jasin), [Jivin Mizzrym](https://bg3.wiki/wiki/Jivin_Mizzrym), [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter), [Sumera](https://bg3.wiki/wiki/Sumera), [Tska'an](../../creatures/tskaan.md), [Tud](https://bg3.wiki/wiki/Tud), and [Z'rell](../../creatures/zrell.md)
+Used by creatures: [Absolute Questioner](../../creatures/absolute-questioner.md), [Bolt](../../creatures/bolt.md), [Delverdenn](../../creatures/delverdenn.md), [Goblin Warlock](../../creatures/goblin-warlock.md), [Greez](../../creatures/greez.md), [Gurk](../../creatures/gurk.md), [Helsik](../../creatures/helsik.md), [Jasin](../../creatures/jasin.md), [Jivin Mizzrym](../../creatures/jivin-mizzrym.md), [Pactsplitter](../../creatures/pactsplitter.md), [Sumera](../../creatures/sumera.md), [Tska'an](../../creatures/tskaan.md), [Tud](../../creatures/tud.md), and [Z'rell](../../creatures/zrell.md)
 
 Other ways to learn:
 

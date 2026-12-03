@@ -30,7 +30,7 @@ properties:
 
 # Conjure Elemental
 
-> This article is about the level 5 conjuration spell. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about the level 5 conjuration spell. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
 **Conjure Elemental** is a [level 5 conjuration spell](../spells.md). It allows spellcasters to summon a Fire, Earth, Water, or Air Elemental.
 
@@ -55,18 +55,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Conjure Elemental: Air Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Elemental)
-- [Conjure Elemental: Earth Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental)
-- [Conjure Elemental: Fire Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental)
-- [Conjure Elemental: Water Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Elemental)
-- [Conjure Elemental: Air Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon)
-- [Conjure Elemental: Earth Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon)
-- [Conjure Elemental: Fire Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Myrmidon)
-- [Conjure Elemental: Water Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)
+- [Conjure Elemental: Air Elemental](conjure-elemental-air-elemental.md)
+- [Conjure Elemental: Earth Elemental](conjure-elemental-earth-elemental.md)
+- [Conjure Elemental: Fire Elemental](conjure-elemental-fire-elemental.md)
+- [Conjure Elemental: Water Elemental](conjure-elemental-water-elemental.md)
+- [Conjure Elemental: Air Myrmidon](../level-6/conjure-elemental-air-myrmidon.md)
+- [Conjure Elemental: Earth Myrmidon](../level-6/conjure-elemental-earth-myrmidon.md)
+- [Conjure Elemental: Fire Myrmidon](../level-6/conjure-elemental-fire-myrmidon.md)
+- [Conjure Elemental: Water Myrmidon](../level-6/conjure-elemental-water-myrmidon.md)
 
 ## How to learn
 
@@ -78,7 +78,7 @@ Classes:
 Other ways to learn:
 
 - [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Minions of Chaos](../../features/passive/minions-of-chaos.md) at level 9+ learn this spell.
-- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Conjure Elemental](https://bg3.wiki/wiki/Scroll_of_Conjure_Elemental) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Conjure Elemental](../../items/consumables/scroll-of-conjure-elemental.md) to their spellbooks.
 
 ## Notes
 

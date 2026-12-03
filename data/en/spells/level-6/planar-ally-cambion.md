@@ -27,7 +27,7 @@ properties:
 
 ## Description
 
-Conjure a [Cambion](https://bg3.wiki/wiki/Cambion_(Planar_Ally)) to fight alongside you.
+Conjure a [Cambion](../../creatures/cambion-planar-ally.md) to fight alongside you.
 
 ## Properties
 
@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Cambion (Planar Ally)
 
@@ -56,11 +56,11 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 | Hit Points | Hit Points | Hit Points | 82 | 82 | 82 |
 | Armour Class | Armour Class | Armour Class | 14 | 14 | 14 |
 
-- **[Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) (Action)**: [Charm](../../conditions/charmed.md) a humanoid to prevent it from attacking you. You gain [Advantage](../../core-rules/advantage.md) on Charisma [Ability Checks](../../core-rules/abilities.md) in dialogue.
+- **[Fiendish Charm](../level-1/fiendish-charm.md) (Action)**: [Charm](../../conditions/charmed.md) a humanoid to prevent it from attacking you. You gain [Advantage](../../core-rules/advantage.md) on Charisma [Ability Checks](../../core-rules/abilities.md) in dialogue.
 
-- **[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)**: Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
+- **[Rays of Fire](../level-2/rays-of-fire.md) (Action)**: Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
-- **[Draining Kiss](https://bg3.wiki/wiki/Draining_Kiss) (Action)**: Lay a deadly kiss upon a foe [Charmed](../../conditions/charmed.md) by your [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm).
+- **[Draining Kiss](../../features/actions/draining-kiss.md) (Action)**: Lay a deadly kiss upon a foe [Charmed](../../conditions/charmed.md) by your [Fiendish Charm](../level-1/fiendish-charm.md).
 
 - **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 

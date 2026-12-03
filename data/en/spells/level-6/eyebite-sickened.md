@@ -25,19 +25,19 @@ properties:
 
 # Eyebite: Sickened
 
-**Eyebite: Sickened** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). It makes a target deathly sick every turn.
+**Eyebite: Sickened** is a [level 6 necromancy spell](../spells.md). It makes a target deathly sick every turn.
 
 ## Description
 
-Afflict a creature with [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Afflict a creature with [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Ability Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -51,26 +51,26 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Eyebite: Sickened
 
-**[Eyebite: Sickened](https://bg3.wiki/wiki/Eyebite:_Sickened_(condition))**
+**[Eyebite: Sickened](../../conditions/eyebite-sickened-condition.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check)
+- Affected entity has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Checks](../../core-rules/abilities.md)
 
 ## Condition: Eyebite
 
-**[Eyebite](https://bg3.wiki/wiki/Eyebite_(condition))**
+**[Eyebite](../../conditions/eyebite-condition.md)**
 
 Duration: 10 turns
 
-- Entity can recast [Eyebite](https://bg3.wiki/wiki/Eyebite) without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Entity can recast [Eyebite](eyebite.md) without expending a [spell slot](../spells.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Eyebite](https://bg3.wiki/wiki/Eyebite)
+This spell is a variation of:<br>[Eyebite](eyebite.md)

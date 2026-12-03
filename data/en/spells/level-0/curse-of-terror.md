@@ -26,18 +26,18 @@ properties:
 
 # Curse of Terror
 
-**Curse of Terror** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). This spell deals damage and frightens a single target. It cannot be learned by party members.
+**Curse of Terror** is a [cantrip (Enchantment)](../spells.md). This spell deals damage and frightens a single target. It cannot be learned by party members.
 
 ## Description
 
-Strike terror into a creature's heart and [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Strike terror into a creature's heart and [Frighten](../../conditions/frightened.md) it.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 3~9**: 2d4 + 1 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 3~9**: 2d4 + 1 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16) (On Save: Target still takes half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16) (On Save: Target still takes half damage.)
   - Range: 18 m (60 ft)
 
 ## Technical details
@@ -48,16 +48,16 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror)
+Used by creatures: [Mask of Terror](../../disambiguation/mask-of-terror.md)

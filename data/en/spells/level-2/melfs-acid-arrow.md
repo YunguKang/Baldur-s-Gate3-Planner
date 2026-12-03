@@ -58,11 +58,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Melf's Acid Arrow
 
-**[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf's_Acid_Arrow_(condition))**
+**[Melf's Acid Arrow](../../conditions/melfs-acid-arrow-condition.md)**
 
 Duration: 1 turn
 
@@ -87,7 +87,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Melf's Acid Arrow](https://bg3.wiki/wiki/Scroll_of_Melf's_Acid_Arrow) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Melf's Acid Arrow](../../items/consumables/scroll-of-melfs-acid-arrow.md) to their spellbooks.
 
 ## Notes
 

@@ -47,7 +47,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Item: Goodberry (Item)
 
@@ -75,4 +75,4 @@ Granted by feats: [Magic Initiate: Druid](../../features/passive/magic-initiate-
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Goodberry](https://bg3.wiki/wiki/Scroll_of_Goodberry) to their spellbooks.
+- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Goodberry](../../items/consumables/scroll-of-goodberry.md) to their spellbooks.

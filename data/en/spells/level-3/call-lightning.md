@@ -58,19 +58,19 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)
+- [Activate Call Lightning](activate-call-lightning.md)
 
 ## Condition: Call Lightning
 
-**[Call Lightning](https://bg3.wiki/wiki/Call_Lightning_(condition))**
+**[Call Lightning](../../conditions/call-lightning-condition.md)**
 
 Duration: 10 turns
 
-- Can [Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning) without expending a [spell slot](../spells.md).
+- Can [Call Lightning](activate-call-lightning.md) without expending a [spell slot](../spells.md).
 
 ## How to learn
 
@@ -80,12 +80,12 @@ Classes:
 - Class level 6: [Storm Sorcery](../../classes/subclasses/storm-sorcery.md) and [College of Lore](../../classes/subclasses/college-of-lore.md) (Magical Secrets)
 - Class level 10: [Bard](../../classes/bard.md) (Magical Secrets)
 
-Used by creatures: [Halsin](../../creatures/halsin.md) and [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature's_Vengeance))
+Used by creatures: [Halsin](../../creatures/halsin.md) and [Harvard Willoughby (Nature's Vengeance)](../../creatures/harvard-willoughby-natures-vengeance.md)
 
 ## Notes
 
 - Call Lightning is a recastable spell, and can be used without spending another spell slot so long as [Concentration](../../core-rules/concentration.md) is not broken.
 - All free recasts will match the level of the initial casting. For example, if the spell is initially upcast to 6th level, dealing 6d10 damage, all subsequent recasts will also deal 6d10.
 - Free recasts can be placed in different locations than the initial casting.
-- [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning) is the "granted spell" given to the caster after the initial casting and can be used to recast the spell. Granted spells such as this are not directly tied to the caster's known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell (in this case, [Activate Call Lightning](https://bg3.wiki/wiki/Activate_Call_Lightning)) is cast when multiclassed, it uses the spellcasting modifier of the most recently acquired class rather than the spellcasting modifier that was used for the initial casting of Call Lightning. In this case, it may result in an unexpectedly low spell save DC.
+- [Activate Call Lightning](activate-call-lightning.md) is the "granted spell" given to the caster after the initial casting and can be used to recast the spell. Granted spells such as this are not directly tied to the caster's known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell (in this case, [Activate Call Lightning](activate-call-lightning.md)) is cast when multiclassed, it uses the spellcasting modifier of the most recently acquired class rather than the spellcasting modifier that was used for the initial casting of Call Lightning. In this case, it may result in an unexpectedly low spell save DC.
 - The incantation for Call Lightning is **Perurē**, the Latin command *"Burn/scorch!"*

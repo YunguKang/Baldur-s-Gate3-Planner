@@ -22,15 +22,15 @@ properties:
 
 # Boon of Servitude
 
-**Boon of Servitude** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell increases the [Armour Class](https://bg3.wiki/wiki/Armour_Class) of its target by 2, and heals it each turn for the duration of the effect. It cannot be learned by party members.
+**Boon of Servitude** is a [level 1 evocation spell](../spells.md). This spell increases the [Armour Class](../../core-rules/armour-class.md) of its target by 2, and heals it each turn for the duration of the effect. It cannot be learned by party members.
 
 ## Description
 
-Bask in Ethel's boons. You regain 2d4+Spellcasting Modifier [Hit Points](https://bg3.wiki/wiki/Hit_points) each turn, and your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 2.
+Bask in Ethel's boons. You regain 2d4+Spellcasting Modifier [Hit Points](../../core-rules/hit-points.md) each turn, and your [Armour Class](../../core-rules/armour-class.md) increased by 2.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -45,20 +45,20 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Boon of Servitude
 
-**[Boon of Servitude](https://bg3.wiki/wiki/Boon_of_Servitude_(condition))**
+**[Boon of Servitude](../../conditions/boon-of-servitude-condition.md)**
 
 Duration: 2 turns
 
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 2. Regains 2d4+Spellcasting Modifier [Hit Points](https://bg3.wiki/wiki/Hit_points) each turn.
+- [Armour Class](../../core-rules/armour-class.md) increased by 2. Regains 2d4+Spellcasting Modifier [Hit Points](../../core-rules/hit-points.md) each turn.
 
 ## How to learn
 
-Used by creatures: [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude)
+Used by creatures: [Mask of Servitude](../../disambiguation/mask-of-servitude.md)
 
 ## Bugs
 
-- The tooltip of the action incorrectly states Boon of Servitude heals for 2~83 [Hit Points](https://bg3.wiki/wiki/Hit_points), while that of the condition itself incorrectly states it heals for 2~81 [Hit Points](https://bg3.wiki/wiki/Hit_points).
+- The tooltip of the action incorrectly states Boon of Servitude heals for 2~83 [Hit Points](../../core-rules/hit-points.md), while that of the condition itself incorrectly states it heals for 2~81 [Hit Points](../../core-rules/hit-points.md).

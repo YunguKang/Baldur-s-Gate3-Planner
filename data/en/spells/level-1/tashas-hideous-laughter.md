@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Hideous Laughter
 
@@ -86,7 +86,7 @@ Other ways to learn:
 
 - Learned as a quest reward for completing [Help the Cursed Monk](../../quests/help-the-spirit-of-the-amulet.md) and choosing to bear [Shar's](../../creatures/shar.md) curse.
   - This version is a separate spell; while it does not expend a spell slot when used, it can only be cast once per [Long rest](../../core-rules/resting.md).
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Tasha's Hideous Laughter](https://bg3.wiki/wiki/Scroll_of_Tasha's_Hideous_Laughter) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Tasha's Hideous Laughter](../../items/consumables/scroll-of-tashas-hideous-laughter.md) to their spellbooks.
 
 ## Notes
 

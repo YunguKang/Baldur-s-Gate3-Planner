@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-Bestow the ability to [Fly](https://bg3.wiki/wiki/Flight) upon yourself or an ally.
+Bestow the ability to [Fly](../../conditions/flight.md) upon yourself or an ally.
 
 ## Properties
 
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Flight
 
-**[Flight](https://bg3.wiki/wiki/Flight)**
+**[Flight](../../conditions/flight.md)**
 
 Duration: 10 turns
 
@@ -73,7 +73,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fly](https://bg3.wiki/wiki/Scroll_of_Fly) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fly](../../items/consumables/scroll-of-fly.md) to their spellbooks.
 
 ## Notes
 

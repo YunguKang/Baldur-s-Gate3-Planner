@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Phantasmal Force
 
-**[Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force_(condition))**
+**[Phantasmal Force](../../conditions/phantasmal-force-condition.md)**
 
 Duration: 10 turns
 
@@ -77,7 +77,7 @@ Classes:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Phantasmal Force](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Force) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Phantasmal Force](../../items/consumables/scroll-of-phantasmal-force.md) is unobtainable without third party tools.
 
 ## Notes
 

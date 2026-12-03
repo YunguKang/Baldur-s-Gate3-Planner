@@ -25,19 +25,19 @@ properties:
 
 # Hex (Constitution)
 
-**Hex (Constitution)** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to put a curse on a creature and deal additional Necrotic damage to them. The curse also imposes Disadvantage on the creature's Constitution checks.
+**Hex (Constitution)** is a [level 1 enchantment spell](../spells.md). This spell allows spellcasters to put a curse on a creature and deal additional Necrotic damage to them. The curse also imposes Disadvantage on the creature's Constitution checks.
 
 ## Description
 
-Deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage when you attack the target and impart [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage when you attack the target and impart [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 1~6**: 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) (Per attack)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 1~6**: 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) (Per attack)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -51,24 +51,24 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex)
+- [Reapply Hex](../../features/actions/reapply-hex.md)
 
 ## Condition: Hexed: Constitution
 
-**[Hexed: Constitution](https://bg3.wiki/wiki/Hexed:_Constitution)**
+**[Hexed: Constitution](../../conditions/hexed-constitution.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Creature suffers an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage from the spellcaster.
-- It also has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Creature suffers an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage from the spellcaster.
+- It also has [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Hex](https://bg3.wiki/wiki/Hex)
+This spell is a variation of:<br>[Hex](hex.md)
 
 ## Notes
 

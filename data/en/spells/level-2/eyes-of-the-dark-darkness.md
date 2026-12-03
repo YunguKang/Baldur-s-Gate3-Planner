@@ -24,7 +24,7 @@ properties:
 
 # Eyes of the Dark: Darkness
 
-> This article is about the spell. For the passive feature, see [Eyes of the Dark](../../features/passive/eyes-of-the-dark.md). For the condition, see [Eyes of the Dark (condition)](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)).
+> This article is about the spell. For the passive feature, see [Eyes of the Dark](../../features/passive/eyes-of-the-dark.md). For the condition, see [Eyes of the Dark (condition)](../../conditions/eyes-of-the-dark-condition.md).
 
 **Eyes of the Dark: Darkness** is a [level 2 evocation spell](../spells.md). It creates a dark cloud that heavily obscures and blinds all creatures inside, while the caster also gains a condition to see in this darkness for the spell's duration.
 
@@ -48,7 +48,7 @@ Casting this spell at a higher level grants no additional benefit.
 
 ## Condition: Eyes of the Dark
 
-**[Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition))**
+**[Eyes of the Dark](../../conditions/eyes-of-the-dark-condition.md)**
 
 Duration: 10 turns
 

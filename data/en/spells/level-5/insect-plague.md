@@ -31,7 +31,7 @@ properties:
 
 # Insect Plague
 
-> This article is about the spell. For other uses, see [Insect Plague (disambiguation)](https://bg3.wiki/wiki/Insect_Plague_(disambiguation)).
+> This article is about the spell. For other uses, see [Insect Plague (disambiguation)](../../disambiguation/insect-plague-disambiguation.md).
 
 **Insect Plague** is a [level 5 conjuration spell](../spells.md). It allows spellcasters to create a damaging, debilitating swarm of insects over a section of the battlefield.
 
@@ -62,11 +62,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Insect Plague
 
-**[Insect Plague](https://bg3.wiki/wiki/Insect_Plague_(area))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Swarming, biting locusts fill the air. They deal 4d10 [Piercing](../../core-rules/damage-types/piercing.md) per turn, make the area [Difficult Terrain](../../conditions/difficult-terrain.md), and impose [Disadvantage](../../core-rules/advantage.md) on Perception [Checks](../../core-rules/abilities.md). Type: [Summoned](../../core-rules/areas.md) Condition: Insect Plague (aura) **[Insect Plague](https://bg3.wiki/wiki/Insect_Plague_(aura))** • Swarming, biting locusts fill the air. They deal 4d10 [Piercing](../../core-rules/damage-types/piercing.md) per turn, make the area [Difficult Terrain](../../conditions/difficult-terrain.md), and impose [Disadvantage](../../core-rules/advantage.md) on Perception [Checks](../../core-rules/abilities.md).
+**[Insect Plague](../areas/insect-plague-area.md)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Swarming, biting locusts fill the air. They deal 4d10 [Piercing](../../core-rules/damage-types/piercing.md) per turn, make the area [Difficult Terrain](../../conditions/difficult-terrain.md), and impose [Disadvantage](../../core-rules/advantage.md) on Perception [Checks](../../core-rules/abilities.md). Type: [Summoned](../../core-rules/areas.md) Condition: Insect Plague (aura) **[Insect Plague](../../conditions/insect-plague-aura.md)** • Swarming, biting locusts fill the air. They deal 4d10 [Piercing](../../core-rules/damage-types/piercing.md) per turn, make the area [Difficult Terrain](../../conditions/difficult-terrain.md), and impose [Disadvantage](../../core-rules/advantage.md) on Perception [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 

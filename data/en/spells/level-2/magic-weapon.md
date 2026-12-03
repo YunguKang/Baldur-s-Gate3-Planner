@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Magic Weapon
 
-**[Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon_(condition))**
+**[Magic Weapon](../../conditions/magic-weapon-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -70,7 +70,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Magic Weapon](https://bg3.wiki/wiki/Scroll_of_Magic_Weapon) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Magic Weapon](../../items/consumables/scroll-of-magic-weapon.md) to their spellbooks.
 
 ## Notes
 

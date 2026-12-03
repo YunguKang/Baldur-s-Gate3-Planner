@@ -23,7 +23,7 @@ properties:
 
 # Plant Growth
 
-> See also: [Plant Growth (surface)](https://bg3.wiki/wiki/Plant_Growth_(surface))
+> See also: [Plant Growth (surface)](../../core-rules/surfaces/plant-growth-surface.md)
 
 **Plant Growth** is a [level 3 transmutation spell](../spells.md). It allows spellcasters to cause an area to expel weeds from the ground, quartering the movement speed of all creatures travelling through the area.
 
@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Plant Growth
 
-**[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(surface))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Covered by weeds. Quarters [movement speed](../../core-rules/resources.md). Type: [Surface](../../core-rules/areas.md) Condition: Plant Growth **[Plant Growth](https://bg3.wiki/wiki/Plant_Growth_(condition))**Duration: Whilst on surface • The ground is covered with plants and weeds. [Movement Speed](../../core-rules/resources.md) is quartered.
+**[Plant Growth](../../core-rules/surfaces/plant-growth-surface.md)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Covered by weeds. Quarters [movement speed](../../core-rules/resources.md). Type: [Surface](../../core-rules/areas.md) Condition: Plant Growth **[Plant Growth](../../conditions/plant-growth-condition.md)**Duration: Whilst on surface • The ground is covered with plants and weeds. [Movement Speed](../../core-rules/resources.md) is quartered.
 
 ## How to learn
 
@@ -71,4 +71,4 @@ Granted by items:
 
 - There is no [Saving Throw](../../core-rules/saving-throws.md) against this effect.
 - [Fire](../../core-rules/damage-types/fire.md) damage burns away the surface, effectively ending the spell.
-- [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch) removes a swath of the surface in the path of the attack.[*verify*]
+- [Roaring Belch](../../features/actions/roaring-belch.md) removes a swath of the surface in the path of the attack.[*verify*]

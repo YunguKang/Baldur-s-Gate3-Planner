@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Greater Invisibility
 
@@ -70,12 +70,12 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Greater Invisibility](https://bg3.wiki/wiki/Scroll_of_Greater_Invisibility) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Greater Invisibility](../../items/consumables/scroll-of-greater-invisibility.md) to their spellbooks.
 
 ## Notes
 
 - The [Stealth](../../core-rules/skills/stealth.md) check [Difficulty Class](../../core-rules/dice-rolls.md) for this spell starts at 15 and increases with the number of successes, with the exact scaling determined by difficulty:
   - Outside of [Honour](../../core-rules/difficulty.md) mode, the DC scales *linearly*: DC=15+(number of previous successful Stealth checks)
   - In Honour mode, the DC scales *quadratically*: DC=15+(number of previous successful Stealth checks)2
-- Actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) flag can be performed without this Stealth check. They also do not increase the Stealth check DC of subsequent actions.
+- Actions with the [Invisible](../technical/invisible-spell-flag.md) flag can be performed without this Stealth check. They also do not increase the Stealth check DC of subsequent actions.
 - A hidden character who is out of combat can cast this spell on allies in combat without expending their action in this combat. While casting the spell is likely to render the caster unstealthed and add them into the initiative order, the caster still has their action in combat.[*verify*]

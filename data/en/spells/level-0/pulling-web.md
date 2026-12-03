@@ -31,7 +31,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Pulling Web** is a [cantrip (Transmutation)](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to conjure a mass of sticky web at a target within range. Creatures caught in the web are then pulled towards the caster.
+**Pulling Web** is a [cantrip (Transmutation)](../spells.md). This spell allows spellcasters to conjure a mass of sticky web at a target within range. Creatures caught in the web are then pulled towards the caster.
 
 ## Description
 
@@ -41,15 +41,15 @@ The target can't be pulled if it is Huge in size.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~6**: 1d6 [Piercing](https://bg3.wiki/wiki/Piercing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Pulls: 3 m (10 ft)
 
 ## At higher levels
 
-When the spellcaster reaches Level 5, the damage increases to 2d6 [Piercing](https://bg3.wiki/wiki/Piercing). When the spellcaster reaches Level 10, the damage increases to 3d6 [Piercing](https://bg3.wiki/wiki/Piercing).
+When the spellcaster reaches Level 5, the damage increases to 2d6 [Piercing](../../core-rules/damage-types/piercing.md). When the spellcaster reaches Level 10, the damage increases to 3d6 [Piercing](../../core-rules/damage-types/piercing.md).
 
 ## Technical details
 
@@ -59,10 +59,10 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
 Granted by items:
 
-- [Pale Widow Gloves](https://bg3.wiki/wiki/Pale_Widow_Gloves)
+- [Pale Widow Gloves](../../equipment/handwear/pale-widow-gloves.md)

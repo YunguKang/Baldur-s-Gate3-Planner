@@ -50,21 +50,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Blink
 
-**[Blink](https://bg3.wiki/wiki/Blink_(condition))**
+**[Blink](../../conditions/blink-condition.md)**
 
 Duration: 10 turns
 
-- At the end of each turn, there is a chance the affected entity gets [Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane), where it can't be harmed, seen or affected.
+- At the end of each turn, there is a chance the affected entity gets [Blinked to the Ethereal Plane](../../conditions/blinked-to-the-ethereal-plane.md), where it can't be harmed, seen or affected.
 
 - While in the [Ethereal Plane](https://forgottenrealms.fandom.com/wiki/Ethereal_Plane), the entity can't move or interact with anything in the world. It can only choose to teleport up to 6 m (20 ft). When combat ends, so does this effect.
 
 ## Condition: Blinked to the Ethereal Plane
 
-**[Blinked to the Ethereal Plane](https://bg3.wiki/wiki/Blinked_to_the_Ethereal_Plane)**
+**[Blinked to the Ethereal Plane](../../conditions/blinked-to-the-ethereal-plane.md)**
 
 Duration: Until end of combat
 
@@ -84,7 +84,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blink](https://bg3.wiki/wiki/Scroll_of_Blink) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blink](../../items/consumables/scroll-of-blink.md) to their spellbooks.
 
 ## Bugs
 

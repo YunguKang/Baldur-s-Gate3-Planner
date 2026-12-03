@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -64,7 +64,7 @@ Classes:
 
 Granted by items:
 
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands) (Recharge: [Long rest](../../core-rules/resting.md))
+- [The Reviving Hands](../../equipment/handwear/the-reviving-hands.md) (Recharge: [Long rest](../../core-rules/resting.md))
 - [Scroll of Revivify](../../items/consumables/scroll-of-revivify.md)
 
 Other ways to learn:

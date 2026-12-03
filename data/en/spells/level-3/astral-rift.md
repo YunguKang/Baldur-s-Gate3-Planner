@@ -23,20 +23,20 @@ properties:
 
 # Astral Rift
 
-**Astral Rift** is a [level 3 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is used by some [NPC](https://bg3.wiki/wiki/NPC) [githyanki](https://bg3.wiki/wiki/Githyanki) casters to summon additional allies. It cannot be learned by party members.
+**Astral Rift** is a [level 3 conjuration spell](../spells.md). This spell is used by some [NPC](../../core-rules/non-player-characters.md) [githyanki](../../races/githyanki.md) casters to summon additional allies. It cannot be learned by party members.
 
 ## Description
 
 Open a tear in reality itself, allowing allies to enter this plane from the Astral Sea.
 
-While holding open the rift, the caster can't move, or take actions, reactions or bonus actions other than [Summoning](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+While holding open the rift, the caster can't move, or take actions, reactions or bonus actions other than [Summoning](../../features/actions/extraplanar-summons.md) an ally every other turn.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -50,21 +50,21 @@ UID
 
 Spell flags
 
-[Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[Invisible](../technical/invisible-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Extraplanar Summons](https://bg3.wiki/wiki/Extraplanar_Summons)
+- [Extraplanar Summons](../../features/actions/extraplanar-summons.md)
 
 ## Condition: Astral Conduit
 
-**[Astral Conduit](https://bg3.wiki/wiki/Astral_Conduit)**
+**[Astral Conduit](../../conditions/astral-conduit.md)**
 
-- The affected entity can't move, take actions, bonus actions, or reactions while holding open the Astral Rift, but can [Summon](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+- The affected entity can't move, take actions, bonus actions, or reactions while holding open the Astral Rift, but can [Summon](../../features/actions/extraplanar-summons.md) an ally every other turn.
 
 ## How to learn
 
-Used by creatures: [Gate Master Ri'zel](https://bg3.wiki/wiki/Gate_Master_Ri%27zel) and [Gate Master Zyrlak](https://bg3.wiki/wiki/Gate_Master_Zyrlak)
+Used by creatures: [Gate Master Ri'zel](https://bg3.wiki/wiki/Gate_Master_Ri'zel) and [Gate Master Zyrlak](https://bg3.wiki/wiki/Gate_Master_Zyrlak)
 
 ## Notes
 

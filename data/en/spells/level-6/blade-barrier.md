@@ -57,11 +57,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Blade Barrier
 
-**[Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(area))**Duration: 60 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Blade Barrier **[Blade Barrier](https://bg3.wiki/wiki/Blade_Barrier_(condition))**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Creatures that approach the barrier are slit and sliced and cut and carved like so much meat on a blood-grouted block.<br>• Affected entities take 6d10 [Slashing](../../core-rules/damage-types/slashing.md) damage per turn.
+**[Blade Barrier](../areas/blade-barrier-area.md)**Duration: 60 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Blade Barrier **[Blade Barrier](../../conditions/blade-barrier-condition.md)**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Creatures that approach the barrier are slit and sliced and cut and carved like so much meat on a blood-grouted block.<br>• Affected entities take 6d10 [Slashing](../../core-rules/damage-types/slashing.md) damage per turn.
 
 ## How to learn
 

@@ -24,17 +24,17 @@ properties:
 
 # The Dead Wastes
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**The Dead Wastes** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). It is cast as a legendary reaction, and is available to [Balthazar](https://bg3.wiki/wiki/Balthazar) in Honour mode. It cannot be learned by party members.
+**The Dead Wastes** is a [level 3 necromancy spell](../spells.md). It is cast as a legendary reaction, and is available to [Balthazar](../../creatures/balthazar.md) in Honour mode. It cannot be learned by party members.
 
 ## Description
 
-Open a necrotic rift from a new corpse that heals Undead 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) and deals 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to living creatures at the start of their turns.
+Open a necrotic rift from a new corpse that heals Undead 4d6 [Hit Points](../../core-rules/hit-points.md) and deals 4d6 [Necrotic](../../core-rules/damage-types/necrotic.md) to living creatures at the start of their turns.
 
 ## Properties
 
-Damage: 4~244d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) (To living creatures)Healing: 4~244d6 [Healing](https://bg3.wiki/wiki/Healing) (To undead)
+Damage: 4~244d6 [Necrotic](../../core-rules/damage-types/necrotic.md) (To living creatures)Healing: 4~244d6 [Healing](../../core-rules/healing.md) (To undead)
 
 - **Details**
   - Range: 18 m (60 ft)
@@ -46,16 +46,16 @@ Casting this spell at a higher level grants no additional benefit.
 
 ## Area: The Dead Wastes
 
-**[The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(area))**Duration: 10 turnsAoE: 3 m (10 ft) Radius Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Blooming Dead **[Blooming Dead](https://bg3.wiki/wiki/Blooming_Dead)** • This Undead heals 4d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) at the start of every turn while it is within [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(condition)). Condition: Wasting Mortal **[Wasting Mortal](https://bg3.wiki/wiki/Wasting_Mortal)** • This living creature takes 4d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) at the end of every turn while it is within [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes_(condition)).<br>• Afflicted creatures also cannot regenerate [hit points](https://bg3.wiki/wiki/Hit_points) and their movement costs twice as much.
+**[The Dead Wastes](../areas/the-dead-wastes-area.md)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Type: [Summoned](../../core-rules/areas.md) Condition: Blooming Dead **[Blooming Dead](../../conditions/blooming-dead.md)** • This Undead heals 4d6 [Hit Points](../../core-rules/hit-points.md) at the start of every turn while it is within [The Dead Wastes](../../conditions/the-dead-wastes-condition.md). Condition: Wasting Mortal **[Wasting Mortal](../../conditions/wasting-mortal.md)** • This living creature takes 4d6 [Necrotic](../../core-rules/damage-types/necrotic.md) at the end of every turn while it is within [The Dead Wastes](../../conditions/the-dead-wastes-condition.md).<br>• Afflicted creatures also cannot regenerate [hit points](../../core-rules/hit-points.md) and their movement costs twice as much.
 
 ## How to learn
 
-Used by creatures: [Balthazar](https://bg3.wiki/wiki/Balthazar)
+Used by creatures: [Balthazar](../../creatures/balthazar.md)
 
 ## Notes
 
-- [Constructs](https://bg3.wiki/wiki/Constructs) are immune to the effects of The Dead Wastes. Using [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton) temporarily classifies the wearer as a construct.
+- [Constructs](https://bg3.wiki/wiki/Constructs) are immune to the effects of The Dead Wastes. Using [Gloves of the Automaton](../../equipment/handwear/gloves-of-the-automaton.md) temporarily classifies the wearer as a construct.
 
 ## Bugs
 
-- [Silence](https://bg3.wiki/wiki/Silenced) does not prevent Balthazar from casting this spell despite technically requiring a verbal component.
+- [Silence](../../conditions/silenced.md) does not prevent Balthazar from casting this spell despite technically requiring a verbal component.

@@ -52,11 +52,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Heroism
 
-**[Heroism](https://bg3.wiki/wiki/Heroism_(condition))**
+**[Heroism](../../conditions/heroism-condition.md)**
 
 Duration: 10 turns
 
@@ -74,4 +74,4 @@ Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-b
 
 Granted by items:
 
-- [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Absolute's Warboard](../../equipment/shields/absolutes-warboard.md) (Recharge: [Long rest](../../core-rules/resting.md))

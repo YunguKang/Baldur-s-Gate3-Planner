@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Warding Bond (condition, target)
 
-**[Warding Bond](https://bg3.wiki/wiki/Warding_Bond_(condition,_target))**
+**[Warding Bond](../../conditions/warding-bond-condition-target.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -59,7 +59,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Warding Bond (condition, source)
 
-**[Warding Bond](https://bg3.wiki/wiki/Warding_Bond_(condition,_source))**
+**[Warding Bond](../../conditions/warding-bond-condition-source.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -74,7 +74,7 @@ Classes:
 
 Granted by items:
 
-- [Viconia's Walking Fortress](https://bg3.wiki/wiki/Viconia's_Walking_Fortress) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Viconia's Walking Fortress](../../equipment/shields/viconias-walking-fortress.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 

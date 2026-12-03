@@ -57,15 +57,15 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Grants:
 
-- [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt)
+- [Activate Witch Bolt](../level-0/activate-witch-bolt.md)
 
 ## Condition: Witch Bolt
 
-**[Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt_(condition))**
+**[Witch Bolt](../../conditions/witch-bolt-condition.md)**
 
 Duration: 10 turns
 
@@ -86,10 +86,10 @@ Granted by features:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Witch Bolt](https://bg3.wiki/wiki/Scroll_of_Witch_Bolt) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Witch Bolt](../../items/consumables/scroll-of-witch-bolt.md) to their spellbooks.
 
 ## Notes
 
-- The spell ends at the start of the next round if the caster doesn't use [Activate Witch Bolt](https://bg3.wiki/wiki/Activate_Witch_Bolt) on their turn.
+- The spell ends at the start of the next round if the caster doesn't use [Activate Witch Bolt](../level-0/activate-witch-bolt.md) on their turn.
 - Witch Bolt cannot be used with [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md).
 - The incantation for Witch Bolt is **Perurē**, the Latin command *"Burn/scorch!"*

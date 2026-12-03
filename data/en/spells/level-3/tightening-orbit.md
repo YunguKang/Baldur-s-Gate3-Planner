@@ -26,18 +26,18 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Tightening Orbit** is a [level 3 spell](https://bg3.wiki/wiki/Spells). It allows its user to pull every enemy towards them.
+**Tightening Orbit** is a [level 3 spell](../spells.md). It allows its user to pull every enemy towards them.
 
 ## Description
 
-Spend 1 turn of [Force Conduit](https://bg3.wiki/wiki/Force_Conduit) to pull every enemy in the radius toward you with damaging force.
+Spend 1 turn of [Force Conduit](../../conditions/force-conduit.md) to pull every enemy in the radius toward you with damaging force.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - AoE: 9 m (30 ft) Radius
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -53,4 +53,4 @@ UID
 
 Granted by items:
 
-- [Tightening Orbit Helm](https://bg3.wiki/wiki/Tightening_Orbit_Helm)
+- [Tightening Orbit Helm](../../equipment/headwear/tightening-orbit-helm.md)

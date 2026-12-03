@@ -46,11 +46,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Death Ward
 
-**[Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition))**
+**[Death Ward](../../conditions/death-ward-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -72,9 +72,9 @@ Classes:
 - If cast by a [Cleric](../../classes/cleric.md), this spell must remain [Prepared](../spells.md); removing Death Ward from the caster's prepared spell list removes the condition from all party members whom the caster applied Death Ward to.
 - If a creature is downed on their own turn, all of their actions are restored after being revived by Death Ward.
 - Death Ward does not protect against being shoved, thrown, or otherwise forcibly displaced into chasms.
-- Death Ward does not protect party members from [Bhaal's Edict](https://bg3.wiki/wiki/Bhaal's_Edict).
+- Death Ward does not protect party members from [Bhaal's Edict](../../features/actions/bhaals-edict.md).
 - The incantation for Death Ward is **Quod Dico Face**, Latin for *"Do as I say"*.
 
 ## Bugs
 
-- Death Ward uses [Survival Instinct](https://bg3.wiki/wiki/Survival_Instinct_(condition)) as a `Parent` condition, and as such inherits the Action point restoration it possesses. This can be exploited by a character casting Death Ward on themselves, allowing them to continuously regenerate Action points so long as they are able to both down themselves and recast Death Ward multiple times per turn.
+- Death Ward uses [Survival Instinct](../../conditions/survival-instinct-condition.md) as a `Parent` condition, and as such inherits the Action point restoration it possesses. This can be exploited by a character casting Death Ward on themselves, allowing them to continuously regenerate Action points so long as they are able to both down themselves and recast Death Ward multiple times per turn.

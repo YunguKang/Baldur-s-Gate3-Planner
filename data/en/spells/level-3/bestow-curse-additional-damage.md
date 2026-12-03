@@ -28,24 +28,24 @@ properties:
 
 # Bestow Curse: Additional Damage
 
-**Bestow Curse: Additional Damage** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to curse a target, causing it to take additional damage from the caster's attacks and spells.
+**Bestow Curse: Additional Damage** is a [level 3 necromancy spell](../spells.md). This spell allows spellcasters to curse a target, causing it to take additional damage from the caster's attacks and spells.
 
 ## Description
 
-Curse a creature with your touch. Your attacks and spells deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to the target.
+Curse a creature with your touch. Your attacks and spells deal an additional 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to the target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 1~8**: 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) (Per attack from the caster)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 1~8**: 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) (Per attack from the caster)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): The duration is increased to 20 turns when cast at level 4, to 50 turns at level 5, and to 100 turns at level 6.
+[Upcasting](../../core-rules/upcasting.md): The duration is increased to 20 turns when cast at level 4, to 50 turns at level 5, and to 100 turns at level 6.
 
 ## Technical details
 
@@ -55,18 +55,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Cursed: Additional Damage
 
-**[Cursed: Additional Damage](https://bg3.wiki/wiki/Cursed:_Additional_Damage)**
+**[Cursed: Additional Damage](../../conditions/cursed-additional-damage.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Receives an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage from the spellcaster's attacks or spells.
+- Receives an additional 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage from the spellcaster's attacks or spells.
 
 ## How to learn
 
-This spell is a variation of:<br>[Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)
+This spell is a variation of:<br>[Bestow Curse](bestow-curse.md)

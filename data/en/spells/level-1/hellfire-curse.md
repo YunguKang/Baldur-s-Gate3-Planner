@@ -24,17 +24,17 @@ properties:
 
 # Hellfire Curse
 
-**Hellfire Curse** is a [level 1 spell](https://bg3.wiki/wiki/Spells). It is used by the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan). This ability allows the Steel Watcher to curse up to 3 targets, making them more susceptible to its crowd control. It cannot be learned by party members.
+**Hellfire Curse** is a [level 1 spell](../spells.md). It is used by the [Steel Watcher Titan](../../creatures/steel-watcher-titan.md). This ability allows the Steel Watcher to curse up to 3 targets, making them more susceptible to its crowd control. It cannot be learned by party members.
 
 ## Description
 
-Induce a spark of hellfire within a target to give them [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength), [Dexterity](https://bg3.wiki/wiki/Dexterity), and [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw)
+Induce a spark of hellfire within a target to give them [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md), [Dexterity](../../core-rules/abilities/dexterity.md), and [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md)
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
   - Range: 9 m (30 ft)
   - AoE: 6 m (20 ft) Radius
 
@@ -50,22 +50,22 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Hellfire Curse
 
-**[Hellfire Curse](https://bg3.wiki/wiki/Hellfire_Curse_(condition))**
+**[Hellfire Curse](../../conditions/hellfire-curse-condition.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Hellfire roiling within this creature gives it [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Strength, Dexterity, and Constitution [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Hellfire roiling within this creature gives it [Disadvantage](../../core-rules/advantage.md) on Strength, Dexterity, and Constitution [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-Used by creatures: [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+Used by creatures: [Steel Watcher Titan](../../creatures/steel-watcher-titan.md)
 
 ## Notes
 
-- As this is a spell it is affected by [Counterspell](https://bg3.wiki/wiki/Counterspell) and cannot be used while [Silenced](https://bg3.wiki/wiki/Silenced).
+- As this is a spell it is affected by [Counterspell](../level-3/counterspell.md) and cannot be used while [Silenced](../../conditions/silenced.md).

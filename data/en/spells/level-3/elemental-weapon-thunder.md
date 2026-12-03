@@ -24,22 +24,22 @@ properties:
 
 # Elemental Weapon: Thunder
 
-**Elemental Weapon: Thunder** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) and imbues a weapon with thunderous might, granting it bonus Thunder damage and a +1 bonus to attack rolls.
+**Elemental Weapon: Thunder** is a [level 3 transmutation spell](../spells.md). This spell is a variant of [Elemental Weapon](elemental-weapon.md) and imbues a weapon with thunderous might, granting it bonus Thunder damage and a +1 bonus to attack rolls.
 
 ## Description
 
-Imbue a weapon with thunderous might. It receives a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Imbue a weapon with thunderous might. It receives a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-- [Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell using a 5th or 6th level [Spell Slot](https://bg3.wiki/wiki/Spell_Slot) would increase the [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) bonus by 1 and additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- [Upcasting](../../core-rules/upcasting.md): Casting this spell using a 5th or 6th level [Spell Slot](../spells.md) would increase the [Attack Rolls](../../core-rules/attacks.md) bonus by 1 and additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Technical details
 
@@ -49,29 +49,29 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Elemental Weapon: Thunder
 
-**[Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder_(condition))**
+**[Elemental Weapon: Thunder](../../conditions/elemental-weapon-thunder-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Has a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
 Classes:
 
-- Class level 5: [The Hexblade](https://bg3.wiki/wiki/The_Hexblade)
-- Class level 9: [Paladin](https://bg3.wiki/wiki/Paladin)
+- Class level 5: [The Hexblade](../../classes/subclasses/the-hexblade.md)
+- Class level 9: [Paladin](../../classes/paladin.md)
 
-This spell is a variation of:<br>[Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon)
+This spell is a variation of:<br>[Elemental Weapon](elemental-weapon.md)
 
 ## Notes
 
-- A [Sorcerer](https://bg3.wiki/wiki/Sorcerer) can target two weapons using [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell).
+- A [Sorcerer](../../classes/sorcerer.md) can target two weapons using [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md).
 - This spell can target weapons and non-enemy creatures with a weapon in their main hand.
-- This spell does not stack with other variants of [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon), [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon), or [Elemental Age](https://bg3.wiki/wiki/Elemental_Age).
-- Only [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) can get the access to upcasted version of elemental weapon.
-- It does stack with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon).
+- This spell does not stack with other variants of [Elemental Weapon](elemental-weapon.md), [Draconic Elemental Weapon](draconic-elemental-weapon.md), or [Elemental Age](elemental-age.md).
+- Only [The Hexblade](../../classes/subclasses/the-hexblade.md) can get the access to upcasted version of elemental weapon.
+- It does stack with [Magic Weapon](../level-2/magic-weapon.md).

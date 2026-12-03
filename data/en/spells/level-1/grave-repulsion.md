@@ -27,7 +27,7 @@ properties:
 
 # Grave Repulsion
 
-**Grave Repulsion** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell is automatically cast by [Cursed Skulls](https://bg3.wiki/wiki/Cursed_Skull) whenever a character moves close enough to it. It cannot be learned by party members.
+**Grave Repulsion** is a [level 1 evocation spell](../spells.md). This spell is automatically cast by [Cursed Skulls](../../world/cursed-skull.md) whenever a character moves close enough to it. It cannot be learned by party members.
 
 ## Description
 
@@ -35,10 +35,10 @@ Release an ectoplasmic pulse that knocks living creatures back 8 m (27 ft).
 
 ## Properties
 
-Damage: 3~243d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) ([DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
+Damage: 3~243d8 [Necrotic](../../core-rules/damage-types/necrotic.md) ([DC](../../core-rules/dice-rolls.md) 15 [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
 
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets take half damage; aren't pushed away.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets take half damage; aren't pushed away.)
   - Melee: 1.5 m (5 ft)
   - AoE: 5 m (17 ft) Cube
   - Pushes: 8 m (27 ft)
@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), ImmediateCast, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), ImmediateCast, [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Cursed Skull](https://bg3.wiki/wiki/Cursed_Skull)
+Used by creatures: [Cursed Skull](../../world/cursed-skull.md)
 
 ## Bugs
 

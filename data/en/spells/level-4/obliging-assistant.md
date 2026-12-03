@@ -26,7 +26,7 @@ properties:
 
 # Obliging Assistant
 
-**Obliging Assistant** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows [Malus Thorm's](https://bg3.wiki/wiki/Malus_Thorm) undead nurses to heal him. It cannot be learned by party members.
+**Obliging Assistant** is a [level 4 necromancy spell](../spells.md). This spell allows [Malus Thorm's](../../creatures/malus-thorm.md) undead nurses to heal him. It cannot be learned by party members.
 
 ## Description
 
@@ -34,8 +34,8 @@ Heal The Surgeon.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 3~18 + modifiers**: 3d6 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 3~18 + modifiers**: 3d6 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
   - Targets: Malus Thorm
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Anya](https://bg3.wiki/wiki/Anya), [Geanne](https://bg3.wiki/wiki/Geanne), [Hunna](https://bg3.wiki/wiki/Hunna), [Anna Lidwin](https://bg3.wiki/wiki/Anna_Lidwin), [Sinda](https://bg3.wiki/wiki/Sinda), and [Vanessa](https://bg3.wiki/wiki/Vanessa)
+Used by creatures: [Anya](../../creatures/anya.md), [Geanne](../../creatures/geanne.md), [Hunna](../../creatures/hunna.md), [Anna Lidwin](../../creatures/anna-lidwin.md), [Sinda](../../creatures/sinda.md), and [Vanessa](../../creatures/vanessa.md)
 
 ## Notes
 

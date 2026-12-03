@@ -40,11 +40,11 @@ This is a list of all [Spells](../spells.md) that heal.
 | [Prayer of Healing](../level-2/prayer-of-healing.md) | 2 |  | Action + Level 2 Spell Slot | - | Self<br> 9 m (30 ft) Radius | - | 2d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
 | [Khalid's Gift: Aid](../level-3/khalids-gift-aid.md) | 3 |  | Action | Until long rest | Self | - | 10 [Healing](../../core-rules/healing.md) |
 | [Mass Healing Word](../level-3/mass-healing-word.md) | 3 |  | Bonus Action + Level 3 Spell Slot | - | Self<br> 18 m (60 ft) Radius | - | 1d4 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
-| [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) | 3 |  | Bonus Action | - | 9 m (30 ft) | - | 2d6 [Healing](../../core-rules/healing.md) |
-| [Shield of Devotion: Aid](https://bg3.wiki/wiki/Shield_of_Devotion:_Aid) | 3 |  | Action | Until long rest | Self | - | 10 [Healing](../../core-rules/healing.md) |
-| [The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes) | 3 |  | - | 10 turns | 18 m (60 ft) | - | 4d6 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>4d6 [Healing](../../core-rules/healing.md) |
-| [Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) | 4 |  | Action | - | 1.5 m (5 ft) | - | 3d6 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
+| [Restore Vitality](../level-3/restore-vitality.md) | 3 |  | Bonus Action | - | 9 m (30 ft) | - | 2d6 [Healing](../../core-rules/healing.md) |
+| [Shield of Devotion: Aid](../level-3/shield-of-devotion-aid.md) | 3 |  | Action | Until long rest | Self | - | 10 [Healing](../../core-rules/healing.md) |
+| [The Dead Wastes](../level-3/the-dead-wastes.md) | 3 |  | - | 10 turns | 18 m (60 ft) | - | 4d6 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>4d6 [Healing](../../core-rules/healing.md) |
+| [Obliging Assistant](../level-4/obliging-assistant.md) | 4 |  | Action | - | 1.5 m (5 ft) | - | 3d6 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
 | [Mass Cure Wounds](../level-5/mass-cure-wounds.md) | 5 |  | Action + Level 5 Spell Slot | - | 18 m (60 ft) | - | 3d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
 | [Heal](../level-6/heal.md) | 6 |  | Action + Level 6 Spell Slot | - | 18 m (60 ft) | - | 70 [Healing](../../core-rules/healing.md) |
-| [Infernal Salve](https://bg3.wiki/wiki/Infernal_Salve) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | 3d6 [Healing](../../core-rules/healing.md) |
-| [Soul Drain](https://bg3.wiki/wiki/Soul_Drain) | 6 |  | - | - | 18 m (60 ft) | - | 6d12 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>6d12 / 2 [Healing](../../core-rules/healing.md) |
+| [Infernal Salve](../level-6/infernal-salve.md) | 6 |  | Bonus Action | - | 18 m (60 ft) | - | 3d6 [Healing](../../core-rules/healing.md) |
+| [Soul Drain](../level-6/soul-drain.md) | 6 |  | - | - | 18 m (60 ft) | - | 6d12 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>6d12 / 2 [Healing](../../core-rules/healing.md) |

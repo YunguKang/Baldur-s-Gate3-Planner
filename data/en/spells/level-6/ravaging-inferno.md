@@ -31,21 +31,21 @@ properties:
 
 # Ravaging Inferno
 
-**Ravaging Inferno** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). This spell is available only to [Raphael](https://bg3.wiki/wiki/Raphael), deals fire damage and creates a [Hellfire](https://bg3.wiki/wiki/Hellfire) Surface for one turn. It cannot be learned by party members.
+**Ravaging Inferno** is a [level 6 evocation spell](../spells.md). This spell is available only to [Raphael](../../creatures/raphael.md), deals fire damage and creates a [Hellfire](../../core-rules/surfaces/hellfire.md) Surface for one turn. It cannot be learned by party members.
 
 ## Description
 
-Spend 2 [souls](https://bg3.wiki/wiki/Soul_Charges_(condition)) to hurl an exploding ball of [Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire) that damages all nearby creatures and objects.
+Spend 2 [souls](https://bg3.wiki/wiki/Soul_Charges_(condition)) to hurl an exploding ball of [Hellfire](../../conditions/roiling-hellfire.md) that damages all nearby creatures and objects.
 
-Hellfire burns with more fervour than any mortal flame, ignoring [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immune) to Fire damage.
+Hellfire burns with more fervour than any mortal flame, ignoring [Resistance](../../core-rules/resistances.md) and [Immunity](../../core-rules/resistances.md) to Fire damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 20~120**: 20d6 [Fire](https://bg3.wiki/wiki/Fire) (Conditional)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 20~120**: 20d6 [Fire](../../core-rules/damage-types/fire.md) (Conditional)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [Attack Roll](../../core-rules/attacks.md)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 4 m (13 ft) Radius
   - Creates Area: Hellfire
@@ -63,16 +63,16 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Hellfire
 
-**[Hellfire](https://bg3.wiki/wiki/Hellfire)**Duration: 1 turnAoE: 1 m (3 ft) UNKNOWN SHAPE Deals 6d6 Fire damage per turn that ignores [Resistances](https://bg3.wiki/wiki/Resistant) and [Immunities](https://bg3.wiki/wiki/Immune). Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Roiling Hellfire **[Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire)**Duration: Whilst on surface • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Hellfire](../../core-rules/surfaces/hellfire.md)**Duration: 1 turnAoE: 1 m (3 ft) UNKNOWN SHAPE Deals 6d6 Fire damage per turn that ignores [Resistances](../../core-rules/resistances.md) and [Immunities](../../core-rules/resistances.md). Type: [Surface](../../core-rules/areas.md) Condition: Roiling Hellfire **[Roiling Hellfire](../../conditions/roiling-hellfire.md)**Duration: Whilst on surface • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)
 
 ## Notes
 
-- Uses two [Soul Charges](https://bg3.wiki/wiki/Soul_Charges).
+- Uses two [Soul Charges](../../conditions/soul-charges.md).

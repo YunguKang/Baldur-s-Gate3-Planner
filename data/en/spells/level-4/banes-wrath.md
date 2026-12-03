@@ -28,21 +28,21 @@ properties:
 
 # Bane's Wrath
 
-**Bane's Wrath** is a [level 4 spell](https://bg3.wiki/wiki/Spells). It is a weapon attack that deals massive psychic damage weapon and possibly frightens the target, similar to [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite). [Iron Consuls of Bane](https://bg3.wiki/wiki/Iron_Consul_of_Bane) grant this spell to fellow Banites with [Voice of Command](https://bg3.wiki/wiki/Voice_of_Command). It cannot be learned by party members.
+**Bane's Wrath** is a [level 4 spell](../spells.md). It is a weapon attack that deals massive psychic damage weapon and possibly frightens the target, similar to [Wrathful Smite](../level-1/wrathful-smite.md). [Iron Consuls of Bane](../../creatures/iron-consul-of-bane.md) grant this spell to fellow Banites with [Voice of Command](../../features/actions/voice-of-command.md). It cannot be learned by party members.
 
 ## Description
 
-Strike with the Black Hand's ire, dealing more damage and possibly [Frightening](https://bg3.wiki/wiki/Frightened) your target.
+Strike with the Black Hand's ire, dealing more damage and possibly [Frightening](../../conditions/frightened.md) your target.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~36**: Normal weapon damage+ 6d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~36**: Normal weapon damage+ 6d6 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -56,20 +56,20 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
 Granted by conditions:
 
-- [Bane's Command](https://bg3.wiki/wiki/Bane%27s_Command)
+- [Bane's Command](../../conditions/banes-command.md)

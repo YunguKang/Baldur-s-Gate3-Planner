@@ -61,16 +61,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Variants
 
-- [Chromatic Orb: Acid](https://bg3.wiki/wiki/Chromatic_Orb:_Acid)
-- [Chromatic Orb: Cold](https://bg3.wiki/wiki/Chromatic_Orb:_Cold)
-- [Chromatic Orb: Fire](https://bg3.wiki/wiki/Chromatic_Orb:_Fire)
-- [Chromatic Orb: Lightning](https://bg3.wiki/wiki/Chromatic_Orb:_Lightning)
-- [Chromatic Orb: Poison](https://bg3.wiki/wiki/Chromatic_Orb:_Poison)
-- [Chromatic Orb: Thunder](https://bg3.wiki/wiki/Chromatic_Orb:_Thunder)
+- [Chromatic Orb: Acid](chromatic-orb-acid.md)
+- [Chromatic Orb: Cold](chromatic-orb-cold.md)
+- [Chromatic Orb: Fire](chromatic-orb-fire.md)
+- [Chromatic Orb: Lightning](chromatic-orb-lightning.md)
+- [Chromatic Orb: Poison](chromatic-orb-poison.md)
+- [Chromatic Orb: Thunder](chromatic-orb-thunder.md)
 
 ## How to learn
 
@@ -89,4 +89,4 @@ Granted by features:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Book of Ancient Secrets](../../features/passive/book-of-ancient-secrets.md) at level 7+. When gained in this way, the spell can be cast once per [Long Rest](../../core-rules/resting.md) and does not expend [Spell Slots](../spells.md).
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Chromatic Orb](https://bg3.wiki/wiki/Scroll_of_Chromatic_Orb) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Chromatic Orb](../../items/consumables/scroll-of-chromatic-orb.md) to their spellbooks.

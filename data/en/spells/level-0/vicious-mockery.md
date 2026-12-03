@@ -28,7 +28,7 @@ properties:
 
 # Vicious Mockery
 
-> This article is about the version used by bards and warlocks. For the version used by Milil in the epilogue, see [Vicious Mockery (Milil)](https://bg3.wiki/wiki/Vicious_Mockery_(Milil)). For other users, see [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation)).
+> This article is about the version used by bards and warlocks. For the version used by Milil in the epilogue, see [Vicious Mockery (Milil)](vicious-mockery-milil.md). For other users, see [Vicious Mockery (disambiguation)](../../disambiguation/vicious-mockery-disambiguation.md).
 
 **Vicious Mockery** is a [cantrip (Enchantment)](../spells.md). It deals Psychic damage to enemies and inflicts Disadvantage on their Attack Rolls.
 
@@ -57,11 +57,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Vicious Mockery
 
-**[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition))**
+**[Vicious Mockery](../../conditions/vicious-mockery-condition.md)**
 
 Duration: 1 turn
 
@@ -84,11 +84,11 @@ Other ways to learn:
 
 ## Notes
 
-- In most cases casting this spell causes the caster to make a verbal quip or insult the target. [These remarks](https://bg3.wiki/wiki/List_of_Vicious_Mockery_insults) are fully voice acted, including for characters who do not normally have access to the spell. (These same lines are also used for the [College of Lore](../../classes/subclasses/college-of-lore.md) Bard feature [Cutting Words](../../features/passive/cutting-words.md).)
+- In most cases casting this spell causes the caster to make a verbal quip or insult the target. [These remarks](../../lists/list-of-vicious-mockery-insults.md) are fully voice acted, including for characters who do not normally have access to the spell. (These same lines are also used for the [College of Lore](../../classes/subclasses/college-of-lore.md) Bard feature [Cutting Words](../../features/passive/cutting-words.md).)
 
 - Targets hit by this spell turn to face the caster.
 
 ## Bugs
 
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition)) is removed on *any* "attack" made by the target, which includes virtually any attack or spell which targets another creature (including allies), and does not need to include an [Attack Roll](../../core-rules/attacks.md).
+- [Vicious Mockery](../../conditions/vicious-mockery-condition.md) is removed on *any* "attack" made by the target, which includes virtually any attack or spell which targets another creature (including allies), and does not need to include an [Attack Roll](../../core-rules/attacks.md).
 - Due to a coding error, neutral creatures who successfully save against Vicious Mockery are not considered to have been attacked and do not turn hostile.

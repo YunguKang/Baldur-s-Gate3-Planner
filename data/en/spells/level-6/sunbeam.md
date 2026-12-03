@@ -58,7 +58,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
@@ -66,7 +66,7 @@ Spell flags
 
 ## Condition: Blinded (Sunbeam)
 
-**[Blinded](https://bg3.wiki/wiki/Blinded_(Sunbeam))**
+**[Blinded](../../conditions/blinded-sunbeam.md)**
 
 Duration: 10 turns
 
@@ -77,7 +77,7 @@ Duration: 10 turns
 
 ## Condition: Sunbeam
 
-**[Sunbeam](https://bg3.wiki/wiki/Sunbeam_(condition))**
+**[Sunbeam](../../conditions/sunbeam-condition.md)**
 
 Duration: 10 turns
 
@@ -95,11 +95,11 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Sunbeam](https://bg3.wiki/wiki/Scroll_of_Sunbeam) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Sunbeam](../../items/consumables/scroll-of-sunbeam.md) to their spellbooks.
 
 ## Notes
 
 - This spell creates a beam of light from the caster out to a distance of 18 m (60 ft). The beam is 2.5 m (8 ft) wide.
-- A character concentrating on Sunbeam emits a 9 m (30 ft) aura of sunlight which triggers [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity). Hitting a creature with a Sunbeam does not trigger Sunlight Hypersensitivity; the aura (maintained by concentration) is what does this.
+- A character concentrating on Sunbeam emits a 9 m (30 ft) aura of sunlight which triggers [Sunlight Hypersensitivity](../../features/passive/sunlight-hypersensitivity.md). Hitting a creature with a Sunbeam does not trigger Sunlight Hypersensitivity; the aura (maintained by concentration) is what does this.
 - [Recast Sunbeam](recast-sunbeam.md) is a "granted" spell. *Granted* spells are issued to the caster after casting the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, [Recast Sunbeam](recast-sunbeam.md)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Sunbeam. In this case, it may result in an unexpectedly low spell save DC.
 - The incantation for Sunbeam is *Incendē*, the Latin command "Set on fire/inflame!"

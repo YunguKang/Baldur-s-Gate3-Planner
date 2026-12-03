@@ -56,11 +56,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Flesh to Gold: Stage 1
 
-**[Flesh to Gold: Stage 1](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_1)**
+**[Flesh to Gold: Stage 1](../../conditions/flesh-to-gold-stage-1.md)**
 
 Duration: 3 turns
 
@@ -73,17 +73,17 @@ Duration: 3 turns
 
 Granted by items:
 
-- [Signed Trade Visa](https://bg3.wiki/wiki/Signed_Trade_Visa)
+- [Signed Trade Visa](../../items/consumables/signed-trade-visa.md)
 
 ## Notes
 
-- This spell can only be cast once by consuming the [Signed Trade Visa](https://bg3.wiki/wiki/Signed_Trade_Visa). Using it might bring unexpected (run-ending) consequences if certain characters cannot die. This spell cannot be copied to a [Wizard's](../../classes/wizard.md) spellbook. However, [Flesh to Stone](flesh-to-stone.md), a functionally identical spell, can be learned by level 11 [Wizards](../../classes/wizard.md) and [Warlocks](../../classes/warlock.md).
+- This spell can only be cast once by consuming the [Signed Trade Visa](../../items/consumables/signed-trade-visa.md). Using it might bring unexpected (run-ending) consequences if certain characters cannot die. This spell cannot be copied to a [Wizard's](../../classes/wizard.md) spellbook. However, [Flesh to Stone](flesh-to-stone.md), a functionally identical spell, can be learned by level 11 [Wizards](../../classes/wizard.md) and [Warlocks](../../classes/warlock.md).
 - As with all scrolls, using this spell does not consume a spell slot when cast, only the scroll itself and an [Action](../../core-rules/resources.md).
 - The target must fail *four* [Saving Throws](../../core-rules/saving-throws.md) in total in order to turn to gold. Each turn the target fails a saving throw, it progresses to a new stage of the **Flesh to Gold** debuff, all of which are identical in effect to [Restrained](../../conditions/restrained.md):
-  - [Flesh to Gold: Stage 1](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_1): Affected entity cannot move as its body begins to turn to gold over the course of 3 turns.
-  - [Flesh to Gold: Stage 2](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_2): Affected entity cannot move as its body is turning to gold.
-  - [Flesh to Gold: Stage 3](https://bg3.wiki/wiki/Flesh_to_Gold:_Stage_3): Affected entity cannot move as its body enters the final stage of goldification.
-  - On the fourth turn, the target becomes [Turned to Gold](https://bg3.wiki/wiki/Turned_to_Gold).
+  - [Flesh to Gold: Stage 1](../../conditions/flesh-to-gold-stage-1.md): Affected entity cannot move as its body begins to turn to gold over the course of 3 turns.
+  - [Flesh to Gold: Stage 2](../../conditions/flesh-to-gold-stage-2.md): Affected entity cannot move as its body is turning to gold.
+  - [Flesh to Gold: Stage 3](../../conditions/flesh-to-gold-stage-3.md): Affected entity cannot move as its body enters the final stage of goldification.
+  - On the fourth turn, the target becomes [Turned to Gold](../../conditions/turned-to-gold.md).
 
 ## Bugs
 

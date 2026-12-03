@@ -27,13 +27,13 @@ properties:
 
 # Elemental Retort
 
-> For the passive feature/reaction that triggers this class action, see [Elemental Retort](https://bg3.wiki/wiki/Elemental_Retort_(passive_feature)).
+> For the passive feature/reaction that triggers this class action, see [Elemental Retort](../../features/passive/elemental-retort-passive-feature.md).
 
 **Elemental Retort** is a [level 5 evocation spell](../spells.md). It is unique to [Lorroakan](../../creatures/lorroakan.md), allowing him to retaliate with elemental damage siphoned from his myrmidons when attacked. Each of Lorroakan's myrmidons adds 3d8 damage to to this spell and an additional [Reaction](../../core-rules/resources.md) to cast it with. It cannot be learned by party members.
 
 ## Description
 
-When you take damage, you can retaliate, blasting your attacker with the elemental damage of each myrmidon currently [Siphoned](https://bg3.wiki/wiki/Elemental_Siphon).
+When you take damage, you can retaliate, blasting your attacker with the elemental damage of each myrmidon currently [Siphoned](../../features/passive/elemental-siphon.md).
 
 ## Properties
 
@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 

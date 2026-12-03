@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Earth Myrmidon
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Earth Myrmidon** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon an [Earth Myrmidon](https://bg3.wiki/wiki/Earth_Myrmidon).
+**Conjure Elemental: Earth Myrmidon** is a [level 6 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](../level-5/conjure-elemental.md) that allows spellcasters to summon an [Earth Myrmidon](../../creatures/earth-myrmidon.md).
 
 ## Description
 
-The myrmidon can cast [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal), [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling), and [Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)).
+The myrmidon can cast [Muck to Metal](../../features/actions/muck-to-metal.md), [Sludgy Sling](../../features/actions/sludgy-sling.md), and [Burrow](../../features/actions/burrow-earth-myrmidon.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,30 +48,30 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Earth Myrmidon
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **17** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **8** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **17** (+3) | [INT](../../core-rules/abilities/intelligence.md) **8** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 127 | 127 | 127 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 
-- **[Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) (Action)**: Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](https://bg3.wiki/wiki/Prone_(Condition)).
+- **[Grounded Thunder Strike](../../features/actions/grounded-thunder-strike.md) (Action)**: Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](../../conditions/prone.md).
 
-- **[Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling) (Action)**: Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
+- **[Sludgy Sling](../../features/actions/sludgy-sling.md) (Action)**: Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
 
-- **[Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)) (Bonus Action + Movement Speed)**: Let the ground swallow you up, only for you to re-emerge in a terrific burst of earth, damaging nearby foes.
+- **[Burrow](../../features/actions/burrow-earth-myrmidon.md) (Bonus Action + Movement Speed)**: Let the ground swallow you up, only for you to re-emerge in a terrific burst of earth, damaging nearby foes.
 
-- **[Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) (Movement Speed)**: Harden your slippery body into a substance like steel, increasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- **[Muck to Metal](../../features/actions/muck-to-metal.md) (Movement Speed)**: Harden your slippery body into a substance like steel, increasing your [Armour Class](../../core-rules/armour-class.md) by 2.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](../level-5/conjure-elemental.md)
 
 ## Notes
 
-- This spell is cast by upcasting [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) to a 6th level spell slot.
+- This spell is cast by upcasting [Conjure Elemental](../level-5/conjure-elemental.md) to a 6th level spell slot.

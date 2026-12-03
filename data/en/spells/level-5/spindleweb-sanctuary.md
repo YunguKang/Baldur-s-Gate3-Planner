@@ -29,20 +29,20 @@ properties:
 
 # Spindleweb Sanctuary
 
-**Spindleweb Sanctuary** is a [level 5 abjuration spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to ward themselves or an ally against enemy attacks and then damage enemies when it ends. It cannot be learned by party members.
+**Spindleweb Sanctuary** is a [level 5 abjuration spell](../spells.md). This spell allows spellcasters to ward themselves or an ally against enemy attacks and then damage enemies when it ends. It cannot be learned by party members.
 
 ## Description
 
-Protect yourself from attackers in the Absolute's gaze. If you attack or harm another creature, the sanctuary shatters, dealing 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) to nearby creatures.
+Protect yourself from attackers in the Absolute's gaze. If you attack or harm another creature, the sanctuary shatters, dealing 3d8 [Psychic](../../core-rules/damage-types/psychic.md) to nearby creatures.
 
 Until the affected entity attacks or harms another creature, it cannot be targeted by enemy attacks. However, it can still take damage from spells that influence a larger area.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~24**: 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) (When the sanctuary shatters)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
+- **Damage: 3~24**: 3d8 [Psychic](../../core-rules/damage-types/psychic.md) (When the sanctuary shatters)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12) (On Save: Targets still take half damage.)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
   - Pushes: 4 m (13 ft) (on failed Strength saving throw)
@@ -59,21 +59,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Spindleweb Sanctuary
 
-**[Spindleweb Sanctuary](https://bg3.wiki/wiki/Spindleweb_Sanctuary_(condition))**
+**[Spindleweb Sanctuary](../../conditions/spindleweb-sanctuary-condition.md)**
 
 Duration: 2 turns
 
-- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) to nearby creatures.
+- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. If the affected entity attacks or harms another creature, the sanctuary will shatter, dealing 3d8 [Psychic](../../core-rules/damage-types/psychic.md) to nearby creatures.
 
 ## How to learn
 
-Used by creatures: [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+Used by creatures: [Kar'niss](../../creatures/karniss.md)
 
 ## Notes
 
-- The normal [Sanctuary](https://bg3.wiki/wiki/Sanctuary) rules apply to this spell as well.
-- There are two saving throws involved in the explosion that occurs when the sanctuary breaks. First is a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Intelligence](https://bg3.wiki/wiki/Intelligence) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve the damage. Then, there is a second [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid being pushed back 4 m (13 ft). This second saving throw occurs regardless if the first saving throw was successful.
+- The normal [Sanctuary](../level-1/sanctuary.md) rules apply to this spell as well.
+- There are two saving throws involved in the explosion that occurs when the sanctuary breaks. First is a [DC](../../core-rules/dice-rolls.md) 12 [Intelligence](../../core-rules/abilities/intelligence.md) [Saving Throw](../../core-rules/saving-throws.md) to halve the damage. Then, there is a second [Spell Save DC](../../core-rules/dice-rolls.md) [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) to avoid being pushed back 4 m (13 ft). This second saving throw occurs regardless if the first saving throw was successful.

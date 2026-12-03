@@ -23,7 +23,7 @@ properties:
 
 # Careful What You Wish For
 
-**Careful What You Wish For** is a [level 4 transmutation spell](https://bg3.wiki/wiki/Spells). This spell allows [Akabi](https://bg3.wiki/wiki/Akabi) to transform a player into a cheese wheel. It cannot be learned by party members.
+**Careful What You Wish For** is a [level 4 transmutation spell](../spells.md). This spell allows [Akabi](../../creatures/akabi.md) to transform a player into a cheese wheel. It cannot be learned by party members.
 
 ## Description
 
@@ -33,10 +33,10 @@ If the cheese's hit points drop to 0, the target reverts to its original form wi
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Polymorph
 
-**[Polymorph](https://bg3.wiki/wiki/Polymorph_(condition))**
+**[Polymorph](../../conditions/polymorph-condition.md)**
 
 Duration: 20 turns
 
@@ -62,16 +62,16 @@ Duration: 20 turns
 
 ### Creature: Cheese Wheel
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** |
 |---|---|---|
 | Hit Points | Hit Points | 1 |
 | Armour Class | Armour Class | 10 |
 | Size | Size | Tiny |
 
-- **[Cheesy Smell](https://bg3.wiki/wiki/Cheesy_Smell) (Action)**: Create a cloud of gas so pungent it prevents creatures within it from taking actions.
+- **[Cheesy Smell](../level-3/cheesy-smell.md) (Action)**: Create a cloud of gas so pungent it prevents creatures within it from taking actions.
 
-- **[Jump](https://bg3.wiki/wiki/Jump) (Bonus Action + Movement Speed)**: Jump to a destination. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+- **[Jump](../../features/actions/jump.md) (Bonus Action + Movement Speed)**: Jump to a destination. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
 ## How to learn
 
-Used by creatures: [Akabi](https://bg3.wiki/wiki/Akabi)
+Used by creatures: [Akabi](../../creatures/akabi.md)

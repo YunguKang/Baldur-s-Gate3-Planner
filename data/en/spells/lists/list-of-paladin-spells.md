@@ -56,11 +56,11 @@ Paladin spells will use the caster's [Charisma](../../core-rules/abilities/chari
 | [Crusader's Mantle](../level-3/crusaders-mantle.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self<br> 9 m (30 ft) Radius | - | 1d4 [Radiant](../../core-rules/damage-types/radiant.md) |
 | [Daylight](../level-3/daylight.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Elemental Weapon](../level-3/elemental-weapon.md) | 3 |  | Action + Level 3 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Acid](https://bg3.wiki/wiki/Elemental_Weapon:_Acid) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Lightning](https://bg3.wiki/wiki/Elemental_Weapon:_Lightning) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Acid](../level-3/elemental-weapon-acid.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Cold](../level-3/elemental-weapon-cold.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Fire](../level-3/elemental-weapon-fire.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Lightning](../level-3/elemental-weapon-lightning.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Elemental Weapon: Thunder](../level-3/elemental-weapon-thunder.md) | 3 |  | Action + Level 3 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Remove Curse](../level-3/remove-curse.md) | 3 |  | Action + Level 3 Spell Slot | - | 1.5 m (5 ft) | - | - |
 | [Revivify](../level-3/revivify.md) | 3 |  | Action + Level 3 Spell Slot | - | 9 m (30 ft)<br> 9 m (30 ft) Radius | - | - |
 | [Warden of Vitality](../level-3/warden-of-vitality.md) | 3 |  | Action + Level 3 Spell Slot | 10 turns | Self | - | - |

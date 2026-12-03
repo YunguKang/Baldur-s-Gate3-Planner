@@ -42,11 +42,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Shillelagh
 
-**[Shillelagh](https://bg3.wiki/wiki/Shillelagh_(condition))**
+**[Shillelagh](../../conditions/shillelagh-condition.md)**
 
 Duration: 10 turns
 
@@ -73,6 +73,6 @@ Other ways to learn:
 - A simple [Torch](../../equipment/weapons/torch.md) is one of the strongest weapons early game, as it can be enchanted with Shillelagh for 1d8 + [Spellcasting modifier](../spells.md) [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) + 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 - [Martial Arts: Dextrous Attacks](../../features/passive/martial-arts-dextrous-attacks.md) overrides Shillelagh, causing attacks to use the Dexterity modifier even when Wisdom is higher.
 - The enchanted weapon can be unequipped, but not [thrown](../../features/actions/throw.md) or otherwise removed from the inventory.
-- The [Ironvine Shield](https://bg3.wiki/wiki/Ironvine_Shield) provides a retaliatory damage effect when the wielder is hit with a melee attack while holding a weapon that has this spell active on it.
+- The [Ironvine Shield](../../equipment/shields/ironvine-shield.md) provides a retaliatory damage effect when the wielder is hit with a melee attack while holding a weapon that has this spell active on it.
 - An [Ironwood Club](../../equipment/weapons/ironwood-club.md) deals an additional 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage through [Ironwood Harmony](../../conditions/ironwood-harmony.md) if Shillelagh is cast on it.
 - Shillelagh has the same two incantations as [Flame Blade](../level-2/flame-blade.md): **Canto Te**, Latin for *"I enchant you"*, and **Para Bellum**, Latin for *"prepare for war"*.

@@ -24,19 +24,19 @@ properties:
 
 # Contagion: Slimy Doom
 
-**Contagion: Slimy Doom** is a [level 5 necromancy spell](https://bg3.wiki/wiki/Spells). This spell is a variation of the Level 5 Necromancy Spell, [Contagion](https://bg3.wiki/wiki/Contagion). It allows spellcasters to Poison an enemy, with the possibility of the affliction progressing into a Disease which saps target's Constitution.
+**Contagion: Slimy Doom** is a [level 5 necromancy spell](../spells.md). This spell is a variation of the Level 5 Necromancy Spell, [Contagion](contagion.md). It allows spellcasters to Poison an enemy, with the possibility of the affliction progressing into a Disease which saps target's Constitution.
 
 ## Description
 
-The target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Constitution [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). Whenever they are hit, they get [Stunned](https://bg3.wiki/wiki/Stunned).
+The target receives [Disadvantage](../../core-rules/advantage.md) on Constitution [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md). Whenever they are hit, they get [Stunned](../../conditions/stunned.md).
 
-Fever squeezes huge drops of thick oily sweat from the creature's pores, impairing its [Constitution](https://bg3.wiki/wiki/Constitution).
+Fever squeezes huge drops of thick oily sweat from the creature's pores, impairing its [Constitution](../../core-rules/abilities/constitution.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**
-  - Melee Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Spell [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -51,17 +51,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Contagion Poisoned: Stage 1 (Slimy Doom)
 
-**[Contagion Poisoned: Stage 1](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_1_(Slimy_Doom))**
+**[Contagion Poisoned: Stage 1](../../conditions/contagion-poisoned-stage-1-slimy-doom.md)**
 
 Duration: 3 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).
-- Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Checks](../../core-rules/abilities.md).
+- Each turn, it must succeed on a [Saving Throw](../../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](contagion.md) that was cast.
 
 ## How to learn
 
-This spell is a variation of:<br>[Contagion](https://bg3.wiki/wiki/Contagion)
+This spell is a variation of:<br>[Contagion](contagion.md)

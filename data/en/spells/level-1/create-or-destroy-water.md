@@ -49,12 +49,12 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
 - [Create Water](create-water.md)
-- [Destroy Water](https://bg3.wiki/wiki/Destroy_Water)
+- [Destroy Water](destroy-water.md)
 
 ## How to learn
 
@@ -75,7 +75,7 @@ Granted by items:
 
 - Create water applies the [Wet](../../conditions/wet.md) condition: Vulnerability to [Cold](../../core-rules/damage-types/cold.md) and [Lightning](../../core-rules/damage-types/lightning.md) damage (double damage).
 - Lightning Spells cast on water causes the [Shocked](../../conditions/shocked.md) condition: Removing their reaction and having a chance to stun.
-- Electrified Water + a Fire Spell causes [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam), which resets the Shocked and Wet conditions.
+- Electrified Water + a Fire Spell causes [Electrified Steam](../../core-rules/surfaces/electrified-steam.md), which resets the Shocked and Wet conditions.
 - A Cold spell freezes the water/mist and creates an [Ice](../../core-rules/surfaces/ice.md) surface, causing Difficult Terrain (half Movement Speed) and may cause creatures in the area to fall [Prone](../../conditions/prone.md) unless succeeding a DEX Save. (e.g. Create Water + [Glyph of Warding](../level-3/glyph-of-warding.md)).
 - [Conjuration School](../../classes/subclasses/conjuration-school.md) [Wizards](../../classes/wizard.md) only receive the [Create Water](create-water.md) variant of the spell, which can only be cast once per [Short Rest](../../core-rules/resting.md) and does not consume a spell slot.
 - [Rain Dancer](../../equipment/weapons/rain-dancer.md) only grants the [Create Water](create-water.md) variant of the spell.

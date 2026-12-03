@@ -28,20 +28,20 @@ properties:
 
 # Life Drain (Dark Justiciar)
 
-> This article is about the Life Drain spell used by [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar). For the action used by [Wraiths](https://bg3.wiki/wiki/Wraith), see [Life Drain](https://bg3.wiki/wiki/Life_Drain).
+> This article is about the Life Drain spell used by [Dark Justiciars](../../races/dark-justiciar.md). For the action used by [Wraiths](../../races/wraith.md), see [Life Drain](../../features/actions/life-drain.md).
 
-**Life Drain** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). It cannot be learned by party members.
+**Life Drain** is a [level 4 necromancy spell](../spells.md). It cannot be learned by party members.
 
 ## Description
 
-Deals 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and reduces maximum hit points by 5. The target dies if their maximum hit points is zero.
+Deals 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage and reduces maximum hit points by 5. The target dies if their maximum hit points is zero.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14) (On Save: Target takes half damage but isn't Life Drained)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14) (On Save: Target takes half damage but isn't Life Drained)
   - Melee: 1.5 m (5 ft)
   - Recharge: Per turn
 
@@ -57,11 +57,11 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Life Drain
 
-**[Life Drain](https://bg3.wiki/wiki/Life_Drain_(condition))**
+**[Life Drain](../../conditions/life-drain-condition.md)**
 
 Duration: 4 turns
 
@@ -69,7 +69,7 @@ Duration: 4 turns
 
 ## How to learn
 
-Used by creatures: [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader), [Justiciar Crusader Nightmist](https://bg3.wiki/wiki/Justiciar_Crusader_Nightmist), and [Justiciar Crusader Owltalon](https://bg3.wiki/wiki/Justiciar_Crusader_Owltalon)
+Used by creatures: [Justiciar Crusader](../../creatures/justiciar-crusader.md), [Justiciar Crusader Nightmist](https://bg3.wiki/wiki/Justiciar_Crusader_Nightmist), and [Justiciar Crusader Owltalon](https://bg3.wiki/wiki/Justiciar_Crusader_Owltalon)
 
 ## Bugs
 

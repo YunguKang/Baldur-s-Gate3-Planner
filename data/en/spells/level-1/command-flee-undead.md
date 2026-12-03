@@ -25,7 +25,7 @@ properties:
 
 # Command: Flee (Undead)
 
-**Command: Flee** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen) and is similar to the spell [Command: Flee](https://bg3.wiki/wiki/Command:_Flee) except it applies to Undead only. It allows spellcasters to order their Undead target to flee from you.
+**Command: Flee** is a [level 1 enchantment spell](../spells.md). This spell is a variant of [Exhort the Risen](exhort-the-risen.md) and is similar to the spell [Command: Flee](command-flee.md) except it applies to Undead only. It allows spellcasters to order their Undead target to flee from you.
 
 ## Description
 
@@ -33,11 +33,11 @@ Command a creature to flee from you on its turn and do nothing else.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -51,17 +51,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Command: Flee
 
-**[Command: Flee](https://bg3.wiki/wiki/Command:_Flee_(condition))**
+**[Command: Flee](../../conditions/command-flee-condition.md)**
 
 Duration: 1 turn
 
 - Has to move as far away from the spellcaster by the fastest available means.
-- Cannot take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
+- Cannot take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen)
+This spell is a variation of:<br>[Exhort the Risen](exhort-the-risen.md)

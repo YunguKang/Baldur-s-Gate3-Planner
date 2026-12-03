@@ -26,20 +26,20 @@ properties:
 
 # Rays of Fire
 
-> For the Rays of Fire spell granted by the [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves) see [Rays of Fire (Cantrip)](https://bg3.wiki/wiki/Rays_of_Fire_(Cantrip))
+> For the Rays of Fire spell granted by the [Helldusk Gloves](../../equipment/handwear/helldusk-gloves.md) see [Rays of Fire (Cantrip)](../level-0/rays-of-fire-cantrip.md)
 
-**Rays of Fire** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). This spell allows [cambions](https://bg3.wiki/wiki/Cambion) to hurl 3 rays of fire at targets within range. The rays can all target the same creature, or they can be dispersed to different targets. It cannot be learned by party members.
+**Rays of Fire** is a [level 2 evocation spell](../spells.md). This spell allows [cambions](../../races/cambion.md) to hurl 3 rays of fire at targets within range. The rays can all target the same creature, or they can be dispersed to different targets. It cannot be learned by party members.
 
 ## Description
 
-Hurl 3 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 9~54**: 3d6 [Fire](https://bg3.wiki/wiki/Fire)+ 3d6 [Fire](https://bg3.wiki/wiki/Fire)+ 3d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 9~54**: 3d6 [Fire](../../core-rules/damage-types/fire.md)+ 3d6 [Fire](../../core-rules/damage-types/fire.md)+ 3d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -54,8 +54,8 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Cambion](https://bg3.wiki/wiki/Cambion) and [Cambion (Planar Ally)](https://bg3.wiki/wiki/Cambion_(Planar_Ally))
+Used by creatures: [Cambion](../../races/cambion.md) and [Cambion (Planar Ally)](../../creatures/cambion-planar-ally.md)

@@ -27,17 +27,17 @@ properties:
 
 > For other versions of Mapped Terror, see [Mapped Terror (disambiguation)](https://bg3.wiki/wiki/Mapped_Terror_(disambiguation)).
 
-**Mapped Terror: Disease** is a [level 4 illusion spell](https://bg3.wiki/wiki/Spells). This spell [frightens](https://bg3.wiki/wiki/Frightened) a target with the inexorable terror of disease, inflicting a vicious rotting disease upon them. It cannot be learned by party members.
+**Mapped Terror: Disease** is a [level 4 illusion spell](../spells.md). This spell [frightens](../../conditions/frightened.md) a target with the inexorable terror of disease, inflicting a vicious rotting disease upon them. It cannot be learned by party members.
 
 ## Description
 
-Exploit the target's mapped fear to [Frighten](https://bg3.wiki/wiki/Frightened) it and inflict [Flesh Rot](https://bg3.wiki/wiki/Stricken_With_Flesh_Rot) upon it.
+Exploit the target's mapped fear to [Frighten](../../conditions/frightened.md) it and inflict [Flesh Rot](../../conditions/stricken-with-flesh-rot.md) upon it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -53,34 +53,34 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## Condition: Contagion Poisoned: Stage 3 (Flesh Rot)
 
-**[Contagion Poisoned: Stage 3](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_3_(Flesh_Rot))**
+**[Contagion Poisoned: Stage 3](../../conditions/contagion-poisoned-stage-3-flesh-rot.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Checks](https://bg3.wiki/wiki/Ability_Check).
-- Each turn, it must succeed on a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](https://bg3.wiki/wiki/Contagion) that was cast.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Checks](../../core-rules/abilities.md).
+- Each turn, it must succeed on a [Saving Throw](../../core-rules/saving-throws.md), or the poison will advance in stage. On 3 successes, it recovers. On 3 failures, it contracts the disease corresponding to the variant of the spell [Contagion](../level-5/contagion.md) that was cast.
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+Used by creatures: [Viconia DeVir](../../creatures/viconia-devir.md)
 
 ## Notes
 
-- Cast by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) after using [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform) on a character who professed to fearing "Disease" during the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart).
-- Contagion Poisoned is inflicted at stage 3, and after failing a single [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), the target will be [Stricken With Flesh Rot](https://bg3.wiki/wiki/Stricken_With_Flesh_Rot). The target must succeed on 3 consecutive saving throws to remove the condition (or defeat Viconia).
+- Cast by [Viconia DeVir](../../creatures/viconia-devir.md) after using [Castigate Heartform](castigate-heartform.md) on a character who professed to fearing "Disease" during the [Mapping of the Heart](../../locations/mapping-of-the-heart.md).
+- Contagion Poisoned is inflicted at stage 3, and after failing a single [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md), the target will be [Stricken With Flesh Rot](../../conditions/stricken-with-flesh-rot.md). The target must succeed on 3 consecutive saving throws to remove the condition (or defeat Viconia).

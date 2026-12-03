@@ -23,21 +23,21 @@ properties:
 
 # Terrifying Visage
 
-> This article is about the normal version of the spell. For the version of the spell on Tactician difficulty, see [Terrifying Visage (Tactician)](https://bg3.wiki/wiki/Terrifying_Visage_(Tactician)).
+> This article is about the normal version of the spell. For the version of the spell on Tactician difficulty, see [Terrifying Visage (Tactician)](terrifying-visage-tactician.md).
 
-**Terrifying Visage** is a [level 5 spell](https://bg3.wiki/wiki/Spells). It is a spell used only by [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love). It cannot be learned by party members.
+**Terrifying Visage** is a [level 5 spell](../spells.md). It is a spell used only by [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md). It cannot be learned by party members.
 
 ## Description
 
-Accentuate your unnatural form, [Frightening](https://bg3.wiki/wiki/Frightened) nearby creatures.
+Accentuate your unnatural form, [Frightening](../../conditions/frightened.md) nearby creatures.
 
 No effect on undead.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - AoE: 10 m (33 ft) Radius
 
 ## At higher levels
@@ -52,18 +52,18 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
+Used by creatures: [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md)

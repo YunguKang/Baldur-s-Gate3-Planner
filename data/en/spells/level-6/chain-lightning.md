@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -70,14 +70,14 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Chain Lightning](https://bg3.wiki/wiki/Scroll_of_Chain_Lightning) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Chain Lightning](../../items/consumables/scroll-of-chain-lightning.md) to their spellbooks.
 
 ## Notes
 
 - Since Patch 6, Chain Lightning cannot be used with [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md). However, this restriction does not apply to the version of Chain Lightning granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md).
-- Characters under the effects of an [Elixir of Bloodlust](../../items/consumables/elixir-of-bloodlust.md) can use this spell to gain an additional action point by targeting the spell at an object. When the object "dies" and a living creature is then hit by the same effect, the game gives the caster an additional action for killing an enemy, as per the Elixir. This also works with [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets).
+- Characters under the effects of an [Elixir of Bloodlust](../../items/consumables/elixir-of-bloodlust.md) can use this spell to gain an additional action point by targeting the spell at an object. When the object "dies" and a living creature is then hit by the same effect, the game gives the caster an additional action for killing an enemy, as per the Elixir. This also works with [Arrow of Many Targets](../../items/consumables/arrow-of-many-targets.md).
 - The DC of the saving throw to reduce damage from the lightning chains uses the spellcasting modifier of the most recently acquired spellcasting class, rather than the spellcasting modifier that was used for the initial casting of Chain Lightning.
 
 ## Bugs
 
-- This spell lacks an [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) [spell flag](https://bg3.wiki/wiki/Spell_flags), and as such is able to target creatures affected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)).
+- This spell lacks an [IsHarmful](../technical/isharmful-spell-flag.md) [spell flag](../technical/spell-flags.md), and as such is able to target creatures affected by [Sanctuary](../../conditions/sanctuary-condition.md).

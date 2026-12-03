@@ -33,7 +33,7 @@ properties:
 
 ## Description
 
-[Confuse](https://bg3.wiki/wiki/Confused) a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor.
+[Confuse](../../conditions/confused.md) a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor.
 
 ## Properties
 
@@ -57,17 +57,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Confused
 
-**[Confused](https://bg3.wiki/wiki/Confused)**
+**[Confused](../../conditions/confused.md)**
 
 Duration: 3 turns
 
 [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## How to learn
 
@@ -82,12 +82,12 @@ Granted by items:
 Other ways to learn:
 
 - Granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Dreadful Word](../../features/passive/dreadful-word.md) at level 7+.
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Confusion](https://bg3.wiki/wiki/Scroll_of_Confusion) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Confusion](../../items/consumables/scroll-of-confusion.md) to their spellbooks.
 
 ## Notes
 
-- At the start of each turn, affected creatures make a saving throw to remove [Confused](https://bg3.wiki/wiki/Confused). If the target fails, it makes another hidden, unmodifiable d20 roll to determine the effect of Confused for that turn.
-  - On a 10 or lower, the target is inflicted with [Confused Stupor](https://bg3.wiki/wiki/Confused_Stupor) which stuns it for the duration of its turn.
+- At the start of each turn, affected creatures make a saving throw to remove [Confused](../../conditions/confused.md). If the target fails, it makes another hidden, unmodifiable d20 roll to determine the effect of Confused for that turn.
+  - On a 10 or lower, the target is inflicted with [Confused Stupor](../../conditions/confused-stupor.md) which stuns it for the duration of its turn.
   - On an 11 or higher, the target takes its turn, but with its decision making driven by the madness AI archetype. This AI essentially chooses a random target (friend or foe) to attack, ignoring all factors that smarter NPCs consider like the target's AC, whether it is [concentrating](https://bg3.wiki/wiki/Concentrating), etc. It also heavily deprioritises using control abilities like [Hold Person](../level-2/hold-person.md) in favour of simple attacks or damaging spells.[*verify*]
   - There is no distinct "wander around aimlessly" outcome that the spell description alludes to.
 - The incantation for Confusion is **Demento Te**, Latin for *"I madden you"*.

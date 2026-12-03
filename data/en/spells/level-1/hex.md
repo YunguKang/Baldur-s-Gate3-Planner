@@ -33,7 +33,7 @@ properties:
 
 Make your attacks deal an additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage to the target and give it [Disadvantage](../../core-rules/advantage.md) on an [Ability](../../core-rules/abilities.md) of your choosing.
 
-If the target dies before the spell ends, you can [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex) to a new creature without expending a [Spell Slot](../spells.md).
+If the target dies before the spell ends, you can [Reapply Hex](../../features/actions/reapply-hex.md) to a new creature without expending a [Spell Slot](../spells.md).
 
 ## Properties
 
@@ -55,20 +55,20 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Hex (Strength)](https://bg3.wiki/wiki/Hex_(Strength))
-- [Hex (Dexterity)](https://bg3.wiki/wiki/Hex_(Dexterity))
-- [Hex (Constitution)](https://bg3.wiki/wiki/Hex_(Constitution))
-- [Hex (Intelligence)](https://bg3.wiki/wiki/Hex_(Intelligence))
-- [Hex (Wisdom)](https://bg3.wiki/wiki/Hex_(Wisdom))
-- [Hex (Charisma)](https://bg3.wiki/wiki/Hex_(Charisma))
+- [Hex (Strength)](hex-strength.md)
+- [Hex (Dexterity)](hex-dexterity.md)
+- [Hex (Constitution)](hex-constitution.md)
+- [Hex (Intelligence)](hex-intelligence.md)
+- [Hex (Wisdom)](hex-wisdom.md)
+- [Hex (Charisma)](hex-charisma.md)
 
 ## Condition: Reapply Hex
 
-**[Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex_(condition))**
+**[Reapply Hex](../../conditions/reapply-hex-condition.md)**
 
 - Can cast Hex without expending a new [spell slot](../spells.md).
 
@@ -85,7 +85,7 @@ Granted by feats: [Magic Initiate: Warlock](../../features/passive/magic-initiat
 ## Notes
 
 - "Disadvantage on an Ability of your choosing" only applies to chosen [*Checks*](../../core-rules/dice-rolls.md), not *all rolls* utilising that [Ability](../../core-rules/abilities.md): the target still rolls normally on [Saving Throws](../../core-rules/saving-throws.md) and [Attack Rolls](../../core-rules/attacks.md).
-- If the target dies or is knocked out before spell's duration ends, gain [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex). While in this state, a glowing shattered crystal appears above the caster's head.
+- If the target dies or is knocked out before spell's duration ends, gain [Reapply Hex](../../features/actions/reapply-hex.md). While in this state, a glowing shattered crystal appears above the caster's head.
 - Hex damage can be applied multiple times to apply with multiple successful [Attack Rolls](../../core-rules/attacks.md), *as long as the attack is made by the originating warlock caster*. Example scenarios:
   - A Warlock hits the target with a melee or ranged weapon attack: additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md).
   - A Level 1 Warlock casts [Eldritch Blast](../level-0/eldritch-blast.md) and hits the target: additional 1d6 [Necrotic](../../core-rules/damage-types/necrotic.md).

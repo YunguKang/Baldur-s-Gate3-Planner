@@ -26,7 +26,7 @@ properties:
 
 # Mind Mastery
 
-**Mind Mastery** is a [level 3 enchantment spell](https://bg3.wiki/wiki/Spells). It forces a creature to make an attack against an ally. It cannot be learned by party members.
+**Mind Mastery** is a [level 3 enchantment spell](../spells.md). It forces a creature to make an attack against an ally. It cannot be learned by party members.
 
 ## Description
 
@@ -34,12 +34,12 @@ Cause an enemy to make a weapon attack against one of its allies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -53,15 +53,15 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## Condition: Mind Mastery
 
-**[Mind Mastery](https://bg3.wiki/wiki/Mind_Mastery_(condition))**
+**[Mind Mastery](../../conditions/mind-mastery-condition.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - Forced to make a weapon attack against one of its allies by a duergar mind master.
 - Ends after the attack, or when hit.

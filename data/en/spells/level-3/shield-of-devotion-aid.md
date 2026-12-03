@@ -25,19 +25,19 @@ properties:
 
 # Shield of Devotion: Aid
 
-**Shield of Devotion: Aid** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Aid](https://bg3.wiki/wiki/Aid) and allows a [Shield of Devotion's](https://bg3.wiki/wiki/Shield_of_Devotion) wearer to heal themselves for 10 [Hit Points](https://bg3.wiki/wiki/Hit_points) and increase their hit points for the same amount.
+**Shield of Devotion: Aid** is a [level 3 abjuration spell](../spells.md). This spell is a variant of [Aid](../level-2/aid.md) and allows a [Shield of Devotion's](../../equipment/shields/shield-of-devotion.md) wearer to heal themselves for 10 [Hit Points](../../core-rules/hit-points.md) and increase their hit points for the same amount.
 
 ## Description
 
-Heal yourself and increase your hit point maximum by 10 [hit points](https://bg3.wiki/wiki/Hit_points).
+Heal yourself and increase your hit point maximum by 10 [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Healing: 10**: 10 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Healing: 10**: 10 [Healing](../../core-rules/healing.md)
 - **Details**
   - Range: Self
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -51,19 +51,19 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Aid
 
-**[Aid](https://bg3.wiki/wiki/Aid_(condition))**
+**[Aid](../../conditions/aid-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Hit point maximum increased by 5 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-- Hit point maximum increases by a further 5 [Hit Points](https://bg3.wiki/wiki/Hit_points) for every [Spell Slot Level](https://bg3.wiki/wiki/Spells#Spell_Slot_Levels) above 2 used.
+- Hit point maximum increased by 5 [Hit Points](../../core-rules/hit-points.md).
+- Hit point maximum increases by a further 5 [Hit Points](../../core-rules/hit-points.md) for every [Spell Slot Level](../spells.md) above 2 used.
 
 ## How to learn
 
 Granted by items:
 
-- [Shield of Devotion](https://bg3.wiki/wiki/Shield_of_Devotion) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Shield of Devotion](../../equipment/shields/shield-of-devotion.md) (Recharge: [Long rest](../../core-rules/resting.md))

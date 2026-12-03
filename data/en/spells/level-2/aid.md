@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Aid
 
@@ -70,7 +70,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Aid](https://bg3.wiki/wiki/Scroll_of_Aid) to their spellbooks.
+- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Aid](../../items/consumables/scroll-of-aid.md) to their spellbooks.
 
 ## Notes
 
@@ -81,11 +81,11 @@ Other ways to learn:
   - Furthermore, this spell's bonus to maximum hit points stacks with those from other distinct and separate sources, such as [Heroes' Feast](../level-6/heroes-feast.md).
 - Alternate versions granted by items:
   - [Khalid's Gift: Aid](../level-3/khalids-gift-aid.md) from [Khalid's Gift](../../equipment/amulets/khalids-gift.md) and equivalent to Aid at 3rd level (Recharge: [Long rest](../../core-rules/resting.md))
-  - [Shield of Devotion: Aid](https://bg3.wiki/wiki/Shield_of_Devotion:_Aid) from [Shield of Devotion](https://bg3.wiki/wiki/Shield_of_Devotion) and equivalent to Aid at 3rd level (Recharge: [Long rest](../../core-rules/resting.md))
+  - [Shield of Devotion: Aid](../level-3/shield-of-devotion-aid.md) from [Shield of Devotion](../../equipment/shields/shield-of-devotion.md) and equivalent to Aid at 3rd level (Recharge: [Long rest](../../core-rules/resting.md))
   - [Absolute's Talisman: Aid](absolutes-talisman-aid.md) from [Absolute's Talisman](../../equipment/amulets/absolutes-talisman.md) and equivalent to Aid at 2nd level (Recharge: [Long rest](../../core-rules/resting.md))
 - When granted from an item, it only affects the wearer.
 - This is the only healing spell available to player characters that affects [Undead](../../lists/list-of-creature-types.md) and [Constructs](../../lists/list-of-creature-types.md).
-- If cast by a [Paladin](../../classes/paladin.md) or [Cleric](../../classes/cleric.md) (non-Life Domain), this spell must remain [Prepared](../spells.md); removing Aid from the caster's Prepared Spells removes the buff from all party members whom the caster applied Aid to, reverting their Maximum HP to its normal amount. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_Aid), the caster need not keep this spell Prepared to maintain the buff.
+- If cast by a [Paladin](../../classes/paladin.md) or [Cleric](../../classes/cleric.md) (non-Life Domain), this spell must remain [Prepared](../spells.md); removing Aid from the caster's Prepared Spells removes the buff from all party members whom the caster applied Aid to, reverting their Maximum HP to its normal amount. If applied by using a [scroll](../../items/consumables/scroll-of-aid.md), the caster need not keep this spell Prepared to maintain the buff.
 - Multiple casts of Aid do not stack; the most recently cast instance takes precedence.
 - Despite the tool tip saying the spell heals the caster and their allies, the spell does not benefit from or trigger any items or class features that boost or interact with healing, such as [Disciple of Life](../../features/passive/disciple-of-life.md) or [Ring of Salving](../../equipment/rings/ring-of-salving.md), unless the target is at 0 HP.
 - The incantations for Aid are **Vita Excolatur** (*"Life is elevated"*) and **Dum Vita Est Spes Est** (*"Where there is life, there is hope"*).

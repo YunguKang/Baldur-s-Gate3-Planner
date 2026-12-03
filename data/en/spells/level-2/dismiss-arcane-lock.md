@@ -19,11 +19,11 @@ properties:
 
 # Dismiss Arcane Lock
 
-**Dismiss Arcane Lock** is a [level 2 abjuration spell](https://bg3.wiki/wiki/Spells). This spell allows the caster to end their Arcane Lock.
+**Dismiss Arcane Lock** is a [level 2 abjuration spell](../spells.md). This spell allows the caster to end their Arcane Lock.
 
 ## Description
 
-Remove your [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock) from a door or container.
+Remove your [Arcane Lock](arcane-lock.md) from a door or container.
 
 ## Properties
 
@@ -41,10 +41,10 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetTerrain, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+CannotTargetCharacter, CannotTargetTerrain, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock)
+- [Arcane Lock](arcane-lock.md)

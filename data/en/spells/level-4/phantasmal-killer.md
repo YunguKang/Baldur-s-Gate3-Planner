@@ -57,11 +57,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Phantasmal Killer
 
-**[Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition))**
+**[Phantasmal Killer](../../conditions/phantasmal-killer-condition.md)**
 
 Duration: 10 turns
 
@@ -79,12 +79,12 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Phantasmal Killer](https://bg3.wiki/wiki/Scroll_of_Phantasmal_Killer) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Phantasmal Killer](../../items/consumables/scroll-of-phantasmal-killer.md) to their spellbooks.
 
 ## Notes
 
-- This ability is not affected by effects providing [Advantage](../../core-rules/advantage.md) or [Disadvantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This ability is not affected by effects providing [Advantage](../../core-rules/advantage.md) or [Disadvantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md).
 
 ## Bugs
 
-- The game-internal effect that applies the damage from Phantasmal Killer lacks the [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) flag, although the spell itself has it. This means, for example, that the recurring damage does not break the [Charmed](../../conditions/charmed.md) condition. One can cast Phantasmal Killer on a creature, then charm it, to keep it charmed while taking damage.
+- The game-internal effect that applies the damage from Phantasmal Killer lacks the [IsHarmful](../technical/isharmful-spell-flag.md) flag, although the spell itself has it. This means, for example, that the recurring damage does not break the [Charmed](../../conditions/charmed.md) condition. One can cast Phantasmal Killer on a creature, then charm it, to keep it charmed while taking damage.

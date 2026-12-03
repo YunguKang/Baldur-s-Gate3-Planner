@@ -28,21 +28,21 @@ properties:
 
 # Glyph of Warding: Detonation
 
-**Glyph of Warding: Detonation** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 3 Abjuration Spell, [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding). It allows spellcasters to inscribe a ward which explodes and pushes every creature back when triggered.
+**Glyph of Warding: Detonation** is a [level 3 abjuration spell](../spells.md). This spell is a variant of the Level 3 Abjuration Spell, [Glyph of Warding](glyph-of-warding.md). It allows spellcasters to inscribe a ward which explodes and pushes every creature back when triggered.
 
 ## Description
 
-The glyph emits a gust of wind that pushes back everyone within range when stepped on by an enemy. Any creatures within the area of effect that fail the [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) will be pushed back.
+The glyph emits a gust of wind that pushes back everyone within range when stepped on by an enemy. Any creatures within the area of effect that fail the [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) will be pushed back.
 
-The glyph will last until triggered, or until a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The glyph will last until triggered, or until a [Long Rest](../../core-rules/resting.md).
 
 Only one glyph can be active at a time.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Spell is negated)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Spell is negated)
   - Range: 9 m (30 ft)
   - AoE: 4 m (13 ft) Radius
   - Pushes: 6 m (20 ft) (from AoE centre)
@@ -63,12 +63,12 @@ Triggered effect
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [IsTrap](../technical/istrap-spell-flag.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding)
+This spell is a variation of:<br>[Glyph of Warding](glyph-of-warding.md)
 
 ## Notes
 
-- For other notes about the spell, see [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding).
+- For other notes about the spell, see [Glyph of Warding](glyph-of-warding.md).

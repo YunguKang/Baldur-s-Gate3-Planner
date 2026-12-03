@@ -21,17 +21,17 @@ properties:
 
 # Strengthened Shillelagh
 
-**Strengthened Shillelagh** is a [cantrip (Transmutation)](https://bg3.wiki/wiki/Spells). It imbues the caster's weapon with nature power. It cannot be learned by party members.
+**Strengthened Shillelagh** is a [cantrip (Transmutation)](../spells.md). It imbues the caster's weapon with nature power. It cannot be learned by party members.
 
 ## Description
 
-Your [staff](https://bg3.wiki/wiki/Quarterstaff) or [club](https://bg3.wiki/wiki/Club) becomes magical: it deals 4d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and uses your [Spellcasting Ability](https://bg3.wiki/wiki/Ability_Score_Modifier) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Your [staff](../../equipment/weapons/quarterstaff.md) or [club](../../equipment/weapons/club.md) becomes magical: it deals 4d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../../core-rules/abilities.md) for [Attack Rolls](../../core-rules/attacks.md).
 
 Quarterstaff or Club Required.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -42,17 +42,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Shillelagh (Strengthened)
 
-**[Shillelagh](https://bg3.wiki/wiki/Shillelagh_(Strengthened))**
+**[Shillelagh](../../conditions/shillelagh-strengthened.md)**
 
 Duration: 10 turns
 
-- Creature's weapon is magical and deals 4d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) use the wielder's [Spellcasting Ability Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier).
-- This condition is only available to the summoned [Dryad](https://bg3.wiki/wiki/Dryad)
+- Creature's weapon is magical and deals 4d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage. [Attack Rolls](../../core-rules/attacks.md) use the wielder's [Spellcasting Ability Modifier](../../core-rules/abilities.md).
+- This condition is only available to the summoned [Dryad](../../creatures/dryad.md)
 
 ## How to learn
 
-Used by creatures: [Dryad](https://bg3.wiki/wiki/Dryad)
+Used by creatures: [Dryad](../../creatures/dryad.md)

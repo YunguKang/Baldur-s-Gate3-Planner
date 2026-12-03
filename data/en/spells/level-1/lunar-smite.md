@@ -28,11 +28,11 @@ properties:
 
 # Lunar Smite
 
-**Lunar Smite** is a [level 1 evocation spell](../spells.md). It is only available to [Dame Aylin](../../creatures/aylin.md) and the [Moonlight Slivers](../../creatures/moonlight-sliver.md), which deals radiant damage on-top of weapon damage, and inflicts [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)). It cannot be learned by party members.
+**Lunar Smite** is a [level 1 evocation spell](../spells.md). It is only available to [Dame Aylin](../../creatures/aylin.md) and the [Moonlight Slivers](../../creatures/moonlight-sliver.md), which deals radiant damage on-top of weapon damage, and inflicts [Holy Fire](../../conditions/holy-fire-condition.md). It cannot be learned by party members.
 
 ## Description
 
-Engulf your weapon in Selûne's light, dealing an additional 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage and inflicting [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) on a hit.
+Engulf your weapon in Selûne's light, dealing an additional 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage and inflicting [Holy Fire](../../conditions/holy-fire-condition.md) on a hit.
 
 ## Properties
 
@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Holy Fire
 
-**[Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition))**
+**[Holy Fire](../../conditions/holy-fire-condition.md)**
 
 Duration: 2 turns
 

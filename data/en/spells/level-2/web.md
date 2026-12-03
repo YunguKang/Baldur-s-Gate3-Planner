@@ -28,7 +28,7 @@ properties:
 
 # Web
 
-> This article is about the spell. For other uses, see [Web (disambiguation)](https://bg3.wiki/wiki/Web_(disambiguation)).
+> This article is about the spell. For other uses, see [Web (disambiguation)](../../disambiguation/web-disambiguation.md).
 
 **Web** is a [level 2 conjuration spell](../spells.md). It allows spellcasters to conjure a mass of sticky and flammable web at an area within range. Creatures moving or entering this area have their speed halved and can become caught in the web.
 
@@ -60,11 +60,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Web
 
-**[Web](../../core-rules/surfaces/web-surface.md)**Duration: 10 turnsAoE: 4 m (13 ft) Radius Difficult terrain - [Movement Speed](../../core-rules/resources.md) is halved. Can Enweb creatures. Prevents Falling damage. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Enwebbed **[Enwebbed](../../conditions/enwebbed.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are rolled with [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Web **[Difficult Terrain: Web](https://bg3.wiki/wiki/Difficult_Terrain:_Web)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
+**[Web](../../core-rules/surfaces/web-surface.md)**Duration: 10 turnsAoE: 4 m (13 ft) Radius Difficult terrain - [Movement Speed](../../core-rules/resources.md) is halved. Can Enweb creatures. Prevents Falling damage. Flammable. Type: [Surface](../../core-rules/areas.md) Condition: Enwebbed **[Enwebbed](../../conditions/enwebbed.md)**Duration: 1 turn[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Cannot move.<br>• [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) are rolled with [Disadvantage](../../core-rules/advantage.md). Condition: Difficult Terrain: Web **[Difficult Terrain: Web](../../conditions/difficult-terrain-web.md)**Duration: Whilst on surface • [Movement speed](../../core-rules/resources.md) halved.
 
 ## How to learn
 
@@ -78,7 +78,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Web](https://bg3.wiki/wiki/Scroll_of_Web) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Web](../../items/consumables/scroll-of-web.md) to their spellbooks.
 
 ## Notes
 

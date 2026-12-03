@@ -28,26 +28,26 @@ properties:
 
 # Chromatic Orb: Fire
 
-> For the monk version, see [Sphere of Elemental Balance: Fire](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Fire)
+> For the monk version, see [Sphere of Elemental Balance: Fire](../../features/actions/sphere-of-elemental-balance-fire.md)
 
-**Chromatic Orb: Fire** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb). It allows spellcasters to hurl a ball of fire, dealing Fire damage and creating a Fire Surface.
+**Chromatic Orb: Fire** is a [level 1 evocation spell](../spells.md). This spell is a variant of [Chromatic Orb](chromatic-orb.md). It allows spellcasters to hurl a ball of fire, dealing Fire damage and creating a Fire Surface.
 
 ## Description
 
-Hurl a sphere of energy that deals 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage and creates a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface.
+Hurl a sphere of energy that deals 2d8 [Fire](../../core-rules/damage-types/fire.md) damage and creates a [Fire](../../core-rules/surfaces/fire-surface.md) surface.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Creates Area: Fire
 
 ## At higher levels
 
-- [Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage for each spell slot level above 1st.
+- [Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Fire](../../core-rules/damage-types/fire.md) damage for each spell slot level above 1st.
 
 ## Technical details
 
@@ -57,12 +57,12 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Fire
 
-**[Fire](https://bg3.wiki/wiki/Fire_(surface))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Deals 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Burning **[Burning](https://bg3.wiki/wiki/Burning)**Duration: 1 turn • Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Fire](../../core-rules/surfaces/fire-surface.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Deals 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Burning **[Burning](../../conditions/burning.md)**Duration: 1 turn • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-This spell is a variation of:<br>[Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
+This spell is a variation of:<br>[Chromatic Orb](chromatic-orb.md)

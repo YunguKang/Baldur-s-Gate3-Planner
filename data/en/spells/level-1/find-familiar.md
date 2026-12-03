@@ -25,7 +25,7 @@ properties:
 
 # Find Familiar
 
-> See also: [List of summoned familiars](https://bg3.wiki/wiki/List_of_summoned_familiars)
+> See also: [List of summoned familiars](../../lists/list-of-summoned-familiars.md)
 
 **Find Familiar** is a [level 1 conjuration spell](../spells.md). It allows spellcasters to conjure a fey familiar that can aid them in combat and world exploration.
 
@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -69,7 +69,7 @@ Granted by features:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Find Familiar](https://bg3.wiki/wiki/Scroll_of_Find_Familiar) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Find Familiar](../../items/consumables/scroll-of-find-familiar.md) is unobtainable without third party tools.
 
 ## Notes
 
@@ -77,24 +77,24 @@ Other ways to learn:
 - [Find Familiar: Cheeky Quasit](find-familiar-cheeky-quasit.md) and the version of Find Familiar granted from the [Ritual Caster](../../feats/feats.md) feat have separate once per short rest limitations. A character who knows multiple versions of these spells can summon familiars multiple times (once for each version known) without short resting, though they are still limited to one active familiar at a time.
 - Familiars are automatically dismissed when the caster leaves the active party.
 - When cast by a Wizard, a conjured familiar persists if the caster unprepares the spell and unlike most summons, persists even after a long rest.
-- All versions and variants of the Find Familiar spell are mutually exclusive; a character can only have one familiar summoned by any Find Familiar spell at a time, including special summons like [Shovel](find-familiar-cheeky-quasit.md) and [Scratch](find-familiar-scratch.md), the [Raven Gloves](https://bg3.wiki/wiki/Raven_Gloves) spell [Summon Quothe the Raven](../level-3/summon-quothe-the-raven.md), and the additional options granted to a [Warlock](../../classes/warlock.md) with [Pact of the Chain](../../features/passive/pact-of-the-chain.md). However, this does *not* include [Us](https://bg3.wiki/wiki/Conjure_Us), as it does not count as a Find Familiar variant. Casting another version of the spell dismisses any currently summoned familiar.
+- All versions and variants of the Find Familiar spell are mutually exclusive; a character can only have one familiar summoned by any Find Familiar spell at a time, including special summons like [Shovel](find-familiar-cheeky-quasit.md) and [Scratch](find-familiar-scratch.md), the [Raven Gloves](../../equipment/handwear/raven-gloves.md) spell [Summon Quothe the Raven](../level-3/summon-quothe-the-raven.md), and the additional options granted to a [Warlock](../../classes/warlock.md) with [Pact of the Chain](../../features/passive/pact-of-the-chain.md). However, this does *not* include [Us](../level-0/conjure-us.md), as it does not count as a Find Familiar variant. Casting another version of the spell dismisses any currently summoned familiar.
 - The [Beast Master](../../classes/subclasses/beast-master.md) Ranger feature [Summon Companion](../../features/actions/rangers-companion.md) is separate to Find Familiar, and may also be active at the same time.
 - Familiars can drink elixirs and potions by having someone else place elixirs/potions out of their inventory and then have the familiar drink it from the ground by right-clicking them, or by drinking it directly from a companion's inventory as long as the elixir/potion is not inside a container.
 - Even though familiars can drink elixirs, increasing their [Strength](../../core-rules/abilities/strength.md) serves no purpose outside of increasing jump distance, as their attacks *always* use [Dexterity](../../core-rules/abilities/dexterity.md).
 - The raven is the only standard familiar given a specific name: "Quothe". This is a [reference](https://bg3.wiki/wiki/Cultural_References) to Edgar Allen Poe's poem "The Raven", and probably also the raven Quoth who appears in Terry Pratchett's Discworld novels (himself a reference to "The Raven").
 - Familiars cannot interact with the environment except to examine and attack. Notably, unlike [Mage Hand](../level-0/mage-hand.md), they cannot be used to explore burrows or press buttons (though many of the buttons and levers can still be triggered if the Familiar Attacks them). Familiars can drag objects. This includes placing objects onto vents or moving objects off of traps.
-- The incantation for standard Find Familiar variants is **Ex Textura**, Latin for *"Out of the weave"*, while that of [Find Familiar: Boo](https://bg3.wiki/wiki/Find_Familiar:_Boo) is **Invoco Te**, Latin for *"I call you"*.
+- The incantation for standard Find Familiar variants is **Ex Textura**, Latin for *"Out of the weave"*, while that of [Find Familiar: Boo](find-familiar-boo.md) is **Invoco Te**, Latin for *"I call you"*.
 
 ## Variants
 
 Select variant:
 
-- [Find Familiar: Cat](https://bg3.wiki/wiki/Find_Familiar:_Cat)
-- [Find Familiar: Crab](https://bg3.wiki/wiki/Find_Familiar:_Crab)
-- [Find Familiar: Frog](https://bg3.wiki/wiki/Find_Familiar:_Frog)
-- [Find Familiar: Rat](https://bg3.wiki/wiki/Find_Familiar:_Rat)
-- [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven)
-- [Find Familiar: Spider](https://bg3.wiki/wiki/Find_Familiar:_Spider)
+- [Find Familiar: Cat](find-familiar-cat.md)
+- [Find Familiar: Crab](find-familiar-crab.md)
+- [Find Familiar: Frog](find-familiar-frog.md)
+- [Find Familiar: Rat](find-familiar-rat.md)
+- [Find Familiar: Raven](find-familiar-raven.md)
+- [Find Familiar: Spider](find-familiar-spider.md)
 
 Variants exclusive to [Pact of the Chain](../../features/passive/pact-of-the-chain.md):
 
@@ -103,6 +103,6 @@ Variants exclusive to [Pact of the Chain](../../features/passive/pact-of-the-cha
 
 Special separate variants of this spell that can only summon one specific creature:
 
-- [Find Familiar: Boo](https://bg3.wiki/wiki/Find_Familiar:_Boo) ([Minsc](../../creatures/minsc.md) only)
+- [Find Familiar: Boo](find-familiar-boo.md) ([Minsc](../../creatures/minsc.md) only)
 - [Find Familiar: Cheeky Quasit](find-familiar-cheeky-quasit.md) (Obtainable in the [Apothecary's Cellar](../../locations/apothecarys-cellar.md)}
 - [Find Familiar: Scratch](find-familiar-scratch.md) (If [Scratch](../../creatures/scratch.md) is in the [camp](../../characters/camp-followers.md) and [Scratch's Ball](../../items/other/scratchs-ball.md) is in possession)

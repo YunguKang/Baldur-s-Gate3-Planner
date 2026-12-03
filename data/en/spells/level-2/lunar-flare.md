@@ -28,18 +28,18 @@ properties:
 
 # Lunar Flare
 
-**Lunar Flare** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). This spell is available to [Dame Aylin](https://bg3.wiki/wiki/Dame_Aylin), and hits enemies with radiant bolt that deals [Radiant](https://bg3.wiki/wiki/Radiant) damage, [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)), and grants [Advantage](https://bg3.wiki/wiki/Advantage) to [Attack Roll](https://bg3.wiki/wiki/Attack_Rolls) made against them. It cannot be learned by party members.
+**Lunar Flare** is a [level 2 evocation spell](../spells.md). This spell is available to [Dame Aylin](../../creatures/aylin.md), and hits enemies with radiant bolt that deals [Radiant](../../core-rules/damage-types/radiant.md) damage, [Holy Fire](../../conditions/holy-fire-condition.md), and grants [Advantage](../../core-rules/advantage.md) to [Attack Roll](../../core-rules/attacks.md) made against them. It cannot be learned by party members.
 
 ## Description
 
-Fire a mote of moonlight that spills roiling [Holy Fire](https://bg3.wiki/wiki/Holy_Fire) in a 2 m (7 ft) radius where it impacts.
+Fire a mote of moonlight that spills roiling [Holy Fire](../../core-rules/surfaces/holy-fire.md) in a 2 m (7 ft) radius where it impacts.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 5~30**: 5d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 5~30**: 5d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Creates Area: Holy Fire
 
@@ -55,17 +55,17 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Holy Fire
 
-**[Holy Fire](https://bg3.wiki/wiki/Holy_Fire)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Deals 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Holy Fire **[Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition))**Duration: Whilst on surface • Takes 1~4 [Radiant](https://bg3.wiki/wiki/Radiant) damage per turn.
+**[Holy Fire](../../core-rules/surfaces/holy-fire.md)**Duration: 3 turnsAoE: 2 m (7 ft) Radius Deals 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage per turn. Type: [Surface](../../core-rules/areas.md) Condition: Holy Fire **[Holy Fire](../../conditions/holy-fire-condition.md)**Duration: Whilst on surface • Takes 1~4 [Radiant](../../core-rules/damage-types/radiant.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Dame Aylin](https://bg3.wiki/wiki/Dame_Aylin)
+Used by creatures: [Dame Aylin](../../creatures/aylin.md)
 
 ## Bugs
 
 - The tooltip reads that this is a level one evocation spell requiring a level two spell slot.
-- The tooltip incorrectly states that two turns of [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt_(condition)) are applied.
+- The tooltip incorrectly states that two turns of [Guiding Bolt](../../conditions/guiding-bolt-condition.md) are applied.

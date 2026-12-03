@@ -27,9 +27,9 @@ properties:
 
 # Karsite Grip
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Karsite Grip** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). This spell, cast once per round by the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) on [Honour Mode](https://bg3.wiki/wiki/Honour_Mode), fires a deadly and disoriented force beam between up to four targets. It cannot be learned by party members.
+**Karsite Grip** is a [level 6 evocation spell](../spells.md). This spell, cast once per round by the [Crown of Karsus](../../items/other/crown-of-karsus.md) on [Honour Mode](../../core-rules/difficulty.md), fires a deadly and disoriented force beam between up to four targets. It cannot be learned by party members.
 
 ## Description
 
@@ -37,10 +37,10 @@ Crush a creature's being with pure Netherese energy that can fork across to thre
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 8~64**: 8d8 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 8~64**: 8d8 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 20) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 20) (On Save: Targets still take half damage.)
   - Range: 60 m (200 ft)
 
 ## At higher levels
@@ -55,30 +55,30 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), ImmediateCast, [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), RangeIgnoreBlindness
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [IgnoreVisionBlock](../technical/ignorevisionblock-spell-flag.md), ImmediateCast, [IsSpell](../technical/isspell-spell-flag.md), RangeIgnoreBlindness
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 20)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 20)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](../../features/actions/help.md) this creature.
 
 ## Condition: Weak Grip
 
-**[Weak Grip](https://bg3.wiki/wiki/Weak_Grip)**
+**[Weak Grip](../../conditions/weak-grip.md)**
 
 Duration: 1 turn
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 20)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 20)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Strength](https://bg3.wiki/wiki/Strength) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) and [Strength](../../core-rules/abilities/strength.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Removed if an ally [Helps](../../features/actions/help.md) this creature.
 
 ## How to learn
 
-Used by creatures: [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus)
+Used by creatures: [Crown of Karsus](../../items/other/crown-of-karsus.md)

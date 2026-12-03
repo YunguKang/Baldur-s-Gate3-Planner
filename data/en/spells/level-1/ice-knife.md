@@ -114,7 +114,7 @@ NPC-only variant used by Invokers of Bhaal
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Ice
 
@@ -138,11 +138,11 @@ Granted by features:
 Granted by items:
 
 - [Frost Prince](../../equipment/amulets/frost-prince.md) (Recharge: [Long rest](../../core-rules/resting.md))
-- [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Snow-Dusted Monastery Gloves](../../equipment/handwear/snow-dusted-monastery-gloves.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Ice Knife](https://bg3.wiki/wiki/Scroll_of_Ice_Knife) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Ice Knife](../../items/consumables/scroll-of-ice-knife.md) to their spellbooks.
 
 ## Notes
 

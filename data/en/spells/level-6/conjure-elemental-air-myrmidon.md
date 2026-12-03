@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Air Myrmidon
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Air Myrmidon** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon an [Air Myrmidon](https://bg3.wiki/wiki/Air_Myrmidon).
+**Conjure Elemental: Air Myrmidon** is a [level 6 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](../level-5/conjure-elemental.md) that allows spellcasters to summon an [Air Myrmidon](../../creatures/air-myrmidon.md).
 
 ## Description
 
-The myrmidon can cast [Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)), [Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail), and [Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex).
+The myrmidon can cast [Invisibility](../../features/actions/invisibility-air-myrmidon.md), [Electrified Flail](../../features/actions/electrified-flail.md), and [Raging Vortex](../../features/actions/raging-vortex.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,31 +48,31 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Air Myrmidon
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **14** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **9** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **14** (+2) | [INT](../../core-rules/abilities/intelligence.md) **9** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 117 | 117 | 117 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 | Size | Size | Size | Small | Small | Small |
 
-- **[Electrified Flail](https://bg3.wiki/wiki/Electrified_Flail) (Action)**: Clout a foe with your lightning-suffused flail and [Stun](https://bg3.wiki/wiki/Stunned_(Condition)) them.
+- **[Electrified Flail](../../features/actions/electrified-flail.md) (Action)**: Clout a foe with your lightning-suffused flail and [Stun](../../conditions/stunned.md) them.
 
-- **[Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex) (Action)**: Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage per turn and [Silences](https://bg3.wiki/wiki/Silenced_(Condition)) creatures.
+- **[Raging Vortex](../../features/actions/raging-vortex.md) (Action)**: Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../../conditions/silenced.md) creatures.
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)) (Action)**: Manipulate the currents of the air to make yourself undetectable. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Invisibility](../../features/actions/invisibility-air-myrmidon.md) (Action)**: Manipulate the currents of the air to make yourself undetectable. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](../level-5/conjure-elemental.md)
 
 ## Notes
 
-- This spell is cast by upcasting [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) to a 6th level spell slot.
+- This spell is cast by upcasting [Conjure Elemental](../level-5/conjure-elemental.md) to a 6th level spell slot.

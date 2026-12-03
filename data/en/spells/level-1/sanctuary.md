@@ -46,15 +46,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Sanctuary
 
-**[Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition))**
+**[Sanctuary](../../conditions/sanctuary-condition.md)**
 
 Duration: 10 turns
 
-- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](https://bg3.wiki/wiki/Sanctuary_Blocked) for 1 turn.
+- Affected entity can't be targeted by enemy attacks or spells. However, it can still take damage from spells that influence a larger area. Condition ends if the affected entity attacks or harms another creature, and will receive [Sanctuary Blocked](../../conditions/sanctuary-blocked.md) for 1 turn.
 
 ## How to learn
 
@@ -69,4 +69,4 @@ Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate
 
 ## Notes
 
-- For bugs and notes associated with the condition granted by this spell, see [Sanctuary (condition)](https://bg3.wiki/wiki/Sanctuary_(condition)).
+- For bugs and notes associated with the condition granted by this spell, see [Sanctuary (condition)](../../conditions/sanctuary-condition.md).

@@ -51,16 +51,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Contagion: Filth Fever](https://bg3.wiki/wiki/Contagion:_Filth_Fever)
-- [Contagion: Flesh Rot](https://bg3.wiki/wiki/Contagion:_Flesh_Rot)
-- [Contagion: Slimy Doom](https://bg3.wiki/wiki/Contagion:_Slimy_Doom)
-- [Contagion: Seizure](https://bg3.wiki/wiki/Contagion:_Seizure)
-- [Contagion: Mindfire](https://bg3.wiki/wiki/Contagion:_Mindfire)
-- [Contagion: Blinding Sickness](https://bg3.wiki/wiki/Contagion:_Blinding_Sickness)
+- [Contagion: Filth Fever](contagion-filth-fever.md)
+- [Contagion: Flesh Rot](contagion-flesh-rot.md)
+- [Contagion: Slimy Doom](contagion-slimy-doom.md)
+- [Contagion: Seizure](contagion-seizure.md)
+- [Contagion: Mindfire](contagion-mindfire.md)
+- [Contagion: Blinding Sickness](contagion-blinding-sickness.md)
 
 ## How to learn
 
@@ -74,5 +74,5 @@ Classes:
 - After this spell hits, the target is only affected by the less potent Contagion Poisoned condition until it fails 3 saving throws. Then the selected variant of disease sets in and persists after a long rest, essentially forever. To remove this, heal the target with [Lesser Restoration](../level-2/lesser-restoration.md) or a [similar effect](../../conditions/technical/diseased-status-group.md).
 - Casting Contagion outside of battle on any NPC is not considered an aggressive action.
   - However, missing the attack roll when casting the spell *is* considered aggressive and might turn NPCs hostile.
-  - After contracting [Contagion: Mindfire](https://bg3.wiki/wiki/Contagion:_Mindfire), NPCs turn [Hostile](https://bg3.wiki/wiki/Hostile) to everyone permanently which may be undesirable for key quest NPCs.
+  - After contracting [Contagion: Mindfire](contagion-mindfire.md), NPCs turn [Hostile](../../core-rules/hostile.md) to everyone permanently which may be undesirable for key quest NPCs.
 - The conditions inflicted by the different variants of the spell do not share [stack IDs](../../core-rules/conditions.md). This means a target can be affected by multiple distinct contagions at the same time.

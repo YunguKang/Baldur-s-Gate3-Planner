@@ -28,26 +28,26 @@ properties:
 
 # Chromatic Orb: Poison
 
-> For the monk version, see [Sphere of Elemental Balance: Poison](https://bg3.wiki/wiki/Sphere_of_Elemental_Balance:_Poison)
+> For the monk version, see [Sphere of Elemental Balance: Poison](../../features/actions/sphere-of-elemental-balance-poison.md)
 
-**Chromatic Orb: Poison** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb). It allows spellcasters to hurl an orb of poison, dealing Poison damage and creating a Poison Surface.
+**Chromatic Orb: Poison** is a [level 1 evocation spell](../spells.md). This spell is a variant of [Chromatic Orb](chromatic-orb.md). It allows spellcasters to hurl an orb of poison, dealing Poison damage and creating a Poison Surface.
 
 ## Description
 
-Hurl poisonous energy that damages the target and creates a bubbling surface to [Poison](https://bg3.wiki/wiki/Poisoned) creatures.
+Hurl poisonous energy that damages the target and creates a bubbling surface to [Poison](../../conditions/poisoned.md) creatures.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Creates Area: Simple Toxin
 
 ## At higher levels
 
-- [Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Poison](https://bg3.wiki/wiki/Poison) damage for each spell slot level above 1st.
+- [Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Poison](../../core-rules/damage-types/poison.md) damage for each spell slot level above 1st.
 
 ## Technical details
 
@@ -57,12 +57,12 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Simple Toxin
 
-**[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface))**Duration: 2 turnsAoE: 2 m (7 ft) Radius Applies Poisoned. Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Simple Toxin **[Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(condition))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage at the end of its next turn.
+**[Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md)**Duration: 2 turnsAoE: 2 m (7 ft) Radius Applies Poisoned. Type: [Surface](../../core-rules/areas.md) Condition: Simple Toxin **[Simple Toxin](../../conditions/simple-toxin-condition.md)**Duration: 1 turn[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Affected entity takes 1d4 [Poison](../../core-rules/damage-types/poison.md) damage at the end of its next turn.
 
 ## How to learn
 
-This spell is a variation of:<br>[Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
+This spell is a variation of:<br>[Chromatic Orb](chromatic-orb.md)

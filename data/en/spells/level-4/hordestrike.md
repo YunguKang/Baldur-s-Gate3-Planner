@@ -27,9 +27,9 @@ properties:
 
 # Hordestrike
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Hordestrike** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). It is cast as a legendary reaction available to [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric) in Honour mode. It cannot be learned by party members.
+**Hordestrike** is a [level 4 evocation spell](../spells.md). It is cast as a legendary reaction available to [Ketheric Thorm](../../creatures/ketheric-thorm.md) in Honour mode. It cannot be learned by party members.
 
 ## Description
 
@@ -37,10 +37,10 @@ Launch a hammer of spectral force at a creature your minions are attacking.
 
 ## Properties
 
-Damage: 4~324d8 [Force](https://bg3.wiki/wiki/Force)
+Damage: 4~324d8 [Force](../../core-rules/damage-types/force.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: 16 m (53 ft)
   - Recharge: Per turn
 
@@ -56,17 +56,17 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IgnoreSilence](../technical/ignoresilence-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Bane
 
-**[Bane](https://bg3.wiki/wiki/Bane_(condition))**
+**[Bane](../../conditions/bane-condition.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- Has a **-1d4** penalty to [Attack Rolls](../../core-rules/attacks.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 

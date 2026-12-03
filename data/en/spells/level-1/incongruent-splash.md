@@ -32,7 +32,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Incongruent Splash** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows the user to cast a unique version of [Burning Hands](https://bg3.wiki/wiki/Burning_Hands) but also apply wet condition for 3 turns once per combat.
+**Incongruent Splash** is a [level 1 evocation spell](../spells.md). It allows the user to cast a unique version of [Burning Hands](burning-hands.md) but also apply wet condition for 3 turns once per combat.
 
 ## Description
 
@@ -40,10 +40,10 @@ Splash fiery water from the Infinite Cup upon your foe.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~18**: 3d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 3~18**: 3d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
   - Recharge: Per combat
@@ -60,19 +60,19 @@ UID
 
 ## Condition: Wet
 
-**[Wet](https://bg3.wiki/wiki/Wet)**
+**[Wet](../../conditions/wet.md)**
 
 Duration: 3 turns
 
-- [Immune](https://bg3.wiki/wiki/Immune) to [Burning](https://bg3.wiki/wiki/Burning) and [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition)).
-- [Resistant](https://bg3.wiki/wiki/Resistant) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Lightning](https://bg3.wiki/wiki/Lightning) and [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [Immune](../../core-rules/resistances.md) to [Burning](../../conditions/burning.md) and [Wild Magic: Burning](../../conditions/wild-magic-burning-condition.md).
+- [Resistant](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- [Vulnerable](../../core-rules/resistances.md) to [Lightning](../../core-rules/damage-types/lightning.md) and [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## How to learn
 
 Granted by items:
 
-- [Cup of Endless Water](https://bg3.wiki/wiki/Cup_of_Endless_Water)
+- [Cup of Endless Water](../../items/other/cup-of-endless-water.md)
 
 ## Notes
 

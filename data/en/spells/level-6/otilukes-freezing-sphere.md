@@ -53,12 +53,12 @@ UID
 
 Spell flags
 
-[IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke's_Freezing_Sphere_(Launch))
-- [Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke's_Conveniently_Portable_Freezing_Sphere)
+- [Otiluke's Freezing Sphere (Launch)](otilukes-freezing-sphere-launch.md)
+- [Otiluke's Conveniently Portable Freezing Sphere](otilukes-conveniently-portable-freezing-sphere.md)
 
 ## How to learn
 
@@ -68,4 +68,4 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke's_Freezing_Sphere) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Otiluke's Freezing Sphere](../../items/consumables/scroll-of-otilukes-freezing-sphere.md) to their spellbooks.

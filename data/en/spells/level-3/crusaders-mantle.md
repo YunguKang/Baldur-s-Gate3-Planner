@@ -56,11 +56,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Crusader's Mantle Aura
 
-**[Crusader's Mantle Aura](https://bg3.wiki/wiki/Crusader's_Mantle_Aura)**
+**[Crusader's Mantle Aura](../../conditions/crusaders-mantle-aura.md)**
 
 Duration: 10 turns
 

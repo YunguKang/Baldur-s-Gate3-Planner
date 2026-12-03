@@ -23,15 +23,15 @@ properties:
 
 # Call of the Crustacean
 
-**Call of the Crustacean** is a [level 3 conjuration spell](https://bg3.wiki/wiki/Spells). This spell summons an [Armoured Crab](https://bg3.wiki/wiki/Armoured_Crab) to fight alongside the caster. It cannot be learned by party members.
+**Call of the Crustacean** is a [level 3 conjuration spell](../spells.md). This spell summons an [Armoured Crab](../../creatures/armoured-crab.md) to fight alongside the caster. It cannot be learned by party members.
 
 ## Description
 
-Conjure an [Armoured Crab](https://bg3.wiki/wiki/Armoured_Crab) to fight alongside you. The crab can use [Razor Claw](https://bg3.wiki/wiki/Razor_Claw).
+Conjure an [Armoured Crab](../../creatures/armoured-crab.md) to fight alongside you. The crab can use [Razor Claw](../../features/actions/razor-claw.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -46,18 +46,18 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md)
 
 ## Creature: Armoured Crab
 
-| [STR](https://bg3.wiki/wiki/Strength) **13** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **11** | [INT](https://bg3.wiki/wiki/Intelligence) **1** (-5) | [WIS](https://bg3.wiki/wiki/Wisdom) **9** (-1) | [CHA](https://bg3.wiki/wiki/Charisma) **3** (-4) |
+| [STR](../../core-rules/abilities/strength.md) **13** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **11** | [INT](../../core-rules/abilities/intelligence.md) **1** (-5) | [WIS](../../core-rules/abilities/wisdom.md) **9** (-1) | [CHA](../../core-rules/abilities/charisma.md) **3** (-4) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 29 | 29 | 29 |
 | Armour Class | Armour Class | Armour Class | 19 | 19 | 19 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Razor Claw](https://bg3.wiki/wiki/Razor_Claw) (Action)**: Clamp your pincers upon a foe and possibly inflict [Bleeding](https://bg3.wiki/wiki/Bleeding_(Condition)).
+- **[Razor Claw](../../features/actions/razor-claw.md) (Action)**: Clamp your pincers upon a foe and possibly inflict [Bleeding](../../conditions/bleeding.md).
 
 ## How to learn
 
-Used by creatures: [Jatlo](https://bg3.wiki/wiki/Jatlo)
+Used by creatures: [Jatlo](../../creatures/jatlo.md)

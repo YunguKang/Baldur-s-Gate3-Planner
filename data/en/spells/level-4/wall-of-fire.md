@@ -59,11 +59,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Wall of Fire
 
-**[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(area))**Duration: 10 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Fire **[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire_(condition))**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • A blazing wall of fire that deals 5d8 [Fire](../../core-rules/damage-types/fire.md) to anyone within 3 m (10 ft). Condition: Burning **[Burning](../../conditions/burning.md)**Duration: Whilst on surface • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
+**[Wall of Fire](../areas/wall-of-fire-area.md)**Duration: 10 turnsAoE: 36 m (120 ft) Line Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Fire **[Wall of Fire](../../conditions/wall-of-fire-condition.md)**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • A blazing wall of fire that deals 5d8 [Fire](../../core-rules/damage-types/fire.md) to anyone within 3 m (10 ft). Condition: Burning **[Burning](../../conditions/burning.md)**Duration: Whilst on surface • Takes 1d4 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
@@ -78,7 +78,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Fire](https://bg3.wiki/wiki/Scroll_of_Wall_of_Fire) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Fire](../../items/consumables/scroll-of-wall-of-fire.md) to their spellbooks.
 
 ## Notes
 

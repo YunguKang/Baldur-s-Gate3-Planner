@@ -28,22 +28,22 @@ properties:
 
 # Soul Ascension
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Soul Ascension** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It is available to [Raphael](https://bg3.wiki/wiki/Raphael) while he is in his [Ascended Fiend](https://bg3.wiki/wiki/Fiendish_Ascension) form. It creates an area that, while inside, lets his cambions deal Hellfire damage, and causes Necrotic damage to enemies. It cannot be learned by party members.
+**Soul Ascension** is a [level 6 evocation spell](../spells.md). It is available to [Raphael](../../creatures/raphael.md) while he is in his [Ascended Fiend](../../features/actions/fiendish-ascension.md) form. It creates an area that, while inside, lets his cambions deal Hellfire damage, and causes Necrotic damage to enemies. It cannot be learned by party members.
 
 ## Description
 
-Create a column of writhing souls that transforms allied [Cambions](https://bg3.wiki/wiki/Vengeful_Cambion) into [Hellfire Cambions](https://bg3.wiki/wiki/Hellfire_Cambion) and deals 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) to any non-fiend caught inside.
+Create a column of writhing souls that transforms allied [Cambions](../../creatures/vengeful-cambion.md) into [Hellfire Cambions](../../conditions/hellfire-cambion.md) and deals 6d10 [Necrotic](../../core-rules/damage-types/necrotic.md) to any non-fiend caught inside.
 
-Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immunity) to Fire damage.
+Cambions ascended by this cascade deal Hellfire damage, which ignores [Resistance](../../core-rules/resistances.md) and [Immunity](../../core-rules/resistances.md) to Fire damage.
 
 ## Properties
 
-Damage: 6~606d10 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+Damage: 6~606d10 [Necrotic](../../core-rules/damage-types/necrotic.md)
 
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - Creates Area: Soul Ascension
 
@@ -59,22 +59,22 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Soul Ascension
 
-**[Soul Ascension](https://bg3.wiki/wiki/Soul_Ascension_(area))**Duration: 2 turnsAoE: 3 m (10 ft) Radius Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Writhing Souls **[Writhing Souls](https://bg3.wiki/wiki/Writhing_Souls)**[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) • While stood within the Soul Ascension, this non-fiend will take 6d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) every turn as its soul is rended. Condition: Hellfire Cambion **[Hellfire Cambion](https://bg3.wiki/wiki/Hellfire_Cambion)** • This cambion's attacks deal Hellfire damage, ignoring [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Immunity) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+**[Soul Ascension](../areas/soul-ascension-area.md)**Duration: 2 turnsAoE: 3 m (10 ft) Radius Type: [Summoned](../../core-rules/areas.md) Condition: Writhing Souls **[Writhing Souls](../../conditions/writhing-souls.md)**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • While stood within the Soul Ascension, this non-fiend will take 6d10 [Necrotic](../../core-rules/damage-types/necrotic.md) every turn as its soul is rended. Condition: Hellfire Cambion **[Hellfire Cambion](../../conditions/hellfire-cambion.md)** • This cambion's attacks deal Hellfire damage, ignoring [Resistance](../../core-rules/resistances.md) and [Immunity](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)
 
 ## Notes
 
-- Raphael casts this spell as a reaction to being attacked (no matter if it is a melee attack, ranged attack, or a spell), but it does not consume his [Reaction](https://bg3.wiki/wiki/Resources#Reaction). Instead, it costs him 1 charge of [Legendary Action: Soul Ascension](https://bg3.wiki/wiki/Legendary_Action:_Soul_Ascension).
+- Raphael casts this spell as a reaction to being attacked (no matter if it is a melee attack, ranged attack, or a spell), but it does not consume his [Reaction](../../core-rules/resources.md). Instead, it costs him 1 charge of [Legendary Action: Soul Ascension](../../features/passive/legendary-action-soul-ascension.md).
 - Raphael only casts this spell if the attacker does not already stand in the Writhing Souls area created by the previous casting of this spell.
 - Every time Raphael recasts this spell, the previous area of Writhing Souls is removed.
 
 ## Bugs
 
-- [Silence](https://bg3.wiki/wiki/Silenced) does not prevent Raphael from casting this spell despite technically requiring a verbal component.
+- [Silence](../../conditions/silenced.md) does not prevent Raphael from casting this spell despite technically requiring a verbal component.

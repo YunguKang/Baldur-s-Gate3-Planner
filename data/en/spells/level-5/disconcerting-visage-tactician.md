@@ -25,22 +25,22 @@ properties:
 
 # Disconcerting Visage (Tactician)
 
-> See also: [Disconcerting Visage](https://bg3.wiki/wiki/Disconcerting_Visage)
+> See also: [Disconcerting Visage](disconcerting-visage.md)
 
-**Disconcerting Visage** is a [level 5 spell](https://bg3.wiki/wiki/Spells). It is a spell used only by [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love) in [Tactician](https://bg3.wiki/wiki/Tactician) difficulty. It cannot be learned by party members.
+**Disconcerting Visage** is a [level 5 spell](../spells.md). It is a spell used only by [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md) in [Tactician](../../core-rules/difficulty.md) difficulty. It cannot be learned by party members.
 
 ## Description
 
-Accentuate your unnatural form, [Confusing](https://bg3.wiki/wiki/Confused) nearby creatures and dealing 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Creatures take half the damage on successful Wisdom Saving Throws.
+Accentuate your unnatural form, [Confusing](../../conditions/confused.md) nearby creatures and dealing 3d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. Creatures take half the damage on successful Wisdom Saving Throws.
 
 No effect on undead.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~30**: 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~30**: 3d10 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - AoE: 10 m (33 ft) Radius
 
 ## At higher levels
@@ -55,18 +55,18 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Confused
 
-**[Confused](https://bg3.wiki/wiki/Confused)**
+**[Confused](../../conditions/confused.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## How to learn
 
-Used by creatures: [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
+Used by creatures: [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md)

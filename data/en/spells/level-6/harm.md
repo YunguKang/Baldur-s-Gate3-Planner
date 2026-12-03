@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Harm
 
@@ -75,5 +75,5 @@ Classes:
 ## Bugs
 
 - On a failed saving throw, Harm reduces the target's maximum hit points by 14d6 but does not actually inflict any [Necrotic](../../core-rules/damage-types/necrotic.md) damage. This means that it does not trigger damage riders or other effects which require a damage source. Furthermore, the effective damage dealt (through the reduction in maximum hit points) is reduced by the amount of hit points the target was already missing, potentially to zero. A target's maximum hit points cannot be reduced below 1. If a target with a hit point maximum of only 1 fails their save, the spell has no effect.
-  - On a successful saving throw, Harm deals 14d6 / 2 [Necrotic](../../core-rules/damage-types/necrotic.md) damage as expected. If this damage would reduce a target below 1 hit point, they are instead [Knocked Out](https://bg3.wiki/wiki/Knocked_Out_(Temporary)) at 1 hit point, potentially ending combat.
+  - On a successful saving throw, Harm deals 14d6 / 2 [Necrotic](../../core-rules/damage-types/necrotic.md) damage as expected. If this damage would reduce a target below 1 hit point, they are instead [Knocked Out](../../conditions/knocked-out-temporary.md) at 1 hit point, potentially ending combat.
 - Creatures immune to [disease](../../conditions/technical/diseased-status-group.md) receive no damage if they fail their save, but still take half damage if they succeed.

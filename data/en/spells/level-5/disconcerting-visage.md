@@ -23,21 +23,21 @@ properties:
 
 # Disconcerting Visage
 
-> See also: [Disconcerting Visage (Tactician)](https://bg3.wiki/wiki/Disconcerting_Visage_(Tactician))
+> See also: [Disconcerting Visage (Tactician)](disconcerting-visage-tactician.md)
 
-**Disconcerting Visage** is a [level 5 spell](https://bg3.wiki/wiki/Spells). It is a spell used only by [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love). It cannot be learned by party members.
+**Disconcerting Visage** is a [level 5 spell](../spells.md). It is a spell used only by [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md). It cannot be learned by party members.
 
 ## Description
 
-Accentuate your unnatural form, [Confusing](https://bg3.wiki/wiki/Confused) nearby creatures.
+Accentuate your unnatural form, [Confusing](../../conditions/confused.md) nearby creatures.
 
 No effect on undead.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - AoE: 10 m (33 ft) Radius
 
 ## At higher levels
@@ -52,18 +52,18 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Confused
 
-**[Confused](https://bg3.wiki/wiki/Confused)**
+**[Confused](../../conditions/confused.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## How to learn
 
-Used by creatures: [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
+Used by creatures: [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md)

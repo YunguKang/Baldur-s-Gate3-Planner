@@ -45,15 +45,15 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetTerrain, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetTerrain, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Dismiss Arcane Lock](https://bg3.wiki/wiki/Dismiss_Arcane_Lock)
+- [Dismiss Arcane Lock](dismiss-arcane-lock.md)
 
 ## Condition: Arcane Lock
 
-**[Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock_(condition))**
+**[Arcane Lock](../../conditions/arcane-lock-condition.md)**
 
 Duration: 10 turns
 
@@ -71,7 +71,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Arcane Lock](https://bg3.wiki/wiki/Scroll_of_Arcane_Lock) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Arcane Lock](../../items/consumables/scroll-of-arcane-lock.md) to their spellbooks.
 
 ## Notes
 

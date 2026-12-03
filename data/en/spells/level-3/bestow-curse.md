@@ -55,19 +55,19 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Bestow Curse: Dread](https://bg3.wiki/wiki/Bestow_Curse:_Dread)
-- [Bestow Curse: Additional Damage](https://bg3.wiki/wiki/Bestow_Curse:_Additional_Damage)
-- [Bestow Curse: Attack Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Attack_Disadvantage)
-- [Bestow Curse: Strength Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Strength_Disadvantage)
-- [Bestow Curse: Dexterity Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Dexterity_Disadvantage)
-- [Bestow Curse: Constitution Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Constitution_Disadvantage)
-- [Bestow Curse: Intelligence Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Intelligence_Disadvantage)
-- [Bestow Curse: Wisdom Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Wisdom_Disadvantage)
-- [Bestow Curse: Charisma Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Charisma_Disadvantage)
+- [Bestow Curse: Dread](bestow-curse-dread.md)
+- [Bestow Curse: Additional Damage](bestow-curse-additional-damage.md)
+- [Bestow Curse: Attack Disadvantage](bestow-curse-attack-disadvantage.md)
+- [Bestow Curse: Strength Disadvantage](bestow-curse-strength-disadvantage.md)
+- [Bestow Curse: Dexterity Disadvantage](bestow-curse-dexterity-disadvantage.md)
+- [Bestow Curse: Constitution Disadvantage](bestow-curse-constitution-disadvantage.md)
+- [Bestow Curse: Intelligence Disadvantage](bestow-curse-intelligence-disadvantage.md)
+- [Bestow Curse: Wisdom Disadvantage](bestow-curse-wisdom-disadvantage.md)
+- [Bestow Curse: Charisma Disadvantage](bestow-curse-charisma-disadvantage.md)
 
 ## How to learn
 
@@ -79,7 +79,7 @@ Classes:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Sign of Ill Omen](../../features/passive/sign-of-ill-omen.md) at level 5+
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Bestow Curse](https://bg3.wiki/wiki/Scroll_of_Bestow_Curse) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Bestow Curse](../../items/consumables/scroll-of-bestow-curse.md) to their spellbooks.
 
 ## Notes
 

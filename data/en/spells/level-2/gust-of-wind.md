@@ -57,7 +57,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Off Balance
 
@@ -82,8 +82,8 @@ Classes:
 Granted by items:
 
 - [Amulet of Windrider](../../equipment/amulets/amulet-of-windrider.md) (Recharge: [Short rest](../../core-rules/resting.md))
-- [Bottled Breath](https://bg3.wiki/wiki/Bottled_Breath)
+- [Bottled Breath](../../items/consumables/bottled-breath.md)
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Gust of Wind](https://bg3.wiki/wiki/Scroll_of_Gust_of_Wind) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Gust of Wind](../../items/consumables/scroll-of-gust-of-wind.md) to their spellbooks.

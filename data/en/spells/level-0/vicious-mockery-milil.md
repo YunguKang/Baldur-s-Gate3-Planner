@@ -29,20 +29,20 @@ properties:
 
 # Vicious Mockery (Milil)
 
-> See also: [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation))
+> See also: [Vicious Mockery (disambiguation)](../../disambiguation/vicious-mockery-disambiguation.md)
 
-**Vicious Mockery** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). It is a significantly stronger variant of [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery), boasting increased damage and range as well as knocking the target back 10 m (33 ft). It cannot be learned by party members.
+**Vicious Mockery** is a [cantrip (Enchantment)](../spells.md). It is a significantly stronger variant of [Vicious Mockery](vicious-mockery.md), boasting increased damage and range as well as knocking the target back 10 m (33 ft). It cannot be learned by party members.
 
 ## Description
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../../core-rules/advantage.md) on its next [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~32**: 2d8 [Psychic](https://bg3.wiki/wiki/Psychic)+ 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~32**: 2d8 [Psychic](../../core-rules/damage-types/psychic.md)+ 2d8 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Spell is negated)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Spell is negated)
   - Range: 26 m (87 ft)
   - Pushes: 10 m (33 ft)
 
@@ -54,20 +54,20 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Vicious Mockery
 
-**[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition))**
+**[Vicious Mockery](../../conditions/vicious-mockery-condition.md)**
 
 Duration: 2 turns
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- [Disadvantage](../../core-rules/advantage.md) on the next [Attack Roll](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Milil](https://bg3.wiki/wiki/Milil)
+Used by creatures: [Milil](../../creatures/milil.md)
 
 ## Notes
 
-- Used by [Milil](https://bg3.wiki/wiki/Milil) if the party attacks him during the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+- Used by [Milil](../../creatures/milil.md) if the party attacks him during the [Epilogue](../../quests/acts/epilogue.md).

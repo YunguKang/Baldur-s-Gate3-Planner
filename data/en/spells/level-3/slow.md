@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Slowed
 
@@ -80,7 +80,7 @@ Classes:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Mire the Mind](../../features/passive/mire-the-mind.md) at level 5+.
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Slow](https://bg3.wiki/wiki/Scroll_of_Slow) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Slow](../../items/consumables/scroll-of-slow.md) to their spellbooks.
 
 ## Notes
 
@@ -88,6 +88,6 @@ Other ways to learn:
 
 ## Bugs
 
-- Normally, the targets of Slow must be distinct, but when upcast to level 4, *and only level 4*, targets can be selected multiple times. For example, two enemies can be targeted three times each forcing them to make three separate saving throws to avoid being slowed. This is due to the level 4 upcasted version lacking the [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)) flag.
+- Normally, the targets of Slow must be distinct, but when upcast to level 4, *and only level 4*, targets can be selected multiple times. For example, two enemies can be targeted three times each forcing them to make three separate saving throws to avoid being slowed. This is due to the level 4 upcasted version lacking the [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md) flag.
 - When cast via scroll, Slow *requires* 6 targets; as enemies cannot be selected twice, and allies are not targetable, this scroll might be difficult to use after the first round.
 - See [Slowed (condition)#Bugs](../../conditions/slowed.md).

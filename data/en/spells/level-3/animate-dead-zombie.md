@@ -25,7 +25,7 @@ properties:
 
 # Animate Dead: Zombie
 
-**Animate Dead: Zombie** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to animate a corpse to create a [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)) that specializes in melee combat. They must target a corpse, and the zombie lasts until killed or the next long rest.
+**Animate Dead: Zombie** is a [level 3 necromancy spell](../spells.md). This spell allows spellcasters to animate a corpse to create a [Zombie](../../creatures/zombie-animate-dead.md) that specializes in melee combat. They must target a corpse, and the zombie lasts until killed or the next long rest.
 
 ## Description
 
@@ -35,7 +35,7 @@ The target must be a Medium or Small corpse.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Range: 3 m (10 ft)
   - Targets: Medium or Small corpse
@@ -52,22 +52,22 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Zombie (Animate Dead)
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **6** (-2) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **3** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **6** (-2) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **6** (-2) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **3** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **6** (-2) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 22 | 22 | 22 |
 | Armour Class | Armour Class | Armour Class | 8 | 8 | 8 |
 
-- **[Slam](https://bg3.wiki/wiki/Slam_(Animate_Dead_Zombie)) (Action)**: Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(Condition)).
+- **[Slam](../../features/actions/slam-animate-dead-zombie.md) (Action)**: Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw_(Condition)).
 
 ## How to learn
 
-This spell is a variation of:<br>[Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
+This spell is a variation of:<br>[Animate Dead](animate-dead.md)
 
 ## Notes
 
-- This zombie applies a condition called [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw). If an enemy is killed while having this condition, a [Newborn Zombie](https://bg3.wiki/wiki/Newborn_Zombie) is automatically spawned from their corpse.
+- This zombie applies a condition called [Crawling Gnaw](../../conditions/crawling-gnaw.md). If an enemy is killed while having this condition, a [Newborn Zombie](../../conditions/newborn-zombie.md) is automatically spawned from their corpse.

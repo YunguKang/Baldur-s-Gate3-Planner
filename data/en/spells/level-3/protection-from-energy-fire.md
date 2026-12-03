@@ -23,18 +23,18 @@ properties:
 
 # Protection from Energy: Fire
 
-**Protection from Energy: Fire** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to grant a creature they touch Resistance to Fire damage.
+**Protection from Energy: Fire** is a [level 3 abjuration spell](../spells.md). This spell allows spellcasters to grant a creature they touch Resistance to Fire damage.
 
 ## Description
 
-Touch a creature to grant it [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
+Touch a creature to grant it [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -48,16 +48,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Protection from Energy: Fire
 
-**[Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire_(condition))**
+**[Protection from Energy: Fire](../../conditions/protection-from-energy-fire-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage
+- Has [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage
 
 ## How to learn
 
-This spell is a variation of:<br>[Protection from Energy](https://bg3.wiki/wiki/Protection_from_Energy)
+This spell is a variation of:<br>[Protection from Energy](protection-from-energy.md)

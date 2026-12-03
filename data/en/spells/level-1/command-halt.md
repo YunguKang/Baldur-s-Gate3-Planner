@@ -25,7 +25,7 @@ properties:
 
 # Command: Halt
 
-**Command: Halt** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Command](https://bg3.wiki/wiki/Command). It allows spellcasters to order their target temporarily from moving or taking [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+**Command: Halt** is a [level 1 enchantment spell](../spells.md). This spell is a variant of [Command](command.md). It allows spellcasters to order their target temporarily from moving or taking [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
 
 ## Description
 
@@ -33,14 +33,14 @@ Command a creature to halt, preventing it from moving or taking any type of acti
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Affects an additional target for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Affects an additional target for each spell slot level above 1st.
 
 ## Technical details
 
@@ -50,17 +50,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Command: Halt
 
-**[Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition))**
+**[Command: Halt](../../conditions/command-halt-condition.md)**
 
 Duration: 1 turn
 
 - Cannot move.
-- Cannot take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Cannot take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Command](https://bg3.wiki/wiki/Command)
+This spell is a variation of:<br>[Command](command.md)

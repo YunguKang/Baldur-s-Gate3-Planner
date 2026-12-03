@@ -25,19 +25,19 @@ properties:
 
 # Animate Dead: Ghoul Pack
 
-> This article is about a level 6 variant of the spell. For the base spell, see [Animate Dead](https://bg3.wiki/wiki/Animate_Dead). For other uses, see [Animate Dead (disambiguation)](https://bg3.wiki/wiki/Animate_Dead_(disambiguation)).
+> This article is about a level 6 variant of the spell. For the base spell, see [Animate Dead](../level-3/animate-dead.md). For other uses, see [Animate Dead (disambiguation)](../../disambiguation/animate-dead-disambiguation.md).
 
-**Animate Dead: Ghoul Pack** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). This spell is a higher level version of [Animate Dead: Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Ghoul) that can summon 3 [Ghouls](https://bg3.wiki/wiki/Ghoul_(Animate_Dead)) instead of 1. Accordingly, the user must also target 3 corpses for this instead of 1.
+**Animate Dead: Ghoul Pack** is a [level 6 necromancy spell](../spells.md). This spell is a higher level version of [Animate Dead: Ghoul](../level-5/animate-dead-ghoul.md) that can summon 3 [Ghouls](../../creatures/ghoul-animate-dead.md) instead of 1. Accordingly, the user must also target 3 corpses for this instead of 1.
 
 ## Description
 
-Create 3 [Ghouls](https://bg3.wiki/wiki/Ghoul_(Animate_Dead)) that specialise in melee combat.
+Create 3 [Ghouls](../../creatures/ghoul-animate-dead.md) that specialise in melee combat.
 
 The targets must be a Medium or Small corpse.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Targets: 3 Small or Medium corpses
@@ -54,20 +54,20 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Ghoul (Animate Dead)
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **11** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **17** (+3) | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **11** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **8** (-1) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 35 | 35 | 35 |
 | Armour Class | Armour Class | Armour Class | 17 | 17 | 17 |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Animate_Dead_Ghoul)) (Action)**: Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed_(Condition)) the target.
+- **[Claws](../../features/actions/claws-animate-dead-ghoul.md) (Action)**: Lash out with deadly claws and possibly [Paralyse](../../conditions/paralysed.md) the target.
 
-- **[Devour](https://bg3.wiki/wiki/Devour_(Animate_Dead_Ghoul)) (Action)**: Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](https://bg3.wiki/wiki/Slashing) damage. Heal that many hit points.
+- **[Devour](../../features/actions/devour-animate-dead-ghoul.md) (Action)**: Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](../../core-rules/damage-types/slashing.md) damage. Heal that many hit points.
 
 ## How to learn
 
-This spell is a variation of:<br>[Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
+This spell is a variation of:<br>[Animate Dead](../level-3/animate-dead.md)

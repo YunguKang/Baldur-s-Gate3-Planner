@@ -59,7 +59,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -74,16 +74,16 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blight](https://bg3.wiki/wiki/Scroll_of_Blight) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blight](../../items/consumables/scroll-of-blight.md) to their spellbooks.
 
 ## Notes
 
 - There are very few [plants](../../races/plant.md) in the game. By the time this spell is obtained, the party is likely in [Act Two](../../quests/acts/act-two.md), where all plants are [resistant](../../core-rules/resistances.md) to necrotic damage, reducing the maximum possible damage. However, at level 6, a [Death Domain](../../classes/subclasses/death-domain.md) Cleric's [Inescapable Destruction](../../features/passive/inescapable-destruction.md) allows this spell to ignore resistance.
   - Even with the necrotic resistance of Act Two plants, Blight mathematically remains one of the most effective means of damaging these plants.
-- [Delverdenn](../../creatures/delverdenn.md), [Limeleech](https://bg3.wiki/wiki/Limeleech) and [Viconia DeVir](../../creatures/viconia-devir.md) have access to a unique level 5 variant of this spell which can target [constructs](../../creatures/construct.md) and [undead](../../races/undead.md).
+- [Delverdenn](../../creatures/delverdenn.md), [Limeleech](../../creatures/limeleech.md) and [Viconia DeVir](../../creatures/viconia-devir.md) have access to a unique level 5 variant of this spell which can target [constructs](../../creatures/construct.md) and [undead](../../races/undead.md).
 - The incantation for Blight is **Perē**, the Latin command *"Vanish/be destroyed!"*
 
 ## Bugs
 
-- This spell lacks an [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) [spell flag](https://bg3.wiki/wiki/Spell_flags), and as such is able to target creatures affected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)).
+- This spell lacks an [IsHarmful](../technical/isharmful-spell-flag.md) [spell flag](../technical/spell-flags.md), and as such is able to target creatures affected by [Sanctuary](../../conditions/sanctuary-condition.md).
 - When cast at spell slot level 4 against a non-plant enemy that fails the saving throw, Blight incorrectly deals non-magical damage.

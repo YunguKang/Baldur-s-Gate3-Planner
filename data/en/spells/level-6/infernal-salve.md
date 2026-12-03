@@ -24,7 +24,7 @@ properties:
 
 # Infernal Salve
 
-**Infernal Salve** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). This spell allows Raphael to heal his fellow fiends using a [soul](https://bg3.wiki/wiki/Soul_Charges_(condition)). It cannot be learned by party members.
+**Infernal Salve** is a [level 6 evocation spell](../spells.md). This spell allows Raphael to heal his fellow fiends using a [soul](https://bg3.wiki/wiki/Soul_Charges_(condition)). It cannot be learned by party members.
 
 ## Description
 
@@ -34,13 +34,13 @@ No effect on undead and constructs.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Healing: 3~18**: 3d6 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Healing: 3~18**: 3d6 [Healing](../../core-rules/healing.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Heals an additional 1d4 [Hit Points](https://bg3.wiki/wiki/Hit_points) for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): Heals an additional 1d4 [Hit Points](../../core-rules/hit-points.md) for each spell slot level above 1st.
 
 ## Technical details
 
@@ -50,8 +50,8 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)

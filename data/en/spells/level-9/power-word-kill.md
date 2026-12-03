@@ -54,7 +54,7 @@ Other ways to learn:
   - The spell is *not* removed if it is cast on the caster themselves and the caster actually dies from it.
 - The spell can be cast on two targets simultaneously through the use of [Twinned Spell](../../features/passive/metamagic-twinned-spell.md) or [Split Enchantment](../../features/passive/split-enchantment.md).
   - Using either of these features to target the caster along with another creature allows the spell to be used repeatedly.
-- [Sarevok Anchev](../../creatures/sarevok-anchev.md) casts this on [Dolor](../../creatures/dolor.md) if the player character convinces Dolor to take up arms against the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
+- [Sarevok Anchev](../../creatures/sarevok-anchev.md) casts this on [Dolor](../../creatures/dolor.md) if the player character convinces Dolor to take up arms against the [Murder Tribunal](../../locations/murder-tribunal.md).
 
 ## See also
 

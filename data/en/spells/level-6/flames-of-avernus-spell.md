@@ -27,9 +27,9 @@ properties:
 
 # Flames of Avernus (spell)
 
-> See also: [Flames of Avernus (passive feature)](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))
+> See also: [Flames of Avernus (passive feature)](../../features/passive/flames-of-avernus-passive-feature.md)
 
-**Flames of Avernus** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). It allows Raphael to consume a soul to shoot a flaming cone. It cannot be learned by party members.
+**Flames of Avernus** is a [level 6 evocation spell](../spells.md). It allows Raphael to consume a soul to shoot a flaming cone. It cannot be learned by party members.
 
 ## Description
 
@@ -37,10 +37,10 @@ Loose a searing wave of infernal fire from your palms.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 6~36**: 6d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 6~36**: 6d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
 
@@ -56,8 +56,8 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)

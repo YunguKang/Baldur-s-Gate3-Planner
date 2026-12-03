@@ -25,24 +25,24 @@ properties:
 
 # Flame of Wrath
 
-**Flame of Wrath** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). It is a variant of [Kereska's Favour](https://bg3.wiki/wiki/Kereska%27s_Favour) that allows its caster to imbue themselves with the power of fire and unlock resistances and spells associated with it. It is granted by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir).
+**Flame of Wrath** is a [level 4 evocation spell](../spells.md). It is a variant of [Kereska's Favour](kereskas-favour.md) that allows its caster to imbue themselves with the power of fire and unlock resistances and spells associated with it. It is granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md).
 
 ## Description
 
-Embrace Kereska's flame to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage. Your fire spells deal additional [Fire](https://bg3.wiki/wiki/Fire) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
+Embrace Kereska's flame to gain [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage. Your fire spells deal additional [Fire](../../core-rules/damage-types/fire.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md).
 
-When you deal spell damage, gain 2 turns*[See Notes]* of [Heat](https://bg3.wiki/wiki/Heat). While attuned to Kereska's flame you can cast [Fireball](https://bg3.wiki/wiki/Fireball) and [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) once each per [short rest](https://bg3.wiki/wiki/Short_rest).
+When you deal spell damage, gain 2 turns*[See Notes]* of [Heat](../../conditions/heat.md). While attuned to Kereska's flame you can cast [Fireball](../level-3/fireball.md) and [Wall of Fire](wall-of-fire.md) once each per [short rest](../../core-rules/resting.md).
 
-- **[Fireball](https://bg3.wiki/wiki/Fireball) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Fireball](../level-3/fireball.md) (Action)**: Cast as a level 3 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Wall of Fire](wall-of-fire.md) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -56,28 +56,28 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Gripped by Kereska's Flame
 
-**[Gripped by Kereska's Flame](https://bg3.wiki/wiki/Gripped_by_Kereska%27s_Flame)**
+**[Gripped by Kereska's Flame](../../conditions/gripped-by-kereskas-flame.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Its fire spells deal additional damage equal to its [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
-- When it deals spell damage, it gains 2 turns of [Heat](https://bg3.wiki/wiki/Heat).
-- While attuned to Kereska's flame, it can cast [Fireball](https://bg3.wiki/wiki/Fireball) at 3rd level and [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) at 5th level once per short rest.
+- Affected entity has [resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Its fire spells deal additional damage equal to its [proficiency bonus](../../core-rules/proficiency.md).
+- When it deals spell damage, it gains 2 turns of [Heat](../../conditions/heat.md).
+- While attuned to Kereska's flame, it can cast [Fireball](../level-3/fireball.md) at 3rd level and [Wall of Fire](wall-of-fire.md) at 5th level once per short rest.
 
 ## How to learn
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir)
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md)
 
-This spell is a variation of:<br>[Kereska's Favour](https://bg3.wiki/wiki/Kereska%27s_Favour)
+This spell is a variation of:<br>[Kereska's Favour](kereskas-favour.md)
 
 ## Notes
 
 - The in-game tooltip says this effect grants 1 turn of Heat, but it actually grants 2 turns.
-- This interacts a bit poorly with [Elemental Adept: Fire](https://bg3.wiki/wiki/Elemental_Adept:_Fire). Heat counts as your own fire damage, and thus its self-damage ignores the resistance granted by this effect.
+- This interacts a bit poorly with [Elemental Adept: Fire](../../features/passive/elemental-adept-fire.md). Heat counts as your own fire damage, and thus its self-damage ignores the resistance granted by this effect.

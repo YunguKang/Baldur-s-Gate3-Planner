@@ -28,7 +28,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Summon Eternal Debtor** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This unused spell lets [Raphael](https://bg3.wiki/wiki/Raphael) summon an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor) without any soul requirement. It cannot be learned by party members.
+**Summon Eternal Debtor** is a [level 6 conjuration spell](../spells.md). This unused spell lets [Raphael](../../creatures/raphael.md) summon an [Eternal Debtor](../../creatures/eternal-debtor.md) without any soul requirement. It cannot be learned by party members.
 
 ## Description
 
@@ -36,7 +36,7 @@ Summon an Eternal Debtor to fight for you.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Recharge: Per combat
@@ -53,17 +53,17 @@ UID
 
 ## Creature: Eternal Debtor
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **8** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **8** (-1) | [CHA](https://bg3.wiki/wiki/Charisma) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **8** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **8** (-1) | [CHA](../../core-rules/abilities/charisma.md) **8** (-1) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 12 | 12 | 12 |
 | Armour Class | Armour Class | Armour Class | 10 | 10 | 10 |
 
-- **[Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted)**: On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
+- **[Forever Indebted](../../features/actions/forever-indebted.md)**: On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)
 
 ## Notes
 
-- Unlike [Invocation of Eternal Debt](https://bg3.wiki/wiki/Invocation_of_Eternal_Debt), this does not cost any souls and can only be used once in combat.
+- Unlike [Invocation of Eternal Debt](invocation-of-eternal-debt.md), this does not cost any souls and can only be used once in combat.

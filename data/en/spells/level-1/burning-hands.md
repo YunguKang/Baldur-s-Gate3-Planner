@@ -29,7 +29,7 @@ properties:
 
 # Burning Hands
 
-> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Sweeping Cinder Strike](../../features/actions/sweeping-cinder-strike.md). For the racial version granted to Mephistopheles tieflings, see [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands).
+> For the equivalent [Way of the Four Elements](../../classes/subclasses/way-of-the-four-elements.md) Monk spell, see [Sweeping Cinder Strike](../../features/actions/sweeping-cinder-strike.md). For the racial version granted to Mephistopheles tieflings, see [Legacy of Cania: Burning Hands](legacy-of-cania-burning-hands.md).
 
 **Burning Hands** is a [level 1 evocation spell](../spells.md). It allows spellcasters to shoot a flaming cone from their fingertips and deal [Fire](../../core-rules/damage-types/fire.md) damage to enemies.
 
@@ -58,7 +58,7 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -80,9 +80,9 @@ Granted by features:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Burning Hands](https://bg3.wiki/wiki/Scroll_of_Burning_Hands) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Burning Hands](../../items/consumables/scroll-of-burning-hands.md) to their spellbooks.
 
 ## Notes
 
 - The incantation for Burning Hands is **Ardē**, the Latin command *"burn/blaze!"*
-- [Mephistopheles tieflings](https://bg3.wiki/wiki/Mephistopheles_tiefling) receive a unique variant [Legacy of Cania: Burning Hands](https://bg3.wiki/wiki/Legacy_of_Cania:_Burning_Hands), which they can cast at level 2 once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
+- [Mephistopheles tieflings](https://bg3.wiki/wiki/Mephistopheles_tiefling) receive a unique variant [Legacy of Cania: Burning Hands](legacy-of-cania-burning-hands.md), which they can cast at level 2 once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.

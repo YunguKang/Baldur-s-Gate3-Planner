@@ -51,13 +51,13 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Bludgeon the Weak](https://bg3.wiki/wiki/Bludgeon_the_Weak)
-- [Slash the Weak](https://bg3.wiki/wiki/Slash_the_Weak)
-- [Pierce the Weak](https://bg3.wiki/wiki/Pierce_the_Weak)
+- [Bludgeon the Weak](bludgeon-the-weak.md)
+- [Slash the Weak](slash-the-weak.md)
+- [Pierce the Weak](pierce-the-weak.md)
 
 ## How to learn
 

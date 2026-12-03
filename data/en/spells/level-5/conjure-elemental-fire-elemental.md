@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Fire Elemental
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Fire Elemental** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon a [Fire Elemental](https://bg3.wiki/wiki/Fire_Elemental).
+**Conjure Elemental: Fire Elemental** is a [level 5 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](conjure-elemental.md) that allows spellcasters to summon a [Fire Elemental](../../creatures/fire-elemental.md).
 
 ## Description
 
-The fire elemental can use [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch), [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder), and can make your foes [Burn](https://bg3.wiki/wiki/Burning).
+The fire elemental can use [Smouldering Touch](../../features/actions/smouldering-touch.md), [Erupting Cinder](../../features/actions/erupting-cinder.md), and can make your foes [Burn](../../conditions/burning.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,29 +48,29 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Fire Elemental
 
-| [STR](https://bg3.wiki/wiki/Strength) **11** | [DEX](https://bg3.wiki/wiki/Dexterity) **17** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **6** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **7** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **11** | [DEX](../../core-rules/abilities/dexterity.md) **17** (+3) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **6** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **7** (-2) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 102 | 102 | 102 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch) (Action)**: Touch a foe with a heat like the bright core of a furnace, searing and [Burning](https://bg3.wiki/wiki/Burning_(Condition)) them.
+- **[Smouldering Touch](../../features/actions/smouldering-touch.md) (Action)**: Touch a foe with a heat like the bright core of a furnace, searing and [Burning](../../conditions/burning.md) them.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental)) (Action)**: Descend on a creature to scorch it with a multitude of primordial flames. (Recharge: Per turn.)
+- **[Multiattack](../../features/actions/multiattack-fire-elemental.md) (Action)**: Descend on a creature to scorch it with a multitude of primordial flames. (Recharge: Per turn.)
 
-- **[Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder) (Action)**: Stoke a giant cinderball and lob it, bursting in wide explosion and creating a fiery surface.
+- **[Erupting Cinder](../../features/actions/erupting-cinder.md) (Action)**: Stoke a giant cinderball and lob it, bursting in wide explosion and creating a fiery surface.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](conjure-elemental.md)
 
 ## Notes
 
-- Fire Elementals do not have [Flight](https://bg3.wiki/wiki/Flight) or [Jump](https://bg3.wiki/wiki/Jump). This can result in them being left behind if your party jumps gaps or cliffs; you will need to manually have them use [Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) regularly to have them stay with your party.
+- Fire Elementals do not have [Flight](../../conditions/flight.md) or [Jump](../../features/actions/jump.md). This can result in them being left behind if your party jumps gaps or cliffs; you will need to manually have them use [Elemental Warp](../../features/actions/elemental-warp.md) regularly to have them stay with your party.

@@ -66,11 +66,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Hunger of Hadar
 
-**[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(area))**Duration: 10 turnsAoE: 6 m (20 ft) Radius A sphere of cold blackness, teeming with unknown horrors. Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md) damage.The area is Difficult Terrain and creatures within are [Blinded](../../conditions/blinded.md). Type: [Summoned](../../core-rules/areas.md) Condition: Hunger of Hadar (aura) **[Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar_(aura))** • A sphere of cold blackness, teeming with unknown horrors.<br>• Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md). Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md).<br>• The area is [Difficult Terrain](../../conditions/difficult-terrain.md), and creatures within are [Blinded](../../conditions/blinded.md).
+**[Hunger of Hadar](../areas/hunger-of-hadar-area.md)**Duration: 10 turnsAoE: 6 m (20 ft) Radius A sphere of cold blackness, teeming with unknown horrors. Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md) damage. Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md) damage.The area is Difficult Terrain and creatures within are [Blinded](../../conditions/blinded.md). Type: [Summoned](../../core-rules/areas.md) Condition: Hunger of Hadar (aura) **[Hunger of Hadar](../../conditions/hunger-of-hadar-aura.md)** • A sphere of cold blackness, teeming with unknown horrors.<br>• Creatures starting their turn in the area take 2d6 [Cold](../../core-rules/damage-types/cold.md). Creatures ending their turn in the area possibly take 2d6 [Acid](../../core-rules/damage-types/acid.md).<br>• The area is [Difficult Terrain](../../conditions/difficult-terrain.md), and creatures within are [Blinded](../../conditions/blinded.md).
 
 ## How to learn
 
@@ -86,7 +86,7 @@ Granted by items:
 
 ## Notes
 
-- The spell's cold damage appears to be not dealt by the caster, but the created environment instead. As a result, it does not trigger [Winter's Clutches'](https://bg3.wiki/wiki/Winter's_Clutches) [Encrusted with Frost](../../conditions/encrusted-with-frost.md) effect.
+- The spell's cold damage appears to be not dealt by the caster, but the created environment instead. As a result, it does not trigger [Winter's Clutches'](../../equipment/handwear/winters-clutches.md) [Encrusted with Frost](../../conditions/encrusted-with-frost.md) effect.
 - The incantation for Hunger of Hadar is **Ira Et Dolor**, Latin for *"Anger and pain"*.
 
 ## Bugs

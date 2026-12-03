@@ -50,16 +50,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Bear's Endurance](https://bg3.wiki/wiki/Bear's_Endurance)
+- [Bear's Endurance](bears-endurance.md)
 - [Bull's Strength](bulls-strength.md)
 - [Cat's Grace](cats-grace.md)
-- [Eagle's Splendour](https://bg3.wiki/wiki/Eagle's_Splendour)
-- [Fox's Cunning](https://bg3.wiki/wiki/Fox's_Cunning)
-- [Owl's Wisdom](https://bg3.wiki/wiki/Owl's_Wisdom)
+- [Eagle's Splendour](eagles-splendour.md)
+- [Fox's Cunning](foxs-cunning.md)
+- [Owl's Wisdom](owls-wisdom.md)
 
 ## How to learn
 

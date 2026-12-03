@@ -26,7 +26,7 @@ properties:
 
 # Rays of Fire (Cantrip)
 
-> For the Rays of Fire spell used by enemies and Cambion (Planar Ally) see [Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire)
+> For the Rays of Fire spell used by enemies and Cambion (Planar Ally) see [Rays of Fire](../level-2/rays-of-fire.md)
 
 **Rays of Fire** is a [cantrip](../spells.md). This spell allows spellcasters to hurl 3 rays of fire at targets within range. The rays can all target the same creature, or they can be dispersed to different targets.
 
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 

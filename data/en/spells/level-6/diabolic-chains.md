@@ -29,7 +29,7 @@ properties:
 
 # Diabolic Chains
 
-**Diabolic Chains** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells). This spell is available only to [Raphael](https://bg3.wiki/wiki/Raphael), deals Hellfire damage and pushes back targets 5m. It cannot be learned by party members.
+**Diabolic Chains** is a [level 6 evocation spell](../spells.md). This spell is available only to [Raphael](../../creatures/raphael.md), deals Hellfire damage and pushes back targets 5m. It cannot be learned by party members.
 
 ## Description
 
@@ -37,10 +37,10 @@ Spend 2 [souls](https://bg3.wiki/wiki/Soul_Charges_(condition)) you have consume
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 18~108**: 6d6 [Fire](https://bg3.wiki/wiki/Fire) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)+ 6d6 [Fire](https://bg3.wiki/wiki/Fire) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)+ 6d6 [Fire](https://bg3.wiki/wiki/Fire) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 18~108**: 6d6 [Fire](../../core-rules/damage-types/fire.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)+ 6d6 [Fire](../../core-rules/damage-types/fire.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)+ 6d6 [Fire](../../core-rules/damage-types/fire.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - Pushes: 5 m (17 ft) (on failed Strength saving throw)
   - Creates Area: Hellfire
@@ -57,18 +57,18 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Hellfire
 
-**[Hellfire](https://bg3.wiki/wiki/Hellfire)**Duration: 1 turnAoE: 1 m (3 ft) Radius Deals 6d6 Fire damage per turn that ignores [Resistances](https://bg3.wiki/wiki/Resistant) and [Immunities](https://bg3.wiki/wiki/Immune). Type: [Surface](https://bg3.wiki/wiki/Area#Surface) Condition: Roiling Hellfire **[Roiling Hellfire](https://bg3.wiki/wiki/Roiling_Hellfire)**Duration: Whilst on surface • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
+**[Hellfire](../../core-rules/surfaces/hellfire.md)**Duration: 1 turnAoE: 1 m (3 ft) Radius Deals 6d6 Fire damage per turn that ignores [Resistances](../../core-rules/resistances.md) and [Immunities](../../core-rules/resistances.md). Type: [Surface](../../core-rules/areas.md) Condition: Roiling Hellfire **[Roiling Hellfire](../../conditions/roiling-hellfire.md)**Duration: Whilst on surface • Flames from the heart of Avernus engulf this entity, inflicting 6d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)
 
 ## Notes
 
-- The pushback effect has a separate [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) [Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to avoid it, even if the initial Dexterity saving throw was successful.
-- [Evasion](https://bg3.wiki/wiki/Evasion) does not reduce the damage of this spell despite the fact that it uses a Dexterity saving throw.
-- Uses two [Soul Charges](https://bg3.wiki/wiki/Soul_Charges).
+- The pushback effect has a separate [Spell Save DC](../../core-rules/dice-rolls.md) [Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) to avoid it, even if the initial Dexterity saving throw was successful.
+- [Evasion](../../features/passive/evasion.md) does not reduce the damage of this spell despite the fact that it uses a Dexterity saving throw.
+- Uses two [Soul Charges](../../conditions/soul-charges.md).

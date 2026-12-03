@@ -24,21 +24,21 @@ properties:
 
 # Reapply Hunter's Mark
 
-**Reapply Hunter's Mark** is a [level 1 divination spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to cast Hunter's Mark on other creatures again without using Spell Slots if the previous targets were successfully hunted.
+**Reapply Hunter's Mark** is a [level 1 divination spell](../spells.md). This spell allows spellcasters to cast Hunter's Mark on other creatures again without using Spell Slots if the previous targets were successfully hunted.
 
 ## Description
 
-Shift your Hunter's Mark to a new creature without using a [Spell Slot](https://bg3.wiki/wiki/Spell_Slot).
+Shift your Hunter's Mark to a new creature without using a [Spell Slot](../spells.md).
 
-If the target dies before the spell ends, you can mark a new creature without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+If the target dies before the spell ends, you can mark a new creature without expending a [spell slot](../spells.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~6**: 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) (Per weapon attack)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~6**: 1d6 [Weapon](../../equipment/weapons/weapons.md) (Per weapon attack)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -52,18 +52,18 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## Condition: Hunter's Mark Quarry
 
-**[Hunter's Mark Quarry](https://bg3.wiki/wiki/Hunter%27s_Mark_Quarry)**
+**[Hunter's Mark Quarry](../../conditions/hunters-mark-quarry.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity suffers an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage if the spellcaster hits it with a weapon attack.
+- Affected entity suffers an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage if the spellcaster hits it with a weapon attack.
 
 ## How to learn
 
 Granted by spells:
 
-- [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark)
+- [Hunter's Mark](hunters-mark.md)

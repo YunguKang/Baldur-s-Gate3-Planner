@@ -34,7 +34,7 @@ properties:
 
 ## Description
 
-Tentacles sprout from the ground, turning the area into [Difficult Terrain](../../conditions/difficult-terrain.md), attacking and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) creatures within.
+Tentacles sprout from the ground, turning the area into [Difficult Terrain](../../conditions/difficult-terrain.md), attacking and [Smothering](../../conditions/black-tentacles-condition.md) creatures within.
 
 ## Properties
 
@@ -59,11 +59,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Black Tentacles
 
-**[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Squirming, ebony tentacles fill the area, turning it into [Difficult Terrain](../../conditions/difficult-terrain.md), and dealing 3~18 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage to all creatures entering it and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) them. Type: [Surface](../../core-rules/areas.md) Condition: Black Tentacles **[Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition))**Duration: Whilst on surface[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Restrained by dark tendrils. Affected entity can't move and takes 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn. • [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md) Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
+**[Black Tentacles](../../core-rules/surfaces/black-tentacles.md)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Squirming, ebony tentacles fill the area, turning it into [Difficult Terrain](../../conditions/difficult-terrain.md), and dealing 3~18 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage to all creatures entering it and [Smothering](../../conditions/black-tentacles-condition.md) them. Type: [Surface](../../core-rules/areas.md) Condition: Black Tentacles **[Black Tentacles](../../conditions/black-tentacles-condition.md)**Duration: Whilst on surface[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Restrained by dark tendrils. Affected entity can't move and takes 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage per turn. • [Attack Rolls](../../core-rules/attacks.md) against the affected entity have [Advantage](../../core-rules/advantage.md), while the entity's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md) Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)**Duration: Whilst on surface • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
@@ -77,11 +77,11 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Evard's Black Tentacles](https://bg3.wiki/wiki/Scroll_of_Evard's_Black_Tentacles) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Evard's Black Tentacles](../../items/consumables/scroll-of-evards-black-tentacles.md) to their spellbooks.
 
 ## Notes
 
-- [Black Tentacles](https://bg3.wiki/wiki/Black_Tentacles_(condition)) condition has two possible effects: it can prevent a character from moving, and it can deal damage.
+- [Black Tentacles](../../conditions/black-tentacles-condition.md) condition has two possible effects: it can prevent a character from moving, and it can deal damage.
 - There is a saving throw for restraining, and restraining may happen
   - when the spell is cast
   - at the beginning of a character's turn

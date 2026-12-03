@@ -22,18 +22,18 @@ properties:
 
 # Cosmic Omen: Ability Check
 
-**Cosmic Omen: Ability Check** is a [cantrip](https://bg3.wiki/wiki/Spells). This cantrip allows users to grant a temporary bonus to a creature's Ability Checks.
+**Cosmic Omen: Ability Check** is a [cantrip](../spells.md). This cantrip allows users to grant a temporary bonus to a creature's Ability Checks.
 
 ## Description
 
-Give your allies a +1d6 bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Give your allies a +1d6 bonus to [Ability Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen_(resource))
+- **Cost**: [Cosmic Omen](../../features/other/cosmic-omen-resource.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## Technical details
 
@@ -43,18 +43,18 @@ UID
 
 ## Condition: Cosmic Omen: Ability Check
 
-**[Cosmic Omen: Ability Check](https://bg3.wiki/wiki/Cosmic_Omen:_Ability_Check_(condition))**
+**[Cosmic Omen: Ability Check](../../conditions/cosmic-omen-ability-check-condition.md)**
 
 Duration: 10 turns
 
-- Gains a **+1d6** bonus to [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+- Gains a **+1d6** bonus to [Ability Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
 Other ways to learn:
 
-- Granted by using [Cosmic Omen](https://bg3.wiki/wiki/Cosmic_Omen) during a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Granted by using [Cosmic Omen](../../features/passive/cosmic-omen.md) during a [Long Rest](../../core-rules/resting.md).
 
 ## Notes
 
-- Shares the same icon as [Guidance](https://bg3.wiki/wiki/Guidance). However, both bonuses stack.
+- Shares the same icon as [Guidance](guidance.md). However, both bonuses stack.

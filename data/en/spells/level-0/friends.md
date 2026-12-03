@@ -28,7 +28,7 @@ properties:
 
 ## Description
 
-Gain [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) against a non-[hostile](https://bg3.wiki/wiki/Hostile) creature.
+Gain [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) against a non-[hostile](../../core-rules/hostile.md) creature.
 
 This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Friends
 
-**[Friends](https://bg3.wiki/wiki/Friends_(condition))**
+**[Friends](../../conditions/friends-condition.md)**
 
 Duration: 10 turns
 
@@ -82,6 +82,6 @@ Other ways to learn:
 
 ## Notes
 
-- If cast on companions, they lose 10 [approval](../../core-rules/approval.md) when the effect ends, regardless of difficulty. On Tactician and above difficulty, casting the cantrip on someone is considered a crime. Some targets may immediately become [hostile](https://bg3.wiki/wiki/Hostile) if they see the caster upon the effect expiring.
+- If cast on companions, they lose 10 [approval](../../core-rules/approval.md) when the effect ends, regardless of difficulty. On Tactician and above difficulty, casting the cantrip on someone is considered a crime. Some targets may immediately become [hostile](../../core-rules/hostile.md) if they see the caster upon the effect expiring.
   - If using custom difficulty, this behaviour is specifically tied to the **Additional Combat Mechanics** option.
 - [Split Enchantment](../../features/passive/split-enchantment.md), the level 10 feature of [Enchantment School](../../classes/subclasses/enchantment-school.md) Wizards, breaks the casting of this cantrip in dialogue dice rolling, and does not result in the roll being made with advantage.

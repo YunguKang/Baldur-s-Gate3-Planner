@@ -48,12 +48,12 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), Wildshape
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), Wildshape
 
 ## Variants
 
 - [Fire Shield: Warm](fire-shield-warm.md)
-- [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill)
+- [Fire Shield: Chill](fire-shield-chill.md)
 
 ## How to learn
 
@@ -68,7 +68,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fire Shield](https://bg3.wiki/wiki/Scroll_of_Fire_Shield) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fire Shield](../../items/consumables/scroll-of-fire-shield.md) to their spellbooks.
 
 ## Notes
 
@@ -76,4 +76,4 @@ Other ways to learn:
 
 ## Bugs
 
-- Contrary to the description, neither [Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition)) nor [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)) applies any gameplay light effect to the affected creature.
+- Contrary to the description, neither [Fire Shield: Warm](../../conditions/fire-shield-warm-condition.md) nor [Fire Shield: Chill](../../conditions/fire-shield-chill-condition.md) applies any gameplay light effect to the affected creature.

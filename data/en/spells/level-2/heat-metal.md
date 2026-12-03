@@ -61,7 +61,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
@@ -69,7 +69,7 @@ Spell flags
 
 ## Condition: Weapon Dropped!
 
-**[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
+**[Weapon Dropped!](../../conditions/weapon-dropped.md)**
 
 [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
@@ -77,7 +77,7 @@ Spell flags
 
 ## Condition: Heat Metal: Disadvantage
 
-**[Heat Metal: Disadvantage](https://bg3.wiki/wiki/Heat_Metal:_Disadvantage)**
+**[Heat Metal: Disadvantage](../../conditions/heat-metal-disadvantage.md)**
 
 Duration: 1 turn
 
@@ -85,7 +85,7 @@ Duration: 1 turn
 
 ## Condition: Heat Metal
 
-**[Heat Metal](https://bg3.wiki/wiki/Heat_Metal_(condition))**
+**[Heat Metal](../../conditions/heat-metal-condition.md)**
 
 Duration: 10 turns
 
@@ -104,11 +104,11 @@ Used by creatures: [Magma Mephit](../../creatures/magma-mephit.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Heat Metal](https://bg3.wiki/wiki/Scroll_of_Heat_Metal) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Heat Metal](../../items/consumables/scroll-of-heat-metal.md) has been entirely removed from the game.
 
 ## Notes
 
-- The bonus action cast provided by the [Heat Metal](https://bg3.wiki/wiki/Heat_Metal_(condition)) condition receives the same upcasting damage bonus as the main cast.
+- The bonus action cast provided by the [Heat Metal](../../conditions/heat-metal-condition.md) condition receives the same upcasting damage bonus as the main cast.
 - The bonus action recast is not available until the caster's next turn.
 - Having resistance or immunity to fire does not prevent the weapon disarm effect.
 - [Reapply Heat Metal](heat-metal-reapply-damage.md) is a "granted" spell, or one that can be recast. *Granted spells* are issued to the caster after casting the original, and can be cast again without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, [Reapply Heat Metal](heat-metal-reapply-damage.md)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Heat Metal. In this case, it may result in an unexpectedly low spell save DC.

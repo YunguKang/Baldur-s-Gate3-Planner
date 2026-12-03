@@ -26,23 +26,23 @@ properties:
 
 # Bestow Curse: Constitution Disadvantage
 
-**Bestow Curse: Constitution Disadvantage** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to curse a target, causing it to suffer Disadvantage on Constitution Checks and Saving Throws.
+**Bestow Curse: Constitution Disadvantage** is a [level 3 necromancy spell](../spells.md). This spell allows spellcasters to curse a target, causing it to suffer Disadvantage on Constitution Checks and Saving Throws.
 
 ## Description
 
-Curse a creature with your touch. It suffers [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Curse a creature with your touch. It suffers [Disadvantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): The duration is increased to 20 turns when cast at level 4, to 50 turns at level 5, and to 100 turns at level 6.
+[Upcasting](../../core-rules/upcasting.md): The duration is increased to 20 turns when cast at level 4, to 50 turns at level 5, and to 100 turns at level 6.
 
 ## Technical details
 
@@ -52,18 +52,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Cursed: Constitution
 
-**[Cursed: Constitution](https://bg3.wiki/wiki/Cursed:_Constitution)**
+**[Cursed: Constitution](../../conditions/cursed-constitution.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Constitution](https://bg3.wiki/wiki/Constitution).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Constitution](../../core-rules/abilities/constitution.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Bestow Curse](https://bg3.wiki/wiki/Bestow_Curse)
+This spell is a variation of:<br>[Bestow Curse](bestow-curse.md)

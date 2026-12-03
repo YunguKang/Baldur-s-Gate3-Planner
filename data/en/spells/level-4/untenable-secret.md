@@ -27,20 +27,20 @@ properties:
 
 # Untenable Secret
 
-**Untenable Secret** is a [level 4 enchantment spell](https://bg3.wiki/wiki/Spells). Forces the target to make a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be forced to share a secret. Failure to do so results in taking Necrotic damage. It cannot be learned by party members.
+**Untenable Secret** is a [level 4 enchantment spell](../spells.md). Forces the target to make a Wisdom [Saving Throw](../../core-rules/saving-throws.md) or be forced to share a secret. Failure to do so results in taking Necrotic damage. It cannot be learned by party members.
 
 ## Description
 
 Inflict a mind-scarring secret upon a creature that it must pass on to an ally or receive damage after 1 turn.
 
-The afflicted creature learns the spell [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret).
+The afflicted creature learns the spell [Share Untenable Secret](share-untenable-secret.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 3~24**: 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 3~24**: 3d8 [Psychic](../../core-rules/damage-types/psychic.md) (Per turn)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Range: 2 m (7 ft)
 
 ## At higher levels
@@ -55,18 +55,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Untenable Secret
 
-**[Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret_(condition))**
+**[Untenable Secret](../../conditions/untenable-secret-condition.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Ravaged by a monstrous secret. Affected entity must cast [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret) on an ally or suffer debilitating [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- Ravaged by a monstrous secret. Affected entity must cast [Share Untenable Secret](share-untenable-secret.md) on an ally or suffer debilitating [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## How to learn
 
-Used by creatures: [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver)
+Used by creatures: [Justiciar Nightweaver](../../creatures/justiciar-nightweaver.md)

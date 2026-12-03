@@ -28,7 +28,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Dispel Magic** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). It allows the caster to dispel magic cast upon a character or object.
+**Dispel Magic** is a [level 3 abjuration spell](../spells.md). It allows the caster to dispel magic cast upon a character or object.
 
 ## Description
 
@@ -36,9 +36,9 @@ Remove the magic cast upon a character or object.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md)
   - Range: 36 m (120 ft)
 
 ## At higher levels
@@ -53,18 +53,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Dispel Magic](https://bg3.wiki/wiki/Scroll_of_Dispel_Magic) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Dispel Magic](../../items/consumables/scroll-of-dispel-magic.md) is unobtainable without third party tools.
 
 ## Notes
 
 - Using this spell in-game is limited to very specific situations based on scripting, and may have unintended consequences.
-- According to Swen Vincke, [Larian](https://bg3.wiki/wiki/Larian) tried to make D&D's Dispel Magic work for a long time, but 'it would've doubled the size of the game'.[url 1]
+- According to Swen Vincke, [Larian](../../meta/larian-studios.md) tried to make D&D's Dispel Magic work for a long time, but 'it would've doubled the size of the game'.[url 1]
 
 ## References
 

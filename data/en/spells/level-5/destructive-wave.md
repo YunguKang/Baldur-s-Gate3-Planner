@@ -57,12 +57,12 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Destructive Wave: Necrotic](https://bg3.wiki/wiki/Destructive_Wave:_Necrotic)
-- [Destructive Wave: Radiant](https://bg3.wiki/wiki/Destructive_Wave:_Radiant)
+- [Destructive Wave: Necrotic](destructive-wave-necrotic.md)
+- [Destructive Wave: Radiant](destructive-wave-radiant.md)
 
 ## Condition: Prone
 
@@ -86,7 +86,7 @@ Classes:
 
 Other ways to learn:
 
-- Granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md) with [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder) active (Recharge: [Short rest](../../core-rules/resting.md))
+- Granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md) with [Bone-shaking Thunder](../level-4/bone-shaking-thunder.md) active (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
@@ -95,4 +95,4 @@ Other ways to learn:
 
 ## Bugs
 
-- This spell is classified as a [Radiant](../../core-rules/damage-types/radiant.md) or [Necrotic](../../core-rules/damage-types/necrotic.md) spell depending on the variant rather than a [Thunder](../../core-rules/damage-types/thunder.md) spell. This means it will not work with Tempest Domain's [Destructive Wrath](../../features/passive/destructive-wrath.md) or [Bone-shaking Thunder's](https://bg3.wiki/wiki/Bone-shaking_Thunder) bonus damage.
+- This spell is classified as a [Radiant](../../core-rules/damage-types/radiant.md) or [Necrotic](../../core-rules/damage-types/necrotic.md) spell depending on the variant rather than a [Thunder](../../core-rules/damage-types/thunder.md) spell. This means it will not work with Tempest Domain's [Destructive Wrath](../../features/passive/destructive-wrath.md) or [Bone-shaking Thunder's](../level-4/bone-shaking-thunder.md) bonus damage.

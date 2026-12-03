@@ -23,7 +23,7 @@ properties:
 
 # Minor Illusion
 
-**Minor Illusion** is a [cantrip (Illusion)](../spells.md). It conjures a [simple illusion](https://bg3.wiki/wiki/Cat_(Minor_Illusion)) to distract and / or lure creatures.
+**Minor Illusion** is a [cantrip (Illusion)](../spells.md). It conjures a [simple illusion](../../creatures/cat-minor-illusion.md) to distract and / or lure creatures.
 
 ## Description
 
@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IgnoreSilence](../technical/ignoresilence-spell-flag.md), [Invisible](../technical/invisible-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Stealth](../technical/stealth-spell-flag.md)
 
 ## Creature: Cat (Minor Illusion)
 

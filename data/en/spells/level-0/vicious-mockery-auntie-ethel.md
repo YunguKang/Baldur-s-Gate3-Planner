@@ -26,20 +26,20 @@ properties:
 
 # Vicious Mockery (Auntie Ethel)
 
-> See also: [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation))
+> See also: [Vicious Mockery (disambiguation)](../../disambiguation/vicious-mockery-disambiguation.md)
 
-**Vicious Mockery** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). A stronger variant of [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery), boasting increased damage and range, and costing a [bonus action](https://bg3.wiki/wiki/Bonus_action). It cannot be learned by party members.
+**Vicious Mockery** is a [cantrip (Enchantment)](../spells.md). A stronger variant of [Vicious Mockery](vicious-mockery.md), boasting increased damage and range, and costing a [bonus action](../../core-rules/resources.md). It cannot be learned by party members.
 
 ## Description
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../../core-rules/advantage.md) on its next [Attack Roll](../../core-rules/attacks.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~8**: 2d4 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~8**: 2d4 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 26 m (87 ft)
 
 ## Technical details
@@ -50,20 +50,20 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Vicious Mockery
 
-**[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition))**
+**[Vicious Mockery](../../conditions/vicious-mockery-condition.md)**
 
 Duration: 2 turns
 
-- [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+- [Disadvantage](../../core-rules/advantage.md) on the next [Attack Roll](../../core-rules/attacks.md).
 
 ## How to learn
 
-Used by creatures: [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel)
+Used by creatures: [Auntie Ethel](../../creatures/auntie-ethel.md)
 
 ## Notes
 
-- Auntie Ethel's [insulting remarks](https://bg3.wiki/wiki/List_of_Vicious_Mockery_insults) when casting this spell are different from the general [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) lines and are specifically targeted against the identity of the target. This includes mocking a target for their race or [Origin](https://bg3.wiki/wiki/Origin) backstory.
+- Auntie Ethel's [insulting remarks](../../lists/list-of-vicious-mockery-insults.md) when casting this spell are different from the general [Vicious Mockery](vicious-mockery.md) lines and are specifically targeted against the identity of the target. This includes mocking a target for their race or [Origin](../../character-creation/origins.md) backstory.

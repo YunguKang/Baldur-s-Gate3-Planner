@@ -24,18 +24,18 @@ properties:
 
 # Magic Missile (Illithid Arcanist)
 
-**Magic Missile** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It is a version of [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) unique to [Illithid Arcanists](https://bg3.wiki/wiki/Illithid_Arcanist) that is roughly equivalent to the normal spell upcast to level 4. It cannot be learned by party members.
+**Magic Missile** is a [level 1 evocation spell](../spells.md). It is a version of [Magic Missile](magic-missile.md) unique to [Illithid Arcanists](../../creatures/illithid-arcanist.md) that is roughly equivalent to the normal spell upcast to level 4. It cannot be learned by party members.
 
 ## Description
 
-Create six darts of magical force, each dealing 1d4 + 5 [Force](https://bg3.wiki/wiki/Force) damage to its target.
+Create six darts of magical force, each dealing 1d4 + 5 [Force](../../core-rules/damage-types/force.md) damage to its target.
 
 The darts always hit their target, and can each be targeted individually.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 36~54**: 6d4 + 30 [Force](https://bg3.wiki/wiki/Force) (1d4 + 5 [Force](https://bg3.wiki/wiki/Force) per projectile)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 36~54**: 6d4 + 30 [Force](../../core-rules/damage-types/force.md) (1d4 + 5 [Force](../../core-rules/damage-types/force.md) per projectile)
 - **Details**: Range: 30 m (100 ft)
 
 ## At higher levels
@@ -50,18 +50,18 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
+Used by creatures: [Illithid Arcanist](../../creatures/illithid-arcanist.md)
 
 ## Notes
 
-- The range of this spell is exceptionally long at 30 m (100 ft). This allows the [Illithid Arcanists](https://bg3.wiki/wiki/Illithid_Arcanist) to target the party from far in the backline.
-- While this is only classified as a level 1 spell, it is equivalent to a normal [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) cast at 4th level (six projectiles).
-- Illithid Arcanists also have [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation) adding +4 damage to each missile. This is not reflected in the in-game tooltip.
+- The range of this spell is exceptionally long at 30 m (100 ft). This allows the [Illithid Arcanists](../../creatures/illithid-arcanist.md) to target the party from far in the backline.
+- While this is only classified as a level 1 spell, it is equivalent to a normal [Magic Missile](magic-missile.md) cast at 4th level (six projectiles).
+- Illithid Arcanists also have [Empowered Evocation](../../features/passive/empowered-evocation.md) adding +4 damage to each missile. This is not reflected in the in-game tooltip.
 
 ## Bugs
 
-- Due to an incomplete list of spell checks, [Shield](https://bg3.wiki/wiki/Shield_(spell)) will not reduce the damage of these magic missiles for the rest of the turn *after* Shield is used as a reaction.
+- Due to an incomplete list of spell checks, [Shield](shield-spell.md) will not reduce the damage of these magic missiles for the rest of the turn *after* Shield is used as a reaction.

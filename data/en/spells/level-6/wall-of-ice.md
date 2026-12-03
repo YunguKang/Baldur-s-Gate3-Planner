@@ -35,7 +35,7 @@ properties:
 
 Raise a wall of solid ice that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) damage to anyone standing in its way.
 
-When the ice is broken, it leaves behind a [cloud of frigid air](https://bg3.wiki/wiki/Ice_Cloud) that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) per turn to creatures within.
+When the ice is broken, it leaves behind a [cloud of frigid air](../../core-rules/surfaces/ice-cloud.md) that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) per turn to creatures within.
 
 ## Properties
 
@@ -59,11 +59,11 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Wall of Ice
 
-**[Wall of Ice](https://bg3.wiki/wiki/Wall_of_Ice_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Line A pillar made of solid ice. When the ice is broken, it leaves behind a cloud of frigid air that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) per turn to creatures within. Type: [Summoned](../../core-rules/areas.md)
+**[Wall of Ice](../areas/wall-of-ice-area.md)**Duration: 10 turnsAoE: 9 m (30 ft) Line A pillar made of solid ice. When the ice is broken, it leaves behind a cloud of frigid air that deals 10d6 [Cold](../../core-rules/damage-types/cold.md) per turn to creatures within. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
@@ -73,7 +73,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Ice](https://bg3.wiki/wiki/Scroll_of_Wall_of_Ice) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Wall of Ice](../../items/consumables/scroll-of-wall-of-ice.md) to their spellbooks.
 
 ## Notes
 

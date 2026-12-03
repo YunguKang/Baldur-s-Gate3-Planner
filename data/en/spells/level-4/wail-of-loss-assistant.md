@@ -24,22 +24,22 @@ properties:
 
 # Wail of Loss (Assistant)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Wail of Loss** is a [level 4 spell](https://bg3.wiki/wiki/Spells). It is a spell automatically cast by [Malus Thorm's](https://bg3.wiki/wiki/Malus_Thorm) assistants whenever he reacts with [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss)Unknown action in Honour mode. It cannot be learned by party members.
+**Wail of Loss** is a [level 4 spell](../spells.md). It is a spell automatically cast by [Malus Thorm's](../../creatures/malus-thorm.md) assistants whenever he reacts with [Wail of Loss](../../features/actions/wail-of-loss.md)Unknown action in Honour mode. It cannot be learned by party members.
 
 ## Description
 
-[Confuse](https://bg3.wiki/wiki/Confused) your foes with a shriek of absence.
+[Confuse](../../conditions/confused.md) your foes with a shriek of absence.
 
 Pushes targets back by 3 m (10 ft).
 
 ## Properties
 
-Damage: 4~244d6 [Psychic](https://bg3.wiki/wiki/Psychic)
+Damage: 4~244d6 [Psychic](../../core-rules/damage-types/psychic.md)
 
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 9)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 9)
   - AoE: 4 m (13 ft) Radius
   - Recharge: Per turn
 
@@ -55,17 +55,17 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Confused
 
-**[Confused](https://bg3.wiki/wiki/Confused)**
+**[Confused](../../conditions/confused.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 9)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 9)
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## How to learn
 
@@ -73,4 +73,4 @@ Used by creatures: [Sister Hunna](https://bg3.wiki/wiki/Sister_Hunna), [Sister V
 
 ## Notes
 
-- In [Patch #7](https://bg3.wiki/wiki/Patch_Notes) the radius of the effect was increased from 3 m to 4 m.
+- In [Patch #7](../../meta/patch-notes.md) the radius of the effect was increased from 3 m to 4 m.

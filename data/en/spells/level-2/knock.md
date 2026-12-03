@@ -45,7 +45,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -56,11 +56,11 @@ Classes:
 
 Granted by items:
 
-- [Knock Knuckle Gloves](https://bg3.wiki/wiki/Knock_Knuckle_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Knock Knuckle Gloves](../../equipment/handwear/knock-knuckle-gloves.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Knock](https://bg3.wiki/wiki/Scroll_of_Knock) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Knock](../../items/consumables/scroll-of-knock.md) to their spellbooks.
 
 ## Notes
 

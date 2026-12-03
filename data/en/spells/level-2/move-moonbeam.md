@@ -29,7 +29,7 @@ properties:
 
 # Move Moonbeam
 
-**Move Moonbeam** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to move their [Moonbeam](https://bg3.wiki/wiki/Moonbeam) to a different location, damaging creatures that enter it.
+**Move Moonbeam** is a [level 2 evocation spell](../spells.md). This spell allows spellcasters to move their [Moonbeam](moonbeam.md) to a different location, damaging creatures that enter it.
 
 ## Description
 
@@ -37,17 +37,17 @@ Move the beam of moonlight up to 18 m (60 ft). The beam of light damages any cre
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~20**: 2d10 [Radiant](https://bg3.wiki/wiki/Radiant) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~20**: 2d10 [Radiant](../../core-rules/damage-types/radiant.md) (Per turn)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 1 m (3 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When [Moonbeam](https://bg3.wiki/wiki/Moonbeam) is cast at 3rd level or higher, this damage also increases by 1d10 [Radiant](https://bg3.wiki/wiki/Radiant) for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): When [Moonbeam](moonbeam.md) is cast at 3rd level or higher, this damage also increases by 1d10 [Radiant](../../core-rules/damage-types/radiant.md) for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -57,10 +57,10 @@ UID
 
 Spell flags
 
-CannotTargetItems, [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+CannotTargetItems, [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Moonbeam](https://bg3.wiki/wiki/Moonbeam)
+- [Moonbeam](moonbeam.md)

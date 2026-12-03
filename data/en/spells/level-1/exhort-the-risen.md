@@ -49,15 +49,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Command: Halt (Undead)](https://bg3.wiki/wiki/Command:_Halt_(Undead))
-- [Command: Grovel (Undead)](https://bg3.wiki/wiki/Command:_Grovel_(Undead))
-- [Command: Flee (Undead)](https://bg3.wiki/wiki/Command:_Flee_(Undead))
-- [Command: Drop (Undead)](https://bg3.wiki/wiki/Command:_Drop_(Undead))
-- [Command: Approach (Undead)](https://bg3.wiki/wiki/Command:_Approach_(Undead))
+- [Command: Halt (Undead)](command-halt-undead.md)
+- [Command: Grovel (Undead)](command-grovel-undead.md)
+- [Command: Flee (Undead)](command-flee-undead.md)
+- [Command: Drop (Undead)](command-drop-undead.md)
+- [Command: Approach (Undead)](command-approach-undead.md)
 
 ## How to learn
 

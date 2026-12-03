@@ -22,15 +22,15 @@ properties:
 
 # Withering Gift
 
-**Withering Gift** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to give their stolen life force to a target of their choosing. It cannot be learned by party members.
+**Withering Gift** is a [level 4 necromancy spell](../spells.md). This spell allows spellcasters to give their stolen life force to a target of their choosing. It cannot be learned by party members.
 
 ## Description
 
-Give your [Withering Life Force](https://bg3.wiki/wiki/Withering_Life_Force) to another creature.
+Give your [Withering Life Force](../../conditions/withering-life-force.md) to another creature.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -45,17 +45,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Withering Life Force
 
-**[Withering Life Force](https://bg3.wiki/wiki/Withering_Life_Force)**
+**[Withering Life Force](../../conditions/withering-life-force.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Stole a creature's life force and gained 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Stole a creature's life force and gained 20 [temporary hit points](../../core-rules/hit-points.md).
 - Reconstituted Arcanists can hand their Withering Life Force to other creatures.
 
 ## How to learn
 
-Used by creatures: [Reconstituted Arcanist](https://bg3.wiki/wiki/Reconstituted_Arcanist)
+Used by creatures: [Reconstituted Arcanist](../../creatures/reconstituted-arcanist.md)

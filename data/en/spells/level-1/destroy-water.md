@@ -24,22 +24,22 @@ properties:
 
 # Destroy Water
 
-**Destroy Water** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). It is a variant of [Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water) that allows spellcasters to destroy an area of water (or water-like surfaces) and removes the [Wet](https://bg3.wiki/wiki/Wet) condition from creatures within its area of effect.
+**Destroy Water** is a [level 1 transmutation spell](../spells.md). It is a variant of [Create or Destroy Water](create-or-destroy-water.md) that allows spellcasters to destroy an area of water (or water-like surfaces) and removes the [Wet](../../conditions/wet.md) condition from creatures within its area of effect.
 
 ## Description
 
-Cause water-based surfaces (such as [Water](https://bg3.wiki/wiki/Water_(surface)), [Steam Cloud](https://bg3.wiki/wiki/Steam_Cloud), [Ice](https://bg3.wiki/wiki/Ice), [Blood](https://bg3.wiki/wiki/Blood_(surface)) and [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin_(surface))) to vanish.
+Cause water-based surfaces (such as [Water](../../core-rules/surfaces/water-surface.md), [Steam Cloud](../../core-rules/surfaces/steam-cloud.md), [Ice](../../core-rules/surfaces/ice.md), [Blood](../../core-rules/surfaces/blood-surface.md) and [Simple Toxin](../../core-rules/surfaces/simple-toxin-surface.md)) to vanish.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
   - AoE: 4 m (13 ft) Radius
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When the spell is cast a 2nd Level or higher, the area of water destroyed increases by 2 m (7 ft) for each spell slot level above 1st.
+[Upcasting](../../core-rules/upcasting.md): When the spell is cast a 2nd Level or higher, the area of water destroyed increases by 2 m (7 ft) for each spell slot level above 1st.
 
 ## Technical details
 
@@ -49,13 +49,13 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Create or Destroy Water](https://bg3.wiki/wiki/Create_or_Destroy_Water)
+This spell is a variation of:<br>[Create or Destroy Water](create-or-destroy-water.md)
 
 ## Notes
 
 - The incantations for Destroy Water are *Aresce* ("Become dry") and *Ares decimos* ("Ten times drier").
-- This spell does not work on [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)).
+- This spell does not work on [Unstable Blood](../../core-rules/surfaces/unstable-blood-surface.md).

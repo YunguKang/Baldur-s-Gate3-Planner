@@ -26,7 +26,7 @@ properties:
 
 # Faerie Fire
 
-> See also: [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire)
+> See also: [Drow Magic: Faerie Fire](drow-magic-faerie-fire.md)
 
 **Faerie Fire** is a [level 1 evocation spell](../spells.md). It allows spellcasters to conjure a brilliant light. Any creature caught in the radius temporarily sheds faint light and prevents [Invisibility](../../conditions/invisible.md).
 
@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Faerie Fire
 
@@ -76,7 +76,7 @@ Granted by feats: [Magic Initiate: Bard](../../features/passive/magic-initiate-b
 
 ## Notes
 
-- [Drow](../../races/drow.md) and [Drow Half-Elf](../../races/half-elf.md) characters receive a unique variant at level 3, [Drow Magic: Faerie Fire](https://bg3.wiki/wiki/Drow_Magic:_Faerie_Fire), which they can cast once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
+- [Drow](../../races/drow.md) and [Drow Half-Elf](../../races/half-elf.md) characters receive a unique variant at level 3, [Drow Magic: Faerie Fire](drow-magic-faerie-fire.md), which they can cast once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
 
 ## Related items
 

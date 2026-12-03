@@ -30,18 +30,18 @@ properties:
 
 # Carrion's Explosive Cloudkill
 
-**Carrion's Explosive Cloudkill** is a [level 5 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to cause an undead corpse to explode, dealing Poison damage to all creatures nearby. It cannot be learned by party members.
+**Carrion's Explosive Cloudkill** is a [level 5 necromancy spell](../spells.md). This spell allows spellcasters to cause an undead corpse to explode, dealing Poison damage to all creatures nearby. It cannot be learned by party members.
 
 ## Description
 
-Force an undead corpse to explode, wounding nearby creatures and creating a large cloud that deals heavy [Poison](https://bg3.wiki/wiki/Poison) damage to those lingering within it.
+Force an undead corpse to explode, wounding nearby creatures and creating a large cloud that deals heavy [Poison](../../core-rules/damage-types/poison.md) damage to those lingering within it.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 9~54**: 4d6 [Slashing](https://bg3.wiki/wiki/Slashing) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)+ 5d6 [Poison](https://bg3.wiki/wiki/Poison) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 9~54**: 4d6 [Slashing](../../core-rules/damage-types/slashing.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)+ 5d6 [Poison](../../core-rules/damage-types/poison.md) (Per turn)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 18 m (60 ft)
   - AoE: 3 m (10 ft) Radius
   - Creates Area: Cloudkill
@@ -59,15 +59,15 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md)
 
 ## Area: Cloudkill
 
-**[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(cloud))**Duration: 10 turnsAoE: 3 m (10 ft) Radius Creatures who remain in the cloud take heavy poison damage. The cloud also heavily obscures what's in it. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Cloudkill **[Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition))**Duration: Whilst on surface • While it remains in the cloud, affected entity takes 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage every turn.
+**[Cloudkill](../../core-rules/surfaces/cloudkill-cloud.md)**Duration: 10 turnsAoE: 3 m (10 ft) Radius Creatures who remain in the cloud take heavy poison damage. The cloud also heavily obscures what's in it. Type: [Cloud](../../core-rules/areas.md) Condition: Cloudkill **[Cloudkill](../../conditions/cloudkill-condition.md)**Duration: Whilst on surface • While it remains in the cloud, affected entity takes 5d8 [Poison](../../core-rules/damage-types/poison.md) damage every turn.
 
 ## How to learn
 
-Used by creatures: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+Used by creatures: [Mystic Carrion](../../creatures/mystic-carrion.md)
 
 ## Notes
 

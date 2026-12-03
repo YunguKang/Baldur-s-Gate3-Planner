@@ -24,7 +24,7 @@ properties:
 
 # Invigorating Flame
 
-**Invigorating Flame** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). This spell allows [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) to revive grease elementals as lava elementals and grease mephits as magma mephits. It cannot be learned by party members.
+**Invigorating Flame** is a [level 4 conjuration spell](../spells.md). This spell allows [Aelis Siryasius](../../creatures/aelis-siryasius.md) to revive grease elementals as lava elementals and grease mephits as magma mephits. It cannot be learned by party members.
 
 ## Description
 
@@ -32,7 +32,7 @@ Ignite the corpses of nearby grease elementals with revitalising flame, resurrec
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 30 m (100 ft) Radius
@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnoreVisionBlock](../technical/ignorevisionblock-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Magma Mephit
 
-| [STR](https://bg3.wiki/wiki/Strength) **8** (-1) | [DEX](https://bg3.wiki/wiki/Dexterity) **12** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **7** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **8** (-1) | [DEX](../../core-rules/abilities/dexterity.md) **12** (+1) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **7** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 12 | 12 | 12 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
@@ -63,7 +63,7 @@ Summoned from a grease mephit, either dead or alive.
 
 ## Creature: Lava Elemental
 
-| [STR](https://bg3.wiki/wiki/Strength) **19** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **8** (-1) | [CON](https://bg3.wiki/wiki/Constitution) **18** (+4) | [INT](https://bg3.wiki/wiki/Intelligence) **5** (-3) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **19** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **8** (-1) | [CON](../../core-rules/abilities/constitution.md) **18** (+4) | [INT](../../core-rules/abilities/intelligence.md) **5** (-3) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 95 | 95 | 95 |
 | Armour Class | Armour Class | Armour Class | 12 | 12 | 12 |
@@ -72,10 +72,10 @@ Summoned from a mud elemental, either dead or alive.
 
 ## Condition: Invigorated Thrall
 
-**[Invigorated Thrall](https://bg3.wiki/wiki/Invigorated_Thrall)**
+**[Invigorated Thrall](../../conditions/invigorated-thrall.md)**
 
 - Creatures created by Invigorating Flame will gain additional hit points based on summoner's wizard level and additional damage based on summoner's profiency bonus.
 
 ## How to learn
 
-Used by creatures: [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
+Used by creatures: [Aelis Siryasius](../../creatures/aelis-siryasius.md)

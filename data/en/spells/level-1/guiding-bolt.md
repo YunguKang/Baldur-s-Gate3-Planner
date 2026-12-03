@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Guiding Bolt
 
@@ -76,13 +76,13 @@ Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate
 
 Granted by items:
 
-- [Seraphic Pugilist Gloves](https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Seraphic Pugilist Gloves](../../equipment/handwear/seraphic-pugilist-gloves.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-Used by creatures: [Adept of the Absolute](https://bg3.wiki/wiki/Adept_of_the_Absolute), [Adrielle](../../creatures/adrielle.md), [Bel](https://bg3.wiki/wiki/Bel), [Dain](https://bg3.wiki/wiki/Dain), [Dorikel](https://bg3.wiki/wiki/Dorikel), [Furek](https://bg3.wiki/wiki/Furek), [Ghulen](https://bg3.wiki/wiki/Ghulen), [Hope](../../creatures/hope.md), [Katelyn Lerskin](https://bg3.wiki/wiki/Katelyn_Lerskin), [Keris](https://bg3.wiki/wiki/Keris), [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz), [Lurgan](https://bg3.wiki/wiki/Lurgan), [Minthara](../../creatures/minthara.md), [Merim](../../creatures/merim.md), [Mola](https://bg3.wiki/wiki/Mola), [Morghal](../../creatures/morghal.md), [Nola](https://bg3.wiki/wiki/Nola), [Stijin](https://bg3.wiki/wiki/Stijin), [Ulova](https://bg3.wiki/wiki/Ulova), [Vicar Humbletoes](../../creatures/humbletoes.md), and [Zoryxx](https://bg3.wiki/wiki/Zoryxx)
+Used by creatures: [Adept of the Absolute](../../creatures/adept-of-the-absolute.md), [Adrielle](../../creatures/adrielle.md), [Bel](../../creatures/bel.md), [Dain](../../creatures/dain.md), [Dorikel](../../creatures/dorikel.md), [Furek](../../creatures/furek.md), [Ghulen](../../creatures/ghulen.md), [Hope](../../creatures/hope.md), [Katelyn Lerskin](../../creatures/katelyn-lerskin.md), [Keris](../../creatures/keris.md), [Lora Bergauz](../../creatures/lora-bergauz.md), [Lurgan](../../creatures/lurgan.md), [Minthara](../../creatures/minthara.md), [Merim](../../creatures/merim.md), [Mola](../../creatures/mola.md), [Morghal](../../creatures/morghal.md), [Nola](../../creatures/nola.md), [Stijin](../../creatures/stijin.md), [Ulova](../../creatures/ulova.md), [Vicar Humbletoes](../../creatures/humbletoes.md), and [Zoryxx](../../creatures/zoryxx.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Guiding Bolt](https://bg3.wiki/wiki/Scroll_of_Guiding_Bolt) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Guiding Bolt](../../items/consumables/scroll-of-guiding-bolt.md) has been entirely removed from the game.
 
 ## Notes
 

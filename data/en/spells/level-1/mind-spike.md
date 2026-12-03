@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## Condition: Mindstruck
 
-**[Mindstruck](https://bg3.wiki/wiki/Mindstruck)**
+**[Mindstruck](../../conditions/mindstruck.md)**
 
 Duration: 3 turns
 

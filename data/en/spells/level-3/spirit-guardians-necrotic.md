@@ -29,31 +29,31 @@ properties:
 
 # Spirit Guardians (Necrotic)
 
-> This article is about the necrotic variation of the spell. For other uses, see [Spirit Guardians (disambiguation)](https://bg3.wiki/wiki/Spirit_Guardians_(disambiguation)).
+> This article is about the necrotic variation of the spell. For other uses, see [Spirit Guardians (disambiguation)](../../disambiguation/spirit-guardians-disambiguation.md).
 
-**Spirit Guardians: Necrotic** is a [level 3 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variation of the spell [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians). This variant deals [Necrotic](https://bg3.wiki/wiki/Necrotic) damage as well as slows the [Movement](https://bg3.wiki/wiki/Movement_Speed) of nearby enemies.
+**Spirit Guardians: Necrotic** is a [level 3 conjuration spell](../spells.md). This spell is a variation of the spell [Spirit Guardians](spirit-guardians.md). This variant deals [Necrotic](../../core-rules/damage-types/necrotic.md) damage as well as slows the [Movement](../../core-rules/resources.md) of nearby enemies.
 
 ## Description
 
 Call forth spirits to protect the area around you.
 
-Nearby enemies take 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Lasts for 10 turns.
+Nearby enemies take 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage per turn, and their [Movement Speed](../../core-rules/resources.md) is halved. Lasts for 10 turns.
 
-Caster can't become [Invisible](https://bg3.wiki/wiki/Invisible) while [Concentrating](https://bg3.wiki/wiki/Concentration) on this spell.
+Caster can't become [Invisible](../../conditions/invisible.md) while [Concentrating](../../core-rules/concentration.md) on this spell.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~24**: 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 3~24**: 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 3 m (10 ft) Radius
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-When the spell is cast using a 4th Level spell slot or higher, damage increases by 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage for each spell slot level above 3rd.
+When the spell is cast using a 4th Level spell slot or higher, damage increases by 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage for each spell slot level above 3rd.
 
 ## Technical details
 
@@ -63,21 +63,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Spirit Guardians Aura
 
-**[Spirit Guardians Aura](https://bg3.wiki/wiki/Spirit_Guardians_Aura)**
+**[Spirit Guardians Aura](../../conditions/spirit-guardians-aura.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Spirits protect the affected entity, damaging enemies within 3 m (10 ft) and halving their [movement speed](https://bg3.wiki/wiki/Movement_speed).
-- Damage dealt is 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) or 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) plus 1d8 per [upcast](https://bg3.wiki/wiki/Upcast) level.
-- Targets succeeding a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) take half damage.
-- The caster can't become [Invisible](https://bg3.wiki/wiki/Invisible_(status_group)) while concentrating on this spell.
+- Spirits protect the affected entity, damaging enemies within 3 m (10 ft) and halving their [movement speed](../../core-rules/resources.md).
+- Damage dealt is 3d8 [Radiant](../../core-rules/damage-types/radiant.md) or 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md) plus 1d8 per [upcast](../../core-rules/upcasting.md) level.
+- Targets succeeding a [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throw](../../core-rules/saving-throws.md) take half damage.
+- The caster can't become [Invisible](../../conditions/technical/invisible-status-group.md) while concentrating on this spell.
 
 ## How to learn
 
-This spell is a variation of:<br>[Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians)
+This spell is a variation of:<br>[Spirit Guardians](spirit-guardians.md)

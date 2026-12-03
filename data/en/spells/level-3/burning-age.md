@@ -21,15 +21,15 @@ properties:
 
 # Burning Age
 
-**Burning Age** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Elemental Age](https://bg3.wiki/wiki/Elemental_Age) and embodies your *Main hand weapon* with burning age, granting it bonus Fire damage and a +1 [Enchantment](https://bg3.wiki/wiki/Enchantment).
+**Burning Age** is a [level 3 transmutation spell](../spells.md). This spell is a variant of [Elemental Age](elemental-age.md) and embodies your *Main hand weapon* with burning age, granting it bonus Fire damage and a +1 [Enchantment](../../core-rules/enchantment.md).
 
 ## Description
 
-Gain a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deal an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Gain a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deal an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 
 ## At higher levels
 
@@ -43,21 +43,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Elemental Weapon: Fire
 
-**[Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire_(condition))**
+**[Elemental Weapon: Fire](../../conditions/elemental-weapon-fire-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Has a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## How to learn
 
-This spell is a variation of:<br>[Elemental Age](https://bg3.wiki/wiki/Elemental_Age)
+This spell is a variation of:<br>[Elemental Age](elemental-age.md)
 
 ## Notes
 
-- This effect does not stack with [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon), [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) or [Elemental Age](https://bg3.wiki/wiki/Elemental_Age).
-- It does stack with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon).
+- This effect does not stack with [Draconic Elemental Weapon](draconic-elemental-weapon.md), [Elemental Weapon](elemental-weapon.md) or [Elemental Age](elemental-age.md).
+- It does stack with [Magic Weapon](../level-2/magic-weapon.md).

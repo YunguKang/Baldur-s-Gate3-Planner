@@ -49,15 +49,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Protection from Energy: Acid](https://bg3.wiki/wiki/Protection_from_Energy:_Acid)
-- [Protection from Energy: Cold](https://bg3.wiki/wiki/Protection_from_Energy:_Cold)
-- [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire)
-- [Protection from Energy: Lightning](https://bg3.wiki/wiki/Protection_from_Energy:_Lightning)
-- [Protection from Energy: Thunder](https://bg3.wiki/wiki/Protection_from_Energy:_Thunder)
+- [Protection from Energy: Acid](protection-from-energy-acid.md)
+- [Protection from Energy: Cold](protection-from-energy-cold.md)
+- [Protection from Energy: Fire](protection-from-energy-fire.md)
+- [Protection from Energy: Lightning](protection-from-energy-lightning.md)
+- [Protection from Energy: Thunder](protection-from-energy-thunder.md)
 
 ## How to learn
 
@@ -68,4 +68,4 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Protection from Energy](https://bg3.wiki/wiki/Scroll_of_Protection_from_Energy) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Protection from Energy](../../items/consumables/scroll-of-protection-from-energy.md) to their spellbooks.

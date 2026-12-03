@@ -25,9 +25,9 @@ properties:
 
 # Spiritual Weapon: Trident
 
-> This article is about the spell. For the summoned weapon, see [Spiritual Weapon (trident)](https://bg3.wiki/wiki/Spiritual_Weapon_(trident)). For other uses, see [Spiritual Weapon (disambiguation)](https://bg3.wiki/wiki/Spiritual_Weapon_(disambiguation)).
+> This article is about the spell. For the summoned weapon, see [Spiritual Weapon (trident)](../../creatures/spiritual-weapon-trident.md). For other uses, see [Spiritual Weapon (disambiguation)](../../disambiguation/spiritual-weapon-disambiguation.md).
 
-**Spiritual Weapon: Trident** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 2 Evocation Spell, [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon). It allows spellcasters to summon a floating Trident that can attack enemies.
+**Spiritual Weapon: Trident** is a [level 2 evocation spell](../spells.md). This spell is a variant of the Level 2 Evocation Spell, [Spiritual Weapon](spiritual-weapon.md). It allows spellcasters to summon a floating Trident that can attack enemies.
 
 ## Description
 
@@ -35,13 +35,13 @@ Create a floating, spectral trident.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~9 + modifiers**: 1d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~9 + modifiers**: 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): For every 2 spell slot levels higher than 2nd, the weapon gains 8 [hit points](https://bg3.wiki/wiki/Hit_points) and deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force) damage.
+[Upcasting](../../core-rules/upcasting.md): For every 2 spell slot levels higher than 2nd, the weapon gains 8 [hit points](../../core-rules/hit-points.md) and deals an additional 1d8 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Spiritual Weapon (trident)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns | 10 turns | 10 turns |
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
@@ -63,23 +63,23 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 | Movement Speed | Movement Speed | Movement Speed | 6 m (20 ft) | 6 m (20 ft) | 6 m (20 ft) |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Trident Thrust](https://bg3.wiki/wiki/Trident_Thrust) (Bonus Action)**: Plunge your glorious spikes into a target.
+- **[Trident Thrust](../../features/actions/trident-thrust.md) (Bonus Action)**: Plunge your glorious spikes into a target.
 
-- **[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike_(Spiritual_Weapon)) (Bonus Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)), which cause extra damage on attacks. (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Piercing Strike](../../features/actions/piercing-strike-spiritual-weapon.md) (Bonus Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)), which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(Spiritual_Weapon)) (Movement Speed)**: Fly to a target position
+- **[Fly](../../features/actions/fly-spiritual-weapon.md) (Movement Speed)**: Fly to a target position
 
 ## Condition: Gaping Wounds
 
-**[Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)**
+**[Gaping Wounds](../../conditions/gaping-wounds.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Successful attacks against the creature deal an additional 2 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- Successful attacks against the creature deal an additional 2 [Piercing](../../core-rules/damage-types/piercing.md) damage.
 - Removed by healing.
 
 ## How to learn
 
-This spell is a variation of:<br>[Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon)
+This spell is a variation of:<br>[Spiritual Weapon](spiritual-weapon.md)

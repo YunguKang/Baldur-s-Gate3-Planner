@@ -61,11 +61,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Vampiric Touch
 
-**[Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch_(condition))**
+**[Vampiric Touch](../../conditions/vampiric-touch-condition.md)**
 
 Duration: 10 turns
 
@@ -81,11 +81,11 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Vampiric Touch](https://bg3.wiki/wiki/Scroll_of_Vampiric_Touch) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Vampiric Touch](../../items/consumables/scroll-of-vampiric-touch.md) to their spellbooks.
 
 ## Notes
 
-- While active, [Vampiric Touch](https://bg3.wiki/wiki/Vampiric_Touch_(condition)) provides the caster with a *Granted* Vampiric Touch spell of the same level. *Granted spells* are issued to the caster after using the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is used when multiclassing, subsequent re-uses use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Vampiric Touch. In this case, it may result in an unexpectedly low spell save DC.
+- While active, [Vampiric Touch](../../conditions/vampiric-touch-condition.md) provides the caster with a *Granted* Vampiric Touch spell of the same level. *Granted spells* are issued to the caster after using the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is used when multiclassing, subsequent re-uses use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Vampiric Touch. In this case, it may result in an unexpectedly low spell save DC.
 
 ## Bugs
 

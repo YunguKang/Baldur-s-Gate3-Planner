@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-[Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
+[Hypnotise](../../conditions/hypnotised.md) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
 This spell can be cast while you are [Silenced](../../conditions/silenced.md).
 
@@ -57,11 +57,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Hypnotised
 
-**[Hypnotised](https://bg3.wiki/wiki/Hypnotised)**
+**[Hypnotised](../../conditions/hypnotised.md)**
 
 Duration: 2 turns
 
@@ -78,10 +78,10 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Hypnotic Pattern](https://bg3.wiki/wiki/Scroll_of_Hypnotic_Pattern) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Hypnotic Pattern](../../items/consumables/scroll-of-hypnotic-pattern.md) to their spellbooks.
 
 ## Notes
 
-- [Undead](../../races/undead.md) creatures (except [Zombies](https://bg3.wiki/wiki/Zombie_(Animate_Dead))), as well as [Constructs](../../creatures/construct.md) and [Doppelgangers](https://bg3.wiki/wiki/Doppelganger_(creature)), are immune to Hypnotic Pattern.[*verify*]
+- [Undead](../../races/undead.md) creatures (except [Zombies](../../creatures/zombie-animate-dead.md)), as well as [Constructs](../../creatures/construct.md) and [Doppelgangers](../../creatures/doppelganger-creature.md), are immune to Hypnotic Pattern.[*verify*]
 - If a companion is hit by the player character's use of the spell, they incur a -10 [approval](../../core-rules/approval.md) upon being released.
 - The caster and its allies will be hit by this spell if in range. To avoid this, the caster may use [Metamagic: Careful Spell](../../features/passive/metamagic-careful-spell.md).

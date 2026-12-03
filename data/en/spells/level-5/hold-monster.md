@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-[Paralyse](https://bg3.wiki/wiki/Hold_Monster_(condition)) a creature. It can't [move](../../core-rules/resources.md), [act](../../core-rules/resources.md), or [react](../../core-rules/reactions.md). Attacks from within 3 m (10 ft) are always [critical hits](../../core-rules/critical-hit.md).
+[Paralyse](../../conditions/hold-monster-condition.md) a creature. It can't [move](../../core-rules/resources.md), [act](../../core-rules/resources.md), or [react](../../core-rules/reactions.md). Attacks from within 3 m (10 ft) are always [critical hits](../../core-rules/critical-hit.md).
 
 No effect on undead.
 
@@ -56,11 +56,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Hold Monster
 
-**[Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition))**
+**[Hold Monster](../../conditions/hold-monster-condition.md)**
 
 Duration: 10 turns
 
@@ -80,7 +80,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Hold Monster](https://bg3.wiki/wiki/Scroll_of_Hold_Monster) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Hold Monster](../../items/consumables/scroll-of-hold-monster.md) to their spellbooks.
 
 ## Bugs
 

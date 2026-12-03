@@ -29,20 +29,20 @@ properties:
 
 # Rolan's Thunderwave
 
-> See also: [Thunderwave](https://bg3.wiki/wiki/Thunderwave)
+> See also: [Thunderwave](thunderwave.md)
 
-**Rolan's Thunderwave** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the [Thunderwave](https://bg3.wiki/wiki/Thunderwave) spell, unique to [Rolan](https://bg3.wiki/wiki/Rolan). It cannot be learned by party members.
+**Rolan's Thunderwave** is a [level 1 evocation spell](../spells.md). This spell is a variant of the [Thunderwave](thunderwave.md) spell, unique to [Rolan](../../creatures/rolan.md). It cannot be learned by party members.
 
 ## Description
 
-Release a focused blast of thunderous force that pushes targets back 12 m (40 ft) and knocks them [Prone](https://bg3.wiki/wiki/Prone).
+Release a focused blast of thunderous force that pushes targets back 12 m (40 ft) and knocks them [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~12**: 2d6 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~12**: 2d6 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 1.5 m (5 ft)
   - AoE: 5 m (17 ft) Cube
   - Pushes: 12 m (40 ft)
@@ -59,27 +59,27 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-Used by creatures: [Rolan](https://bg3.wiki/wiki/Rolan)
+Used by creatures: [Rolan](../../creatures/rolan.md)
 
 ## Notes
 
-- This spell can't be learned by a playable character. It is only available to [Rolan](https://bg3.wiki/wiki/Rolan).
+- This spell can't be learned by a playable character. It is only available to [Rolan](../../creatures/rolan.md).
 - Uniquely, while it costs a spell slot to use, it does not mention any level for the spell slot.

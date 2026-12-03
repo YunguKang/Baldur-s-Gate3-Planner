@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Shield of Faith
 
@@ -65,7 +65,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Sharran Retribution
 
-**[Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition))**
+**[Sharran Retribution](../../conditions/sharran-retribution-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -80,4 +80,4 @@ Granted by items:
 
 ## Bugs
 
-- This spell always applies [Sharran Retribution](https://bg3.wiki/wiki/Sharran_Retribution_(condition)), regardless of which Dark Justiciar Half-Plate variant is used to cast it, despite this condition only being listed on the [very rare variant](../../equipment/armour/dark-justiciar-half-plate-very-rare.md) under [Shar's Protection](../../features/passive/shars-protection.md). However, when applied through the [rare variant](../../equipment/armour/dark-justiciar-half-plate-rare.md), the condition only reduces damage and has no damaging effect.
+- This spell always applies [Sharran Retribution](../../conditions/sharran-retribution-condition.md), regardless of which Dark Justiciar Half-Plate variant is used to cast it, despite this condition only being listed on the [very rare variant](../../equipment/armour/dark-justiciar-half-plate-very-rare.md) under [Shar's Protection](../../features/passive/shars-protection.md). However, when applied through the [rare variant](../../equipment/armour/dark-justiciar-half-plate-rare.md), the condition only reduces damage and has no damaging effect.

@@ -24,15 +24,15 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Lump's Command** is a [level 2 spell](https://bg3.wiki/wiki/Spells). This spell allows Lump to mark a target and increase his and other ogre's damage when throwing objects. It cannot be learned by party members.
+**Lump's Command** is a [level 2 spell](../spells.md). This spell allows Lump to mark a target and increase his and other ogre's damage when throwing objects. It cannot be learned by party members.
 
 ## Description
 
-Lump designates a new nemesis. Each object thrown at the target by an ogre deals an additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
+Lump designates a new nemesis. Each object thrown at the target by an ogre deals an additional 1d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 8 m (27 ft)
 
 ## At higher levels
@@ -47,16 +47,16 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Lump's Nemesis
 
-**[Lump's Nemesis](https://bg3.wiki/wiki/Lump%27s_Nemesis)**
+**[Lump's Nemesis](../../conditions/lumps-nemesis.md)**
 
 Duration: 2 turns
 
-- [Ogres](https://bg3.wiki/wiki/Ogre) deal additional 1d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage when throwing objects at this creature.
+- [Ogres](../../races/ogre.md) deal additional 1d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage when throwing objects at this creature.
 
 ## Notes
 
-- Given the description, this spell was presumably intended for [Lump](https://bg3.wiki/wiki/Lump).
+- Given the description, this spell was presumably intended for [Lump](../../creatures/lump.md).

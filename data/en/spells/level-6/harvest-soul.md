@@ -21,15 +21,15 @@ properties:
 
 # Harvest Soul
 
-**Harvest Soul** is a [level 6 enchantment spell](https://bg3.wiki/wiki/Spells). It can be cast by [Raphael](https://bg3.wiki/wiki/Raphael) to instantly down a creature if it has less than a third of its [Hit Points](https://bg3.wiki/wiki/Hit_Points). It cannot be learned by party members.
+**Harvest Soul** is a [level 6 enchantment spell](../spells.md). It can be cast by [Raphael](../../creatures/raphael.md) to instantly down a creature if it has less than a third of its [Hit Points](../../core-rules/hit-points.md). It cannot be learned by party members.
 
 ## Description
 
-Speak a word of fiendish destruction to instantly kill a creature with less than a third of its hit points, leaving it with a [Severed Soul](https://bg3.wiki/wiki/Severed_Soul).
+Speak a word of fiendish destruction to instantly kill a creature with less than a third of its hit points, leaving it with a [Severed Soul](../../conditions/severed-soul.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -44,4 +44,4 @@ UID
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)

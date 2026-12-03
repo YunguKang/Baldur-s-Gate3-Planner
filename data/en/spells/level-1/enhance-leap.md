@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Jump
 
-**[Jump](https://bg3.wiki/wiki/Jump_(condition))**
+**[Jump](../../conditions/jump-condition.md)**
 
 Duration: 10 turns
 
@@ -81,7 +81,7 @@ Granted by items:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Otherworldly Leap](../../features/passive/otherworldly-leap.md) at level 9+ as a ritual spell.
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Jump](https://bg3.wiki/wiki/Scroll_of_Jump) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Jump](../../items/consumables/scroll-of-jump.md) is unobtainable without third party tools.
 
 ## Notes
 

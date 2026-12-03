@@ -23,11 +23,11 @@ properties:
 
 # Warden of Vitality
 
-**Warden of Vitality** is a [level 3 evocation spell](../spells.md). It allows spellcasters to heal allies repeatedly with [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) using only bonus actions for 10 turns.
+**Warden of Vitality** is a [level 3 evocation spell](../spells.md). It allows spellcasters to heal allies repeatedly with [Restore Vitality](restore-vitality.md) using only bonus actions for 10 turns.
 
 ## Description
 
-While this aura lasts, you can cast [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) as a [Bonus Action](../../core-rules/resources.md) to heal yourself or nearby allies by 2d6 [Hit Points](../../core-rules/hit-points.md).
+While this aura lasts, you can cast [Restore Vitality](restore-vitality.md) as a [Bonus Action](../../core-rules/resources.md) to heal yourself or nearby allies by 2d6 [Hit Points](../../core-rules/hit-points.md).
 
 ## Properties
 
@@ -46,19 +46,19 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality)
+- [Restore Vitality](restore-vitality.md)
 
 ## Condition: Warden of Vitality (aura)
 
-**[Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality_(aura))**
+**[Warden of Vitality](../../conditions/warden-of-vitality-aura.md)**
 
 Duration: 10 turns
 
-- Affected entity can use [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) to heal itself or nearby allies.
+- Affected entity can use [Restore Vitality](restore-vitality.md) to heal itself or nearby allies.
 
 ## How to learn
 

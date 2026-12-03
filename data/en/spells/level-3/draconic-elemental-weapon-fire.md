@@ -22,15 +22,15 @@ properties:
 
 # Draconic Elemental Weapon: Fire
 
-**Draconic Elemental Weapon: Fire** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon) and imbues a weapon with icy might, granting it bonus Fire damage and a +1 bonus to attack rolls.
+**Draconic Elemental Weapon: Fire** is a [level 3 transmutation spell](../spells.md). This spell is a variant of [Draconic Elemental Weapon](draconic-elemental-weapon.md) and imbues a weapon with icy might, granting it bonus Fire damage and a +1 bonus to attack rolls.
 
 ## Description
 
-Imbue a weapon with an icy might. It receives a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Imbue a weapon with an icy might. It receives a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -45,28 +45,28 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Elemental Weapon: Fire
 
-**[Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire_(condition))**
+**[Elemental Weapon: Fire](../../conditions/elemental-weapon-fire-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage.
+- Has a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## How to learn
 
 Granted by items:
 
-- [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-This spell is a variation of:<br>[Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon)
+This spell is a variation of:<br>[Draconic Elemental Weapon](draconic-elemental-weapon.md)
 
 ## Notes
 
-- You can use this spell to enchant a different weapon. Equip [Drakethroat Glaive](https://bg3.wiki/wiki/Drakethroat_Glaive) and throw the weapon you want to enchant onto the ground. Target the weapon on the ground with the buff, then pick it up and equip it.
-- A [Sorcerer](https://bg3.wiki/wiki/Sorcerer) can target two weapons using [Metamagic: Twinned Spell](https://bg3.wiki/wiki/Metamagic:_Twinned_Spell).
+- You can use this spell to enchant a different weapon. Equip [Drakethroat Glaive](../../equipment/weapons/drakethroat-glaive.md) and throw the weapon you want to enchant onto the ground. Target the weapon on the ground with the buff, then pick it up and equip it.
+- A [Sorcerer](../../classes/sorcerer.md) can target two weapons using [Metamagic: Twinned Spell](../../features/passive/metamagic-twinned-spell.md).
 - This spell can target weapons and non-enemy creatures with a weapon in their main hand.
-- This effect does not stack with other variants of [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon), [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon) or [Elemental Age](https://bg3.wiki/wiki/Elemental_Age).
-- It does stack with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon).
+- This effect does not stack with other variants of [Draconic Elemental Weapon](draconic-elemental-weapon.md), [Elemental Weapon](elemental-weapon.md) or [Elemental Age](elemental-age.md).
+- It does stack with [Magic Weapon](../level-2/magic-weapon.md).

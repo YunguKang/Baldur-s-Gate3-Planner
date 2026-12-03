@@ -27,18 +27,18 @@ properties:
 
 # Psychic Rend
 
-**Psychic Rend** is a [cantrip (Enchantment)](https://bg3.wiki/wiki/Spells). This potent cantrip wielded by [githyanki ardents](https://bg3.wiki/wiki/Githyanki_ardent) pierces the very thoughts of their opponents. It cannot be learned by party members.
+**Psychic Rend** is a [cantrip (Enchantment)](../spells.md). This potent cantrip wielded by [githyanki ardents](https://bg3.wiki/wiki/Githyanki_ardent) pierces the very thoughts of their opponents. It cannot be learned by party members.
 
 ## Description
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md) and [Wisdom](../../core-rules/abilities/wisdom.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 5~19**: 2d8 + 3 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 5~19**: 2d8 + 3 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Negates spell)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Negates spell)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -50,20 +50,20 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Psychic Rend
 
-**[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend_(condition))**
+**[Psychic Rend](../../conditions/psychic-rend-condition.md)**
 
 Duration: 3 turns
 
-- Mentally in shambles. Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- Mentally in shambles. Has [Disadvantage](../../core-rules/advantage.md) on [Intelligence](../../core-rules/abilities/intelligence.md) and [Wisdom](../../core-rules/abilities/wisdom.md) [checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-Used by creatures: [Ardent](https://bg3.wiki/wiki/Ardent)
+Used by creatures: [Ardent](../../creatures/ardent.md)
 
 ## Notes
 
-- On Tactician and Honour difficulties, githyanki ardents possess [Potent Cantrip](https://bg3.wiki/wiki/Potent_Cantrip), causing Psychic Rend to deal half damage even on a successful saving throw.
+- On Tactician and Honour difficulties, githyanki ardents possess [Potent Cantrip](../../features/passive/potent-cantrip.md), causing Psychic Rend to deal half damage even on a successful saving throw.

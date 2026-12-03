@@ -26,7 +26,7 @@ properties:
 
 # Spiritual Weapon
 
-> This article is about the base spell. For other uses, see [Spiritual Weapon (disambiguation)](https://bg3.wiki/wiki/Spiritual_Weapon_(disambiguation)).
+> This article is about the base spell. For other uses, see [Spiritual Weapon (disambiguation)](../../disambiguation/spiritual-weapon-disambiguation.md).
 
 **Spiritual Weapon** is a [level 2 evocation spell](../spells.md). It summons a floating weapon that can attack enemies. The caster can choose between several different weapons, and each has a different [weapon action](https://bg3.wiki/wiki/Weapon_action).
 
@@ -54,16 +54,16 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe)
-- [Spiritual Weapon: Greatsword](https://bg3.wiki/wiki/Spiritual_Weapon:_Greatsword)
-- [Spiritual Weapon: Halberd](https://bg3.wiki/wiki/Spiritual_Weapon:_Halberd)
-- [Spiritual Weapon: Maul](https://bg3.wiki/wiki/Spiritual_Weapon:_Maul)
-- [Spiritual Weapon: Spear](https://bg3.wiki/wiki/Spiritual_Weapon:_Spear)
-- [Spiritual Weapon: Trident](https://bg3.wiki/wiki/Spiritual_Weapon:_Trident)
+- [Spiritual Weapon: Greataxe](spiritual-weapon-greataxe.md)
+- [Spiritual Weapon: Greatsword](spiritual-weapon-greatsword.md)
+- [Spiritual Weapon: Halberd](spiritual-weapon-halberd.md)
+- [Spiritual Weapon: Maul](spiritual-weapon-maul.md)
+- [Spiritual Weapon: Spear](spiritual-weapon-spear.md)
+- [Spiritual Weapon: Trident](spiritual-weapon-trident.md)
 
 ## How to learn
 
@@ -82,12 +82,12 @@ Granted by items:
 ## Notes
 
 - The summoned weapon rolls its own initiative (with a +0 bonus) and acts on its own turn rather than the summoner's turn.
-- The weapon is [Ethereal](https://bg3.wiki/wiki/Ethereal), [Immune](../../core-rules/damage.md) to [Psychic](../../core-rules/damage-types/psychic.md) and [Poison](../../core-rules/damage-types/poison.md) damage, and [Resistant](../../core-rules/damage.md) to all other Damage Types.
+- The weapon is [Ethereal](../../features/passive/ethereal.md), [Immune](../../core-rules/damage.md) to [Psychic](../../core-rules/damage-types/psychic.md) and [Poison](../../core-rules/damage-types/poison.md) damage, and [Resistant](../../core-rules/damage.md) to all other Damage Types.
 - Each spiritual weapon lasts for 10 turns, and only one Spiritual Weapon may be summoned at any time.
 - The caster's [spellcasting modifier](../spells.md) is added to both the damage and attack rolls of the summoned Spiritual Weapon.
   - If the caster has [multiclassed](../../classes/classes.md), the spellcasting modifier of the newest caster class is used.
 - The caster's [proficiency bonus](../../core-rules/proficiency.md) is also added to the summoned weapon's [Attack Rolls](../../core-rules/attacks.md).
-- On the other hand, the [weapon action DC](../../core-rules/dice-rolls.md) of the summoned weapon (used for example by [Spiritual Weapon: Spear](https://bg3.wiki/wiki/Spiritual_Weapon:_Spear) to inflict [Gaping Wounds](../../conditions/gaping-wounds.md) with [Piercing Strike](../../features/actions/piercing-strike.md)) is fixed at 12 and does not benefit from the caster's spellcasting modifier.
+- On the other hand, the [weapon action DC](../../core-rules/dice-rolls.md) of the summoned weapon (used for example by [Spiritual Weapon: Spear](spiritual-weapon-spear.md) to inflict [Gaping Wounds](../../conditions/gaping-wounds.md) with [Piercing Strike](../../features/actions/piercing-strike.md)) is fixed at 12 and does not benefit from the caster's spellcasting modifier.
 - The greataxe, greatsword, and halberd variants of **Spiritual Weapon** are functionally identical and all have [Lacerate](../../features/actions/lacerate.md). The spear and trident variants are functionally identical and both have [Piercing Strike](../../features/actions/piercing-strike.md). The maul variant has [Concussive Smash](../../features/actions/concussive-smash.md).
 - Spiritual Weapons cannot make opportunity attacks.
 - Spiritual Weapons are capable of opening and closing doors.

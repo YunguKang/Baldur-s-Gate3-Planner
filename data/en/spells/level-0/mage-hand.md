@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Mage Hand (creature)
 
@@ -91,9 +91,9 @@ Other ways to learn:
   - The Githyanki version is obtained via a racial ability called [Githyanki Psionics: Mage Hand](githyanki-psionics-mage-hand.md) but can only be cast once per [Long Rest](../../core-rules/resting.md).
   - With the [Mage Hand Legerdemain](../../features/passive/mage-hand-legerdemain.md) feature of Arcane Tricksters, the Hand is invisible and the summon duration is extended to be permanent (as shown above, it is normally 10 turns).
   - Although this ability is generally restricted to a single use per short rest, an [Arcane Trickster](../../classes/subclasses/arcane-trickster.md) can gain a second casting by acquiring the Mage Hand cantrip through an external source, such as the [Magic Initiate](../../feats/feats.md) feat or by multiclassing into another spellcasting class. Any version of the cantrip cast by an Arcane Trickster benefits from Legerdemain enhancements, including permanency and invisibility. However, this redundancy can only be achieved once; the game's interface prevents selecting the same cantrip a third time through subsequent feats or classes. The specific order in which these versions are learned – whether from the subclass or the external source – does not change the outcome.
-- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers) allow the wearer to cast Mage Hand as a [Bonus Action](../../core-rules/resources.md).
+- [Hr'a'cknir Bracers](../../equipment/handwear/hracknir-bracers.md) allow the wearer to cast Mage Hand as a [Bonus Action](../../core-rules/resources.md).
 - If the Hand throws a weapon marked as a [Homing Weapon](../../features/passive/homing-weapon.md) from the ground, the weapon is instantly equipped to the caster of the Hand upon its return, unequipping previous equipment. If the Hand throws a returning weapon from its own inventory, it is equipped to the Hand (except Comeback Handaxe, which returns to inventory).
-- Mage hand can be used to effect in tandem with [Spiked Bulbs](https://bg3.wiki/wiki/Spiked_Bulb) and [BOOOAL's Benediction](../../conditions/boooals-benediction.md) to give [Advantage](../../core-rules/advantage.md) in combat while not using valuable action resources of party members.
+- Mage hand can be used to effect in tandem with [Spiked Bulbs](../../items/consumables/spiked-bulb.md) and [BOOOAL's Benediction](../../conditions/boooals-benediction.md) to give [Advantage](../../core-rules/advantage.md) in combat while not using valuable action resources of party members.
 - Mage Hand has two incantations: **Veni Et Iuva Me**, Latin for *"come and help me"*, and **Voco**, Latin for *"I call/summon"*.
 
 ## Bugs

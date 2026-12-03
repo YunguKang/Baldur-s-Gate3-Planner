@@ -21,17 +21,17 @@ properties:
 
 # Boots of Dimension Door
 
-> Not to be confused with [Spaceshunt Boots](https://bg3.wiki/wiki/Spaceshunt_Boots)
+> Not to be confused with [Spaceshunt Boots](../../equipment/footwear/spaceshunt-boots.md)
 
-**Boots of Dimension Door** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). This a unique variant of [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) that is cast by [Dolor](https://bg3.wiki/wiki/Dolor) when he is discovered at the [Wine Festival](https://bg3.wiki/wiki/Wine_Festival). This spell immediately teleports Dolor out of combat. It cannot be learned by party members.
+**Boots of Dimension Door** is a [level 5 conjuration spell](../spells.md). This a unique variant of [Dimension Door](../level-4/dimension-door.md) that is cast by [Dolor](../../creatures/dolor.md) when he is discovered at the [Wine Festival](../../locations/highberrys-home.md). This spell immediately teleports Dolor out of combat. It cannot be learned by party members.
 
 ## Description
 
-Cast [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) using your boots.
+Cast [Dimension Door](../level-4/dimension-door.md) using your boots.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: 100 m (333 ft)
 
 ## At higher levels
@@ -46,16 +46,16 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Dolor](https://bg3.wiki/wiki/Dolor)
+Used by creatures: [Dolor](../../creatures/dolor.md)
 
 ## Notes
 
-- This spell has double the range of [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) and cannot target allies. It is also a 5th-level spell, instead of 4th-level, but lacks a spell slot cost.
+- This spell has double the range of [Dimension Door](../level-4/dimension-door.md) and cannot target allies. It is also a 5th-level spell, instead of 4th-level, but lacks a spell slot cost.
 
 ## See also
 
-- [Dimension Door](https://bg3.wiki/wiki/Dimension_Door)
+- [Dimension Door](../level-4/dimension-door.md)

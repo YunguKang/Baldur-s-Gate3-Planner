@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Shield of Screams
 
-**[Shield of Screams](https://bg3.wiki/wiki/Shield_of_Screams_(condition))**
+**[Shield of Screams](../../conditions/shield-of-screams-condition.md)**
 
 Duration: 2 turns
 

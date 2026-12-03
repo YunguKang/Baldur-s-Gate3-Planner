@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -64,11 +64,11 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Dimension Door](https://bg3.wiki/wiki/Scroll_of_Dimension_Door) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Dimension Door](../../items/consumables/scroll-of-dimension-door.md) to their spellbooks.
 
 ## Notes
 
 - The allied creature must be within 2 m (7 ft) of the caster.
-- The caster can select themselves as the *allied creature*. This teleports them alone at the cost of an [Action](../../core-rules/resources.md), equivalent to an [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition).
+- The caster can select themselves as the *allied creature*. This teleports them alone at the cost of an [Action](../../core-rules/resources.md), equivalent to an [Arrow of Transposition](../../items/consumables/arrow-of-transposition.md).
 - This spell cannot teleport allies who are immobile or immune to forced movement, such as from [Steadfast](../../features/passive/steadfast.md) from the [Helldusk Boots](../../equipment/footwear/helldusk-boots.md). Attempting to target such a character displays the message: "This character cannot be moved by force".
   - In Explorer difficulty, non-party allies and summons receive a buff that makes them immune to being shoved. This consequently makes them impossible to target with Dimension Door as well.

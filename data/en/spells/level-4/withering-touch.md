@@ -26,7 +26,7 @@ properties:
 
 # Withering Touch
 
-**Withering Touch** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows the spellcaster to make a melee attack that inflicts Necrotic damage. It cannot be learned by party members.
+**Withering Touch** is a [level 4 necromancy spell](../spells.md). This spell allows the spellcaster to make a melee attack that inflicts Necrotic damage. It cannot be learned by party members.
 
 ## Description
 
@@ -34,10 +34,10 @@ Touch a nearby creature and pour your fetid magic through its very soul.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 7~35**: 4d8 + 3 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 7~35**: 4d8 + 3 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -52,8 +52,8 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Poltergeist](https://bg3.wiki/wiki/Poltergeist)
+Used by creatures: [Poltergeist](../../creatures/poltergeist.md)

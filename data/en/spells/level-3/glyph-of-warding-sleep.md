@@ -26,21 +26,21 @@ properties:
 
 # Glyph of Warding: Sleep
 
-**Glyph of Warding: Sleep** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 3 Abjuration Spell, [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding). It allows spellcasters to inscribe a ward which can put enemies to [Sleep](https://bg3.wiki/wiki/Sleeping) when triggered.
+**Glyph of Warding: Sleep** is a [level 3 abjuration spell](../spells.md). This spell is a variant of the Level 3 Abjuration Spell, [Glyph of Warding](glyph-of-warding.md). It allows spellcasters to inscribe a ward which can put enemies to [Sleep](../../conditions/sleeping.md) when triggered.
 
 ## Description
 
-The glyph emits a soothing magic that puts everyone within range to [Sleep](https://bg3.wiki/wiki/Sleeping) when stepped on by an enemy. Any creatures within the area of effect (that aren't immune to magical sleep) that fail the [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) will be put to Sleep.
+The glyph emits a soothing magic that puts everyone within range to [Sleep](../../conditions/sleeping.md) when stepped on by an enemy. Any creatures within the area of effect (that aren't immune to magical sleep) that fail the [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) will be put to Sleep.
 
-The glyph will last until triggered, or until a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The glyph will last until triggered, or until a [Long Rest](../../core-rules/resting.md).
 
 Only one glyph can be active at a time.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Spell is negated)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Spell is negated)
   - Range: 9 m (30 ft)
   - AoE: 4 m (13 ft) Radius
 
@@ -60,26 +60,26 @@ Triggered effect
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [IsTrap](../technical/istrap-spell-flag.md)
 
 ## Condition: Sleeping
 
-**[Sleeping](https://bg3.wiki/wiki/Sleeping)**
+**[Sleeping](../../conditions/sleeping.md)**
 
 Duration: 2 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
 - A sleeping creature cannot move or act.
-- Moreover, the creature automatically fails [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage), and any attack that hits the creature is a [critical hit](https://bg3.wiki/wiki/Critical_hit) if the attacker is within 1.5 m (5 ft) of the creature.
-- Removed by taking damage, becoming [Wet](https://bg3.wiki/wiki/Wet), receiving [Help](https://bg3.wiki/wiki/Help) or being [Shoved](https://bg3.wiki/wiki/Shove).
+- Moreover, the creature automatically fails [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md), and any attack that hits the creature is a [critical hit](../../core-rules/critical-hit.md) if the attacker is within 1.5 m (5 ft) of the creature.
+- Removed by taking damage, becoming [Wet](../../conditions/wet.md), receiving [Help](../../features/actions/help.md) or being [Shoved](../../features/actions/shove.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding)
+This spell is a variation of:<br>[Glyph of Warding](glyph-of-warding.md)
 
 ## Notes
 
-- When a spellcaster is surrounded by enemies, it is usually harmless to catch themselves in the area of Glyph of Warding: Sleep. This is because, should they fall asleep due to the glyph, an ally with the same [initiative](https://bg3.wiki/wiki/Initiative) can immediately [Shove](https://bg3.wiki/wiki/Shove) or [Help](https://bg3.wiki/wiki/Help) the spellcaster awake, and immunity to [Sleeping](https://bg3.wiki/wiki/Sleeping) is fairly common, either from [Fey Ancestry](https://bg3.wiki/wiki/Fey_Ancestry) or an [Elixir of Peerless Focus](https://bg3.wiki/wiki/Elixir_of_Peerless_Focus).
-- For other notes about the spell, see [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding).
+- When a spellcaster is surrounded by enemies, it is usually harmless to catch themselves in the area of Glyph of Warding: Sleep. This is because, should they fall asleep due to the glyph, an ally with the same [initiative](../../core-rules/initiative.md) can immediately [Shove](../../features/actions/shove.md) or [Help](../../features/actions/help.md) the spellcaster awake, and immunity to [Sleeping](../../conditions/sleeping.md) is fairly common, either from [Fey Ancestry](../../features/passive/fey-ancestry.md) or an [Elixir of Peerless Focus](../../items/consumables/elixir-of-peerless-focus.md).
+- For other notes about the spell, see [Glyph of Warding](glyph-of-warding.md).

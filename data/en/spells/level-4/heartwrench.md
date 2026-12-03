@@ -26,20 +26,20 @@ properties:
 
 # Heartwrench
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Heartwrench** is a [level 4 illusion spell](https://bg3.wiki/wiki/Spells). It is cast as a legendary action available to [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) in Honour mode. It cannot be learned by party members.
+**Heartwrench** is a [level 4 illusion spell](../spells.md). It is cast as a legendary action available to [Viconia DeVir](../../creatures/viconia-devir.md) in Honour mode. It cannot be learned by party members.
 
 ## Description
 
-Rend a target with a psychic barrage after you or an ally is struck by a [Heartform Mapped](https://bg3.wiki/wiki/Heartform_Mapped) creature.
+Rend a target with a psychic barrage after you or an ally is struck by a [Heartform Mapped](../../conditions/heartform-mapped.md) creature.
 
 ## Properties
 
-Damage: 10~12010d12 [Psychic](https://bg3.wiki/wiki/Psychic)
+Damage: 10~12010d12 [Psychic](../../core-rules/damage-types/psychic.md)
 
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -54,8 +54,8 @@ UID
 
 Spell flags
 
-[IgnoreSilence](https://bg3.wiki/wiki/IgnoreSilence_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[IgnoreSilence](../technical/ignoresilence-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+Used by creatures: [Viconia DeVir](../../creatures/viconia-devir.md)

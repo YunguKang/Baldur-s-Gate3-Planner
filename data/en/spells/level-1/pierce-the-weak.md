@@ -23,20 +23,20 @@ properties:
 
 # Pierce the Weak
 
-**Pierce the Weak** is a [level 1 transmutation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Brand the Weak](https://bg3.wiki/wiki/Brand_the_Weak) that imposes [vulnerability](https://bg3.wiki/wiki/Vulnerable) on an enemy to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+**Pierce the Weak** is a [level 1 transmutation spell](../spells.md). This spell is a variant of [Brand the Weak](brand-the-weak.md) that imposes [vulnerability](../../core-rules/resistances.md) on an enemy to [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 ## Description
 
-Make an enemy [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Make an enemy [Vulnerable](../../core-rules/resistances.md) to [Piercing](../../core-rules/damage-types/piercing.md) damage.
 
 This effect lasts 3 turns, or until the target takes damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -50,20 +50,20 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Pierce the Weak
 
-**[Pierce the Weak](https://bg3.wiki/wiki/Pierce_the_Weak_(condition))**
+**[Pierce the Weak](../../conditions/pierce-the-weak-condition.md)**
 
 Duration: 3 turns
 
-- Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Piercing](https://bg3.wiki/wiki/Piercing) damage for 3 turns, or until it takes damage.
+- Affected entity is [Vulnerable](../../core-rules/resistances.md) to [Piercing](../../core-rules/damage-types/piercing.md) damage for 3 turns, or until it takes damage.
 
 ## How to learn
 
 Granted by items:
 
-- [Amulet of Branding](https://bg3.wiki/wiki/Amulet_of_Branding)
+- [Amulet of Branding](../../equipment/amulets/amulet-of-branding.md)
 
-This spell is a variation of:<br>[Brand the Weak](https://bg3.wiki/wiki/Brand_the_Weak)
+This spell is a variation of:<br>[Brand the Weak](brand-the-weak.md)

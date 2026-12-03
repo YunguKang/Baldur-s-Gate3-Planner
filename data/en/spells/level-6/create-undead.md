@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Mummy (Create Undead)
 
@@ -65,11 +65,11 @@ Spell flags
 | Hit Points | Hit Points | Hit Points | 93 | 93 | 93 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 
-- **[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)**: Affix a target with your baleful gaze to [Frighten](../../conditions/frightened.md) it. (Recharge: Per turn.)
+- **[Dreadful Glare](../../features/actions/dreadful-glare.md) (Action)**: Affix a target with your baleful gaze to [Frighten](../../conditions/frightened.md) it. (Recharge: Per turn.)
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)**: Aim multiple attacks at a target that is [Frightened](../../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. (Recharge: Per turn.)
+- **[Multiattack](../../features/actions/multiattack-mummy.md) (Action)**: Aim multiple attacks at a target that is [Frightened](../../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../../core-rules/damage-types/necrotic.md) damage. (Recharge: Per turn.)
 
-- **[Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist) (Action)**: Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot_(Condition)).
+- **[Rotting Fist](../../features/actions/rotting-fist.md) (Action)**: Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot_(Condition)).
 
 ## How to learn
 

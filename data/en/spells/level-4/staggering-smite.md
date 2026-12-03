@@ -35,7 +35,7 @@ properties:
 
 ## Description
 
-Possibly [Stagger](https://bg3.wiki/wiki/Staggering_Smite_(condition)) your target. It can't take reactions and is more likely to miss.
+Possibly [Stagger](../../conditions/staggering-smite-condition.md) your target. It can't take reactions and is more likely to miss.
 
 ## Properties
 
@@ -60,11 +60,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Staggering Smite
 
-**[Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite_(condition))**
+**[Staggering Smite](../../conditions/staggering-smite-condition.md)**
 
 Duration: 1 turn
 
@@ -78,7 +78,7 @@ Classes:
 
 - Class level 7: [The Hexblade](../../classes/subclasses/the-hexblade.md)
 
-Used by creatures: [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks), [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards), [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches), and [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee)
+Used by creatures: [That Which Lurks](../../creatures/that-which-lurks.md), [That Which Guards](../../creatures/that-which-guards.md), [That Which Watches](../../creatures/that-which-watches.md), and [Stalker Svignee](../../creatures/stalker-svignee.md)
 
 ## Notes
 

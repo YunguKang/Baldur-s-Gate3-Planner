@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -71,13 +71,13 @@ Classes:
 Granted by items:
 
 - [Circlet of Blasting](../../equipment/headwear/circlet-of-blasting.md) (Recharge: [Long rest](../../core-rules/resting.md))
-- [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Gloves of Cinder and Sizzle](../../equipment/handwear/gloves-of-cinder-and-sizzle.md) (Recharge: [Long rest](../../core-rules/resting.md))
 - [Hellfire Hand Crossbow](../../equipment/weapons/hellfire-hand-crossbow.md) (Recharge: [Short rest](../../core-rules/resting.md))
-- [Scroll of Scorching Ray](https://bg3.wiki/wiki/Scroll_of_Scorching_Ray)
+- [Scroll of Scorching Ray](../../items/consumables/scroll-of-scorching-ray.md)
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Scorching Ray](https://bg3.wiki/wiki/Scroll_of_Scorching_Ray) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Scorching Ray](../../items/consumables/scroll-of-scorching-ray.md) to their spellbooks.
 
 ## Notes
 
@@ -89,4 +89,4 @@ Other ways to learn:
 
 ## Bugs
 
-- When using upcast Scorching Ray against enemies with reactions that deal damage or impose saving throws on the caster (e.g., many [legendary actions](../../unsorted/legendary-actions.md) and the [Netherbrain's](../../creatures/the-netherbrain.md) [Retributive Brainquake](https://bg3.wiki/wiki/Retributive_Brainquake)), only the first few rays of Scorching Ray actually fire before the caster is interrupted, usually 2 or 3 depending on the distance between the caster and the target.
+- When using upcast Scorching Ray against enemies with reactions that deal damage or impose saving throws on the caster (e.g., many [legendary actions](../../features/honour-mode/legendary-actions.md) and the [Netherbrain's](../../creatures/the-netherbrain.md) [Retributive Brainquake](../../features/actions/retributive-brainquake.md)), only the first few rays of Scorching Ray actually fire before the caster is interrupted, usually 2 or 3 depending on the distance between the caster and the target.

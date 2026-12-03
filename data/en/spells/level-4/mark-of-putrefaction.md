@@ -24,19 +24,19 @@ properties:
 
 # Mark of Putrefaction
 
-**Mark of Putrefaction** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). It makes its target [vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. It cannot be learned by party members.
+**Mark of Putrefaction** is a [level 4 necromancy spell](../spells.md). It makes its target [vulnerable](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage. It cannot be learned by party members.
 
 ## Description
 
-Mark a target to make it [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Mark a target to make it [Vulnerable](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 12 m (40 ft)
   - Recharge: Per turn
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -50,16 +50,16 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Mark of Putrefaction
 
-**[Mark of Putrefaction](https://bg3.wiki/wiki/Mark_of_Putrefaction_(condition))**
+**[Mark of Putrefaction](../../conditions/mark-of-putrefaction-condition.md)**
 
 Duration: 2 turns
 
-- Marked by the dead. Affected entity is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, or loses its Necrotic [Resistance](https://bg3.wiki/wiki/Resistance).
+- Marked by the dead. Affected entity is [Vulnerable](../../core-rules/resistances.md) to [Necrotic](../../core-rules/damage-types/necrotic.md) damage, or loses its Necrotic [Resistance](../../core-rules/resistances.md).
 
 ## How to learn
 
-Used by creatures: [Reconstituted Marksman](https://bg3.wiki/wiki/Reconstituted_Marksman)
+Used by creatures: [Reconstituted Marksman](../../creatures/reconstituted-marksman.md)

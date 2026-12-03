@@ -25,7 +25,7 @@ properties:
 
 # Speak with Animals
 
-> This article is about the spell. For the condition, see [Speak with Animals (condition)](https://bg3.wiki/wiki/Speak_with_Animals_(condition)). For Wild Magic feature, see [Wild Magic: Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals). For other uses, see [Speak with Animals (disambiguation)](https://bg3.wiki/wiki/Speak_with_Animals_(disambiguation)).
+> This article is about the spell. For the condition, see [Speak with Animals (condition)](../../conditions/speak-with-animals-condition.md). For Wild Magic feature, see [Wild Magic: Speak with Animals](../../features/actions/wild-magic-speak-with-animals.md). For other uses, see [Speak with Animals (disambiguation)](../../disambiguation/speak-with-animals-disambiguation.md).
 
 **Speak with Animals** is a [level 1 divination spell](../spells.md). It allows spellcasters to understand and talk to [beasts](../../creatures/beast.md) until they [long rest](../../core-rules/resting.md).
 
@@ -52,11 +52,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Speak with Animals
 
-**[Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition))**
+**[Speak with Animals](../../conditions/speak-with-animals-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 

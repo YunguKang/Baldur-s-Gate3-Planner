@@ -53,17 +53,17 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag))
+CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md)
 
 ## Condition: Selune's Blessing: Lunar Brand
 
-**[Selune's Blessing: Lunar Brand](https://bg3.wiki/wiki/Selune's_Blessing:_Lunar_Brand)**
+**[Selune's Blessing: Lunar Brand](../../conditions/selunes-blessing-lunar-brand.md)**
 
 - Your attacks deal an additional 1d4 [Radiant](../../core-rules/damage-types/radiant.md) damage.
 
 ## Condition: Selune's Blessing: Moonsnare
 
-**[Selune's Blessing: Moonsnare](https://bg3.wiki/wiki/Selune's_Blessing:_Moonsnare)**
+**[Selune's Blessing: Moonsnare](../../conditions/selunes-blessing-moonsnare.md)**
 
 [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
@@ -71,7 +71,7 @@ CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGr
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
+**[Dancing Lights](../areas/dancing-lights-area.md)**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 

@@ -27,18 +27,18 @@ properties:
 
 # Curse of Regret
 
-**Curse of Regret** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell applies the [Curse of Regret](https://bg3.wiki/wiki/Curse_of_Regret_(condition)) debuff on a target, applying [Psychic](https://bg3.wiki/wiki/Psychic) [vulnerability](https://bg3.wiki/wiki/Vulnerable) and dealing [Psychic damage](https://bg3.wiki/wiki/Psychic_damage) each turn. It cannot be learned by party members.
+**Curse of Regret** is a [level 1 enchantment spell](../spells.md). This spell applies the [Curse of Regret](../../conditions/curse-of-regret-condition.md) debuff on a target, applying [Psychic](../../core-rules/damage-types/psychic.md) [vulnerability](../../core-rules/resistances.md) and dealing [Psychic damage](https://bg3.wiki/wiki/Psychic_damage) each turn. It cannot be learned by party members.
 
 ## Description
 
-Curse a creature with regret. It takes 4~10 [Psychic](https://bg3.wiki/wiki/Psychic) damage every turn, and becomes [vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+Curse a creature with regret. It takes 4~10 [Psychic](../../core-rules/damage-types/psychic.md) damage every turn, and becomes [vulnerable](../../core-rules/resistances.md) to Psychic damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~5**: 1d4 + 1 [Psychic](https://bg3.wiki/wiki/Psychic) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~5**: 1d4 + 1 [Psychic](../../core-rules/damage-types/psychic.md) (Per turn)
 - **Details**
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Range: 16 m (53 ft)
   - AoE: 3 m (10 ft) Radius
 
@@ -54,15 +54,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Curse of Regret
 
-**[Curse of Regret](https://bg3.wiki/wiki/Curse_of_Regret_(condition))**
+**[Curse of Regret](../../conditions/curse-of-regret-condition.md)**
 
 Duration: 4 turns
 
-- Takes 1d4+1 [Psychic](https://bg3.wiki/wiki/Psychic) every turn, and is vulnerable to Psychic damage. Deal damage to remove this condition.
+- Takes 1d4+1 [Psychic](../../core-rules/damage-types/psychic.md) every turn, and is vulnerable to Psychic damage. Deal damage to remove this condition.
 
 ## How to learn
 
@@ -70,4 +70,4 @@ Used by creatures: [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret)
 
 ## Notes
 
-- The damage vulnerability is applied before the first instance of damage is dealt so the 1d4+1 [Psychic](https://bg3.wiki/wiki/Psychic) damage becomes 4~10 damage per turn.
+- The damage vulnerability is applied before the first instance of damage is dealt so the 1d4+1 [Psychic](../../core-rules/damage-types/psychic.md) damage becomes 4~10 damage per turn.

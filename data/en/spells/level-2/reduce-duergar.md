@@ -20,19 +20,19 @@ properties:
 
 # Reduce (duergar)
 
-> See also: [Reduce](https://bg3.wiki/wiki/Reduce)
+> See also: [Reduce](reduce.md)
 
-**Reduce** is a [level 2 spell](https://bg3.wiki/wiki/Spells). This racial spell allows Duergar to decrease their body size. Affected creature is much harder to hit, but they are easier to affect with various skill checks or saving throws and weapons do less damage. It cannot be learned by party members.
+**Reduce** is a [level 2 spell](../spells.md). This racial spell allows Duergar to decrease their body size. Affected creature is much harder to hit, but they are easier to affect with various skill checks or saving throws and weapons do less damage. It cannot be learned by party members.
 
 ## Description
 
 Shrink in size to become harder to hit but slightly weaker.
 
-Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases by 5, but you receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and your weapons deal 1d4 less damage (minimum of 1 damage).
+Your [Armour Class](../../core-rules/armour-class.md) increases by 5, but you receive [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md) using [Strength](../../core-rules/abilities/strength.md), and your weapons deal 1d4 less damage (minimum of 1 damage).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -47,23 +47,23 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md)
 
 ## Condition: Reduced (Duergar)
 
-**[Reduced](https://bg3.wiki/wiki/Reduced_(duergar))**
+**[Reduced](../../conditions/reduced-duergar.md)**
 
 Duration: 3 turns
 
-- [Size](https://bg3.wiki/wiki/Size) is reduced.
-- [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 5
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and Strength [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- [Size](../../core-rules/creature-size.md) is reduced.
+- [Armour Class](../../core-rules/armour-class.md) increased by 5
+- Has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and Strength [Saving Throws](../../core-rules/saving-throws.md).
 - Weapon attacks deal **1d4** less damage.
 
 ## How to learn
 
-Used by creatures: [Dunnol](https://bg3.wiki/wiki/Dunnol), [Fonmara](https://bg3.wiki/wiki/Fonmara), and [Kettel](https://bg3.wiki/wiki/Kettel)
+Used by creatures: [Dunnol](../../creatures/dunnol.md), [Fonmara](../../creatures/fonmara.md), and [Kettel](../../creatures/kettel.md)
 
 ## Notes
 
-See [Reduce](https://bg3.wiki/wiki/Reduce) for additional information.
+See [Reduce](reduce.md) for additional information.

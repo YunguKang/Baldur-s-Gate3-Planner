@@ -28,7 +28,7 @@ properties:
 
 # Incinerate
 
-**Incinerate** is a [level 6 evocation spell](../spells.md). It can be cast by [Raphael](https://bg3.wiki/wiki/Raphael) for two [Soul Charges](https://bg3.wiki/wiki/Soul_Charges), dealing 8d8 [Fire](../../core-rules/damage-types/fire.md) damage in an area. It cannot be learned by party members.
+**Incinerate** is a [level 6 evocation spell](../spells.md). It can be cast by [Raphael](../../creatures/raphael.md) for two [Soul Charges](../../conditions/soul-charges.md), dealing 8d8 [Fire](../../core-rules/damage-types/fire.md) damage in an area. It cannot be learned by party members.
 
 ## Description
 
@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Fire
 
@@ -63,8 +63,8 @@ Spell flags
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)
 
 ## Bugs
 
-- The in-game tooltip is malformed and fails to mention that the spell costs two [Soul Charges](https://bg3.wiki/wiki/Soul_Charges).
+- The in-game tooltip is malformed and fails to mention that the spell costs two [Soul Charges](../../conditions/soul-charges.md).

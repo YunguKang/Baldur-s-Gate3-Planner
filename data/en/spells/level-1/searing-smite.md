@@ -58,7 +58,7 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Searing Smite
 
@@ -89,6 +89,6 @@ Granted by items:
 
 ## Notes
 
-- [Zariel tieflings](../../races/tiefling.md) receive a unique variant, [Legacy of Avernus: Searing Smite](https://bg3.wiki/wiki/Legacy_of_Avernus:_Searing_Smite), which they can cast once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
+- [Zariel tieflings](../../races/tiefling.md) receive a unique variant, [Legacy of Avernus: Searing Smite](legacy-of-avernus-searing-smite.md), which they can cast once per [Long Rest](../../core-rules/resting.md) and does not cost a spell slot.
 - See [Smite](../other/smite.md) for additional functionality information.
 - The incantation for Searing Smite is **Ardē**, the Latin command *"Burn/blaze!"*

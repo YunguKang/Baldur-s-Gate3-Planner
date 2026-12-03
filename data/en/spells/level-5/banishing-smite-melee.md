@@ -29,23 +29,23 @@ properties:
 
 # Banishing Smite (Melee)
 
-> For the ranged version of this spell, see [Banishing Smite (Ranged)](https://bg3.wiki/wiki/Banishing_Smite_(Ranged)).
+> For the ranged version of this spell, see [Banishing Smite (Ranged)](banishing-smite-ranged.md).
 
-**Banishing Smite (Melee)** is a [level 5 abjuration spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to imbue their weapon with power, dealing force damage and possibly [Banishing](https://bg3.wiki/wiki/Banished) the target.
+**Banishing Smite (Melee)** is a [level 5 abjuration spell](../spells.md). It allows spellcasters to imbue their weapon with power, dealing force damage and possibly [Banishing](../../conditions/banished.md) the target.
 
 ## Description
 
-Possibly [Banish](https://bg3.wiki/wiki/Banished) your target to another plane of existence.
+Possibly [Banish](../../conditions/banished.md) your target to another plane of existence.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 5~50**: Normal weapon damage+ 5d10 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
+- **Damage: 5~50**: Normal weapon damage+ 5d10 [Force](../../core-rules/damage-types/force.md)
 - **Details**
-  - Melee Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Melee Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -59,25 +59,25 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Banished
 
-**[Banished](https://bg3.wiki/wiki/Banished)**
+**[Banished](../../conditions/banished.md)**
 
 Duration: 2 turns
 
 - Banished from this plane of existence.
 - Can't be targeted.
-- Can't move or take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction)
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Banishing Smite](https://bg3.wiki/wiki/Banishing_Smite)
+This spell is a variation of:<br>[Banishing Smite](banishing-smite.md)
 
 ## Notes
 
-- This spell can only be learned by [Bards](https://bg3.wiki/wiki/Bard) via [Magical Secrets](https://bg3.wiki/wiki/Magical_Secrets) at level 10, as Paladins do not get access to level 5 spells until level 17 in D&D 5e.
-- There is no [saving throw](https://bg3.wiki/wiki/Saving_throw) for any aspect of this spell.
-- If the target is left with 1-49 [Hit Points](https://bg3.wiki/wiki/Hit_Points) after the damage from the smite is applied, it is then [Banished](https://bg3.wiki/wiki/Banished) for 2 turns.
-- See [Smite](https://bg3.wiki/wiki/Smite) for additional functionality information.
+- This spell can only be learned by [Bards](../../classes/bard.md) via [Magical Secrets](../../features/other/magical-secrets.md) at level 10, as Paladins do not get access to level 5 spells until level 17 in D&D 5e.
+- There is no [saving throw](../../core-rules/saving-throws.md) for any aspect of this spell.
+- If the target is left with 1-49 [Hit Points](../../core-rules/hit-points.md) after the damage from the smite is applied, it is then [Banished](../../conditions/banished.md) for 2 turns.
+- See [Smite](../other/smite.md) for additional functionality information.

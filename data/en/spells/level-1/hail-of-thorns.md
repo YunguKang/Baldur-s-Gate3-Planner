@@ -60,7 +60,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -70,7 +70,7 @@ Classes:
 
 Granted by items:
 
-- [Gloves of Hail of Thorns](https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Gloves of Hail of Thorns](../../equipment/handwear/gloves-of-hail-of-thorns.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
@@ -83,7 +83,7 @@ Granted by items:
 
 - Since the primary roll of this ability is not a weapon attack roll, it does not benefit from certain bonus damage sources which check the attack roll type despite listing the additional damage on the tooltip. These include:
   - [Arcane Synergy](../../conditions/arcane-synergy.md)
-  - [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+  - [Gloves of Archery](../../equipment/handwear/gloves-of-archery.md)
   - [Hunter's Mark](hunters-mark.md)
   - [Sharpshooter: All In](../../features/passive/sharpshooter-all-in.md)
   - [Titanstring Bow](../../equipment/weapons/titanstring-bow.md)

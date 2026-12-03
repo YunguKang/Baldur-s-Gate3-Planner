@@ -27,7 +27,7 @@ properties:
 
 **Sethan: Reduce** is a [level 2 transmutation spell](../spells.md). This spell allows users to decrease a creature's body size. Affected creatures deal less damage with their weapons and have Disadvantage on Strength Ability Checks and Saving Throws.
 
-This item spell is a variant of [Reduce](https://bg3.wiki/wiki/Reduce).
+This item spell is a variant of [Reduce](reduce.md).
 
 ## Description
 
@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Reduced
 
-**[Reduced](https://bg3.wiki/wiki/Reduced)**
+**[Reduced](../../conditions/reduced.md)**
 
 Duration: 5 turns
 
@@ -78,4 +78,4 @@ Granted by items:
 ## Notes
 
 - Compared to the spell version, this does not require concentration but lasts a shorter length of time.
-- See [Reduce notes](https://bg3.wiki/wiki/Reduce#Notes) for details that also apply to this version of Reduce.
+- See [Reduce notes](reduce.md) for details that also apply to this version of Reduce.

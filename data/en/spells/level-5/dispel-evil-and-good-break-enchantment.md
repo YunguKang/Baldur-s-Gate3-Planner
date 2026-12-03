@@ -26,7 +26,7 @@ properties:
 
 ## Description
 
-Touch a creature that is [Charmed](../../conditions/charmed.md), [Frightened](../../conditions/frightened.md)*[See: Bugs]*, or [Possessed](https://bg3.wiki/wiki/Malefic_Possession) by an otherworldly entity to free its mind.
+Touch a creature that is [Charmed](../../conditions/charmed.md), [Frightened](../../conditions/frightened.md)*[See: Bugs]*, or [Possessed](../../conditions/malefic-possession.md) by an otherworldly entity to free its mind.
 
 ## Properties
 
@@ -45,7 +45,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 

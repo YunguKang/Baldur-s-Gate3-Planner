@@ -27,7 +27,7 @@ properties:
 
 # Curriculum of Strategy: Artistry of War
 
-**Curriculum of Strategy: Artistry of War** is a [level 5 evocation spell](../spells.md). It is a unique spell which fires a devastating barrage of homing projectiles that deal [Force](../../core-rules/damage-types/force.md) damage. Only [wizards](../../classes/wizard.md) can learn this spell by [transcribing](../../core-rules/transcribing-scrolls.md) it from a [unique scroll](https://bg3.wiki/wiki/Scroll_of_Artistry_of_War).
+**Curriculum of Strategy: Artistry of War** is a [level 5 evocation spell](../spells.md). It is a unique spell which fires a devastating barrage of homing projectiles that deal [Force](../../core-rules/damage-types/force.md) damage. Only [wizards](../../classes/wizard.md) can learn this spell by [transcribing](../../core-rules/transcribing-scrolls.md) it from a [unique scroll](../../items/consumables/scroll-of-artistry-of-war.md).
 
 ## Description
 
@@ -53,17 +53,17 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Artistry of War](https://bg3.wiki/wiki/Scroll_of_Artistry_of_War) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Artistry of War](../../items/consumables/scroll-of-artistry-of-war.md) to their spellbooks.
 
 ## Notes
 
-- The scroll is obtained by reading [The Red Knight's Final Strategem](https://bg3.wiki/wiki/The_Red_Knight's_Final_Strategem) in the vault of [Sorcerous Sundries](../../locations/sorcerous-sundries.md). The book can be found at X: 368 Y: 1057, behind a wall north of the entry portal to the vault, either locked behind a hidden button (requires a DC 15 Perception check to reveal) or accessed from the Vault button in [Ramazith's Tower](../../locations/ramaziths-tower.md).
+- The scroll is obtained by reading [The Red Knight's Final Strategem](../../items/books/the-red-knights-final-strategem.md) in the vault of [Sorcerous Sundries](../../locations/sorcerous-sundries.md). The book can be found at X: 368 Y: 1057, behind a wall north of the entry portal to the vault, either locked behind a hidden button (requires a DC 15 Perception check to reveal) or accessed from the Vault button in [Ramazith's Tower](../../locations/ramaziths-tower.md).
 - This spell can be considered a significantly more powerful version of [Magic Missile](../level-1/magic-missile.md). When upcast with a [Level 5 Spell Slot](../spells.md), Magic Missile does 7d4+7 (14~35) force damage across 7 projectiles, dealing 24.5 force damage on average. Artistry of War does 12d6+36 (48~108) force damage across 6 projectiles, dealing 78 force damage on average.
   - Like Magic Missile, this spell's projectiles hit without any attack roll and can curve around obstacles and terrain to hit targets without line of sight.
   - Unlike Magic Missile, this spell is not blocked by [Shield](../level-1/shield-spell.md).

@@ -24,7 +24,7 @@ properties:
 
 # Animate Dead
 
-> This article is about the common spell available to players. For other uses, see [Animate Dead (disambiguation)](https://bg3.wiki/wiki/Animate_Dead_(disambiguation)).
+> This article is about the common spell available to players. For other uses, see [Animate Dead (disambiguation)](../../disambiguation/animate-dead-disambiguation.md).
 
 **Animate Dead** is a [level 3 necromancy spell](../spells.md). It allows spellcasters to animate a corpse to create an [undead](../../races/undead.md) servant.
 
@@ -41,9 +41,9 @@ The target must be a Medium or Small corpse.
 
 ## At higher levels
 
-- When the spell is cast at 4th Level, raise up to 3 [Skeletons](https://bg3.wiki/wiki/Animate_Dead:_Skeleton_Squad) or [Zombies](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion) instead of 1.
-- When the spell is cast at 5th Level, raise a [Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Ghoul) or [Flying Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul).
-- When the spell is cast at 6th Level, raise up to 3 [Ghouls](https://bg3.wiki/wiki/Animate_Dead:_Ghoul_Pack) or [Flying Ghouls](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul_Flock) instead of 1.
+- When the spell is cast at 4th Level, raise up to 3 [Skeletons](../level-4/animate-dead-skeleton-squad.md) or [Zombies](../level-4/animate-dead-zombie-battalion.md) instead of 1.
+- When the spell is cast at 5th Level, raise a [Ghoul](../level-5/animate-dead-ghoul.md) or [Flying Ghoul](../level-5/animate-dead-flying-ghoul.md).
+- When the spell is cast at 6th Level, raise up to 3 [Ghouls](../level-6/animate-dead-ghoul-pack.md) or [Flying Ghouls](../level-6/animate-dead-flying-ghoul-flock.md) instead of 1.
 
 ## Technical details
 
@@ -53,18 +53,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Animate Dead: Skeleton](https://bg3.wiki/wiki/Animate_Dead:_Skeleton)
-- [Animate Dead: Zombie](https://bg3.wiki/wiki/Animate_Dead:_Zombie)
-- [Animate Dead: Skeleton Squad](https://bg3.wiki/wiki/Animate_Dead:_Skeleton_Squad)
-- [Animate Dead: Zombie Battalion](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion)
-- [Animate Dead: Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Ghoul)
-- [Animate Dead: Flying Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul)
-- [Animate Dead: Ghoul Pack](https://bg3.wiki/wiki/Animate_Dead:_Ghoul_Pack)
-- [Animate Dead: Flying Ghoul Flock](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul_Flock)
+- [Animate Dead: Skeleton](animate-dead-skeleton.md)
+- [Animate Dead: Zombie](animate-dead-zombie.md)
+- [Animate Dead: Skeleton Squad](../level-4/animate-dead-skeleton-squad.md)
+- [Animate Dead: Zombie Battalion](../level-4/animate-dead-zombie-battalion.md)
+- [Animate Dead: Ghoul](../level-5/animate-dead-ghoul.md)
+- [Animate Dead: Flying Ghoul](../level-5/animate-dead-flying-ghoul.md)
+- [Animate Dead: Ghoul Pack](../level-6/animate-dead-ghoul-pack.md)
+- [Animate Dead: Flying Ghoul Flock](../level-6/animate-dead-flying-ghoul-flock.md)
 
 ## How to learn
 
@@ -81,7 +81,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Animate Dead](https://bg3.wiki/wiki/Scroll_of_Animate_Dead) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Animate Dead](../../items/consumables/scroll-of-animate-dead.md) to their spellbooks.
 
 ## Notes
 

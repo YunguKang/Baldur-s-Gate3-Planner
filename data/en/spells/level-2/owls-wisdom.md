@@ -24,22 +24,22 @@ properties:
 
 # Owl's Wisdom
 
-**Owl's Wisdom** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to bestow upon a creature the intuition of an owl. Affected creatures gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check).
+**Owl's Wisdom** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to bestow upon a creature the intuition of an owl. Affected creatures gain [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Checks](../../core-rules/abilities.md).
 
 ## Description
 
-Creature gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Creature gains [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Checks](../../core-rules/abilities.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -49,16 +49,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Owl's Wisdom
 
-**[Owl's Wisdom](https://bg3.wiki/wiki/Owl%27s_Wisdom_(condition))**
+**[Owl's Wisdom](../../conditions/owls-wisdom-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Advantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Enhance Ability](https://bg3.wiki/wiki/Enhance_Ability)
+This spell is a variation of:<br>[Enhance Ability](enhance-ability.md)

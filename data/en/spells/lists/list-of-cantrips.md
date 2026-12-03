@@ -58,33 +58,33 @@ This is a list of all **cantrips** in *Baldur's Gate 3*. Cantrips are level 0 sp
 | [Thorn Whip](../level-0/thorn-whip.md) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../../core-rules/damage-types/piercing.md) |
 | [Toll the Dead](../level-0/toll-the-dead.md) | C |  | Action | - | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 1d12 [Necrotic](../../core-rules/damage-types/necrotic.md) |
 | [True Strike](../level-0/true-strike.md) | C |  | Action | 2 turns | 18 m (60 ft) | - | - |
-| [Veil of the Weird](https://bg3.wiki/wiki/Veil_of_the_Weird) | C |  | Action | 2 turns | 24 m (80 ft) | - | - |
+| [Veil of the Weird](../level-0/veil-of-the-weird.md) | C |  | Action | 2 turns | 24 m (80 ft) | - | - |
 | [Vicious Mockery](../level-0/vicious-mockery.md) | C |  | Action | 1 turn | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Psychic](../../core-rules/damage-types/psychic.md) |
 
 ## Item spells
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Conjure Us](https://bg3.wiki/wiki/Conjure_Us) | C |  | Action | - | 18 m (60 ft) | - | - |
-| [Ensnaring Shock](https://bg3.wiki/wiki/Ensnaring_Shock) | C |  | Bonus Action | 4 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Lightning](../../core-rules/damage-types/lightning.md) |
+| [Conjure Us](../level-0/conjure-us.md) | C |  | Action | - | 18 m (60 ft) | - | - |
+| [Ensnaring Shock](../level-0/ensnaring-shock.md) | C |  | Bonus Action | 4 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 1d4 [Lightning](../../core-rules/damage-types/lightning.md) |
 | [Firebolt?](../level-0/firebolt.md) | C |  | Action | - | 18 m (60 ft) | - | 1d10 [Fire](../../core-rules/damage-types/fire.md) |
 | [Hellflame Cleave](../level-0/hellflame-cleave.md) | C |  | Action | 1 turn | 3 m (10 ft) Cone | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>2d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Howl of the Dead](../level-0/howl-of-the-dead.md) | C |  | Bonus Action | 3 turns | 3 m (10 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Moonmote](../level-0/moonmote.md) | C |  | Action | 10 turns | 18 m (60 ft)<br> 9 m (30 ft) Radius | - | - |
-| [Pulling Web](https://bg3.wiki/wiki/Pulling_Web) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Pulling Web](../level-0/pulling-web.md) | C |  | Action | - | 9 m (30 ft) | - | 1d6 [Piercing](../../core-rules/damage-types/piercing.md) |
 | [Rays of Fire (Cantrip)](../level-0/rays-of-fire-cantrip.md) | C |  | Action | - | 18 m (60 ft) | - | 3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [Selûne's Dream](../level-0/selunes-dream.md) | C |  | Action | 2 turns | 1.5 m (5 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d8 [Healing](../../core-rules/healing.md) |
 | [Sorrowful Lash](../level-0/sorrowful-lash.md) | C |  | Bonus Action | - | 9 m (30 ft) | - | 1d4 + [Spellcasting modifier](../spells.md) [Piercing](../../core-rules/damage-types/piercing.md) |
-| [Stand Like Stone](https://bg3.wiki/wiki/Stand_Like_Stone) | C |  | Bonus Action | 1 turn | Self | - | - |
+| [Stand Like Stone](../level-0/stand-like-stone.md) | C |  | Bonus Action | 1 turn | Self | - | - |
 
 ## Non-player character only
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror) | C |  | Bonus Action | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 + 1 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Fiery Bolt](https://bg3.wiki/wiki/Fiery_Bolt) | C |  | Action | - | 8 m (27 ft) | - | 1d4 [Fire](../../core-rules/damage-types/fire.md) |
-| [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) | C |  | Action | 3 turns | 18 m (60 ft) | [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) | 2d8 + 3 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Reach from Beyond](https://bg3.wiki/wiki/Reach_from_Beyond) | C |  | Action | - | 18 m (60 ft) | - | 2d4 + [Spellcasting modifier](../spells.md) [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) | C |  | Bonus Action | 10 turns | Self | - | - |
-| [Vicious Mockery (Auntie Ethel)](https://bg3.wiki/wiki/Vicious_Mockery_(Auntie_Ethel)) | C |  | Bonus Action | 2 turns | 26 m (87 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Vicious Mockery (Milil)](https://bg3.wiki/wiki/Vicious_Mockery_(Milil)) | C |  | Action | 2 turns | 26 m (87 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d8 [Psychic](../../core-rules/damage-types/psychic.md)<br>2d8 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Curse of Terror](../level-0/curse-of-terror.md) | C |  | Bonus Action | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 + 1 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Fiery Bolt](../level-0/fiery-bolt.md) | C |  | Action | - | 8 m (27 ft) | - | 1d4 [Fire](../../core-rules/damage-types/fire.md) |
+| [Psychic Rend](../level-0/psychic-rend.md) | C |  | Action | 3 turns | 18 m (60 ft) | [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) | 2d8 + 3 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Reach from Beyond](../level-0/reach-from-beyond.md) | C |  | Action | - | 18 m (60 ft) | - | 2d4 + [Spellcasting modifier](../spells.md) [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Strengthened Shillelagh](../level-0/strengthened-shillelagh.md) | C |  | Bonus Action | 10 turns | Self | - | - |
+| [Vicious Mockery (Auntie Ethel)](../level-0/vicious-mockery-auntie-ethel.md) | C |  | Bonus Action | 2 turns | 26 m (87 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Vicious Mockery (Milil)](../level-0/vicious-mockery-milil.md) | C |  | Action | 2 turns | 26 m (87 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d8 [Psychic](../../core-rules/damage-types/psychic.md)<br>2d8 [Radiant](../../core-rules/damage-types/radiant.md) |

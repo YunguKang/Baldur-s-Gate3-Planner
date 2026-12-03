@@ -59,11 +59,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Wall of Thorns
 
-**[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(area))**Duration: 60 turns Giant, twisted thorns have sprouted from the ground. They deal 7d8 [Piercing](../../core-rules/damage-types/piercing.md) per turn, and quarter the [movement speed](../../core-rules/resources.md) of all creatures walking through it. Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Thorns **[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns_(condition))**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Walking through a wall of pliable, twisted thorns. • While within the wall, the affected entity's [movement speed](../../core-rules/resources.md) is quartered, and it takes 7d8 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)** • [Movement Speed](../../core-rules/resources.md) halved
+**[Wall of Thorns](../areas/wall-of-thorns-area.md)**Duration: 60 turns Giant, twisted thorns have sprouted from the ground. They deal 7d8 [Piercing](../../core-rules/damage-types/piercing.md) per turn, and quarter the [movement speed](../../core-rules/resources.md) of all creatures walking through it. Type: [Summoned](../../core-rules/areas.md) Condition: Wall of Thorns **[Wall of Thorns](../../conditions/wall-of-thorns-condition.md)**[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Walking through a wall of pliable, twisted thorns. • While within the wall, the affected entity's [movement speed](../../core-rules/resources.md) is quartered, and it takes 7d8 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn. Condition: Difficult Terrain **[Difficult Terrain](../../conditions/difficult-terrain.md)** • [Movement Speed](../../core-rules/resources.md) halved
 
 ## How to learn
 
@@ -71,7 +71,7 @@ Classes:
 
 - Class level 11: [Druid](../../classes/druid.md)
 
-Used by creatures: [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature's_Vengeance))
+Used by creatures: [Harvard Willoughby (Nature's Vengeance)](../../creatures/harvard-willoughby-natures-vengeance.md)
 
 ## Notes
 

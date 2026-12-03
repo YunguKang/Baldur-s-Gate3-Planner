@@ -25,7 +25,7 @@ properties:
 
 # Command: Halt (Undead)
 
-**Command: Halt** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen) and is similar to the spell [Command: Halt](https://bg3.wiki/wiki/Command:_Halt) except it applies to Undead only. It allows spellcasters to order their Undead target to halt in its tracks.
+**Command: Halt** is a [level 1 enchantment spell](../spells.md). This spell is a variant of [Exhort the Risen](exhort-the-risen.md) and is similar to the spell [Command: Halt](command-halt.md) except it applies to Undead only. It allows spellcasters to order their Undead target to halt in its tracks.
 
 ## Description
 
@@ -33,11 +33,11 @@ Command a creature to halt, preventing it from moving or taking any type of acti
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -51,17 +51,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Command: Halt
 
-**[Command: Halt](https://bg3.wiki/wiki/Command:_Halt_(condition))**
+**[Command: Halt](../../conditions/command-halt-condition.md)**
 
 Duration: 1 turn
 
 - Cannot move.
-- Cannot take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Cannot take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen)
+This spell is a variation of:<br>[Exhort the Risen](exhort-the-risen.md)

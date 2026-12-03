@@ -47,7 +47,7 @@ UID
 
 Spell flags
 
-[IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Numbed
 

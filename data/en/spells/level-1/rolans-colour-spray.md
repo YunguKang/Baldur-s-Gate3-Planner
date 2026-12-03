@@ -21,17 +21,17 @@ properties:
 
 # Rolan's Colour Spray
 
-> See also: [Colour Spray](https://bg3.wiki/wiki/Colour_Spray)
+> See also: [Colour Spray](colour-spray.md)
 
-**Rolan's Colour Spray** is a [level 1 illusion spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the [Colour Spray](https://bg3.wiki/wiki/Colour_Spray) spell, unique to [Rolan](https://bg3.wiki/wiki/Rolan). It cannot be learned by party members.
+**Rolan's Colour Spray** is a [level 1 illusion spell](../spells.md). This spell is a variant of the [Colour Spray](colour-spray.md) spell, unique to [Rolan](../../creatures/rolan.md). It cannot be learned by party members.
 
 ## Description
 
-Create an illustrious display of flashing lights to dazzle and [Confuse](https://bg3.wiki/wiki/Confused) creatures up to a combined 44 hit points.
+Create an illustrious display of flashing lights to dazzle and [Confuse](../../conditions/confused.md) creatures up to a combined 44 hit points.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: AoE: 5 m (17 ft) Cone
 
 ## At higher levels
@@ -46,21 +46,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Confused
 
-**[Confused](https://bg3.wiki/wiki/Confused)**
+**[Confused](../../conditions/confused.md)**
 
 Duration: 2 turns
 
-- Affected entity is [hostile](https://bg3.wiki/wiki/Hostile) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
+- Affected entity is [hostile](../../core-rules/hostile.md) to everyone, wanders around aimlessly, and occasionally skips turns in its stupor
 
 ## How to learn
 
-Used by creatures: [Rolan](https://bg3.wiki/wiki/Rolan)
+Used by creatures: [Rolan](../../creatures/rolan.md)
 
 ## Notes
 
-- This spell cannot be learned by a playable character. It is only available to [Rolan](https://bg3.wiki/wiki/Rolan).
+- This spell cannot be learned by a playable character. It is only available to [Rolan](../../creatures/rolan.md).
 - Uniquely, while it costs a spell slot to use, it does not mention any level requirement for the spell slot.

@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Water Elemental
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Water Elemental** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon a [Water Elemental](https://bg3.wiki/wiki/Water_Elemental).
+**Conjure Elemental: Water Elemental** is a [level 5 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](conjure-elemental.md) that allows spellcasters to summon a [Water Elemental](../../creatures/water-elemental.md).
 
 ## Description
 
-The water elemental can use [Winter's Breath](https://bg3.wiki/wiki/Winter%27s_Breath), [Slam](https://bg3.wiki/wiki/Slam_(Water_Elemental)), and can mete out cold punishment upon foes with its fists.
+The water elemental can use [Winter's Breath](../../features/actions/winters-breath.md), [Slam](../../features/actions/slam-water-elemental.md), and can mete out cold punishment upon foes with its fists.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,28 +48,28 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Water Elemental
 
-| [STR](https://bg3.wiki/wiki/Strength) **18** (+4) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **18** (+4) | [INT](https://bg3.wiki/wiki/Intelligence) **5** (-3) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **18** (+4) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **18** (+4) | [INT](../../core-rules/abilities/intelligence.md) **5** (-3) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **8** (-1) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 114 | 114 | 114 |
 | Armour Class | Armour Class | Armour Class | 14 | 14 | 14 |
 
-- **[Slam](https://bg3.wiki/wiki/Slam_(Water_Elemental)) (Action)**: Slam into a foe and create a puddle of water around the impact site.
+- **[Slam](../../features/actions/slam-water-elemental.md) (Action)**: Slam into a foe and create a puddle of water around the impact site.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Water_Elemental)) (Action)**: Descend on a creature to buffet it with your hardy aqueous fists. (Recharge: Per turn.)
+- **[Multiattack](../../features/actions/multiattack-water-elemental.md) (Action)**: Descend on a creature to buffet it with your hardy aqueous fists. (Recharge: Per turn.)
 
-- **[Winter's Breath](https://bg3.wiki/wiki/Winter%27s_Breath) (Action)**: Exhale a freezing torrent of ice. [Burning](https://bg3.wiki/wiki/Burning_(condition)) creatures undergo rapid cooling and become [Brittle](https://bg3.wiki/wiki/Brittle_(condition)). Has no effect on inanimate objects.
+- **[Winter's Breath](../../features/actions/winters-breath.md) (Action)**: Exhale a freezing torrent of ice. [Burning](../../conditions/burning.md) creatures undergo rapid cooling and become [Brittle](https://bg3.wiki/wiki/Brittle_(condition)). Has no effect on inanimate objects.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](conjure-elemental.md)
 
 ## Notes
 
-- Water Elementals do not have [Flight](https://bg3.wiki/wiki/Flight) or [Jump](https://bg3.wiki/wiki/Jump). This can result in them being left behind if your party jumps gaps or cliffs; you will need to manually have them use [Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) regularly to have them stay with your party.
+- Water Elementals do not have [Flight](../../conditions/flight.md) or [Jump](../../features/actions/jump.md). This can result in them being left behind if your party jumps gaps or cliffs; you will need to manually have them use [Elemental Warp](../../features/actions/elemental-warp.md) regularly to have them stay with your party.

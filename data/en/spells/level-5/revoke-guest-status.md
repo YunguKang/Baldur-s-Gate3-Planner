@@ -45,7 +45,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Banished
 
@@ -63,4 +63,4 @@ Used by creatures: [Hope](../../creatures/hope.md)
 
 ## Notes
 
-- There is no saving throw with this spell. It is a guaranteed way to neutralize an enemy in the [Raphael fight](https://bg3.wiki/wiki/Raphael/Combat), including [Yurgir](https://bg3.wiki/wiki/Yurgir) but not Raphael himself.
+- There is no saving throw with this spell. It is a guaranteed way to neutralize an enemy in the [Raphael fight](../../creatures/raphael-combat.md), including [Yurgir](../../creatures/yurgir.md) but not Raphael himself.

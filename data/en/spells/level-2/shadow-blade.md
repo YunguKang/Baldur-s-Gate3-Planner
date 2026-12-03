@@ -57,7 +57,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Item: Shadow Blade (weapon)
 
@@ -104,4 +104,4 @@ Other ways to learn:
 ## Bugs
 
 - The spell is not properly included in Arcane Trickster's [illusion and enchantment spell list](../lists/list-of-arcane-trickster-spells.md), but can still be learned at level 7 via spell replacement.
-- Having any [hireling](../../core-rules/hirelings.md) cast the spell, then adding any item to their inventory, immediately recalling their soul, and then hiring them again, creates a permanent [Shadow Blade](../../equipment/weapons/shadow-blade-weapon.md) in their inventory, which anyone can use. It is then possible to do this again to have two permanent Shadow Blades and dual wield them. If obtained in this manner, the permanent Shadow Blade only uses the spell's base damage, even if it was originally created via upcasting, and requires [proficiency](../../core-rules/proficiency.md) to wield properly. These permanent Shadow Blades do not properly function with various effects, such as [Battlemage's Power](https://bg3.wiki/wiki/Battlemage's_Power).
+- Having any [hireling](../../core-rules/hirelings.md) cast the spell, then adding any item to their inventory, immediately recalling their soul, and then hiring them again, creates a permanent [Shadow Blade](../../equipment/weapons/shadow-blade-weapon.md) in their inventory, which anyone can use. It is then possible to do this again to have two permanent Shadow Blades and dual wield them. If obtained in this manner, the permanent Shadow Blade only uses the spell's base damage, even if it was originally created via upcasting, and requires [proficiency](../../core-rules/proficiency.md) to wield properly. These permanent Shadow Blades do not properly function with various effects, such as [Battlemage's Power](../../features/passive/battlemages-power.md).

@@ -24,7 +24,7 @@ properties:
 
 # Animate Dead (Gekh Coal)
 
-**Animate Dead** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). Gekh Coal uses this spell to animate a pile of corpses at the [Underdark Beach](https://bg3.wiki/wiki/Underdark#Beach). It cannot be learned by party members.
+**Animate Dead** is a [level 4 necromancy spell](../spells.md). Gekh Coal uses this spell to animate a pile of corpses at the [Underdark Beach](../../locations/underdark.md). It cannot be learned by party members.
 
 ## Description
 
@@ -34,7 +34,7 @@ The target must be a Medium or Small corpse.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Range: 22 m (73 ft)
   - AoE: 8 m (27 ft) Radius
@@ -51,21 +51,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Reanimated Corpse
 
-| [STR](https://bg3.wiki/wiki/Strength) **16** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **6** (-2) | [CON](https://bg3.wiki/wiki/Constitution) **16** (+3) | [INT](https://bg3.wiki/wiki/Intelligence) **13** (+1) | [WIS](https://bg3.wiki/wiki/Wisdom) **6** (-2) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **16** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **6** (-2) | [CON](../../core-rules/abilities/constitution.md) **16** (+3) | [INT](../../core-rules/abilities/intelligence.md) **13** (+1) | [WIS](../../core-rules/abilities/wisdom.md) **6** (-2) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 22 | 22 | 22 |
 | Armour Class | Armour Class | Armour Class | 8 | 8 | 8 |
 | Movement Speed | Movement Speed | Movement Speed | 7.5 m (25 ft) | 7.5 m (25 ft) | 7.5 m (25 ft) |
 
-- **[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)**: Hit a target with your bare fists.
+- **[Slam](../../features/actions/slam-zombie.md) (Action)**: Hit a target with your bare fists.
 
 ## How to learn
 
-Used by creatures: [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
+Used by creatures: [Gekh Coal](../../creatures/gekh-coal.md)
 
 ## Notes
 

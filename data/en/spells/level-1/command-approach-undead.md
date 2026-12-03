@@ -25,7 +25,7 @@ properties:
 
 # Command: Approach (Undead)
 
-**Command: Approach** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen) and is similar to the spell [Command: Halt](https://bg3.wiki/wiki/Command:_Halt) except it affects [Undead](https://bg3.wiki/wiki/Undead) only. It allows spellcasters to order their undead target to approach you and do nothing.
+**Command: Approach** is a [level 1 enchantment spell](../spells.md). This spell is a variant of [Exhort the Risen](exhort-the-risen.md) and is similar to the spell [Command: Halt](command-halt.md) except it affects [Undead](../../races/undead.md) only. It allows spellcasters to order their undead target to approach you and do nothing.
 
 ## Description
 
@@ -33,11 +33,11 @@ Command an undead to move towards you, then end their turn.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -51,17 +51,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Command: Approach
 
-**[Command: Approach](https://bg3.wiki/wiki/Command:_Approach_(condition))**
+**[Command: Approach](../../conditions/command-approach-condition.md)**
 
 Duration: 1 turn
 
 - Has to move toward the spellcaster using the shortest route possible.
-- Cannot take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
+- Cannot take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen)
+This spell is a variation of:<br>[Exhort the Risen](exhort-the-risen.md)

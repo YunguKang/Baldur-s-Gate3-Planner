@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Cloud of Daggers
 
-**[Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers_(area))**Duration: 10 turnsAoE: 2 m (7 ft) Radius Spinning daggers fill the air. Anyone inside the whirlwind takes 4d4 [Slashing](../../core-rules/damage-types/slashing.md) each turn. Type: [Summoned](../../core-rules/areas.md) Condition: Cloud of Daggers (aura) **[Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers_(aura))** • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 4d4 [Slashing](../../core-rules/damage-types/slashing.md) each turn.
+**[Cloud of Daggers](../areas/cloud-of-daggers-area.md)**Duration: 10 turnsAoE: 2 m (7 ft) Radius Spinning daggers fill the air. Anyone inside the whirlwind takes 4d4 [Slashing](../../core-rules/damage-types/slashing.md) each turn. Type: [Summoned](../../core-rules/areas.md) Condition: Cloud of Daggers (aura) **[Cloud of Daggers](../../conditions/cloud-of-daggers-aura.md)** • Spinning daggers fill the air.<br>• Anyone inside the whirlwind takes 4d4 [Slashing](../../core-rules/damage-types/slashing.md) each turn.
 
 ## How to learn
 
@@ -70,11 +70,11 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Cloud of Daggers](https://bg3.wiki/wiki/Scroll_of_Cloud_of_Daggers) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Cloud of Daggers](../../items/consumables/scroll-of-cloud-of-daggers.md) to their spellbooks.
 
 ## Notes
 
 - The damage dealt is not subject to [Saving throws](../../core-rules/saving-throws.md).
-- The damage dealt does not fulfill [Prophecy: Cutting Edge](https://bg3.wiki/wiki/Prophecy:_Cutting_Edge) as Cloud of Daggers, being a summon, is the source of the damage and not the caster.
+- The damage dealt does not fulfill [Prophecy: Cutting Edge](../../conditions/prophecy-cutting-edge.md) as Cloud of Daggers, being a summon, is the source of the damage and not the caster.
 - The spell deals damage as soon as cast on an enemy as well as at the start of the enemy's turn.
 - It is possible to deal multiple instances of damage in a single turn by repeatedly shoving or throwing an enemy through the cloud. There is no need for the enemy to land in the cloud.

@@ -26,20 +26,20 @@ properties:
 
 # Mystic Carrion's Vile Curse
 
-**Mystic Carrion's Vile Curse** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows the user to curse a foe. It cannot be learned by party members.
+**Mystic Carrion's Vile Curse** is a [level 6 necromancy spell](../spells.md). This spell allows the user to curse a foe. It cannot be learned by party members.
 
 ## Description
 
-Bestow [Mystic Carrion's Poisoned Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Poisoned_Curse) on a foe.
+Bestow [Mystic Carrion's Poisoned Curse](../../conditions/mystic-carrions-poisoned-curse.md) on a foe.
 
-The curse will worsen over time unless the target can succeed a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+The curse will worsen over time unless the target can succeed a [Saving Throw](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~20**: 2d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) (Conditional)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~20**: 2d10 [Necrotic](../../core-rules/damage-types/necrotic.md) (Conditional)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -54,19 +54,19 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Mystic Carrion's Poisoned Curse
 
-**[Mystic Carrion's Poisoned Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Poisoned_Curse)**
+**[Mystic Carrion's Poisoned Curse](../../conditions/mystic-carrions-poisoned-curse.md)**
 
 Duration: 3 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](https://bg3.wiki/wiki/Poisoned).
-- It must succeed a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the end of its turn or become afflicted by [Mystic Carrion's Blinding Curse](https://bg3.wiki/wiki/Mystic_Carrion%27s_Blinding_Curse_(condition)) and receive 2d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- Affected entity has been cursed by Mystic Carrion. It is [Poisoned](../../conditions/poisoned.md).
+- It must succeed a Constitution [Saving Throw](../../core-rules/saving-throws.md) at the end of its turn or become afflicted by [Mystic Carrion's Blinding Curse](../../conditions/mystic-carrions-blinding-curse-condition.md) and receive 2d10 [Necrotic](../../core-rules/damage-types/necrotic.md) damage.
 
 ## How to learn
 
-Used by creatures: [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion)
+Used by creatures: [Mystic Carrion](../../creatures/mystic-carrion.md)

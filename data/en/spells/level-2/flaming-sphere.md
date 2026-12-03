@@ -65,7 +65,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Flaming Sphere (creature)
 
@@ -75,9 +75,9 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
 | Armour Class | Armour Class | Armour Class | 16 | 16 | 16 |
 
-- **[Ablaze](https://bg3.wiki/wiki/Ablaze)**: When the sphere is ablaze, it leaves behind a [Fire](../../core-rules/surfaces/fire-surface.md) surface and deals 2d6 [Fire](../../core-rules/damage-types/fire.md) to nearby creatures and objects.
+- **[Ablaze](../../features/passive/ablaze.md)**: When the sphere is ablaze, it leaves behind a [Fire](../../core-rules/surfaces/fire-surface.md) surface and deals 2d6 [Fire](../../core-rules/damage-types/fire.md) to nearby creatures and objects.
 
-- **[Ram](https://bg3.wiki/wiki/Ram) (Bonus Action)**: Slam into an enemy creature or object. On a successful save, the target still takes half damage.
+- **[Ram](../../features/actions/ram.md) (Bonus Action)**: Slam into an enemy creature or object. On a successful save, the target still takes half damage.
 
 ## How to learn
 
@@ -88,7 +88,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Flaming Sphere](https://bg3.wiki/wiki/Scroll_of_Flaming_Sphere) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Flaming Sphere](../../items/consumables/scroll-of-flaming-sphere.md) to their spellbooks.
 
 ## Notes
 

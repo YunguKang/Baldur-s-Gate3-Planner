@@ -24,7 +24,7 @@ properties:
 
 # Forced Teleportation
 
-**Forced Teleportation** is a [level 5 enchantment spell](https://bg3.wiki/wiki/Spells). This spell lets [Cazador](https://bg3.wiki/wiki/Cazador) teleport one of his vampire spawn to start Black Mass Ritual. It cannot be learned by party members.
+**Forced Teleportation** is a [level 5 enchantment spell](../spells.md). This spell lets [Cazador](../../creatures/cazador-szarr.md) teleport one of his vampire spawn to start Black Mass Ritual. It cannot be learned by party members.
 
 ## Description
 
@@ -32,7 +32,7 @@ Cazador forcibly teleports one of his vampire spawn to a nearby location.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Recharge: Per turn
@@ -49,16 +49,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Cazador](https://bg3.wiki/wiki/Cazador)
+Used by creatures: [Cazador](../../creatures/cazador-szarr.md)
 
 ## Notes
 
-- Cazador can only target a [downed](https://bg3.wiki/wiki/Downed_(condition)) or dead [Astarion](https://bg3.wiki/wiki/Astarion) with this spell.
+- Cazador can only target a [downed](../../conditions/downed.md) or dead [Astarion](../../creatures/astarion.md) with this spell.
 
 ## Bugs
 
-- The tooltip of this spell erroneously states that it deals 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, but it has no associated attack or damage roll. It only serves to mark Astarion as a target during the ritual, after which he is trapped and teleported to his ritual circle.
+- The tooltip of this spell erroneously states that it deals 3d8 [Necrotic](../../core-rules/damage-types/necrotic.md) damage, but it has no associated attack or damage roll. It only serves to mark Astarion as a target during the ritual, after which he is trapped and teleported to his ritual circle.

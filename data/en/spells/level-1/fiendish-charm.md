@@ -24,11 +24,11 @@ properties:
 
 # Fiendish Charm
 
-**Fiendish Charm** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). **Fiendish Charm** is a class action available to [Cambions](https://bg3.wiki/wiki/Cambion). It allows the user to charm a humanoid enemy, prevented it from attacking the user. It cannot be learned by party members.
+**Fiendish Charm** is a [level 1 enchantment spell](../spells.md). **Fiendish Charm** is a class action available to [Cambions](../../races/cambion.md). It allows the user to charm a humanoid enemy, prevented it from attacking the user. It cannot be learned by party members.
 
 ## Description
 
-[Charm](https://bg3.wiki/wiki/Charmed) a humanoid to prevent it from attacking you. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on Charisma [Ability Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+[Charm](../../conditions/charmed.md) a humanoid to prevent it from attacking you. You gain [Advantage](../../core-rules/advantage.md) on Charisma [Ability Checks](../../core-rules/abilities.md) in dialogue.
 
 You can only Charm a humanoid once per day with this action.
 
@@ -36,9 +36,9 @@ Condition ends early if you or an ally hurts the target.<br>In higher difficulty
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -53,18 +53,18 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Charmed
 
-**[Charmed](https://bg3.wiki/wiki/Charmed)**
+**[Charmed](../../conditions/charmed.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Cannot attack the spellcaster. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
 ## How to learn
 
-Used by creatures: [Cambion](https://bg3.wiki/wiki/Cambion)
+Used by creatures: [Cambion](../../races/cambion.md)

@@ -25,9 +25,9 @@ properties:
 
 # Spiritual Weapon: Maul
 
-> This article is about the spell. For the summoned weapon, see [Spiritual Weapon (maul)](https://bg3.wiki/wiki/Spiritual_Weapon_(maul)). For other uses, see [Spiritual Weapon (disambiguation)](https://bg3.wiki/wiki/Spiritual_Weapon_(disambiguation)).
+> This article is about the spell. For the summoned weapon, see [Spiritual Weapon (maul)](../../creatures/spiritual-weapon-maul.md). For other uses, see [Spiritual Weapon (disambiguation)](../../disambiguation/spiritual-weapon-disambiguation.md).
 
-**Spiritual Weapon: Maul** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 2 Evocation Spell, [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon). It allows spellcasters to summon a floating Maul that can attack enemies.
+**Spiritual Weapon: Maul** is a [level 2 evocation spell](../spells.md). This spell is a variant of the Level 2 Evocation Spell, [Spiritual Weapon](spiritual-weapon.md). It allows spellcasters to summon a floating Maul that can attack enemies.
 
 ## Description
 
@@ -35,13 +35,13 @@ Create a floating, spectral maul.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~9 + modifiers**: 1d8 + 1 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~9 + modifiers**: 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): For every 2 spell slot levels higher than 2nd, the weapon gains 8 [hit points](https://bg3.wiki/wiki/Hit_points) and deals an additional 1d8 [Force](https://bg3.wiki/wiki/Force) damage.
+[Upcasting](../../core-rules/upcasting.md): For every 2 spell slot levels higher than 2nd, the weapon gains 8 [hit points](../../core-rules/hit-points.md) and deals an additional 1d8 [Force](../../core-rules/damage-types/force.md) damage.
 
 ## Technical details
 
@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Spiritual Weapon (maul)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **10** | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **10** | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
 | Duration | Duration | Duration | 10 turns | 10 turns | 10 turns |
 | Hit Points | Hit Points | Hit Points | 20 | 20 | 20 |
@@ -63,23 +63,23 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 | Movement Speed | Movement Speed | Movement Speed | 6 m (20 ft) | 6 m (20 ft) | 6 m (20 ft) |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Maul Blow](https://bg3.wiki/wiki/Maul_Blow) (Bonus Action)**: Smash into a target with your mighty head.
+- **[Maul Blow](../../features/actions/maul-blow.md) (Bonus Action)**: Smash into a target with your mighty head.
 
-- **[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash_(Spiritual_Weapon)) (Bonus Action)**: Possibly [Daze](https://bg3.wiki/wiki/Dazed_(Condition)) your target. They can't take reactions and lose the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class). (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Concussive Smash](../../features/actions/concussive-smash-spiritual-weapon.md) (Bonus Action)**: Possibly [Daze](../../conditions/dazed.md) your target. They can't take reactions and lose the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(Spiritual_Weapon)) (Movement Speed)**: Fly to a target position
+- **[Fly](../../features/actions/fly-spiritual-weapon.md) (Movement Speed)**: Fly to a target position
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 12)
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 12)
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](../../features/actions/help.md) this creature.
 
 ## How to learn
 
-This spell is a variation of:<br>[Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon)
+This spell is a variation of:<br>[Spiritual Weapon](spiritual-weapon.md)

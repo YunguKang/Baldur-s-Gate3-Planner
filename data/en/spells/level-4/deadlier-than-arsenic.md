@@ -25,24 +25,24 @@ properties:
 
 # Deadlier than Arsenic
 
-**Deadlier than Arsenic** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). It is a variant of [Kereska's Favour](https://bg3.wiki/wiki/Kereska%27s_Favour) that allows its caster to imbue themselves with the power of poison and unlock resistances and spells associated with it. It is granted by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir).
+**Deadlier than Arsenic** is a [level 4 evocation spell](../spells.md). It is a variant of [Kereska's Favour](kereskas-favour.md) that allows its caster to imbue themselves with the power of poison and unlock resistances and spells associated with it. It is granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md).
 
 ## Description
 
-Embrace Kereska's poison to gain [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage. Your poison spells deal additional [Poison](https://bg3.wiki/wiki/Poison) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
+Embrace Kereska's poison to gain [resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage. Your poison spells deal additional [Poison](../../core-rules/damage-types/poison.md) damage equal to your [proficiency bonus](../../core-rules/proficiency.md).
 
-When you deal spell damage, inflict 2 turns*[See Notes]* of [Poisoned](https://bg3.wiki/wiki/Poisoned) upon the target. While attuned to Kereska's poison you can cast [Cloudkill](https://bg3.wiki/wiki/Cloudkill) and [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) once each per [short rest](https://bg3.wiki/wiki/Short_rest).
+When you deal spell damage, inflict 2 turns*[See Notes]* of [Poisoned](../../conditions/poisoned.md) upon the target. While attuned to Kereska's poison you can cast [Cloudkill](../level-5/cloudkill.md) and [Ray of Sickness](../level-1/ray-of-sickness.md) once each per [short rest](../../core-rules/resting.md).
 
-- **[Cloudkill](https://bg3.wiki/wiki/Cloudkill) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Cloudkill](../level-5/cloudkill.md) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest).)
+- **[Ray of Sickness](../level-1/ray-of-sickness.md) (Action)**: Cast as a level 5 spell (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -56,29 +56,29 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Vessel for Kereska's Poison
 
-**[Vessel for Kereska's Poison](https://bg3.wiki/wiki/Vessel_for_Kereska%27s_Poison)**
+**[Vessel for Kereska's Poison](../../conditions/vessel-for-kereskas-poison.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity has [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
-- Its poison spells deal additional damage equal to its [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
-- When it deals spell damage, it inflicts 2 turns of [Poisoned](https://bg3.wiki/wiki/Poisoned) upon the target.
-- While attuned to Kereska's poison, it can cast [Cloudkill](https://bg3.wiki/wiki/Cloudkill) and [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) at 5th level once per short rest.
+- Affected entity has [resistance](../../core-rules/resistances.md) to [Poison](../../core-rules/damage-types/poison.md) damage.
+- Its poison spells deal additional damage equal to its [proficiency bonus](../../core-rules/proficiency.md).
+- When it deals spell damage, it inflicts 2 turns of [Poisoned](../../conditions/poisoned.md) upon the target.
+- While attuned to Kereska's poison, it can cast [Cloudkill](../level-5/cloudkill.md) and [Ray of Sickness](../level-1/ray-of-sickness.md) at 5th level once per short rest.
 
 ## How to learn
 
 Granted by items:
 
-- [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir)
+- [Markoheshkir](../../equipment/weapons/markoheshkir.md)
 
-This spell is a variation of:<br>[Kereska's Favour](https://bg3.wiki/wiki/Kereska%27s_Favour)
+This spell is a variation of:<br>[Kereska's Favour](kereskas-favour.md)
 
 ## Notes
 
 - The in-game tooltip says this effect inflicts Poisoned for 1 turn, but it actually inflicts it for 2 turns.
-- Applying Poisoned can only occur once per attack. A spell hitting multiple targets like [Cloudkill](https://bg3.wiki/wiki/Cloudkill) will only apply the condition to a single target.
-- The version of [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) granted by this spell matches the damage of a level 5 upcasted version (6d8 [Poison](https://bg3.wiki/wiki/Poison)), but it only counts as a level 1 spell.
+- Applying Poisoned can only occur once per attack. A spell hitting multiple targets like [Cloudkill](../level-5/cloudkill.md) will only apply the condition to a single target.
+- The version of [Ray of Sickness](../level-1/ray-of-sickness.md) granted by this spell matches the damage of a level 5 upcasted version (6d8 [Poison](../../core-rules/damage-types/poison.md)), but it only counts as a level 1 spell.

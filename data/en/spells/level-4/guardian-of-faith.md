@@ -23,7 +23,7 @@ properties:
 
 # Guardian of Faith
 
-> This article is about the spell. For other uses, see [Guardian of Faith (disambiguation)](https://bg3.wiki/wiki/Guardian_of_Faith_(disambiguation)).
+> This article is about the spell. For other uses, see [Guardian of Faith (disambiguation)](../../disambiguation/guardian-of-faith-disambiguation.md).
 
 **Guardian of Faith** is a [level 4 conjuration spell](../spells.md). It allows spellcasters to summon a divine guardian which sacrifices its Hit Points to damage enemies.
 
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Guardian of Faith (creature)
 
@@ -59,9 +59,9 @@ CannotTargetCharacter, CannotTargetItems, [HasVerbalComponent](https://bg3.wiki/
 | Armour Class | Armour Class | Armour Class | 20 | 20 | 20 |
 | Movement Speed | Movement Speed | Movement Speed | 0 m (0 ft) | 0 m (0 ft) | 0 m (0 ft) |
 
-- **[Strike of the Guardian](https://bg3.wiki/wiki/Strike_of_the_Guardian) (Action)**: Channel the power of your deity in your sword strike to protect the cleric that brought you into being.
+- **[Strike of the Guardian](../../features/actions/strike-of-the-guardian.md) (Action)**: Channel the power of your deity in your sword strike to protect the cleric that brought you into being.
 
-- **[Divine Retaliation](https://bg3.wiki/wiki/Divine_Retaliation)**: Strike back at the enemy that attacked you or your ally.
+- **[Divine Retaliation](../../features/actions/divine-retaliation.md)**: Strike back at the enemy that attacked you or your ally.
 
 ## How to learn
 
@@ -77,7 +77,7 @@ Classes:
 ## Bugs
 
 - Code exists for each Guardian to display the heraldry of the summoner's [deity](../../lore/deities.md) on its shield, but due to an incorrect context check it fails to display.
-- The Guardian of Faith does not have any assigned movement resource, but is not prevented from movement. As such, movement-granting abilities (such as [Soul Branding](https://bg3.wiki/wiki/Soul_Branding)) cast on the Guardian of Faith allow it to move during its turn.
+- The Guardian of Faith does not have any assigned movement resource, but is not prevented from movement. As such, movement-granting abilities (such as [Soul Branding](../../features/actions/soul-branding.md)) cast on the Guardian of Faith allow it to move during its turn.
 
 **Spoiler warning! This section reveals details about the story of *Baldur's Gate 3*.**
 

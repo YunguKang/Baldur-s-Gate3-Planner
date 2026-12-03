@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Malefic Possession
 
-**[Malefic Possession](https://bg3.wiki/wiki/Malefic_Possession)**
+**[Malefic Possession](../../conditions/malefic-possession.md)**
 
 Duration: 10 turns
 
@@ -68,12 +68,12 @@ Duration: 10 turns
 
 ## Condition: Possessing
 
-**[Possessing](https://bg3.wiki/wiki/Possessing_(condition))**
+**[Possessing](../../conditions/possessing-condition.md)**
 
 Duration: 10 turns
 
-- The affected entity cannot be targeted by spells or attacks until the creature it has [Possessed](https://bg3.wiki/wiki/Malefic_Possession) dies or is [Turned](../../conditions/turned.md).
+- The affected entity cannot be targeted by spells or attacks until the creature it has [Possessed](../../conditions/malefic-possession.md) dies or is [Turned](../../conditions/turned.md).
 
 ## How to learn
 
-Used by creatures: [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
+Used by creatures: [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md)

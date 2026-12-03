@@ -35,7 +35,7 @@ properties:
 
 ## Description
 
-Evoke a heavenly flare and possibly [Blind](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) your target
+Evoke a heavenly flare and possibly [Blind](../../conditions/blinded-blinding-smite.md) your target
 
 ## Properties
 
@@ -59,11 +59,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Blinded (Blinding Smite)
 
-**[Blinded](https://bg3.wiki/wiki/Blinded_(Blinding_Smite))**
+**[Blinded](../../conditions/blinded-blinding-smite.md)**
 
 Duration: 10 turns
 

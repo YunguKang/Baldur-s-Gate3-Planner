@@ -27,9 +27,9 @@ properties:
 
 # Mind Spike (Foharell)
 
-> This article is about the version of the spell used by [Captain Foharell](https://bg3.wiki/wiki/Captain_Foharell). For the spell used by all other enemies, see [Mind Spike](https://bg3.wiki/wiki/Mind_Spike).
+> This article is about the version of the spell used by [Captain Foharell](https://bg3.wiki/wiki/Captain_Foharell). For the spell used by all other enemies, see [Mind Spike](mind-spike.md).
 
-**Mind Spike** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). It cannot be learned by party members.
+**Mind Spike** is a [level 1 enchantment spell](../spells.md). It cannot be learned by party members.
 
 ## Description
 
@@ -37,10 +37,10 @@ Drive a psychic spike into the brain of a foe.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~24**: 3d8 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 3~24**: 3d8 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target takes half damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target takes half damage.)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -56,8 +56,8 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Foharell](https://bg3.wiki/wiki/Foharell)
+Used by creatures: [Foharell](../../creatures/foharell.md)

@@ -27,23 +27,23 @@ properties:
 
 # Drow Magic: Faerie Fire
 
-> See also: [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)
+> See also: [Faerie Fire](faerie-fire.md)
 
-**Drow Magic: Faerie Fire** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It is a unique variant of [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) available to [Drow](https://bg3.wiki/wiki/Drow) and [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf) characters starting at level 3.
+**Drow Magic: Faerie Fire** is a [level 1 evocation spell](../spells.md). It is a unique variant of [Faerie Fire](faerie-fire.md) available to [Drow](../../races/drow.md) and [Drow Half-Elf](../../races/half-elf.md) characters starting at level 3.
 
 ## Description
 
-All targets within the light turn visible, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them have [Advantage](https://bg3.wiki/wiki/Advantage).
+All targets within the light turn visible, and [Attack Rolls](../../core-rules/attacks.md) against them have [Advantage](../../core-rules/advantage.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Range: 18 m (60 ft)
   - AoE: 6 m (20 ft) Radius
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -57,24 +57,24 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Faerie Fire
 
-**[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire_(condition))**
+**[Faerie Fire](../../conditions/faerie-fire-condition.md)**
 
 Duration: 10 turns
 
-- Shedding dim light. Incoming attacks have [Advantage](https://bg3.wiki/wiki/Advantage). Cannot be [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Shedding dim light. Incoming attacks have [Advantage](../../core-rules/advantage.md). Cannot be [Invisible](../../core-rules/conditions.md).
 
 ## How to learn
 
 Races:
 
-- Character level 3: [Drow](https://bg3.wiki/wiki/Drow) and [Drow Half-Elf](https://bg3.wiki/wiki/Drow_Half-Elf)
+- Character level 3: [Drow](../../races/drow.md) and [Drow Half-Elf](../../races/half-elf.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 ## Notes
 
-- This version of the spell functions exactly the same as the regular spell, but does not cost a spell slot and can only be used once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- This version of the spell functions exactly the same as the regular spell, but does not cost a spell slot and can only be used once per [Long Rest](../../core-rules/resting.md).

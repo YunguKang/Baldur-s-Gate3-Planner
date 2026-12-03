@@ -55,16 +55,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), Wildshape
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), Wildshape
 
 ## Variants
 
-- [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom)
-- [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
-- [Deadlier than Arsenic](https://bg3.wiki/wiki/Deadlier_than_Arsenic)
-- [Flame of Wrath](https://bg3.wiki/wiki/Flame_of_Wrath)
-- [Frost of Dark Winter](https://bg3.wiki/wiki/Frost_of_Dark_Winter)
-- [Sizzling Cataclysm](https://bg3.wiki/wiki/Sizzling_Cataclysm)
+- [Bolts of Doom](bolts-of-doom.md)
+- [Bone-shaking Thunder](bone-shaking-thunder.md)
+- [Deadlier than Arsenic](deadlier-than-arsenic.md)
+- [Flame of Wrath](flame-of-wrath.md)
+- [Frost of Dark Winter](frost-of-dark-winter.md)
+- [Sizzling Cataclysm](sizzling-cataclysm.md)
 
 ## How to learn
 
@@ -76,45 +76,45 @@ Granted by items:
 
 - There is an associated variant of this spell for each elemental damage type. They boost their respective elemental damage by the wielder's [proficiency bonus](../../core-rules/proficiency.md) and grant two spells that can be cast once per short rest and do not use spell slots. The different variants are summarized below.
 
-[Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom)
+[Bolts of Doom](bolts-of-doom.md)
 
 - Boosts [Lightning](../../core-rules/damage-types/lightning.md) damage
 - Spells generate [Lightning Charges](../../conditions/lightning-charges.md)
 - Grants [Lightning Bolt](../level-3/lightning-bolt.md) (as level 3 spell)
 - Grants [Chain Lightning](../level-6/chain-lightning.md) (as level 6 spell)
 
-[Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
+[Bone-shaking Thunder](bone-shaking-thunder.md)
 
 - Boosts [Thunder](../../core-rules/damage-types/thunder.md) damage
 - Spells inflict [Reverberation](../../conditions/reverberation.md)
 - Grants [Shatter](../level-2/shatter.md) (as level 5 spell)
 - Grants [Destructive Wave](../level-5/destructive-wave.md) (as level 5 spell)
 
-[Deadlier than Arsenic](https://bg3.wiki/wiki/Deadlier_than_Arsenic)
+[Deadlier than Arsenic](deadlier-than-arsenic.md)
 
 - Boosts [Poison](../../core-rules/damage-types/poison.md) damage
 - Spells inflict [Poisoned](../../conditions/poisoned.md)
 - Grants [Ray of Sickness](../level-1/ray-of-sickness.md) (as level 1 spell)
 - Grants [Cloudkill](../level-5/cloudkill.md) (as level 5 spell)
 
-[Flame of Wrath](https://bg3.wiki/wiki/Flame_of_Wrath)
+[Flame of Wrath](flame-of-wrath.md)
 
 - Boosts [Fire](../../core-rules/damage-types/fire.md) damage
 - Spells generate [Heat](../../conditions/heat.md)
 - Grants [Fireball](../level-3/fireball.md) (as level 3 spell)
 - Grants [Wall of Fire](wall-of-fire.md) (as level 4 spell)
 
-[Frost of Dark Winter](https://bg3.wiki/wiki/Frost_of_Dark_Winter)
+[Frost of Dark Winter](frost-of-dark-winter.md)
 
 - Boosts [Cold](../../core-rules/damage-types/cold.md) damage
 - Spells inflict [Frost](../../conditions/encrusted-with-frost.md)
 - Grants [Ice Storm](ice-storm.md) (as level 4 spell)
 - Grants [Cone of Cold](../level-5/cone-of-cold.md) (as level 5 spell)
 
-[Sizzling Cataclysm](https://bg3.wiki/wiki/Sizzling_Cataclysm)
+[Sizzling Cataclysm](sizzling-cataclysm.md)
 
 - Boosts [Acid](../../core-rules/damage-types/acid.md) damage
-- Spells inflict [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(acid,_condition))
+- Spells inflict [Noxious Fumes](../../conditions/noxious-fumes-acid-condition.md)
 - Grants [Melf's Acid Arrow](../level-2/melfs-acid-arrow.md) (as level 2 spell)
 - Grants [Hunger of Hadar](../level-3/hunger-of-hadar.md) (as level 5 spell)[1]
 

@@ -57,11 +57,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Silence
 
-**[Silence](https://bg3.wiki/wiki/Silence_(area))**Duration: 100 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](../../conditions/silenced.md). Type: [Summoned](../../core-rules/areas.md) Condition: Silenced **[Silenced](../../conditions/silenced.md)** • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
+**[Silence](../areas/silence-area.md)**Duration: 100 turnsAoE: 6 m (20 ft) Radius Creatures that remain in the aura are [Silenced](../../conditions/silenced.md). Type: [Summoned](../../core-rules/areas.md) Condition: Silenced **[Silenced](../../conditions/silenced.md)** • Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
@@ -73,7 +73,7 @@ Classes:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Book of Ancient Secrets](../../features/passive/book-of-ancient-secrets.md) at level 7+. When gained in this way, the spell can be cast once per [long rest](../../core-rules/resting.md) and doesn't expend [Spell Slots](../spells.md).
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Silence](https://bg3.wiki/wiki/Scroll_of_Silence) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Silence](../../items/consumables/scroll-of-silence.md) has been entirely removed from the game.
 
 ## Notes
 

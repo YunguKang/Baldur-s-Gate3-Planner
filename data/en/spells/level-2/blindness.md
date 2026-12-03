@@ -27,11 +27,11 @@ properties:
 
 # Blindness
 
-**Blindness** is a [level 2 necromancy spell](../spells.md). It allows spellcasters to magically [Blind](https://bg3.wiki/wiki/Blindness_(condition)) a targeted hostile creature.
+**Blindness** is a [level 2 necromancy spell](../spells.md). It allows spellcasters to magically [Blind](../../conditions/blindness-condition.md) a targeted hostile creature.
 
 ## Description
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md) and the foe attacks with [Disadvantage](../../core-rules/advantage.md).
+[Blind](../../conditions/blindness-condition.md) a creature. [Attack Rolls](../../core-rules/attacks.md) against it have [Advantage](../../core-rules/advantage.md) and the foe attacks with [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
@@ -52,11 +52,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Blindness
 
-**[Blindness](https://bg3.wiki/wiki/Blindness_(condition))**
+**[Blindness](../../conditions/blindness-condition.md)**
 
 Duration: 10 turns
 
@@ -75,7 +75,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blindness](https://bg3.wiki/wiki/Scroll_of_Blindness) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Blindness](../../items/consumables/scroll-of-blindness.md) to their spellbooks.
 
 ## Notes
 

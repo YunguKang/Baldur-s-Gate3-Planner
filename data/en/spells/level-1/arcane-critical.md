@@ -26,15 +26,15 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Arcane Critical** is a [level 1 divination spell](https://bg3.wiki/wiki/Spells).
+**Arcane Critical** is a [level 1 divination spell](../spells.md).
 
 ## Description
 
-Magically augment your ability to annihilate your foes with powerful attacks. The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 2. This effect can stack.
+Magically augment your ability to annihilate your foes with powerful attacks. The number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 2. This effect can stack.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Bonus Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**: Range: Self
 
 ## At higher levels
@@ -49,21 +49,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Arcane Critical
 
-**[Arcane Critical](https://bg3.wiki/wiki/Arcane_Critical_(condition))**
+**[Arcane Critical](../../conditions/arcane-critical-condition.md)**
 
 Duration: 1 turn
 
-- The number you need to [roll](https://bg3.wiki/wiki/Attack_Roll) a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 2. This effect can stack.
+- The number you need to [roll](../../core-rules/attacks.md) a [Critical Hit](../../core-rules/critical-hit.md) while attacking is reduced by 2. This effect can stack.
 
 ## How to learn
 
 Granted by items:
 
-- [Deadly Channeller Gloves](https://bg3.wiki/wiki/Deadly_Channeller_Gloves)
+- [Deadly Channeller Gloves](../../equipment/handwear/deadly-channeller-gloves.md)
 
 ## Bugs
 

@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Fearful
 
@@ -72,7 +72,7 @@ Duration: 2 turns
 
 ## Condition: Weapon Dropped!
 
-**[Weapon Dropped!](https://bg3.wiki/wiki/Weapon_Dropped!)**
+**[Weapon Dropped!](../../conditions/weapon-dropped.md)**
 
 Duration: 1 turn
 
@@ -89,14 +89,14 @@ Classes:
 
 Granted by items:
 
-- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Servitor of the Black Hand Gloves](../../equipment/handwear/servitor-of-the-black-hand-gloves.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fear](https://bg3.wiki/wiki/Scroll_of_Fear) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fear](../../items/consumables/scroll-of-fear.md) to their spellbooks.
 
 ## Notes
 
 - This spell does not target allies who are included in the area of effect.
-- This spell is the only ability in the game that applies Fearful (or a variation of) but is affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This spell is the only ability in the game that applies Fearful (or a variation of) but is affected by effects providing advantage or disadvantage on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md).
   - While the initial saving throw to apply Fearful is affected by these effects, the saving throw that occurs each turn to remove Fearful is not.

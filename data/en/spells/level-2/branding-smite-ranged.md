@@ -30,25 +30,25 @@ properties:
 
 # Branding Smite (Ranged)
 
-**Branding Smite (Ranged)** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Branding Smite](https://bg3.wiki/wiki/Branding_Smite). It allows spellcasters to cause their ranged weapon to gleam with astral radiance, allow them to mark targets with light, preventing them from turning [Invisible](https://bg3.wiki/wiki/Invisible)
+**Branding Smite (Ranged)** is a [level 2 evocation spell](../spells.md). This spell is a variant of [Branding Smite](branding-smite.md). It allows spellcasters to cause their ranged weapon to gleam with astral radiance, allow them to mark targets with light, preventing them from turning [Invisible](../../conditions/invisible.md)
 
 ## Description
 
-Your ranged weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your ranged weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../../conditions/invisible.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - Ranged Weapon [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Weapon [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-Deals an additional 1d6 [Radiant](https://bg3.wiki/wiki/Radiant) damage per level.
+Deals an additional 1d6 [Radiant](../../core-rules/damage-types/radiant.md) damage per level.
 
 ## Technical details
 
@@ -58,28 +58,28 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Branding Smite
 
-**[Branding Smite](https://bg3.wiki/wiki/Branding_Smite_(condition))**
+**[Branding Smite](../../conditions/branding-smite-condition.md)**
 
 Duration: 10 turns
 
-- Cannot turn [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Cannot turn [Invisible](../../core-rules/conditions.md).
 
 ## How to learn
 
 Races:
 
-- Character level 5: [Zariel Tiefling](https://bg3.wiki/wiki/Zariel_Tiefling)
+- Character level 5: [Zariel Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-This spell is a variation of:<br>[Branding Smite](https://bg3.wiki/wiki/Branding_Smite)
+This spell is a variation of:<br>[Branding Smite](branding-smite.md)
 
 ## Notes
 
-- See [Smite](https://bg3.wiki/wiki/Smite) for additional functionality information.
+- See [Smite](../other/smite.md) for additional functionality information.
 - This spell, unlike most other Smite spells, will work with ranged weaponry.
-- Zariel [Tieflings](https://bg3.wiki/wiki/Tiefling) can only cast the spell once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Zariel [Tieflings](../../races/tiefling.md) can only cast the spell once per [Long Rest](../../core-rules/resting.md).

@@ -60,7 +60,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -71,7 +71,7 @@ Classes:
 
 Granted by feats: [Magic Initiate: Druid](../../features/passive/magic-initiate-druid.md) and [Spell Sniper](../../features/passive/spell-sniper.md)
 
-Used by creatures: [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature's_Vengeance))
+Used by creatures: [Harvard Willoughby (Nature's Vengeance)](../../creatures/harvard-willoughby-natures-vengeance.md)
 
 Other ways to learn:
 
@@ -79,9 +79,9 @@ Other ways to learn:
 
 ## Notes
 
-- Despite having a range of 9 m (30 ft), this cantrip actually uses a melee spell attack roll. This means the caster does not suffer from [Disadvantage](../../core-rules/advantage.md) when attacking in close range. It can also trigger abilities which activate with melee attacks, both from the caster (e.g., [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death)) and the enemy (e.g., [Shield Blow](https://bg3.wiki/wiki/Shield_Blow)).
+- Despite having a range of 9 m (30 ft), this cantrip actually uses a melee spell attack roll. This means the caster does not suffer from [Disadvantage](../../core-rules/advantage.md) when attacking in close range. It can also trigger abilities which activate with melee attacks, both from the caster (e.g., [Touch of Death](../../features/actions/touch-of-death.md)) and the enemy (e.g., [Shield Blow](../../features/actions/shield-blow.md)).
 - The incantation for Thorn Whip is **Fragilo**, Latin for *"brittle"* or *"frail."*
 
 ## Bugs
 
-- This spell lacks an [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)) [spell flag](https://bg3.wiki/wiki/Spell_flags), and as such can target creatures affected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)).
+- This spell lacks an [IsHarmful](../technical/isharmful-spell-flag.md) [spell flag](../technical/spell-flags.md), and as such can target creatures affected by [Sanctuary](../../conditions/sanctuary-condition.md).

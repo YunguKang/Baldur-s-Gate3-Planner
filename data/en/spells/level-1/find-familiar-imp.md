@@ -30,7 +30,7 @@ properties:
 
 ## Description
 
-Summon a familiar with the form of an imp that can fly, turn Invisible, and [Sting](https://bg3.wiki/wiki/Sting_(Imp)) enemies.
+Summon a familiar with the form of an imp that can fly, turn Invisible, and [Sting](../../features/actions/sting-imp.md) enemies.
 
 ## Properties
 
@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Conjured Imp
 
@@ -62,13 +62,13 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
 | Size | Size | Size | Small | Small | Small |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Imp)) (Action)**: Lash out with deadly claws.
+- **[Claws](../../features/actions/claws-imp.md) (Action)**: Lash out with deadly claws.
 
 - **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Imp)) (Action)**: Become Invisible.
+- **[Invisibility](../../features/actions/invisibility-imp.md) (Action)**: Become Invisible.
 
-- **[Sting](https://bg3.wiki/wiki/Sting_(Imp)) (Action)**: Sting a target.
+- **[Sting](../../features/actions/sting-imp.md) (Action)**: Sting a target.
 
 ## How to learn
 

@@ -29,7 +29,7 @@ properties:
 
 # Dirty Trick: Vicious Mockery
 
-> See also: [Vicious Mockery (disambiguation)](https://bg3.wiki/wiki/Vicious_Mockery_(disambiguation))
+> See also: [Vicious Mockery (disambiguation)](../../disambiguation/vicious-mockery-disambiguation.md)
 
 **Dirty Trick: Vicious Mockery** is a [cantrip (Enchantment)](../spells.md). It is only available to [Swashbuckler](../../classes/subclasses/swashbuckler.md) rogues.
 
@@ -60,11 +60,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Vicious Mockery
 
-**[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(condition))**
+**[Vicious Mockery](../../conditions/vicious-mockery-condition.md)**
 
 Duration: 1 turn
 
@@ -72,7 +72,7 @@ Duration: 1 turn
 
 ## Condition: Dirty Advantage
 
-**[Dirty Advantage](https://bg3.wiki/wiki/Dirty_Advantage)**
+**[Dirty Advantage](../../conditions/dirty-advantage.md)**
 
 Duration: 2 turns
 

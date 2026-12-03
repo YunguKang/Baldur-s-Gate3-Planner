@@ -23,19 +23,19 @@ properties:
 
 # Perturbing Visage
 
-**Perturbing Visage** is a [level 5 spell](https://bg3.wiki/wiki/Spells). It is a spell used only by [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love). It cannot be learned by party members.
+**Perturbing Visage** is a [level 5 spell](../spells.md). It is a spell used only by [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md). It cannot be learned by party members.
 
 ## Description
 
-Accentuate your unnatural form, [Unnerving](https://bg3.wiki/wiki/Unnerved) nearby creatures.
+Accentuate your unnatural form, [Unnerving](../../conditions/unnerved.md) nearby creatures.
 
 No effect on undead.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
   - AoE: 10 m (33 ft) Radius
 
 ## At higher levels
@@ -50,18 +50,18 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Unnerved
 
-**[Unnerved](https://bg3.wiki/wiki/Unnerved)**
+**[Unnerved](../../conditions/unnerved.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 15)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 15)
 
-- This entity cannot take [Actions](https://bg3.wiki/wiki/Resources#Action) as their courage has been stifled by a ghost.
+- This entity cannot take [Actions](../../core-rules/resources.md) as their courage has been stifled by a ghost.
 
 ## How to learn
 
-Used by creatures: [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love)
+Used by creatures: [Echo of a Lost Love](../../creatures/echo-of-a-lost-love.md)

@@ -23,7 +23,7 @@ properties:
 
 # Restore Vitality
 
-**Restore Vitality** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It is a situational spell granted upon casting [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality) that heals the caster or an ally with just the use of a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+**Restore Vitality** is a [level 3 evocation spell](../spells.md). It is a situational spell granted upon casting [Warden of Vitality](warden-of-vitality.md) that heals the caster or an ally with just the use of a [Bonus Action](../../core-rules/resources.md).
 
 ## Description
 
@@ -31,8 +31,8 @@ Use a bonus action to heal yourself or a nearby ally.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Healing: 2~12**: 2d6 [Healing](https://bg3.wiki/wiki/Healing)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Healing: 2~12**: 2d6 [Healing](../../core-rules/healing.md)
 - **Details**: Range: 9 m (30 ft)
 
 ## At higher levels
@@ -47,14 +47,14 @@ UID
 
 Spell flags
 
-[Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Warden of Vitality](https://bg3.wiki/wiki/Warden_of_Vitality)
+- [Warden of Vitality](warden-of-vitality.md)
 
 ## Notes
 
-- This action is not technically a spell as it lacks the [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)) flag. As such, it will not interact with spell-specific effects such as [Counterspell](https://bg3.wiki/wiki/Counterspell), [Metamagic](https://bg3.wiki/wiki/Metamagic), [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)), etc. However, [Disciple of Life](https://bg3.wiki/wiki/Disciple_of_Life) (which normally only works with spells) is coded to specifically work with this action as well.
+- This action is not technically a spell as it lacks the [IsSpell](../technical/isspell-spell-flag.md) flag. As such, it will not interact with spell-specific effects such as [Counterspell](counterspell.md), [Metamagic](../../features/other/metamagic.md), [Wild Magic](../../features/passive/wild-magic-passive-feature.md), etc. However, [Disciple of Life](../../features/passive/disciple-of-life.md) (which normally only works with spells) is coded to specifically work with this action as well.

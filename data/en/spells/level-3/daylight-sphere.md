@@ -25,7 +25,7 @@ properties:
 
 # Daylight: Sphere
 
-**Daylight: Sphere** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the spell [Daylight](https://bg3.wiki/wiki/Daylight) This variant allows spellcasters to dispel darkness by summoning a sphere of light.
+**Daylight: Sphere** is a [level 3 evocation spell](../spells.md). This spell is a variant of the spell [Daylight](daylight.md) This variant allows spellcasters to dispel darkness by summoning a sphere of light.
 
 ## Description
 
@@ -33,7 +33,7 @@ Summon a sphere of sunlight that dispels all darkness around it. The sphere cann
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
   - AoE: 15 m (50 ft) Radius
@@ -51,21 +51,21 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Daylight
 
-**[Daylight](https://bg3.wiki/wiki/Daylight_(area))**Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)AoE: 15 m (50 ft) Radius A sphere of powerful light, bright as the sun. Type: [Summoned](https://bg3.wiki/wiki/Area#Summoned) Condition: Daylight **[Daylight](https://bg3.wiki/wiki/Daylight_(condition))** • Shining with the light of the sun. Dispels [Darkness](https://bg3.wiki/wiki/Darkness_(cloud)) within a radius of 15 m (50 ft).<br>• The [Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item) version of this spell requires the target creature have a [Weapon](https://bg3.wiki/wiki/Weapons) in their main hand.
+**[Daylight](../areas/daylight-area.md)**Duration: Until [long rest](../../core-rules/resting.md)AoE: 15 m (50 ft) Radius A sphere of powerful light, bright as the sun. Type: [Summoned](../../core-rules/areas.md) Condition: Daylight **[Daylight](../../conditions/daylight-condition.md)** • Shining with the light of the sun. Dispels [Darkness](../../core-rules/surfaces/darkness-cloud.md) within a radius of 15 m (50 ft).<br>• The [Enchant Item](daylight-enchant-item.md) version of this spell requires the target creature have a [Weapon](../../equipment/weapons/weapons.md) in their main hand.
 
 ## How to learn
 
-This spell is a variation of:<br>[Daylight](https://bg3.wiki/wiki/Daylight)
+This spell is a variation of:<br>[Daylight](daylight.md)
 
 ## Notes
 
 - Darkness clouds within range are only dispelled when this sphere is initially summoned.
-- Daylight does not cause [Sussur Blooms](https://bg3.wiki/wiki/Sussur_Bloom) to wither while in the [Underdark](https://bg3.wiki/wiki/Underdark).
+- Daylight does not cause [Sussur Blooms](../../items/other/sussur-bloom.md) to wither while in the [Underdark](../../locations/underdark.md).
 
 ## Bugs
 
-- Although exposing [Duergar](https://bg3.wiki/wiki/Duergar), [Drow](https://bg3.wiki/wiki/Drow) and other NPCs to light within radius from spell does trigger [Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity), it will not show any status effect for the player to see (e.g., as a passive or condition on their character sheets, if examined), yet one can check the combat logs to see the effects of [Disadvantage](https://bg3.wiki/wiki/Disadvantage) being applied.
+- Although exposing [Duergar](../../races/dwarf.md), [Drow](../../races/drow.md) and other NPCs to light within radius from spell does trigger [Sunlight Sensitivity](../../features/passive/sunlight-sensitivity.md), it will not show any status effect for the player to see (e.g., as a passive or condition on their character sheets, if examined), yet one can check the combat logs to see the effects of [Disadvantage](../../core-rules/advantage.md) being applied.

@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: False Life
 
-**[False Life](https://bg3.wiki/wiki/False_Life_(condition))**
+**[False Life](../../conditions/false-life-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -77,9 +77,9 @@ Granted by features:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Fiendish Vigour](../../features/passive/fiendish-vigour.md) at level 2+. When gained in this way, the spell can be cast at will and doesn't expend [Spell Slots](../spells.md).
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of False Life](https://bg3.wiki/wiki/Scroll_of_False_Life) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of False Life](../../items/consumables/scroll-of-false-life.md) to their spellbooks.
 
 ## Notes
 
-- If a wizard casts False Life on themselves, this spell must remain [prepared](../spells.md). Removing it from the Prepared Spells list immediately removes the applied bonus. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_False_Life) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, the caster need not keep the spell prepared.
+- If a wizard casts False Life on themselves, this spell must remain [prepared](../spells.md). Removing it from the Prepared Spells list immediately removes the applied bonus. If applied by using a [scroll](../../items/consumables/scroll-of-false-life.md) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, the caster need not keep the spell prepared.
 - The incantation for False Life is **Dum Vita Est, Spes Est**, Latin for *"While there is life, there is hope"*.

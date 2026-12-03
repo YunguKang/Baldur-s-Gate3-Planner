@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -62,8 +62,8 @@ Classes:
 
 - Class level 9: [Bard](../../classes/bard.md), [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), [Circle of the Land](../../classes/subclasses/circle-of-the-land.md) (Forest), and [Life Domain](../../classes/subclasses/life-domain.md) (Domain Spell)
 
-Used by creatures: [Aelis (Fist Recruit)](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Bakshi](https://bg3.wiki/wiki/Bakshi), [Creekrider](https://bg3.wiki/wiki/Creekrider), [Dain](https://bg3.wiki/wiki/Dain), [Darbonna](../../creatures/darbonna.md), [Duranga](https://bg3.wiki/wiki/Duranga), [Edenosa](../../creatures/edenosa.md), [Edwynna](https://bg3.wiki/wiki/Edwynna), [Hope](../../creatures/hope.md), [J'ehlar](https://bg3.wiki/wiki/J'ehlar), [Madstene](https://bg3.wiki/wiki/Madstene), [Pagnola](https://bg3.wiki/wiki/Pagnola), [Phanellis](https://bg3.wiki/wiki/Phanellis), [Syllving](https://bg3.wiki/wiki/Syllving), [Thunder (Flaming Fist)](https://bg3.wiki/wiki/Thunder_(Flaming_Fist)), and [Ulinn](https://bg3.wiki/wiki/Ulinn)
+Used by creatures: [Aelis (Fist Recruit)](../../creatures/aelis-fist-recruit.md), [Bakshi](../../creatures/bakshi.md), [Creekrider](../../creatures/creekrider.md), [Dain](../../creatures/dain.md), [Darbonna](../../creatures/darbonna.md), [Duranga](../../creatures/duranga.md), [Edenosa](../../creatures/edenosa.md), [Edwynna](../../creatures/edwynna.md), [Hope](../../creatures/hope.md), [J'ehlar](../../creatures/jehlar.md), [Madstene](../../creatures/madstene.md), [Pagnola](../../creatures/pagnola.md), [Phanellis](../../creatures/phanellis.md), [Syllving](../../creatures/syllving.md), [Thunder (Flaming Fist)](../../creatures/thunder-flaming-fist.md), and [Ulinn](../../creatures/ulinn.md)
 
 ## Notes
 
-- This spell particularly effective if cast by someone wearing several of the buff-on-heal items like [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) and [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), allowing them to heal and buff the entire party in one move.
+- This spell particularly effective if cast by someone wearing several of the buff-on-heal items like [Hellrider's Pride](../../equipment/handwear/hellriders-pride.md), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) and [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), allowing them to heal and buff the entire party in one move.

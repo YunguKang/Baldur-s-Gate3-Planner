@@ -21,7 +21,7 @@ properties:
 
 # Produce Flame: Dismiss
 
-**Produce Flame: Dismiss** is a [cantrip (Conjuration)](https://bg3.wiki/wiki/Spells). Douses the flames in your hand, created after first casting [Produce Flame](https://bg3.wiki/wiki/Produce_Flame).
+**Produce Flame: Dismiss** is a [cantrip (Conjuration)](../spells.md). Douses the flames in your hand, created after first casting [Produce Flame](produce-flame.md).
 
 ## Description
 
@@ -29,7 +29,7 @@ Put out the conjured flame in your hand.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**: Range: Self
 
 ## Technical details
@@ -40,10 +40,10 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Granted by spells:
 
-- [Produce Flame](https://bg3.wiki/wiki/Produce_Flame)
+- [Produce Flame](produce-flame.md)

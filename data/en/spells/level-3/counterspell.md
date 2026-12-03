@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsSpell](../technical/isspell-spell-flag.md)
 
 ## Reaction: Counterspell
 
@@ -75,7 +75,7 @@ Granted by items:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Counterspell](https://bg3.wiki/wiki/Scroll_of_Counterspell) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Counterspell](../../items/consumables/scroll-of-counterspell.md) is unobtainable without third party tools.
 
 ## Notes
 

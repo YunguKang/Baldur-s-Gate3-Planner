@@ -23,21 +23,21 @@ properties:
 
 # Infernal Legacy: Hellish Rebuke
 
-> See also: [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke)
+> See also: [Hellish Rebuke](hellish-rebuke.md)
 
-**Infernal Legacy: Hellish Rebuke** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This is a unique variant of [Hellish Rebuke](https://bg3.wiki/wiki/Hellish_Rebuke) available to [Asmodeus tieflings](https://bg3.wiki/wiki/Asmodeus_tiefling) starting at level 3.
+**Infernal Legacy: Hellish Rebuke** is a [level 1 evocation spell](../spells.md). This is a unique variant of [Hellish Rebuke](hellish-rebuke.md) available to [Asmodeus tieflings](../../races/tiefling.md) starting at level 3.
 
 ## Description
 
-React to your next attacker with flames that deal 3d10 [Fire](https://bg3.wiki/wiki/Fire) damage.
+React to your next attacker with flames that deal 3d10 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 On a successful save, the target still takes half damage.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
-- **Damage: 3~30**: 3d10 [Fire](https://bg3.wiki/wiki/Fire) ([Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to halve)
-- **Details**: Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- **Cost**: [Reaction](../../core-rules/resources.md)
+- **Damage: 3~30**: 3d10 [Fire](../../core-rules/damage-types/fire.md) ([Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) to halve)
+- **Details**: Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -51,18 +51,18 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), HasSomaticCompo
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), HasSomaticCompo
 
 ## How to learn
 
 Races:
 
-- Character level 3: [Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+- Character level 3: [Asmodeus tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
-Used by creatures: [The Warden](https://bg3.wiki/wiki/The_Warden) and [Zevlor](https://bg3.wiki/wiki/Zevlor)
+Used by creatures: [The Warden](../../creatures/the-warden.md) and [Zevlor](../../creatures/zevlor.md)
 
 ## Notes
 
-- Functions exactly like the spell does at level 2, except it does not cost a spell slot and can be used once per [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+- Functions exactly like the spell does at level 2, except it does not cost a spell slot and can be used once per [Long Rest](../../core-rules/resting.md).

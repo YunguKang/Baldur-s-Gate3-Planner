@@ -51,16 +51,16 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Adjust Seeming](https://bg3.wiki/wiki/Adjust_Seeming)
-- [Dispel Disguise](https://bg3.wiki/wiki/Dispel_Disguise)
+- [Adjust Seeming](../../features/actions/adjust-seeming.md)
+- [Dispel Disguise](../../features/actions/dispel-disguise.md)
 
 ## Condition: Seeming
 
-**[Seeming](https://bg3.wiki/wiki/Seeming_(condition))**
+**[Seeming](../../conditions/seeming-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -74,14 +74,14 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Seeming](https://bg3.wiki/wiki/Scroll_of_Seeming) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Seeming](../../items/consumables/scroll-of-seeming.md) to their spellbooks.
 
 ## Notes
 
 - Initial disguises are chosen at random.
 - Each affected party member may then choose a new disguise a single time as an [Action](../../core-rules/resources.md).
-- Disguises last until dispelled as an Action using [Dispel Disguise](https://bg3.wiki/wiki/Dispel_Disguise).
-- The disguise can be changed by using [Adjust Seeming](https://bg3.wiki/wiki/Adjust_Seeming).
+- Disguises last until dispelled as an Action using [Dispel Disguise](../../features/actions/dispel-disguise.md).
+- The disguise can be changed by using [Adjust Seeming](../../features/actions/adjust-seeming.md).
 - A separate [Attitude](../../core-rules/attitude.md) score is used (and permanently maintained) with [merchants](../../core-rules/traders.md) while disguised.
 - This spell may select the same creature multiple times for no additional effect.
 
@@ -90,10 +90,10 @@ Other ways to learn:
 - Due to a coding error, if Masc Githyanki or Masc Dwarf are randomly chosen it will cause the spell to fail.
 - Due to a coding error, some reactions that would normally be blocked when [Blinded](../../conditions/technical/blinded-status-group.md) are still usable while a character is in a disguise:
 
-- [Bulwark Rebuke](https://bg3.wiki/wiki/Rebuke_of_the_Mighty)
+- [Bulwark Rebuke](../../features/passive/rebuke-of-the-mighty.md)
 - [Charm](../../features/passive/charm.md)
 - [Deflect Missiles: Redirect](../../features/passive/deflect-missiles.md)
-- [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation_(reaction))
+- [Fungal Infestation](../../features/actions/fungal-infestation-reaction.md)
 - [Giant Killer](../../features/passive/giant-killer.md)
 - [Greater Kushigo Counter](../../features/passive/greater-kushigo-counter.md)
 - [Hellish Rebuke](../level-1/hellish-rebuke.md)
@@ -102,7 +102,7 @@ Other ways to learn:
 - [Polearm Master: Opportunity Attack](../../features/passive/polearm-master-opportunity-attack.md)
 - [Riposte](../../features/passive/riposte-passive-feature.md)
 - [Sentinel](../../features/passive/sentinel-vengeance.md)
-- [Shield Blow](https://bg3.wiki/wiki/Shield_Bash)
+- [Shield Blow](../../features/passive/shield-bash.md)
 - [Storm's Fury](../../features/passive/storms-fury-passive-feature.md)
 - [True Strike Riposte](../../features/passive/true-strike-riposte.md)
 - [War Caster: Opportunity Spell](../../features/passive/war-caster-opportunity-spell.md)

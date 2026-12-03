@@ -30,24 +30,24 @@ properties:
 
 # Legacy of Avernus: Searing Smite
 
-> See also: [Searing Smite](https://bg3.wiki/wiki/Searing_Smite)
+> See also: [Searing Smite](searing-smite.md)
 
-**Legacy of Avernus: Searing Smite** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This is a unique variant of [Searing Smite](https://bg3.wiki/wiki/Searing_Smite) available to [Zariel Tieflings](https://bg3.wiki/wiki/Zariel_Tiefling) starting at level 3.
+**Legacy of Avernus: Searing Smite** is a [level 1 evocation spell](../spells.md). This is a unique variant of [Searing Smite](searing-smite.md) available to [Zariel Tieflings](../../races/tiefling.md) starting at level 3.
 
 ## Description
 
-Deal an extra 2d6 [Fire](https://bg3.wiki/wiki/Fire) and set your target on fire: it takes 1d6 [Fire](https://bg3.wiki/wiki/Fire) every turn.
+Deal an extra 2d6 [Fire](../../core-rules/damage-types/fire.md) and set your target on fire: it takes 1d6 [Fire](../../core-rules/damage-types/fire.md) every turn.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 3~18**: Normal weapon damage+ 2d6 [Fire](https://bg3.wiki/wiki/Fire)+ 1d6 [Fire](https://bg3.wiki/wiki/Fire) (Per turn)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 3~18**: Normal weapon damage+ 2d6 [Fire](../../core-rules/damage-types/fire.md)+ 1d6 [Fire](../../core-rules/damage-types/fire.md) (Per turn)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -61,28 +61,28 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), NoCooldownOnMiss
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), NoCooldownOnMiss
 
 ## Condition: Searing Smite
 
-**[Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition))**
+**[Searing Smite](../../conditions/searing-smite-condition.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Takes 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage per turn.
-- The condition ends if target succeeds a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Takes 1d6 [Fire](../../core-rules/damage-types/fire.md) damage per turn.
+- The condition ends if target succeeds a [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
 Races:
 
-- Character level 3: [Zariel Tiefling](https://bg3.wiki/wiki/Zariel_Tiefling)
+- Character level 3: [Zariel Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 ## Notes
 
-- Missing with this attack does not put it on cooldown, nor does it consume the [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
-- There is no saving throw for the initial application of [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition)). Instead, the target makes a saving throw at the start of each round to remove the condition.
+- Missing with this attack does not put it on cooldown, nor does it consume the [Bonus Action](../../core-rules/resources.md).
+- There is no saving throw for the initial application of [Searing Smite](../../conditions/searing-smite-condition.md). Instead, the target makes a saving throw at the start of each round to remove the condition.

@@ -31,7 +31,7 @@ properties:
 
 Mark a creature as your quarry to deal an additional 1d6 [Weapon](../../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter's_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](reapply-hunters-mark.md) to mark a new creature.
 
 ## Properties
 
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter's_Mark)
+- [Reapply Hunter's Mark](reapply-hunters-mark.md)
 
 ## Condition: Hunter's Mark Quarry
 
@@ -69,7 +69,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Hunt Completed
 
-**[Hunt Completed](https://bg3.wiki/wiki/Hunt_Completed)**
+**[Hunt Completed](../../conditions/hunt-completed.md)**
 
 - Can use a bonus action to reapply Hunter's Mark to another target.
 
@@ -87,7 +87,7 @@ Granted by items:
 - [Grymskull Helm](../../equipment/headwear/grymskull-helm.md) (Recharge: [Long rest](../../core-rules/resting.md))
 - [Hunting Shortbow](../../equipment/weapons/hunting-shortbow.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-Used by creatures: [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel), [Gandrel](../../creatures/gandrel.md), [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz), [Drar](https://bg3.wiki/wiki/Drar), [Ellyka](https://bg3.wiki/wiki/Ellyka), [Fuffi Fuffers](https://bg3.wiki/wiki/Fuffi_Fuffers), [Geraldus](../../creatures/geraldus.md), [Grundril](https://bg3.wiki/wiki/Grundril), [Holvik](https://bg3.wiki/wiki/Holvik), [Kaldani](https://bg3.wiki/wiki/Kaldani), [Lord Shattershield's Attendant](https://bg3.wiki/wiki/Lord_Shattershield's_Attendant), [Manus](https://bg3.wiki/wiki/Manus), [Murmath](https://bg3.wiki/wiki/Murmath), [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes), [Rahir](https://bg3.wiki/wiki/Rahir), and [Trynn](https://bg3.wiki/wiki/Trynn)
+Used by creatures: [Charismatic Sentinel](../../creatures/charismatic-sentinel.md), [Gandrel](../../creatures/gandrel.md), [Dominica Arsetz](../../creatures/dominica-arsetz.md), [Drar](../../creatures/drar.md), [Ellyka](../../creatures/ellyka.md), [Fuffi Fuffers](../../creatures/fuffi-fuffers.md), [Geraldus](../../creatures/geraldus.md), [Grundril](../../creatures/grundril.md), [Holvik](../../creatures/holvik.md), [Kaldani](../../creatures/kaldani.md), [Lord Shattershield's Attendant](../../creatures/lord-shattershields-attendant.md), [Manus](../../creatures/manus.md), [Murmath](../../creatures/murmath.md), [Old Flake-Eyes](../../creatures/old-flake-eyes.md), [Rahir](../../creatures/rahir.md), and [Trynn](../../creatures/trynn.md)
 
 ## Notes
 

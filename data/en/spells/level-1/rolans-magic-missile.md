@@ -23,20 +23,20 @@ properties:
 
 # Rolan's Magic Missile
 
-> See also: [Magic Missile](https://bg3.wiki/wiki/Magic_Missile)
+> See also: [Magic Missile](magic-missile.md)
 
-**Rolan's Magic Missile** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) spell, unique to [Rolan](https://bg3.wiki/wiki/Rolan). It cannot be learned by party members.
+**Rolan's Magic Missile** is a [level 1 evocation spell](../spells.md). This spell is a variant of the [Magic Missile](magic-missile.md) spell, unique to [Rolan](../../creatures/rolan.md). It cannot be learned by party members.
 
 ## Description
 
-Hurl a concentrated dart of magical force that can [Daze](https://bg3.wiki/wiki/Dazed) the target.
+Hurl a concentrated dart of magical force that can [Daze](../../conditions/dazed.md) the target.
 
 This spell never misses.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 10~25**: 5d4 + 5 [Force](https://bg3.wiki/wiki/Force)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 10~25**: 5d4 + 5 [Force](../../core-rules/damage-types/force.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -51,21 +51,21 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Dazed
 
-**[Dazed](https://bg3.wiki/wiki/Dazed)**
+**[Dazed](../../conditions/dazed.md)**
 
 Duration: 3 turns
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), can't take [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and loses the [Dexterity](https://bg3.wiki/wiki/Dexterity) bonus to their [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- Removed if an ally [Helps](https://bg3.wiki/wiki/Help) this creature.
+- Has [Disadvantage](../../core-rules/advantage.md) on [Wisdom](../../core-rules/abilities/wisdom.md) [Saving Throws](../../core-rules/saving-throws.md), can't take [Reactions](../../core-rules/resources.md), and loses the [Dexterity](../../core-rules/abilities/dexterity.md) bonus to their [Armour Class](../../core-rules/armour-class.md).
+- Removed if an ally [Helps](../../features/actions/help.md) this creature.
 
 ## How to learn
 
-Used by creatures: [Rolan](https://bg3.wiki/wiki/Rolan)
+Used by creatures: [Rolan](../../creatures/rolan.md)
 
 ## Notes
 
-- This spell cannot be learned by a playable character. It is only available to [Rolan](https://bg3.wiki/wiki/Rolan).
+- This spell cannot be learned by a playable character. It is only available to [Rolan](../../creatures/rolan.md).

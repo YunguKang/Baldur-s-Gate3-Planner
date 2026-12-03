@@ -26,7 +26,7 @@ properties:
 
 > For other versions of Mapped Terror, see [Mapped Terror (disambiguation)](https://bg3.wiki/wiki/Mapped_Terror_(disambiguation)).
 
-**Mapped Terror: Wolves** is a [level 6 illusion spell](https://bg3.wiki/wiki/Spells). This spell transforms [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) and two nearby [Sharran Novices](https://bg3.wiki/wiki/Sharran_Novice) into vicious wolves. Viconia uses this action if she performs the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart) on [Shadowheart](https://bg3.wiki/wiki/Shadowheart). It cannot be learned by party members.
+**Mapped Terror: Wolves** is a [level 6 illusion spell](../spells.md). This spell transforms [Viconia DeVir](../../creatures/viconia-devir.md) and two nearby [Sharran Novices](../../creatures/sharran-novice.md) into vicious wolves. Viconia uses this action if she performs the [Mapping of the Heart](../../locations/mapping-of-the-heart.md) on [Shadowheart](../../creatures/shadowheart.md). It cannot be learned by party members.
 
 ## Description
 
@@ -34,10 +34,10 @@ Exploit one of the target's deepest fears by transforming your followers into a 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Targets: [Viconia](https://bg3.wiki/wiki/Viconia) and two [Sharran Novices](https://bg3.wiki/wiki/Sharran_Novice)
+  - Targets: [Viconia](../../creatures/viconia-devir.md) and two [Sharran Novices](../../creatures/sharran-novice.md)
   - Recharge: Per combat
 
 ## At higher levels
@@ -52,46 +52,46 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## Condition: Heartform Terror: Wolf (Viconia)
 
-**[Heartform Terror: Wolf](https://bg3.wiki/wiki/Heartform_Terror:_Wolf_(Viconia))**
+**[Heartform Terror: Wolf](../../conditions/heartform-terror-wolf-viconia.md)**
 
 - This Sharran knows your fears and has twisted its form into one of them.
 
 ### Creature: Sharran Wolf (Viconia)
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 91 |
 | Armour Class | Armour Class | 13 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Sharran_Wolf,_Viconia)) (Action)**: Bite a target.
+- **[Bite](../../features/actions/bite-sharran-wolf-viconia.md) (Action)**: Bite a target.
 
-- **[Sinister Howl](https://bg3.wiki/wiki/Sinister_Howl)**: Push yourself and your pack beyond your limits, giving each member of the pack an additional [Action](https://bg3.wiki/wiki/Actions#Resources). (Recharge: Per turn.)
+- **[Sinister Howl](../../features/actions/sinister-howl.md)**: Push yourself and your pack beyond your limits, giving each member of the pack an additional [Action](../../core-rules/actions.md). (Recharge: Per turn.)
 
 ## Condition: Heartform Terror: Wolf
 
-**[Heartform Terror: Wolf](https://bg3.wiki/wiki/Heartform_Terror:_Wolf)**
+**[Heartform Terror: Wolf](../../conditions/heartform-terror-wolf.md)**
 
 - This Sharran knows your fears and has twisted its form into one of them.
 
 ### Creature: Sharran Wolf
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) |
 |---|---|---|
 | Hit Points | Hit Points | 31 |
 | Armour Class | Armour Class | 13 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Sharran_Wolf)) (Action)**: Bite a target.
+- **[Bite](../../features/actions/bite-sharran-wolf.md) (Action)**: Bite a target.
 
 ## How to learn
 
-Used by creatures: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+Used by creatures: [Viconia DeVir](../../creatures/viconia-devir.md)
 
 ## Notes
 
-- This action is cast by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) after using [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform) on [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
-- Viconia and nearby [Sharran Novices](https://bg3.wiki/wiki/Sharran_Novice) are transformed into wolves. Viconia's wolf form is stronger and has [Sinister Howl](https://bg3.wiki/wiki/Sinister_Howl) which grants all of the transformed wolves an additional [Action](https://bg3.wiki/wiki/Resources#Action).
-- The wolf transformations function similarly to a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape), with the character returning to its previous form after the wolf's hit points are depleted.
+- This action is cast by [Viconia DeVir](../../creatures/viconia-devir.md) after using [Castigate Heartform](../level-4/castigate-heartform.md) on [Shadowheart](../../creatures/shadowheart.md).
+- Viconia and nearby [Sharran Novices](../../creatures/sharran-novice.md) are transformed into wolves. Viconia's wolf form is stronger and has [Sinister Howl](../../features/actions/sinister-howl.md) which grants all of the transformed wolves an additional [Action](../../core-rules/resources.md).
+- The wolf transformations function similarly to a [Wild Shape](../../features/actions/wild-shape.md), with the character returning to its previous form after the wolf's hit points are depleted.

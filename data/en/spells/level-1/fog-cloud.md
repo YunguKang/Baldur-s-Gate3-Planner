@@ -28,7 +28,7 @@ properties:
 
 # Fog Cloud
 
-**Fog Cloud** is a [level 1 conjuration spell](../spells.md). It allows spellcasters to summon a sphere of [Fog](https://bg3.wiki/wiki/Fog) on an area in range and heavily obscure the area. Creatures within the area are Blinded.
+**Fog Cloud** is a [level 1 conjuration spell](../spells.md). It allows spellcasters to summon a sphere of [Fog](../../core-rules/surfaces/fog.md) on an area in range and heavily obscure the area. Creatures within the area are Blinded.
 
 ## Description
 
@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Area: Fog
 
-**[Fog](https://bg3.wiki/wiki/Fog)**Duration: 10 turnsAoE: 4.5 m (15 ft) Radius Heavily Obscures and Blinds creatures within. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
+**[Fog](../../core-rules/surfaces/fog.md)**Duration: 10 turnsAoE: 4.5 m (15 ft) Radius Heavily Obscures and Blinds creatures within. Type: [Cloud](../../core-rules/areas.md) Condition: Blinded **[Blinded](../../conditions/blinded.md)**Duration: Whilst on surface • Has [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../../core-rules/advantage.md).
 
 ## How to learn
 
@@ -81,7 +81,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fog Cloud](https://bg3.wiki/wiki/Scroll_of_Fog_Cloud) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Fog Cloud](../../items/consumables/scroll-of-fog-cloud.md) to their spellbooks.
 
 ## Notes
 

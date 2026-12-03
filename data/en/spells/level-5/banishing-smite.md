@@ -60,8 +60,8 @@ UID
 
 ## Variants
 
-- [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee))
-- [Banishing Smite (Ranged)](https://bg3.wiki/wiki/Banishing_Smite_(Ranged))
+- [Banishing Smite (Melee)](banishing-smite-melee.md)
+- [Banishing Smite (Ranged)](banishing-smite-ranged.md)
 
 ## Condition: Banished
 

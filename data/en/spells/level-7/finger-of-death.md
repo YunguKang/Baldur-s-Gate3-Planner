@@ -27,7 +27,7 @@ properties:
 
 # Finger of Death
 
-**Finger of Death** is a [level 7 necromancy spell](../spells.md). It is only available to [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) after it consumes a [Necromite](https://bg3.wiki/wiki/Necromite) and has the condition [Reaper's Rewards](https://bg3.wiki/wiki/Reaper's_Rewards). It cannot be learned by party members.
+**Finger of Death** is a [level 7 necromancy spell](../spells.md). It is only available to [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md) after it consumes a [Necromite](../../creatures/necromite.md) and has the condition [Reaper's Rewards](../../conditions/reapers-rewards.md). It cannot be learned by party members.
 
 ## Description
 
@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), DisplayDamageModifiers, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), DisplayDamageModifiers, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul)
+Used by creatures: [Apostle of Myrkul](../../creatures/apostle-of-myrkul.md)
 
 ## Notes
 

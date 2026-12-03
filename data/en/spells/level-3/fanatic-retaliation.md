@@ -25,20 +25,20 @@ properties:
 
 # Fanatic Retaliation
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Fanatic Retaliation** is a [level 3 evocation spell](https://bg3.wiki/wiki/Spells). It is a legendary action used by [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) when one of his spindleweb fanatics are killed, and he will target the killer. It cannot be learned by party members.
+**Fanatic Retaliation** is a [level 3 evocation spell](../spells.md). It is a legendary action used by [Kar'niss](../../creatures/karniss.md) when one of his spindleweb fanatics are killed, and he will target the killer. It cannot be learned by party members.
 
 ## Description
 
-Avenge a fallen [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) with a psionic barrage that can [Silence](https://bg3.wiki/wiki/Silenced) its killer.
+Avenge a fallen [Spindleweb Fanatic](../../conditions/spindleweb-fanatic.md) with a psionic barrage that can [Silence](../../conditions/silenced.md) its killer.
 
 ## Properties
 
-Damage: 6~606d10 [Psychic](https://bg3.wiki/wiki/Psychic)
+Damage: 6~606d10 [Psychic](../../core-rules/damage-types/psychic.md)
 
 - **Details**
-  - [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes half damage.)
+  - [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes half damage.)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -53,26 +53,26 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Silenced
 
-**[Silenced](https://bg3.wiki/wiki/Silenced)**
+**[Silenced](../../conditions/silenced.md)**
 
 Duration: 2 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+- Creature can't speak or cast spells with a verbal component, and is immune to [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## How to learn
 
 Granted by features:
 
-- [Legendary Action: Fanatic Retaliation](https://bg3.wiki/wiki/Legendary_Action:_Fanatic_Retaliation)
+- [Legendary Action: Fanatic Retaliation](../../features/passive/legendary-action-fanatic-retaliation.md)
 
-Used by creatures: [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
+Used by creatures: [Kar'niss](../../creatures/karniss.md)
 
 ## Bugs
 
-- Despite having the [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)) flag, this reaction can be cast while silenced.
+- Despite having the [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md) flag, this reaction can be cast while silenced.

@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Scratch
 
@@ -61,7 +61,7 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 | Hit Points | Hit Points | Hit Points | 11 | 11 | 11 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(dog)) (Action)**: Bite a target.
+- **[Bite](../../features/actions/bite-dog.md) (Action)**: Bite a target.
 
 - **[Help](../../features/actions/help.md) (Action)**: Help up [Downed](https://bg3.wiki/wiki/Downed_(Condition)) characters, or remove Burning, Ensnared, Entangled, Enwebbed, Prone, and Sleeping.
 

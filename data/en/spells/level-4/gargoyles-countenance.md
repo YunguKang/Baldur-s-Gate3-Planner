@@ -27,18 +27,18 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Gargoyle's Countenance** is a [level 4 abjuration spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to harden their skin, granting them Resistance to non-magical physical damage.
+**Gargoyle's Countenance** is a [level 4 abjuration spell](../spells.md). This spell allows spellcasters to harden their skin, granting them Resistance to non-magical physical damage.
 
 ## Description
 
-Become stone, gaining [Resistance](https://bg3.wiki/wiki/Resistance) to non-magical Bludgeoning, Piercing, and Slashing damage.
+Become stone, gaining [Resistance](../../core-rules/resistances.md) to non-magical Bludgeoning, Piercing, and Slashing damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: Self
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -52,18 +52,18 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Stoneskin
 
-**[Stoneskin](https://bg3.wiki/wiki/Stoneskin_(condition))**
+**[Stoneskin](../../conditions/stoneskin-condition.md)**
 
 Duration: 10 turns
 
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to non-magical Bludgeoning, Piercing, and Slashing damage.
+- Has [Resistance](../../core-rules/resistances.md) to non-magical Bludgeoning, Piercing, and Slashing damage.
 
 ## How to learn
 
 Granted by items:
 
-- [Gargoyle Boots](https://bg3.wiki/wiki/Gargoyle_Boots)
+- [Gargoyle Boots](../../equipment/footwear/gargoyle-boots.md)

@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Fire Shield: Warm
 
-**[Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))**
+**[Fire Shield: Warm](../../conditions/fire-shield-warm-condition.md)**
 
 Duration: 10 turns
 

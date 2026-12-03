@@ -24,18 +24,18 @@ properties:
 
 # Wicked Coercion
 
-**Wicked Coercion** is a [level 2 enchantment spell](https://bg3.wiki/wiki/Spells). It is a class action available to [Nere](https://bg3.wiki/wiki/Nere) that lets him control an enemy by invading their mind. It cannot be learned by party members.
+**Wicked Coercion** is a [level 2 enchantment spell](../spells.md). It is a class action available to [Nere](../../creatures/nere.md) that lets him control an enemy by invading their mind. It cannot be learned by party members.
 
 ## Description
 
-Invade an enemy's mind and force them to join your side. They also take 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) immediately, and 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) per turn.
+Invade an enemy's mind and force them to join your side. They also take 2d4 [Psychic](../../core-rules/damage-types/psychic.md) immediately, and 1d6 [Psychic](../../core-rules/damage-types/psychic.md) per turn.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~8**: 2d4 [Psychic](https://bg3.wiki/wiki/Psychic)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
+- **Damage: 2~8**: 2d4 [Psychic](../../core-rules/damage-types/psychic.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14) (On Save: Target still takes full damage.)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14) (On Save: Target still takes full damage.)
   - Range: 16 m (53 ft)
 
 ## At higher levels
@@ -44,15 +44,15 @@ Casting this spell at a higher level grants no additional benefit.
 
 ## Condition: Coerced
 
-**[Coerced](https://bg3.wiki/wiki/Coerced)**
+**[Coerced](../../conditions/coerced.md)**
 
 Duration: 4 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Forced to fight for Nere and takes 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) each turn.
+- Forced to fight for Nere and takes 1d6 [Psychic](../../core-rules/damage-types/psychic.md) each turn.
 - Ends upon taking any non-Psychic damage.
 
 ## How to learn
 
-Used by creatures: [Nere](https://bg3.wiki/wiki/Nere)
+Used by creatures: [Nere](../../creatures/nere.md)

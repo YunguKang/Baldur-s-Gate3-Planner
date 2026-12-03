@@ -27,19 +27,19 @@ properties:
 
 # Punish Divinity
 
-**Punish Divinity** is a [level 6 spell](https://bg3.wiki/wiki/Spells). When [Raphael](https://bg3.wiki/wiki/Raphael) is dealt [Radiant](https://bg3.wiki/wiki/Radiant) damage, he can use this spell as a reaction to stun the attacker. It cannot be learned by party members.
+**Punish Divinity** is a [level 6 spell](../spells.md). When [Raphael](../../creatures/raphael.md) is dealt [Radiant](../../core-rules/damage-types/radiant.md) damage, he can use this spell as a reaction to stun the attacker. It cannot be learned by party members.
 
 ## Description
 
-After taking [Radiant](https://bg3.wiki/wiki/Radiant) damage, [Stun](https://bg3.wiki/wiki/Infernal_Stun) the attacker, allowing you to [Drain](https://bg3.wiki/wiki/Soul_Drain) its hit points.
+After taking [Radiant](../../core-rules/damage-types/radiant.md) damage, [Stun](../../conditions/infernal-stun.md) the attacker, allowing you to [Drain](soul-drain.md) its hit points.
 
 ## Properties
 
-- **Cost**: [Reaction](https://bg3.wiki/wiki/Resources#Reaction)
+- **Cost**: [Reaction](../../core-rules/resources.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
   - Range: 30 m (100 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
   - Duration: 4 turns
 
 ## At higher levels
@@ -64,26 +64,26 @@ Reaction which triggers the actions
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Soul Drain](https://bg3.wiki/wiki/Soul_Drain)
+- [Soul Drain](soul-drain.md)
 
 ## Condition: Infernal Stun
 
-**[Infernal Stun](https://bg3.wiki/wiki/Infernal_Stun)**
+**[Infernal Stun](../../conditions/infernal-stun.md)**
 
 Duration: 4 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 18)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 18)
 
-- This creature cannot move or act, and Raphael can [Soul Drain](https://bg3.wiki/wiki/Soul_Drain) it at will.
+- This creature cannot move or act, and Raphael can [Soul Drain](soul-drain.md) it at will.
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)
 
 ## Notes
 
-- Raphael will not use this reaction if he is [concentrating](https://bg3.wiki/wiki/Concentration) on an other spell such as an earlier use of Punish Divinity.
+- Raphael will not use this reaction if he is [concentrating](../../core-rules/concentration.md) on an other spell such as an earlier use of Punish Divinity.

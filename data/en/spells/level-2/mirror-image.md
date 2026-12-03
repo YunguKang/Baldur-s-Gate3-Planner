@@ -47,11 +47,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Mirror Image
 
-**[Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition))**
+**[Mirror Image](../../conditions/mirror-image-condition.md)**
 
 Duration: 10 turns
 
@@ -59,7 +59,7 @@ Duration: 10 turns
 
 ## Condition: Second Mirror Image
 
-**[Second Mirror Image](https://bg3.wiki/wiki/Second_Mirror_Image)**
+**[Second Mirror Image](../../conditions/second-mirror-image.md)**
 
 Duration: 10 turns
 
@@ -67,7 +67,7 @@ Duration: 10 turns
 
 ## Condition: Third Mirror Image
 
-**[Third Mirror Image](https://bg3.wiki/wiki/Third_Mirror_Image)**
+**[Third Mirror Image](../../conditions/third-mirror-image.md)**
 
 Duration: 10 turns
 
@@ -87,4 +87,4 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Mirror Image](https://bg3.wiki/wiki/Scroll_of_Mirror_Image) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Mirror Image](../../items/consumables/scroll-of-mirror-image.md) to their spellbooks.

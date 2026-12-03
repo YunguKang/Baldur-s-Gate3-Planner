@@ -24,7 +24,7 @@ properties:
 
 # Paralyzing Ray
 
-> This article is about the version available through the Burnished Ring. For the version used by spectator NPCs, see [Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray).
+> This article is about the version available through the Burnished Ring. For the version used by spectator NPCs, see [Paralysing Ray](../../features/actions/paralysing-ray.md).
 
 **Paralyzing Ray** is a [level 3 necromancy spell](../spells.md). It [paralyses](../../conditions/paralysed.md) its target.
 
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Paralysed
 

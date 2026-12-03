@@ -55,12 +55,12 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Conjure Barrage: Melee Weapon](https://bg3.wiki/wiki/Conjure_Barrage:_Melee_Weapon)
-- [Conjure Barrage: Ranged Weapon](https://bg3.wiki/wiki/Conjure_Barrage:_Ranged_Weapon)
+- [Conjure Barrage: Melee Weapon](conjure-barrage-melee-weapon.md)
+- [Conjure Barrage: Ranged Weapon](conjure-barrage-ranged-weapon.md)
 
 ## How to learn
 

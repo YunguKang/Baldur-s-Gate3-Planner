@@ -26,7 +26,7 @@ properties:
 
 # Conjure Minor Elemental
 
-> This article is about the level 4 conjuration spell. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about the level 4 conjuration spell. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
 **Conjure Minor Elemental** is a [level 4 conjuration spell](../spells.md). It conjures 2 Mud Mephits, 2 Ice Mephits, or an Azer to fight for you.
 
@@ -51,13 +51,13 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Conjure Minor Elemental: Azer](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Azer)
-- [Conjure Minor Elemental: Ice Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Ice_Mephits)
-- [Conjure Minor Elemental: Mud Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Mud_Mephits)
+- [Conjure Minor Elemental: Azer](conjure-minor-elemental-azer.md)
+- [Conjure Minor Elemental: Ice Mephits](conjure-minor-elemental-ice-mephits.md)
+- [Conjure Minor Elemental: Mud Mephits](conjure-minor-elemental-mud-mephits.md)
 
 ## How to learn
 
@@ -67,7 +67,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Conjure Minor Elemental](https://bg3.wiki/wiki/Scroll_of_Conjure_Minor_Elemental) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 4 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Conjure Minor Elemental](../../items/consumables/scroll-of-conjure-minor-elemental.md) to their spellbooks.
 
 ## Notes
 

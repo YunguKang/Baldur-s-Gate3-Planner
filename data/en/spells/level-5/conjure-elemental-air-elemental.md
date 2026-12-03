@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Air Elemental
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Air Elemental** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon an [Air Elemental](https://bg3.wiki/wiki/Air_Elemental).
+**Conjure Elemental: Air Elemental** is a [level 5 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](conjure-elemental.md) that allows spellcasters to summon an [Air Elemental](../../creatures/air-elemental.md).
 
 ## Description
 
-The air elemental can use [Primordial Gales](https://bg3.wiki/wiki/Primordial_Gales), [Gushing Air](https://bg3.wiki/wiki/Gushing_Air), and can [Shock](https://bg3.wiki/wiki/Shocked) your foes.
+The air elemental can use [Primordial Gales](../../features/actions/primordial-gales.md), [Gushing Air](../../features/actions/gushing-air.md), and can [Shock](../../conditions/shocked.md) your foes.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,27 +48,27 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Air Elemental
 
-| [STR](https://bg3.wiki/wiki/Strength) **14** (+2) | [DEX](https://bg3.wiki/wiki/Dexterity) **20** (+5) | [CON](https://bg3.wiki/wiki/Constitution) **14** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **6** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **14** (+2) | [DEX](../../core-rules/abilities/dexterity.md) **20** (+5) | [CON](../../core-rules/abilities/constitution.md) **14** (+2) | [INT](../../core-rules/abilities/intelligence.md) **6** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 90 | 90 | 90 |
 | Armour Class | Armour Class | Armour Class | 15 | 15 | 15 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Gushing Air](https://bg3.wiki/wiki/Gushing_Air) (Action)**: Launch 2 jets of thunderous, billowing air.
+- **[Gushing Air](../../features/actions/gushing-air.md) (Action)**: Launch 2 jets of thunderous, billowing air.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Air_Elemental)) (Action)**: Descend on a creature to buffet it with charged swipes. (Recharge: Per turn.)
+- **[Multiattack](../../features/actions/multiattack-air-elemental.md) (Action)**: Descend on a creature to buffet it with charged swipes. (Recharge: Per turn.)
 
-- **[Primordial Gales](https://bg3.wiki/wiki/Primordial_Gales) (Action)**: Gales of cackling stormy wind swirl around you, battering at nearby creatures and [Shocking](https://bg3.wiki/wiki/Shocked_(Condition)) them.
+- **[Primordial Gales](../../features/actions/primordial-gales.md) (Action)**: Gales of cackling stormy wind swirl around you, battering at nearby creatures and [Shocking](../../conditions/shocked.md) them.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](conjure-elemental.md)

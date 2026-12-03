@@ -25,7 +25,7 @@ properties:
 
 # Disguise Self: Masc Strong Half-Elf
 
-**Disguise Self: Masc Strong Half-Elf** is a [level 1 illusion spell](https://bg3.wiki/wiki/Spells). It is a variant of [Disguise Self](https://bg3.wiki/wiki/Disguise_Self). This spell allows spellcasters to temporarily change their appearance to the strong form of a masculine [High Half-Elf](https://bg3.wiki/wiki/Half-Elf#High_half-elf).
+**Disguise Self: Masc Strong Half-Elf** is a [level 1 illusion spell](../spells.md). It is a variant of [Disguise Self](disguise-self.md). This spell allows spellcasters to temporarily change their appearance to the strong form of a masculine [High Half-Elf](../../races/half-elf.md).
 
 ## Description
 
@@ -33,10 +33,10 @@ Disguise yourself as a half-elf with a strong masculine body type.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: Self
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -50,16 +50,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Disguise Self
 
-**[Disguise Self](https://bg3.wiki/wiki/Disguise_Self_(condition))**
+**[Disguise Self](../../conditions/disguise-self-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
 - Appearance is entirely changed.
 
 ## How to learn
 
-This spell is a variation of:<br>[Disguise Self](https://bg3.wiki/wiki/Disguise_Self)
+This spell is a variation of:<br>[Disguise Self](disguise-self.md)

@@ -24,7 +24,7 @@ properties:
 
 # Invocation of Eternal Debt
 
-**Invocation of Eternal Debt** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is available only to [Raphael](https://bg3.wiki/wiki/Raphael), allowing him to summon an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor). It cannot be learned by party members.
+**Invocation of Eternal Debt** is a [level 6 conjuration spell](../spells.md). This spell is available only to [Raphael](../../creatures/raphael.md), allowing him to summon an [Eternal Debtor](../../creatures/eternal-debtor.md). It cannot be learned by party members.
 
 ## Description
 
@@ -32,7 +32,7 @@ Spend 1 [soul](https://bg3.wiki/wiki/Soul_Charges_(condition)) to summon an Eter
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
   - Recharge: Per turn
@@ -49,17 +49,17 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, HasHighgroundRangeExtension, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, HasHighgroundRangeExtension, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Creature: Eternal Debtor
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **10** | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **8** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **8** (-1) | [CHA](https://bg3.wiki/wiki/Charisma) **8** (-1) |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **10** | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **8** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **8** (-1) | [CHA](../../core-rules/abilities/charisma.md) **8** (-1) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 12 | 12 | 12 |
 | Armour Class | Armour Class | Armour Class | 10 | 10 | 10 |
 
-- **[Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted)**: On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
+- **[Forever Indebted](../../features/actions/forever-indebted.md)**: On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)

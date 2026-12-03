@@ -49,7 +49,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -60,4 +60,4 @@ Classes:
 ## Notes
 
 - Range of spell changed from 1.5 m (5 ft) to 18 m (60 ft), similar to DnD 5e, as of Patch 5
-- If this spell is cast on [The Dark Urge](../../creatures/the-dark-urge-origin.md) while they are in the [Lower City](../../locations/lower-city.md), [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), or the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), it unlocks a unique memory flashback. A childhood recollection plays if Heal is cast before the Urge confronts [Orin](../../creatures/orin.md), while one of two other variations triggers after her defeat, depending on whether the Urge accepts or rejects [Bhaal](../../creatures/bhaal.md). This flashback can only be experienced once per playthrough; unlocking the childhood memory prior to the duel prevents the Urge from obtaining either choice-dependent variation afterward.
+- If this spell is cast on [The Dark Urge](../../creatures/the-dark-urge-origin.md) while they are in the [Lower City](../../locations/lower-city.md), [Lower City Sewers](../../locations/lower-city-sewers.md), or the [Undercity Ruins](../../locations/undercity-ruins.md), it unlocks a unique memory flashback. A childhood recollection plays if Heal is cast before the Urge confronts [Orin](../../creatures/orin.md), while one of two other variations triggers after her defeat, depending on whether the Urge accepts or rejects [Bhaal](../../creatures/bhaal.md). This flashback can only be experienced once per playthrough; unlocking the childhood memory prior to the duel prevents the Urge from obtaining either choice-dependent variation afterward.

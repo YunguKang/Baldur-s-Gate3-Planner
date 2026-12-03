@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Otto's Irresistible Dance
 
-**[Otto's Irresistible Dance](https://bg3.wiki/wiki/Otto's_Irresistible_Dance_(condition))**
+**[Otto's Irresistible Dance](../../conditions/ottos-irresistible-dance-condition.md)**
 
 Duration: 10 turns
 
@@ -73,12 +73,12 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Otto's Irresistible Dance](https://bg3.wiki/wiki/Scroll_of_Otto's_Irresistible_Dance) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Otto's Irresistible Dance](../../items/consumables/scroll-of-ottos-irresistible-dance.md) to their spellbooks.
 
 ## Notes
 
 - Unlike most other control spells, the target of Otto’s Irresistible Dance does not get to attempt a saving throw when the spell is first cast, meaning its turn is very likely to be wasted.
   - [Counterspell](../level-3/counterspell.md) is one of the very few ways to prevent this from happening.
 - Until Patch 4 the target of this spell did not get to attempt to make saving throws on subsequent turns, which made it an irresistible 10 round crowd control ability. This bug was fixed in Patch 4.
-- [Sorcerers](../../classes/sorcerer.md) cannot normally learn this spell; they may do so by [multiclassing](../../classes/classes.md), choosing Wizard as their last class at level 12, and then [transcribing](../../core-rules/transcribing-scrolls.md) a [Scroll of Otto's Irresistible Dance](https://bg3.wiki/wiki/Scroll_of_Otto's_Irresistible_Dance).
+- [Sorcerers](../../classes/sorcerer.md) cannot normally learn this spell; they may do so by [multiclassing](../../classes/classes.md), choosing Wizard as their last class at level 12, and then [transcribing](../../core-rules/transcribing-scrolls.md) a [Scroll of Otto's Irresistible Dance](../../items/consumables/scroll-of-ottos-irresistible-dance.md).
 - The incantation for Otto's Irresistible Dance is **Obēdirē**, the Latin command *"Obey!"*

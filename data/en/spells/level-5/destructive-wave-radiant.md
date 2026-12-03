@@ -27,18 +27,18 @@ properties:
 
 # Destructive Wave: Radiant
 
-**Destructive Wave: Radiant** is a [level 5 evocation spell](https://bg3.wiki/wiki/Spells). This spell allows the caster to create a massive shockwave that damages enemies and can possibly knock them prone.
+**Destructive Wave: Radiant** is a [level 5 evocation spell](../spells.md). This spell allows the caster to create a massive shockwave that damages enemies and can possibly knock them prone.
 
 ## Description
 
-Emit a shockwave of divine thunder that damages nearby enemies and possibly knocks them [Prone](https://bg3.wiki/wiki/Prone).
+Emit a shockwave of divine thunder that damages nearby enemies and possibly knocks them [Prone](../../conditions/prone.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 10~60**: 5d6 [Thunder](https://bg3.wiki/wiki/Thunder)+ 5d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
+- **Damage: 10~60**: 5d6 [Thunder](../../core-rules/damage-types/thunder.md)+ 5d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage.)
   - Range: 9 m (30 ft)
 
 ## At higher levels
@@ -53,26 +53,26 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Prone
 
-**[Prone](https://bg3.wiki/wiki/Prone)**
+**[Prone](../../conditions/prone.md)**
 
 Duration: 1 turn
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't move or take [Actions](https://bg3.wiki/wiki/Resources#Action), [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Resources#Reaction), and has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- Attacks against a Prone creature have [Advantage](https://bg3.wiki/wiki/Advantage) if they're made within 3 m (10 ft) of the creature.
-- A Prone creature must spend half its [Movement Speed](https://bg3.wiki/wiki/Resources#Movement_speed) to stand up.
-- Falling Prone immediately ends [Concentration](https://bg3.wiki/wiki/Concentration).
+- Can't move or take [Actions](../../core-rules/resources.md), [Bonus Actions](../../core-rules/resources.md), or [Reactions](../../core-rules/resources.md), and has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md).
+- Attacks against a Prone creature have [Advantage](../../core-rules/advantage.md) if they're made within 3 m (10 ft) of the creature.
+- A Prone creature must spend half its [Movement Speed](../../core-rules/resources.md) to stand up.
+- Falling Prone immediately ends [Concentration](../../core-rules/concentration.md).
 - If a creatures falls Prone on its turn, the turn immediately ends.
 
 ## How to learn
 
-This spell is a variation of:<br>[Destructive Wave](https://bg3.wiki/wiki/Destructive_Wave)
+This spell is a variation of:<br>[Destructive Wave](destructive-wave.md)
 
 Other ways to learn:
 
-- Granted by [Markoheshkir](https://bg3.wiki/wiki/Markoheshkir) with [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder) active (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- Granted by [Markoheshkir](../../equipment/weapons/markoheshkir.md) with [Bone-shaking Thunder](../level-4/bone-shaking-thunder.md) active (Recharge: [Short rest](../../core-rules/resting.md))

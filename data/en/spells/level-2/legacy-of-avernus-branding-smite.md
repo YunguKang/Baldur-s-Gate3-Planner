@@ -31,24 +31,24 @@ properties:
 
 # Legacy of Avernus: Branding Smite
 
-> See also: [Branding Smite](https://bg3.wiki/wiki/Branding_Smite)
+> See also: [Branding Smite](branding-smite.md)
 
-**Legacy of Avernus: Branding Smite** is a [level 2 evocation spell](https://bg3.wiki/wiki/Spells). It is a unique variant of [Branding Smite](https://bg3.wiki/wiki/Branding_Smite) available to [Zariel tieflings](https://bg3.wiki/wiki/Zariel_tiefling) starting at level 5.
+**Legacy of Avernus: Branding Smite** is a [level 2 evocation spell](../spells.md). It is a unique variant of [Branding Smite](branding-smite.md) available to [Zariel tieflings](../../races/tiefling.md) starting at level 5.
 
 ## Description
 
-Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../../conditions/invisible.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Cost on hit**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 2~12**: Normal weapon damage+ 2d6 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Cost on hit**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 2~12**: Normal weapon damage+ 2d6 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: Normal weapon range
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - Recharge: [Long rest](../../core-rules/resting.md)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -62,30 +62,30 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Branding Smite (Melee)](https://bg3.wiki/wiki/Branding_Smite_(Melee))
-- [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged))
+- [Branding Smite (Melee)](branding-smite-melee.md)
+- [Branding Smite (Ranged)](branding-smite-ranged.md)
 
 ## Condition: Branding Smite
 
-**[Branding Smite](https://bg3.wiki/wiki/Branding_Smite_(condition))**
+**[Branding Smite](../../conditions/branding-smite-condition.md)**
 
 Duration: 10 turns
 
-- Cannot turn [Invisible](https://bg3.wiki/wiki/Condition#Invisible).
+- Cannot turn [Invisible](../../core-rules/conditions.md).
 
 ## How to learn
 
 Races:
 
-- Character level 5: [Zariel Tiefling](https://bg3.wiki/wiki/Zariel_Tiefling)
+- Character level 5: [Zariel Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)
 
 ## Notes
 
-- This version differs from the original spell in that it does not consume a spell slot on hit, and requires a [Long Rest](https://bg3.wiki/wiki/Long_Rest) before it can be used again.
+- This version differs from the original spell in that it does not consume a spell slot on hit, and requires a [Long Rest](../../core-rules/resting.md) before it can be used again.
 - On a miss, the spell can still be used again without needing a long rest. Only after a successful strike does it require a long rest to recharge.

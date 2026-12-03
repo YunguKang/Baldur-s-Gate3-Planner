@@ -22,15 +22,15 @@ properties:
 
 # Aegis of the Absolute
 
-> Not to be confused with [Absolute's Aegis](https://bg3.wiki/wiki/Absolute%27s_Aegis)
+> Not to be confused with [Absolute's Aegis](../../features/passive/absolutes-aegis.md)
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../../core-rules/difficulty.md).
 
-**Aegis of the Absolute** is a [level 9 evocation spell](https://bg3.wiki/wiki/Spells). It cannot be learned by party members.
+**Aegis of the Absolute** is a [level 9 evocation spell](../spells.md). It cannot be learned by party members.
 
 ## Description
 
-The Netherbrain can make itself [Immune](https://bg3.wiki/wiki/Immune) to all types of damage it took in a round of combat until the start of its next turn.
+The Netherbrain can make itself [Immune](../../core-rules/resistances.md) to all types of damage it took in a round of combat until the start of its next turn.
 
 ## Properties
 
@@ -50,16 +50,16 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [IgnoreVisionBlock](../technical/ignorevisionblock-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md)
 
 ## Condition: Aegis of the Absolute
 
-**[Aegis of the Absolute](https://bg3.wiki/wiki/Aegis_of_the_Absolute_(condition))**
+**[Aegis of the Absolute](../../conditions/aegis-of-the-absolute-condition.md)**
 
 Duration: 1 turn
 
-- The Netherbrain is [Immune](https://bg3.wiki/wiki/Immune) to all types of damage it took in the previous round until the start of its next turn.
+- The Netherbrain is [Immune](../../core-rules/resistances.md) to all types of damage it took in the previous round until the start of its next turn.
 
 ## How to learn
 
-Used by creatures: [Netherbrain](https://bg3.wiki/wiki/Netherbrain)
+Used by creatures: [Netherbrain](../../creatures/the-netherbrain.md)

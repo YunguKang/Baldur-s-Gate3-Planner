@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Darkvision
 
-**[Darkvision](https://bg3.wiki/wiki/Darkvision_(condition))**
+**[Darkvision](../../conditions/darkvision-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -72,10 +72,10 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Darkvision](https://bg3.wiki/wiki/Scroll_of_Darkvision) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Darkvision](../../items/consumables/scroll-of-darkvision.md) to their spellbooks.
 
 ## Notes
 
-- If cast by a [druid](../../classes/druid.md) or [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md); removing it from the caster's Prepared Spells removes the buff from all party members whom the caster applied it to. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_Darkvision) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
+- If cast by a [druid](../../classes/druid.md) or [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md); removing it from the caster's Prepared Spells removes the buff from all party members whom the caster applied it to. If applied by using a [scroll](../../items/consumables/scroll-of-darkvision.md) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
 - This spell does not allow the recipient to see into magical [Darkness](darkness.md).
 - More information on Darkvision mechanics and its potential combat implications can be found [here](../../core-rules/darkvision-mechanics.md).

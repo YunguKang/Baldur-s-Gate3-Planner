@@ -22,19 +22,19 @@ properties:
 
 # Soul Drain
 
-**Soul Drain** is a [level 6 spell](https://bg3.wiki/wiki/Spells). It is a free action available to [Raphael](https://bg3.wiki/wiki/Raphael) that lets him restore hit points and deal [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to creatures that are stunned by [Punish Divinity](https://bg3.wiki/wiki/Punish_Divinity). It cannot be learned by party members.
+**Soul Drain** is a [level 6 spell](../spells.md). It is a free action available to [Raphael](../../creatures/raphael.md) that lets him restore hit points and deal [Necrotic](../../core-rules/damage-types/necrotic.md) damage to creatures that are stunned by [Punish Divinity](punish-divinity.md). It cannot be learned by party members.
 
 ## Description
 
-Drain the life force of an [Infernally Stunned](https://bg3.wiki/wiki/Infernal_Stun) creature, restoring your hit points by half the damage dealt.
+Drain the life force of an [Infernally Stunned](../../conditions/infernal-stun.md) creature, restoring your hit points by half the damage dealt.
 
 ## Properties
 
-Damage: 6~726d12 [Necrotic](https://bg3.wiki/wiki/Necrotic)Healing6d12 / 2 [Healing](https://bg3.wiki/wiki/Healing)
+Damage: 6~726d12 [Necrotic](../../core-rules/damage-types/necrotic.md)Healing6d12 / 2 [Healing](../../core-rules/healing.md)
 
 - **Details**
   - Range: 18 m (60 ft)
-  - Targets: [Infernally Stunned](https://bg3.wiki/wiki/Infernal_Stun) creature
+  - Targets: [Infernally Stunned](../../conditions/infernal-stun.md) creature
   - Recharge: Per turn
 
 ## At higher levels
@@ -49,8 +49,8 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Raphael](https://bg3.wiki/wiki/Raphael)
+Used by creatures: [Raphael](../../creatures/raphael.md)

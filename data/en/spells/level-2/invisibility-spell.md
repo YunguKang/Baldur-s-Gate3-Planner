@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), UnavailableInDialogs
 
 ## Condition: Invisible
 
@@ -83,11 +83,11 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Invisibility](../../items/consumables/scroll-of-invisibility.md) to their spellbooks.
 
 ## Notes
 
-- Actions with the [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)) spell flag can be safely performed without breaking invisibility. These include:
+- Actions with the [Invisible](../technical/invisible-spell-flag.md) spell flag can be safely performed without breaking invisibility. These include:
   - Many movement actions, such as [Dash](../../features/actions/dash.md) and [Jump](../../features/actions/jump.md).
   - Using certain items, including potions.
   - Opening most containers without adding or removing anything.

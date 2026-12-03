@@ -40,11 +40,11 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Thaumaturgy
 
-**[Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy_(condition))**
+**[Thaumaturgy](../../conditions/thaumaturgy-condition.md)**
 
 Duration: 10 turns
 

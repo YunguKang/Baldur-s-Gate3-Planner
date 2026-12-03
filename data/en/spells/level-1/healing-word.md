@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -64,11 +64,11 @@ Granted by items:
 
 - [Amulet of Restoration](../../equipment/amulets/amulet-of-restoration.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-Used by creatures: [Brynna](https://bg3.wiki/wiki/Brynna), [Chenti](https://bg3.wiki/wiki/Chenti), [Gut](../../creatures/gut.md), [Halsin](../../creatures/halsin.md), [Hope](../../creatures/hope.md), [Lurgan](https://bg3.wiki/wiki/Lurgan), [Marcoryl](https://bg3.wiki/wiki/Marcoryl), [Morghal](../../creatures/morghal.md), [Nettie](../../creatures/nettie.md), and [Stornugoss](https://bg3.wiki/wiki/Stornugoss)
+Used by creatures: [Brynna](../../creatures/brynna.md), [Chenti](../../creatures/chenti.md), [Gut](../../creatures/gut.md), [Halsin](../../creatures/halsin.md), [Hope](../../creatures/hope.md), [Lurgan](../../creatures/lurgan.md), [Marcoryl](../../creatures/marcoryl.md), [Morghal](../../creatures/morghal.md), [Nettie](../../creatures/nettie.md), and [Stornugoss](../../creatures/stornugoss.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Healing Word](https://bg3.wiki/wiki/Scroll_of_Healing_Word) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Healing Word](../../items/consumables/scroll-of-healing-word.md) has been entirely removed from the game.
 
 ## Notes
 

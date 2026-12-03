@@ -27,7 +27,7 @@ properties:
 
 # Reach from Beyond
 
-**Reach from Beyond** is a [cantrip (Necromancy)](https://bg3.wiki/wiki/Spells). It is used by [Necromites](https://bg3.wiki/wiki/Necromite) and [Death Shepherds](https://bg3.wiki/wiki/Death_Shepherd) and deals necrotic damage to a single target. It cannot be learned by party members.
+**Reach from Beyond** is a [cantrip (Necromancy)](../spells.md). It is used by [Necromites](../../creatures/necromite.md) and [Death Shepherds](../../creatures/death-shepherd.md) and deals necrotic damage to a single target. It cannot be learned by party members.
 
 ## Description
 
@@ -35,10 +35,10 @@ Defile a target with Myrkul's decaying magic.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~8 + modifiers**: 2d4 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~8 + modifiers**: 2d4 + [Spellcasting modifier](../spells.md) [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - Ranged Spell [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - Ranged Spell [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
@@ -50,8 +50,8 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), IsSwarmAttack
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), IsSwarmAttack
 
 ## How to learn
 
-Used by creatures: [Necromite](https://bg3.wiki/wiki/Necromite) and [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd)
+Used by creatures: [Necromite](../../creatures/necromite.md) and [Death Shepherd](../../creatures/death-shepherd.md)

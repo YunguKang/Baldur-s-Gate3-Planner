@@ -46,7 +46,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -71,9 +71,9 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Misty Step](https://bg3.wiki/wiki/Scroll_of_Misty_Step) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Misty Step](../../items/consumables/scroll-of-misty-step.md) to their spellbooks.
 
 ## Notes
 
-- To teleport with an [Action](../../core-rules/resources.md), see [Dimension Door](../level-4/dimension-door.md) and [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition).
+- To teleport with an [Action](../../core-rules/resources.md), see [Dimension Door](../level-4/dimension-door.md) and [Arrow of Transposition](../../items/consumables/arrow-of-transposition.md).
 - The Latin incantations for Misty Step are **Inveniam Via** (*"I will find a way"*) and **Et Alibi** (*"And elsewhere"*).

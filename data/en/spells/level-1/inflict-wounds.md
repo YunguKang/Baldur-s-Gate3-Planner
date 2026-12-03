@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -66,11 +66,11 @@ Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate
 
 Granted by items:
 
-- [Blackguard's Gauntlets](https://bg3.wiki/wiki/Blackguard's_Gauntlets) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Blackguard's Gauntlets](../../equipment/handwear/blackguards-gauntlets.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Inflict Wounds](https://bg3.wiki/wiki/Scroll_of_Inflict_Wounds) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Inflict Wounds](../../items/consumables/scroll-of-inflict-wounds.md) has been entirely removed from the game.
 
 ## Notes
 

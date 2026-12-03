@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Earth Elemental
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Earth Elemental** is a [level 5 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon an [Earth Elemental](https://bg3.wiki/wiki/Earth_Elemental).
+**Conjure Elemental: Earth Elemental** is a [level 5 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](conjure-elemental.md) that allows spellcasters to summon an [Earth Elemental](../../creatures/earth-elemental.md).
 
 ## Description
 
-The earth elemental can use [Seismic Strike](https://bg3.wiki/wiki/Seismic_Strike), [Soil-Clogged Slam](https://bg3.wiki/wiki/Soil-Clogged_Slam), and can create sludgy mud surfaces while walloping your foes.
+The earth elemental can use [Seismic Strike](../../features/actions/seismic-strike.md), [Soil-Clogged Slam](../../features/actions/soil-clogged-slam.md), and can create sludgy mud surfaces while walloping your foes.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 5 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 5 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,25 +48,25 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Earth Elemental
 
-| [STR](https://bg3.wiki/wiki/Strength) **20** (+5) | [DEX](https://bg3.wiki/wiki/Dexterity) **8** (-1) | [CON](https://bg3.wiki/wiki/Constitution) **20** (+5) | [INT](https://bg3.wiki/wiki/Intelligence) **5** (-3) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **20** (+5) | [DEX](../../core-rules/abilities/dexterity.md) **8** (-1) | [CON](../../core-rules/abilities/constitution.md) **20** (+5) | [INT](../../core-rules/abilities/intelligence.md) **5** (-3) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 126 | 126 | 126 |
 | Armour Class | Armour Class | Armour Class | 17 | 17 | 17 |
 | Size | Size | Size | Large | Large | Large |
 
-- **[Soil-Clogged Slam](https://bg3.wiki/wiki/Soil-Clogged_Slam) (Action)**: Punch a foe with a landslide's worth of force, leaving behind a residue of mud.
+- **[Soil-Clogged Slam](../../features/actions/soil-clogged-slam.md) (Action)**: Punch a foe with a landslide's worth of force, leaving behind a residue of mud.
 
-- **[Multiattack](https://bg3.wiki/wiki/Multiattack_(Earth_Elemental)) (Action)**: Descend on a creature to smash it with your tectonic might. (Recharge: Per turn.)
+- **[Multiattack](../../features/actions/multiattack-earth-elemental.md) (Action)**: Descend on a creature to smash it with your tectonic might. (Recharge: Per turn.)
 
-- **[Seismic Strike](https://bg3.wiki/wiki/Seismic_Strike) (Action)**: Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs_(Condition)).
+- **[Seismic Strike](../../features/actions/seismic-strike.md) (Action)**: Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs_(Condition)).
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](conjure-elemental.md)

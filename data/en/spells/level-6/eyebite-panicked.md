@@ -25,19 +25,19 @@ properties:
 
 # Eyebite: Panicked
 
-**Eyebite: Panicked** is a [level 6 necromancy spell](https://bg3.wiki/wiki/Spells). It allows the caster to scare enemies for up to 10 turns.
+**Eyebite: Panicked** is a [level 6 necromancy spell](../spells.md). It allows the caster to scare enemies for up to 10 turns.
 
 ## Description
 
-Strike [Fear](https://bg3.wiki/wiki/Fearful) deep into a creature's heart.
+Strike [Fear](../../conditions/fearful.md) deep into a creature's heart.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -51,34 +51,34 @@ UID
 
 Spell flags
 
-CannotTargetItems, CannotTargetTerrain, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, CannotTargetTerrain, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Fearful (Eyebite)
 
-**[Fearful](https://bg3.wiki/wiki/Fearful_(Eyebite))**
+**[Fearful](../../conditions/fearful-eyebite.md)**
 
 Duration: 10 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 - It must run from the source of its fear and cannot take any additional actions.
-- Targets can make a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off this effect if they end their turn out of sight from their source of fear.
+- Targets can make a [Saving Throw](../../core-rules/saving-throws.md) to shake off this effect if they end their turn out of sight from their source of fear.
 
 ## Condition: Eyebite
 
-**[Eyebite](https://bg3.wiki/wiki/Eyebite_(condition))**
+**[Eyebite](../../conditions/eyebite-condition.md)**
 
 Duration: 10 turns
 
-- Entity can recast [Eyebite](https://bg3.wiki/wiki/Eyebite) without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+- Entity can recast [Eyebite](eyebite.md) without expending a [spell slot](../spells.md).
 
 ## How to learn
 
-Used by creatures: [Chatterteeth](https://bg3.wiki/wiki/Chatterteeth)
+Used by creatures: [Chatterteeth](../../creatures/chatterteeth.md)
 
-This spell is a variation of:<br>[Eyebite](https://bg3.wiki/wiki/Eyebite)
+This spell is a variation of:<br>[Eyebite](eyebite.md)
 
 ## Notes
 
-- This spell is not affected by features that impart [Advantage](https://bg3.wiki/wiki/Advantage) or [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on saving throws against being [Frightened](https://bg3.wiki/wiki/Frightened), such as [Countercharm](https://bg3.wiki/wiki/Countercharm) or [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout).
+- This spell is not affected by features that impart [Advantage](../../core-rules/advantage.md) or [Disadvantage](../../core-rules/advantage.md) on saving throws against being [Frightened](../../conditions/frightened.md), such as [Countercharm](../../features/actions/countercharm.md) or [Shield of the Undevout](../../equipment/shields/shield-of-the-undevout.md).

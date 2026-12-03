@@ -29,28 +29,28 @@ properties:
 
 # Glyph of Warding: Thunder
 
-**Glyph of Warding: Thunder** is a [level 3 abjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 3 Abjuration Spell, [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding). It allows spellcasters to inscribe a ward which explodes and deals Thunder damage to enemies when triggered.
+**Glyph of Warding: Thunder** is a [level 3 abjuration spell](../spells.md). This spell is a variant of the Level 3 Abjuration Spell, [Glyph of Warding](glyph-of-warding.md). It allows spellcasters to inscribe a ward which explodes and deals Thunder damage to enemies when triggered.
 
 ## Description
 
-The glyph explodes, dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage to enemies in the vicinity. Creatures who pass the [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) still take half damage.
+The glyph explodes, dealing [Thunder](../../core-rules/damage-types/thunder.md) damage to enemies in the vicinity. Creatures who pass the [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throw](../../core-rules/saving-throws.md) still take half damage.
 
-The glyph will last until triggered, or until a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The glyph will last until triggered, or until a [Long Rest](../../core-rules/resting.md).
 
 Only one glyph can be active at a time.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 3 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 5~40**: 5d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 3 Spell Slot](../spells.md)
+- **Damage: 5~40**: 5d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Targets still take half damage)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Targets still take half damage)
   - Range: 9 m (30 ft)
   - AoE: 4 m (13 ft) Radius
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage for each spell slot level above 3rd.
+[Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Thunder](../../core-rules/damage-types/thunder.md) damage for each spell slot level above 3rd.
 
 ## Technical details
 
@@ -64,12 +64,12 @@ Triggered effect
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [IsTrap](https://bg3.wiki/wiki/IsTrap_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [IsTrap](../technical/istrap-spell-flag.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding)
+This spell is a variation of:<br>[Glyph of Warding](glyph-of-warding.md)
 
 ## Notes
 
-- For other notes about the spell, see [Glyph of Warding](https://bg3.wiki/wiki/Glyph_of_Warding).
+- For other notes about the spell, see [Glyph of Warding](glyph-of-warding.md).

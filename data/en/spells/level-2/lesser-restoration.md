@@ -44,7 +44,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -59,10 +59,10 @@ Granted by items:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Lesser Restoration](https://bg3.wiki/wiki/Scroll_of_Lesser_Restoration) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Lesser Restoration](../../items/consumables/scroll-of-lesser-restoration.md) has been entirely removed from the game.
 
 ## Notes
 
-- Although not mentioned in the in-game description, this also cures [Bloodless](https://bg3.wiki/wiki/Bloodless).
+- Although not mentioned in the in-game description, this also cures [Bloodless](../../conditions/bloodless.md).
 - [Drunk](../../conditions/drunk.md) is not cured by this spell.
 - The incantation for Lesser Restoration is **Vincerē et Viverē**, Latin for *"to conquer and to live."*

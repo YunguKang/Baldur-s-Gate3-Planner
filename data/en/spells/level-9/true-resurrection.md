@@ -23,7 +23,7 @@ properties:
 
 # True Resurrection
 
-> This article is about the spell. For for the scroll, see [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection).
+> This article is about the spell. For for the scroll, see [Scroll of True Resurrection](../../items/consumables/scroll-of-true-resurrection.md).
 
 **True Resurrection** is a [level 9 necromancy spell](../spells.md). It allows the spellcaster to bring a [Companion](../../characters/companions.md) with 0 hit points back to life.
 
@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -58,8 +58,8 @@ Used by creatures: [Withers](../../creatures/withers.md)
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection) to their spellbooks.
+- [Wizards](../../classes/wizard.md) *cannot* [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of True Resurrection](../../items/consumables/scroll-of-true-resurrection.md) to their spellbooks.
 
 ## Notes
 
-- In D&D, True Resurrection is an incredibility powerful spell that regrows any body parts a corpse may be missing, and even recreates an entirely destroyed body. If cast on a deceased undead, it restores them to their prior form. If implemented faithfully, this could resolve [Astarion's](../../creatures/astarion.md) status as a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn), give [Karlach](../../creatures/karlach.md) a new [Tiefling](../../races/tiefling.md) heart, bring back [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) fully alive, and grow the character it was cast on a parasite free brain (should their current brain be destroyed).
+- In D&D, True Resurrection is an incredibility powerful spell that regrows any body parts a corpse may be missing, and even recreates an entirely destroyed body. If cast on a deceased undead, it restores them to their prior form. If implemented faithfully, this could resolve [Astarion's](../../creatures/astarion.md) status as a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn), give [Karlach](../../creatures/karlach.md) a new [Tiefling](../../races/tiefling.md) heart, bring back [Connor Vinderblad](../../creatures/connor-vinderblad.md) fully alive, and grow the character it was cast on a parasite free brain (should their current brain be destroyed).

@@ -26,19 +26,19 @@ properties:
 
 # Find Familiar: Frog
 
-**Find Familiar: Frog** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) that summons a small frog.
+**Find Familiar: Frog** is a [level 1 conjuration spell](../spells.md). This spell is a variant of the spell [Find Familiar](find-familiar.md) that summons a small frog.
 
 ## Description
 
-Summon a frog familiar who can spread its [Bufotoxin](https://bg3.wiki/wiki/Bufotoxin) to enemies.
+Summon a frog familiar who can spread its [Bufotoxin](../../features/actions/bufotoxin.md) to enemies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -52,20 +52,20 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Conjured Frog
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **13** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **10** | [INT](https://bg3.wiki/wiki/Intelligence) **1** (-5) | [WIS](https://bg3.wiki/wiki/Wisdom) **8** (-1) | [CHA](https://bg3.wiki/wiki/Charisma) **2** (-4) |
+| [STR](../../core-rules/abilities/strength.md) **2** (-4) | [DEX](../../core-rules/abilities/dexterity.md) **13** (+1) | [CON](../../core-rules/abilities/constitution.md) **10** | [INT](../../core-rules/abilities/intelligence.md) **1** (-5) | [WIS](../../core-rules/abilities/wisdom.md) **8** (-1) | [CHA](../../core-rules/abilities/charisma.md) **2** (-4) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
 | Armour Class | Armour Class | Armour Class | 12 | 12 | 12 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Bufotoxin](https://bg3.wiki/wiki/Bufotoxin) (Action)**: Touch a creature and possibly impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its Dexterity [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+- **[Bufotoxin](../../features/actions/bufotoxin.md) (Action)**: Touch a creature and possibly impose [Disadvantage](../../core-rules/advantage.md) on its Dexterity [Saving Throws](../../core-rules/saving-throws.md).
 
-- **[Jump](https://bg3.wiki/wiki/Jump_(Frog)) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+- **[Jump](../../features/actions/jump-frog.md) (Bonus Action + Movement Speed)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump.
 
 ## How to learn
 
-This spell is a variation of:<br>[Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+This spell is a variation of:<br>[Find Familiar](find-familiar.md)

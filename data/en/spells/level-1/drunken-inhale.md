@@ -30,18 +30,18 @@ properties:
 
 # Drunken Inhale
 
-**Drunken Inhale** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to damage and intoxicate creatures in an area in front of them. It cannot be learned by party members.
+**Drunken Inhale** is a [level 1 evocation spell](../spells.md). This spell allows spellcasters to damage and intoxicate creatures in an area in front of them. It cannot be learned by party members.
 
 ## Description
 
-Compel foes toward you with an intoxicating wind that makes them [Drunk](https://bg3.wiki/wiki/Drunk).
+Compel foes toward you with an intoxicating wind that makes them [Drunk](../../conditions/drunk.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 4~32**: 4d8 [Poison](https://bg3.wiki/wiki/Poison)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 4~32**: 4d8 [Poison](../../core-rules/damage-types/poison.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Target still takes one quarter damage, but are not pulled closer or made Drunk.)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Target still takes one quarter damage, but are not pulled closer or made Drunk.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
   - Pulls: 8 m (27 ft)
@@ -58,21 +58,21 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Drunk
 
-**[Drunk](https://bg3.wiki/wiki/Drunk)**
+**[Drunk](../../conditions/drunk.md)**
 
 Duration: 1 turn
 
-- Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check).
+- Has [Disadvantage](../../core-rules/advantage.md) on [Dexterity](../../core-rules/abilities/dexterity.md) and [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md).
 
 ## How to learn
 
-Used by creatures: [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni)
+Used by creatures: [Planar Ally: Djinni](../level-6/planar-ally-djinni.md)
 
 ## Bugs
 
 - Due to a coding error, targets are not pulled closer to the Djinni on a failed saving throw.
-- The tooltip says that targets still take half damage on a successful save, but they actually take (2d8)/2 [Poison](https://bg3.wiki/wiki/Poison) damage which is a quarter of the normal damage.
+- The tooltip says that targets still take half damage on a successful save, but they actually take (2d8)/2 [Poison](../../core-rules/damage-types/poison.md) damage which is a quarter of the normal damage.

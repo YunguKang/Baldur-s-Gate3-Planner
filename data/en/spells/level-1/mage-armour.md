@@ -29,7 +29,7 @@ properties:
 
 Surround an unarmoured creature in a protective magical force. Its [Armour Class](../../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../../disambiguation/unarmoured-defence.md).
 
 The target can't be wearing [Armour](../../equipment/armour/armour.md).
 
@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Mage Armour
 
@@ -79,12 +79,12 @@ Granted by items:
 Other ways to learn:
 
 - Also granted to [Warlocks](../../classes/warlock.md) who choose the [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Armour of Shadows](../../features/passive/armour-of-shadows.md) at level 2+. This version of the spell only targets the caster, and does not expend a [Spell Slot](../spells.md).
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Mage Armour](https://bg3.wiki/wiki/Scroll_of_Mage_Armour) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Mage Armour](../../items/consumables/scroll-of-mage-armour.md) to their spellbooks.
 
 ## Notes
 
 - This buff persists if the caster is removed from the active party, even if rejoining later.
-  - If cast by a [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md) by the party member who cast it; removing Mage Armour from the caster's Prepared Spells list immediately removes the buff from all party members whom the caster applied it to. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_Mage_Armour) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
+  - If cast by a [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md) by the party member who cast it; removing Mage Armour from the caster's Prepared Spells list immediately removes the buff from all party members whom the caster applied it to. If applied by using a [scroll](../../items/consumables/scroll-of-mage-armour.md) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into a wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
 - If a party member who has Mage Armour equips a piece of Armour, the buff is removed. Mage Armour is not reapplied when unequipping that Armour; it must be cast on them once more.
 - The normal base [Armour Class](../../core-rules/armour-class.md) is 10 + [Dexterity modifier](../../core-rules/abilities/dexterity.md); this spell changes it to 13 + Dexterity modifier.
   - The recipient still get bonuses from other sources that do not change their base armour class, such as +1 AC [robes](../../equipment/armour/clothing.md), [Bracers of Defence](../../equipment/handwear/bracers-of-defence.md), [Shield of Faith](../../conditions/shield-of-faith-condition.md), etc.

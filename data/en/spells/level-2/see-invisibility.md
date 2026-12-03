@@ -28,7 +28,7 @@ properties:
 
 # See Invisibility
 
-> This article is about the spell. For other uses, see [See Invisibility (disambiguation)](https://bg3.wiki/wiki/See_Invisibility_(disambiguation)).
+> This article is about the spell. For other uses, see [See Invisibility (disambiguation)](../../disambiguation/see-invisibility-disambiguation.md).
 
 **See Invisibility** is a [level 2 divination spell](../spells.md). It allows spellcasters to see [Invisible](../../conditions/invisible.md) objects and creatures within range while not [Incapacitated](../../conditions/incapacitated-condition.md). Creatures within range which fail a Dexterity Saving Throw lose their [invisibility](../../conditions/invisible.md).
 
@@ -56,7 +56,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: See Invisibility
 
@@ -69,7 +69,7 @@ Duration: Until [long rest](../../core-rules/resting.md)
 
 ## Condition: Revealed
 
-**[Revealed](https://bg3.wiki/wiki/Revealed)**
+**[Revealed](../../conditions/revealed.md)**
 
 [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
@@ -88,11 +88,11 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of See Invisibility](https://bg3.wiki/wiki/Scroll_of_See_Invisibility) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of See Invisibility](../../items/consumables/scroll-of-see-invisibility.md) to their spellbooks.
 
 ## Notes
 
-- If cast by a [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md); removing it from the caster's Prepared Spells list removes the buff. If applied by using a [scroll](https://bg3.wiki/wiki/Scroll_of_See_Invisibility) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into the wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
+- If cast by a [wizard](../../classes/wizard.md), this spell must remain [prepared](../spells.md); removing it from the caster's Prepared Spells list removes the buff. If applied by using a [scroll](../../items/consumables/scroll-of-see-invisibility.md) directly, instead of [transcribing](../../core-rules/transcribing-scrolls.md) it into the wizard's spellbook, then the caster need not keep the spell prepared to maintain the buff.
 
 ## Bugs
 

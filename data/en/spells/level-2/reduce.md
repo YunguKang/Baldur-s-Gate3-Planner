@@ -25,23 +25,23 @@ properties:
 
 # Reduce
 
-> See also: [Reduce (duergar)](https://bg3.wiki/wiki/Reduce_(duergar))
+> See also: [Reduce (duergar)](reduce-duergar.md)
 
-**Reduce** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to decrease a creature's body size. Affected creatures deal less damage with their weapons and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+**Reduce** is a [level 2 transmutation spell](../spells.md). This spell allows spellcasters to decrease a creature's body size. Affected creatures deal less damage with their weapons and have [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Description
 
 Make a creature smaller.
 
-Its weapons deal **1d4** less damage (minimum of 1 damage). It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Its weapons deal **1d4** less damage (minimum of 1 damage). It has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md)
   - Range: 9 m (30 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -55,30 +55,30 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Reduced
 
-**[Reduced](https://bg3.wiki/wiki/Reduced)**
+**[Reduced](../../conditions/reduced.md)**
 
 Duration: 10 turns
 
-[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- [Size](https://bg3.wiki/wiki/Size) is reduced.
-- Weapon attacks deal **1d4** less damage, and the affected entity has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Strength](https://bg3.wiki/wiki/Strength) [Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [Carrying capacity](https://bg3.wiki/wiki/Carrying_capacity) is also reduced by 25%.
+- [Size](../../core-rules/creature-size.md) is reduced.
+- Weapon attacks deal **1d4** less damage, and the affected entity has [Disadvantage](../../core-rules/advantage.md) on [Strength](../../core-rules/abilities/strength.md) [Checks](../../core-rules/abilities.md) and [Saving Throws](../../core-rules/saving-throws.md).
+- [Carrying capacity](../../core-rules/carrying-capacity.md) is also reduced by 25%.
 
 ## How to learn
 
-This spell is a variation of:<br>[Enlarge/Reduce](https://bg3.wiki/wiki/Enlarge/Reduce)
+This spell is a variation of:<br>[Enlarge/Reduce](enlarge-reduce.md)
 
 ## Notes
 
-- The [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) only applies when the spell is cast on a non-party member.
-- Reduce decreases the target creature's [size](https://bg3.wiki/wiki/Creature_Size) to the next smaller category. For example, a [Medium](https://bg3.wiki/wiki/Medium) creature becomes [Small](https://bg3.wiki/wiki/Small). This also reduces the scale of the creature's model by 33%.
-- Reduce also decreases the weight of the target creature to original weight / 2.35. If the new weight is above the maximum weight of the new size category (e.g. 40 kg if decreased to [Small](https://bg3.wiki/wiki/Small)), the weight is set to the maximum value for that category. See [Creature Size](https://bg3.wiki/wiki/Creature_Size) for more information.
-- Reduced creatures have significantly more limited [Shove](https://bg3.wiki/wiki/Shove) weight limit. Refer to [max shove weight](https://bg3.wiki/wiki/Shove#Max_weight) for details.
-- On the other hand, Reduce does not affect the weight of objects that can be [Thrown](https://bg3.wiki/wiki/Throw) or wielded as a [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon) by the Reduced creature. However, it does make the Reduced creature itself easier to throw or used as an improvised weapon.
-- The change in size from the spell stacks with the change in size from [Disguise Self](https://bg3.wiki/wiki/Disguise_Self), making it possible to become a tiny creature (small race + Reduce). As a tiny creature it is possible to go through even the smallest of passageways such as pipes or jumping through the bars of a fence, something even the small races can't do.
+- The [Constitution](../../core-rules/abilities/constitution.md) [Saving Throw](../../core-rules/saving-throws.md) only applies when the spell is cast on a non-party member.
+- Reduce decreases the target creature's [size](https://bg3.wiki/wiki/Creature_Size) to the next smaller category. For example, a [Medium](../../core-rules/creature-size.md) creature becomes [Small](../../core-rules/creature-size.md). This also reduces the scale of the creature's model by 33%.
+- Reduce also decreases the weight of the target creature to original weight / 2.35. If the new weight is above the maximum weight of the new size category (e.g. 40 kg if decreased to [Small](../../core-rules/creature-size.md)), the weight is set to the maximum value for that category. See [Creature Size](https://bg3.wiki/wiki/Creature_Size) for more information.
+- Reduced creatures have significantly more limited [Shove](../../features/actions/shove.md) weight limit. Refer to [max shove weight](../../features/actions/shove.md) for details.
+- On the other hand, Reduce does not affect the weight of objects that can be [Thrown](../../features/actions/throw.md) or wielded as a [Improvised Melee Weapon](../../features/actions/improvised-melee-weapon.md) by the Reduced creature. However, it does make the Reduced creature itself easier to throw or used as an improvised weapon.
+- The change in size from the spell stacks with the change in size from [Disguise Self](../level-1/disguise-self.md), making it possible to become a tiny creature (small race + Reduce). As a tiny creature it is possible to go through even the smallest of passageways such as pipes or jumping through the bars of a fence, something even the small races can't do.
 - The incantations for Reduce are *Minimus* ("Smaller") and *Diminue* ("Diminish").

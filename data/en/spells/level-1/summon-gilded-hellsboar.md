@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Gilded Hellsboar
 
@@ -60,9 +60,9 @@ Spell flags
 | Armour Class | Armour Class | Armour Class | 15 | 15 | 15 |
 | Movement Speed | Movement Speed | Movement Speed | 12 m (40 ft) | 12 m (40 ft) | 12 m (40 ft) |
 
-- **[Rush](https://bg3.wiki/wiki/Rush_(Hellsboar)) (Action)**: Charge forward and attack all enemies and objects in the way.
+- **[Rush](../../features/actions/rush-hellsboar.md) (Action)**: Charge forward and attack all enemies and objects in the way.
 
-- **[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Gilded_Hellsboar)) (Action)**: Gore a target
+- **[Tusk Attack](../../features/actions/tusk-attack-gilded-hellsboar.md) (Action)**: Gore a target
 
 ## How to learn
 

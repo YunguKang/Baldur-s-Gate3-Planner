@@ -50,7 +50,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
@@ -73,7 +73,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Magic Missile](https://bg3.wiki/wiki/Scroll_of_Magic_Missile) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Magic Missile](../../items/consumables/scroll-of-magic-missile.md) to their spellbooks.
 
 ## Notes
 
@@ -91,4 +91,4 @@ Other ways to learn:
 
 ## Bugs
 
-- When using upcast Magic Missile against enemies with reactions that deal damage or impose saving throws on the caster (e.g., many [legendary actions](../../unsorted/legendary-actions.md) and the [Netherbrain's](../../creatures/the-netherbrain.md) [Retributive Brainquake](https://bg3.wiki/wiki/Retributive_Brainquake)), it's possible that not all of the missiles actually fire before the caster is interrupted, depending on the distance between the caster and the target. When standing in melee with such an enemy, as few as 2 missiles might fire, but because of the missiles' slow travel animation, a full volley of 8 or 9 missiles can be fired from max range.
+- When using upcast Magic Missile against enemies with reactions that deal damage or impose saving throws on the caster (e.g., many [legendary actions](../../features/honour-mode/legendary-actions.md) and the [Netherbrain's](../../creatures/the-netherbrain.md) [Retributive Brainquake](../../features/actions/retributive-brainquake.md)), it's possible that not all of the missiles actually fire before the caster is interrupted, depending on the distance between the caster and the target. When standing in melee with such an enemy, as few as 2 missiles might fire, but because of the missiles' slow travel animation, a full volley of 8 or 9 missiles can be fired from max range.

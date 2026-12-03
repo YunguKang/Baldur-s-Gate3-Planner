@@ -44,12 +44,12 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni)
-- [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva)
+- [Planar Ally: Djinni](planar-ally-djinni.md)
+- [Planar Ally: Deva](planar-ally-deva.md)
 - [Planar Ally: Cambion](planar-ally-cambion.md)
 
 ## How to learn
@@ -61,4 +61,4 @@ Classes:
 ## Notes
 
 - The [Cambion](planar-ally-cambion.md) version of this spell is also granted by the [Infernal Rapier](../../equipment/weapons/infernal-rapier.md).
-- The Deva version of this spell can also be learned by [wizards](https://bg3.wiki/wiki/Wizards), or used once, via the [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion); a single-use scroll that casts [Sights of the Seelie: Summon Deva](sights-of-the-seelie-summon-deva.md).
+- The Deva version of this spell can also be learned by [wizards](https://bg3.wiki/wiki/Wizards), or used once, via the [Scroll of Bestial Communion](../../items/consumables/scroll-of-bestial-communion.md); a single-use scroll that casts [Sights of the Seelie: Summon Deva](sights-of-the-seelie-summon-deva.md).

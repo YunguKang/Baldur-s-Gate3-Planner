@@ -24,15 +24,15 @@ properties:
 
 # Planar Ally: Djinni
 
-**Planar Ally: Djinni** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the Level 6 Conjuration Spell, [Planar Ally](https://bg3.wiki/wiki/Planar_Ally). It allows spellcasters to summon an Elemental for aid.
+**Planar Ally: Djinni** is a [level 6 conjuration spell](../spells.md). This spell is a variant of the Level 6 Conjuration Spell, [Planar Ally](planar-ally.md). It allows spellcasters to summon an Elemental for aid.
 
 ## Description
 
-Conjure a powerful djinni to fight alongside you. It can cast [Sweetplum Gales](https://bg3.wiki/wiki/Sweetplum_Gales), [Thunderwave](https://bg3.wiki/wiki/Thunderwave), and [Drunken Inhale](https://bg3.wiki/wiki/Drunken_Inhale).
+Conjure a powerful djinni to fight alongside you. It can cast [Sweetplum Gales](../../features/actions/sweetplum-gales.md), [Thunderwave](../level-1/thunderwave.md), and [Drunken Inhale](../level-1/drunken-inhale.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -47,31 +47,31 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Djinni
 
-| [STR](https://bg3.wiki/wiki/Strength) **21** (+5) | [DEX](https://bg3.wiki/wiki/Dexterity) **15** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **22** (+6) | [INT](https://bg3.wiki/wiki/Intelligence) **15** (+2) | [WIS](https://bg3.wiki/wiki/Wisdom) **16** (+3) | [CHA](https://bg3.wiki/wiki/Charisma) **20** (+5) |
+| [STR](../../core-rules/abilities/strength.md) **21** (+5) | [DEX](../../core-rules/abilities/dexterity.md) **15** (+2) | [CON](../../core-rules/abilities/constitution.md) **22** (+6) | [INT](../../core-rules/abilities/intelligence.md) **15** (+2) | [WIS](../../core-rules/abilities/wisdom.md) **16** (+3) | [CHA](../../core-rules/abilities/charisma.md) **20** (+5) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 161 | 161 | 161 |
 | Armour Class | Armour Class | Armour Class | 19 | 19 | 19 |
 
-- **[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action)**: Make a melee attack with your equipped weapon.
+- **[Main Hand Attack](../../features/actions/main-hand-attack.md) (Action)**: Make a melee attack with your equipped weapon.
 
-- **[Drunken Inhale](https://bg3.wiki/wiki/Drunken_Inhale) (Action)**: Compel foes toward you with an intoxicating wind that makes them [Drunk](https://bg3.wiki/wiki/Drunk).
+- **[Drunken Inhale](../level-1/drunken-inhale.md) (Action)**: Compel foes toward you with an intoxicating wind that makes them [Drunk](../../conditions/drunk.md).
 
-- **[Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Shifting Winds](../../features/actions/shifting-winds.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Sweetplum Gales](https://bg3.wiki/wiki/Sweetplum_Gales) (Action)**: Coalesce the air in a fragrant but vicious whirlwind that [Restrains](https://bg3.wiki/wiki/Restrained_(condition)) those within.
+- **[Sweetplum Gales](../../features/actions/sweetplum-gales.md) (Action)**: Coalesce the air in a fragrant but vicious whirlwind that [Restrains](../../conditions/restrained.md) those within.
 
-- **[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action)**: Cast as a level 4 spell at will.
+- **[Thunderwave](../level-1/thunderwave.md) (Action)**: Cast as a level 4 spell at will.
 
 ## How to learn
 
-This spell is a variation of:<br>[Planar Ally](https://bg3.wiki/wiki/Planar_Ally)
+This spell is a variation of:<br>[Planar Ally](planar-ally.md)
 
 ## Notes
 
-- The Djinni excels at area control - [Thunderwave](https://bg3.wiki/wiki/Thunderwave) can push enemies away and [Sweetplum Gales](https://bg3.wiki/wiki/Sweetplum_Gales) can rob enemies of their movement.
-- Djinni do not have [Fly](https://bg3.wiki/wiki/Fly_(class_action)) or [Jump](https://bg3.wiki/wiki/Jump). This can result in them being left behind if the party jumps gaps or cliffs; one must manually have them use [Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds) in such circumstances to have them stay with the party.
+- The Djinni excels at area control - [Thunderwave](../level-1/thunderwave.md) can push enemies away and [Sweetplum Gales](../../features/actions/sweetplum-gales.md) can rob enemies of their movement.
+- Djinni do not have [Fly](../../features/actions/fly-class-action.md) or [Jump](../../features/actions/jump.md). This can result in them being left behind if the party jumps gaps or cliffs; one must manually have them use [Shifting Winds](../../features/actions/shifting-winds.md) in such circumstances to have them stay with the party.

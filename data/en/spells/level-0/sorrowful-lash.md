@@ -55,7 +55,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
@@ -67,5 +67,5 @@ Granted by items:
 
 - Sorrowful Lash is a [cantrip](../lists/list-of-cantrips.md), rather than a [weapon action](https://bg3.wiki/wiki/Weapon_action), so its attack roll and damage rely on a character's [item spellcasting ability](https://bg3.wiki/wiki/Item_spellcasting_ability), rather than Strength. This also means that it is usable by a character without [proficiency](../../core-rules/proficiency.md) with [glaives](../../equipment/other/glaives.md).
 - This is the only cantrip in the game whose damage includes the caster's *spellcasting ability modifier*. Usually, this is only possible through additional passives such as [Agonising Blast](../../features/passive/agonising-blast.md) or [Gregarious Caster](../../features/passive/gregarious-caster.md).
-- Despite having a range of 9 m (30 ft), this cantrip actually uses a melee spell attack roll. This means the caster does not suffer [Disadvantage](../../core-rules/advantage.md) when [attacking at close range](https://bg3.wiki/wiki/Target_is_too_close) or [Threatened](../../conditions/threatened.md). It can also trigger features that activate on melee attacks, both from the caster (e.g., [Touch of Death](https://bg3.wiki/wiki/Touch_of_Death)) and the enemy (e.g., [Shield Blow](https://bg3.wiki/wiki/Shield_Blow)).
+- Despite having a range of 9 m (30 ft), this cantrip actually uses a melee spell attack roll. This means the caster does not suffer [Disadvantage](../../core-rules/advantage.md) when [attacking at close range](https://bg3.wiki/wiki/Target_is_too_close) or [Threatened](../../conditions/threatened.md). It can also trigger features that activate on melee attacks, both from the caster (e.g., [Touch of Death](../../features/actions/touch-of-death.md)) and the enemy (e.g., [Shield Blow](../../features/actions/shield-blow.md)).
 - The incantation for Sorrowful Lash is the same as for [Thorn Whip](thorn-whip.md): *Fragilo*, Latin for "brittle" or "frail".

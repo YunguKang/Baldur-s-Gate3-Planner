@@ -23,17 +23,17 @@ properties:
 
 # Conjure Elemental: Fire Myrmidon
 
-> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](https://bg3.wiki/wiki/Conjure_Elemental_(disambiguation)).
+> This article is about a specific variant of Conjure Elemental. For other uses, see [Conjure Elemental (disambiguation)](../../disambiguation/conjure-elemental-disambiguation.md).
 
-**Conjure Elemental: Fire Myrmidon** is a [level 6 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) that allows spellcasters to summon a [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon).
+**Conjure Elemental: Fire Myrmidon** is a [level 6 conjuration spell](../spells.md). This spell is a variant of [Conjure Elemental](../level-5/conjure-elemental.md) that allows spellcasters to summon a [Fire Myrmidon](../../creatures/fire-myrmidon.md).
 
 ## Description
 
-The myrmidon can cast [Scorching Strike](https://bg3.wiki/wiki/Scorching_Strike), [Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon%27s_Immolation), and [Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe).
+The myrmidon can cast [Scorching Strike](../../features/actions/scorching-strike.md), [Myrmidon's Immolation](../../features/actions/myrmidons-immolation.md), and [Cinderous Swipe](../../features/actions/cinderous-swipe.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -48,31 +48,31 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Fire Myrmidon
 
-| [STR](https://bg3.wiki/wiki/Strength) **13** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **9** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **13** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **9** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 123 | 123 | 123 |
 | Armour Class | Armour Class | Armour Class | 18 | 18 | 18 |
 | Size | Size | Size | Small | Small | Small |
 
-- **[Scorching Strike](https://bg3.wiki/wiki/Scorching_Strike) (Action)**: Lash out with a blazing strike and possibly [Burn](https://bg3.wiki/wiki/Burning_(Condition)) your target.
+- **[Scorching Strike](../../features/actions/scorching-strike.md) (Action)**: Lash out with a blazing strike and possibly [Burn](../../conditions/burning.md) your target.
 
-- **[Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe) (Action)**: Create a blooming cone of fire as you swipe at a foe.
+- **[Cinderous Swipe](../../features/actions/cinderous-swipe.md) (Action)**: Create a blooming cone of fire as you swipe at a foe.
 
-- **[Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon%27s_Immolation) (Action)**: Ignite with incandescent, primordial flames that [Hasten](https://bg3.wiki/wiki/Hastened_(condition)) you.
+- **[Myrmidon's Immolation](../../features/actions/myrmidons-immolation.md) (Action)**: Ignite with incandescent, primordial flames that [Hasten](../../conditions/hastened-condition.md) you.
 
-- **[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
+- **[Elemental Warp](../../features/actions/elemental-warp.md) (Bonus Action)**: Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental)
+This spell is a variation of:<br>[Conjure Elemental](../level-5/conjure-elemental.md)
 
 ## Notes
 
-- This spell is cast by upcasting [Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) to a 6th level spell slot.
+- This spell is cast by upcasting [Conjure Elemental](../level-5/conjure-elemental.md) to a 6th level spell slot.

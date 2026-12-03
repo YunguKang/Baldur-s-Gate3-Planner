@@ -61,15 +61,15 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam)
+- [Move Moonbeam](move-moonbeam.md)
 
 ## Area: Moonbeam
 
-**[Moonbeam](https://bg3.wiki/wiki/Moonbeam_(area))**Duration: 10 turnsAoE: 1 m (3 ft) Radius Type: [Summoned](../../core-rules/areas.md) Condition: Moonbeam (aura) **[Moonbeam](https://bg3.wiki/wiki/Moonbeam_(aura))**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](../../core-rules/damage-types/radiant.md). On a successful save, targets still take half damage.
+**[Moonbeam](../areas/moonbeam-area.md)**Duration: 10 turnsAoE: 1 m (3 ft) Radius Type: [Summoned](../../core-rules/areas.md) Condition: Moonbeam (aura) **[Moonbeam](../../conditions/moonbeam-aura.md)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Ghostly flames engulf any creature that enters this silvery light or starts its turn inside the light. They deal 2d10 [Radiant](../../core-rules/damage-types/radiant.md). On a successful save, targets still take half damage.
 
 ## How to learn
 
@@ -84,16 +84,16 @@ Granted by items:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Moonbeam](https://bg3.wiki/wiki/Scroll_of_Moonbeam) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Moonbeam](../../items/consumables/scroll-of-moonbeam.md) has been entirely removed from the game.
 
 ## Notes
 
 - The Moonbeam is considered a summoned entity, separate from the caster. This has the following implications:
-  - Casting Moonbeam or [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam) does not break [Sanctuary](../level-1/sanctuary.md), even if damage is successfully dealt.
+  - Casting Moonbeam or [Move Moonbeam](move-moonbeam.md) does not break [Sanctuary](../level-1/sanctuary.md), even if damage is successfully dealt.
   - [Radiant Retort](https://bg3.wiki/wiki/Radiant_Retort) targets the beam itself, leaving the caster unharmed; as the Moonbeam does not actually have hit points, it will not be damaged either.
-  - Passives like [Radiating Orb Gloves](https://bg3.wiki/wiki/Radiating_Orb_Gloves) and [Radiating Shockwave](../../features/passive/radiating-shockwave.md) are not triggered by Moonbeam.
+  - Passives like [Radiating Orb Gloves](../../features/passive/radiating-orb-gloves.md) and [Radiating Shockwave](../../features/passive/radiating-shockwave.md) are not triggered by Moonbeam.
 - Since Patch 6, casting Moonbeam on a blighted area in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md) leads to the caster losing [Concentration](../../core-rules/concentration.md) over the spell and dispelling it, but damage is still done.
-- [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam) is a "granted" spell. *Granted* spells are issued to the caster after casting the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, [Move Moonbeam](https://bg3.wiki/wiki/Move_Moonbeam)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Moonbeam. In this case, it may result in an unexpectedly low spell save DC.
+- [Move Moonbeam](move-moonbeam.md) is a "granted" spell. *Granted* spells are issued to the caster after casting the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. Granted spells such as this are not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell is cast when multiclassing, subsequent recasts (in this case, [Move Moonbeam](move-moonbeam.md)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Moonbeam. In this case, it may result in an unexpectedly low spell save DC.
 - The incantation for Moonbeam is **Ex Textura**, Latin for *"From the weave"*.
 
 ## Bugs

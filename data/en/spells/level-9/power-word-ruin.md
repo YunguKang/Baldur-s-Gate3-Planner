@@ -51,10 +51,10 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Other ways to learn:
 
-- Only [Gale](https://bg3.wiki/wiki/Gale) can have this spell during certain outcomes in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+- Only [Gale](../../creatures/gale.md) can have this spell during certain outcomes in the [Epilogue](../../quests/acts/epilogue.md).

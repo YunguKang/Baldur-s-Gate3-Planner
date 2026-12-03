@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [Invisible](https://bg3.wiki/wiki/Invisible_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [Stealth](https://bg3.wiki/wiki/Stealth_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [Invisible](../technical/invisible-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [Stealth](../technical/stealth-spell-flag.md)
 
 ## Area: Darkness
 
@@ -78,11 +78,11 @@ Races:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Darkness](https://bg3.wiki/wiki/Scroll_of_Darkness) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 2 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Darkness](../../items/consumables/scroll-of-darkness.md) to their spellbooks.
 
 ## Notes
 
 - The racial version of this spell granted to [drow](../../races/drow.md), [drow half-elves](../../races/half-elf.md), and [Asmodeus tieflings](../../races/tiefling.md) can only be cast once per [long rest](../../core-rules/resting.md).
-- Effects that grant sight in magical darkness, such as the warlock's [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Devil's Sight](../../features/passive/devils-sight.md), the [Eversight Ring](../../equipment/rings/eversight-ring.md) from [Act Two](../../quests/acts/act-two.md), [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md) from Act Two, the [Steelwatcher Helmet](../../equipment/headwear/steelwatcher-helmet.md) from Act Three, [Eyes of the Dark](https://bg3.wiki/wiki/Eyes_of_the_Dark_(condition)), and [Born into Darkness](https://bg3.wiki/wiki/Born_into_Darkness), allow ranged attacks into and out of this spell's area.
+- Effects that grant sight in magical darkness, such as the warlock's [Eldritch Invocation](../../features/other/eldritch-invocation.md) [Devil's Sight](../../features/passive/devils-sight.md), the [Eversight Ring](../../equipment/rings/eversight-ring.md) from [Act Two](../../quests/acts/act-two.md), [Shar's Spear of Evening](../../equipment/weapons/shars-spear-of-evening.md) from Act Two, the [Steelwatcher Helmet](../../equipment/headwear/steelwatcher-helmet.md) from Act Three, [Eyes of the Dark](../../conditions/eyes-of-the-dark-condition.md), and [Born into Darkness](../../features/passive/born-into-darkness.md), allow ranged attacks into and out of this spell's area.
 - Ranged attacks made from the spell's area have [Advantage](../../core-rules/advantage.md) with the tag "Attacking from shadows", provided that the target does not have [Darkvision](../../features/passive/darkvision.md) or the attacker is outside its range. This effect is in spite of Darkvision not allowing attacks into or seeing in [Darkness](../../core-rules/surfaces/darkness-cloud.md).
 - The incantation for Darkness is *"Umbra"*, Latin for "Shadow" or "Shade".

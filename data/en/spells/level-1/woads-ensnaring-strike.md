@@ -27,20 +27,20 @@ properties:
 
 # Woad's Ensnaring Strike
 
-> See also: [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike)
+> See also: [Ensnaring Strike](ensnaring-strike.md)
 
-**Woad's Ensnaring Strike** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell allows the wielder of [Wood Woad Shield](https://bg3.wiki/wiki/Wood_Woad_Shield) to bash a target with their shield and possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) it.
+**Woad's Ensnaring Strike** is a [level 1 conjuration spell](../spells.md). This spell allows the wielder of [Wood Woad Shield](../../equipment/shields/wood-woad-shield.md) to bash a target with their shield and possibly [Ensnare](../../conditions/ensnared-ensnaring-strike.md) it.
 
 ## Description
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../../conditions/ensnared-ensnaring-strike.md) your target.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) ([Strength](https://bg3.wiki/wiki/Strength) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to negate)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) ([Strength](../../core-rules/abilities/strength.md) [Saving Throw](../../core-rules/saving-throws.md) to negate)
 - **Details**
-  - [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+  - [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
   - Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -55,26 +55,26 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Ensnared (Ensnaring Strike)
 
-**[Ensnared](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike))**
+**[Ensnared](../../conditions/ensnared-ensnaring-strike.md)**
 
 Duration: 3 turns
 
-[STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Cannot move and takes 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn.
-- [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against the creature have [Advantage](https://bg3.wiki/wiki/Advantage), while the creature's Attack Rolls and [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- Remove when [Helped](https://bg3.wiki/wiki/Help).
+- Cannot move and takes 1d6 [Piercing](../../core-rules/damage-types/piercing.md) damage per turn.
+- [Attack Rolls](../../core-rules/attacks.md) against the creature have [Advantage](../../core-rules/advantage.md), while the creature's Attack Rolls and [Dexterity](../../core-rules/abilities/dexterity.md) [Saving Throws](../../core-rules/saving-throws.md) have [Disadvantage](../../core-rules/advantage.md).
+- Remove when [Helped](../../features/actions/help.md).
 
 ## How to learn
 
 Granted by items:
 
-- [Wood Woad Shield](https://bg3.wiki/wiki/Wood_Woad_Shield) (Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest))
+- [Wood Woad Shield](../../equipment/shields/wood-woad-shield.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
-- Compared to the normal [Ensnaring Strike (Melee)](https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)), this spell only costs a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action), does not require concentration, does not involve an [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), and only lasts 3 turns.
+- Compared to the normal [Ensnaring Strike (Melee)](ensnaring-strike-melee.md), this spell only costs a [Bonus Action](../../core-rules/resources.md), does not require concentration, does not involve an [Attack Roll](../../core-rules/attacks.md), and only lasts 3 turns.

@@ -26,19 +26,19 @@ properties:
 
 # Find Familiar: Raven
 
-**Find Familiar: Raven** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) that summons a small raven.
+**Find Familiar: Raven** is a [level 1 conjuration spell](../spells.md). This spell is a variant of the spell [Find Familiar](find-familiar.md) that summons a small raven.
 
 ## Description
 
-Summon a raven familiar that can [Blind](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar)) enemies with its beak.
+Summon a raven familiar that can [Blind](../../features/actions/rend-vision-raven-familiar.md) enemies with its beak.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -52,22 +52,22 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Quothe
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **14** (+2) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **12** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **6** (-2) |
+| [STR](../../core-rules/abilities/strength.md) **2** (-4) | [DEX](../../core-rules/abilities/dexterity.md) **14** (+2) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **12** (+1) | [CHA](../../core-rules/abilities/charisma.md) **6** (-2) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
 | Armour Class | Armour Class | Armour Class | 12 | 12 | 12 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Raven_Familiar)) (Action)**: Peck at a target.
+- **[Beak Attack](../../features/actions/beak-attack-raven-familiar.md) (Action)**: Peck at a target.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar)) (Action)**: Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded_(Condition)) it.
+- **[Rend Vision](../../features/actions/rend-vision-raven-familiar.md) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## How to learn
 
-This spell is a variation of:<br>[Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+This spell is a variation of:<br>[Find Familiar](find-familiar.md)

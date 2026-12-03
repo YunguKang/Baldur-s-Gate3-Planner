@@ -27,18 +27,18 @@ properties:
 
 # Withering Theft
 
-**Withering Theft** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to siphon the life force of their target. It cannot be learned by party members.
+**Withering Theft** is a [level 4 necromancy spell](../spells.md). This spell allows spellcasters to siphon the life force of their target. It cannot be learned by party members.
 
 ## Description
 
-Rob a creature of its life force and gain 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Rob a creature of its life force and gain 20 [temporary hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 2~16**: 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 2~16**: 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -53,21 +53,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Withering Life Force
 
-**[Withering Life Force](https://bg3.wiki/wiki/Withering_Life_Force)**
+**[Withering Life Force](../../conditions/withering-life-force.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Stole a creature's life force and gained 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+- Stole a creature's life force and gained 20 [temporary hit points](../../core-rules/hit-points.md).
 - Reconstituted Arcanists can hand their Withering Life Force to other creatures.
 
 ## How to learn
 
-Used by creatures: [Reconstituted Arcanist](https://bg3.wiki/wiki/Reconstituted_Arcanist)
+Used by creatures: [Reconstituted Arcanist](../../creatures/reconstituted-arcanist.md)
 
 ## Notes
 
-- Cannot be used against [Undead](https://bg3.wiki/wiki/Undead) or [Construct](https://bg3.wiki/wiki/Construct) type creatures.
+- Cannot be used against [Undead](../../races/undead.md) or [Construct](../../creatures/construct.md) type creatures.

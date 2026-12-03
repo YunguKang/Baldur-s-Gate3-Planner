@@ -56,11 +56,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Sleet Storm
 
-**[Sleet Storm](https://bg3.wiki/wiki/Sleet_Storm_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius A magical storm of snow, hail, and rain. Type: [Summoned](../../core-rules/areas.md)
+**[Sleet Storm](../areas/sleet-storm-area.md)**Duration: 10 turnsAoE: 9 m (30 ft) Radius A magical storm of snow, hail, and rain. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
@@ -72,11 +72,11 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Sleet Storm](https://bg3.wiki/wiki/Scroll_of_Sleet_Storm) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Sleet Storm](../../items/consumables/scroll-of-sleet-storm.md) to their spellbooks.
 
 ## Notes
 
 - Any [Fire](../../core-rules/damage-types/fire.md) damage dealt to creatures on the surface melts the [Ice](../../core-rules/surfaces/ice.md) into [Water](../../core-rules/surfaces/water-surface.md). If the caster continues to concentrate, the ice surface forms again after the caster's turn and before the turn of the following creature in turn order.
 - The DC of the saving throw to break Concentration uses the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Sleet Storm.
 - The incantation for Sleet Storm is **Impero Tibi**, Latin for *"I command you"*.
-- Casting Sleet Storm does not break [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)).
+- Casting Sleet Storm does not break [Sanctuary](../../conditions/sanctuary-condition.md).

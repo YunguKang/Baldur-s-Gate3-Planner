@@ -37,11 +37,11 @@ This is a list of all second level spells in *Baldur's Gate 3*.
 | [Aid](../level-2/aid.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
 | [Arcane Lock](../level-2/arcane-lock.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
 | [Barkskin](../level-2/barkskin.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Bear's Endurance](https://bg3.wiki/wiki/Bear's_Endurance) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Bear's Endurance](../level-2/bears-endurance.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Blindness](../level-2/blindness.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Blur](../level-2/blur.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
-| [Branding Smite (Melee)](https://bg3.wiki/wiki/Branding_Smite_(Melee)) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](../../core-rules/damage-types/radiant.md) |
-| [Branding Smite (Ranged)](https://bg3.wiki/wiki/Branding_Smite_(Ranged)) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Branding Smite (Melee)](../level-2/branding-smite-melee.md) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Branding Smite (Ranged)](../level-2/branding-smite-ranged.md) | 2 |  | Action + Bonus Action + Level 2 Spell Slot | 10 turns | Weapon Range | - | Normal weapon damage<br>2d6 [Radiant](../../core-rules/damage-types/radiant.md) |
 | [Bull's Strength](../level-2/bulls-strength.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Calm Emotions](../level-2/calm-emotions.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | - | - |
 | [Cat's Grace](../level-2/cats-grace.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
@@ -50,12 +50,12 @@ This is a list of all second level spells in *Baldur's Gate 3*.
 | [Darkness](../level-2/darkness.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
 | [Darkvision (spell)](../level-2/darkvision-spell.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Detect Thoughts](../level-2/detect-thoughts.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self | - | - |
-| [Eagle's Splendour](https://bg3.wiki/wiki/Eagle's_Splendour) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Eagle's Splendour](../level-2/eagles-splendour.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Enlarge](../level-2/enlarge.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
 | [Enthrall](../level-2/enthrall.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 6 m (20 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Flame Blade](../level-2/flame-blade.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | Self | - | - |
 | [Flaming Sphere](../level-2/flaming-sphere.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 2 m (7 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 2d6 [Fire](../../core-rules/damage-types/fire.md) |
-| [Fox's Cunning](https://bg3.wiki/wiki/Fox's_Cunning) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Fox's Cunning](../level-2/foxs-cunning.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Gust of Wind](../level-2/gust-of-wind.md) | 2 |  | Action + Level 2 Spell Slot | 1 turn | Self<br> 12 m (40 ft) Line | [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Heat Metal](../level-2/heat-metal.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 2d8 [Fire](../../core-rules/damage-types/fire.md) |
 | [Hold Person](../level-2/hold-person.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
@@ -67,25 +67,25 @@ This is a list of all second level spells in *Baldur's Gate 3*.
 | [Mirror Image](../level-2/mirror-image.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | Self | - | - |
 | [Misty Step](../level-2/misty-step.md) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
 | [Moonbeam](../level-2/moonbeam.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 1 m (3 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 2d10 [Radiant](../../core-rules/damage-types/radiant.md) |
-| [Owl's Wisdom](https://bg3.wiki/wiki/Owl's_Wisdom) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
+| [Owl's Wisdom](../level-2/owls-wisdom.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Pass Without Trace](../level-2/pass-without-trace.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | - | - |
 | [Phantasmal Force](../level-2/phantasmal-force.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [INT](../../core-rules/abilities/intelligence.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Prayer of Healing](../level-2/prayer-of-healing.md) | 2 |  | Action + Level 2 Spell Slot | - | Self<br> 9 m (30 ft) Radius | - | 2d8 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
 | [Protection from Poison](../level-2/protection-from-poison.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Ray of Enfeeblement](../level-2/ray-of-enfeeblement.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | - |
-| [Reduce](https://bg3.wiki/wiki/Reduce) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 9 m (30 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Reduce](../level-2/reduce.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 9 m (30 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Scorching Ray](../level-2/scorching-ray.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | 2d6 [Fire](../../core-rules/damage-types/fire.md)<br>2d6 [Fire](../../core-rules/damage-types/fire.md)<br>2d6 [Fire](../../core-rules/damage-types/fire.md) |
 | [See Invisibility](../level-2/see-invisibility.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | Self<br> 9 m (30 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Shadow Blade](../level-2/shadow-blade.md) | 2 |  | Bonus Action + Level 2 Spell Slot | Until long rest | Self | - | 2d8 + [Strength or Dexterity modifier](../../equipment/weapon-properties/finesse.md) [Psychic](../../core-rules/damage-types/psychic.md) |
 | [Shatter](../level-2/shatter.md) | 2 |  | Action + Level 2 Spell Slot | - | 18 m (60 ft)<br> 3 m (10 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 3d8 [Thunder](../../core-rules/damage-types/thunder.md) |
 | [Silence](../level-2/silence.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | - |
 | [Spike Growth](../level-2/spike-growth.md) | 2 |  | Action + Level 2 Spell Slot | 100 turns | 18 m (60 ft) | - | 2d4 [Piercing](../../core-rules/damage-types/piercing.md) |
-| [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
-| [Spiritual Weapon: Greatsword](https://bg3.wiki/wiki/Spiritual_Weapon:_Greatsword) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
-| [Spiritual Weapon: Halberd](https://bg3.wiki/wiki/Spiritual_Weapon:_Halberd) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
-| [Spiritual Weapon: Maul](https://bg3.wiki/wiki/Spiritual_Weapon:_Maul) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
-| [Spiritual Weapon: Spear](https://bg3.wiki/wiki/Spiritual_Weapon:_Spear) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
-| [Spiritual Weapon: Trident](https://bg3.wiki/wiki/Spiritual_Weapon:_Trident) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
+| [Spiritual Weapon: Greataxe](../level-2/spiritual-weapon-greataxe.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
+| [Spiritual Weapon: Greatsword](../level-2/spiritual-weapon-greatsword.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
+| [Spiritual Weapon: Halberd](../level-2/spiritual-weapon-halberd.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
+| [Spiritual Weapon: Maul](../level-2/spiritual-weapon-maul.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
+| [Spiritual Weapon: Spear](../level-2/spiritual-weapon-spear.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
+| [Spiritual Weapon: Trident](../level-2/spiritual-weapon-trident.md) | 2 |  | Bonus Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 1d8 + 1 + [Spellcasting modifier](../spells.md) [Force](../../core-rules/damage-types/force.md) |
 | [Warding Bond](../level-2/warding-bond.md) | 2 |  | Action + Level 2 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Web](../level-2/web.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft)<br> 4 m (13 ft) Radius | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | - |
 
@@ -98,18 +98,18 @@ This is a list of all second level spells in *Baldur's Gate 3*.
 | [Protection from Missiles](../level-2/protection-from-missiles.md) | 2 |  | Action | 10 turns | Self | - | - |
 | [Sethan: Reduce](../level-2/sethan-reduce.md) | 2 |  | Action | 5 turns | 9 m (30 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Shar's Darkness](../level-2/shars-darkness.md) | 2 |  | Action | 10 turns | 18 m (60 ft) | - | - |
-| [Umberlee's Praise](https://bg3.wiki/wiki/Umberlee's_Praise) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Umberlee's Praise](../level-2/umberlees-praise.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Whossa Large Fellow?](../level-2/whossa-large-fellow.md) | 2 |  | Action | 10 turns | Self | - | - |
 
 ## Non-player character only
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Ethel's Ray of Sickness](https://bg3.wiki/wiki/Ethel's_Ray_of_Sickness) | 2 |  | Action | 2 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 3d8 [Poison](../../core-rules/damage-types/poison.md) |
-| [Fleeting Dream](https://bg3.wiki/wiki/Fleeting_Dream) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
-| [Lump's Command](https://bg3.wiki/wiki/Lump's_Command) | 2 |  | Bonus Action | 2 turns | 8 m (27 ft) | - | - |
-| [Lunar Flare](https://bg3.wiki/wiki/Lunar_Flare) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | - | 5d6 [Radiant](../../core-rules/damage-types/radiant.md) |
-| [Murderous Cloud of Daggers](https://bg3.wiki/wiki/Murderous_Cloud_of_Daggers) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 6d4 [Piercing](../../core-rules/damage-types/piercing.md) |
-| [Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) | 2 |  | Action | - | 18 m (60 ft) | - | 3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md) |
-| [Reduce (duergar)](https://bg3.wiki/wiki/Reduce_(duergar)) | 2 |  | Action | 3 turns | Self | - | - |
-| [Wicked Coercion](https://bg3.wiki/wiki/Wicked_Coercion) | 2 |  | Action + Level 2 Spell Slot | 4 turns | 16 m (53 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Ethel's Ray of Sickness](../level-2/ethels-ray-of-sickness.md) | 2 |  | Action | 2 turns | 18 m (60 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 3d8 [Poison](../../core-rules/damage-types/poison.md) |
+| [Fleeting Dream](../level-2/fleeting-dream.md) | 2 |  | Bonus Action + Level 2 Spell Slot | - | 18 m (60 ft) | - | - |
+| [Lump's Command](../level-2/lumps-command.md) | 2 |  | Bonus Action | 2 turns | 8 m (27 ft) | - | - |
+| [Lunar Flare](../level-2/lunar-flare.md) | 2 |  | Action + Level 2 Spell Slot | 3 turns | 18 m (60 ft) | - | 5d6 [Radiant](../../core-rules/damage-types/radiant.md) |
+| [Murderous Cloud of Daggers](../level-2/murderous-cloud-of-daggers.md) | 2 |  | Action + Level 2 Spell Slot | 10 turns | 18 m (60 ft) | - | 6d4 [Piercing](../../core-rules/damage-types/piercing.md) |
+| [Rays of Fire](../level-2/rays-of-fire.md) | 2 |  | Action | - | 18 m (60 ft) | - | 3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md)<br>3d6 [Fire](../../core-rules/damage-types/fire.md) |
+| [Reduce (duergar)](../level-2/reduce-duergar.md) | 2 |  | Action | 3 turns | Self | - | - |
+| [Wicked Coercion](../level-2/wicked-coercion.md) | 2 |  | Action + Level 2 Spell Slot | 4 turns | 16 m (53 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 2d4 [Psychic](../../core-rules/damage-types/psychic.md) |

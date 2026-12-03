@@ -28,23 +28,23 @@ properties:
 
 # Legacy of Cania: Burning Hands
 
-> See also: [Burning Hands](https://bg3.wiki/wiki/Burning_Hands)
+> See also: [Burning Hands](burning-hands.md)
 
-**Legacy of Cania: Burning Hands** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It is a unique variant of [Burning Hands](https://bg3.wiki/wiki/Burning_Hands) available to [Mephistopheles tieflings](https://bg3.wiki/wiki/Mephistopheles_tiefling) starting at level 3.
+**Legacy of Cania: Burning Hands** is a [level 1 evocation spell](../spells.md). It is a unique variant of [Burning Hands](burning-hands.md) available to [Mephistopheles tieflings](https://bg3.wiki/wiki/Mephistopheles_tiefling) starting at level 3.
 
 ## Description
 
-Each flammable target is hit with 4d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 4d6 [Fire](../../core-rules/damage-types/fire.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 4~24**: 4d6 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 4~24**: 4d6 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC)) (On Save: Targets still take half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) (On Save: Targets still take half damage.)
   - Range: Self
   - AoE: 5 m (17 ft) Cone
-  - Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+  - Recharge: [Long rest](../../core-rules/resting.md)
 
 ## At higher levels
 
@@ -58,12 +58,12 @@ UID
 
 Spell flags
 
-[CanAreaDamageEvade](https://bg3.wiki/wiki/CanAreaDamageEvade_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[CanAreaDamageEvade](../technical/canareadamageevade-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
 Races:
 
-- Character level 3: [Mephistopheles Tiefling](https://bg3.wiki/wiki/Mephistopheles_Tiefling)
+- Character level 3: [Mephistopheles Tiefling](../../races/tiefling.md)
 
 (*Character level* is the sum of all class levels for a multi-classed character.)

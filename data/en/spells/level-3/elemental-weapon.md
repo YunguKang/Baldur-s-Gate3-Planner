@@ -54,15 +54,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Elemental Weapon: Acid](https://bg3.wiki/wiki/Elemental_Weapon:_Acid)
-- [Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold)
-- [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire)
-- [Elemental Weapon: Lightning](https://bg3.wiki/wiki/Elemental_Weapon:_Lightning)
-- [Elemental Weapon: Thunder](https://bg3.wiki/wiki/Elemental_Weapon:_Thunder)
+- [Elemental Weapon: Acid](elemental-weapon-acid.md)
+- [Elemental Weapon: Cold](elemental-weapon-cold.md)
+- [Elemental Weapon: Fire](elemental-weapon-fire.md)
+- [Elemental Weapon: Lightning](elemental-weapon-lightning.md)
+- [Elemental Weapon: Thunder](elemental-weapon-thunder.md)
 
 ## How to learn
 

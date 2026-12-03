@@ -59,11 +59,11 @@ UIDs
 
 Spell flags
 
-AbortOnSecondarySpellRollFail, AbortOnSpellRollFail, [AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), CombatLogSetSingleLineRoll, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnoreVisionBlock](https://bg3.wiki/wiki/IgnoreVisionBlock_(spell_flag)), InventorySelection, [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+AbortOnSecondarySpellRollFail, AbortOnSpellRollFail, [AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), CombatLogSetSingleLineRoll, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnoreVisionBlock](../technical/ignorevisionblock-spell-flag.md), InventorySelection, [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Condition: Telekinesis
 
-**[Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition))**
+**[Telekinesis](../../conditions/telekinesis-condition.md)**
 
 Duration: 10 turns
 
@@ -79,19 +79,19 @@ Classes:
 
 Granted by items:
 
-- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Hr'a'cknir Bracers](../../equipment/handwear/hracknir-bracers.md) (Recharge: [Short rest](../../core-rules/resting.md))
 - [Tressym Collar](../../equipment/amulets/tressym-collar.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Telekinesis](https://bg3.wiki/wiki/Scroll_of_Telekinesis) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Telekinesis](../../items/consumables/scroll-of-telekinesis.md) to their spellbooks.
 
 ## Notes
 
 - Bodies or objects that cannot be looted or picked up because they have landed in chasms can sometimes be retrieved using telekinesis.
-- If the target is a creature who succeeds their initial save, the caster does not get the [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition)) condition and thus, cannot recast this spell. This can be avoided by targeting an item with the initial cast, guaranteeing the Telekinesis condition and recast spell, and then targeting a creature on subsequent casts with the recast spell.
+- If the target is a creature who succeeds their initial save, the caster does not get the [Telekinesis](../../conditions/telekinesis-condition.md) condition and thus, cannot recast this spell. This can be avoided by targeting an item with the initial cast, guaranteeing the Telekinesis condition and recast spell, and then targeting a creature on subsequent casts with the recast spell.
   - Creatures succeeding a saving throw against the recast spell do not prematurely end the Telekinesis condition.
-- [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition)) is considered a "granted" condition not unlike that of a "granted" spell. *Granted* spells are issued to the caster after using the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. This condition is not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell (or, in this case, a granted condition) is used when multiclassing, subsequent re-uses (in this case, [Telekinesis](https://bg3.wiki/wiki/Telekinesis_(condition))) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Telekinesis. In the case of this condition, it may result in an unexpectedly low spell save DC.
+- [Telekinesis](../../conditions/telekinesis-condition.md) is considered a "granted" condition not unlike that of a "granted" spell. *Granted* spells are issued to the caster after using the original, and can be recast without spending another spell slot as long as [Concentration](../../core-rules/concentration.md) is not broken. This condition is not directly tied to the casters' repertoire of known spells (i.e., their spellbook icon in the game). Therefore, if a granted spell (or, in this case, a granted condition) is used when multiclassing, subsequent re-uses (in this case, [Telekinesis](../../conditions/telekinesis-condition.md)) use the spellcasting modifier of the most recently acquired spellcasting class rather than the spellcasting modifier that was used for the initial casting of Telekinesis. In the case of this condition, it may result in an unexpectedly low spell save DC.
 
 ## Bugs
 

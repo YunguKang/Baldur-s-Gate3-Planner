@@ -28,19 +28,19 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Umberlee's Praise** is a [level 2 enchantment spell](https://bg3.wiki/wiki/Spells). This spell charms everyone in a large area.
+**Umberlee's Praise** is a [level 2 enchantment spell](../spells.md). This spell charms everyone in a large area.
 
 ## Description
 
-Everyone around the caster is [Charmed](https://bg3.wiki/wiki/Charmed).
+Everyone around the caster is [Charmed](../../conditions/charmed.md).
 
 Whenever you successfully evade an attack, one of the duplicates disappears.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -55,17 +55,17 @@ UID
 
 ## Condition: Charmed
 
-**[Charmed](https://bg3.wiki/wiki/Charmed)**
+**[Charmed](../../conditions/charmed.md)**
 
 Duration: 10 turns
 
-- Cannot attack the spellcaster. The spellcaster has [Advantage](https://bg3.wiki/wiki/Advantage) on [Charisma](https://bg3.wiki/wiki/Charisma) [Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+- Cannot attack the spellcaster. The spellcaster has [Advantage](../../core-rules/advantage.md) on [Charisma](../../core-rules/abilities/charisma.md) [Checks](../../core-rules/abilities.md) in dialogue.
 
 ## How to learn
 
 Granted by items:
 
-- [The Bitch Queen's Blessing](https://bg3.wiki/wiki/The_Bitch_Queen%27s_Blessing)
+- [The Bitch Queen's Blessing](../../items/other/the-bitch-queens-blessing.md)
 
 ## Notes
 

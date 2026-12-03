@@ -29,7 +29,7 @@ properties:
 
 ## Description
 
-Gain [Dash](https://bg3.wiki/wiki/Dash_(condition)) immediately and as a bonus action on each of your turns until this spell ends.
+Gain [Dash](../../conditions/dash-condition.md) immediately and as a bonus action on each of your turns until this spell ends.
 
 ## Properties
 
@@ -50,15 +50,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action))
+- [Dash (bonus action)](../../features/actions/dash-bonus-action.md)
 
 ## Condition: Expeditious Retreat
 
-**[Expeditious Retreat](https://bg3.wiki/wiki/Expeditious_Retreat_(condition))**
+**[Expeditious Retreat](../../conditions/expeditious-retreat-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -79,10 +79,10 @@ Granted by features:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Expeditious Retreat](https://bg3.wiki/wiki/Scroll_of_Expeditious_Retreat) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Expeditious Retreat](../../items/consumables/scroll-of-expeditious-retreat.md) to their spellbooks.
 
 ## Bugs
 
 - Expeditious Retreat lacks the second-level of Dash-stacking functionality found on other Dash abilities.
-- Despite applying [Dash](https://bg3.wiki/wiki/Dash_(condition)) immediately, casting Expeditious Retreat will not trigger passives found on [Linebreaker Boots](../../equipment/footwear/linebreaker-boots.md), [The Speedy Lightfeet](../../equipment/footwear/the-speedy-lightfeet.md), [Fleetfingers](https://bg3.wiki/wiki/Fleetfingers), [Springstep Boots](../../equipment/footwear/springstep-boots.md), and [Boots of Arcane Bolstering](../../equipment/footwear/boots-of-arcane-bolstering.md). These passives are only triggered by actions with a specific `SpellCategory`.
-  - The subsequently granted [Dash (bonus action)](https://bg3.wiki/wiki/Dash_(bonus_action)) correctly triggers these passives.
+- Despite applying [Dash](../../conditions/dash-condition.md) immediately, casting Expeditious Retreat will not trigger passives found on [Linebreaker Boots](../../equipment/footwear/linebreaker-boots.md), [The Speedy Lightfeet](../../equipment/footwear/the-speedy-lightfeet.md), [Fleetfingers](../../equipment/handwear/fleetfingers.md), [Springstep Boots](../../equipment/footwear/springstep-boots.md), and [Boots of Arcane Bolstering](../../equipment/footwear/boots-of-arcane-bolstering.md). These passives are only triggered by actions with a specific `SpellCategory`.
+  - The subsequently granted [Dash (bonus action)](../../features/actions/dash-bonus-action.md) correctly triggers these passives.

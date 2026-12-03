@@ -29,7 +29,7 @@ properties:
 
 # Luminous Arrow
 
-**Luminous Arrow** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). It allows a [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars) druid using [Starry Form: Archer](https://bg3.wiki/wiki/Starry_Form:_Archer) to deal radiant damage to a target at a distance.
+**Luminous Arrow** is a [level 1 evocation spell](../spells.md). It allows a [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md) druid using [Starry Form: Archer](../../features/actions/starry-form-archer.md) to deal radiant damage to a target at a distance.
 
 ## Description
 
@@ -37,16 +37,16 @@ Shoot a luminous arrow at a target.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~8 + modifiers**: 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spells#Spellcasting_ability) [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~8 + modifiers**: 1d8 + [Spellcasting modifier](../spells.md) [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
   - Recharge: Per turn
 
 ## At higher levels
 
-At Level 10, [Twinkling Constellations](https://bg3.wiki/wiki/Twinkling_Constellations) increases the base damage to 2d8 [Radiant](https://bg3.wiki/wiki/Radiant).
+At Level 10, [Twinkling Constellations](../../features/passive/twinkling-constellations.md) increases the base damage to 2d8 [Radiant](../../core-rules/damage-types/radiant.md).
 
 ## Technical details
 
@@ -56,16 +56,16 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag)), [Temporary](https://bg3.wiki/wiki/Temporary_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md), [Temporary](../technical/temporary-spell-flag.md)
 
 ## How to learn
 
 Classes:
 
-- Class level 2: [Circle of the Stars](https://bg3.wiki/wiki/Circle_of_the_Stars)
+- Class level 2: [Circle of the Stars](../../classes/subclasses/circle-of-the-stars.md)
 
 ## Notes
 
-- When receiving this ability via Starry Form, this spell is not granted with [Wisdom](https://bg3.wiki/wiki/Wisdom) as its [spellcasting modifier](https://bg3.wiki/wiki/Spells#Spell_saves), and instead uses the spellcasting modifier of the most recently acquired spellcasting class.
-- Due to data inheritance from [Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt), Luminous Arrow is flagged as a level 1 [Evocation](https://bg3.wiki/wiki/Evocation) [Spell](https://bg3.wiki/wiki/Spells). This can lead to interactions with features such as [Tempestuous Magic](https://bg3.wiki/wiki/Tempestuous_Magic) and [Empowered Evocation](https://bg3.wiki/wiki/Empowered_Evocation), and leaves Luminous Arrow subject to being [Counterspelled](https://bg3.wiki/wiki/Counterspell).
-- The damage dealt by this attack is [non-magical](https://bg3.wiki/wiki/Resistances#Resistance), while the damage dealt by [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath) is magical.
+- When receiving this ability via Starry Form, this spell is not granted with [Wisdom](../../core-rules/abilities/wisdom.md) as its [spellcasting modifier](../spells.md), and instead uses the spellcasting modifier of the most recently acquired spellcasting class.
+- Due to data inheritance from [Guiding Bolt](guiding-bolt.md), Luminous Arrow is flagged as a level 1 [Evocation](../../lists/evocation.md) [Spell](../spells.md). This can lead to interactions with features such as [Tempestuous Magic](../../features/passive/tempestuous-magic.md) and [Empowered Evocation](../../features/passive/empowered-evocation.md), and leaves Luminous Arrow subject to being [Counterspelled](../level-3/counterspell.md).
+- The damage dealt by this attack is [non-magical](../../core-rules/resistances.md), while the damage dealt by [Dazzling Breath](../../features/actions/dazzling-breath.md) is magical.

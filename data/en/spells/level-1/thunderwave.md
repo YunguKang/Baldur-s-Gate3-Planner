@@ -61,7 +61,7 @@ UID
 
 Spell flags
 
-[AddFallDamageOnLand](https://bg3.wiki/wiki/AddFallDamageOnLand_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[AddFallDamageOnLand](../technical/addfalldamageonland-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -81,11 +81,11 @@ Granted by features:
 Granted by items:
 
 - [Ring of Absolute Force](../../equipment/rings/ring-of-absolute-force.md) (Recharge: [Short rest](../../core-rules/resting.md))
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Thunderpalm Strikers](../../equipment/handwear/thunderpalm-strikers.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Thunderwave](https://bg3.wiki/wiki/Scroll_of_Thunderwave) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Thunderwave](../../items/consumables/scroll-of-thunderwave.md) to their spellbooks.
 
 ## Notes
 

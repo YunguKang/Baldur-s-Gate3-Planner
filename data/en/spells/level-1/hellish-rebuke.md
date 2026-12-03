@@ -26,7 +26,7 @@ properties:
 
 # Hellish Rebuke
 
-> See also: [Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke)
+> See also: [Infernal Legacy: Hellish Rebuke](infernal-legacy-hellish-rebuke.md)
 
 **Hellish Rebuke** is a [level 1 evocation spell](../spells.md). It allows spellcasters to surround a creature in hellfire that deals [Fire](../../core-rules/damage-types/fire.md) damage as a [Reaction](../../core-rules/resources.md) when taking damage from them.
 
@@ -53,7 +53,7 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## Reaction: Hellish Rebuke
 
@@ -79,7 +79,7 @@ Used by creatures: [Fire Myrmidon](../../creatures/fire-myrmidon.md) and [Wild S
 
 ## Notes
 
-- [Asmodeus tieflings](../../races/tiefling.md) receive a unique variant, [Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke), which they can cast at the equivalent of level 2 once per [long rest](../../core-rules/resting.md) and does not cost a spell slot.
+- [Asmodeus tieflings](../../races/tiefling.md) receive a unique variant, [Infernal Legacy: Hellish Rebuke](infernal-legacy-hellish-rebuke.md), which they can cast at the equivalent of level 2 once per [long rest](../../core-rules/resting.md) and does not cost a spell slot.
 - A barbarian can cast this spell while using [Rage](../../features/actions/rage.md).
 - A character who learns Hellish Rebuke as a warlock spell but has regular (non-warlock) spell slots may use regular spell slots over warlock spell slots.
 

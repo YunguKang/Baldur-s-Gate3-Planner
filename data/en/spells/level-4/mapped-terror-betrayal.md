@@ -28,17 +28,17 @@ properties:
 
 > For other versions of Mapped Terror, see [Mapped Terror (disambiguation)](https://bg3.wiki/wiki/Mapped_Terror_(disambiguation)).
 
-**Mapped Terror: Betrayal** is a [level 4 illusion spell](https://bg3.wiki/wiki/Spells). This spell dominates a target and then frightens their ally with the inexorable terror of betrayal. It cannot be learned by party members.
+**Mapped Terror: Betrayal** is a [level 4 illusion spell](../spells.md). This spell dominates a target and then frightens their ally with the inexorable terror of betrayal. It cannot be learned by party members.
 
 ## Description
 
-Exploit the target's mapped fear to [Frighten](https://bg3.wiki/wiki/Frightened) it and [Dominate](https://bg3.wiki/wiki/Dominated) one of its allies.
+Exploit the target's mapped fear to [Frighten](../../conditions/frightened.md) it and [Dominate](../../conditions/dominated.md) one of its allies.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - AoE: 18 m (60 ft) Radius
   - Recharge: Per turn
@@ -55,36 +55,36 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Condition: Dominated
 
-**[Dominated](https://bg3.wiki/wiki/Dominated)**
+**[Dominated](../../conditions/dominated.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
 - Affected entity will follow and fight alongside the caster of this spell.
-- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+- Every time it takes damage, it may break the caster's control over it with a successful Wisdom [Saving Throw](../../core-rules/saving-throws.md).
 
 ## How to learn
 
-Used by creatures: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+Used by creatures: [Viconia DeVir](../../creatures/viconia-devir.md)
 
 ## Notes
 
-- Cast by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) after using [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform) on a character who professed to fearing "Betrayal" during the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart)
-- The spell targets one of the party members who *did not* undergo the mapping of the heart. On a failed save, they are [Dominated](https://bg3.wiki/wiki/Dominated). If the character who underwent the mapping is within 18 m (60 ft) of that party member, then they make the same save or become [Frightened](https://bg3.wiki/wiki/Frightened).
+- Cast by [Viconia DeVir](../../creatures/viconia-devir.md) after using [Castigate Heartform](castigate-heartform.md) on a character who professed to fearing "Betrayal" during the [Mapping of the Heart](../../locations/mapping-of-the-heart.md)
+- The spell targets one of the party members who *did not* undergo the mapping of the heart. On a failed save, they are [Dominated](../../conditions/dominated.md). If the character who underwent the mapping is within 18 m (60 ft) of that party member, then they make the same save or become [Frightened](../../conditions/frightened.md).
 - This spell inflicts a special version of Dominated with a `StackPriority` of 2. This means that it overwrites any existing Dominated conditions.
-- The target who makes a save against being Dominated still benefits from effects which grant advantage or disadvantage on saving throws against being Frightened, such as [Countercharm](https://bg3.wiki/wiki/Countercharm_(condition)).
+- The target who makes a save against being Dominated still benefits from effects which grant advantage or disadvantage on saving throws against being Frightened, such as [Countercharm](../../conditions/countercharm-condition.md).

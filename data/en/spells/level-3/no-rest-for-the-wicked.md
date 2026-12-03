@@ -21,15 +21,15 @@ properties:
 
 # No Rest for the Wicked
 
-**No Rest for the Wicked** is a [level 3 necromancy spell](https://bg3.wiki/wiki/Spells). This spell, known by [Death Shepherds](https://bg3.wiki/wiki/Death_Shepherd), revives an undead creature. It cannot be learned by party members.
+**No Rest for the Wicked** is a [level 3 necromancy spell](../spells.md). This spell, known by [Death Shepherds](../../creatures/death-shepherd.md), revives an undead creature. It cannot be learned by party members.
 
 ## Description
 
-Death is but a temporary inconvenience - raise a fallen undead with half of its [hit points](https://bg3.wiki/wiki/Hit_points).
+Death is but a temporary inconvenience - raise a fallen undead with half of its [hit points](../../core-rules/hit-points.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**: Range: 3 m (10 ft)
 
 ## At higher levels
@@ -44,13 +44,13 @@ UID
 
 Spell flags
 
-[IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and [Balthazar](https://bg3.wiki/wiki/Balthazar)
+Used by creatures: [Death Shepherd](../../creatures/death-shepherd.md) and [Balthazar](../../creatures/balthazar.md)
 
 ## Notes
 
-- On [Tactician](https://bg3.wiki/wiki/Tactician) difficulty and above, this spell instead raises the target with full hit points only when used by the Death Shepherds.
+- On [Tactician](../../core-rules/difficulty.md) difficulty and above, this spell instead raises the target with full hit points only when used by the Death Shepherds.
 - Putting the corpses of nearby fallen undead into the party's inventory or other containers will prevent them from being raised.

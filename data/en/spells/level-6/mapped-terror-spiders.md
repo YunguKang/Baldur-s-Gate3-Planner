@@ -27,7 +27,7 @@ properties:
 
 > For other versions of Mapped Terror, see [Mapped Terror (disambiguation)](https://bg3.wiki/wiki/Mapped_Terror_(disambiguation)).
 
-**Mapped Terror: Spiders** is a [level 6 illusion spell](https://bg3.wiki/wiki/Spells). This spell terrifies its target by transforming [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) and two of her allies into vicious spiders. It cannot be learned by party members.
+**Mapped Terror: Spiders** is a [level 6 illusion spell](../spells.md). This spell terrifies its target by transforming [Viconia DeVir](../../creatures/viconia-devir.md) and two of her allies into vicious spiders. It cannot be learned by party members.
 
 ## Description
 
@@ -35,9 +35,9 @@ Exploit one of the target's deepest fears by transforming your followers into sp
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
   - Recharge: Per combat
 
@@ -53,45 +53,45 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md)
 
 ## Condition: Frightened
 
-**[Frightened](https://bg3.wiki/wiki/Frightened)**
+**[Frightened](../../conditions/frightened.md)**
 
 Duration: 2 turns
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
-- Cannot move. Frightened entities also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+- Cannot move. Frightened entities also have [Disadvantage](../../core-rules/advantage.md) on [Ability Checks](../../core-rules/abilities.md) and [Attack Rolls](../../core-rules/attacks.md).
 
 ## Condition: Heartform Terror: Spider
 
-**[Heartform Terror: Spider](https://bg3.wiki/wiki/Heartform_Terror:_Spider_(condition))**
+**[Heartform Terror: Spider](../../conditions/heartform-terror-spider-condition.md)**
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 16)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 16)
 
 - This creature has twisted its form into one of your fears.
 
 ### Creature: Sharran Spider
 
-| [STR](https://bg3.wiki/wiki/Strength) **12** (+1) | [DEX](https://bg3.wiki/wiki/Dexterity) **18** (+4) | [CON](https://bg3.wiki/wiki/Constitution) **13** (+1) |
+| [STR](../../core-rules/abilities/strength.md) **12** (+1) | [DEX](../../core-rules/abilities/dexterity.md) **18** (+4) | [CON](../../core-rules/abilities/constitution.md) **13** (+1) |
 |---|---|---|
 | Hit Points | Hit Points | 24 |
 | Armour Class | Armour Class | 15 |
 
-- **[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)**: Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump. (Recharge: Per turn.)
+- **[Arachnid Jump](../../features/actions/arachnid-jump.md) (Bonus Action)**: Jump up, down, and across. Your [Strength](../../core-rules/abilities/strength.md) affects how far you can jump. (Recharge: Per turn.)
 
-- **[Bite](https://bg3.wiki/wiki/Bite_(Sharran_Spider)) (Action)**: Bite a target.
+- **[Bite](../../features/actions/bite-sharran-spider.md) (Action)**: Bite a target.
 
-- **[Extra Attack](https://bg3.wiki/wiki/Extra_Attack)**: You can make an additional free attack after making an unarmed or weapon attack.
+- **[Extra Attack](../../features/passive/extra-attack.md)**: You can make an additional free attack after making an unarmed or weapon attack.
 
 ## How to learn
 
-Used by creatures: [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir)
+Used by creatures: [Viconia DeVir](../../creatures/viconia-devir.md)
 
 ## Notes
 
-- Cast by [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) after using [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform) on a character to professed to fearing "Spiders" during the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart).
-- The [Frightened](https://bg3.wiki/wiki/Frightened) condition applies to the castigated target, while the polymorphing condition applies to Viconia and two of her allies. Interestingly, this beneficial polymorphing still triggers a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- The spider transformations function similarly to a [Wild Shape](https://bg3.wiki/wiki/Wild_Shape), with the character returning to its previous form after the spider's hit points are depleted.
+- Cast by [Viconia DeVir](../../creatures/viconia-devir.md) after using [Castigate Heartform](../level-4/castigate-heartform.md) on a character to professed to fearing "Spiders" during the [Mapping of the Heart](../../locations/mapping-of-the-heart.md).
+- The [Frightened](../../conditions/frightened.md) condition applies to the castigated target, while the polymorphing condition applies to Viconia and two of her allies. Interestingly, this beneficial polymorphing still triggers a [Saving Throw](../../core-rules/saving-throws.md).
+- The spider transformations function similarly to a [Wild Shape](../../features/actions/wild-shape.md), with the character returning to its previous form after the spider's hit points are depleted.

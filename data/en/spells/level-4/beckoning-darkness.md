@@ -26,7 +26,7 @@ properties:
 
 # Beckoning Darkness
 
-> See also: [Overwhelming Grief](https://bg3.wiki/wiki/Overwhelming_Grief)
+> See also: [Overwhelming Grief](overwhelming-grief.md)
 
 **Beckoning Darkness** is a [level 4 necromancy spell](../spells.md). It curses a creature to take [Necrotic](../../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a [Lightly](../../conditions/lightly-obscured.md) or [Heavily Obscured](../../conditions/heavily-obscured.md) area.
 
@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-[IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Beckoning Darkness
 
-**[Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness_(condition))**
+**[Beckoning Darkness](../../conditions/beckoning-darkness-condition.md)**
 
 Duration: 2 turns
 
@@ -71,6 +71,6 @@ Duration: 2 turns
 
 Granted by items:
 
-- [Dark Justiciar Gauntlets (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare))
+- [Dark Justiciar Gauntlets (Rare)](../../equipment/handwear/dark-justiciar-gauntlets-rare.md)
 
-Used by creatures: [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter), [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver), and [Justiciar Avenger](https://bg3.wiki/wiki/Justiciar_Avenger)
+Used by creatures: [Justiciar Soulhunter](../../creatures/justiciar-soulhunter.md), [Justiciar Nightweaver](../../creatures/justiciar-nightweaver.md), and [Justiciar Avenger](../../creatures/justiciar-avenger.md)

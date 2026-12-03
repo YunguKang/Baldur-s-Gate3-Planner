@@ -27,7 +27,7 @@ properties:
 
 # Selûne's Ire (spell)
 
-**Selûne's Ire** is a [level 5 evocation spell](https://bg3.wiki/wiki/Spells). [Moonlight Slivers](https://bg3.wiki/wiki/Moonlight_Sliver) can use this as a reaction to being hit, to deal Radiant damage. It cannot be learned by party members.
+**Selûne's Ire** is a [level 5 evocation spell](../spells.md). [Moonlight Slivers](../../creatures/moonlight-sliver.md) can use this as a reaction to being hit, to deal Radiant damage. It cannot be learned by party members.
 
 ## Description
 
@@ -35,10 +35,10 @@ Strike back at an attacker with holy righteousness. It can use Selûne's Ire aga
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 12~144**: 12d12 [Radiant](https://bg3.wiki/wiki/Radiant)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 12~144**: 12d12 [Radiant](../../core-rules/damage-types/radiant.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) (On Save: Target still takes half damage.)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) (On Save: Target still takes half damage.)
   - Range: 18 m (60 ft)
 
 ## At higher levels
@@ -53,12 +53,12 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+Used by creatures: [Moonlight Sliver](../../creatures/moonlight-sliver.md)
 
 ## Notes
 
-- The tool-tip for the passive feature for this reaction reads; *20~160 Radiant* damage. However it deals instead 12d12 (in accordance with the condition, [Selûne's Ire (condition)](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Ire_(condition))).
+- The tool-tip for the passive feature for this reaction reads; *20~160 Radiant* damage. However it deals instead 12d12 (in accordance with the condition, [Selûne's Ire (condition)](../../conditions/selunes-ire-condition.md)).

@@ -31,7 +31,7 @@ properties:
 
 [Aberrations](../../lists/list-of-creature-types.md)*[See: Bugs]*, [Celestials](../../lists/list-of-creature-types.md), [Elementals](../../lists/list-of-creature-types.md), [Fey](../../lists/list-of-creature-types.md), [Fiends](../../lists/list-of-creature-types.md), and [Undead](../../lists/list-of-creature-types.md) have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against you.
 
-You can also break Enchantments that [Charm](../../conditions/charmed.md), [Frighten](../../conditions/frightened.md), or [Possesses](https://bg3.wiki/wiki/Malefic_Possession) allies.
+You can also break Enchantments that [Charm](../../conditions/charmed.md), [Frighten](../../conditions/frightened.md), or [Possesses](../../conditions/malefic-possession.md) allies.
 
 ## Properties
 
@@ -52,7 +52,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
@@ -60,12 +60,12 @@ Spell flags
 
 ## Condition: Dispel Evil and Good
 
-**[Dispel Evil and Good](https://bg3.wiki/wiki/Dispel_Evil_and_Good_(condition))**
+**[Dispel Evil and Good](../../conditions/dispel-evil-and-good-condition.md)**
 
 Duration: 10 turns
 
 - Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against this creature.
-- Additionally, it can also break otherworldly Enchantments that [Charm](../../conditions/charmed.md), [Frighten](../../conditions/frightened.md), or [Possesses](https://bg3.wiki/wiki/Malefic_Possession) allies.
+- Additionally, it can also break otherworldly Enchantments that [Charm](../../conditions/charmed.md), [Frighten](../../conditions/frightened.md), or [Possesses](../../conditions/malefic-possession.md) allies.
 
 ## How to learn
 

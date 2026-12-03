@@ -27,18 +27,18 @@ properties:
 
 # Share Untenable Secret
 
-**Share Untenable Secret** is a [level 4 enchantment spell](https://bg3.wiki/wiki/Spells).
+**Share Untenable Secret** is a [level 4 enchantment spell](../spells.md).
 
 ## Description
 
-Share a secret with an ally to prevent the damage caused by [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret). The ally must pass a Wisdom [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or is forced to pass on the secret to another ally.
+Share a secret with an ally to prevent the damage caused by [Untenable Secret](untenable-secret.md). The ally must pass a Wisdom [Saving Throw](../../core-rules/saving-throws.md) or is forced to pass on the secret to another ally.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 3~24**: 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) (Per turn)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 3~24**: 3d8 [Psychic](../../core-rules/damage-types/psychic.md) (Per turn)
 - **Details**
-  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+  - [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
   - Range: 2 m (7 ft)
 
 ## At higher levels
@@ -53,24 +53,24 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Untenable Secret
 
-**[Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret_(condition))**
+**[Untenable Secret](../../conditions/untenable-secret-condition.md)**
 
 Duration: 1 turn
 
-[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 14)
+[WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 14)
 
-- Ravaged by a monstrous secret. Affected entity must cast Share Untenable Secret on an ally or suffer debilitating [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- Ravaged by a monstrous secret. Affected entity must cast Share Untenable Secret on an ally or suffer debilitating [Psychic](../../core-rules/damage-types/psychic.md) damage.
 
 ## How to learn
 
 Other ways to learn:
 
-- Share Untenable Secret is only available as long as the [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret_(condition)) condition is active.
+- Share Untenable Secret is only available as long as the [Untenable Secret](../../conditions/untenable-secret-condition.md) condition is active.
 
 ## Notes
 
-- Using this spell will remove the [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret_(condition)) condition from the caster, but possibly pass it on to the targetted ally.
+- Using this spell will remove the [Untenable Secret](../../conditions/untenable-secret-condition.md) condition from the caster, but possibly pass it on to the targetted ally.

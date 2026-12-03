@@ -45,13 +45,13 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Corrosive Age](https://bg3.wiki/wiki/Corrosive_Age)
-- [Glacial Age](https://bg3.wiki/wiki/Glacial_Age)
-- [Burning Age](https://bg3.wiki/wiki/Burning_Age)
+- [Corrosive Age](corrosive-age.md)
+- [Glacial Age](glacial-age.md)
+- [Burning Age](burning-age.md)
 
 ## How to learn
 

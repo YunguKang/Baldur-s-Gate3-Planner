@@ -27,23 +27,23 @@ properties:
 
 # Chromatic Orb: Thunder
 
-**Chromatic Orb: Thunder** is a [level 1 evocation spell](https://bg3.wiki/wiki/Spells). This spell is a variant of [Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb). It allows spellcasters to hurl a ball of thunder, dealing Thunder damage.
+**Chromatic Orb: Thunder** is a [level 1 evocation spell](../spells.md). This spell is a variant of [Chromatic Orb](chromatic-orb.md). It allows spellcasters to hurl a ball of thunder, dealing Thunder damage.
 
 ## Description
 
-Hurl a sphere of energy that deals 3d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Hurl a sphere of energy that deals 3d8 [Thunder](../../core-rules/damage-types/thunder.md) damage.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 3~24**: 3d8 [Thunder](https://bg3.wiki/wiki/Thunder)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
+- **Damage: 3~24**: 3d8 [Thunder](../../core-rules/damage-types/thunder.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 18 m (60 ft)
 
 ## At higher levels
 
-- [Upcasting](https://bg3.wiki/wiki/Upcasting): Casting this spell at a higher level deals an extra 1d8 [Thunder](https://bg3.wiki/wiki/Thunder) damage for each spell slot level above 1st.
+- [Upcasting](../../core-rules/upcasting.md): Casting this spell at a higher level deals an extra 1d8 [Thunder](../../core-rules/damage-types/thunder.md) damage for each spell slot level above 1st.
 
 ## Technical details
 
@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-This spell is a variation of:<br>[Chromatic Orb](https://bg3.wiki/wiki/Chromatic_Orb)
+This spell is a variation of:<br>[Chromatic Orb](chromatic-orb.md)
 
 ## Notes
 

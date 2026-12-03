@@ -60,17 +60,17 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Glyph of Warding: Acid](https://bg3.wiki/wiki/Glyph_of_Warding:_Acid)
-- [Glyph of Warding: Cold](https://bg3.wiki/wiki/Glyph_of_Warding:_Cold)
-- [Glyph of Warding: Detonation](https://bg3.wiki/wiki/Glyph_of_Warding:_Detonation)
-- [Glyph of Warding: Fire](https://bg3.wiki/wiki/Glyph_of_Warding:_Fire)
-- [Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning)
-- [Glyph of Warding: Sleep](https://bg3.wiki/wiki/Glyph_of_Warding:_Sleep)
-- [Glyph of Warding: Thunder](https://bg3.wiki/wiki/Glyph_of_Warding:_Thunder)
+- [Glyph of Warding: Acid](glyph-of-warding-acid.md)
+- [Glyph of Warding: Cold](glyph-of-warding-cold.md)
+- [Glyph of Warding: Detonation](glyph-of-warding-detonation.md)
+- [Glyph of Warding: Fire](glyph-of-warding-fire.md)
+- [Glyph of Warding: Lightning](glyph-of-warding-lightning.md)
+- [Glyph of Warding: Sleep](glyph-of-warding-sleep.md)
+- [Glyph of Warding: Thunder](glyph-of-warding-thunder.md)
 
 ## How to learn
 
@@ -80,7 +80,7 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Glyph of Warding](https://bg3.wiki/wiki/Scroll_of_Glyph_of_Warding) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Glyph of Warding](../../items/consumables/scroll-of-glyph-of-warding.md) to their spellbooks.
 
 ## Notes
 

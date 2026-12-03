@@ -50,11 +50,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), UnavailableInDialogs
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), UnavailableInDialogs
 
 ## Item: Feast Supplies
 
-**[Feast Supplies](https://bg3.wiki/wiki/Feast_Supplies)** (1x) – Duration: 10 turns
+**[Feast Supplies](../../items/other/feast-supplies.md)** (1x) – Duration: 10 turns
 
 **Properties**
 
@@ -80,9 +80,9 @@ Classes:
 
 ## Notes
 
-- Creates a temporary *Feast Supplies* container for 10 turns that contains 46-58 [Camp Supplies](../../items/consumables/camp-supplies.md) and 1 bottle of [Water](https://bg3.wiki/wiki/Water) from the [Heroes' Feast Table](https://bg3.wiki/wiki/Heroes'_Feast_Table). These items drop on the floor when the container expires.
+- Creates a temporary *Feast Supplies* container for 10 turns that contains 46-58 [Camp Supplies](../../items/consumables/camp-supplies.md) and 1 bottle of [Water](../../items/other/water.md) from the [Heroes' Feast Table](../../items/tables/heroes-feast-table.md). These items drop on the floor when the container expires.
 - The buff from this spell disappears if the caster unprepares the spell.
 - Heroes' Feast buffs all party members within range and line of sight, including familiars and summons, meaning that Heroes' Feast should generally be cast after any summons.
 - The 12 HP from Heroes' Feast stacks with other separate bonuses to maximum hit points, such as [Aid](../level-2/aid.md).
-- While this spell does not make affected creatures immune to [Poison](../../core-rules/damage-types/poison.md) damage in general, [Cloudkill](../level-5/cloudkill.md) deals its damage through the [Cloudkill](https://bg3.wiki/wiki/Cloudkill_(condition)) condition which falls under the [poisoned condition type](../../conditions/technical/poisoned-status-group.md). Heroes' Feast *does* make creatures immune to this condition, and thus Cloudkill as a whole.
+- While this spell does not make affected creatures immune to [Poison](../../core-rules/damage-types/poison.md) damage in general, [Cloudkill](../level-5/cloudkill.md) deals its damage through the [Cloudkill](../../conditions/cloudkill-condition.md) condition which falls under the [poisoned condition type](../../conditions/technical/poisoned-status-group.md). Heroes' Feast *does* make creatures immune to this condition, and thus Cloudkill as a whole.
 - The incantation for Heroes' Feast is **Maior Et Fortior**, Latin for *"Bigger and stronger"*.

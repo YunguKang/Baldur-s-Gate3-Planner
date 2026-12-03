@@ -26,7 +26,7 @@ properties:
 
 # Sights of the Seelie: Summon Deva
 
-**Sights of the Seelie: Summon Deva** is a [level 6 conjuration spell](../spells.md). It summons a [Deva](../../creatures/deva.md) under the control of the caster. This spell is functionally identical to [Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva) and does not stack with it.
+**Sights of the Seelie: Summon Deva** is a [level 6 conjuration spell](../spells.md). It summons a [Deva](../../creatures/deva.md) under the control of the caster. This spell is functionally identical to [Planar Ally: Deva](planar-ally-deva.md) and does not stack with it.
 
 ## Description
 
@@ -51,7 +51,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Deva
 
@@ -77,8 +77,8 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 6 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Bestial Communion](../../items/consumables/scroll-of-bestial-communion.md) to their spellbooks.
 
 ## Notes
 
-- This spell can only be learned by a [wizard](../../classes/wizard.md) who [transcribes](../../core-rules/transcribing-scrolls.md) it from a [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion), which is obtained by reading [Caution Before the Seelie](https://bg3.wiki/wiki/Caution_Before_the_Seelie), found in the [Sorcerous Vault](../../locations/sorcerous-vault.md) at X: 350 Y: 1010.
+- This spell can only be learned by a [wizard](../../classes/wizard.md) who [transcribes](../../core-rules/transcribing-scrolls.md) it from a [Scroll of Bestial Communion](../../items/consumables/scroll-of-bestial-communion.md), which is obtained by reading [Caution Before the Seelie](../../items/books/caution-before-the-seelie.md), found in the [Sorcerous Vault](../../locations/sorcerous-vault.md) at X: 350 Y: 1010.

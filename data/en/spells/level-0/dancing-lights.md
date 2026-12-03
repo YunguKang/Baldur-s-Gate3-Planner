@@ -49,11 +49,11 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Dancing Lights
 
-**[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights_(area))**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
+**[Dancing Lights](../areas/dancing-lights-area.md)**Duration: 10 turnsAoE: 9 m (30 ft) Radius Illuminates 9 m (30 ft) radius. Type: [Summoned](../../core-rules/areas.md)
 
 ## How to learn
 
@@ -84,5 +84,5 @@ Other ways to learn:
 - Unlike the tabletop version, the magical orbs can only function as one light source instead of having the option to spread them out in a chain of four separate lights. They also have the option to move them each turn as a Bonus Action.
   - Additionally, the combined light has a far greater Area of Effect than the tabletop version which instead only has a 3 m / 10 ft radius of dim light.
 - Dancing Lights can be cast without breaking stealth (Confirmed for Drow race version)
-- Dancing Lights can be used to trigger certain traps like [blast mines](https://bg3.wiki/wiki/Blast_Mine), and will block [vents](https://bg3.wiki/wiki/Vent).
+- Dancing Lights can be used to trigger certain traps like [blast mines](../../world/blast-mine.md), and will block [vents](../../world/vent.md).
 - Dancing Lights has two incantations: *Fiat Lux*, Latin for "let there be light", and **Sol Invictus**, Latin for "unconquered sun".

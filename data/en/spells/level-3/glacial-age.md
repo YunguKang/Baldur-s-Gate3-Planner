@@ -21,15 +21,15 @@ properties:
 
 # Glacial Age
 
-**Glacial Age** is a [level 3 transmutation spell](https://bg3.wiki/wiki/Spells). It is a variant of [Elemental Age](https://bg3.wiki/wiki/Elemental_Age) and embodies the caster's *Main hand weapon* with glacial age, granting it bonus Cold damage and a +1 bonus to attack rolls.
+**Glacial Age** is a [level 3 transmutation spell](../spells.md). It is a variant of [Elemental Age](elemental-age.md) and embodies the caster's *Main hand weapon* with glacial age, granting it bonus Cold damage and a +1 bonus to attack rolls.
 
 ## Description
 
-Gain a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage.
+Gain a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 
 ## At higher levels
 
@@ -43,21 +43,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Elemental Weapon: Cold
 
-**[Elemental Weapon: Cold](https://bg3.wiki/wiki/Elemental_Weapon:_Cold_(condition))**
+**[Elemental Weapon: Cold](../../conditions/elemental-weapon-cold-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has a +1 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and deals an additional 1d4 [Cold](https://bg3.wiki/wiki/Cold) damage.
+- Has a +1 bonus to [Attack Rolls](../../core-rules/attacks.md) and deals an additional 1d4 [Cold](../../core-rules/damage-types/cold.md) damage.
 
 ## How to learn
 
-This spell is a variation of:<br>[Elemental Age](https://bg3.wiki/wiki/Elemental_Age)
+This spell is a variation of:<br>[Elemental Age](elemental-age.md)
 
 ## Notes
 
-- This spell does not stack with [Draconic Elemental Weapon](https://bg3.wiki/wiki/Draconic_Elemental_Weapon), [Elemental Weapon](https://bg3.wiki/wiki/Elemental_Weapon), or other variants of [Elemental Age](https://bg3.wiki/wiki/Elemental_Age).
-- It does stack with [Magic Weapon](https://bg3.wiki/wiki/Magic_Weapon).
+- This spell does not stack with [Draconic Elemental Weapon](draconic-elemental-weapon.md), [Elemental Weapon](elemental-weapon.md), or other variants of [Elemental Age](elemental-age.md).
+- It does stack with [Magic Weapon](../level-2/magic-weapon.md).

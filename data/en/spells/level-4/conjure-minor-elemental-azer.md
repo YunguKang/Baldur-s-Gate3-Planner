@@ -23,15 +23,15 @@ properties:
 
 # Conjure Minor Elemental: Azer
 
-**Conjure Minor Elemental: Azer** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It is a variant of [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) that summons an [Azer](https://bg3.wiki/wiki/Azer).
+**Conjure Minor Elemental: Azer** is a [level 4 conjuration spell](../spells.md). It is a variant of [Conjure Minor Elemental](conjure-minor-elemental.md) that summons an [Azer](../../races/azer.md).
 
 ## Description
 
-Conjure an azer from the Plane of Fire. It deals both Bludgeoning and [Fire](https://bg3.wiki/wiki/Fire) damage with its warhammer, and can [Overheat](https://bg3.wiki/wiki/Overheat). It carries the [Azer Warhammer](https://bg3.wiki/wiki/Azer_Warhammer).
+Conjure an azer from the Plane of Fire. It deals both Bludgeoning and [Fire](../../core-rules/damage-types/fire.md) damage with its warhammer, and can [Overheat](../../features/actions/overheat.md). It carries the [Azer Warhammer](../../equipment/weapons/azer-warhammer.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -46,20 +46,20 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Azer
 
-| [STR](https://bg3.wiki/wiki/Strength) **17** (+3) | [DEX](https://bg3.wiki/wiki/Dexterity) **12** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **15** (+2) | [INT](https://bg3.wiki/wiki/Intelligence) **12** (+1) | [WIS](https://bg3.wiki/wiki/Wisdom) **13** (+1) | [CHA](https://bg3.wiki/wiki/Charisma) **10** |
+| [STR](../../core-rules/abilities/strength.md) **17** (+3) | [DEX](../../core-rules/abilities/dexterity.md) **12** (+1) | [CON](../../core-rules/abilities/constitution.md) **15** (+2) | [INT](../../core-rules/abilities/intelligence.md) **12** (+1) | [WIS](../../core-rules/abilities/wisdom.md) **13** (+1) | [CHA](../../core-rules/abilities/charisma.md) **10** |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 39 | 39 | 39 |
 | Armour Class | Armour Class | Armour Class | 20 | 20 | 20 |
 
-- **[Overheat](https://bg3.wiki/wiki/Overheat) (Bonus Action)**: Release a fraction of your inner fire. All nearby creatures take damage and start [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely_(Condition)).
+- **[Overheat](../../features/actions/overheat.md) (Bonus Action)**: Release a fraction of your inner fire. All nearby creatures take damage and start [Burning Fiercely](https://bg3.wiki/wiki/Burning_Fiercely_(Condition)).
 
-- **[Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(Azer)) (Action)**: Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage and marks the target with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(Condition)). (Recharge: Once per battle.)
+- **[Searing Smite](../level-1/searing-smite-azer.md) (Action)**: Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](../../core-rules/damage-types/fire.md) damage and marks the target with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(Condition)). (Recharge: Once per battle.)
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
+This spell is a variation of:<br>[Conjure Minor Elemental](conjure-minor-elemental.md)

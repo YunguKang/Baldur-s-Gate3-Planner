@@ -23,17 +23,17 @@ properties:
 
 # Soul Offering
 
-**Soul Offering** is a [level 3 spell](https://bg3.wiki/wiki/Spells). It allows a [Gnoll Fang of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu) to disable a target creature's bonus actions or reactions. It cannot be learned by party members.
+**Soul Offering** is a [level 3 spell](../spells.md). It allows a [Gnoll Fang of Yeenoghu](../../creatures/gnoll-fang-of-yeenoghu.md) to disable a target creature's bonus actions or reactions. It cannot be learned by party members.
 
 ## Description
 
-Numb a creature's soul and offer it to Yeenoghu to prevent it from taking [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action) or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+Numb a creature's soul and offer it to Yeenoghu to prevent it from taking [Bonus Actions](../../core-rules/resources.md) or [Reactions](../../core-rules/resources.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
-  - [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md)
   - Range: 8 m (27 ft)
 
 ## At higher levels
@@ -48,18 +48,18 @@ UID
 
 Spell flags
 
-[IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsEnemySpell](https://bg3.wiki/wiki/IsEnemySpell_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsConcentration](../technical/isconcentration-spell-flag.md), [IsEnemySpell](../technical/isenemyspell-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Soulnumbed
 
-**[Soulnumbed](https://bg3.wiki/wiki/Soulnumbed)**
+**[Soulnumbed](../../conditions/soulnumbed.md)**
 
 Duration: 2 turns
 
-[CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+[CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md))
 
-- Can't take [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action) or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+- Can't take [Bonus Actions](../../core-rules/resources.md) or [Reactions](../../core-rules/resources.md).
 
 ## How to learn
 
-Used by creatures: [Gnoll Fang of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu)
+Used by creatures: [Gnoll Fang of Yeenoghu](../../creatures/gnoll-fang-of-yeenoghu.md)

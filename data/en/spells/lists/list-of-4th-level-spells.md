@@ -34,27 +34,27 @@ This is a list of all forth level spells in Baldur's Gate 3.
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Animate Dead: Skeleton Squad](https://bg3.wiki/wiki/Animate_Dead:_Skeleton_Squad) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
-| [Animate Dead: Zombie Battalion](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
+| [Animate Dead: Skeleton Squad](../level-4/animate-dead-skeleton-squad.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
+| [Animate Dead: Zombie Battalion](../level-4/animate-dead-zombie-battalion.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 9 m (30 ft) | - | - |
 | [Banishment](../level-4/banishment.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Blight](../level-4/blight.md) | 4 |  | Action + Level 4 Spell Slot | - | 9 m (30 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 8d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom) | 4 |  | Action | Until long rest | Self | - | - |
-| [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder) | 4 |  | Action | Until long rest | Self | - | - |
+| [Bolts of Doom](../level-4/bolts-of-doom.md) | 4 |  | Action | Until long rest | Self | - | - |
+| [Bone-shaking Thunder](../level-4/bone-shaking-thunder.md) | 4 |  | Action | Until long rest | Self | - | - |
 | [Confusion](../level-4/confusion.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Conjure Minor Elemental: Azer](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Azer) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Conjure Minor Elemental: Ice Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Ice_Mephits) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Conjure Minor Elemental: Mud Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Mud_Mephits) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Conjure Minor Elemental: Azer](../level-4/conjure-minor-elemental-azer.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Conjure Minor Elemental: Ice Mephits](../level-4/conjure-minor-elemental-ice-mephits.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
+| [Conjure Minor Elemental: Mud Mephits](../level-4/conjure-minor-elemental-mud-mephits.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
 | [Conjure Woodland Being](../level-4/conjure-woodland-being.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 18 m (60 ft) | - | - |
-| [Deadlier than Arsenic](https://bg3.wiki/wiki/Deadlier_than_Arsenic) | 4 |  | Action | Until long rest | Self | - | - |
+| [Deadlier than Arsenic](../level-4/deadlier-than-arsenic.md) | 4 |  | Action | Until long rest | Self | - | - |
 | [Death Ward](../level-4/death-ward.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Dimension Door](../level-4/dimension-door.md) | 4 |  | Action + Level 4 Spell Slot | - | 30 m (100 ft) | - | - |
 | [Dominate Beast](../level-4/dominate-beast.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
 | [Evard's Black Tentacles](../level-4/evards-black-tentacles.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft)<br> 6 m (20 ft) Radius | [STR](../../core-rules/abilities/strength.md) [Save](../../core-rules/saving-throws.md) | 3d6 [Bludgeoning](../../core-rules/damage-types/bludgeoning.md) |
-| [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 2d8 [Cold](../../core-rules/damage-types/cold.md) |
+| [Fire Shield: Chill](../level-4/fire-shield-chill.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 2d8 [Cold](../../core-rules/damage-types/cold.md) |
 | [Fire Shield: Warm](../level-4/fire-shield-warm.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 2d8 [Fire](../../core-rules/damage-types/fire.md) |
-| [Flame of Wrath](https://bg3.wiki/wiki/Flame_of_Wrath) | 4 |  | Action | Until long rest | Self | - | - |
+| [Flame of Wrath](../level-4/flame-of-wrath.md) | 4 |  | Action | Until long rest | Self | - | - |
 | [Freedom of Movement](../level-4/freedom-of-movement.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
-| [Frost of Dark Winter](https://bg3.wiki/wiki/Frost_of_Dark_Winter) | 4 |  | Action | Until long rest | Self | - | - |
+| [Frost of Dark Winter](../level-4/frost-of-dark-winter.md) | 4 |  | Action | Until long rest | Self | - | - |
 | [Grasping Vine](../level-4/grasping-vine.md) | 4 |  | Bonus Action + Level 4 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
 | [Greater Invisibility](../level-4/greater-invisibility.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | - |
 | [Guardian of Faith](../level-4/guardian-of-faith.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 9 m (30 ft) | - | - |
@@ -62,7 +62,7 @@ This is a list of all forth level spells in Baldur's Gate 3.
 | [Otiluke's Resilient Sphere](../level-4/otilukes-resilient-sphere.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 9 m (30 ft) | - | - |
 | [Phantasmal Killer](../level-4/phantasmal-killer.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 4d10 [Psychic](../../core-rules/damage-types/psychic.md) |
 | [Polymorph](../level-4/polymorph.md) | 4 |  | Action + Level 4 Spell Slot | 5 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Sizzling Cataclysm](https://bg3.wiki/wiki/Sizzling_Cataclysm) | 4 |  | Action | Until long rest | Self | - | - |
+| [Sizzling Cataclysm](../level-4/sizzling-cataclysm.md) | 4 |  | Action | Until long rest | Self | - | - |
 | [Stoneskin](../level-4/stoneskin.md) | 4 |  | Action + Level 4 Spell Slot | Until long rest | 1.5 m (5 ft) | - | - |
 | [Wall of Fire](../level-4/wall-of-fire.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 5d8 [Fire](../../core-rules/damage-types/fire.md) |
 
@@ -71,41 +71,41 @@ This is a list of all forth level spells in Baldur's Gate 3.
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
 | [Beckoning Darkness](../level-4/beckoning-darkness.md) | 4 |  | Bonus Action | 2 turns | 4 m (13 ft) | [CHA](../../core-rules/abilities/charisma.md) [Save](../../core-rules/saving-throws.md) | 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Bolts of Doom](https://bg3.wiki/wiki/Bolts_of_Doom) | 4 |  | Action | Until long rest | Self | - | - |
-| [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder) | 4 |  | Action | Until long rest | Self | - | - |
-| [Deadlier than Arsenic](https://bg3.wiki/wiki/Deadlier_than_Arsenic) | 4 |  | Action | Until long rest | Self | - | - |
-| [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 2d8 [Cold](../../core-rules/damage-types/cold.md) |
+| [Bolts of Doom](../level-4/bolts-of-doom.md) | 4 |  | Action | Until long rest | Self | - | - |
+| [Bone-shaking Thunder](../level-4/bone-shaking-thunder.md) | 4 |  | Action | Until long rest | Self | - | - |
+| [Deadlier than Arsenic](../level-4/deadlier-than-arsenic.md) | 4 |  | Action | Until long rest | Self | - | - |
+| [Fire Shield: Chill](../level-4/fire-shield-chill.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 2d8 [Cold](../../core-rules/damage-types/cold.md) |
 | [Fire Shield: Warm](../level-4/fire-shield-warm.md) | 4 |  | Action + Level 4 Spell Slot | 10 turns | 1.5 m (5 ft) | - | 2d8 [Fire](../../core-rules/damage-types/fire.md) |
-| [Flame of Wrath](https://bg3.wiki/wiki/Flame_of_Wrath) | 4 |  | Action | Until long rest | Self | - | - |
-| [Frost of Dark Winter](https://bg3.wiki/wiki/Frost_of_Dark_Winter) | 4 |  | Action | Until long rest | Self | - | - |
-| [Gargoyle's Countenance](https://bg3.wiki/wiki/Gargoyle's_Countenance) | 4 |  | Action | 10 turns | Self | - | - |
+| [Flame of Wrath](../level-4/flame-of-wrath.md) | 4 |  | Action | Until long rest | Self | - | - |
+| [Frost of Dark Winter](../level-4/frost-of-dark-winter.md) | 4 |  | Action | Until long rest | Self | - | - |
+| [Gargoyle's Countenance](../level-4/gargoyles-countenance.md) | 4 |  | Action | 10 turns | Self | - | - |
 | [Kereska's Favour](../level-4/kereskas-favour.md) | 4 |  | Action | - | Self | - | - |
-| [Sizzling Cataclysm](https://bg3.wiki/wiki/Sizzling_Cataclysm) | 4 |  | Action | Until long rest | Self | - | - |
+| [Sizzling Cataclysm](../level-4/sizzling-cataclysm.md) | 4 |  | Action | Until long rest | Self | - | - |
 
 ## Non-player character only
 
 | Name | Level | Level | Cast time | Duration | Range/Area | Attack/Save | Damage/Effect |
 |---|---|---|---|---|---|---|---|
-| [Animate Dead (Gekh Coal)](https://bg3.wiki/wiki/Animate_Dead_(Gekh_Coal)) | 4 |  | Action + Level 4 Spell Slot | - | 22 m (73 ft)<br> 8 m (27 ft) Radius | - | - |
-| [Bane's Wrath](https://bg3.wiki/wiki/Bane's_Wrath) | 4 |  | Action | 2 turns | 1.5 m (5 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>6d6 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Careful What You Wish For](https://bg3.wiki/wiki/Careful_What_You_Wish_For) | 4 |  | Action | 20 turns | 18 m (60 ft) | - | - |
-| [Castigate Heartform](https://bg3.wiki/wiki/Castigate_Heartform) | 4 |  | Bonus Action | - | 18 m (60 ft) | - | - |
-| [Dark Celebration](https://bg3.wiki/wiki/Dark_Celebration) | 4 |  | Bonus Action | 4 turns | 4 m (13 ft) | - | 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Heartwrench](https://bg3.wiki/wiki/Heartwrench) | 4 |  | - | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 10d12 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Hordestrike](https://bg3.wiki/wiki/Hordestrike) | 4 |  | - | 2 turns | 16 m (53 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 4d8 [Force](../../core-rules/damage-types/force.md) |
-| [Igniting Spark](https://bg3.wiki/wiki/Igniting_Spark) | 4 |  | Action | 2 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 6d6 [Fire](../../core-rules/damage-types/fire.md) |
-| [Invigorating Flame](https://bg3.wiki/wiki/Invigorating_Flame) | 4 |  | Action + Level 4 Spell Slot | - | 18 m (60 ft)<br> 30 m (100 ft) Radius | - | - |
-| [Life Drain (Dark Justiciar)](https://bg3.wiki/wiki/Life_Drain_(Dark_Justiciar)) | 4 |  | Action | 4 turns | 1.5 m (5 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Mapped Terror: Betrayal](https://bg3.wiki/wiki/Mapped_Terror:_Betrayal) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft)<br> 18 m (60 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Mapped Terror: Ceremorphosis](https://bg3.wiki/wiki/Mapped_Terror:_Ceremorphosis) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Mapped Terror: Darkness](https://bg3.wiki/wiki/Mapped_Terror:_Darkness) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Mapped Terror: Disease](https://bg3.wiki/wiki/Mapped_Terror:_Disease) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Mapped Terror: Powerlessness](https://bg3.wiki/wiki/Mapped_Terror:_Powerlessness) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
-| [Mark of Putrefaction](https://bg3.wiki/wiki/Mark_of_Putrefaction) | 4 |  | Bonus Action | 2 turns | 12 m (40 ft) | - | - |
-| [Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) | 4 |  | Action | - | 1.5 m (5 ft) | - | 3d6 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
-| [Overwhelming Grief](https://bg3.wiki/wiki/Overwhelming_Grief) | 4 |  | Bonus Action | 10 turns | 6 m (20 ft)<br> 3 m (10 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret) | 4 |  | Action | 1 turn | 2 m (7 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 3d8 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Wail of Loss (Assistant)](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) | 4 |  | - | 2 turns | 4 m (13 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 4d6 [Psychic](../../core-rules/damage-types/psychic.md) |
-| [Withering Gift](https://bg3.wiki/wiki/Withering_Gift) | 4 |  | Action | Until long rest | 18 m (60 ft) | - | - |
-| [Withering Theft](https://bg3.wiki/wiki/Withering_Theft) | 4 |  | Action | Until long rest | 18 m (60 ft) | - | 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
-| [Withering Touch](https://bg3.wiki/wiki/Withering_Touch) | 4 |  | Action | - | 1.5 m (5 ft) | - | 4d8 + 3 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Animate Dead (Gekh Coal)](../level-4/animate-dead-gekh-coal.md) | 4 |  | Action + Level 4 Spell Slot | - | 22 m (73 ft)<br> 8 m (27 ft) Radius | - | - |
+| [Bane's Wrath](../level-4/banes-wrath.md) | 4 |  | Action | 2 turns | 1.5 m (5 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | Normal weapon damage<br>6d6 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Careful What You Wish For](../level-4/careful-what-you-wish-for.md) | 4 |  | Action | 20 turns | 18 m (60 ft) | - | - |
+| [Castigate Heartform](../level-4/castigate-heartform.md) | 4 |  | Bonus Action | - | 18 m (60 ft) | - | - |
+| [Dark Celebration](../level-4/dark-celebration.md) | 4 |  | Bonus Action | 4 turns | 4 m (13 ft) | - | 1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Heartwrench](../level-4/heartwrench.md) | 4 |  | - | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 10d12 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Hordestrike](../level-4/hordestrike.md) | 4 |  | - | 2 turns | 16 m (53 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 4d8 [Force](../../core-rules/damage-types/force.md) |
+| [Igniting Spark](../level-4/igniting-spark.md) | 4 |  | Action | 2 turns | 18 m (60 ft) | [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) | 6d6 [Fire](../../core-rules/damage-types/fire.md) |
+| [Invigorating Flame](../level-4/invigorating-flame.md) | 4 |  | Action + Level 4 Spell Slot | - | 18 m (60 ft)<br> 30 m (100 ft) Radius | - | - |
+| [Life Drain (Dark Justiciar)](../level-4/life-drain-dark-justiciar.md) | 4 |  | Action | 4 turns | 1.5 m (5 ft) | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Mapped Terror: Betrayal](../level-4/mapped-terror-betrayal.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft)<br> 18 m (60 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Mapped Terror: Ceremorphosis](../level-4/mapped-terror-ceremorphosis.md) | 4 |  | Action + Level 4 Spell Slot | 2 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Mapped Terror: Darkness](../level-4/mapped-terror-darkness.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Mapped Terror: Disease](../level-4/mapped-terror-disease.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Mapped Terror: Powerlessness](../level-4/mapped-terror-powerlessness.md) | 4 |  | Action + Level 4 Spell Slot | 3 turns | 18 m (60 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | - |
+| [Mark of Putrefaction](../level-4/mark-of-putrefaction.md) | 4 |  | Bonus Action | 2 turns | 12 m (40 ft) | - | - |
+| [Obliging Assistant](../level-4/obliging-assistant.md) | 4 |  | Action | - | 1.5 m (5 ft) | - | 3d6 + [Spellcasting modifier](../spells.md) [Healing](../../core-rules/healing.md) |
+| [Overwhelming Grief](../level-4/overwhelming-grief.md) | 4 |  | Bonus Action | 10 turns | 6 m (20 ft)<br> 3 m (10 ft) Radius | [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) | 1d8 [Necrotic](../../core-rules/damage-types/necrotic.md)<br>1d4 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Untenable Secret](../level-4/untenable-secret.md) | 4 |  | Action | 1 turn | 2 m (7 ft) | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 3d8 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Wail of Loss (Assistant)](../level-4/wail-of-loss-assistant.md) | 4 |  | - | 2 turns | 4 m (13 ft) Radius | [WIS](../../core-rules/abilities/wisdom.md) [Save](../../core-rules/saving-throws.md) | 4d6 [Psychic](../../core-rules/damage-types/psychic.md) |
+| [Withering Gift](../level-4/withering-gift.md) | 4 |  | Action | Until long rest | 18 m (60 ft) | - | - |
+| [Withering Theft](../level-4/withering-theft.md) | 4 |  | Action | Until long rest | 18 m (60 ft) | - | 2d8 [Necrotic](../../core-rules/damage-types/necrotic.md) |
+| [Withering Touch](../level-4/withering-touch.md) | 4 |  | Action | - | 1.5 m (5 ft) | - | 4d8 + 3 [Necrotic](../../core-rules/damage-types/necrotic.md) |

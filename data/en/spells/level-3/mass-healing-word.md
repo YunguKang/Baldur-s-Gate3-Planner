@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-[HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## How to learn
 
@@ -72,5 +72,5 @@ Used by creatures: [Hope](../../creatures/hope.md)
 
 ## Notes
 
-- This spell is particularly effective if cast by someone wearing several of the buff-on-heal items such as [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) and [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), allowing them to heal and buff the entire party in one move.
+- This spell is particularly effective if cast by someone wearing several of the buff-on-heal items such as [Hellrider's Pride](../../equipment/handwear/hellriders-pride.md), [The Whispering Promise](../../equipment/rings/the-whispering-promise.md) and [Boots of Aid and Comfort](../../equipment/footwear/boots-of-aid-and-comfort.md), allowing them to heal and buff the entire party in one move.
 - Mass Healing Word has two incantations: **Corpora Sana**, Latin for *"Heal bodies!"*, and **Vos Curo**, Latin for *"I cure you all"*.

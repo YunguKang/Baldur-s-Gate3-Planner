@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Arms of Hadar
 
-**[Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar_(condition))**
+**[Arms of Hadar](../../conditions/arms-of-hadar-condition.md)**
 
 Duration: 1 turn
 
@@ -80,4 +80,4 @@ Granted by items:
 ## Notes
 
 - The incantation for Arms of Hadar is *Morē*, the Latin command *"die!"*
-- This spell does not prevent the target from taking reactions that do not require a [Reaction](../../core-rules/resources.md) point (for example, a Paladin's [Divine Smite](../../features/actions/divine-smite-reaction.md) or a boss' [legendary action](../../unsorted/legendary-actions.md)).
+- This spell does not prevent the target from taking reactions that do not require a [Reaction](../../core-rules/resources.md) point (for example, a Paladin's [Divine Smite](../../features/actions/divine-smite-reaction.md) or a boss' [legendary action](../../features/honour-mode/legendary-actions.md)).

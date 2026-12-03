@@ -25,11 +25,11 @@ properties:
 
 # Conjure Woodland Being
 
-**Conjure Woodland Being** is a [level 4 conjuration spell](../spells.md). It summons a [Dryad](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being)) to fight alongside the caster.
+**Conjure Woodland Being** is a [level 4 conjuration spell](../spells.md). It summons a [Dryad](../../creatures/dryad-conjure-woodland-being.md) to fight alongside the caster.
 
 ## Description
 
-Conjure a [dryad](../../creatures/dryad.md) to fight alongside you. She can use [Nature's Step](https://bg3.wiki/wiki/Nature's_Step), [Entangle](../level-1/entangle.md) enemies, and [Summon](https://bg3.wiki/wiki/Fallen_Lover) a wood woad.
+Conjure a [dryad](../../creatures/dryad.md) to fight alongside you. She can use [Nature's Step](../../features/passive/natures-step.md), [Entangle](../level-1/entangle.md) enemies, and [Summon](../../features/actions/fallen-lover.md) a wood woad.
 
 ## Properties
 
@@ -48,7 +48,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Dryad (Conjure Woodland Being)
 
@@ -58,11 +58,11 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 | Hit Points | Hit Points | Hit Points | 22 | 22 | 22 |
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
 
-- **[Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) (Bonus Action)**: Your [staff](../../equipment/weapons/quarterstaff.md) or [club](../../equipment/weapons/club.md) becomes magical: it deals 4d8[Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../../core-rules/abilities.md) for [Attack rolls](../../core-rules/attacks.md).
+- **[Strengthened Shillelagh](../level-0/strengthened-shillelagh.md) (Bonus Action)**: Your [staff](../../equipment/weapons/quarterstaff.md) or [club](../../equipment/weapons/club.md) becomes magical: it deals 4d8[Bludgeoning](../../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../../core-rules/abilities.md) for [Attack rolls](../../core-rules/attacks.md).
 
-- **[Entangle](https://bg3.wiki/wiki/Entangle_(Dryad)) (Action)**: Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled_(Condition)) them.
+- **[Entangle](../level-0/entangle-dryad.md) (Action)**: Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled_(Condition)) them.
 
-- **[Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) (Action)**: Summon a [Wood Woad](../../creatures/wood-woad.md) bound to your tree to fight alongside you. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Fallen Lover](../../features/actions/fallen-lover.md) (Action)**: Summon a [Wood Woad](../../creatures/wood-woad.md) bound to your tree to fight alongside you. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 - **[Spike Growth](../level-2/spike-growth.md) (Action)**: Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../../core-rules/damage-types/piercing.md) damage for every 1.5 m (5 ft) it moves. The spikes are [Difficult Terrain](../../conditions/difficult-terrain.md), halving a creature's [Movement Speed](../../core-rules/resources.md).
 

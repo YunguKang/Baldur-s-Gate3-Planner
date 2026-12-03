@@ -49,21 +49,21 @@ UID
 
 Spell flags
 
-CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Daylight: Sphere](https://bg3.wiki/wiki/Daylight:_Sphere)
-- [Daylight: Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item)
+- [Daylight: Sphere](daylight-sphere.md)
+- [Daylight: Enchant Item](daylight-enchant-item.md)
 
 ## Condition: Daylight
 
-**[Daylight](https://bg3.wiki/wiki/Daylight_(condition))**
+**[Daylight](../../conditions/daylight-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
 - Shining with the light of the sun. Dispels [Darkness](../../core-rules/surfaces/darkness-cloud.md) within a radius of 15 m (50 ft).
-- The [Enchant Item](https://bg3.wiki/wiki/Daylight:_Enchant_Item) version of this spell requires the target creature have a [Weapon](../../equipment/weapons/weapons.md) in their main hand.
+- The [Enchant Item](daylight-enchant-item.md) version of this spell requires the target creature have a [Weapon](../../equipment/weapons/weapons.md) in their main hand.
 
 ## How to learn
 
@@ -76,9 +76,9 @@ Classes:
 
 ## Notes
 
-- Daylight does not cause [Sussur Blooms](https://bg3.wiki/wiki/Sussur_Bloom) to wither while in the [Underdark](../../locations/underdark.md).
+- Daylight does not cause [Sussur Blooms](../../items/other/sussur-bloom.md) to wither while in the [Underdark](../../locations/underdark.md).
 
 ## Bugs
 
-- Although exposing [Duergar](../../races/dwarf.md), [Drow](../../races/drow.md) and other NPCs to either variant of this spell does trigger [Sunlight Sensitivity](https://bg3.wiki/wiki/Sunlight_Sensitivity), it will not show any status effect for the player to see (e.g., as a passive or condition on their character sheets, if examined), yet one can check the combat logs to see the effects of [Disadvantage](../../core-rules/advantage.md) being applied.
+- Although exposing [Duergar](../../races/dwarf.md), [Drow](../../races/drow.md) and other NPCs to either variant of this spell does trigger [Sunlight Sensitivity](../../features/passive/sunlight-sensitivity.md), it will not show any status effect for the player to see (e.g., as a passive or condition on their character sheets, if examined), yet one can check the combat logs to see the effects of [Disadvantage](../../core-rules/advantage.md) being applied.
 - Although the in-game description of the enchant item variant lists a 20-turn limit, if applied to a character, the effect will be applied to their held main-hand weapon until [long rest](../../core-rules/resting.md) and will persist even if the caster is no longer in the active party.

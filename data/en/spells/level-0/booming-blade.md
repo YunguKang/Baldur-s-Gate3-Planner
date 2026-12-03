@@ -68,11 +68,11 @@ UID
 
 Spell flags
 
-IsDefaultWeaponAction, [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+IsDefaultWeaponAction, [IsHarmful](../technical/isharmful-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Booming Blade
 
-**[Booming Blade](https://bg3.wiki/wiki/Booming_Blade_(condition))**
+**[Booming Blade](../../conditions/booming-blade-condition.md)**
 
 Duration: 1 turn
 
@@ -111,16 +111,16 @@ Other ways to learn:
 
 - Though it is not displayed in its description, Booming Blade can be cast while [Silenced](../../conditions/silenced.md).
 - This cantrip is not correctly classified as a [Thunder](../../core-rules/damage-types/thunder.md) spell so it does not work with the following effects:
-  - [Bone-shaking Thunder](https://bg3.wiki/wiki/Bone-shaking_Thunder)
+  - [Bone-shaking Thunder](../level-4/bone-shaking-thunder.md)
   - [Destructive Wrath](../../features/passive/destructive-wrath.md)
   - [Elemental Adept: Thunder](../../features/passive/elemental-adept-thunder.md)
   - [Heart of the Storm: Thunder](../../features/actions/heart-of-the-storm-thunder.md)
   - [Necklace of Elemental Augmentation](../../equipment/amulets/necklace-of-elemental-augmentation.md)
   - [Ring of Absolute Force](../../equipment/rings/ring-of-absolute-force.md)
-  - [Prophecy: Thunderous Applause](https://bg3.wiki/wiki/Prophecy:_Thunderous_Applause)
+  - [Prophecy: Thunderous Applause](../../conditions/prophecy-thunderous-applause.md)
 - Some other elemental effects are implemented differently and work with the [Thunder](../../core-rules/damage-types/thunder.md) damage Booming Blade receives at level 5. These effects include:
   - [Boots of Elemental Momentum](../../equipment/footwear/boots-of-elemental-momentum.md)
-  - [Gloves of Belligerent Skies](https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies)
+  - [Gloves of Belligerent Skies](../../equipment/handwear/gloves-of-belligerent-skies.md)
   - [Hat of Storm Scion's Power](../../equipment/headwear/hat-of-storm-scions-power.md)
   - [Ring of Elemental Infusion](../../equipment/rings/ring-of-elemental-infusion.md)
     - Due to an additional bug, these items do *not* work in Honour mode unless the weapon itself deals elemental damage (e.g., from [Elemental Weapon](../level-3/elemental-weapon.md) or any innate elemental damage bonus).

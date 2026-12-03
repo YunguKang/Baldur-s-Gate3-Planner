@@ -26,9 +26,9 @@ properties:
 
 # Fiery Bolt
 
-> Not to be confused with [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt)
+> Not to be confused with [Fire Bolt](fire-bolt.md)
 
-**Fiery Bolt** is a [cantrip (Evocation)](https://bg3.wiki/wiki/Spells). It allows the caster to hurl a bolt of [fire](https://bg3.wiki/wiki/Fire) at an enemy. It cannot be learned by party members.
+**Fiery Bolt** is a [cantrip (Evocation)](../spells.md). It allows the caster to hurl a bolt of [fire](../../core-rules/damage-types/fire.md) at an enemy. It cannot be learned by party members.
 
 ## Description
 
@@ -36,10 +36,10 @@ Hurl a mote of fire.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
-- **Damage: 1~4**: 1d4 [Fire](https://bg3.wiki/wiki/Fire)
+- **Cost**: [Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Fire](../../core-rules/damage-types/fire.md)
 - **Details**
-  - [Attack Roll](https://bg3.wiki/wiki/Attack_Roll)
+  - [Attack Roll](../../core-rules/attacks.md)
   - Range: 8 m (27 ft)
 
 ## Technical details
@@ -50,8 +50,8 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag)), [RangeIgnoreVerticalThreshold](https://bg3.wiki/wiki/RangeIgnoreVerticalThreshold_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md), [RangeIgnoreVerticalThreshold](../technical/rangeignoreverticalthreshold-spell-flag.md)
 
 ## How to learn
 
-Used by creatures: [Lesser Imp](https://bg3.wiki/wiki/Lesser_Imp)
+Used by creatures: [Lesser Imp](../../creatures/lesser-imp.md)

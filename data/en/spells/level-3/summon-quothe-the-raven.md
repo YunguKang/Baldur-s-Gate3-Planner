@@ -25,7 +25,7 @@ properties:
 
 # Summon Quothe the Raven
 
-> See also [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven)
+> See also [Find Familiar: Raven](../level-1/find-familiar-raven.md)
 
 **Summon Quothe the Raven** is a [level 3 conjuration spell](../spells.md). It summons the raven Quothe.
 
@@ -33,7 +33,7 @@ properties:
 
 Summon a raven familiar that can Blind enemies with its beak.
 
-When a hostile creature kills the raven familiar, they must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or become [Ensnared](https://bg3.wiki/wiki/Ensnared).
+When a hostile creature kills the raven familiar, they must succeed a Dexterity [Saving Throw](../../core-rules/saving-throws.md) or become [Ensnared](../../conditions/ensnared.md).
 
 ## Properties
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Quothe
 
@@ -65,25 +65,25 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 | Armour Class | Armour Class | Armour Class | 12 | 12 | 12 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Raven_Familiar)) (Action)**: Peck at a target.
+- **[Beak Attack](../../features/actions/beak-attack-raven-familiar.md) (Action)**: Peck at a target.
 
 - **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
-- **[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar)) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
+- **[Rend Vision](../../features/actions/rend-vision-raven-familiar.md) (Action)**: Attack a creature's eyes and [Blind](../../conditions/blinded.md) it.
 
 ## How to learn
 
 Granted by items:
 
-- [Raven Gloves](https://bg3.wiki/wiki/Raven_Gloves)
+- [Raven Gloves](../../equipment/handwear/raven-gloves.md)
 
 ## Notes
 
 - The raven is unsummoned if the Raven Gloves are unequipped.
-- This spell counts as a level 3 [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven), which means:
+- This spell counts as a level 3 [Find Familiar: Raven](../level-1/find-familiar-raven.md), which means:
   - The wearer cannot use this at the same time as an any variant of [Find Familiar](../level-1/find-familiar.md).
   - The summoned raven has 1 HP and 12 AC like the level 1 version.
-- The raven's name is a [cultural reference](https://bg3.wiki/wiki/Cultural_references#Edgar_Allan_Poe) to the famous refrain: "Quoth the Raven, 'Nevermore.'" from Edgar Allen Poe's poem "The Raven". It may also be a reference to the raven named Quoth in the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) novels of Terry Pratchett, himself a reference to Poe's poem.
+- The raven's name is a [cultural reference](../../lore/cultural-references.md) to the famous refrain: "Quoth the Raven, 'Nevermore.'" from Edgar Allen Poe's poem "The Raven". It may also be a reference to the raven named Quoth in the [Discworld](https://bg3.wiki/wiki/Cultural_References#Discworld) novels of Terry Pratchett, himself a reference to Poe's poem.
 
 ## Bugs
 

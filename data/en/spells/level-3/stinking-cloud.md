@@ -27,7 +27,7 @@ properties:
 
 # Stinking Cloud
 
-**Stinking Cloud** is a [level 3 conjuration spell](../spells.md). It allows spellcasters to create a nauseating cloud of gas which can prevent creatures from taking actions. Targets must make [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) every turn while they are in the area of effect or become [Nauseous](https://bg3.wiki/wiki/Nauseous).
+**Stinking Cloud** is a [level 3 conjuration spell](../spells.md). It allows spellcasters to create a nauseating cloud of gas which can prevent creatures from taking actions. Targets must make [Constitution](../../core-rules/abilities/constitution.md) [Saving Throws](../../core-rules/saving-throws.md) every turn while they are in the area of effect or become [Nauseous](../../conditions/nauseous.md).
 
 ## Description
 
@@ -54,11 +54,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Area: Stinking Cloud
 
-**[Stinking Cloud](https://bg3.wiki/wiki/Stinking_Cloud_(cloud))**Duration: 10 turnsAoE: 6 m (20 ft) Radius Creatures caught in this cloud might be prevented from taking actions due to its foul smell. Type: [Cloud](../../core-rules/areas.md) Condition: Nauseous **[Nauseous](https://bg3.wiki/wiki/Nauseous)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't take [Actions](../../core-rules/resources.md)
+**[Stinking Cloud](../../core-rules/surfaces/stinking-cloud-cloud.md)**Duration: 10 turnsAoE: 6 m (20 ft) Radius Creatures caught in this cloud might be prevented from taking actions due to its foul smell. Type: [Cloud](../../core-rules/areas.md) Condition: Nauseous **[Nauseous](../../conditions/nauseous.md)**[CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md) ([Spell save DC](../../core-rules/dice-rolls.md)) • Can't take [Actions](../../core-rules/resources.md)
 
 ## How to learn
 
@@ -68,10 +68,10 @@ Classes:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Stinking Cloud](https://bg3.wiki/wiki/Scroll_of_Stinking_Cloud) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 3 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Stinking Cloud](../../items/consumables/scroll-of-stinking-cloud.md) to their spellbooks.
 
 ## Notes
 
 - The incantation for Stinking Cloud is **Impero Tibi**, Latin for *"I command you"*.
-- As [Nauseous](https://bg3.wiki/wiki/Nauseous) is a condition in the [Poisoned](../../conditions/technical/poisoned-status-group.md) group, there are many ways to achieve [Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) and immunity against this condition.
+- As [Nauseous](../../conditions/nauseous.md) is a condition in the [Poisoned](../../conditions/technical/poisoned-status-group.md) group, there are many ways to achieve [Advantage](../../core-rules/advantage.md) on [saving throws](../../core-rules/saving-throws.md) and immunity against this condition.
   - [Elixir of Poison Resistance](../../items/consumables/elixir-of-poison-resistance.md) is a way to achieve immunity to **Stinking Cloud** since early game, making it much more useful.

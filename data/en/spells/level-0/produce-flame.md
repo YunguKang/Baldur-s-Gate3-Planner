@@ -54,16 +54,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Grants:
 
-- [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl)
-- [Produce Flame: Dismiss](https://bg3.wiki/wiki/Produce_Flame:_Dismiss)
+- [Produce Flame: Hurl](produce-flame-hurl.md)
+- [Produce Flame: Dismiss](produce-flame-dismiss.md)
 
 ## Condition: Produce Flame
 
-**[Produce Flame](https://bg3.wiki/wiki/Produce_Flame_(condition))**
+**[Produce Flame](../../conditions/produce-flame-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -99,5 +99,5 @@ Other ways to learn:
 
 ## Bugs
 
-- The damage on the tooltip for Produce Flame is not marked correctly for the increases at level 5 and 10. The tooltip for the throwing action, [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl), is marked correctly, and the damage scales correctly.
-- The version of this Cantrip granted to [Asmodeus tieflings](../../races/tiefling.md) uses the character's Wisdom modifier to hurl the flame, rather than Charisma as stated in the [Produce Flame: Hurl](https://bg3.wiki/wiki/Produce_Flame:_Hurl) tooltip.
+- The damage on the tooltip for Produce Flame is not marked correctly for the increases at level 5 and 10. The tooltip for the throwing action, [Produce Flame: Hurl](produce-flame-hurl.md), is marked correctly, and the damage scales correctly.
+- The version of this Cantrip granted to [Asmodeus tieflings](../../races/tiefling.md) uses the character's Wisdom modifier to hurl the flame, rather than Charisma as stated in the [Produce Flame: Hurl](produce-flame-hurl.md) tooltip.

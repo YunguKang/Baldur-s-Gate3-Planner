@@ -31,7 +31,7 @@ properties:
 
 Protect an ally against the attacks and powers of [aberrations](https://bg3.wiki/wiki/Aberrations), [celestials](../../races/celestial.md), [elementals](https://bg3.wiki/wiki/Elementals), [fey](../../creatures/fey.md), [fiends](../../races/fiend.md), and [undead](../../races/undead.md).
 
-The targets can't be [Charmed](../../conditions/charmed.md),*[See: Bugs]* [Frightened](../../conditions/technical/frightened-status-group.md), or [Possessed](https://bg3.wiki/wiki/Possessed_(status_group)) by them, and when these creatures attack it, they have [Disadvantage](../../core-rules/advantage.md).
+The targets can't be [Charmed](../../conditions/charmed.md),*[See: Bugs]* [Frightened](../../conditions/technical/frightened-status-group.md), or [Possessed](../../conditions/technical/possessed-status-group.md) by them, and when these creatures attack it, they have [Disadvantage](../../core-rules/advantage.md).
 
 ## Properties
 
@@ -52,16 +52,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Protection from Evil and Good
 
-**[Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good_(condition))**
+**[Protection from Evil and Good](../../conditions/protection-from-evil-and-good-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
 - The target is protected against [aberrations](https://bg3.wiki/wiki/Aberrations), [celestials](../../races/celestial.md), [elementals](https://bg3.wiki/wiki/Elementals), [fey](../../creatures/fey.md), [fiends](../../races/fiend.md), and [undead](../../races/undead.md). These creatures have [Disadvantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md) against the target.
-- Can't be [Frightened](../../conditions/technical/frightened-status-group.md) or [Possessed](https://bg3.wiki/wiki/Possessed_(status_group)).
+- Can't be [Frightened](../../conditions/technical/frightened-status-group.md) or [Possessed](../../conditions/technical/possessed-status-group.md).
 
 ## How to learn
 
@@ -84,7 +84,7 @@ Granted by items:
 Other ways to learn:
 
 - Granted to [Rangers](../../classes/ranger.md) who pick [Keeper of the Veil](../../features/passive/keeper-of-the-veil.md) as their Favoured Enemy at level 1, 6, or 10. Recharge: [Long rest](../../core-rules/resting.md)
-- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Protection from Evil and Good](https://bg3.wiki/wiki/Scroll_of_Protection_from_Evil_and_Good) to their spellbooks.
+- [Wizards](../../classes/wizard.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Protection from Evil and Good](../../items/consumables/scroll-of-protection-from-evil-and-good.md) to their spellbooks.
 
 ## Notes
 

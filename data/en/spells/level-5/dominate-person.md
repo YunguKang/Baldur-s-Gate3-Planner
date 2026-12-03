@@ -31,7 +31,7 @@ properties:
 
 ## Description
 
-[Dominate](https://bg3.wiki/wiki/Dominated) a nearby humanoid. Allies are unaffected.
+[Dominate](../../conditions/dominated.md) a nearby humanoid. Allies are unaffected.
 
 Every time the creature takes damage, it may repeat the [Saving Throw](../../core-rules/saving-throws.md) against your domination.
 
@@ -55,11 +55,11 @@ UID
 
 Spell flags
 
-[HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Dominated
 
-**[Dominated](https://bg3.wiki/wiki/Dominated)**
+**[Dominated](../../conditions/dominated.md)**
 
 Duration: 10 turns
 
@@ -80,7 +80,7 @@ Granted by items:
 
 Other ways to learn:
 
-- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Dominate Person](https://bg3.wiki/wiki/Scroll_of_Dominate_Person) to their spellbooks.
+- [Wizards](../../classes/wizard.md) with a [Level 5 Spell Slot](../spells.md) can [transcribe](../../core-rules/transcribing-scrolls.md) a [Scroll of Dominate Person](../../items/consumables/scroll-of-dominate-person.md) to their spellbooks.
 
 ## Notes
 

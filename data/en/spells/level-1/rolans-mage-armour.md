@@ -22,17 +22,17 @@ properties:
 
 # Rolan's Mage Armour
 
-> See also: [Mage Armour](https://bg3.wiki/wiki/Mage_Armour)
+> See also: [Mage Armour](mage-armour.md)
 
-**Rolan's Mage Armour** is a [level 1 abjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the [Mage Armour](https://bg3.wiki/wiki/Mage_Armour) spell, unique to [Rolan](https://bg3.wiki/wiki/Rolan). It cannot be learned by party members.
+**Rolan's Mage Armour** is a [level 1 abjuration spell](../spells.md). This spell is a variant of the [Mage Armour](mage-armour.md) spell, unique to [Rolan](../../creatures/rolan.md). It cannot be learned by party members.
 
 ## Description
 
-Grant a creature a rudimentary defensive boost, increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2
+Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../../core-rules/armour-class.md) by 2
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**: Range: 8 m (27 ft)
 
 ## At higher levels
@@ -47,21 +47,21 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Rolan's Mage Armour
 
-**[Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan%27s_Mage_Armour_(condition))**
+**[Rolan's Mage Armour](../../conditions/rolans-mage-armour-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Grant a creature a rudimentary defensive boost, increasing its [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2.
+- Grant a creature a rudimentary defensive boost, increasing its [Armour Class](../../core-rules/armour-class.md) by 2.
 
 ## How to learn
 
-Used by creatures: [Rolan](https://bg3.wiki/wiki/Rolan)
+Used by creatures: [Rolan](../../creatures/rolan.md)
 
 ## Notes
 
-- This spell cannot be learned by a playable character. It is only available to [Rolan](https://bg3.wiki/wiki/Rolan).
+- This spell cannot be learned by a playable character. It is only available to [Rolan](../../creatures/rolan.md).
 - This version of Mage Armour provides a flat +2 AC bonus that stacks with armour.

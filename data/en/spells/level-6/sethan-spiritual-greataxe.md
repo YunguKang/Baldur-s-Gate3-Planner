@@ -26,9 +26,9 @@ properties:
 
 # Sethan: Spiritual Greataxe
 
-**Sethan: Spiritual Greataxe** is a [level 6 evocation spell](../spells.md). This is a unique item spell allows the wielder of [Sethan](../../equipment/weapons/sethan.md) to summon an [ethereal greataxe](https://bg3.wiki/wiki/Spiritual_Weapon_(greataxe)) that can attack enemies.
+**Sethan: Spiritual Greataxe** is a [level 6 evocation spell](../spells.md). This is a unique item spell allows the wielder of [Sethan](../../equipment/weapons/sethan.md) to summon an [ethereal greataxe](../../creatures/spiritual-weapon-greataxe.md) that can attack enemies.
 
-This is equivalent to the [Cleric](../../classes/cleric.md) spell [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe) cast at level 6.
+This is equivalent to the [Cleric](../../classes/cleric.md) spell [Spiritual Weapon: Greataxe](../level-2/spiritual-weapon-greataxe.md) cast at level 6.
 
 ## Description
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Spiritual Weapon (greataxe)
 
@@ -66,11 +66,11 @@ CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki
 | Movement Speed | Movement Speed | Movement Speed | 6 m (20 ft) | 6 m (20 ft) | 6 m (20 ft) |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Greataxe Slash](https://bg3.wiki/wiki/Greataxe_Slash) (Bonus Action)**: Cleave into a target with your mighty head.
+- **[Greataxe Slash](../../features/actions/greataxe-slash.md) (Bonus Action)**: Cleave into a target with your mighty head.
 
-- **[Lacerate](https://bg3.wiki/wiki/Lacerate_(Spiritual_Weapon)) (Bonus Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Lacerate](../../features/actions/lacerate-spiritual-weapon.md) (Bonus Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(Spiritual_Weapon)) (Movement Speed)**: Fly to a target position
+- **[Fly](../../features/actions/fly-spiritual-weapon.md) (Movement Speed)**: Fly to a target position
 
 ## How to learn
 

@@ -51,15 +51,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Draconic Elemental Weapon: Acid](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Acid)
-- [Draconic Elemental Weapon: Cold](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Cold)
-- [Draconic Elemental Weapon: Fire](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Fire)
-- [Draconic Elemental Weapon: Lightning](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Lightning)
-- [Draconic Elemental Weapon: Thunder](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Thunder)
+- [Draconic Elemental Weapon: Acid](draconic-elemental-weapon-acid.md)
+- [Draconic Elemental Weapon: Cold](draconic-elemental-weapon-cold.md)
+- [Draconic Elemental Weapon: Fire](draconic-elemental-weapon-fire.md)
+- [Draconic Elemental Weapon: Lightning](draconic-elemental-weapon-lightning.md)
+- [Draconic Elemental Weapon: Thunder](draconic-elemental-weapon-thunder.md)
 
 ## How to learn
 

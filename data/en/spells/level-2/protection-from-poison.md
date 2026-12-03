@@ -48,11 +48,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Protection from Poison
 
-**[Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison_(condition))**
+**[Protection from Poison](../../conditions/protection-from-poison-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -69,12 +69,12 @@ Classes:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Protection from Poison](https://bg3.wiki/wiki/Scroll_of_Protection_from_Poison) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Protection from Poison](../../items/consumables/scroll-of-protection-from-poison.md) has been entirely removed from the game.
 
 ## Notes
 
 - If cast by a [Cleric](../../classes/cleric.md), [Druid](../../classes/druid.md), or [Paladin](../../classes/paladin.md), this spell must remain [Prepared](../spells.md); removing Protection from Poison from the caster's Prepared Spells list removes the buff from all party members whom the caster applied it to.
-- In addition to [Poisoned](../../conditions/poisoned.md), this spell also grants [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Cloudkill](../level-5/cloudkill.md), [Nauseous](https://bg3.wiki/wiki/Nauseous), [Poisonous Slime Bomb](https://bg3.wiki/wiki/Poisonous_Slime_Bomb), and poison coatings.
+- In addition to [Poisoned](../../conditions/poisoned.md), this spell also grants [Advantage](../../core-rules/advantage.md) on [Saving Throws](../../core-rules/saving-throws.md) against [Cloudkill](../level-5/cloudkill.md), [Nauseous](../../conditions/nauseous.md), [Poisonous Slime Bomb](../../items/consumables/poisonous-slime-bomb.md), and poison coatings.
 
 ## Bugs
 

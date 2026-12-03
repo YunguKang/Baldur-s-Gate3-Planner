@@ -30,20 +30,20 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-**Ensnaring Shock** is a [cantrip](https://bg3.wiki/wiki/Spells). It makes a melee attack that inflicts [Lightning](https://bg3.wiki/wiki/Lightning) damage and prevents the target from taking Reactions.
+**Ensnaring Shock** is a [cantrip](../spells.md). It makes a melee attack that inflicts [Lightning](../../core-rules/damage-types/lightning.md) damage and prevents the target from taking Reactions.
 
 ## Description
 
-Consume 4 of your [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges) to mark a foe. When the target moves create an electrical blast with Range: 2 m (6.5 ft) radius that deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+Consume 4 of your [Lightning Charges](../../conditions/lightning-charges.md) to mark a foe. When the target moves create an electrical blast with Range: 2 m (6.5 ft) radius that deals 1d4 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
-- **Damage: 1~4**: 1d4 [Lightning](https://bg3.wiki/wiki/Lightning)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
+- **Damage: 1~4**: 1d4 [Lightning](../../core-rules/damage-types/lightning.md)
 - **Details**
-  - [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md)
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+  - Recharge: [Short rest](../../core-rules/resting.md)
 
 ## Technical details
 
@@ -53,20 +53,20 @@ UID
 
 Spell flags
 
-[IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Charged Lightning: Tempest Steps
 
-**[Charged Lightning: Tempest Steps](https://bg3.wiki/wiki/Charged_Lightning:_Tempest_Steps)**
+**[Charged Lightning: Tempest Steps](../../conditions/charged-lightning-tempest-steps.md)**
 
 Duration: 4 turns
 
-[DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 13)
+[DEX](../../core-rules/abilities/dexterity.md) [Save](../../core-rules/saving-throws.md) ([DC](../../core-rules/dice-rolls.md) 13)
 
-- Wherever you walk, create a crackling explosion with 2 m (7 ft) radius that deals 1d4 [Lightning](https://bg3.wiki/wiki/Lightning).
+- Wherever you walk, create a crackling explosion with 2 m (7 ft) radius that deals 1d4 [Lightning](../../core-rules/damage-types/lightning.md).
 
 ## How to learn
 
 Granted by items:
 
-- [A Sparking Promise](https://bg3.wiki/wiki/A_Sparking_Promise)
+- [A Sparking Promise](../../equipment/rings/a-sparking-promise.md)

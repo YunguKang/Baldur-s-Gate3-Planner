@@ -23,16 +23,16 @@ properties:
 
 # Fire Shield: Chill
 
-**Fire Shield: Chill** is a [level 4 evocation spell](https://bg3.wiki/wiki/Spells). This spell shields the spellcaster with ice-cold flames. It is a variant of [Fire Shield](https://bg3.wiki/wiki/Fire_Shield).
+**Fire Shield: Chill** is a [level 4 evocation spell](../spells.md). This spell shields the spellcaster with ice-cold flames. It is a variant of [Fire Shield](fire-shield.md).
 
 ## Description
 
-Ice-cold flames shed light in a 3 m (10 ft) radius. You take only [half the damage](https://bg3.wiki/wiki/Resistance) of all [Fire](https://bg3.wiki/wiki/Fire) damage, and deal 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits you with a melee attack.
+Ice-cold flames shed light in a 3 m (10 ft) radius. You take only [half the damage](../../core-rules/resistances.md) of all [Fire](../../core-rules/damage-types/fire.md) damage, and deal 2d8 [Cold](../../core-rules/damage-types/cold.md) damage to anyone who hits you with a melee attack.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 2~16**: 2d8 [Cold](https://bg3.wiki/wiki/Cold) (Against melee attackers)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
+- **Damage: 2~16**: 2d8 [Cold](../../core-rules/damage-types/cold.md) (Against melee attackers)
 - **Details**: Melee: 1.5 m (5 ft)
 
 ## At higher levels
@@ -47,31 +47,31 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Fire Shield: Chill
 
-**[Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))**
+**[Fire Shield: Chill](../../conditions/fire-shield-chill-condition.md)**
 
 Duration: 10 turns
 
 - Wreathed in ice-cold flames.
 - Sheds light in a 3 m (10 ft) radius.
-- Has [Resistance](https://bg3.wiki/wiki/Resistance) to [Fire](https://bg3.wiki/wiki/Fire) damage.
-- Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack.
+- Has [Resistance](../../core-rules/resistances.md) to [Fire](../../core-rules/damage-types/fire.md) damage.
+- Deals 2d8 [Cold](../../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack.
 
 ## How to learn
 
 Granted by items:
 
-- [Absolute's Protector](https://bg3.wiki/wiki/Absolute%27s_Protector) (Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest))
+- [Absolute's Protector](../../equipment/shields/absolutes-protector.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
-This spell is a variation of:<br>[Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
+This spell is a variation of:<br>[Fire Shield](fire-shield.md)
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](https://bg3.wiki/wiki/Wizard) to [transcribe](https://bg3.wiki/wiki/Transcribing_scrolls) to their spellbooks. [Scroll of Fire Shield: Chill](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill) is unobtainable without third party tools.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Fire Shield: Chill](../../items/consumables/scroll-of-fire-shield-chill.md) is unobtainable without third party tools.
 
 ## Notes
 
-- If the attacker scores a critical hit, the damage from Fire Shield: Chill is doubled to 4d8 [Cold](https://bg3.wiki/wiki/Cold).
+- If the attacker scores a critical hit, the damage from Fire Shield: Chill is doubled to 4d8 [Cold](../../core-rules/damage-types/cold.md).

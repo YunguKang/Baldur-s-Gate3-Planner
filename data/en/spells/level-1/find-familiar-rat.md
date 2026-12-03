@@ -26,19 +26,19 @@ properties:
 
 # Find Familiar: Rat
 
-**Find Familiar: Rat** is a [level 1 conjuration spell](https://bg3.wiki/wiki/Spells). This spell is a variant of the spell [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) that summons a small rat.
+**Find Familiar: Rat** is a [level 1 conjuration spell](../spells.md). This spell is a variant of the spell [Find Familiar](find-familiar.md) that summons a small rat.
 
 ## Description
 
-Summon a rat familiar with an [Infectious Bite](https://bg3.wiki/wiki/Infectious_Bite_(Rat)).
+Summon a rat familiar with an [Infectious Bite](../../features/actions/infectious-bite-rat.md).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 1 Spell Slot](../spells.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
-  - [Ritual](https://bg3.wiki/wiki/Spells#Ritual_spells)
+  - Recharge: [Short rest](../../core-rules/resting.md)
+  - [Ritual](../spells.md)
 
 ## At higher levels
 
@@ -52,18 +52,18 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Conjured Rat
 
-| [STR](https://bg3.wiki/wiki/Strength) **2** (-4) | [DEX](https://bg3.wiki/wiki/Dexterity) **11** | [CON](https://bg3.wiki/wiki/Constitution) **9** (-1) | [INT](https://bg3.wiki/wiki/Intelligence) **2** (-4) | [WIS](https://bg3.wiki/wiki/Wisdom) **10** | [CHA](https://bg3.wiki/wiki/Charisma) **4** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **2** (-4) | [DEX](../../core-rules/abilities/dexterity.md) **11** | [CON](../../core-rules/abilities/constitution.md) **9** (-1) | [INT](../../core-rules/abilities/intelligence.md) **2** (-4) | [WIS](../../core-rules/abilities/wisdom.md) **10** | [CHA](../../core-rules/abilities/charisma.md) **4** (-3) |
 |---|---|---|---|---|---|
 | Hit Points | Hit Points | Hit Points | 1 | 1 | 1 |
 | Armour Class | Armour Class | Armour Class | 10 | 10 | 10 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Infectious Bite](https://bg3.wiki/wiki/Infectious_Bite_(Rat)) (Action)**: Bite a creature and [Infect](https://bg3.wiki/wiki/Infected_(Condition)) it.
+- **[Infectious Bite](../../features/actions/infectious-bite-rat.md) (Action)**: Bite a creature and [Infect](https://bg3.wiki/wiki/Infected_(Condition)) it.
 
 ## How to learn
 
-This spell is a variation of:<br>[Find Familiar](https://bg3.wiki/wiki/Find_Familiar)
+This spell is a variation of:<br>[Find Familiar](find-familiar.md)

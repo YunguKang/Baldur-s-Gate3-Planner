@@ -47,7 +47,7 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md)
 
 ## Creature: Shadow
 
@@ -58,9 +58,9 @@ Spell flags
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
 | Movement Speed | Movement Speed | Movement Speed | 10 m (33 ft) | 10 m (33 ft) | 10 m (33 ft) |
 
-- **[Necrotic Claws](https://bg3.wiki/wiki/Necrotic_Claws_(Shadow)) (Action)**: Lash out with cursed claws.
+- **[Necrotic Claws](../../features/actions/necrotic-claws-shadow.md) (Action)**: Lash out with cursed claws.
 
-- **[Strength Drain](https://bg3.wiki/wiki/Strength_Drain) (Action)**: Claw a foe's heart and possibly leech its [Strength](../../core-rules/abilities/strength.md) by 3. The target dies if its Strength is reduced to 0.
+- **[Strength Drain](../../features/actions/strength-drain.md) (Action)**: Claw a foe's heart and possibly leech its [Strength](../../core-rules/abilities/strength.md) by 3. The target dies if its Strength is reduced to 0.
 
 ## How to learn
 
@@ -71,4 +71,4 @@ Granted by items:
 ## Bugs
 
 - The ingame tooltip states "The target must be a Medium or Small corpse", but a corpse is not required; the spell conjures a creature from within the lantern.
-- Despite this spell's name, the creature summoned is a [Shadow](../../creatures/shadow-creature.md), not the more powerful [Wraith](https://bg3.wiki/wiki/Wraith_(creature)). It is unable to climb surfaces such as ladders and knotted roots, and is unable to [Jump](../../features/actions/jump.md), [Fly](../../features/actions/fly-class-action.md), or [Warp](https://bg3.wiki/wiki/Elemental_Warp), meaning it may be unable to follow the party to certain areas. Regrouping is possible by entering a new area or using [Waypoints](https://bg3.wiki/wiki/Ancient_Sigil_Circle).
+- Despite this spell's name, the creature summoned is a [Shadow](../../creatures/shadow-creature.md), not the more powerful [Wraith](../../creatures/wraith-creature.md). It is unable to climb surfaces such as ladders and knotted roots, and is unable to [Jump](../../features/actions/jump.md), [Fly](../../features/actions/fly-class-action.md), or [Warp](../../features/actions/elemental-warp.md), meaning it may be unable to follow the party to certain areas. Regrouping is possible by entering a new area or using [Waypoints](../../core-rules/ancient-sigil-circle.md).

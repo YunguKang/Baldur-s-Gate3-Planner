@@ -52,15 +52,15 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Variants
 
-- [Command: Approach](https://bg3.wiki/wiki/Command:_Approach)
-- [Command: Drop](https://bg3.wiki/wiki/Command:_Drop)
-- [Command: Flee](https://bg3.wiki/wiki/Command:_Flee)
-- [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel)
-- [Command: Halt](https://bg3.wiki/wiki/Command:_Halt)
+- [Command: Approach](command-approach.md)
+- [Command: Drop](command-drop.md)
+- [Command: Flee](command-flee.md)
+- [Command: Grovel](command-grovel.md)
+- [Command: Halt](command-halt.md)
 
 ## How to learn
 
@@ -76,11 +76,11 @@ Granted by feats: [Magic Initiate: Cleric](../../features/passive/magic-initiate
 
 Granted by items:
 
-- [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant) (Recharge: [Long rest](../../core-rules/resting.md))
+- [Gauntlet of the Tyrant](../../equipment/handwear/gauntlet-of-the-tyrant.md) (Recharge: [Long rest](../../core-rules/resting.md))
 - [Salty Scimitar(rrr)](../../equipment/weapons/salty-scimitar-rrr.md) (Recharge: [Long rest](../../core-rules/resting.md))
 
 ## Notes
 
-- A creature will not obey a command that is directly harmful, such as [Command: Approach](https://bg3.wiki/wiki/Command:_Approach) through a damaging surface. However, a creature will obey *indirectly* harmful commands, such as [Command: Approach](https://bg3.wiki/wiki/Command:_Approach) causing [Opportunity Attacks](../../features/passive/opportunity-attack.md) as the creature leaves the threat range of melee creatures. This can cause a creature to take massive damage when surrounded.
-- Arguably one of the most useful spells in the game, this spell does not require [concentration](../../core-rules/concentration.md) and can be used immediately, while on the [Nautiloid](../../locations/nautiloid.md) in the [Prologue](../../quests/escape-the-nautiloid.md) – and throughout all three Acts of the game – to temporarily disable (most) opponents or force them to [drop](https://bg3.wiki/wiki/Command:_Drop) their weapon, often to highly advantageous effect.
+- A creature will not obey a command that is directly harmful, such as [Command: Approach](command-approach.md) through a damaging surface. However, a creature will obey *indirectly* harmful commands, such as [Command: Approach](command-approach.md) causing [Opportunity Attacks](../../features/passive/opportunity-attack.md) as the creature leaves the threat range of melee creatures. This can cause a creature to take massive damage when surrounded.
+- Arguably one of the most useful spells in the game, this spell does not require [concentration](../../core-rules/concentration.md) and can be used immediately, while on the [Nautiloid](../../locations/nautiloid.md) in the [Prologue](../../quests/escape-the-nautiloid.md) – and throughout all three Acts of the game – to temporarily disable (most) opponents or force them to [drop](command-drop.md) their weapon, often to highly advantageous effect.
 - A [sorcerer](../../classes/sorcerer.md) can double the length of Command using [Metamagic: Extended Spell](../../features/passive/metamagic-extended-spell.md). Notably, targets are only given the chance to roll a saving throw when the spell is initially cast; if they fail, they are effectively disabled for two turns without the opportunity to roll again.

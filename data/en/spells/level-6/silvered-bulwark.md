@@ -23,18 +23,18 @@ properties:
 
 # Silvered Bulwark
 
-**Silvered Bulwark** is a [level 6 abjuration spell](https://bg3.wiki/wiki/Spells). [Moonlight Slivers](https://bg3.wiki/wiki/Moonlight_Sliver) may use this to place a globe of invulnerability around Dame Aylin, making her Immune to damage. It cannot be learned by party members.
+**Silvered Bulwark** is a [level 6 abjuration spell](../spells.md). [Moonlight Slivers](../../creatures/moonlight-sliver.md) may use this to place a globe of invulnerability around Dame Aylin, making her Immune to damage. It cannot be learned by party members.
 
 ## Description
 
-Form an impenetrable barrier of moonlight around a target that follows them and makes all creatures within [Immune](https://bg3.wiki/wiki/Immune) to damage.
+Form an impenetrable barrier of moonlight around a target that follows them and makes all creatures within [Immune](../../core-rules/resistances.md) to damage.
 
 ## Properties
 
-- **Cost**: [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action)
+- **Cost**: [Bonus Action](../../core-rules/resources.md)
 - **Details**
   - Range: 18 m (60 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
@@ -48,16 +48,16 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Silvered Bulwark
 
-**[Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark_(condition))**
+**[Silvered Bulwark](../../conditions/silvered-bulwark-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Affected entity is [Immune](https://bg3.wiki/wiki/Immune) to all damage. This protection is shared by every creature and object within the barrier.
+- Affected entity is [Immune](../../core-rules/resistances.md) to all damage. This protection is shared by every creature and object within the barrier.
 
 ## How to learn
 
-Used by creatures: [Moonlight Sliver](https://bg3.wiki/wiki/Moonlight_Sliver)
+Used by creatures: [Moonlight Sliver](../../creatures/moonlight-sliver.md)

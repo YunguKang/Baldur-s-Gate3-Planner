@@ -53,11 +53,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Armour of Agathys
 
-**[Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys_(condition))**
+**[Armour of Agathys](../../conditions/armour-of-agathys-condition.md)**
 
 Duration: Until [long rest](../../core-rules/resting.md)
 
@@ -79,7 +79,7 @@ Granted by items:
 
 Other ways to learn:
 
-- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Armour of Agathys](https://bg3.wiki/wiki/Scroll_of_Armour_of_Agathys) has been entirely removed from the game.
+- There are no scrolls available for [wizards](../../classes/wizard.md) to [transcribe](../../core-rules/transcribing-scrolls.md) to their spellbooks. [Scroll of Armour of Agathys](../../items/consumables/scroll-of-armour-of-agathys.md) has been entirely removed from the game.
 
 ## Notes
 

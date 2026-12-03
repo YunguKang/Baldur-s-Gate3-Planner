@@ -32,7 +32,7 @@ properties:
 
 ## Description
 
-Summon a familiar with the form of a quasit that can turn Invisible and [Scare](https://bg3.wiki/wiki/Scare) enemies.
+Summon a familiar with the form of a quasit that can turn Invisible and [Scare](../../features/actions/scare.md) enemies.
 
 ## Properties
 
@@ -54,7 +54,7 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGroundRangeExtension_(spell_flag)), [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](../technical/hashighgroundrangeextension-spell-flag.md), [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Conjured Quasit
 
@@ -64,11 +64,11 @@ CannotTargetCharacter, CannotTargetItems, [HasHighGroundRangeExtension](https://
 | Armour Class | Armour Class | Armour Class | 13 | 13 | 13 |
 | Size | Size | Size | Small | Small | Small |
 
-- **[Claws](https://bg3.wiki/wiki/Claws_(Quasit)) (Action)**: Lash out with deadly claws.
+- **[Claws](../../features/actions/claws-quasit.md) (Action)**: Lash out with deadly claws.
 
-- **[Invisibility](https://bg3.wiki/wiki/Invisibility_(Quasit)) (Action)**: Become Invisible.
+- **[Invisibility](../../features/actions/invisibility-quasit.md) (Action)**: Become Invisible.
 
-- **[Scare](https://bg3.wiki/wiki/Scare) (Action)**: Lash at a creature to [Frighten](../../conditions/frightened.md) it. (Recharge: [Short rest](../../core-rules/resting.md).)
+- **[Scare](../../features/actions/scare.md) (Action)**: Lash at a creature to [Frighten](../../conditions/frightened.md) it. (Recharge: [Short rest](../../core-rules/resting.md).)
 
 ## How to learn
 

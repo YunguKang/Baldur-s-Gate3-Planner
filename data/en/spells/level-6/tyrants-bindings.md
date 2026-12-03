@@ -56,11 +56,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsHarmful](../technical/isharmful-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Chain of Tyranny
 
-**[Chain of Tyranny](https://bg3.wiki/wiki/Chain_of_Tyranny)**
+**[Chain of Tyranny](../../conditions/chain-of-tyranny.md)**
 
 Duration: 1 turn
 
@@ -74,4 +74,4 @@ Used by creatures: [Enver Gortash](../../creatures/enver-gortash.md)
 
 ## Notes
 
-- The damage is dealt at the start of Gortash's next turn. Prematurely breaking the chains by breaking Gortash's [concentration](../../core-rules/concentration.md) does not apply the damage despite the vague wording of [Chain of Tyranny](https://bg3.wiki/wiki/Chain_of_Tyranny).
+- The damage is dealt at the start of Gortash's next turn. Prematurely breaking the chains by breaking Gortash's [concentration](../../core-rules/concentration.md) does not apply the damage despite the vague wording of [Chain of Tyranny](../../conditions/chain-of-tyranny.md).

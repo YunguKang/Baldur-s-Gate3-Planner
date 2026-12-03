@@ -51,11 +51,11 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Cindersnap Reflexes
 
-**[Cindersnap Reflexes](https://bg3.wiki/wiki/Cindersnap_Reflexes)**
+**[Cindersnap Reflexes](../../conditions/cindersnap-reflexes.md)**
 
 Duration: 10 turns
 
@@ -65,8 +65,8 @@ Duration: 10 turns
 
 Granted by items:
 
-- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel's_Trusted_Shield) (Recharge: [Short rest](../../core-rules/resting.md))
-- [Cindersnap Gloves](https://bg3.wiki/wiki/Cindersnap_Gloves) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Abdel's Trusted Shield](../../equipment/shields/abdels-trusted-shield.md) (Recharge: [Short rest](../../core-rules/resting.md))
+- [Cindersnap Gloves](../../equipment/handwear/cindersnap-gloves.md) (Recharge: [Short rest](../../core-rules/resting.md))
 
 ## Notes
 
@@ -74,5 +74,5 @@ Granted by items:
 
 ## Bugs
 
-- The in-game tooltip on [Cindersnap Reflexes](https://bg3.wiki/wiki/Cindersnap_Reflexes) incorrectly says the target is only protected against the next ranged attack. They will be protected by all ranged attacks while the spell is active.
+- The in-game tooltip on [Cindersnap Reflexes](../../conditions/cindersnap-reflexes.md) incorrectly says the target is only protected against the next ranged attack. They will be protected by all ranged attacks while the spell is active.
   - Attacks from off-hand [Hand Crossbows](../../equipment/other/hand-crossbows.md) are *not* affected by Protection from Missiles.

@@ -25,17 +25,17 @@ properties:
 
 # Animate Dead: Skeleton Squad
 
-**Animate Dead: Skeleton Squad** is a [level 4 necromancy spell](https://bg3.wiki/wiki/Spells). This spell is a higher level version of [Animate Dead: Skeleton](https://bg3.wiki/wiki/Animate_Dead:_Skeleton) that can summon 3 [Skeletons](https://bg3.wiki/wiki/Skeleton_(Animate_Dead)) instead of 1. Accordingly, the user must also target 3 corpses for this instead of 1.
+**Animate Dead: Skeleton Squad** is a [level 4 necromancy spell](../spells.md). This spell is a higher level version of [Animate Dead: Skeleton](../level-3/animate-dead-skeleton.md) that can summon 3 [Skeletons](../../creatures/skeleton-animate-dead.md) instead of 1. Accordingly, the user must also target 3 corpses for this instead of 1.
 
 ## Description
 
-Create 3 [Skeletons](https://bg3.wiki/wiki/Skeleton_(Animate_Dead)) that specialise in ranged combat.
+Create 3 [Skeletons](../../creatures/skeleton-animate-dead.md) that specialise in ranged combat.
 
 The targets must be Medium or Small corpses.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**
   - Range: 9 m (30 ft)
   - Targets: 3 Medium or Small corpses
@@ -52,17 +52,17 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Skeleton (Animate Dead)
 
-| [STR](https://bg3.wiki/wiki/Strength) **10** | [DEX](https://bg3.wiki/wiki/Dexterity) **16** (+3) | [CON](https://bg3.wiki/wiki/Constitution) **8** (-1) | [INT](https://bg3.wiki/wiki/Intelligence) **6** (-2) | [WIS](https://bg3.wiki/wiki/Wisdom) **8** (-1) | [CHA](https://bg3.wiki/wiki/Charisma) **5** (-3) |
+| [STR](../../core-rules/abilities/strength.md) **10** | [DEX](../../core-rules/abilities/dexterity.md) **16** (+3) | [CON](../../core-rules/abilities/constitution.md) **8** (-1) | [INT](../../core-rules/abilities/intelligence.md) **6** (-2) | [WIS](../../core-rules/abilities/wisdom.md) **8** (-1) | [CHA](../../core-rules/abilities/charisma.md) **5** (-3) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 19 | 19 | 19 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Makeshift Bow](https://bg3.wiki/wiki/Makeshift_Bow)
+[Ranged Attack](../../features/actions/ranged-attack.md) (Action) – [Makeshift Bow](../../equipment/weapons/makeshift-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -70,4 +70,4 @@ Make a ranged attack with your equipped weapon.
 
 ## How to learn
 
-This spell is a variation of:<br>[Animate Dead](https://bg3.wiki/wiki/Animate_Dead)
+This spell is a variation of:<br>[Animate Dead](../level-3/animate-dead.md)

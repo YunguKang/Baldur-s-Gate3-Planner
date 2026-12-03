@@ -25,24 +25,24 @@ properties:
 
 # Bear's Endurance
 
-**Bear's Endurance** is a [level 2 transmutation spell](https://bg3.wiki/wiki/Spells). It allows spellcasters to bestow upon a creature the fortitude of a bear. Affected creatures gain [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) and [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check).
+**Bear's Endurance** is a [level 2 transmutation spell](../spells.md). It allows spellcasters to bestow upon a creature the fortitude of a bear. Affected creatures gain [Temporary Hit Points](../../core-rules/hit-points.md) and [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Checks](../../core-rules/abilities.md).
 
 ## Description
 
-Creature gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check) and gains 7 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points).
+Creature gains [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Checks](../../core-rules/abilities.md) and gains 7 [Temporary Hit Points](../../core-rules/hit-points.md).
 
 Can only have temporary hit points from one source.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 2 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 2 Spell Slot](../spells.md)
 - **Details**
   - Melee: 1.5 m (5 ft)
-  - [Concentration](https://bg3.wiki/wiki/Concentration)
+  - [Concentration](../../core-rules/concentration.md)
 
 ## At higher levels
 
-[Upcasting](https://bg3.wiki/wiki/Upcasting): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
+[Upcasting](../../core-rules/upcasting.md): When this Spell is cast at 3rd level or higher, you can target an additional creature for each spell slot level above 2nd.
 
 ## Technical details
 
@@ -52,20 +52,20 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsConcentration](https://bg3.wiki/wiki/IsConcentration_(spell_flag)), [IsLinkedSpellContainer](https://bg3.wiki/wiki/IsLinkedSpellContainer_(spell_flag)), [IsMelee](https://bg3.wiki/wiki/IsMelee_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IgnorePreviouslyPickedEntities](../technical/ignorepreviouslypickedentities-spell-flag.md), [IsConcentration](../technical/isconcentration-spell-flag.md), [IsLinkedSpellContainer](../technical/islinkedspellcontainer-spell-flag.md), [IsMelee](../technical/ismelee-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Bear's Endurance
 
-**[Bear's Endurance](https://bg3.wiki/wiki/Bear%27s_Endurance_(condition))**
+**[Bear's Endurance](../../conditions/bears-endurance-condition.md)**
 
-Duration: Until [long rest](https://bg3.wiki/wiki/Long_rest)
+Duration: Until [long rest](../../core-rules/resting.md)
 
-- Has [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check).
-- Gain 7 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points).
+- Has [Advantage](../../core-rules/advantage.md) on [Constitution](../../core-rules/abilities/constitution.md) [Checks](../../core-rules/abilities.md).
+- Gain 7 [Temporary Hit Points](../../core-rules/hit-points.md).
 
 ## How to learn
 
-This spell is a variation of:<br>[Enhance Ability](https://bg3.wiki/wiki/Enhance_Ability)
+This spell is a variation of:<br>[Enhance Ability](enhance-ability.md)
 
 ## Bugs
 

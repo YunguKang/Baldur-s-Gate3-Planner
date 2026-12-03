@@ -23,15 +23,15 @@ properties:
 
 # Conjure Minor Elemental: Ice Mephits
 
-**Conjure Minor Elemental: Ice Mephits** is a [level 4 conjuration spell](https://bg3.wiki/wiki/Spells). It is a variant of [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) that summons two [Ice Mephits](https://bg3.wiki/wiki/Ice_Mephit).
+**Conjure Minor Elemental: Ice Mephits** is a [level 4 conjuration spell](../spells.md). It is a variant of [Conjure Minor Elemental](conjure-minor-elemental.md) that summons two [Ice Mephits](../../creatures/ice-mephit.md).
 
 ## Description
 
-Conjure two ice mephits from the Elemental Chaos. They can [Hurl](https://bg3.wiki/wiki/Chromatic_Orb:_Cold) and [Exhale](https://bg3.wiki/wiki/Ice_Breath) ice, and [Explode](https://bg3.wiki/wiki/Death_Burst_(Cold)) when they die.
+Conjure two ice mephits from the Elemental Chaos. They can [Hurl](../level-1/chromatic-orb-cold.md) and [Exhale](../../features/actions/ice-breath.md) ice, and [Explode](../../features/actions/death-burst-cold.md) when they die.
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 4 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 4 Spell Slot](../spells.md)
 - **Details**: Range: 18 m (60 ft)
 
 ## At higher levels
@@ -46,27 +46,27 @@ UID
 
 Spell flags
 
-CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+CannotTargetCharacter, CannotTargetItems, [HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Creature: Ice Mephit
 
-| [STR](https://bg3.wiki/wiki/Strength) **7** (-2) | [DEX](https://bg3.wiki/wiki/Dexterity) **13** (+1) | [CON](https://bg3.wiki/wiki/Constitution) **12** (+1) | [INT](https://bg3.wiki/wiki/Intelligence) **9** (-1) | [WIS](https://bg3.wiki/wiki/Wisdom) **11** | [CHA](https://bg3.wiki/wiki/Charisma) **12** (+1) |
+| [STR](../../core-rules/abilities/strength.md) **7** (-2) | [DEX](../../core-rules/abilities/dexterity.md) **13** (+1) | [CON](../../core-rules/abilities/constitution.md) **12** (+1) | [INT](../../core-rules/abilities/intelligence.md) **9** (-1) | [WIS](../../core-rules/abilities/wisdom.md) **11** | [CHA](../../core-rules/abilities/charisma.md) **12** (+1) |
 |---|---|---|---|---|---|
-| Duration | Duration | Duration | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) | Until [long rest](https://bg3.wiki/wiki/Long_rest) |
+| Duration | Duration | Duration | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) | Until [long rest](../../core-rules/resting.md) |
 | Hit Points | Hit Points | Hit Points | 21 | 21 | 21 |
 | Armour Class | Armour Class | Armour Class | 11 | 11 | 11 |
 | Size | Size | Size | Tiny | Tiny | Tiny |
 
-- **[Freezing Claws](https://bg3.wiki/wiki/Freezing_Claws) (Action)**: Lash out with ice-cold claws.
+- **[Freezing Claws](../../features/actions/freezing-claws.md) (Action)**: Lash out with ice-cold claws.
 
-- **[Ice Breath](https://bg3.wiki/wiki/Ice_Breath) (Action)**: Exhale a cone of ice to damage foes. (Recharge: Per turn.)
+- **[Ice Breath](../../features/actions/ice-breath.md) (Action)**: Exhale a cone of ice to damage foes. (Recharge: Per turn.)
 
-- **[Chromatic Orb: Cold](https://bg3.wiki/wiki/Chromatic_Orb:_Cold) (Action + Level 1 Spell Slot)**: Hurl a sphere of energy that deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage and creates an [Ice](https://bg3.wiki/wiki/Ice_(surface)) surface.
+- **[Chromatic Orb: Cold](../level-1/chromatic-orb-cold.md) (Action + Level 1 Spell Slot)**: Hurl a sphere of energy that deals 2d8 [Cold](../../core-rules/damage-types/cold.md) damage and creates an [Ice](../../core-rules/surfaces/ice.md) surface.
 
-- **[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Cold)) (Action)**: Explode in a burst of ice that damages all nearby creatures.
+- **[Death Burst](../../features/actions/death-burst-cold.md) (Action)**: Explode in a burst of ice that damages all nearby creatures.
 
-- **[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))**: Fly to a target position
+- **[Fly](../../features/actions/fly-class-action.md) (Movement Speed (Half cost))**: Fly to a target position
 
 ## How to learn
 
-This spell is a variation of:<br>[Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental)
+This spell is a variation of:<br>[Conjure Minor Elemental](conjure-minor-elemental.md)

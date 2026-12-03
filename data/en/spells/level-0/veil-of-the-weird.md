@@ -23,7 +23,7 @@ properties:
 
 # Veil of the Weird
 
-**Veil of the Weird** is a [cantrip (Illusion)](https://bg3.wiki/wiki/Spells). It is an unique spell only available during the [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) quest which allows the caster to apply [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility_(condition)) on up to five creatures.
+**Veil of the Weird** is a [cantrip (Illusion)](../spells.md). It is an unique spell only available during the [Confront the Elder Brain](../../quests/confront-the-elder-brain.md) quest which allows the caster to apply [Greater Invisibility](../../conditions/greater-invisibility-condition.md) on up to five creatures.
 
 ## Description
 
@@ -33,7 +33,7 @@ Available only in combat.<br>The caster can only use this feature once in their 
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Cost**: [Action](../../core-rules/resources.md)
 - **Details**
   - Range: 24 m (80 ft)
   - Targets: 5 allies
@@ -46,26 +46,26 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Condition: Greater Invisibility
 
-**[Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility_(condition))**
+**[Greater Invisibility](../../conditions/greater-invisibility-condition.md)**
 
 Duration: 2 turns
 
-- Entity has [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Attack Rolls against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage)
-- When interacting with items, casting spells, or attacking, the entity needs to succeed on a [Stealth](https://bg3.wiki/wiki/Stealth) [Check](https://bg3.wiki/wiki/Ability_Check) to maintain Invisibility. The Check becomes harder with each successful attempt.
+- Entity has [Advantage](../../core-rules/advantage.md) on [Attack Rolls](../../core-rules/attacks.md). Attack Rolls against it have [Disadvantage](../../core-rules/advantage.md)
+- When interacting with items, casting spells, or attacking, the entity needs to succeed on a [Stealth](../../core-rules/skills/stealth.md) [Check](../../core-rules/abilities.md) to maintain Invisibility. The Check becomes harder with each successful attempt.
 
 ## How to learn
 
-This spell is a variation of:<br>[Gather Your Allies (class action)](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action))
+This spell is a variation of:<br>[Gather Your Allies (class action)](../../features/actions/gather-your-allies-class-action.md)
 
-Other ways to learn:<br>By siding with [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+Other ways to learn:<br>By siding with [Auntie Ethel](../../creatures/auntie-ethel.md) during [Gather Your Allies](../../quests/gather-your-allies-quest.md).
 
 ## Notes
 
-- Unlike other [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) abilities, this is actually classified as a spell. This has a number of implications:
-  - Numerous enemies in the finale have [Counterspell](https://bg3.wiki/wiki/Counterspell) including [The Emperor](https://bg3.wiki/wiki/The_Emperor) and [Spellplague](https://bg3.wiki/wiki/Spellplague) and will counterspell this action if possible. If this happens, the action is not used and can be attempted again.
-  - Metamagic can be used with this action, most notably [Metamagic: Extended Spell](https://bg3.wiki/wiki/Metamagic:_Extended_Spell) which doubles the duration to 4 turns.
-  - It can be cast as a bonus action with [Illusion Quickening](https://bg3.wiki/wiki/Illusion_Quickening).
+- Unlike other [Gather Your Allies](../../features/actions/gather-your-allies-class-action.md) abilities, this is actually classified as a spell. This has a number of implications:
+  - Numerous enemies in the finale have [Counterspell](../level-3/counterspell.md) including [The Emperor](../../creatures/the-emperor.md) and [Spellplague](../../creatures/spellplague.md) and will counterspell this action if possible. If this happens, the action is not used and can be attempted again.
+  - Metamagic can be used with this action, most notably [Metamagic: Extended Spell](../../features/passive/metamagic-extended-spell.md) which doubles the duration to 4 turns.
+  - It can be cast as a bonus action with [Illusion Quickening](../../features/passive/illusion-quickening.md).

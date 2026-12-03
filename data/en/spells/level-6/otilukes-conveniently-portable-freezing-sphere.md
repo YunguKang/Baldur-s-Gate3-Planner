@@ -28,18 +28,18 @@ properties:
 
 # Otiluke's Conveniently Portable Freezing Sphere
 
-**Otiluke's Conveniently Portable Freezing Sphere** is a [level 6 evocation spell](https://bg3.wiki/wiki/Spells).
+**Otiluke's Conveniently Portable Freezing Sphere** is a [level 6 evocation spell](../spells.md).
 
 ## Description
 
-Create a vessel for [Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere_(Launch)). Put it in your pocket, give it to an ally, or throw it away. It will explode after 10 turn(s).
+Create a vessel for [Otiluke's Freezing Sphere](otilukes-freezing-sphere-launch.md). Put it in your pocket, give it to an ally, or throw it away. It will explode after 10 turn(s).
 
 ## Properties
 
-- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action) + [Level 6 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots)
-- **Damage: 10~60**: 10d6 [Cold](https://bg3.wiki/wiki/Cold)
+- **Cost**: [Action](../../core-rules/resources.md) + [Level 6 Spell Slot](../spells.md)
+- **Damage: 10~60**: 10d6 [Cold](../../core-rules/damage-types/cold.md)
 - **Details**
-  - [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - [CON](../../core-rules/abilities/constitution.md) [Save](../../core-rules/saving-throws.md)
   - Melee: 1.5 m (5 ft)
   - Targets: 1 ally
 
@@ -55,30 +55,30 @@ UID
 
 Spell flags
 
-[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+[HasSomaticComponent](../technical/hassomaticcomponent-spell-flag.md), [HasVerbalComponent](../technical/hasverbalcomponent-spell-flag.md), [IsSpell](../technical/isspell-spell-flag.md)
 
 ## Item: Otiluke's Conveniently Portable Freezing Sphere (item)
 
-**[Otiluke's Conveniently Portable Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Conveniently_Portable_Freezing_Sphere_(item))** (1x) – Duration: 10 turns
+**[Otiluke's Conveniently Portable Freezing Sphere](../../items/other/otilukes-conveniently-portable-freezing-sphere-item.md)** (1x) – Duration: 10 turns
 
-**Effect** ([Action](https://bg3.wiki/wiki/Resources#Action))
+**Effect** ([Action](../../core-rules/resources.md))
 
-- Hurls the sphere, equivalent to [Otiluke's Freezing Sphere (Launch)](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere_(Launch))
-  - Damage: 10d6 [Cold](https://bg3.wiki/wiki/Cold)
+- Hurls the sphere, equivalent to [Otiluke's Freezing Sphere (Launch)](otilukes-freezing-sphere-launch.md)
+  - Damage: 10d6 [Cold](../../core-rules/damage-types/cold.md)
   - Range: 18 m (60 ft)
   - Creates area: Ice
 
 **Properties**
 
-- [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous)
+- [Miscellaneous](../../items/other/miscellaneous.md)
 - Price: 0 gp
 - Weight: 0.3 kg (0.6 lb)
 
 ## How to learn
 
-This spell is a variation of:<br>[Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Otiluke%27s_Freezing_Sphere)
+This spell is a variation of:<br>[Otiluke's Freezing Sphere](otilukes-freezing-sphere.md)
 
 ## Notes
 
-- This variant of the spell creates an item of the same name with the condition [Explosion Imminent!](https://bg3.wiki/wiki/Explosion_Imminent!), which can be passed to another party member, dropped, or thrown as a grenade. It casts the spell when thrown or when the condition expires.
+- This variant of the spell creates an item of the same name with the condition [Explosion Imminent!](../../conditions/explosion-imminent.md), which can be passed to another party member, dropped, or thrown as a grenade. It casts the spell when thrown or when the condition expires.
 - The target can be a creature that doesn't have an inventory, such as a summon. They won't be able to drop or throw the sphere.
