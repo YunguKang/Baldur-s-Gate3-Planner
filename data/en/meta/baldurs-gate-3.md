@@ -98,7 +98,7 @@ Adventure, RPG, Strategy
 
 ## Overview
 
-The game was announced on June 6th, 2019, where it was revealed that it would be based on the 2014 version of the *5th edition* of the *Dungeons & Dragons* ruleset – a first for the series – and it was released as an [Early Access](early-access.md) game on October 6, 2020. The game officially launched on August 3, 2023 for PC users, September 6, 2023 for PS5 users, September 22 for MacOS and December 7 for Xbox Series X/S. [Original Soundtrack](https://bg3.wiki/wiki/Baldur's_Gate_3_-_Original_Soundtrack) was released alongside the PC release.
+The game was announced on June 6th, 2019, where it was revealed that it would be based on the 2014 version of the *5th edition* of the *Dungeons & Dragons* ruleset – a first for the series – and it was released as an [Early Access](early-access.md) game on October 6, 2020. The game officially launched on August 3, 2023 for PC users, September 6, 2023 for PS5 users, September 22 for MacOS and December 7 for Xbox Series X/S. [Original Soundtrack](../unsorted/baldurs-gate-3-original-soundtrack.md) was released alongside the PC release.
 
 *Baldur's Gate 3* is a sequel to [*Baldur's Gate*](https://en.wikipedia.org/wiki/Baldur%2527s_Gate_(video_game)) and *[Baldur's Gate II: Shadows of Amn](https://en.wikipedia.org/wiki/Baldur%27s_Gate_II:_Shadows_of_Amn)* and their respective expansions. It can be played solo with the possibility to include up to 3 additional playable characters into the party, or online with up to 3 other players.
 
@@ -113,7 +113,7 @@ The game received critical acclaim and won many Game of the Year awards includin
 
 The game starts in the year of 1492 DR, over 120 years after the events of Baldur's Gate II: Shadows of Amn and months after the events of *[Baldur's Gate: Descent into Avernus](https://en.wikipedia.org/wiki/Baldur%27s_Gate:_Descent_into_Avernus)*. The player character can be one of the pre-made [characters](../character-creation/origins.md) or a custom origin (the default name is Tav, however the player can name their character whatever they like). The protagonist has been taken captive by the [mind flayers](../races/mind-flayer.md), who have launched an invasion on [Faerûn](https://forgottenrealms.fandom.com/wiki/Faerun). They have implanted the protagonist, as well as a host of other creatures, with illithid tadpoles, parasites capable of enthralling and transforming their hosts into other mind flayers; however, before the mind flayers could transform their victims, the [nautiloid](../locations/nautiloid.md) flying ship upon which they are all aboard comes under attack from [githyanki](../races/githyanki.md) warriors and their red dragons, and flees through multiple realms, including Avernus, the first of the Nine Hells.
 
-The protagonist is freed during the fighting and steers the damaged ship back to Faerûn, where it crashes. As the protagonist searches for a way to remove their parasite, they encounter other survivors of the wreck: the [half-elven](../races/half-elf.md) [cleric](../classes/cleric.md) [Shadowheart](../creatures/shadowheart.md), the [human](../races/human.md) [wizard](../classes/wizard.md) [Gale](https://bg3.wiki/wiki/Gale), the [high elven](https://bg3.wiki/wiki/High_elf) [rogue](../classes/rogue.md) [Astarion](../creatures/astarion.md), the githyanki [fighter](../classes/fighter.md) [Lae'zel](../creatures/laezel.md), the human [warlock](../classes/warlock.md) [Wyll](../creatures/wyll.md), and the [tiefling](../races/tiefling.md) [barbarian](../classes/barbarian.md) [Karlach](../creatures/karlach.md).
+The protagonist is freed during the fighting and steers the damaged ship back to Faerûn, where it crashes. As the protagonist searches for a way to remove their parasite, they encounter other survivors of the wreck: the [half-elven](../races/half-elf.md) [cleric](../classes/cleric.md) [Shadowheart](../creatures/shadowheart.md), the [human](../races/human.md) [wizard](../classes/wizard.md) [Gale](../creatures/gale.md), the [high elven](https://bg3.wiki/wiki/High_elf) [rogue](../classes/rogue.md) [Astarion](../creatures/astarion.md), the githyanki [fighter](../classes/fighter.md) [Lae'zel](../creatures/laezel.md), the human [warlock](../classes/warlock.md) [Wyll](../creatures/wyll.md), and the [tiefling](../races/tiefling.md) [barbarian](../classes/barbarian.md) [Karlach](../creatures/karlach.md).
 
 ## Character creation
 
@@ -128,7 +128,7 @@ Choose from 12 [classes](../classes/classes.md) and 11 [races](../races/races.md
 - [Custom](../character-creation/origins.md)
 - [Dark Urge](../creatures/the-dark-urge-origin.md)
 - [Astarion](../creatures/astarion.md)
-- [Gale](https://bg3.wiki/wiki/Gale)
+- [Gale](../creatures/gale.md)
 - [Karlach](../creatures/karlach.md)
 - [Lae'zel](../creatures/laezel.md)
 - [Shadowheart](../creatures/shadowheart.md)
@@ -201,7 +201,7 @@ Choose from 12 [classes](../classes/classes.md) and 11 [races](../races/races.md
 - [Jennifer English](https://www.imdb.com/name/nm10804818): [Shadowheart](../creatures/shadowheart.md)
 - [Devora Wilde](https://www.imdb.com/name/nm4959536): [Lae'zel](../creatures/laezel.md)
 - [Theo Solomon](https://www.imdb.com/name/nm5156273): [Wyll](../creatures/wyll.md)
-- [Tim Downie](https://www.imdb.com/name/nm0236071): [Gale](https://bg3.wiki/wiki/Gale)
+- [Tim Downie](https://www.imdb.com/name/nm0236071): [Gale](../creatures/gale.md)
 - [Samantha Béart](https://www.imdb.com/name/nm1404374): [Karlach](../creatures/karlach.md)
 - [Matthew Mercer](https://www.imdb.com/name/nm2233310): [Minsc](../creatures/minsc.md) (voice)[7]
 - [Tracy Wiles](https://www.imdb.com/name/nm1518695): [Jaheira](../creatures/jaheira.md)
@@ -271,9 +271,9 @@ Choose from 12 [classes](../classes/classes.md) and 11 [races](../races/races.md
   - [Official Cosplay Guides (zip)](https://bg3.fra1.cdn.digitaloceanspaces.com/Official_Cosplay_Guides.zip)
 - [Modding Resources](https://bg3.wiki/wiki/Modding_the_Game)
 - [Cut and Unimplemented Content](https://bg3.wiki/wiki/Cut_and_Unimplemented_Content)
-- [Cultural references in the game](https://bg3.wiki/wiki/Cultural_references)
-- [References to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games)
-- [Baldur's Gate 3 - Original Soundtrack](https://bg3.wiki/wiki/Baldur's_Gate_3_-_Original_Soundtrack)
+- [Cultural references in the game](../lore/cultural-references.md)
+- [References to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)
+- [Baldur's Gate 3 - Original Soundtrack](../unsorted/baldurs-gate-3-original-soundtrack.md)
 - [Free Promotional BG3 Dice and Character Sheets on D&D Beyond](https://www.dndbeyond.com/claim/dice/baldurs-gate-3?icid_medium=ddb&icid_source=article&icid_campaign=claim-bg3&icid_content=bg-dice-sheets)
 - [Baldur's Gate 3](https://en.wikipedia.org/wiki/Baldur%27s_Gate_3) on [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 - [Baldur's Gate III](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate_III) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)

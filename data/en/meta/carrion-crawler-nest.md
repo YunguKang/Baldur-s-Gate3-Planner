@@ -20,7 +20,7 @@ wiki_categories:
 
 [Environmental Object](https://bg3.wiki/wiki/Environmental_Object)
 
-On the south eastern end of the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village), at X: 30 Y: -238 a peculiar hole formation is in a steep rocky slope.
+On the south eastern end of the [Decrepit Village](../locations/decrepit-village.md), at X: 30 Y: -238 a peculiar hole formation is in a steep rocky slope.
 
 If a party member interacts with one of the holes, they can inspect the hole and optionally reach an arm inside:
 
@@ -33,7 +33,7 @@ If a party member interacts with one of the holes, they can inspect the hole and
 
 Passing the Survival check causes the interacting party member to realize the hole is from a [carrion crawler](https://forgottenrealms.fandom.com/wiki/Carrion_crawler) nest, a race of centipede-like creatures that feast on dead creatures.
 
-If the party member is a short-height character (or disguised as one via [Disguise Self](https://bg3.wiki/wiki/Disguise_Self)) and reaches into one of the holes, their hand will brush against a "fleshy tentacle" and a passive DC 15 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) is rolled (advantage if the Survival check was passed). Passing the check earns the [Nest Egg](https://bg3.wiki/wiki/Outlander#Nest_Egg) inspiration event for party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background and a random precious gem.
+If the party member is a short-height character (or disguised as one via [Disguise Self](../spells/level-1/disguise-self.md)) and reaches into one of the holes, their hand will brush against a "fleshy tentacle" and a passive DC 15 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) is rolled (advantage if the Survival check was passed). Passing the check earns the [Nest Egg](../backgrounds/outlander.md) inspiration event for party members with the [Outlander](../backgrounds/outlander.md) background and a random precious gem.
 
 Failing the passive check horrifies the interacting party member, and they will not try to reach into the hole again.
 

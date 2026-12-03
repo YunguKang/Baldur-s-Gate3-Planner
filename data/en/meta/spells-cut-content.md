@@ -31,7 +31,7 @@ properties:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-| [Cut Content](cut-and-unimplemented-content.md) | [Backgrounds](backgrounds-cut-content.md) | Spells | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| [Cut Content](cut-and-unimplemented-content.md) | [Backgrounds](backgrounds-cut-content.md) | Spells | [Helia](../creatures/helia.md) | [Nerela](../creatures/nerela.md) | [Nightsong](../creatures/aylin-cut-content.md) | [Rugan](rugan-cut-content.md) | [Rurik](../creatures/rurik.md) | [Shadowheart](../creatures/shadowheart-cut-content.md) |
 |---|---|---|---|---|---|---|---|---|
 
 Some spells were at one point in development considered to be included in the game but ultimately were cut. The icons for them are present in the game files.
@@ -68,7 +68,7 @@ Classes:
 
 ## Notes
 
-- This may sound similar to the [Scrying Eye](https://bg3.wiki/wiki/Scrying_Eye_(creature)) NPC in Baldur's Gate 3, however the Scrying Eye is actually a result of another 5e spell - [Scrying](https://www.dndbeyond.com/spells/scrying), which is quite differently implemented in BG3, as the Scrying's orb can only be seen with see invisibility and it is invulnerable to damage and only can be destroyed by Dispel Magic (or a similar effect).
+- This may sound similar to the [Scrying Eye](../creatures/scrying-eye-creature.md) NPC in Baldur's Gate 3, however the Scrying Eye is actually a result of another 5e spell - [Scrying](https://www.dndbeyond.com/spells/scrying), which is quite differently implemented in BG3, as the Scrying's orb can only be seen with see invisibility and it is invulnerable to damage and only can be destroyed by Dispel Magic (or a similar effect).
 - [Arcane eye](https://www.dndbeyond.com/spells/arcane-eye) on D&D Beyond.
 
 ## Comprehend Languages
@@ -287,5 +287,5 @@ Classes:
 
 ## Notes
 
-- This spell can reveal a lot of hidden information to the player, but it does require you to be level 11, so it would allow the players to immediately see through [Orin](../creatures/orin.md)'s disguises (as if it wasn't obvious enough) as well as through other shapeshifters like [Dolor](../creatures/dolor.md) and the other [Doppelgangers](../races/doppelganger.md), [Grisly](https://bg3.wiki/wiki/Grisly), [Jatlo](https://bg3.wiki/wiki/Jatlo). This probably interfered too much with the plot.
+- This spell can reveal a lot of hidden information to the player, but it does require you to be level 11, so it would allow the players to immediately see through [Orin](../creatures/orin.md)'s disguises (as if it wasn't obvious enough) as well as through other shapeshifters like [Dolor](../creatures/dolor.md) and the other [Doppelgangers](../races/doppelganger.md), [Grisly](https://bg3.wiki/wiki/Grisly), [Jatlo](../creatures/jatlo.md). This probably interfered too much with the plot.
 - [True Seeing](https://www.dndbeyond.com/spells/true-seeing) on D&D Beyond.

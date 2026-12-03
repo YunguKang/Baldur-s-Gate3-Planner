@@ -31,7 +31,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -57,19 +57,19 @@ wiki_categories:
 
 `OBJ_Stool`
 
-The **Stool of Hill Giant Strength** is an interactable item on the top floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower), in the far corner under the thatched roof.[1]
+The **Stool of Hill Giant Strength** is an interactable item on the top floor of the [Arcane Tower](../locations/arcane-tower.md), in the far corner under the thatched roof.[1]
 
 > “ My, not only is this chair comfortable, it imbues its sitter with power! „
 
-— [Gale](https://bg3.wiki/wiki/Gale)
+— [Gale](../creatures/gale.md)
 
 ## Involvement
 
-Characters who sit on the Stool of Hill Giant Strength gain [Hill Giant's Might](https://bg3.wiki/wiki/Hill_Giant%27s_Might), a condition that sets their strength to 21. The character who sits on the stool will comment about feeling powerful while sitting on it, then note that the power is gone when they stand up.
+Characters who sit on the Stool of Hill Giant Strength gain [Hill Giant's Might](../conditions/hill-giants-might.md), a condition that sets their strength to 21. The character who sits on the stool will comment about feeling powerful while sitting on it, then note that the power is gone when they stand up.
 
-Destroying the stool yields the [Club of Hill Giant Strength](https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength), a club that raises strength of the user to 19 as long they wield it.[2]
+Destroying the stool yields the [Club of Hill Giant Strength](../equipment/weapons/club-of-hill-giant-strength.md), a club that raises strength of the user to 19 as long they wield it.[2]
 
-A second stool of hill giant strength can be found in a smuggler's cave on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) beneath [Rivington](https://bg3.wiki/wiki/Rivington), near to the chest where the [Bonespike Boots](https://bg3.wiki/wiki/Bonespike_Boots) are found. This second stool is however non-functional: no dialogue or buff is received when sitting on it and destroying it does not provide a second club. It is unknown if its placement here is a mistake or intended to imply the smuggling of fake goods.
+A second stool of hill giant strength can be found in a smuggler's cave on the [Western Beach](../locations/western-beach.md) beneath [Rivington](../locations/rivington.md), near to the chest where the [Bonespike Boots](../equipment/footwear/bonespike-boots.md) are found. This second stool is however non-functional: no dialogue or buff is received when sitting on it and destroying it does not provide a second club. It is unknown if its placement here is a mistake or intended to imply the smuggling of fake goods.
 
 ## Dialogue
 

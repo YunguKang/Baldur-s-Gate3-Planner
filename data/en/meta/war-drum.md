@@ -29,7 +29,7 @@ wiki_categories:
 
 # War Drum
 
-> This article is about the environmental object in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp). For the Miscellaneous item, see [War Drum (item)](https://bg3.wiki/wiki/War_Drum_(item)). For the usable instrument, see [Hand Drum](https://bg3.wiki/wiki/Hand_Drum).
+> This article is about the environmental object in the [Goblin Camp](../locations/goblin-camp.md). For the Miscellaneous item, see [War Drum (item)](../items/other/war-drum-item.md). For the usable instrument, see [Hand Drum](../items/other/hand-drum.md).
 
 ## War Drum
 
@@ -39,7 +39,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -63,15 +63,15 @@ wiki_categories:
 
 > “ O sing a song of Elturel, when foes are at her door. „
 
-— [Karlach](https://bg3.wiki/wiki/Karlach), after another party member successfully performed on the drum
+— [Karlach](../creatures/karlach.md), after another party member successfully performed on the drum
 
 ## Involvement
 
-The War Drum is an interactive environmental object located on a high rock at the outer entrance to the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp#Forest_road_checkpoint) in [Act One](https://bg3.wiki/wiki/Act_One).
+The War Drum is an interactive environmental object located on a high rock at the outer entrance to the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 If combat occurs, one of the goblins at the checkpoint tries to reach the War Drum on their first turn and call for help. However, this alerts only three goblins who are feasting at the table westward of the checkpoint; the goblins in the main camp are not alerted.
 
-The War Drum at the checkpoint is the only one in the whole camp (including those in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)) which can be played by any party member without goblins immediately considering it a transgression.
+The War Drum at the checkpoint is the only one in the whole camp (including those in the [Shattered Sanctum](../locations/shattered-sanctum.md)) which can be played by any party member without goblins immediately considering it a transgression.
 
 Interacting with it grants several options:
 
@@ -82,7 +82,7 @@ Interacting with it grants several options:
 - [BARD] [PERFORMANCE] *Imitate the beat of a popular goblin drinking anthem.* (DC 10)
 - *Tear the drumhead open.*
 
-If the player character interacts with the War Drum, it naturally draws attention of the goblin guards, namely, the outpost's chief [Sentinel Olak](https://bg3.wiki/wiki/Olak). Olak's reaction to using the War Drum is quite different depending on the circumstances.
+If the player character interacts with the War Drum, it naturally draws attention of the goblin guards, namely, the outpost's chief [Sentinel Olak](../creatures/olak.md). Olak's reaction to using the War Drum is quite different depending on the circumstances.
 
 - If the player character managed to sneak around the post and play the drum, Olak always starts the fight, regardless of the Performance check result. As there is no preliminary dialogue, it is not possible to convince him that the player character is a True Soul. Being a Drow (or being disguised as such) does not make him stand back.
 
@@ -93,7 +93,7 @@ If the player character interacts with the War Drum, it naturally draws attentio
 - Who th-... A fine entrance, your drowship, but we got orders. Lads, intruder! *(A Drow player character (or disguised as such) failed a Performance check or did not use it.)*
 - Who th-... Hah! Lads, looks like this idiot just went and raised the alarm on theirselves! *(A non-Drow player character failed a Performance check or did not use it.)*
 
-- If the player character convinced the goblins to let them in via any check except the [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion), or is playing a [Drow](https://bg3.wiki/wiki/Drow) character, or is [disguised](https://bg3.wiki/wiki/Disguise_Self) as such, the result of interacting with the drum depends on whether the Performance check was rolled and its result:
+- If the player character convinced the goblins to let them in via any check except the [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md), or is playing a [Drow](../races/drow.md) character, or is [disguised](../spells/level-1/disguise-self.md) as such, the result of interacting with the drum depends on whether the Performance check was rolled and its result:
 
 [2]
 
@@ -117,7 +117,7 @@ If the player character interacts with the War Drum, it naturally draws attentio
 
 Either slamming the War Drum once or attempting to pass a Performance check causes the following approval changes: -5 and +1.
 
-Succeeding the [Performance](https://bg3.wiki/wiki/Performance) check on the War Drum grants the [Feel the Beat](https://bg3.wiki/wiki/Entertainer#Feel_the_Beat) inspiration to characters with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background. Also, any other party member comments on the drum-player's technique.
+Succeeding the [Performance](../core-rules/skills/performance.md) check on the War Drum grants the [Feel the Beat](../backgrounds/entertainer.md) inspiration to characters with the [Entertainer](../backgrounds/entertainer.md) background. Also, any other party member comments on the drum-player's technique.
 
 ## Notes and references
 

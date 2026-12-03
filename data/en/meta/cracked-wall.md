@@ -21,7 +21,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -37,13 +37,13 @@ wiki_categories:
 
 `QUEST_Indestructible`
 
-The **Cracked Wall** is an environmental object in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It is in the rafters of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and on the main floor. It can be interacted with after using a ladder to climb up to the rafters.
+The **Cracked Wall** is an environmental object in [Baldur's Gate 3](baldurs-gate-3.md). It is in the rafters of [Moonrise Towers](../locations/moonrise-towers.md) and on the main floor. It can be interacted with after using a ladder to climb up to the rafters.
 
 ## Involvement
 
 ### Act Two
 
-The Cracked Wall is the source of the *"suspicious sounds"* mentioned by [Mig](https://bg3.wiki/wiki/Mig). A DC 14 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) tells the player character that the essence inside the walls is similar to the one they felt on the Nautiloid. Interacting with the wall allows the player character to reach into the gap (at this moment the [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) cautions them against it, but the warning comes too late), where a tentacle grabs the arm of the interacting party member and grips it tight unless they pass a check to free it.
+The Cracked Wall is the source of the *"suspicious sounds"* mentioned by [Mig](../creatures/mig.md). A DC 14 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) tells the player character that the essence inside the walls is similar to the one they felt on the Nautiloid. Interacting with the wall allows the player character to reach into the gap (at this moment the [Dream Guardian](../creatures/dream-guardian.md) cautions them against it, but the warning comes too late), where a tentacle grabs the arm of the interacting party member and grips it tight unless they pass a check to free it.
 
 [1]
 
@@ -55,7 +55,7 @@ The Cracked Wall is the source of the *"suspicious sounds"* mentioned by [Mig](h
 - [SLEIGHT OF HAND] *Go limp and ride it out.* (DC 14)
 - [THE GREAT OLD ONE] *Invite the presence in. There's always room for one more.*
 
-Failing this check or doing nothing (for [Warlocks](https://bg3.wiki/wiki/Warlock), selecting their unique dialogue option, too) allows the tentacle to grip the arm and communicate directly with that party member. The party member is then able to talk directly to the [Absolute](https://bg3.wiki/wiki/Absolute). If they are the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), the presence recognizes them and calls them *"disgraced master"* and *"the fallen one <who> returns"*. Eventually, the tentacle attempts to grip harder and the party member must make another ability check to avoid being pulled into the depths:
+Failing this check or doing nothing (for [Warlocks](../classes/warlock.md), selecting their unique dialogue option, too) allows the tentacle to grip the arm and communicate directly with that party member. The party member is then able to talk directly to the [Absolute](../unsorted/absolute.md). If they are the [Dark Urge](../creatures/the-dark-urge-origin.md), the presence recognizes them and calls them *"disgraced master"* and *"the fallen one <who> returns"*. Eventually, the tentacle attempts to grip harder and the party member must make another ability check to avoid being pulled into the depths:
 
 [1]
 
@@ -66,11 +66,11 @@ Failing this check or doing nothing (for [Warlocks](https://bg3.wiki/wiki/Warloc
 - [WISDOM] *Focus your thoughts to an edge - and cut free.* (DC 21)
 - [PALADIN] [CHARISMA] *Channel your oath. Rebuke the voice. Free yourself.* (DC 21)
 
-Failing this check or doing nothing results in the tentacle dragging the whole party to the [Oubliette](https://bg3.wiki/wiki/Oubliette) beneath the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). Regardless of the result the interacting party member receives a [Dislocated Shoulder](https://bg3.wiki/wiki/Dislocated_Shoulder) injury in the process. Interacting with the tentacle grants the following inspirations:
+Failing this check or doing nothing results in the tentacle dragging the whole party to the [Oubliette](../locations/oubliette.md) beneath the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md). Regardless of the result the interacting party member receives a [Dislocated Shoulder](../conditions/dislocated-shoulder.md) injury in the process. Interacting with the tentacle grants the following inspirations:
 
-- [A Different Kind of Muse](https://bg3.wiki/wiki/Entertainer#A_Different_Kind_of_Muse) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
-- [Delving into the Deep](https://bg3.wiki/wiki/Outlander#Delving_into_the_Deep) ([Outlander](https://bg3.wiki/wiki/Outlander) background) - if being dragged into the Oubliette
-- [They're in the Walls!](https://bg3.wiki/wiki/Sage#They're_in_the_Walls!) ([Sage](https://bg3.wiki/wiki/Sage) background)
+- [A Different Kind of Muse](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
+- [Delving into the Deep](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background) - if being dragged into the Oubliette
+- [They're in the Walls!](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 
 ## Notes and references
 

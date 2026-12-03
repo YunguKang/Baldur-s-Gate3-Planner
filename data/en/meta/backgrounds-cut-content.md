@@ -18,7 +18,7 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-| [Cut Content](cut-and-unimplemented-content.md) | Backgrounds | [Spells](spells-cut-content.md) | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| [Cut Content](cut-and-unimplemented-content.md) | Backgrounds | [Spells](spells-cut-content.md) | [Helia](../creatures/helia.md) | [Nerela](../creatures/nerela.md) | [Nightsong](../creatures/aylin-cut-content.md) | [Rugan](rugan-cut-content.md) | [Rurik](../creatures/rurik.md) | [Shadowheart](../creatures/shadowheart-cut-content.md) |
 |---|---|---|---|---|---|---|---|---|
 
 The following [backgrounds](../backgrounds/backgrounds.md) existed in pre-release versions of the game, but were removed in the final version of the game. While their art and text can be found in the game files, they are not usable by characters.
@@ -83,7 +83,7 @@ In the release version of the game, [Minthara](../creatures/minthara.md) has the
 
 > “ Bookish and ambitious, you rose to prominence among the upper crust of spellcasters in the thriving metropolis of Waterdeep. Displaced from that comfortable refined life, you find yourself adapting to a new one on the adventurers' road. „
 
-In the release version of the game, [Gale](https://bg3.wiki/wiki/Gale) has the [Sage](../backgrounds/sage.md) background instead.
+In the release version of the game, [Gale](../creatures/gale.md) has the [Sage](../backgrounds/sage.md) background instead.
 
 ## World-Wise Heroine (Jaheira)
 

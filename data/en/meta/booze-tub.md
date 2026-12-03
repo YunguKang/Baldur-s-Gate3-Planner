@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -63,7 +63,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -155,7 +155,7 @@ Failing any of the checks above however, results in another chance to avoid susp
 - [INTELLIGENCE] *Read her mind.* (DC 12)
   - Don't be stupid. You might be able to drink all day - the Absolute needs me sober.
 
-If the party member avoids suspicion, the goblins all drink up. [Mirg](https://bg3.wiki/wiki/Mirg), [Grikka](https://bg3.wiki/wiki/Grikka), [Sul](https://bg3.wiki/wiki/Sul_(goblin)), [Puli](https://bg3.wiki/wiki/Puli), [Aggy](https://bg3.wiki/wiki/Aggy), [Gurk](https://bg3.wiki/wiki/Gurk) and [Breg](https://bg3.wiki/wiki/Breg) quickly die from the poison. A few others have their health halved.
+If the party member avoids suspicion, the goblins all drink up. [Mirg](../creatures/mirg.md), [Grikka](../creatures/grikka.md), [Sul](../creatures/sul-goblin.md), [Puli](../creatures/puli.md), [Aggy](../creatures/aggy.md), [Gurk](../creatures/gurk.md) and [Breg](../creatures/breg.md) quickly die from the poison. A few others have their health halved.
 
 Successfully poisoning the goblins earns the following [inspirations](../core-rules/inspiration.md):
 
@@ -180,14 +180,14 @@ After the goblins drop dead, the party gains experience as if they killed the se
 - [DETECT THOUGHTS] [WISDOM] *Read his/her mind.*
   - You poisoned yourselves. This is Elderberry Beer - goblins are allergic to it.
 
-If a fight is avoided, the goblins take defensive positions around camp, believing they are under attack. The booze tub is destroyed to prevent further incidents. If [Andrick](https://bg3.wiki/wiki/Andrick) and [Brynna](https://bg3.wiki/wiki/Brynna) are at the camp, they immediately turn hostile when spoken to, which can involve the entire camp depending on their position.
+If a fight is avoided, the goblins take defensive positions around camp, believing they are under attack. The booze tub is destroyed to prevent further incidents. If [Andrick](../creatures/andrick.md) and [Brynna](../creatures/brynna.md) are at the camp, they immediately turn hostile when spoken to, which can involve the entire camp depending on their position.
 
-All interactions with the goblins in the outer camp the player character wishes to enact must be done **before** tampering with the beer in the booze tub. After the toasting goblins die, the surviving goblins are dismissive in their dialogues, so it is recommended to interact with them before (e.g. [Grat the Trader](https://bg3.wiki/wiki/Grat) does no longer trade then).
+All interactions with the goblins in the outer camp the player character wishes to enact must be done **before** tampering with the beer in the booze tub. After the toasting goblins die, the surviving goblins are dismissive in their dialogues, so it is recommended to interact with them before (e.g. [Grat the Trader](../creatures/grat.md) does no longer trade then).
 
 ## Related quests
 
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
-  - [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
+- [Save the Refugees](../quests/save-the-refugees.md)
+  - [Defeat the Goblins](../quests/defeat-the-goblins.md)
 
 ## Notes and references
 

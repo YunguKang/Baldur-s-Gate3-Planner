@@ -13,9 +13,9 @@ wiki_categories:
 
 # Non-Invasive Procedure
 
-**Non-Invasive Procedure** is an [achievement](https://bg3.wiki/wiki/Achievements) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It requires the player to kill [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) before he "performs surgery" on a player character. This refers to the four special actions he can perform after using his [Request Surgical Instrument](https://bg3.wiki/wiki/Request_Surgical_Instrument) special action. See [Fighting Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm/Combat) for details.
+**Non-Invasive Procedure** is an [achievement](achievements.md) in [Baldur's Gate 3](baldurs-gate-3.md). It requires the player to kill [Malus Thorm](../creatures/malus-thorm.md) before he "performs surgery" on a player character. This refers to the four special actions he can perform after using his [Request Surgical Instrument](../features/actions/request-surgical-instrument.md) special action. See [Fighting Malus Thorm](../creatures/malus-thorm-combat.md) for details.
 
-Malus is encountered in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) in [Act Two](https://bg3.wiki/wiki/Act_Two), within the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). He and four "sisters" are performing surgery on a helpless victim in an operating theatre.
+Malus is encountered in the [House of Healing](../locations/house-of-healing.md) in [Act Two](../quests/acts/act-two.md), within the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). He and four "sisters" are performing surgery on a helpless victim in an operating theatre.
 
 ## Strategy
 

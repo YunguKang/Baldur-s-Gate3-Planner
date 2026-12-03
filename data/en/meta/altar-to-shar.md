@@ -22,7 +22,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -34,11 +34,11 @@ wiki_categories:
 
 `e533baa4-316d-469b-875f-e78480578244`
 
-The **Altar to Shar** is an environmental object in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) where the party can pray to [Shar](https://bg3.wiki/wiki/Shar) in order to receive the [Nightsinger's Favour](https://bg3.wiki/wiki/Nightsinger%27s_Favour).
+The **Altar to Shar** is an environmental object in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) where the party can pray to [Shar](../creatures/shar.md) in order to receive the [Nightsinger's Favour](../conditions/nightsingers-favour.md).
 
 ## Involvement
 
-If interacted with, each party member can pray at the altar. By passing a [Religion](https://bg3.wiki/wiki/Religion) check they can receive a buff. To do so, the interacting party must attempt one of the options below:
+If interacted with, each party member can pray at the altar. By passing a [Religion](../core-rules/skills/religion.md) check they can receive a buff. To do so, the interacting party must attempt one of the options below:
 
 [1]
 
@@ -49,12 +49,12 @@ If interacted with, each party member can pray at the altar. By passing a [Relig
 - [RELIGION] *Pray at the altar.* (DC 14)
 - [WARLOCK] [DECEPTION] *Feign a prayer while your patron thieves the altar's magic.* (DC 14) *(if not Shadowheart)*
 
-All other options – including being a [Cleric](https://bg3.wiki/wiki/Cleric) or [Paladin](https://bg3.wiki/wiki/Paladin) of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), failing the ability check, or [Shadowheart](https://bg3.wiki/wiki/Shadowheart) having abandoned [Shar](https://bg3.wiki/wiki/Shar) – receive the [Shar-Stricken](https://bg3.wiki/wiki/Shar-Stricken) debuff instead. However, if they are [Disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)) prior, characters who are Clerics or Paladins of Selûne can still safely pray at Shar's altar and obtain her blessing, rather than her curse.
+All other options – including being a [Cleric](../classes/cleric.md) or [Paladin](../classes/paladin.md) of [Selûne](../creatures/selune.md), failing the ability check, or [Shadowheart](../creatures/shadowheart.md) having abandoned [Shar](../creatures/shar.md) – receive the [Shar-Stricken](../conditions/shar-stricken.md) debuff instead. However, if they are [Disguised](../conditions/disguise-self-condition.md) prior, characters who are Clerics or Paladins of Selûne can still safely pray at Shar's altar and obtain her blessing, rather than her curse.
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-  - [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+  - [The Chosen of Shar](../quests/the-chosen-of-shar.md)
 
 ## Notes and references
 

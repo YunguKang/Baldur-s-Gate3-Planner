@@ -32,7 +32,7 @@ These die designs are available to all players, but only if certain conditions a
 
 These die designs are only available with certain versions of the game.
 
-- The [Digital Deluxe Upgrade](https://bg3.wiki/wiki/Digital_Deluxe_Upgrade) includes an additional design which is unique to the platform the player bought it on:
+- The [Digital Deluxe Upgrade](digital-deluxe-upgrade.md) includes an additional design which is unique to the platform the player bought it on:
   - Dragonflame Red - PC exclusive
   - Prismatic Spray - PS5 exclusive
   - Xanathar's Barter - Xbox exclusive

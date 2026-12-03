@@ -19,43 +19,43 @@ The **Digital Deluxe Upgrade** is a DLC item that unlocks a selection of content
 
 - Digital Artbook
 - Digital Character Sheets
-- Digital [Original Soundtrack (OST)](https://bg3.wiki/wiki/Baldur%27s_Gate_3_-_Original_Soundtrack)
+- Digital [Original Soundtrack (OST)](../unsorted/baldurs-gate-3-original-soundtrack.md)
 
 ## In-game Content
 
 ### Abilities and Effects
 
-- Exclusive [die design](https://bg3.wiki/wiki/Die_designs) which varies depending on platform
-- Adds three songs to the [Perform](https://bg3.wiki/wiki/Perform_(disambiguation)) action:
-  - *[Of Divinity and Sin](https://bg3.wiki/wiki/Perform_%27Of_Divinity_and_Sin%27)*
-  - *[Sing for Me](https://bg3.wiki/wiki/Perform_%27Sing_for_Me%27)*
-  - *[The Queen's High Seas](https://bg3.wiki/wiki/Perform_%27The_Queen%27s_High_Seas%27)*
+- Exclusive [die design](die-designs.md) which varies depending on platform
+- Adds three songs to the [Perform](../disambiguation/perform-disambiguation.md) action:
+  - *[Of Divinity and Sin](../features/actions/perform-of-divinity-and-sin.md)*
+  - *[Sing for Me](../features/actions/perform-sing-for-me.md)*
+  - *[The Queen's High Seas](../features/actions/perform-the-queens-high-seas.md)*
 
 ### Delivered Items
 
-These items appear in the [Traveller's Chest](https://bg3.wiki/wiki/Traveller%27s_Chest) at the party's [Campsite](https://bg3.wiki/wiki/Campsite):
+These items appear in the [Traveller's Chest](../items/other/travellers-chest.md) at the party's [Campsite](../locations/campsite.md):
 
-- [Bewildering Adventurer's Pack](https://bg3.wiki/wiki/Bewildering_Adventurer%27s_Pack) containing:
-  - One [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength).
-  - One potion each of [Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking), [Feather Fall](https://bg3.wiki/wiki/Potion_of_Feather_Fall), [Flying](https://bg3.wiki/wiki/Potion_of_Flying), and [Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading).
-  - Various camp supply items totaling 71 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).
-- [Mask of the Shapeshifter](https://bg3.wiki/wiki/Mask_of_the_Shapeshifter)
-- [Peculiar Clothing Chest](https://bg3.wiki/wiki/Peculiar_Clothing_Chest) containing:
-  - [Bicorne of the Sea Beast](https://bg3.wiki/wiki/Bicorne_of_the_Sea_Beast)
-  - [Cape of the Red Prince](https://bg3.wiki/wiki/Cape_of_the_Red_Prince)
-  - [Lute of the Merryweather Bard](https://bg3.wiki/wiki/Lute_of_the_Merryweather_Bard)
-  - [Needle of the Outlaw Rogue](https://bg3.wiki/wiki/Needle_of_the_Outlaw_Rogue)
+- [Bewildering Adventurer's Pack](../items/other/bewildering-adventurers-pack.md) containing:
+  - One [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md).
+  - One potion each of [Animal Speaking](../items/consumables/potion-of-animal-speaking.md), [Feather Fall](../items/consumables/potion-of-feather-fall.md), [Flying](../items/consumables/potion-of-flying.md), and [Mind Reading](../items/consumables/potion-of-mind-reading.md).
+  - Various camp supply items totaling 71 [Camp Supplies](../items/consumables/camp-supplies.md).
+- [Mask of the Shapeshifter](../equipment/headwear/mask-of-the-shapeshifter.md)
+- [Peculiar Clothing Chest](../items/other/peculiar-clothing-chest.md) containing:
+  - [Bicorne of the Sea Beast](../equipment/headwear/bicorne-of-the-sea-beast.md)
+  - [Cape of the Red Prince](../equipment/cloaks/cape-of-the-red-prince.md)
+  - [Lute of the Merryweather Bard](../items/other/lute-of-the-merryweather-bard.md)
+  - [Needle of the Outlaw Rogue](../equipment/weapons/needle-of-the-outlaw-rogue.md)
 
 ### Paintings from Rivellon
 
 These exclusive paintings are scattered throughout game to be found by the party.
 
-- [Portrait of Fane](https://bg3.wiki/wiki/Portrait_of_Fane)
-- [Portrait of Ifan ben-Mezd](https://bg3.wiki/wiki/Portrait_of_Ifan_ben-Mezd)
-- [Portrait of Lohse](https://bg3.wiki/wiki/Portrait_of_Lohse)
-- [Portrait of Marcus Miles](https://bg3.wiki/wiki/Portrait_of_Marcus_Miles)
-- [Portrait of Sebille Kaleran](https://bg3.wiki/wiki/Portrait_of_Sebille_Kaleran)
-- [Portrait of the Red Prince](https://bg3.wiki/wiki/Portrait_of_the_Red_Prince)
+- [Portrait of Fane](../items/other/portrait-of-fane.md)
+- [Portrait of Ifan ben-Mezd](../items/other/portrait-of-ifan-ben-mezd.md)
+- [Portrait of Lohse](../items/other/portrait-of-lohse.md)
+- [Portrait of Marcus Miles](../items/other/portrait-of-marcus-miles.md)
+- [Portrait of Sebille Kaleran](../items/other/portrait-of-sebille-kaleran.md)
+- [Portrait of the Red Prince](../items/other/portrait-of-the-red-prince.md)
 
 ## Notes
 

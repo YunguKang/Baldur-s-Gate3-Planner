@@ -18,7 +18,7 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-| Cut Content | [Backgrounds](backgrounds-cut-content.md) | [Spells](spells-cut-content.md) | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| Cut Content | [Backgrounds](backgrounds-cut-content.md) | [Spells](spells-cut-content.md) | [Helia](../creatures/helia.md) | [Nerela](../creatures/nerela.md) | [Nightsong](../creatures/aylin-cut-content.md) | [Rugan](rugan-cut-content.md) | [Rurik](../creatures/rurik.md) | [Shadowheart](../creatures/shadowheart-cut-content.md) |
 |---|---|---|---|---|---|---|---|---|
 
 *Baldur's Gate 3* had a long development cycle with many features that were **cut or unimplemented**, and in some cases implemented differently than it was originally conceived. Most of the contents detailed in this article are therefore *not canon* to the events of the game.
@@ -37,9 +37,9 @@ Two Tav backgrounds were cut, and every companion used to have a background uniq
 
 During Early Access, clerics had access to additional deities which were removed before the game's full release. Many of the dialogue options for these *Cleric of...* remain in the game files and can be accessed with mods. Cut cleric deities options are:
 
-- [Bane](https://bg3.wiki/wiki/Bane_(deity))
+- [Bane](../creatures/bane-deity.md)
 - [Bhaal](../creatures/bhaal.md)
-- [Myrkul](https://bg3.wiki/wiki/Myrkul)
+- [Myrkul](../creatures/myrkul.md)
 - [Shar](../creatures/shar.md)
 
 In the full release only [Shadowheart](../creatures/shadowheart.md) can have Shar as a deity (although not selectable but forced assigned).
@@ -52,29 +52,29 @@ There is a cut out camp scene in which Halsin demands [Minthara](../creatures/mi
 
 #### Helia
 
-> Main article: [Helia](https://bg3.wiki/wiki/Helia)
+> Main article: [Helia](../creatures/helia.md)
 
-[Helia](https://bg3.wiki/wiki/Helia) was datamined during Early Access as a potential origin. Little is known about her, as she has never been officially confirmed, but the datamined content suggests she might have been intended to be a werewolf [bard](../classes/bard.md).
+[Helia](../creatures/helia.md) was datamined during Early Access as a potential origin. Little is known about her, as she has never been officially confirmed, but the datamined content suggests she might have been intended to be a werewolf [bard](../classes/bard.md).
 
 #### Lotan
 
-Lotan was a [tiefling](../races/tiefling.md) child originally planned to act as a [Trader](../core-rules/traders.md) in the [Emerald Grove](../locations/emerald-grove.md), although he was cut during Early Access.[1] His mother was a worshipper of [Umberlee](https://bg3.wiki/wiki/Umberlee) who was mistaken for being a cultist, which, as Lotan would have implied, resulted in her murder. Lotan would have traded various "junk" goods with the party in return for shells, which he would have planned to "return to the sea" as a way of appeasing Umberlee. While most of Lotan's goods were uninteresting, he would have offered at least two unique magical items: the *Cup of Endless Water*, which would have allowed to summon a water surface at will, and the *Bitch Queen's Blessing*, which would have been a single-use item that acted as an AoE [charm](../conditions/charmed.md) spell.
+Lotan was a [tiefling](../races/tiefling.md) child originally planned to act as a [Trader](../core-rules/traders.md) in the [Emerald Grove](../locations/emerald-grove.md), although he was cut during Early Access.[1] His mother was a worshipper of [Umberlee](../creatures/umberlee.md) who was mistaken for being a cultist, which, as Lotan would have implied, resulted in her murder. Lotan would have traded various "junk" goods with the party in return for shells, which he would have planned to "return to the sea" as a way of appeasing Umberlee. While most of Lotan's goods were uninteresting, he would have offered at least two unique magical items: the *Cup of Endless Water*, which would have allowed to summon a water surface at will, and the *Bitch Queen's Blessing*, which would have been a single-use item that acted as an AoE [charm](../conditions/charmed.md) spell.
 
 #### Nerela
 
-> Main article: [Nerela](https://bg3.wiki/wiki/Nerela)
+> Main article: [Nerela](../creatures/nerela.md)
 
-Nerela was a [tiefling](../races/tiefling.md) [refugee](../lore/tiefling-refugees.md) who could have been encountered in the Emerald Grove, on a rocky ledge behind [Mattis](https://bg3.wiki/wiki/Mattis). She was never finished, and was cut sometime before Early Access, though her model, animations, dialogue and interactions still remain in the game files.[2]
+Nerela was a [tiefling](../races/tiefling.md) [refugee](../lore/tiefling-refugees.md) who could have been encountered in the Emerald Grove, on a rocky ledge behind [Mattis](../creatures/mattis.md). She was never finished, and was cut sometime before Early Access, though her model, animations, dialogue and interactions still remain in the game files.[2]
 
 #### Rurik
 
-> Main article: [Rurik](https://bg3.wiki/wiki/Rurik)
+> Main article: [Rurik](../creatures/rurik.md)
 
 Rurik was a [dwarven](../races/dwarf.md) [rogue](../classes/rogue.md) found outside the [Risen Road Toll House](../locations/the-risen-road.md), in Early Access. He was a member of [Anders'](../creatures/anders.md) group, hunting the origin character [Karlach](../creatures/karlach.md). He was removed from the final game.[3]
 
 #### Spencer
 
-Spencer was a [halfling](../races/halfling.md) [paladin](../classes/paladin.md) monster hunter that was cut sometime before Early Access. He could have been situated in or nearby the [Emerald Grove](../locations/emerald-grove.md),[4] and the currently-existing tiefling called [Eramas](https://bg3.wiki/wiki/Eramas) was once meant to be his associate. He also had interactions with [Wyll](../creatures/wyll.md), could tell the party about his profession, and was at some point involved with a mysterious vampire ambush that would have happened during Act Two, within the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). It's unclear as to who his hunt was, but it is possible that his vampire target was [Cazador Szarr](../creatures/cazador-szarr.md) himself, as he is associated with a deprecated wanted poster for Cazador.[5][6]
+Spencer was a [halfling](../races/halfling.md) [paladin](../classes/paladin.md) monster hunter that was cut sometime before Early Access. He could have been situated in or nearby the [Emerald Grove](../locations/emerald-grove.md),[4] and the currently-existing tiefling called [Eramas](../creatures/eramas.md) was once meant to be his associate. He also had interactions with [Wyll](../creatures/wyll.md), could tell the party about his profession, and was at some point involved with a mysterious vampire ambush that would have happened during Act Two, within the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). It's unclear as to who his hunt was, but it is possible that his vampire target was [Cazador Szarr](../creatures/cazador-szarr.md) himself, as he is associated with a deprecated wanted poster for Cazador.[5][6]
 
 #### Thralls trying to save the Mind Flayer
 
@@ -82,33 +82,33 @@ At the [Ravaged Beach](../locations/ravaged-beach.md) is a dying mindflayer. Dur
 
 ### Crafting
 
-Plans for a more extensive crafting system can be inferred from the extant [Combining](../core-rules/combining.md) mechanic, items such as [Arrow](https://bg3.wiki/wiki/Arrow), and crafting benches used as set dressing (except for `UNI_LOW_SteelWatchFoundry_Workbench` which is used to craft the [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md)). This is consistent with the crafting system of [Divinity: Original Sin 2](https://en.wikipedia.org/wiki/Divinity:_Original_Sin_2) with which Baldur's Gate 3 shares a game engine, which both has similar crafting benches and a basic [arrow](https://dos2.wiki/wiki/arrow) item which is itself not consumed by ranged weapons but is used in the crafting of specialty arrows.
+Plans for a more extensive crafting system can be inferred from the extant [Combining](../core-rules/combining.md) mechanic, items such as [Arrow](../items/other/arrow.md), and crafting benches used as set dressing (except for `UNI_LOW_SteelWatchFoundry_Workbench` which is used to craft the [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md)). This is consistent with the crafting system of [Divinity: Original Sin 2](https://en.wikipedia.org/wiki/Divinity:_Original_Sin_2) with which Baldur's Gate 3 shares a game engine, which both has similar crafting benches and a basic [arrow](https://dos2.wiki/wiki/arrow) item which is itself not consumed by ranged weapons but is used in the crafting of specialty arrows.
 
 ### Items
 
-- [The Blade of Frontiers' Eye](https://bg3.wiki/wiki/The_Blade_of_Frontiers'_Eye) - was Wyll's starting eye item. During Early Access, the eye was an equippable item along with [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md).
-- [Belts](https://bg3.wiki/wiki/Belts) - The belt equipment slot existed in early access. Although there were no belts in the game to obtain, there was at least one non-magical belt in the game files. On launch it was replaced with the [Underwear](../items/other/underwear.md) slot, which is still named "Belt" when playing with a controller.
+- [The Blade of Frontiers' Eye](../items/other/the-blade-of-frontiers-eye.md) - was Wyll's starting eye item. During Early Access, the eye was an equippable item along with [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md).
+- [Belts](belts.md) - The belt equipment slot existed in early access. Although there were no belts in the game to obtain, there was at least one non-magical belt in the game files. On launch it was replaced with the [Underwear](../items/other/underwear.md) slot, which is still named "Belt" when playing with a controller.
 - Various other items that were present in the Early Access are now unobtainable in the full release version, among them are the Non-Wizard Scrolls due to the fact that wizards could add these scrolls to their spell list in the Early Access.
 
 #### Non-Wizard Scrolls
 
-- [Scroll of Armour of Agathys](https://bg3.wiki/wiki/Scroll_of_Armour_of_Agathys)
-- [Scroll of Bane](https://bg3.wiki/wiki/Scroll_of_Bane)
-- [Scroll of Barkskin](https://bg3.wiki/wiki/Scroll_of_Barkskin)
-- [Scroll of Bless](https://bg3.wiki/wiki/Scroll_of_Bless)
-- [Scroll of Cure Wounds](https://bg3.wiki/wiki/Scroll_of_Cure_Wounds)
-- [Scroll of Guiding Bolt](https://bg3.wiki/wiki/Scroll_of_Guiding_Bolt)
-- [Scroll of Healing Word](https://bg3.wiki/wiki/Scroll_of_Healing_Word)
-- [Scroll of Heat Metal](https://bg3.wiki/wiki/Scroll_of_Heat_Metal)
-- [Scroll of Inflict Wounds](https://bg3.wiki/wiki/Scroll_of_Inflict_Wounds)
-- [Scroll of Lesser Restoration](https://bg3.wiki/wiki/Scroll_of_Lesser_Restoration)
-- [Scroll of Moonbeam](https://bg3.wiki/wiki/Scroll_of_Moonbeam)
-- [Scroll of Prayer of Healing](https://bg3.wiki/wiki/Scroll_of_Prayer_of_Healing)
-- [Scroll of Protection from Poison](https://bg3.wiki/wiki/Scroll_of_Protection_from_Poison)
-- [Scroll of Resistance](https://bg3.wiki/wiki/Scroll_of_Resistance)
-- [Scroll of Shield of Faith](https://bg3.wiki/wiki/Scroll_of_Shield_of_Faith)
-- [Scroll of Silence](https://bg3.wiki/wiki/Scroll_of_Silence)
-- [Scroll of Spike Growth](https://bg3.wiki/wiki/Scroll_of_Spike_Growth)
+- [Scroll of Armour of Agathys](../items/consumables/scroll-of-armour-of-agathys.md)
+- [Scroll of Bane](../items/consumables/scroll-of-bane.md)
+- [Scroll of Barkskin](../items/consumables/scroll-of-barkskin.md)
+- [Scroll of Bless](../items/consumables/scroll-of-bless.md)
+- [Scroll of Cure Wounds](../items/consumables/scroll-of-cure-wounds.md)
+- [Scroll of Guiding Bolt](../items/consumables/scroll-of-guiding-bolt.md)
+- [Scroll of Healing Word](../items/consumables/scroll-of-healing-word.md)
+- [Scroll of Heat Metal](../items/consumables/scroll-of-heat-metal.md)
+- [Scroll of Inflict Wounds](../items/consumables/scroll-of-inflict-wounds.md)
+- [Scroll of Lesser Restoration](../items/consumables/scroll-of-lesser-restoration.md)
+- [Scroll of Moonbeam](../items/consumables/scroll-of-moonbeam.md)
+- [Scroll of Prayer of Healing](../items/consumables/scroll-of-prayer-of-healing.md)
+- [Scroll of Protection from Poison](../items/consumables/scroll-of-protection-from-poison.md)
+- [Scroll of Resistance](../items/consumables/scroll-of-resistance.md)
+- [Scroll of Shield of Faith](../items/consumables/scroll-of-shield-of-faith.md)
+- [Scroll of Silence](../items/consumables/scroll-of-silence.md)
+- [Scroll of Spike Growth](../items/consumables/scroll-of-spike-growth.md)
 
 #### Araj's Special Stock
 
@@ -116,18 +116,18 @@ An unused treasure table `InfernalTrader_SpecialStock`, presumably intended for 
 
 - [Arcane Absorption Dagger](../equipment/weapons/arcane-absorption-dagger.md)
 - [Braindrain Cape](../equipment/cloaks/braindrain-cape.md)
-- [Pale Widow Gloves](https://bg3.wiki/wiki/Pale_Widow_Gloves)
+- [Pale Widow Gloves](../equipment/handwear/pale-widow-gloves.md)
 - [Staff of Accretion](../equipment/weapons/staff-of-accretion.md)
 
 #### Other Items
 
-- [Circlet of Fire](https://bg3.wiki/wiki/Circlet_of_Fire)
+- [Circlet of Fire](../equipment/headwear/circlet-of-fire.md)
 - [Doom Axe](../equipment/weapons/doom-axe.md)
-- [Gloves of Succour](https://bg3.wiki/wiki/Gloves_of_Succour)
+- [Gloves of Succour](../equipment/handwear/gloves-of-succour.md)
 - [Promise](../equipment/weapons/promise.md)
-- [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity)
-- [Scale Mail Armour +1](https://bg3.wiki/wiki/Scale_Mail_Armour_%2B1)
-- [Wyvern Poison](https://bg3.wiki/wiki/Wyvern_Poison)
+- [Ring of Restorative Gravity](../equipment/rings/ring-of-restorative-gravity.md)
+- [Scale Mail Armour +1](../equipment/armour/scale-mail-armour-plus-1.md)
+- [Wyvern Poison](../items/consumables/wyvern-poison.md)
 
 #### See Also
 
@@ -144,10 +144,10 @@ In Early Access, when the party reached the Mountain Pass crossing, they were se
 
 A significant amount of character art was changed during development. Some were placeholder models, like Karlach's and the Chosen from Early Access Patch 5. Notable examples include:
 
-- [Gale](https://bg3.wiki/wiki/Gale)
+- [Gale](../creatures/gale.md)
 - [Guardian of Faith (creature)](../creatures/guardian-of-faith-creature.md)
 - [Karlach](../creatures/karlach.md)
-- [Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Lassandra](../creatures/lassandra.md)
 - [Minthara](../creatures/minthara.md)
 - [Mizora](../creatures/mizora.md)
 - [Yeva](../creatures/yeva.md)
@@ -156,19 +156,19 @@ A significant amount of character art was changed during development. Some were 
 
 #### Dammon
 
-Dammon seems to have had a questline cut, which involved acquiring and forging devlish equipment inside the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) which then might have been called *Diabolic Forge*. [8]
+Dammon seems to have had a questline cut, which involved acquiring and forging devlish equipment inside the [Forge of the Nine](../locations/forge-of-the-nine.md) which then might have been called *Diabolic Forge*. [8]
 
 #### Dream Visitor
 
 In Early Access, the [Dream Guardian](../creatures/dream-guardian.md) was instead a different character, known as the *Dream Visitor*, and was portrayed differently than in the full release.
 
-Named "**Daisy**" in the game files (even after release), the Dream Visitor would grant the player character visions of domination and power, and became hostile should they resist these visions.[9][10] The Dream Visitor would also attempt to seduce the player character. They wore an ornate dress similar to the [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe), rather than a set of armour.[11] The general implication, though never confirmed, was that this was a manifestation of the tadpole or some other illithid force, trying to get the protagonist to give in to ceremorphosis.
+Named "**Daisy**" in the game files (even after release), the Dream Visitor would grant the player character visions of domination and power, and became hostile should they resist these visions.[9][10] The Dream Visitor would also attempt to seduce the player character. They wore an ornate dress similar to the [Elegant Robe](../items/other/elegant-robe.md), rather than a set of armour.[11] The general implication, though never confirmed, was that this was a manifestation of the tadpole or some other illithid force, trying to get the protagonist to give in to ceremorphosis.
 
 It is likely that the song *Down by the River* was originally based on these interactions as the Dreams took place by a river and the song asks the listener to stay there in the dream with them forever (*Don't wake me up, Just leave me there dreaming*). The song *The Power* may have also been based on this concept (*You into me, And me into you... Hold tight, don't fight the power*).
 
 #### Minsc
 
-[Minsc](../creatures/minsc.md) may have at some point been intended to be an origin character available as early as Act One, with datamined dialogue in the Druid Grove of [Guex](https://bg3.wiki/wiki/Guex) talking with Minsc and mentioning an attack [hamster](https://bg3.wiki/wiki/Boo).[14] He can also trigger some generic location remarks, although voice-lines are unavailable for most if not all of them.[15]
+[Minsc](../creatures/minsc.md) may have at some point been intended to be an origin character available as early as Act One, with datamined dialogue in the Druid Grove of [Guex](../creatures/guex.md) talking with Minsc and mentioning an attack [hamster](../creatures/boo.md).[14] He can also trigger some generic location remarks, although voice-lines are unavailable for most if not all of them.[15]
 
 *(Minsc is probably either looking for a missing Boo or proposing that Guex gets himself an attack hamster.)*
 
@@ -190,7 +190,7 @@ Along with significant visual changes, [Early Access](early-access.md) Patch 9 c
 
 #### Nightsong
 
-> Main article: [Aylin/Cut content](https://bg3.wiki/wiki/Aylin/Cut_content)
+> Main article: [Aylin/Cut content](../creatures/aylin-cut-content.md)
 
 The Nightsong plot apparently had significant differences during early development from what appears in the full game.
 
@@ -198,25 +198,25 @@ The Nightsong plot apparently had significant differences during early developme
 
 #### Raphael
 
-Datamined Early Access content indicates that [Raphael](https://bg3.wiki/wiki/Raphael) was originally planned to have a greater presence in Act 1, taunting the party after each failed attempt at a cure (e.g. Ethel, the Creche, Volo) and even waking the player one night to reveal the companions' secrets.
+Datamined Early Access content indicates that [Raphael](../creatures/raphael.md) was originally planned to have a greater presence in Act 1, taunting the party after each failed attempt at a cure (e.g. Ethel, the Creche, Volo) and even waking the player one night to reveal the companions' secrets.
 
-If the player denied enough of [Gale](https://bg3.wiki/wiki/Gale)'s requests for magical items, Gale would inform them one night that he's resolved the problem on his own. Passing a DC 15 Wisdom check to peer into Gale's thoughts would point to the House of Hope if the party had met Raphael already.
+If the player denied enough of [Gale](../creatures/gale.md)'s requests for magical items, Gale would inform them one night that he's resolved the problem on his own. Passing a DC 15 Wisdom check to peer into Gale's thoughts would point to the House of Hope if the party had met Raphael already.
 
 #### Rugan
 
-> Main article: [Rugan/Cut content](https://bg3.wiki/wiki/Rugan/Cut_content)
+> Main article: [Rugan/Cut content](rugan-cut-content.md)
 
-[Rugan](../creatures/rugan.md) had originally been planned to be present at the [Guildhall](https://bg3.wiki/wiki/Guildhall), but his presence in Act Three was seemingly cut from the released version of the game. Despite this, there are still trace amounts of information in the game files that attest to his unimplemented role.
+[Rugan](../creatures/rugan.md) had originally been planned to be present at the [Guildhall](../locations/guildhall.md), but his presence in Act Three was seemingly cut from the released version of the game. Despite this, there are still trace amounts of information in the game files that attest to his unimplemented role.
 
 #### Shadowheart
 
-> Main article: [Shadowheart/Cut content](https://bg3.wiki/wiki/Shadowheart/Cut_content)
+> Main article: [Shadowheart/Cut content](../creatures/shadowheart-cut-content.md)
 
 [Shadowheart](../creatures/shadowheart.md) had at some point in development a different backstory and storyline that was revamped prior to the game's release. This previous version of Shadowheart once had a [high elven](../races/elf.md) mother named **Eliriana**, a [human](../races/human.md) father named **Sebastian**, had been acquainted with a **Mother Superior** (different from [Viconia DeVir](../creatures/viconia-devir.md)), a **Sister Superior**, as well as a [Sharran](../creatures/shar.md) **torturer**.[19]
 
 #### Wyll
 
-[Wyll](../creatures/wyll.md) is a character who was completely redone; not only his backstory but also his voice actor was changed from Lanre Malaolu to Theo Solomon. His original history was that Wyll used to be a stubborn young man, failing to make his wealthy family proud as an unskilled [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). [Goblins](../races/goblin.md) torched a village that Wyll was stationed in, slaughtering his fellow Flaming Fist. Among them was [Spike](https://bg3.wiki/wiki/Spike), a goblin who gouged out [Wyll's right eye](https://bg3.wiki/wiki/The_Blade_of_Frontiers'_Eye) and left him to burn. Wyll survived, and vowed to the Heavens and Hells that he would make [Spike](https://bg3.wiki/wiki/Spike) pay.[20]
+[Wyll](../creatures/wyll.md) is a character who was completely redone; not only his backstory but also his voice actor was changed from Lanre Malaolu to Theo Solomon. His original history was that Wyll used to be a stubborn young man, failing to make his wealthy family proud as an unskilled [Flaming Fist](../lore/flaming-fist.md). [Goblins](../races/goblin.md) torched a village that Wyll was stationed in, slaughtering his fellow Flaming Fist. Among them was [Spike](../creatures/spike.md), a goblin who gouged out [Wyll's right eye](../items/other/the-blade-of-frontiers-eye.md) and left him to burn. Wyll survived, and vowed to the Heavens and Hells that he would make [Spike](../creatures/spike.md) pay.[20]
 
 When a woman rose from the ashes of the village and offered Wyll the power to defeat his enemies, he accepted, sealing the [Warlock's](../classes/warlock.md) pact with his new patron, [Mizora](../creatures/mizora.md), a [Cambion](../races/cambion.md). She gave him a new eye, a Sending Stone, which could be used to communicate with him.
 
@@ -234,17 +234,17 @@ In Early Access, illithid powers were much simpler. Instead of consuming other t
 
 | Power | Class | Description | How to Obtain |
 |---|---|---|---|
-| [Endless Rage](https://bg3.wiki/wiki/Endless_Rage) | [Barbarian](../classes/barbarian.md) | While [Raging](../features/actions/rage.md), deal an additional 1d4 damage with weapon attacks, but receive 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage each turn. Prevents [Rage](../features/actions/rage.md) from ending early. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Endless Rage](../features/actions/endless-rage.md) | [Barbarian](../classes/barbarian.md) | While [Raging](../features/actions/rage.md), deal an additional 1d4 damage with weapon attacks, but receive 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage each turn. Prevents [Rage](../features/actions/rage.md) from ending early. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
 | [Stage Fright](../features/illithid-powers/stage-fright.md) | [Bard](../classes/bard.md) | Drown your enemies in an overwhelming fear of failure. They receive [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and take 2d6 [Psychic](../core-rules/damage-types/psychic.md) damage each time they miss an [Attack Roll](../core-rules/attacks.md). Ends when they hit with an [Attack Roll](../core-rules/attacks.md). | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
 | [Survival Instinct](../features/illithid-powers/survival-instinct.md) | [Cleric](../classes/cleric.md) | Infuse a creature with psionic force. If it reaches 0 HP, it regains 3d4 HP instead of falling Unconscious. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
-| [Aberrant Shape](https://bg3.wiki/wiki/Aberrant_Shape) | [Druid](../classes/druid.md) | Magically assume the shape of an Intellect Devourer that can deal Psychic damage. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
-| [Psionic Pull](https://bg3.wiki/wiki/Psionic_Pull) | [Fighter](../classes/fighter.md) | Pull a creature or object toward you. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Aberrant Shape](../features/actions/aberrant-shape.md) | [Druid](../classes/druid.md) | Magically assume the shape of an Intellect Devourer that can deal Psychic damage. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Psionic Pull](../features/actions/psionic-pull.md) | [Fighter](../classes/fighter.md) | Pull a creature or object toward you. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
 | [Fracture Psyche](../features/illithid-powers/fracture-psyche.md) | [Paladin](../classes/paladin.md) | Invade a target's mind and disrupt its defenses (Reduces target's [Armour Class](../core-rules/armour-class.md) by 1). | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
 | [Force Tunnel](../features/illithid-powers/force-tunnel.md) | [Ranger](../classes/ranger.md) | Charge forward and push all objects and creatures in your path away from you. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
-| [Inkblot](https://bg3.wiki/wiki/Inkblot) | [Rogue](../classes/rogue.md) | Create a cloud of magical darkness and immediately attempt to hide. Creatures within the cloud are [Heavily Obscured](../conditions/heavily-obscured.md) and [Blinded](../conditions/blinded.md). Creatures cannot make ranged attacks into or out of the darkness. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
-| [Horrific Visage](https://bg3.wiki/wiki/Horrific_Visage) | [Sorcerer](../classes/sorcerer.md) | Release the eldritch magic within you and terrify a creature with your twisted powers. Regain 2 Sorcery Points and potentially deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage per turn for 3 turns. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
-| [Supernatural Attraction](https://bg3.wiki/wiki/Supernatural_Attraction) | [Warlock](../classes/warlock.md) | You are part of a greater whole. Concentrate on your connection to teleport to another tadpole-infected creature. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
-| [Reflective Shell](https://bg3.wiki/wiki/Reflective_Shell) | [Wizard](../classes/wizard.md) | A protective shell envelops you. It reflects any projectiles targeted at you to their point of origin. Does not affect creatures that don't rely on sight or that can see through illusions. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Inkblot](../features/actions/inkblot.md) | [Rogue](../classes/rogue.md) | Create a cloud of magical darkness and immediately attempt to hide. Creatures within the cloud are [Heavily Obscured](../conditions/heavily-obscured.md) and [Blinded](../conditions/blinded.md). Creatures cannot make ranged attacks into or out of the darkness. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Horrific Visage](../features/actions/horrific-visage.md) | [Sorcerer](../classes/sorcerer.md) | Release the eldritch magic within you and terrify a creature with your twisted powers. Regain 2 Sorcery Points and potentially deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage per turn for 3 turns. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Supernatural Attraction](../features/actions/supernatural-attraction.md) | [Warlock](../classes/warlock.md) | You are part of a greater whole. Concentrate on your connection to teleport to another tadpole-infected creature. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
+| [Reflective Shell](../features/actions/reflective-shell.md) | [Wizard](../classes/wizard.md) | A protective shell envelops you. It reflects any projectiles targeted at you to their point of origin. Does not affect creatures that don't rely on sight or that can see through illusions. | Succeed on 3 Illithid Wisdom [Skill Checks](https://bg3.wiki/wiki/Skill_Check), then rest until you receive a dream cutscene. |
 | [Repulsor](../features/illithid-powers/repulsor-illithid-power.md) | All Classes | Channel the power of the Absolute, knocking back all creatures and objects and dealing 2d6 [Force](../core-rules/damage-types/force.md) damage. | [Help Omeluum investigate the parasite](../quests/help-omeluum-investigate-the-parasite.md) |
 
 ### Items
@@ -255,24 +255,24 @@ There are icons for the early development versions of the [Headband of Intellect
 
 #### Moonrise Towers
 
-At some point in development, the Act Two questline called for the inclusion of [Counsellor Florrick](../creatures/florrick.md) and a deeper involvement of the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).[22] In addition to Florrick, this version of the assault called for the involvement of the following characters:
+At some point in development, the Act Two questline called for the inclusion of [Counsellor Florrick](../creatures/florrick.md) and a deeper involvement of the [Flaming Fists](../lore/flaming-fist.md) during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).[22] In addition to Florrick, this version of the assault called for the involvement of the following characters:
 
-- [Manip Vidor](https://bg3.wiki/wiki/Vidor)
-- [Fist Cyril](https://bg3.wiki/wiki/Cyril)
-- [Fist Thadwick](https://bg3.wiki/wiki/Thadwick)
-- Unknown gnome Harper that resembles [Lanni](https://bg3.wiki/wiki/Lanni)
+- [Manip Vidor](../creatures/vidor.md)
+- [Fist Cyril](../creatures/cyril.md)
+- [Fist Thadwick](../creatures/thadwick.md)
+- Unknown gnome Harper that resembles [Lanni](../creatures/lanni.md)
 
 The following characters were nowhere to be seen and were possibly not involved:
 
-- [Lymn](https://bg3.wiki/wiki/Lymn)
-- [Essius](https://bg3.wiki/wiki/Essius)
-- [Ulthred](https://bg3.wiki/wiki/Ulthred)
-- [Helena](https://bg3.wiki/wiki/Helena)
-- [Rhed](https://bg3.wiki/wiki/Rhed)
+- [Lymn](../creatures/lymn.md)
+- [Essius](../creatures/essius.md)
+- [Ulthred](../creatures/ulthred.md)
+- [Helena](../creatures/helena.md)
+- [Rhed](../creatures/rhed.md)
 
 In the release versions of the game, Florrick as well as her cohort (Vidor, Cyril, and Thadwick) disappear from Act Two as soon as the party long rests after they encounter them at [Last Light Inn](../locations/last-light-inn.md). Additionally, there is also a cut Flaming Fist character in the game files called *Fist Hadenwell*, referred in-game as *S_MOO_AssaultFlamingFist_004* that does not appear anywhere in the game, despite having the same name string as Nipawa, Helena, and Rhed (*S_MOO_AssaultFlamingFist_001* to *003*); it is not clear as to what purpose this character once served.
 
-There are also some very minor differences for [Disciple Z'rell](../creatures/zrell.md), who was instead clothed in white Absolutist robes, missing the [Shield](https://bg3.wiki/wiki/Absolute's_Protector) in her off-hand.
+There are also some very minor differences for [Disciple Z'rell](../creatures/zrell.md), who was instead clothed in white Absolutist robes, missing the [Shield](../equipment/shields/absolutes-protector.md) in her off-hand.
 
 #### Nose of the Nautiloid
 
@@ -280,7 +280,7 @@ An entire area of the [Nautiloid](../locations/nautiloid.md) ship in the [Prolog
 
 When walking out into open air, a short cinematic played, in which the nose of the Nautiloid in front of the party was badly damaged by attacking red dragons. Thankfully this did not affect the party's route.[24]
 
-- Various dead lesser imps and thralls could be looted around this whole area for minor riches and equipment, including a [Studded Shield](../equipment/shields/studded-shield.md). One incinerated dead thrall all the way towards the nose of the ship had a [Elixir of Poison Resistance](../items/consumables/elixir-of-poison-resistance.md) (where the "1" is marked on the map). It was necessary to jump over some fire to reach the body. The thrall also held on to yet another brain in a jar, and this one is called [Our Mind](https://bg3.wiki/wiki/Our_Mind).
+- Various dead lesser imps and thralls could be looted around this whole area for minor riches and equipment, including a [Studded Shield](../equipment/shields/studded-shield.md). One incinerated dead thrall all the way towards the nose of the ship had a [Elixir of Poison Resistance](../items/consumables/elixir-of-poison-resistance.md) (where the "1" is marked on the map). It was necessary to jump over some fire to reach the body. The thrall also held on to yet another brain in a jar, and this one is called [Our Mind](../items/other/our-mind.md).
 
 - Turning back, the party could climb another set of stairs to reach an upper level of the Nautiloid, from either side. An intellect devourer told the party that they must go to the helm of the ship to provide assistance. The party could choose to attack, but the ensuing fight could actually have proved difficult as there were also two lively thralls there maintaining cannons.
 
@@ -292,7 +292,7 @@ The path forward was back into the Nautiloid via a corridor to the north, stretc
 
 #### Upper City
 
-In the final form of the game, the [Upper City](https://bg3.wiki/wiki/Upper_City) is limited to [High Hall](../locations/high-hall.md) with its immediate surroundings, [Ramazith's Tower](../locations/ramaziths-tower.md), [Szarr Palace](../locations/szarr-palace.md), and the [Upper City Sewers](../locations/high-hall.md). Highall with its surroundings and the Upper City Sewers are only accessible in the end game. Some degree of controversy exists over whether and to what extent the upper city was intended to be a freely navigable area the way the lower city is.[25][26][27] Proponents of the theory cite community updates #19 and #24. However no unambiguous statements from Larian or its developers exist on the matter, except that no further content is planned for the game.
+In the final form of the game, the [Upper City](../locations/upper-city.md) is limited to [High Hall](../locations/high-hall.md) with its immediate surroundings, [Ramazith's Tower](../locations/ramaziths-tower.md), [Szarr Palace](../locations/szarr-palace.md), and the [Upper City Sewers](../locations/high-hall.md). Highall with its surroundings and the Upper City Sewers are only accessible in the end game. Some degree of controversy exists over whether and to what extent the upper city was intended to be a freely navigable area the way the lower city is.[25][26][27] Proponents of the theory cite community updates #19 and #24. However no unambiguous statements from Larian or its developers exist on the matter, except that no further content is planned for the game.
 
 ## Unimplemented Content
 
@@ -310,11 +310,11 @@ Icons for several additional [Musical Instruments](../items/other/musical-instru
 
 ### Jewelry
 
-A few more necklaces, including one with a [Harpers](https://bg3.wiki/wiki/Harpers) symbol on it, can be found in the game files.
+A few more necklaces, including one with a [Harpers](../lore/harpers.md) symbol on it, can be found in the game files.
 
 ### Scrolls
 
-The *Jergas Scroll of the Dead[sic]* is referencing [Jergal](https://bg3.wiki/wiki/Jergal), a god of death who appears in the game, and was likely an early design iteration of the [Scroll of Circle of Death](https://bg3.wiki/wiki/Scroll_of_Circle_of_Death).
+The *Jergas Scroll of the Dead[sic]* is referencing [Jergal](../creatures/jergal.md), a god of death who appears in the game, and was likely an early design iteration of the [Scroll of Circle of Death](../items/consumables/scroll-of-circle-of-death.md).
 
 ### Spells
 
@@ -328,7 +328,7 @@ Many spells were never fully implemented in the game, but remnants of them remai
 
 A **gnome village** was once proposed as a potential region early in the game's development. It is unclear as to how far development of the gnome village went, but it has since then been either cut or cancelled, and no official trace of the gnome village remains; except for a 2018 concept art of the village drawn by Dan Iorgulescu.[28]
 
-It is unknown where this village was supposed to fit within the game's story, but there are still some lingering traces of information left to get an early grasp of the region. As the artwork's name has *angla-ved* in the name, it is very likely that it is supposed to represent [Anga Vled](https://forgottenrealms.fandom.com/wiki/Anga_Vled), a gnome village located on the river Chionthar, west of both [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) and [Moonrise Towers](../locations/moonrise-towers.md). The only other piece of information on the village comes in the form of an in-game note named [Urgent Report for Duke Ravengard](https://bg3.wiki/wiki/Urgent_Report_for_Duke_Ravengard), where a Flaming Fist Manip named Nashkellan reports on the advances of the [Absolutist army](../unsorted/absolute.md). The note mentions that Anga Vled has been taken by the Absolute's forces shortly after they left the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md). It is possible it was originally intended for the party to reach Anga Vled sometime between the current Act Two and [Act Three](../quests/acts/act-three.md) sequences, though the objectives and goals of such a sequence are unknown.
+It is unknown where this village was supposed to fit within the game's story, but there are still some lingering traces of information left to get an early grasp of the region. As the artwork's name has *angla-ved* in the name, it is very likely that it is supposed to represent [Anga Vled](https://forgottenrealms.fandom.com/wiki/Anga_Vled), a gnome village located on the river Chionthar, west of both [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) and [Moonrise Towers](../locations/moonrise-towers.md). The only other piece of information on the village comes in the form of an in-game note named [Urgent Report for Duke Ravengard](../items/books/urgent-report-for-duke-ravengard.md), where a Flaming Fist Manip named Nashkellan reports on the advances of the [Absolutist army](../unsorted/absolute.md). The note mentions that Anga Vled has been taken by the Absolute's forces shortly after they left the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md). It is possible it was originally intended for the party to reach Anga Vled sometime between the current Act Two and [Act Three](../quests/acts/act-three.md) sequences, though the objectives and goals of such a sequence are unknown.
 
 ## Notes and References
 

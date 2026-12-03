@@ -14,97 +14,97 @@ wiki_categories:
 
 # Leave No One Behind
 
-**Leave No One Behind** is an [achievement](https://bg3.wiki/wiki/Achievements) in Baldur's Gate 3 that requires the party to save a specific subset[1] of the [Tiefling Refugees](https://bg3.wiki/wiki/Tiefling_Refugees). If the conditions are met, this achievement is awarded upon completing the game.
+**Leave No One Behind** is an [achievement](achievements.md) in Baldur's Gate 3 that requires the party to save a specific subset[1] of the [Tiefling Refugees](../lore/tiefling-refugees.md). If the conditions are met, this achievement is awarded upon completing the game.
 
 ## Act One
 
-- [Tiefling Refugees](https://bg3.wiki/wiki/Tiefling_Refugees)<br>(Act 1)
-- [The Hollow](https://bg3.wiki/wiki/The_Hollow)
-- • [Alfira](https://bg3.wiki/wiki/Alfira)<br>• [Bex](https://bg3.wiki/wiki/Bex)<br>• [Cal](https://bg3.wiki/wiki/Cal)<br>• [Dammon](https://bg3.wiki/wiki/Dammon)<br>• [Danis](https://bg3.wiki/wiki/Danis)<br>• [Ide](https://bg3.wiki/wiki/Ide)<br>• [Lakrissa](https://bg3.wiki/wiki/Lakrissa)<br>• [Lia](https://bg3.wiki/wiki/Lia)<br>• [Rolan](https://bg3.wiki/wiki/Rolan)<br>• [Umi](https://bg3.wiki/wiki/Umi)<br>• [Zorru](https://bg3.wiki/wiki/Zorru)
-- [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber)
-- • [Zevlor](https://bg3.wiki/wiki/Zevlor)
-- [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout)
-- • [Mol](https://bg3.wiki/wiki/Mol)
-- [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum)
-- • [Arabella](https://bg3.wiki/wiki/Arabella)
+- [Tiefling Refugees](../lore/tiefling-refugees.md)<br>(Act 1)
+- [The Hollow](../locations/the-hollow.md)
+- • [Alfira](../creatures/alfira.md)<br>• [Bex](../creatures/bex.md)<br>• [Cal](../creatures/cal.md)<br>• [Dammon](../creatures/dammon.md)<br>• [Danis](../creatures/danis.md)<br>• [Ide](../creatures/ide.md)<br>• [Lakrissa](../creatures/lakrissa.md)<br>• [Lia](../creatures/lia.md)<br>• [Rolan](../creatures/rolan.md)<br>• [Umi](../creatures/umi.md)<br>• [Zorru](../creatures/zorru.md)
+- [Secluded Chamber](../locations/the-hollow.md)
+- • [Zevlor](../creatures/zevlor.md)
+- [Tiefling Hideout](../locations/tiefling-hideout.md)
+- • [Mol](../creatures/mol.md)
+- [Inner Sanctum](../locations/inner-sanctum.md)
+- • [Arabella](../creatures/arabella.md)
 - • v<br>• t<br>• e
 
-Specific tiefling refugees in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) must survive. This requires the party to complete the [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) questline, siding with the tieflings throughout and, depending on the choices the party made, ensuring their survival against goblins or hostile druids. The [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) must also not be completed.
+Specific tiefling refugees in the [Emerald Grove](../locations/emerald-grove.md) must survive. This requires the party to complete the [Save the Refugees](../quests/save-the-refugees.md) questline, siding with the tieflings throughout and, depending on the choices the party made, ensuring their survival against goblins or hostile druids. The [Rite of Thorns](../lore/rite-of-thorns-ritual.md) must also not be completed.
 
 See list to the right for a full name list of all tieflings that must be alive at the end of Act One.
 
 ### Special mentions
 
-The below must all be accounted for before [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) is complete.
+The below must all be accounted for before [Defeat the Goblins](../quests/defeat-the-goblins.md) is complete.
 
-- **[Rolan](https://bg3.wiki/wiki/Rolan):** Found in the grove with his siblings. He must be convinced to stay with the rest of the refugees due to events of Act Two.
-- **[Arabella](https://bg3.wiki/wiki/Arabella):** Found in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum), where [Kagha](https://bg3.wiki/wiki/Kagha) must be convinced to spare her.
-- **[Cerys](https://bg3.wiki/wiki/Cerys)** only appears in this act if [Zevlor](https://bg3.wiki/wiki/Zevlor) has died, thus her appearance means the achievement has failed.
-- If the [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) is chosen as [origin](https://bg3.wiki/wiki/Origin), **[Alfira](https://bg3.wiki/wiki/Alfira)** must be knocked out non-lethally on the day their special long rest event triggers. She is then replaced by a Dragonborn bard [Quil](https://bg3.wiki/wiki/Quil_Grootslang) during Dark Urge's personal camp event. If successful, Alfira does not disappear from her position in the Emerald Grove.
+- **[Rolan](../creatures/rolan.md):** Found in the grove with his siblings. He must be convinced to stay with the rest of the refugees due to events of Act Two.
+- **[Arabella](../creatures/arabella.md):** Found in the [Inner Sanctum](../locations/inner-sanctum.md), where [Kagha](../creatures/kagha.md) must be convinced to spare her.
+- **[Cerys](../creatures/cerys.md)** only appears in this act if [Zevlor](../creatures/zevlor.md) has died, thus her appearance means the achievement has failed.
+- If the [The Dark Urge](../creatures/the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md), **[Alfira](../creatures/alfira.md)** must be knocked out non-lethally on the day their special long rest event triggers. She is then replaced by a Dragonborn bard [Quil](../creatures/quil-grootslang.md) during Dark Urge's personal camp event. If successful, Alfira does not disappear from her position in the Emerald Grove.
 
 ## Act Two
 
-- [Tiefling Refugees](https://bg3.wiki/wiki/Tiefling_Refugees)<br>(Act 2)
-- [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)
-- • [Alfira](https://bg3.wiki/wiki/Alfira)<br>• [Bex](https://bg3.wiki/wiki/Bex)<br>• [Cerys](https://bg3.wiki/wiki/Cerys)<br>• [Dammon](https://bg3.wiki/wiki/Dammon)<br>• [Mol](https://bg3.wiki/wiki/Mol)<br>• [Ide](https://bg3.wiki/wiki/Ide)<br>• [Umi](https://bg3.wiki/wiki/Umi)
-- [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
-- • [Arabella](https://bg3.wiki/wiki/Arabella)<br>• [Rolan](https://bg3.wiki/wiki/Rolan)
-- [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
-- • [Cal](https://bg3.wiki/wiki/Cal)<br>• [Danis](https://bg3.wiki/wiki/Danis)<br>• [Lakrissa](https://bg3.wiki/wiki/Lakrissa)<br>• [Lia](https://bg3.wiki/wiki/Lia)
-- [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony)
-- • [Zevlor](https://bg3.wiki/wiki/Zevlor)
+- [Tiefling Refugees](../lore/tiefling-refugees.md)<br>(Act 2)
+- [Last Light Inn](../locations/last-light-inn.md)
+- • [Alfira](../creatures/alfira.md)<br>• [Bex](../creatures/bex.md)<br>• [Cerys](../creatures/cerys.md)<br>• [Dammon](../creatures/dammon.md)<br>• [Mol](../creatures/mol.md)<br>• [Ide](../creatures/ide.md)<br>• [Umi](../creatures/umi.md)
+- [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
+- • [Arabella](../creatures/arabella.md)<br>• [Rolan](../creatures/rolan.md)
+- [Moonrise Towers Prison](../locations/moonrise-towers-prison.md)
+- • [Cal](../creatures/cal.md)<br>• [Danis](../creatures/danis.md)<br>• [Lakrissa](../creatures/lakrissa.md)<br>• [Lia](../creatures/lia.md)
+- [Mind Flayer Colony](../locations/mind-flayer-colony.md)
+- • [Zevlor](../creatures/zevlor.md)
 - • v<br>• t<br>• e
 
 In Act Two, many of the tieflings are - unavoidably - either missing or dead. Refer to the list to the right to see who must be accounted for and kept alive for this achievement.
 
-The [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) must not fall at any point. This includes keeping [Isobel](https://bg3.wiki/wiki/Isobel) safe during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), where tieflings must survive the raid, as well as ensuring [Nightsong](https://bg3.wiki/wiki/Aylin) is saved in [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong).
+The [Last Light Inn](../locations/last-light-inn.md) must not fall at any point. This includes keeping [Isobel](../creatures/isobel.md) safe during [Resolve the Abduction](../quests/resolve-the-abduction.md), where tieflings must survive the raid, as well as ensuring [Nightsong](../creatures/aylin.md) is saved in [Find the Nightsong](../quests/find-the-nightsong.md).
 
 ### Special mentions
 
-The below should be accounted for before the party enter the Shadowfell as part of the [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), with the exception of [Zevlor](https://bg3.wiki/wiki/Zevlor) and [Mol](https://bg3.wiki/wiki/Mol).
+The below should be accounted for before the party enter the Shadowfell as part of the [Find the Nightsong](../quests/find-the-nightsong.md), with the exception of [Zevlor](../creatures/zevlor.md) and [Mol](../creatures/mol.md).
 
-- **[Cerys](https://bg3.wiki/wiki/Cerys):** Found inside the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Cerys can easily be mistaken for a member of the [Harpers](https://bg3.wiki/wiki/Harpers) unless the party talk to her and learn that she was a member of the refugees who was busy scouting during Act One. She must be kept alive through [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) just like the other Tieflings.
-- **[Dammon](https://bg3.wiki/wiki/Dammon):** Found right outside the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Dammon must be protected if choosing to fight the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox).
-- **[Rolan](https://bg3.wiki/wiki/Rolan):** Initially found in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), but leaves to find his siblings. The party must then save him in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) X: -54 Y: -111.
-- **[Bex](https://bg3.wiki/wiki/Bex),** **[Ide](https://bg3.wiki/wiki/Ide), and [Umi](https://bg3.wiki/wiki/Umi):** Found in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), as long as Rolan and his siblings were convinced to stay in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in Act One.
-- **[Arabella](https://bg3.wiki/wiki/Arabella):** Found near the graveyard in Reithwin Town X: -153 Y: 15. Her quest [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents) must be completed.
-- **[Cal](https://bg3.wiki/wiki/Cal), [Danis](https://bg3.wiki/wiki/Danis), [Lakrissa](https://bg3.wiki/wiki/Lakrissa) and [Lia](https://bg3.wiki/wiki/Lia):** Imprisoned in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and must be rescued with everyone surviving. The party must speak to Alfira upon returning to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) for completion. The party can also speak to the other rescued tieflings for various rewards. See also [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings).
-- **[Mol](https://bg3.wiki/wiki/Mol):** Will always be captured during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) and does not appear until Act Three. See also [Find Mol](https://bg3.wiki/wiki/Find_Mol).
-- **[Zevlor](https://bg3.wiki/wiki/Zevlor):** Must be rescued in the Illithid Colony. See also [Find Zevlor](https://bg3.wiki/wiki/Find_Zevlor).
+- **[Cerys](../creatures/cerys.md):** Found inside the [Last Light Inn](../locations/last-light-inn.md). Cerys can easily be mistaken for a member of the [Harpers](../lore/harpers.md) unless the party talk to her and learn that she was a member of the refugees who was busy scouting during Act One. She must be kept alive through [Resolve the Abduction](../quests/resolve-the-abduction.md) just like the other Tieflings.
+- **[Dammon](../creatures/dammon.md):** Found right outside the [Last Light Inn](../locations/last-light-inn.md). Dammon must be protected if choosing to fight the [Strange Ox](../creatures/strange-ox.md).
+- **[Rolan](../creatures/rolan.md):** Initially found in [Last Light Inn](../locations/last-light-inn.md), but leaves to find his siblings. The party must then save him in the [Ruined Battlefield](../locations/ruined-battlefield.md) X: -54 Y: -111.
+- **[Bex](../creatures/bex.md),** **[Ide](../creatures/ide.md), and [Umi](../creatures/umi.md):** Found in [Last Light Inn](../locations/last-light-inn.md), as long as Rolan and his siblings were convinced to stay in the [Emerald Grove](../locations/emerald-grove.md) in Act One.
+- **[Arabella](../creatures/arabella.md):** Found near the graveyard in Reithwin Town X: -153 Y: 15. Her quest [Find Arabella's Parents](../quests/find-arabellas-parents.md) must be completed.
+- **[Cal](../creatures/cal.md), [Danis](../creatures/danis.md), [Lakrissa](../creatures/lakrissa.md) and [Lia](../creatures/lia.md):** Imprisoned in [Moonrise Towers](../locations/moonrise-towers.md) and must be rescued with everyone surviving. The party must speak to Alfira upon returning to [Last Light Inn](../locations/last-light-inn.md) for completion. The party can also speak to the other rescued tieflings for various rewards. See also [Rescue the Tieflings](../quests/rescue-the-tieflings.md).
+- **[Mol](../creatures/mol.md):** Will always be captured during [Resolve the Abduction](../quests/resolve-the-abduction.md) and does not appear until Act Three. See also [Find Mol](../quests/find-mol.md).
+- **[Zevlor](../creatures/zevlor.md):** Must be rescued in the Illithid Colony. See also [Find Zevlor](../quests/find-zevlor.md).
 
 ### Deceased or missing
 
-- The following can be found deceased in the shadow-cursed lands. Their deaths cannot be avoided and do not have an impact on getting the achievement:<br>[Amek](https://bg3.wiki/wiki/Amek), [Asharak](https://bg3.wiki/wiki/Asharak), [Elegis](https://bg3.wiki/wiki/Elegis), [Ikaron](https://bg3.wiki/wiki/Ikaron), [Kaldani](https://bg3.wiki/wiki/Kaldani), [Komira](https://bg3.wiki/wiki/Komira), [Locke](https://bg3.wiki/wiki/Locke), [Memnos](https://bg3.wiki/wiki/Memnos), [Rechel](https://bg3.wiki/wiki/Rechel), [Toron](https://bg3.wiki/wiki/Toron), [Xeph](https://bg3.wiki/wiki/Xeph).
-- The following always are missing and do not show up in the game again:<br>[Arka](https://bg3.wiki/wiki/Arka), [Damays](https://bg3.wiki/wiki/Damays), [Doni](https://bg3.wiki/wiki/Doni), [Eramas](https://bg3.wiki/wiki/Eramas), [Gan](https://bg3.wiki/wiki/Gan), [Guex](https://bg3.wiki/wiki/Guex), [Nadira](https://bg3.wiki/wiki/Nadira), [Nymessa](https://bg3.wiki/wiki/Nymessa), [Okta](https://bg3.wiki/wiki/Okta), [Pandirna](https://bg3.wiki/wiki/Pandirna), [Rikka](https://bg3.wiki/wiki/Rikka), [Tilses](https://bg3.wiki/wiki/Tilses), [Zaki](https://bg3.wiki/wiki/Zaki).
-- The following are temporarily missing, but show up later in Act Three: [Zorru](https://bg3.wiki/wiki/Zorru)
-- The following are temporarily missing and do **not** have an impact on getting the achievement, but show up later in Act Three:<br>[Silfy](https://bg3.wiki/wiki/Silfy)
+- The following can be found deceased in the shadow-cursed lands. Their deaths cannot be avoided and do not have an impact on getting the achievement:<br>[Amek](../creatures/amek.md), [Asharak](../creatures/asharak.md), [Elegis](../creatures/elegis.md), [Ikaron](../creatures/ikaron.md), [Kaldani](../creatures/kaldani.md), [Komira](../creatures/komira.md), [Locke](../creatures/locke.md), [Memnos](../creatures/memnos.md), [Rechel](../creatures/rechel.md), [Toron](../creatures/toron.md), [Xeph](../creatures/xeph.md).
+- The following always are missing and do not show up in the game again:<br>[Arka](../creatures/arka.md), [Damays](../creatures/damays.md), [Doni](../creatures/doni.md), [Eramas](../creatures/eramas.md), [Gan](../creatures/gan.md), [Guex](../creatures/guex.md), [Nadira](../creatures/nadira.md), [Nymessa](../creatures/nymessa.md), [Okta](../creatures/okta.md), [Pandirna](../creatures/pandirna.md), [Rikka](../creatures/rikka.md), [Tilses](../creatures/tilses.md), [Zaki](../creatures/zaki.md).
+- The following are temporarily missing, but show up later in Act Three: [Zorru](../creatures/zorru.md)
+- The following are temporarily missing and do **not** have an impact on getting the achievement, but show up later in Act Three:<br>[Silfy](../creatures/silfy.md)
 
 ## Act Three
 
-- [Tiefling Refugees](https://bg3.wiki/wiki/Tiefling_Refugees)<br>(Act 3)
-- [Rivington](https://bg3.wiki/wiki/Rivington)
-- • [Bex](https://bg3.wiki/wiki/Bex)<br>• [Cerys](https://bg3.wiki/wiki/Cerys)<br>• [Danis](https://bg3.wiki/wiki/Danis)<br>• [Ide](https://bg3.wiki/wiki/Ide)<br>• [Umi](https://bg3.wiki/wiki/Umi)<br>• [Zorru](https://bg3.wiki/wiki/Zorru)
-- [Lower City](https://bg3.wiki/wiki/Lower_City)
-- • [Alfira](https://bg3.wiki/wiki/Alfira)<br>• [Dammon](https://bg3.wiki/wiki/Dammon)<br>• [Lakrissa](https://bg3.wiki/wiki/Lakrissa)
-- [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
-- • [Cal](https://bg3.wiki/wiki/Cal)<br>• [Lia](https://bg3.wiki/wiki/Lia)<br>• [Rolan](https://bg3.wiki/wiki/Rolan)
+- [Tiefling Refugees](../lore/tiefling-refugees.md)<br>(Act 3)
+- [Rivington](../locations/rivington.md)
+- • [Bex](../creatures/bex.md)<br>• [Cerys](../creatures/cerys.md)<br>• [Danis](../creatures/danis.md)<br>• [Ide](../creatures/ide.md)<br>• [Umi](../creatures/umi.md)<br>• [Zorru](../creatures/zorru.md)
+- [Lower City](../locations/lower-city.md)
+- • [Alfira](../creatures/alfira.md)<br>• [Dammon](../creatures/dammon.md)<br>• [Lakrissa](../creatures/lakrissa.md)
+- [Sorcerous Sundries](../locations/sorcerous-sundries.md)
+- • [Cal](../creatures/cal.md)<br>• [Lia](../creatures/lia.md)<br>• [Rolan](../creatures/rolan.md)
 - Other
-- • [Arabella](https://bg3.wiki/wiki/Arabella) (Sewers)<br>• [Mol](https://bg3.wiki/wiki/Mol) (Guildhall)<br>• [Zevlor](https://bg3.wiki/wiki/Zevlor) (Upper City)
+- • [Arabella](../creatures/arabella.md) (Sewers)<br>• [Mol](../creatures/mol.md) (Guildhall)<br>• [Zevlor](../creatures/zevlor.md) (Upper City)
 - • v<br>• t<br>• e
 
-Most of the surviving tieflings can be found in the refugee camps in [Rivington](https://bg3.wiki/wiki/Rivington), though some have made it into the [Lower City](https://bg3.wiki/wiki/Lower_City).
+Most of the surviving tieflings can be found in the refugee camps in [Rivington](../locations/rivington.md), though some have made it into the [Lower City](../locations/lower-city.md).
 
 At this point in the game, no major events endanger the refugees.
 
 ### Special mentions
 
-- **[Rolan](https://bg3.wiki/wiki/Rolan):** Found at the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries). Rolan must not die if the party chooses to fight [Lorroakan](https://bg3.wiki/wiki/Lorroakan).
-- **[Mol](https://bg3.wiki/wiki/Mol):** Found in the [Guildhall](https://bg3.wiki/wiki/Guildhall). She must be spoken to for the completion of [Find Mol](https://bg3.wiki/wiki/Find_Mol) and cannot be allowed to die during the battle between the [Guild](https://bg3.wiki/wiki/Guild) and the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) during [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke).
-- **[Zevlor](https://bg3.wiki/wiki/Zevlor):** Zevlor cannot be found in Act Three until the end of the game. He must survive if he is summoned using [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) during the final battle.
+- **[Rolan](../creatures/rolan.md):** Found at the [Sorcerous Sundries](../locations/sorcerous-sundries.md). Rolan must not die if the party chooses to fight [Lorroakan](../creatures/lorroakan.md).
+- **[Mol](../creatures/mol.md):** Found in the [Guildhall](../locations/guildhall.md). She must be spoken to for the completion of [Find Mol](../quests/find-mol.md) and cannot be allowed to die during the battle between the [Guild](../lore/the-guild.md) and the [Zhentarim](../lore/zhentarim.md) during [Aid the Underduke](../quests/aid-the-underduke.md).
+- **[Zevlor](../creatures/zevlor.md):** Zevlor cannot be found in Act Three until the end of the game. He must survive if he is summoned using [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) during the final battle.
 
 ### Missing
 
-- In addition to the list of missing tieflings in Act Two, **[Meli](https://bg3.wiki/wiki/Meli)** cannot be found anywhere.[*verify*]
+- In addition to the list of missing tieflings in Act Two, **[Meli](../creatures/meli.md)** cannot be found anywhere.[*verify*]
 
 ## Bugs
 

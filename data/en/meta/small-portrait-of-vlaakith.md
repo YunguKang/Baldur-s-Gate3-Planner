@@ -23,7 +23,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -53,11 +53,11 @@ wiki_categories:
 
 `5df3cd99-8125-4342-aaab-4b037931f202`
 
-The **Small Portrait of Vlaakith** is an interactable object located in the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) found underneath [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+The **Small Portrait of Vlaakith** is an interactable object located in the [Crèche Y'llek](../locations/creche-yllek.md) found underneath [Rosymorn Monastery](../locations/rosymorn-monastery.md).
 
 ## Involvement
 
-Upon interacting with the painting, [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) identifies the depicted as [Vlaakith](https://bg3.wiki/wiki/Vlaakith). The party can examine the painting more closely, at either the face or the small symbol on the corner:
+Upon interacting with the painting, [Lae'zel](../creatures/laezel.md) identifies the depicted as [Vlaakith](../creatures/vlaakith.md). The party can examine the painting more closely, at either the face or the small symbol on the corner:
 
 [1]
 
@@ -67,13 +67,13 @@ Upon interacting with the painting, [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) i
 - [HISTORY] *Inspect the symbol more closely.* (DC 21) *(if not a Githyanki)*
 - [DEXTERITY] *Draw a new face onto the portrait.* (DC 16) +1 +1 -1 +1
 
-If the History check is passed, a small symbol painted on it can be recognized as a comet, the sign of [Orpheus](https://bg3.wiki/wiki/Orpheus).
+If the History check is passed, a small symbol painted on it can be recognized as a comet, the sign of [Orpheus](../creatures/orpheus.md).
 
 ## Vandalised Portrait of Vlaakith
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -109,7 +109,7 @@ If the Dexterity check is passed to deface the painting, the painting is turned 
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -141,11 +141,11 @@ If the Dexterity check is passed to deface the painting, the painting is turned 
 
 Otherwise, if the check is not passed, the painting is turned into the **Portrait of Vlaakith**, with some dashes of orange paint running down the canvas.
 
-In both instances [Youth Vis'kiir](https://bg3.wiki/wiki/Vis%27kiir) comes over and frantically tries to undo the damage before any inquisitor sees. If failing the above check and then spoken to, he puts any consequence befalling the inhabitants of the Crèche on the party. However, this does not appear to happen while the party is there and the vandalism is not noticed by the two Githyanki patrolling the vicinity, [Raider Ahu'u'rag](https://bg3.wiki/wiki/Ahu%27u%27rag) and [Warrior Yr'rk](https://bg3.wiki/wiki/Yr%27rk).
+In both instances [Youth Vis'kiir](../creatures/viskiir.md) comes over and frantically tries to undo the damage before any inquisitor sees. If failing the above check and then spoken to, he puts any consequence befalling the inhabitants of the Crèche on the party. However, this does not appear to happen while the party is there and the vandalism is not noticed by the two Githyanki patrolling the vicinity, [Raider Ahu'u'rag](../creatures/ahuurag.md) and [Warrior Yr'rk](../creatures/yrrk.md).
 
 Vandalising the painting with a sucessful roll causes a chastising from Lae'zel, depending on the approval the party has with her.
 
-Once [Youth Vis'kiir](https://bg3.wiki/wiki/Vis%27kiir) is focused on the painting the party can easily steal from the decorated barrel next to the painting. However, the party also must wait for the two patrolling warriors to move out of sight.
+Once [Youth Vis'kiir](../creatures/viskiir.md) is focused on the painting the party can easily steal from the decorated barrel next to the painting. However, the party also must wait for the two patrolling warriors to move out of sight.
 
 ## Notes and references
 

@@ -13,7 +13,7 @@ wiki_categories:
 
 # Patch notes
 
-> This article is about patch notes. For Community Updates, see [Community Updates](https://bg3.wiki/wiki/Community_Updates).
+> This article is about patch notes. For Community Updates, see [Community Updates](community-updates.md).
 
 > If you wish to update the last update on the main page, go to Template:LatestUpdate.
 

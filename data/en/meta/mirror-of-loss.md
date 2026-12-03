@@ -32,7 +32,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -70,7 +70,7 @@ To access the benefits of the mirror, one party member must first pass a check t
 - [RELIGION] *An object of faith. Examine it closely. Try to understand its purpose.* (DC 20)
 - [ARCANA] *Study the mirror. Try to grasp its true nature.* (DC 25)
 
-This check can be completely bypassed by reading the [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note_(Night_Orchid_Cave)) found in the Night Orchid Cave behind a breakable wooden wall in the Cloister of Sombre Embrace's Armoury, which is accessible only by passing a passive DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). It is also possible to fly over the wall instead of destroying it, even if the Perception Check is failed.
+This check can be completely bypassed by reading the [Hastily Written Note](../items/books/hastily-written-note-night-orchid-cave.md) found in the Night Orchid Cave behind a breakable wooden wall in the Cloister of Sombre Embrace's Armoury, which is accessible only by passing a passive DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). It is also possible to fly over the wall instead of destroying it, even if the Perception Check is failed.
 
 Only one party member must pass a check to identify the mirror for all party members to gain access to it, but the following Religion check must still be passed by each individual character to receive any bonus except for the [Patriar's Memory](../features/passive/patriars-memory.md).
 
@@ -93,7 +93,7 @@ The way the mirror works is obfuscated to the player.[url 1] After sacrificing a
 - *You embody an officer of the City Watch. A comrade died because of you. The dead man's face fades away... but the identities of informants vanish as well.*
 - *Your mind is that of corrupt alderman, eager to forget his transgressions. You feel them fade away... but your faith in the goddess Selûne is devoured along with them.*
 - *You embody a heartbroken heiress, desperate to forget an unrequited love. The sadness flees from you... along with a string of numbers. A safe combination?*[4]
-- *You embody a merchant, deep in mourning. His wife died, and he cannot bear to go on. Only the House of Grief can help him.* *(if the party met [Arves](https://bg3.wiki/wiki/Arves) outside the House of Grief, it will mention that he is the merchant in question)*
+- *You embody a merchant, deep in mourning. His wife died, and he cannot bear to go on. Only the House of Grief can help him.* *(if the party met [Arves](../creatures/arves.md) outside the House of Grief, it will mention that he is the merchant in question)*
 - *Disappointment floods your mind. You were sure to succeed Stelmane, but Lord Enver Gortash has stolen your support. All that charming and cajoling in the parlours of the Upper City, wasted.* → gain Patriar's Memory, +1 [Charisma](../core-rules/abilities/charisma.md)
 
 It is also possible to reroll a memory which was already rolled, in which case the mirror presents this generic dialogue instead:
@@ -109,7 +109,7 @@ After identifying the purpose of the mirror, one of the following prayer options
 [2]
 
 - [DARK JUSTICIAR] [RELIGION] *Offer a prayer to the mirror.* (DC 25)
-- [RELIGION] *Offer a prayer to the mirror.* (DC 25) *(if [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart) was performed)*
+- [RELIGION] *Offer a prayer to the mirror.* (DC 25) *(if [Mapping of the Heart](../locations/mapping-of-the-heart.md) was performed)*
 - [RELIGION] *Offer a prayer to the mirror.* (DC 25)
 - [SELÛNE] [RELIGION] *Offer a prayer to the mirror.* (DC 25)[5]
 
@@ -135,12 +135,12 @@ The character is now able to select a permanent +2 bonus to any one ability, rai
 
 [2]
 
-- *Claim memories of strength from a long-dead general, who marched under the banner of a vanished kingdom.* → gain [General's Memory](https://bg3.wiki/wiki/General's_Memory), +2 [Strength](../core-rules/abilities/strength.md)
-- *Help yourself to the memories of a seasoned thief's most daring exploits.* → gain [Thief's Memory](https://bg3.wiki/wiki/Thief's_Memory), +2 [Dexterity](../core-rules/abilities/dexterity.md)
-- *Seize the memories of a barbarian, whose mind and body were tempered against hardship.* → gain [Barbarian's Memory](https://bg3.wiki/wiki/Barbarian's_Memory), +2 [Constitution](../core-rules/abilities/constitution.md)
-- *Glean the secrets of a wizard who once stalked the library of Candlekeep.* → gain [Wizard's Memory](https://bg3.wiki/wiki/Wizard's_Memory), +2 [Intelligence](../core-rules/abilities/intelligence.md)
-- *Turn to the wisdom of a drow. Once of Lolth, then of Shar.*[6] → gain [Mother-Superior's Memory](https://bg3.wiki/wiki/Mother-Superior's_Memory), +2 [Wisdom](../core-rules/abilities/wisdom.md)
-- *Warm to the guile of a bard who could charm even a dragon.* → gain [Bard's Memory](https://bg3.wiki/wiki/Bard's_Memory), +2 [Charisma](../core-rules/abilities/charisma.md)
+- *Claim memories of strength from a long-dead general, who marched under the banner of a vanished kingdom.* → gain [General's Memory](../features/passive/generals-memory.md), +2 [Strength](../core-rules/abilities/strength.md)
+- *Help yourself to the memories of a seasoned thief's most daring exploits.* → gain [Thief's Memory](../features/passive/thiefs-memory.md), +2 [Dexterity](../core-rules/abilities/dexterity.md)
+- *Seize the memories of a barbarian, whose mind and body were tempered against hardship.* → gain [Barbarian's Memory](../features/passive/barbarians-memory.md), +2 [Constitution](../core-rules/abilities/constitution.md)
+- *Glean the secrets of a wizard who once stalked the library of Candlekeep.* → gain [Wizard's Memory](../features/passive/wizards-memory.md), +2 [Intelligence](../core-rules/abilities/intelligence.md)
+- *Turn to the wisdom of a drow. Once of Lolth, then of Shar.*[6] → gain [Mother-Superior's Memory](../features/passive/mother-superiors-memory.md), +2 [Wisdom](../core-rules/abilities/wisdom.md)
+- *Warm to the guile of a bard who could charm even a dragon.* → gain [Bard's Memory](../features/passive/bards-memory.md), +2 [Charisma](../core-rules/abilities/charisma.md)
 
 Once a character has gained a +2 bonus from a memory, they cannot offer up any more memories to the mirror, locking a character out of receiving the Patriar's Memory.
 
@@ -194,16 +194,16 @@ Instead of giving over a memory from a stranger, the mirror returns one of Shado
 
 ## Related literature
 
-- [Reflections Upon the Mirror of Loss](https://bg3.wiki/wiki/Reflections_Upon_the_Mirror_of_Loss)
-- [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [The Unburdening](https://bg3.wiki/wiki/The_Unburdening)
+- [Reflections Upon the Mirror of Loss](../items/books/reflections-upon-the-mirror-of-loss.md)
+- [Teachings of Loss: Forgetting and Loss](../items/books/teachings-of-loss-forgetting-and-loss.md)
+- [The Unburdening](../items/books/the-unburdening.md)
 
 ## Notes and references
 
 1. ↑ The +2 bonus still applies to both a [druid's](../classes/druid.md) [Wild Shape](../features/actions/wild-shape.md) and the [Slayer](../creatures/slayer.md). Despite the stated maximum stat limit of 24, it can allow the Slayer to increase its [Strength](../core-rules/abilities/strength.md) at level 10 from 25 to 27.
 2. ↑ 2.0 2.1 2.2 2.3 2.4 2.5 2.6 Dialogue file: [Act3/LowerCity/LOW_SharGrotto_MemoryMirror](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SharGrotto_MemoryMirror.html)
 3. ↑ If a party member surrenders Forbidden Knowledge *before* reading [The Tharchiate Codex](../items/books/the-tharchiate-codex.md), the codex and Necromancy of Thay can both still be read again later by the original reader, and Danse Macabre can be regained.
-4. ↑ These memories may have belonged to [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath), and the string of numbers might in turn be the code to one or more of her safes at [The Counting House](../locations/the-counting-house.md).
+4. ↑ These memories may have belonged to [Lady Jannath](../creatures/fireliia-jannath.md), and the string of numbers might in turn be the code to one or more of her safes at [The Counting House](../locations/the-counting-house.md).
 5. ↑ [Disguised](../conditions/disguise-self-condition.md) Selûnites can pray to the mirror without [Disadvantage](../core-rules/advantage.md).
 6. ↑ This memory was likely offered up by [Viconia DeVir](../creatures/viconia-devir.md) herself.
 7. ↑ Using console commands, disloyal Shadowheart can receive the mirror's benefits by setting the flag `LOW_SharGrotto_State_Mirror_SHhasMemories_1b5541eb-dc65-4dac-9b6d-c8e4dd3ed0e1` to `TRUE`.[url 1] This flag can be set with the BG3 Script Extender Debug Console via `SetFlag("LOW_SharGrotto_State_Mirror_SHhasMemories_1b5541eb-dc65-4dac-9b6d-c8e4dd3ed0e1")`.

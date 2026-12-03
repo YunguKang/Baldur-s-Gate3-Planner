@@ -19,7 +19,7 @@ wiki_categories:
 
 Patch 8 is the final major patch for *Baldur's Gate 3* and was released on April 15, 2025.
 
-The highlights of patch 8 are [Photo mode](https://bg3.wiki/wiki/Photo_mode) and the addition of a new subclass for each of the 12 classes in the game.
+The highlights of patch 8 are [Photo mode](photo-mode.md) and the addition of a new subclass for each of the 12 classes in the game.
 
 With patch 8 the game now also has [Steam Trading Cards](https://www.steamcardexchange.net/index.php?gamepage-appid-1086940).
 
@@ -134,7 +134,7 @@ You gain the following cantrip:
 
 - **[Starry Form](../features/passive/starry-form.md)**
   - You can expend a [Wild Shape Charge](../features/other/wild-shape-charge.md) to take on a Starry Form rather than transforming into a beast.
-  - **[Starry Form: Archer](../features/actions/starry-form-archer.md) (Bonus Action + Wild Shape Charge)** A constellation of an archer appears on you. As a [Bonus Action](../core-rules/resources.md) while in this Starry Form, you can cast [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow) to deal 1d8 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md). **[Starry Form: Chalice](../features/actions/starry-form-chalice.md) (Bonus Action + Wild Shape Charge)** A constellation of a life-giving chalice appears on you. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing) to heal 1d8 + [Wisdom modifier](../core-rules/abilities/wisdom.md) [Healing](../core-rules/healing.md). **[Starry Form: Dragon](../features/actions/starry-form-dragon.md) (Bonus Action + Wild Shape Charge)** A constellation of a wise dragon appears on you. When you make a [Saving Throw](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell, a roll result of 9 or lower is considered a 10. As a [Bonus Action](../core-rules/resources.md) while in this Starry Form, you can cast [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath) to deal 2d6 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md).
+  - **[Starry Form: Archer](../features/actions/starry-form-archer.md) (Bonus Action + Wild Shape Charge)** A constellation of an archer appears on you. As a [Bonus Action](../core-rules/resources.md) while in this Starry Form, you can cast [Luminous Arrow](../spells/level-1/luminous-arrow.md) to deal 1d8 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md). **[Starry Form: Chalice](../features/actions/starry-form-chalice.md) (Bonus Action + Wild Shape Charge)** A constellation of a life-giving chalice appears on you. Whenever you cast a healing spell that consumes a spell slot, you can cast [Chalice Healing](../features/actions/chalice-healing.md) to heal 1d8 + [Wisdom modifier](../core-rules/abilities/wisdom.md) [Healing](../core-rules/healing.md). **[Starry Form: Dragon](../features/actions/starry-form-dragon.md) (Bonus Action + Wild Shape Charge)** A constellation of a wise dragon appears on you. When you make a [Saving Throw](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell, a roll result of 9 or lower is considered a 10. As a [Bonus Action](../core-rules/resources.md) while in this Starry Form, you can cast [Dazzling Breath](../features/actions/dazzling-breath.md) to deal 2d6 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md).
 
 - **[Star Maps](../features/other/star-map.md): 2**: Used to cast [Guiding Bolt](../spells/level-1/star-map-guiding-bolt.md) without a spell slot. Replenished by a [Long Rest](../core-rules/resting.md).
 
@@ -144,16 +144,16 @@ You gain the following cantrip:
 
 - **[Star Maps](../features/other/star-map.md): 3**: You gain an additional Star Map.
 
-- **[Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath)**: Damage increases to 3d6 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md).
+- **[Dazzling Breath](../features/actions/dazzling-breath.md)**: Damage increases to 3d6 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md).
 
 ### Level 6
 
 - **[Cosmic Omen](../features/passive/cosmic-omen.md)**: Whenever you [Long Rest](../core-rules/resting.md), you consult the stars for a Cosmic Omen of Weal or of Woe. The omen grants you the ability to increase (Weal) or decrease (Woe) [Attack Rolls](../core-rules/attacks.md) or [Saving Throws](../core-rules/saving-throws.md), or (Weal only) to increase your allies' [Ability Checks](../core-rules/abilities.md).
 
-- [Cosmic Omen of Weal: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Attack_Roll) (Reaction + Cosmic Omen)Add a +1d6 bonus to an [Attack Roll](../core-rules/attacks.md).
-- [Cosmic Omen of Woe: Attack Roll](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Attack_Roll) (Reaction + Cosmic Omen)Subtract 1d6 from an [Attack Roll](../core-rules/attacks.md).
-- [Cosmic Omen of Weal: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Weal:_Saving_Throw) (Reaction + Cosmic Omen)Add a +1d6 bonus to a [Saving Throw](../core-rules/saving-throws.md).
-- [Cosmic Omen of Woe: Saving Throw](https://bg3.wiki/wiki/Cosmic_Omen_of_Woe:_Saving_Throw) (Reaction + Cosmic Omen)Subtract 1d6 from a [Saving Throw](../core-rules/saving-throws.md).
+- [Cosmic Omen of Weal: Attack Roll](../features/actions/cosmic-omen-of-weal-attack-roll.md) (Reaction + Cosmic Omen)Add a +1d6 bonus to an [Attack Roll](../core-rules/attacks.md).
+- [Cosmic Omen of Woe: Attack Roll](../features/actions/cosmic-omen-of-woe-attack-roll.md) (Reaction + Cosmic Omen)Subtract 1d6 from an [Attack Roll](../core-rules/attacks.md).
+- [Cosmic Omen of Weal: Saving Throw](../features/actions/cosmic-omen-of-weal-saving-throw.md) (Reaction + Cosmic Omen)Add a +1d6 bonus to a [Saving Throw](../core-rules/saving-throws.md).
+- [Cosmic Omen of Woe: Saving Throw](../features/actions/cosmic-omen-of-woe-saving-throw.md) (Reaction + Cosmic Omen)Subtract 1d6 from a [Saving Throw](../core-rules/saving-throws.md).
 
 - **[Cosmic Omens](../features/other/cosmic-omen-resource.md): 3**: Resource used for Omens. Replenished by a [Long Rest](../core-rules/resting.md).
 
@@ -168,7 +168,7 @@ You gain the following cantrip:
 
 - Your Starry Forms are improved. Once per turn, you can switch to a different Starry Form as a free action.
 
-**[Starry Form: Archer](../features/actions/starry-form-archer.md)** [Luminous Arrow](https://bg3.wiki/wiki/Luminous_Arrow) increases to 2d8 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md). **[Starry Form: Chalice](../features/actions/starry-form-chalice.md)** [Chalice Healing](https://bg3.wiki/wiki/Chalice_Healing) increases to 2d8 + [Wisdom modifier](../core-rules/abilities/wisdom.md) [Healing](../core-rules/healing.md). **[Starry Form: Dragon](../features/actions/starry-form-dragon.md)** [Dazzling Breath](https://bg3.wiki/wiki/Dazzling_Breath) increases to 4d6 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md), and you gain the ability to hover and [Fly](https://bg3.wiki/wiki/Fly_(Starry_Form)) at a movement speed of 6 m (20 ft).
+**[Starry Form: Archer](../features/actions/starry-form-archer.md)** [Luminous Arrow](../spells/level-1/luminous-arrow.md) increases to 2d8 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md). **[Starry Form: Chalice](../features/actions/starry-form-chalice.md)** [Chalice Healing](../features/actions/chalice-healing.md) increases to 2d8 + [Wisdom modifier](../core-rules/abilities/wisdom.md) [Healing](../core-rules/healing.md). **[Starry Form: Dragon](../features/actions/starry-form-dragon.md)** [Dazzling Breath](../features/actions/dazzling-breath.md) increases to 4d6 + [Spellcasting modifier](../spells/spells.md) [Radiant](../core-rules/damage-types/radiant.md), and you gain the ability to hover and [Fly](../features/actions/fly-starry-form.md) at a movement speed of 6 m (20 ft).
 
 ￪ Back to top
 
@@ -210,7 +210,7 @@ You gain the following cantrip:
 
 ### Level 2
 
-- **[Touch of Death](https://bg3.wiki/wiki/Touch_of_Death) (Channel Divinity Charge)**: When hitting a creature with a melee attack, [Channel Divinity Charges](../features/other/channel-divinity-charge.md) can be used to deal extra [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- **[Touch of Death](../features/actions/touch-of-death.md) (Channel Divinity Charge)**: When hitting a creature with a melee attack, [Channel Divinity Charges](../features/other/channel-divinity-charge.md) can be used to deal extra [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 ### Level 3
 
@@ -288,7 +288,7 @@ You gain the following cantrip:
 
 ### Level 6
 
-- **[Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)) (Reaction)**: Raise an Accursed Spectre from the soul of a fallen [cursed](../conditions/hexblades-curse-condition.md) target to fight by your side. The size of the fallen creature will determine whether you raise a [Feeble Spectre](https://bg3.wiki/wiki/Feeble_Spectre), [Mundane Spectre](https://bg3.wiki/wiki/Mundane_Spectre), or [Primordial Spectre](https://bg3.wiki/wiki/Primordial_Spectre).
+- **[Accursed Spectre](../features/actions/accursed-spectre-reaction.md) (Reaction)**: Raise an Accursed Spectre from the soul of a fallen [cursed](../conditions/hexblades-curse-condition.md) target to fight by your side. The size of the fallen creature will determine whether you raise a [Feeble Spectre](../creatures/feeble-spectre.md), [Mundane Spectre](../creatures/mundane-spectre.md), or [Primordial Spectre](../creatures/primordial-spectre.md).
 
 ### Level 7
 
@@ -312,7 +312,7 @@ You gain the following cantrip:
 
 A paladin must follow their sworn oaths or lose their divine power. For more details, see [Oaths and Oathbreaking](../classes/paladin.md).
 
-- **[Oath of the Crown Tenets](https://bg3.wiki/wiki/Oath_of_the_Crown_Tenets)**: Oath of the Crown paladins abide by the following tenets: **Law.** Uphold civilisation and order. **Loyalty.** Your word is your bond; without loyalty, oaths and laws are meaningless. **Responsibility.** Deal with the consequences of your actions, and fulfil your duties and obligations.
+- **[Oath of the Crown Tenets](../features/passive/oath-of-the-crown-tenets.md)**: Oath of the Crown paladins abide by the following tenets: **Law.** Uphold civilisation and order. **Loyalty.** Your word is your bond; without loyalty, oaths and laws are meaningless. **Responsibility.** Deal with the consequences of your actions, and fulfil your duties and obligations.
 
 - **[Righteous Clarity](../features/actions/righteous-clarity.md) (Bonus Action + Channel Oath Charge)**: Target yourself or an ally to additionally grant the target's [proficiency bonus](../core-rules/proficiency.md) to their [Attack Rolls](../core-rules/attacks.md).
 
@@ -378,9 +378,9 @@ A paladin must follow their sworn oaths or lose their divine power. For more det
 
 | Swarm choice | Damage option | Teleport option | Utility option |
 |---|---|---|---|
-| [Cloud of Jellyfish](../features/passive/cloud-of-jellyfish.md) | [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack)Use your swarm to attack the same target and deal 1d6 [Lightning](../core-rules/damage-types/lightning.md) damage. | [Cloud of Jellyfish: Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport)Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Teleport_(class_action)) you to a new location. | [Cloud of Jellyfish: Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Shocking_Sting)Use your swarm [Shock](../conditions/shocked.md) your target. |
-| [Flurry of Moths](../features/passive/flurry-of-moths.md) | [Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack)Use your swarm to attack the same target and deal 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage. | [Flurry of Moths: Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport)Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Teleport_(class_action)) you to a new location. | [Flurry of Moths: Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Blinding_Swarm)Use your swarm to [Blind](../conditions/blinded.md) your target. |
-| [Legion of Bees](../features/passive/legion-of-bees.md) | [Legion of Bees: Attack](https://bg3.wiki/wiki/Legion_of_Bees:_Attack)Use your swarm to attack the same target and deal 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage. | [Legion of Bees: Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport)Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Teleport_(class_action)) you to a new location. | [Legion of Bees: Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Knockback)Use your swarm to push your target back 5 m (17 ft) |
+| [Cloud of Jellyfish](../features/passive/cloud-of-jellyfish.md) | [Cloud of Jellyfish: Attack](../features/actions/cloud-of-jellyfish-attack.md)Use your swarm to attack the same target and deal 1d6 [Lightning](../core-rules/damage-types/lightning.md) damage. | [Cloud of Jellyfish: Teleport](../features/actions/cloud-of-jellyfish-teleport.md)Use your swarm to [Teleport](../features/actions/cloud-of-jellyfish-teleport-class-action.md) you to a new location. | [Cloud of Jellyfish: Shocking Sting](../features/actions/cloud-of-jellyfish-shocking-sting.md)Use your swarm [Shock](../conditions/shocked.md) your target. |
+| [Flurry of Moths](../features/passive/flurry-of-moths.md) | [Flurry of Moths: Attack](../features/actions/flurry-of-moths-attack.md)Use your swarm to attack the same target and deal 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage. | [Flurry of Moths: Teleport](../features/actions/flurry-of-moths-teleport.md)Use your swarm to [Teleport](../features/actions/flurry-of-moths-teleport-class-action.md) you to a new location. | [Flurry of Moths: Blinding Swarm](../features/actions/flurry-of-moths-blinding-swarm.md)Use your swarm to [Blind](../conditions/blinded.md) your target. |
+| [Legion of Bees](../features/passive/legion-of-bees.md) | [Legion of Bees: Attack](../features/actions/legion-of-bees-attack.md)Use your swarm to attack the same target and deal 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage. | [Legion of Bees: Teleport](../features/actions/legion-of-bees-teleport.md)Use your swarm to [Teleport](../features/actions/legion-of-bees-teleport-class-action.md) you to a new location. | [Legion of Bees: Knockback](../features/actions/legion-of-bees-knockback.md)Use your swarm to push your target back 5 m (17 ft) |
 
 - **Subclass Spells**: You gain the following spells. They are [Always Prepared](../spells/spells.md). • [Mage Hand](../spells/level-0/mage-hand.md)<br>• [Faerie Fire](../spells/level-1/faerie-fire.md)
 
@@ -406,9 +406,9 @@ A paladin must follow their sworn oaths or lose their divine power. For more det
 
 | Swarm choice | Damage option | Teleport option | Utility option |
 |---|---|---|---|
-| [Mighty Cloud of Jellyfish](../features/passive/mighty-cloud-of-jellyfish.md) | [Cloud of Jellyfish: Attack](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Attack)Use your swarm to attack the same target and deal 1d6 [Lightning](../core-rules/damage-types/lightning.md) damage. | [Cloud of Jellyfish: Mighty Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport)Use your swarm to [Teleport](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Teleport_(class_action)) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../core-rules/armour-class.md). | [Cloud of Jellyfish: Mighty Shocking Sting](https://bg3.wiki/wiki/Cloud_of_Jellyfish:_Mighty_Shocking_Sting)Use your swarm to [Shock](../conditions/shocked.md) and [Disarm](../conditions/disarmed.md) your target. |
-| [Mighty Flurry of Moths](../features/passive/mighty-flurry-of-moths.md) | [Flurry of Moths: Attack](https://bg3.wiki/wiki/Flurry_of_Moths:_Attack)Use your swarm to attack the same target and deal 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage. | [Flurry of Moths: Mighty Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport)Use your swarm to [Teleport](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Teleport_(class_action)) you to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../core-rules/armour-class.md). | [Flurry of Moths: Mighty Blinding Swarm](https://bg3.wiki/wiki/Flurry_of_Moths:_Mighty_Blinding_Swarm)Use your swarm to [Blind](../conditions/blinded.md) and [Slow](../conditions/slowed.md) your target. |
-| [Mighty Legion of Bees](../features/passive/mighty-legion-of-bees.md) | [Legion of Bees: Attack](https://bg3.wiki/wiki/Legion_of_Bees:_Attack)Use your swarm to attack the same target and deal 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage. | [Legion of Bees: Mighty Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport)Use your swarm to [Teleport](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Teleport_(class_action)) you to a new location. | [Legion of Bees: Mighty Knockback](https://bg3.wiki/wiki/Legion_of_Bees:_Mighty_Knockback)Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](../conditions/prone.md). |
+| [Mighty Cloud of Jellyfish](../features/passive/mighty-cloud-of-jellyfish.md) | [Cloud of Jellyfish: Attack](../features/actions/cloud-of-jellyfish-attack.md)Use your swarm to attack the same target and deal 1d6 [Lightning](../core-rules/damage-types/lightning.md) damage. | [Cloud of Jellyfish: Mighty Teleport](../features/actions/cloud-of-jellyfish-mighty-teleport.md)Use your swarm to [Teleport](../features/actions/cloud-of-jellyfish-mighty-teleport-class-action.md) to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../core-rules/armour-class.md). | [Cloud of Jellyfish: Mighty Shocking Sting](../features/actions/cloud-of-jellyfish-mighty-shocking-sting.md)Use your swarm to [Shock](../conditions/shocked.md) and [Disarm](../conditions/disarmed.md) your target. |
+| [Mighty Flurry of Moths](../features/passive/mighty-flurry-of-moths.md) | [Flurry of Moths: Attack](../features/actions/flurry-of-moths-attack.md)Use your swarm to attack the same target and deal 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage. | [Flurry of Moths: Mighty Teleport](../features/actions/flurry-of-moths-mighty-teleport.md)Use your swarm to [Teleport](../features/actions/flurry-of-moths-mighty-teleport-class-action.md) you to a new location within 5 m (17 ft) and gain a temporary +2 bonus to your [Armour Class](../core-rules/armour-class.md). | [Flurry of Moths: Mighty Blinding Swarm](../features/actions/flurry-of-moths-mighty-blinding-swarm.md)Use your swarm to [Blind](../conditions/blinded.md) and [Slow](../conditions/slowed.md) your target. |
+| [Mighty Legion of Bees](../features/passive/mighty-legion-of-bees.md) | [Legion of Bees: Attack](../features/actions/legion-of-bees-attack.md)Use your swarm to attack the same target and deal 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage. | [Legion of Bees: Mighty Teleport](../features/actions/legion-of-bees-mighty-teleport.md)Use your swarm to [Teleport](../features/actions/legion-of-bees-mighty-teleport-class-action.md) you to a new location. | [Legion of Bees: Mighty Knockback](../features/actions/legion-of-bees-mighty-knockback.md)Use your swarm to push your target back 5 m (17 ft) and knock them [Prone](../conditions/prone.md). |
 
 ￪ Back to top
 
@@ -456,9 +456,9 @@ Flurry of Blows is replaced by Drunken Technique.
 
 - **[Intoxicating Strike](../features/actions/intoxicating-strike.md) (Action + Ki Point)**: Hit a creature with your bare fists and possibly get them [Drunk](https://bg3.wiki/wiki/Drunk_(Condition)).
 
-- **[Intoxicating Strike](https://bg3.wiki/wiki/Intoxicating_Strike_(Bonus_Action)) (Bonus Action + Ki Point)**: Hit a creature with your bare fists and possibly get them [Drunk](../conditions/drunk.md).
+- **[Intoxicating Strike](../features/actions/intoxicating-strike-bonus-action.md) (Bonus Action + Ki Point)**: Hit a creature with your bare fists and possibly get them [Drunk](../conditions/drunk.md).
 
-- **[Life of the Party](../features/passive/life-of-the-party.md)**: Every time [Intoxicating Strike](../features/actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](https://bg3.wiki/wiki/Life_of_the_Party_(condition)), which increases [Armour Class](../core-rules/armour-class.md) and [Attack Rolls](../core-rules/attacks.md) against [Drunk](../conditions/drunk.md) targets.
+- **[Life of the Party](../features/passive/life-of-the-party.md)**: Every time [Intoxicating Strike](../features/actions/intoxicating-strike.md) hits, the monk gains [Life of the Party](../conditions/life-of-the-party-condition.md), which increases [Armour Class](../core-rules/armour-class.md) and [Attack Rolls](../core-rules/attacks.md) against [Drunk](../conditions/drunk.md) targets.
 
 ### Level 6
 
@@ -523,7 +523,7 @@ Previously, a version of this spell was available via the [Shadow Blade Ring](..
 
 [Staggering Smite](../spells/level-4/staggering-smite.md) (Action + Bonus Action + Level 4 Spell Slot)
 
-Possibly [Stagger](https://bg3.wiki/wiki/Staggering_Smite_(condition)) your target. It can't take reactions and is more likely to miss.
+Possibly [Stagger](../conditions/staggering-smite-condition.md) your target. It can't take reactions and is more likely to miss.
 
 - [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
@@ -548,18 +548,18 @@ The following patch notes are unofficial and subject to change prior to the full
 - [Tavern Brawler](../features/passive/tavern-brawler.md) in wild shape form should now correctly add damage to unarmed attacks. Previously, this only worked in Tactician difficulty and below.
   - It still does not apply to [Slayer Form](../features/actions/slayer-class-action.md).
   - The bonus damage while wild shaped applies to all damage dealt, including spell damage. For example, [Spike Growth](../spells/level-2/spike-growth.md) cast by a wild shaped druid will deal bonus Strength modifier damage *every time* a creature moves.
-  - Some wild shape attacks like [Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) deal multiple instances of damage. The Tavern Brawler bonus damage will be applied to each of them.
+  - Some wild shape attacks like [Grounded Thunder Strike](../features/actions/grounded-thunder-strike.md) deal multiple instances of damage. The Tavern Brawler bonus damage will be applied to each of them.
 - [Elemental Weapon](../spells/level-3/elemental-weapon.md) now gives a +1 bonus to [Attack Rolls](../core-rules/attacks.md) and 1d4 elemental damage. Previously it gave +1 enhancement bonus and 1d4 elemental damage.
   - This results in -1 damage overall.
   - This also applies to [Draconic Elemental Weapon](../spells/level-3/draconic-elemental-weapon.md) and [Elemental Age](../spells/level-3/elemental-age.md).
-- [Storm's Fury](https://bg3.wiki/wiki/Storm's_Fury) now deals [Lightning](../core-rules/damage-types/lightning.md) damage. Previously, it erroneously dealt [Thunder](../core-rules/damage-types/thunder.md) damage.
-- [Jhannyl's Gloves](https://bg3.wiki/wiki/Jhannyl's_Gloves) has the cooldown removed from the [Defy Villainy](https://bg3.wiki/wiki/Defy_Villainy) feature. It can now activate an unlimited number of times instead of once per long rest.
+- [Storm's Fury](../features/actions/storms-fury.md) now deals [Lightning](../core-rules/damage-types/lightning.md) damage. Previously, it erroneously dealt [Thunder](../core-rules/damage-types/thunder.md) damage.
+- [Jhannyl's Gloves](../equipment/handwear/jhannyls-gloves.md) has the cooldown removed from the [Defy Villainy](../features/passive/defy-villainy.md) feature. It can now activate an unlimited number of times instead of once per long rest.
 - [Shadow Blade](../spells/level-2/shadow-blade.md) summoned weapon now grants innate proficiency to the summoner. This means wizards and sorcerers (who lack proficiency with shortswords) can wield the weapon without penalties.
-- [Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours) ability of [Water Myrmidons](../creatures/water-myrmidon.md) no longer applies [Wet](../conditions/wet.md) to all creatures in the radius.
-- [Wall of Ice](../spells/level-6/wall-of-ice.md) now correctly deals 10d6 [Cold](../core-rules/damage-types/cold.md) damage with the [Ice Cloud](https://bg3.wiki/wiki/Ice_Cloud) created when it is destroyed. Previously it dealt 5d6 [Cold](../core-rules/damage-types/cold.md) damage instead. The saving throw is still a fixed [DC](../core-rules/dice-rolls.md) 16 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md), however.
+- [Healing Vapours](../features/actions/healing-vapours.md) ability of [Water Myrmidons](../creatures/water-myrmidon.md) no longer applies [Wet](../conditions/wet.md) to all creatures in the radius.
+- [Wall of Ice](../spells/level-6/wall-of-ice.md) now correctly deals 10d6 [Cold](../core-rules/damage-types/cold.md) damage with the [Ice Cloud](../core-rules/surfaces/ice-cloud.md) created when it is destroyed. Previously it dealt 5d6 [Cold](../core-rules/damage-types/cold.md) damage instead. The saving throw is still a fixed [DC](../core-rules/dice-rolls.md) 16 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md), however.
 - [Bind Pact Weapon](../features/actions/bind-pact-weapon.md) and [Weapon Bond](../features/actions/weapon-bond.md) are now correctly removed on changing class. Previously, the weapon would indefinitely remain bonded with all the benefits (such as using Charisma for attacks) even switching from Warlock.
 - [Grasping Vine](../spells/level-4/grasping-vine.md) now uses a [Bonus Action](../core-rules/resources.md) even when upcast. Previously, it erroneously used a full [Action](../core-rules/resources.md) when upcast.
-- [Spindleweb Skepticism](https://bg3.wiki/wiki/Spindleweb_Skepticism) inflicted by [Kar'niss](https://bg3.wiki/wiki/Kar'niss) now applies a -6 [Armour Class](../core-rules/armour-class.md) penalty instead of -4.
+- [Spindleweb Skepticism](../conditions/spindleweb-skepticism.md) inflicted by [Kar'niss](../creatures/karniss.md) now applies a -6 [Armour Class](../core-rules/armour-class.md) penalty instead of -4.
 - [Amulet of the Drunkard](../equipment/amulets/amulet-of-the-drunkard.md) now correctly applies its healing effect every turn. Previously, it only worked for a single turn.
 - [Primal Strike](../features/passive/primal-strike.md) is now required for wildshapes to deal magical damage. Previously, wildshapes of level 5 or higher always dealt magical damage even for non-Moon druids. Primal Strikes only affected the pre-level 5 wildshape forms.
 - The [Punch-Drunk Bastard](../equipment/weapons/punch-drunk-bastard.md)'s ability [Tippler's Rage](../features/passive/tipplers-rage.md) now hits allies as well as enemies in its blast radius, where as it would only target enemies and objects prior to Patch 8

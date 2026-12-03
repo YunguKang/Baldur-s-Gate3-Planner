@@ -28,7 +28,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -48,14 +48,14 @@ wiki_categories:
 
 `OBJ_GenericImmutableObjectHeavy`
 
-**Spider Meat** is an interactable spider carcass found in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) during [Act 2](https://bg3.wiki/wiki/Act_2).
+**Spider Meat** is an interactable spider carcass found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) during [Act 2](https://bg3.wiki/wiki/Act_2).
 
 | “ | A well-chewed spider carcass oozes on the ground. | „ |
 |---|---|---|
 
 ## Involvement
 
-The spider meat can be found near [Yurgir's](https://bg3.wiki/wiki/Yurgir) lair, off to the side. When interacted with, the party notice the meat is well-chewed and oozing on the ground. The party can sniff the meat:
+The spider meat can be found near [Yurgir's](../creatures/yurgir.md) lair, off to the side. When interacted with, the party notice the meat is well-chewed and oozing on the ground. The party can sniff the meat:
 
 [1]
 
@@ -71,7 +71,7 @@ It is also possible to study it:
   - [SORCERER] [WARLOCK] [WIZARD] [ARCANA] *Scan the meat for signs of magical interference.* (DC 16)
   - [DRUID] [RANGER] *Inspect the bite marks more closely to see if you can identify what made them.*
 
-Successfully passing both checks reveals that the spider meat has been tainted with succubus spittle, and that a certain feline creature, ([Nessa](https://bg3.wiki/wiki/Nessa)), has been indulging in the meat.
+Successfully passing both checks reveals that the spider meat has been tainted with succubus spittle, and that a certain feline creature, ([Nessa](../creatures/nessa.md)), has been indulging in the meat.
 
 Perhaps most interestingly, the interacting party member can even lick it:
 
@@ -82,11 +82,11 @@ Perhaps most interestingly, the interacting party member can even lick it:
 - *Give it a lick.*
   - *Lick it again.*
 
-Licking it causes the interacting party member to make a passive DC 6 [Constitution](https://bg3.wiki/wiki/Constitution) [Check](https://bg3.wiki/wiki/Ability_check) check to avoid being [Poisoned](https://bg3.wiki/wiki/Poisoned_(Spider_Meat)) for Duration: 10 turns and learn the meat has been poisoned with succubus spittle. A random party member reacts with disgust. If the party member licks the spider meat again, they are [Poisoned](https://bg3.wiki/wiki/Poisoned) with no chance to prevent it.
+Licking it causes the interacting party member to make a passive DC 6 [Constitution](../core-rules/abilities/constitution.md) [Check](../core-rules/abilities.md) check to avoid being [Poisoned](../conditions/poisoned-spider-meat.md) for Duration: 10 turns and learn the meat has been poisoned with succubus spittle. A random party member reacts with disgust. If the party member licks the spider meat again, they are [Poisoned](../conditions/poisoned.md) with no chance to prevent it.
 
-Learning the meat is poisoned with succubus spittle makes it possible to persuade or deceive the [displacer beast](https://bg3.wiki/wiki/Displacer_beast), [Nessa](https://bg3.wiki/wiki/Nessa), potentially having her attack [Yurgir](https://bg3.wiki/wiki/Yurgir).
+Learning the meat is poisoned with succubus spittle makes it possible to persuade or deceive the [displacer beast](../races/displacer-beast.md), [Nessa](../creatures/nessa.md), potentially having her attack [Yurgir](../creatures/yurgir.md).
 
-Successful inspection of the spider meat grants the [Mating Season](https://bg3.wiki/wiki/Guild_Artisan#Mating_Season) to characters with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+Successful inspection of the spider meat grants the [Mating Season](../backgrounds/guild-artisan.md) to characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
 ## Companion approval
 
@@ -94,8 +94,8 @@ Successful inspection of the spider meat grants the [Mating Season](https://bg3.
 
 ## Related quests
 
-- [Break Yurgir's Contract](https://bg3.wiki/wiki/Break_Yurgir%27s_Contract)
-- [Kill Raphael's Old Enemy](https://bg3.wiki/wiki/Kill_Raphael%27s_Old_Enemy)
+- [Break Yurgir's Contract](../quests/break-yurgirs-contract.md)
+- [Kill Raphael's Old Enemy](../quests/kill-raphaels-old-enemy.md)
 
 ## Notes and references
 
