@@ -15,7 +15,7 @@ wiki_categories:
 
 # Consider Gortash's Bargain
 
-**Consider Gortash's Bargain** is a sub-quest of the [Quest](https://bg3.wiki/wiki/Quest) [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash%27s_Netherstone) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) in the audience chamber above [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress).
+**Consider Gortash's Bargain** is a sub-quest of the [Quest](quests.md) [Get Gortash's Netherstone](get-gortashs-netherstone.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking to [Enver Gortash](../creatures/enver-gortash.md) in the audience chamber above [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md).
 
 ## Objectives
 
@@ -41,29 +41,29 @@ Quest Complete
 
 ### Gortash's Proposal
 
-Upon entering the upper floor of Wyrm's Rock Fortress a Steel Watcher approaches the party. It initially intends to apprehend the party but is stopped by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash), who then invites the party to his coronation as archduke, stating that they can talk face to face there.
+Upon entering the upper floor of Wyrm's Rock Fortress a Steel Watcher approaches the party. It initially intends to apprehend the party but is stopped by [Enver Gortash](../creatures/enver-gortash.md), who then invites the party to his coronation as archduke, stating that they can talk face to face there.
 
-Gortash greets the party after they enter the audience chamber and approach the throne. He explains that [Orin the Red](https://bg3.wiki/wiki/Orin) has no intention of keeping their alliance with [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) death and that she also wants to kill the party. He offers a proposal - so long as the party does nothing to harm him, they will be kept safe from his Steel Watchers and can move about the city freely. If [Orin's Netherstone](https://bg3.wiki/wiki/Orin%27s_Netherstone) is brought back to him, he will rule the city together with the party. An [Insight](https://bg3.wiki/wiki/Insight) check reveals that Gortash is perfectly honest about his proposal.
+Gortash greets the party after they enter the audience chamber and approach the throne. He explains that [Orin the Red](../creatures/orin.md) has no intention of keeping their alliance with [Ketheric Thorm's](../creatures/ketheric-thorm.md) death and that she also wants to kill the party. He offers a proposal - so long as the party does nothing to harm him, they will be kept safe from his Steel Watchers and can move about the city freely. If [Orin's Netherstone](../items/other/orins-netherstone.md) is brought back to him, he will rule the city together with the party. An [Insight](../core-rules/skills/insight.md) check reveals that Gortash is perfectly honest about his proposal.
 
 ### Upholding the Deal
 
 Working with Gortash requires satisfying his conditions. He expects that no attacks are made to him, or his Steel Watch. The following actions cancel the pact, as Gortash is then too angry to ally with the party:[1]
 
-- Entering the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) after Gortash has warned the party not to.
-- Completing at least one of the following quests: [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch), [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands), [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- Entering the [Iron Throne](../locations/iron-throne.md) after Gortash has warned the party not to.
+- Completing at least one of the following quests: [Disable the Steel Watch](disable-the-steel-watch.md), [Avenge the Ironhands](avenge-the-ironhands.md), [Save the Gondians](save-the-gondians.md), [Rescue the Grand Duke](rescue-the-grand-duke.md)
 - Returning to Wyrm's Rock Fortress and speaking to Gortash without Orin's Netherstone.
 
 ### Becoming an Ally
 
-Gortash is aware if the party obtained Orin's Netherstone, as it resonates with his own. Returning to Wyrm's Rock Fortress with the two stones in the party's inventory makes Gortash ready to become an ally. If [Karlach](https://bg3.wiki/wiki/Karlach) is in the party, she must be told to stand down or she provokes a fight with him, although doing so nets a major approval drop with her.
+Gortash is aware if the party obtained Orin's Netherstone, as it resonates with his own. Returning to Wyrm's Rock Fortress with the two stones in the party's inventory makes Gortash ready to become an ally. If [Karlach](../creatures/karlach.md) is in the party, she must be told to stand down or she provokes a fight with him, although doing so nets a major approval drop with her.
 
 Before formalizing the alliance, Gortash has a test to make sure his potential allies are worthy. He demands that the Netherstones are relinquished to him, so that all three are united. As an additional intimidation tactic, he surrounds the party with a Steel Watcher and several of his Banite cultists. Choosing *"[INSIGHT] Study Gortash. What are his intentions?" (DC 15)* reveals a hint of a smile - he wants the party to refuse. Choosing *"[INSIGHT] Study Gortash again. What more can you glean?" (DC 15)* reveals that he is shrewd and headstrong, and he expects the same of an ally. After refusing to hand over the Netherstones twice, Gortash says that it is all a test to make sure he is working with equals. If the Netherstones are relinquished to Gortash, he attacks the party, as he considers them too weak to be proper allies.
 
-If passing Gortash's test, he tells them to keep the Netherstones and meet him at the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool). The path to it is north of the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal) waypoint, where a boat is docked. The party must take the boat and move north in the Morphic Pool to find Gortash waiting. He explains that getting the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) under control is going to be extremely difficult, but it must be done.
+If passing Gortash's test, he tells them to keep the Netherstones and meet him at the [Morphic Pool](../locations/morphic-pool.md). The path to it is north of the [Temple of Bhaal](../locations/bhaal-temple.md) waypoint, where a boat is docked. The party must take the boat and move north in the Morphic Pool to find Gortash waiting. He explains that getting the [Elder Brain](../creatures/elder-brain.md) under control is going to be extremely difficult, but it must be done.
 
 ### Gortash's Fate
 
-The player character takes control of the Netherstones to [confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), which has become a [Netherbrain](https://bg3.wiki/wiki/Netherbrain), in a number of difficult checks:[2]
+The player character takes control of the Netherstones to [confront the Elder Brain](confront-the-elder-brain.md), which has become a [Netherbrain](../creatures/the-netherbrain.md), in a number of difficult checks:[2]
 
 [3]
 
@@ -81,7 +81,7 @@ The brain continues to taunt the party and Gortash. She tells Gortash he control
 - [CHARISMA] *Nothing is immune to influence - **determine** to master the brain.* (DC 25)
 - *Bow before the glory of the Netherbrain. Submit to domination.*
 
-The Netherbrain tells the party that she was the one who informed the Chosen of the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact) and planted fear of what [Orpheus](https://bg3.wiki/wiki/Orpheus) could do to their plan. She was the one who let the [Emperor](https://bg3.wiki/wiki/The_Emperor) slip its leash so that it could retrieve the prism and loosen the Netherstones from the Chosen Ones' grasps.
+The Netherbrain tells the party that she was the one who informed the Chosen of the [Astral Prism](../items/other/mysterious-artefact.md) and planted fear of what [Orpheus](../creatures/orpheus.md) could do to their plan. She was the one who let the [Emperor](../creatures/the-emperor.md) slip its leash so that it could retrieve the prism and loosen the Netherstones from the Chosen Ones' grasps.
 
 [3]
 
@@ -103,11 +103,11 @@ One final, near impossible check remains.
 
 If failing any of the checks, Gortash is killed immediately by the brain. However, even if every check is succeeded, Gortash pushes the party out of the way and tries his hand at dominating the brain. The brain tells Gortash the next order to be given is hers and it is this - die. This instantly kills Gortash.[4]
 
-However, if the final DC 99 check to *"DOMINATE THE BRAIN"* is passed with a critical success, the Netherbrain start the final battle with the [Against All Odds](https://bg3.wiki/wiki/Against_All_Odds) debuff, lowering its HP by 20%
+However, if the final DC 99 check to *"DOMINATE THE BRAIN"* is passed with a critical success, the Netherbrain start the final battle with the [Against All Odds](../conditions/against-all-odds.md) debuff, lowering its HP by 20%
 
 ## Notes and references
 
-1. ↑ Accepting Gortash's proposal of an alliance is considered an [oathbreaking action](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking) for [Paladins of any Oath subclass](https://bg3.wiki/wiki/Paladin).
+1. ↑ Accepting Gortash's proposal of an alliance is considered an [oathbreaking action](../classes/paladin.md) for [Paladins of any Oath subclass](../classes/paladin.md).
 2. ↑ If throwing items at Gortash while traveling in the Morphic Pool, he has unique dialogue warning them not to do it again and kicks them.
 3. ↑ 3.0 3.1 3.2 3.3 Dialogue file: [Act3/EndGame/END_MorphicPool_NetherbrainConfrontation](https://dialog.moxifer.com/dialog/Act3/EndGame/END_MorphicPool_NetherbrainConfrontation.html)
 4. ↑ After his death, Gortash's corpse is transported to the Astral Plane along with the party, where it can be looted.

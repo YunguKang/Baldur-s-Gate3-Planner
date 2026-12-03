@@ -35,7 +35,7 @@ Quest Complete
 
 ## Walkthrough
 
-Screaming can be heard from the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) in Rivington at X: 44 Y: -32. Lockpicking the old rusty door allows the party to investigate. A hatch leads to the windmill basement, with an unconscious [Mind Flayer](../creatures/mind-flayer-windmill.md) within.
+Screaming can be heard from the [Abandoned Windmill](../locations/abandoned-windmill.md) in Rivington at X: 44 Y: -32. Lockpicking the old rusty door allows the party to investigate. A hatch leads to the windmill basement, with an unconscious [Mind Flayer](../creatures/mind-flayer-windmill.md) within.
 
 Interacting with the Mind Flayer provides the following options:
 
@@ -49,7 +49,7 @@ Interacting with the Mind Flayer provides the following options:
 - *Attack the creature before it wakes up.*
 - [STEALTH] *Sneak away.* (DC 10)
 
-Choosing to attack the creature immediately starts combat with a level 8 mind flayer. Killing it provides a [Mind Flayer Brain](../items/consumables/mind-flayer-brain.md), which can be consumed, as well as a Windmill Key, [Ring of Truthfulness](../equipment/rings/ring-of-truthfulness.md), a random gemstone, and [Absolute Orders: Newborn](https://bg3.wiki/wiki/Absolute_Orders:_Newborn). Consuming the brain grants one illithid potential.
+Choosing to attack the creature immediately starts combat with a level 8 mind flayer. Killing it provides a [Mind Flayer Brain](../items/consumables/mind-flayer-brain.md), which can be consumed, as well as a Windmill Key, [Ring of Truthfulness](../equipment/rings/ring-of-truthfulness.md), a random gemstone, and [Absolute Orders: Newborn](../items/books/absolute-orders-newborn.md). Consuming the brain grants one illithid potential.
 
 Killing the mind flayer also earns the inspiration [Kill 'Em While They're Young](../backgrounds/haunted-one.md) for party members with the [Haunted One](../backgrounds/haunted-one.md) background.
 
@@ -74,18 +74,18 @@ Existing corpse options include:
 
 - A dead refugee near the Ironforge Gnome hideout at X: 45 Y: 66
 - A murdered refugee in the Well in front of Sword Coast Couriers
-- [Brilgor](https://bg3.wiki/wiki/Brilgor) buried behind the [Open Hand Temple](../locations/open-hand-temple.md) at X: -106 Y: -19
-- [Father Lorgan](https://bg3.wiki/wiki/Lorgan) in the Open Hand Temple at X: -57 Y: -22
-- [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind) on the upper levels of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse) at X: -13 Y: 76
+- [Brilgor](../creatures/brilgor.md) buried behind the [Open Hand Temple](../locations/open-hand-temple.md) at X: -106 Y: -19
+- [Father Lorgan](../creatures/lorgan.md) in the Open Hand Temple at X: -57 Y: -22
+- [Ffion Goldgrind](../creatures/ffion-goldgrind.md) on the upper levels of [Fraygo's Flophouse](../locations/fraygos-flophouse.md) at X: -13 Y: 76
 
 The party must pick up the corpse and bring it back to the Mind Flayer, to be rewarded with one skill point for the [Illithid Powers](../features/illithid-powers/illithid-powers.md) tree and the following inspiration:
 
 - [Newfound Subject](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) backgrounds)
 - [Unexpected Parenting](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) backgrounds)
 
-If fed, it leaves the windmill after a long rest. It later re-appears in [Armbrust's Home](https://bg3.wiki/wiki/Armbrust's_Home) in the [Lower City](../locations/lower-city.md), killing [Tym Armbrust](https://bg3.wiki/wiki/Tym_Armbrust) and his family. The Mind Flayer can still be killed for its brain after giving it a corpse, but consuming it at this point does not grant an additional illithid skill point.
+If fed, it leaves the windmill after a long rest. It later re-appears in [Armbrust's Home](../locations/armbrusts-home.md) in the [Lower City](../locations/lower-city.md), killing [Tym Armbrust](../creatures/tym-armbrust.md) and his family. The Mind Flayer can still be killed for its brain after giving it a corpse, but consuming it at this point does not grant an additional illithid skill point.
 
-If persuaded to get its own meal, the mind flayer leaves to hunt with no further reward. This results in the death of nearby picnicker [Sloncha Owena](https://bg3.wiki/wiki/Sloncha_Owena) and the disappearance of her beau [Bogdan Vortleson](https://bg3.wiki/wiki/Bogdan_Vortleson).
+If persuaded to get its own meal, the mind flayer leaves to hunt with no further reward. This results in the death of nearby picnicker [Sloncha Owena](../creatures/sloncha-owena.md) and the disappearance of her beau [Bogdan Vortleson](../creatures/bogdan-vortleson.md).
 
 ## Companion approval
 

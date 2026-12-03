@@ -14,7 +14,7 @@ wiki_categories:
 
 # Help the Hag Survivors
 
-**Help the Hag Survivors** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by interacting with an [Anti-Hag Support Group Poster](https://bg3.wiki/wiki/Anti-Hag_Support_Group_Poster) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Help the Hag Survivors** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by interacting with an [Anti-Hag Support Group Poster](../items/books/anti-hag-support-group-poster.md) in the [Lower City](../locations/lower-city.md).
 
 ## Objectives
 
@@ -86,13 +86,13 @@ Quest Complete
 
 ### Find the Hag Survivor Group
 
-Upon entering the [Lower City](https://bg3.wiki/wiki/Lower_City), many posters are put up around the city on various noticeboards and walls. One such noticeboard is near [Luan](https://bg3.wiki/wiki/Luan), the paperboy at X: 125 Y: -70. Interacting with the Anti-Hag Support Group posters begins the quest and lead to a possible meetup place at [Barren's Coop](https://bg3.wiki/wiki/Barren%27s_Coop) near X: 45 Y: -114. The door to Barren's Coop can be opened by lockpicking or destroying it, and passing a Perception check reveals an eviction notice. To find the new location of the hag survivors, the table must be searched, revealing a barely legible letter.
+Upon entering the [Lower City](../locations/lower-city.md), many posters are put up around the city on various noticeboards and walls. One such noticeboard is near [Luan](../creatures/luan.md), the paperboy at X: 125 Y: -70. Interacting with the Anti-Hag Support Group posters begins the quest and lead to a possible meetup place at [Barren's Coop](../locations/barrens-coop.md) near X: 45 Y: -114. The door to Barren's Coop can be opened by lockpicking or destroying it, and passing a Perception check reveals an eviction notice. To find the new location of the hag survivors, the table must be searched, revealing a barely legible letter.
 
-The letter left at Barren's Coop reveals that the group has relocated to [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) at X: -49 Y: -127. As with the past location, the door can be opened by lockpicking or destroying it. Alternatively the party can go around the back and break some bookcases to enter. After entering the building, the party encounters the hag survivors, who are instantly suspicious and assume they are dealing with hagspawn.[1]
+The letter left at Barren's Coop reveals that the group has relocated to [Old Garlow's Place](../locations/old-garlows-place.md) at X: -49 Y: -127. As with the past location, the door can be opened by lockpicking or destroying it. Alternatively the party can go around the back and break some bookcases to enter. After entering the building, the party encounters the hag survivors, who are instantly suspicious and assume they are dealing with hagspawn.[1]
 
 ### Persuading the Group
 
-Upon entering the first set of doors, [Adrielle](https://bg3.wiki/wiki/Adrielle) approaches the party. Choosing the following options and successfully passing the checks has the Hag Survivors stand down:
+Upon entering the first set of doors, [Adrielle](../creatures/adrielle.md) approaches the party. Choosing the following options and successfully passing the checks has the Hag Survivors stand down:
 
 [2]
 
@@ -103,14 +103,14 @@ Upon entering the first set of doors, [Adrielle](https://bg3.wiki/wiki/Adrielle)
 - [CLERIC] [PERSUASION] Wait! I'm no hagspawn - I'm a faithful adherent, just like you. (DC 20) *(if not a Cleric of Helm)*
 - [CLERIC OF HELM] [PERSUASION] Stay your hand, Sister - I also worship He of the Watchful Eye. (DC 15)
 
-If the persuasion check fails, but the [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)) is saved in Act One, she stops the group from attacking the party. The Hag Survivors then explain that they are being pursued by a hag. Their leader, [Mayrina](https://bg3.wiki/wiki/Mayrina) has been hexed, and they need assistance. The party can go upstairs to discover a lone sheep. If not already known, it is revealed that Mayrina has been transformed into a sheep:
+If the persuasion check fails, but the [Mask of Regret](../creatures/mask-of-regret-overgrown-tunnel.md) is saved in Act One, she stops the group from attacking the party. The Hag Survivors then explain that they are being pursued by a hag. Their leader, [Mayrina](../creatures/mayrina.md) has been hexed, and they need assistance. The party can go upstairs to discover a lone sheep. If not already known, it is revealed that Mayrina has been transformed into a sheep:
 
 [3]
 
 - [ANIMAL HANDLING] *Examine the sheep.* (DC 15) *(if unaware Mayrina is the sheep)*
 - [ANIMAL HANDLING] *Examine Mayrina.* (DC 15) *(if told Mayrina is the sheep)*
 
-She can be spoken with using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) and shares that a doll caused her transformation. Reading her [diary](https://bg3.wiki/wiki/Hoof-Trodden_Diary) also references a doll. Clerics and Wizards have additional checks:
+She can be spoken with using [Speak with Animals](../spells/level-1/speak-with-animals.md) and shares that a doll caused her transformation. Reading her [diary](../items/books/hoof-trodden-diary.md) also references a doll. Clerics and Wizards have additional checks:
 
 [3]
 
@@ -121,7 +121,7 @@ However passing the check does not offer any additional information.
 
 #### Finding the Doll
 
-The doll in question is the Voodoo Doll at X: -41 Y: -141, which is in the corner of the upstairs room. The doll can be attacked, injuring Mayrina in the process, or safely destroyed using [Remove Curse](https://bg3.wiki/wiki/Remove_Curse). Picking up the doll results in its disappearance; it does not end up in the character's inventory. Afterwards, Mayrina transforms into a human and begins shouting that the Dragonborn did it. The ruse having ended, [Jatlo](https://bg3.wiki/wiki/Jatlo) reveals himself as a [Redcap](https://bg3.wiki/wiki/Redcap_(creature)) servant of [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel). He attacks the party and summon minions to help him. Defeating Jatlo also ends the curse, turning Mayrina back into a human.
+The doll in question is the Voodoo Doll at X: -41 Y: -141, which is in the corner of the upstairs room. The doll can be attacked, injuring Mayrina in the process, or safely destroyed using [Remove Curse](../spells/level-3/remove-curse.md). Picking up the doll results in its disappearance; it does not end up in the character's inventory. Afterwards, Mayrina transforms into a human and begins shouting that the Dragonborn did it. The ruse having ended, [Jatlo](../creatures/jatlo.md) reveals himself as a [Redcap](../creatures/redcap-creature.md) servant of [Auntie Ethel](../creatures/auntie-ethel.md). He attacks the party and summon minions to help him. Defeating Jatlo also ends the curse, turning Mayrina back into a human.
 
 #### Pickpocketing Jatlo
 
@@ -133,15 +133,15 @@ If the Persuasion or Deception checks fail, or if the party simply decides to fi
 
 ### Tools to Fight the Hag
 
-Mayrina tells the party that a hag is in the city and it is out to get her. She asks for help in defeating the foul creature, and states that information on how to defeat a hag is in the wall safe on the first floor at X: -62 Y: -147. The safe contains [A Hunter's Guide to Hags](https://bg3.wiki/wiki/A_Hunter%27s_Guide_to_Hags), [Ashes of Dried Fey Flower](https://bg3.wiki/wiki/Ashes_of_Dried_Fey_Flower), and a Tearstained Diary which includes a recipe for Hag's Bane and how to use it. Agreeing to help Mayrina also sets the party on the quest [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors).
+Mayrina tells the party that a hag is in the city and it is out to get her. She asks for help in defeating the foul creature, and states that information on how to defeat a hag is in the wall safe on the first floor at X: -62 Y: -147. The safe contains [A Hunter's Guide to Hags](../items/books/a-hunters-guide-to-hags.md), [Ashes of Dried Fey Flower](../items/other/ashes-of-dried-fey-flower.md), and a Tearstained Diary which includes a recipe for Hag's Bane and how to use it. Agreeing to help Mayrina also sets the party on the quest [Avenge the Hag Survivors](avenge-the-hag-survivors.md).
 
 ## Quest rewards
 
-- [Staff of Interruption](https://bg3.wiki/wiki/Staff_of_Interruption)
-- Recipe for [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane)
+- [Staff of Interruption](../equipment/weapons/staff-of-interruption.md)
+- Recipe for [Hag's Bane](../items/consumables/hags-bane.md)
 
 ## Notes and references
 
-1. ↑ If Auntie Ethel has already been killed, for instance while completing [Save Vanra](https://bg3.wiki/wiki/Save_Vanra), heading to the Hag Survivors plays out differently. Mayrina is not hexed,[*verify*] and Jatlo has turned back into a redcap and killed himself in front of the other survivors.[*verify*] No Ability Checks are necessary and the quest completes after the survivors are informed of the hag's death. [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors) is skipped and the party immediately receive the [Fey Semblance Amulet](https://bg3.wiki/wiki/Fey_Semblance_Amulet), but they do not receive the Staff of Interruption.
+1. ↑ If Auntie Ethel has already been killed, for instance while completing [Save Vanra](save-vanra.md), heading to the Hag Survivors plays out differently. Mayrina is not hexed,[*verify*] and Jatlo has turned back into a redcap and killed himself in front of the other survivors.[*verify*] No Ability Checks are necessary and the quest completes after the survivors are informed of the hag's death. [Avenge the Hag Survivors](avenge-the-hag-survivors.md) is skipped and the party immediately receive the [Fey Semblance Amulet](../equipment/amulets/fey-semblance-amulet.md), but they do not receive the Staff of Interruption.
 2. ↑ Dialogue file: [Act3/LowerCity/LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo.html)
 3. ↑ 3.0 3.1 Dialogue file: [Act3/LowerCity/LOW_HagSurvivors_SurrogateMother_SheepForm](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_HagSurvivors_SurrogateMother_SheepForm.html)

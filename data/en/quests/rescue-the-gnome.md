@@ -15,7 +15,7 @@ wiki_categories:
 
 # Rescue the Gnome
 
-**Rescue the Gnome** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It is initiated by discovering a group of goblins in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) laughing at having tied [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) to the blade of a windmill.
+**Rescue the Gnome** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It is initiated by discovering a group of goblins in the [Blighted Village](../meta/blighted-village.md) laughing at having tied [Barcus Wroot](../creatures/barcus-wroot.md) to the blade of a windmill.
 
 ## Objectives
 
@@ -47,7 +47,7 @@ Quest Complete
 
 ## Walkthrough
 
-The only objective of this quest is to free [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot). Approaching the windmill at X: 13 Y: 418 automatically initiates a conversation with the goblin leader [Fezzerk](https://bg3.wiki/wiki/Fezzerk).[1] There are several options to resolve the situation.
+The only objective of this quest is to free [Barcus Wroot](../creatures/barcus-wroot.md). Approaching the windmill at X: 13 Y: 418 automatically initiates a conversation with the goblin leader [Fezzerk](../creatures/fezzerk.md).[1] There are several options to resolve the situation.
 
 ### Solving the encounter peacefully
 
@@ -106,7 +106,7 @@ If trying to pass, Fezzerk claims that this is also what Barcus wanted, and dema
 - [BERSERKER] [INTIMIDATION] **OR YOU CAN LEAVE. ALIVE.** (DC 15)
 - [BARBARIAN] [INTIMIDATION] Leave. **Or die.** (DC 15)
 
-No matter which of the above checks succeed, Fezzerk lowers the price to 5 because he cannot count. Passing the [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) check can force his group to leave without payment. If paid, the party members are allowed to leave, but if approaching again, a fight breaks out.
+No matter which of the above checks succeed, Fezzerk lowers the price to 5 because he cannot count. Passing the [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) check can force his group to leave without payment. If paid, the party members are allowed to leave, but if approaching again, a fight breaks out.
 
 [2]
 
@@ -148,7 +148,7 @@ If attacking the goblins without attempting to convince them to stop or let the 
 
 If a fight breaks out, he surrenders when nearly killed, causing the rest of his group to flee. It is possible to interrogate him, demand his possessions, or kill him. Experience is not granted for the goblins that run away, so to obtain the most experience while engaging in Fezzerk's surrender requires the party to kill all other goblins first.
 
-[Barbarians](https://bg3.wiki/wiki/Barbarian) have a unique dialogue path:
+[Barbarians](../classes/barbarian.md) have a unique dialogue path:
 
 [3]
 
@@ -178,25 +178,25 @@ Otherwise, the party can interrogate him:
 
 Once the goblins are dealt with, the party must enter the interior of the windmill to pull the brake, allowing them to free Barcus. There are two levers inside the windmill. The "Brake" lever must be chosen to safely stop the windmill. The "Release Brake" lever causes the windmill machinery to spin faster, which launches Barcus into the sky by inertia, subsequently killing him. His body can be found on the western road leading out of the Blighted Village.
 
-If the windmill is stopped properly, the party can free Barcus by interacting with him. Barcus offers the party his luggage in the windmill basement, which contains various goods, including a [Smokepowder Satchel](https://bg3.wiki/wiki/Smokepowder_Satchel). He reasons that lugging the extra weight resulted in the goblins capturing him. Saving Barcus is not required to obtain his possessions, as his luggage is in the basement regardless.
+If the windmill is stopped properly, the party can free Barcus by interacting with him. Barcus offers the party his luggage in the windmill basement, which contains various goods, including a [Smokepowder Satchel](../items/consumables/smokepowder-satchel.md). He reasons that lugging the extra weight resulted in the goblins capturing him. Saving Barcus is not required to obtain his possessions, as his luggage is in the basement regardless.
 
 ## Quest rewards
 
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) carried by Fezzerk (if not used against the party in the fight)
-- [Smokepowder Satchel](https://bg3.wiki/wiki/Smokepowder_Satchel)
-- [The Speedy Lightfeet](https://bg3.wiki/wiki/The_Speedy_Lightfeet) in the heavy chest next to Barcus' heavy backpack
-- [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe) carried by Fezzerk
-- Party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background gain the [The Most Unfortunate Gnome](https://bg3.wiki/wiki/Folk_Hero#The_Most_Unfortunate_Gnome) inspiration.
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) carried by Fezzerk (if not used against the party in the fight)
+- [Smokepowder Satchel](../items/consumables/smokepowder-satchel.md)
+- [The Speedy Lightfeet](../equipment/footwear/the-speedy-lightfeet.md) in the heavy chest next to Barcus' heavy backpack
+- [Very Heavy Greataxe](../equipment/weapons/very-heavy-greataxe.md) carried by Fezzerk
+- Party members with the [Folk Hero](../backgrounds/folk-hero.md) background gain the [The Most Unfortunate Gnome](../backgrounds/folk-hero.md) inspiration.
 
 For Experience see [Guide:Experience rewards from Rescue the Gnome](https://bg3.wiki/wiki/Guide:Experience_rewards_from_Rescue_the_Gnome)
 
 ## Consequences
 
-Saving Barcus has far reaching consequences for many quests, including [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes), [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren), and [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands). If rescued, he can be encountered again throughout [Acts Two](https://bg3.wiki/wiki/Act_Two) and [Three](https://bg3.wiki/wiki/Act_Three).[4]
+Saving Barcus has far reaching consequences for many quests, including [Save the Grymforge Gnomes](save-the-grymforge-gnomes.md), [Rescue Wulbren](rescue-wulbren.md), and [Avenge the Ironhands](avenge-the-ironhands.md). If rescued, he can be encountered again throughout [Acts Two](acts/act-two.md) and [Three](acts/act-three.md).[4]
 
 ## Notes and references
 
-1. ↑ Exploring the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) or the area north of its walls may trigger the appearance of [Barcus](https://bg3.wiki/wiki/Barcus_Wroot) and the goblin group without triggering the quest.
+1. ↑ Exploring the [Blighted Village](../meta/blighted-village.md) or the area north of its walls may trigger the appearance of [Barcus](../creatures/barcus-wroot.md) and the goblin group without triggering the quest.
 2. ↑ 2.0 2.1 2.2 2.3 2.4 Dialogue file: [Act1/Forest/FOR_GnomeGoblin1](https://dialog.moxifer.com/dialog/Act1/Forest/FOR_GnomeGoblin1.html)
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act1/Forest/FOR_GnomeGoblin1_Surrender_NotAtWindmill](https://dialog.moxifer.com/dialog/Act1/Forest/FOR_GnomeGoblin1_Surrender_NotAtWindmill.html)
-4. ↑ Entering [Grymforge](https://bg3.wiki/wiki/Grymforge) without rescuing Barcus (even without initiating the quest) causes the goblins to disappear and Barcus to die, locking the party out of this quest and future quests involving Barcus.
+4. ↑ Entering [Grymforge](../locations/grymforge.md) without rescuing Barcus (even without initiating the quest) causes the goblins to disappear and Barcus to die, locking the party out of this quest and future quests involving Barcus.

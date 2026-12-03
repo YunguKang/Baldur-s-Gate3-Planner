@@ -15,7 +15,7 @@ wiki_categories:
 
 # Free Counsellor Florrick
 
-**Free Counsellor Florrick** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by reading the execution notice near the gallows of the [Lower City](https://bg3.wiki/wiki/Lower_City). It is a [time-sensitive quest](https://bg3.wiki/wiki/Time-sensitive_activities) that must be completed within five long rests.
+**Free Counsellor Florrick** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by reading the execution notice near the gallows of the [Lower City](../locations/lower-city.md). It is a [time-sensitive quest](time-sensitive-activities.md) that must be completed within five long rests.
 
 ## Objectives
 
@@ -48,15 +48,15 @@ Quest Complete
 
 ## Walkthrough
 
-The quest to free Counsellor Florrick begins after interacting with an [Execution Notice](https://bg3.wiki/wiki/Execution_Notice), of which copies are posted throughout the [Lower City](https://bg3.wiki/wiki/Lower_City), or after speaking to [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) right after the coronation. These notices state that [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) will be executed within five days. This starts a timer - Florrick dies, if she is not saved within five long rests. If too many rests have occured, then the quest automatically updates, as Florrick has been executed. The quest can also be started by speaking to Ulder Ravengard in camp after rescuing him, which does not initiate the timer.
+The quest to free Counsellor Florrick begins after interacting with an [Execution Notice](../items/books/execution-notice.md), of which copies are posted throughout the [Lower City](../locations/lower-city.md), or after speaking to [Ulder Ravengard](../creatures/ulder-ravengard.md) right after the coronation. These notices state that [Counsellor Florrick](../creatures/florrick.md) will be executed within five days. This starts a timer - Florrick dies, if she is not saved within five long rests. If too many rests have occured, then the quest automatically updates, as Florrick has been executed. The quest can also be started by speaking to Ulder Ravengard in camp after rescuing him, which does not initiate the timer.
 
 While the quest is in progress, the Execution Notices change their text, which helps to count down the number of long rests left.
 
-Counsellor Florrick is kept in the [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison). There are only two penitentiaries within the [Act Three](https://bg3.wiki/wiki/Act_Three) locations, and thus, the party may visit both to find Florrick. Otherwise, she can be located by talking to [Fist 'Edge' Arensen](https://bg3.wiki/wiki/Arensen) near the gallows in [Lower City](https://bg3.wiki/wiki/Lower_City), or by reading the [Prison Log](https://bg3.wiki/wiki/Prison_Log) in the Wyrm's Rock Prison (if the quest is initiated, the log contains an entry about Florrick).
+Counsellor Florrick is kept in the [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md). There are only two penitentiaries within the [Act Three](acts/act-three.md) locations, and thus, the party may visit both to find Florrick. Otherwise, she can be located by talking to [Fist 'Edge' Arensen](../creatures/arensen.md) near the gallows in [Lower City](../locations/lower-city.md), or by reading the [Prison Log](../items/books/prison-log.md) in the Wyrm's Rock Prison (if the quest is initiated, the log contains an entry about Florrick).
 
 ### Walking through the front door
 
-The entrance to Wyrm's Rock Prison is within [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress), down a passageway in the southwest room at X: -25 Y: 210. The door to the prison is guarded by a sleeping Flaming Fist, [Breva Brightmoon](https://bg3.wiki/wiki/Breva_Brightmoon). With a successful perception check, the party can listen in to what she is sleep-talking about and find out there is a man named [Otto Ott](https://bg3.wiki/wiki/Otto_Ott) in prison. If waking Breva up, the party can convince her to let them pass:
+The entrance to Wyrm's Rock Prison is within [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), down a passageway in the southwest room at X: -25 Y: 210. The door to the prison is guarded by a sleeping Flaming Fist, [Breva Brightmoon](../creatures/breva-brightmoon.md). With a successful perception check, the party can listen in to what she is sleep-talking about and find out there is a man named [Otto Ott](../creatures/otto-ott.md) in prison. If waking Breva up, the party can convince her to let them pass:
 
 [1]
 
@@ -74,11 +74,11 @@ Letting Breva sleep and stealing the prison key from her also gets the party in.
 
 ### Sneaking into Wyrm's Rock
 
-Wyrm's Rock Prison can easily be infiltrated via a hole in the foundation - accessed through [Rivington](https://bg3.wiki/wiki/Rivington). This is accessed by jumping off using [Fly](https://bg3.wiki/wiki/Fly_(class_action)) or [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) at the eastern side of the gate to Wyrm's Rock at X: 27 Y: 158. After this, walking eastward reveals a crack in the wall to the prison at X: 42 Y: 190 with a successful perception check.
+Wyrm's Rock Prison can easily be infiltrated via a hole in the foundation - accessed through [Rivington](../locations/rivington.md). This is accessed by jumping off using [Fly](../features/actions/fly-class-action.md) or [Feather Fall](../spells/level-1/feather-fall.md) at the eastern side of the gate to Wyrm's Rock at X: 27 Y: 158. After this, walking eastward reveals a crack in the wall to the prison at X: 42 Y: 190 with a successful perception check.
 
-After entering into Wyrm's Rock Prison, there is a wall that can be blasted open at X: 91 Y: -720 with blunt attacks or spells (e.g [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast)). This leads to a storage room. The door must be lockpicked open. There are multiple guards that confront the party if they are spotted - requiring either successful sneaking or passing a DC 15 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check).
+After entering into Wyrm's Rock Prison, there is a wall that can be blasted open at X: 91 Y: -720 with blunt attacks or spells (e.g [Eldritch Blast](../spells/level-0/eldritch-blast.md)). This leads to a storage room. The door must be lockpicked open. There are multiple guards that confront the party if they are spotted - requiring either successful sneaking or passing a DC 15 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md).
 
-Exiting the storeroom, there is only one Flaming Fist guarding the way forward - [Fist Ivarus](https://bg3.wiki/wiki/Ivarus). Moving past him and going northward, the party can approach the prisoner's cells. There is a small alcove with a table where three more Fists sit ([Fist Jagic](https://bg3.wiki/wiki/Jagic), [Fist Saunder](https://bg3.wiki/wiki/Saunder), and [Fist Creekrider](https://bg3.wiki/wiki/Creekrider)). Counsellor Florrick is in the northwestern cell. There are no other prisoners to liberate (the only other prisoner is Otto Ott, who complains about being let out of his cell and refuses to leave). Florrick's cell can be lockpicked with a DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check).
+Exiting the storeroom, there is only one Flaming Fist guarding the way forward - [Fist Ivarus](../creatures/ivarus.md). Moving past him and going northward, the party can approach the prisoner's cells. There is a small alcove with a table where three more Fists sit ([Fist Jagic](../creatures/jagic.md), [Fist Saunder](../creatures/saunder.md), and [Fist Creekrider](../creatures/creekrider.md)). Counsellor Florrick is in the northwestern cell. There are no other prisoners to liberate (the only other prisoner is Otto Ott, who complains about being let out of his cell and refuses to leave). Florrick's cell can be lockpicked with a DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md).
 
 ### Freeing Florrick
 
@@ -107,21 +107,21 @@ Failing a check results in a second chance:
 - [BALDURIAN] [HISTORY] Coward. Balduran didn't build the Gate for you to weep as it burns. (DC 7)
 - [HISTORY] Gorion's Ward overcame great odds to protect the ciy. You can do the same. (DC 10) *(passive History check passed))*
 
-Passing a check allows to convince Florrick to break out. Regardless of the route used to enter Wyrm's Rock, the hole in the wall in the storeroom can be used to easily escape. It is possible to apply [Invisibility](https://bg3.wiki/wiki/Invisible) on Florrick, as the guards only turn hostile if she is spotted. Otherwise, using [Misty Step](https://bg3.wiki/wiki/Misty_Step) or [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) can also bring Florrick out of the cell, and the guards do not pursue her once she has left through the crack in the wall. Florrick also has a number of excellent crowd control spells at her disposal, including [Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern).
+Passing a check allows to convince Florrick to break out. Regardless of the route used to enter Wyrm's Rock, the hole in the wall in the storeroom can be used to easily escape. It is possible to apply [Invisibility](../conditions/invisible.md) on Florrick, as the guards only turn hostile if she is spotted. Otherwise, using [Misty Step](../spells/level-2/misty-step.md) or [Dimension Door](../spells/level-4/dimension-door.md) can also bring Florrick out of the cell, and the guards do not pursue her once she has left through the crack in the wall. Florrick also has a number of excellent crowd control spells at her disposal, including [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md).
 
 Once having escaped Wyrm's Rock Prison, the party must speak to Florrick, who thanks them before departing to the Upper City to seek allies.
 
-Despite the entrance to [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) being in this location, it is not possible to keep Florrick in the party while running the related quest; she proceeds through the puzzle entrance but refuses at the first door after it ("Now is not the time for exploring"). She can, however, be left waiting at that location.
+Despite the entrance to [The Wyrmway](../locations/the-wyrmway.md) being in this location, it is not possible to keep Florrick in the party while running the related quest; she proceeds through the puzzle entrance but refuses at the first door after it ("Now is not the time for exploring"). She can, however, be left waiting at that location.
 
 ## Quest rewards
 
-- If Florrick is freed, then she is added to [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) as an ally, granting [Florrick's Cohort](https://bg3.wiki/wiki/Florrick%27s_Cohort) during the game's final fight.
-- [Diplomatic Rescue](https://bg3.wiki/wiki/Folk_Hero#Diplomatic_Rescue) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Wrongly Convicted](https://bg3.wiki/wiki/Criminal#Wrongly_Convicted) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
+- If Florrick is freed, then she is added to [Gather Your Allies](gather-your-allies-quest.md) as an ally, granting [Florrick's Cohort](../features/actions/florricks-cohort.md) during the game's final fight.
+- [Diplomatic Rescue](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Wrongly Convicted](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
 
 ## Related quests
 
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Gather Your Allies](gather-your-allies-quest.md)
 
 ## Companion approval
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Rescue the Trapped Man
 
-**Rescue the Trapped Man** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It is initiated once the party come across the trapped [Benryn](https://bg3.wiki/wiki/Benryn) at the top floor of the burning inn at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), during the events of [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
+**Rescue the Trapped Man** is a [Quest](quests.md) in [Act One](acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is initiated once the party come across the trapped [Benryn](../creatures/benryn.md) at the top floor of the burning inn at [Waukeen's Rest](../locations/waukeens-rest.md), during the events of [Rescue the Grand Duke](rescue-the-grand-duke.md).
 
 ## Objectives
 
@@ -62,11 +62,11 @@ Quest Complete
 
 ## Walkthrough
 
-Waukeen's Rest is an inn located along [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road) at X: -65 Y: 609. When a party member approaches, they smell smoke and hear shouting. There are two ways to reach Benryn, who is trapped in the large burning building.[1]
+Waukeen's Rest is an inn located along [The Risen Road](../locations/the-risen-road.md) at X: -65 Y: 609. When a party member approaches, they smell smoke and hear shouting. There are two ways to reach Benryn, who is trapped in the large burning building.[1]
 
 ### Going through the front entrance
 
-At the front entrance, a group of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) attempt to break down the door. Gauntlet [Yeva](https://bg3.wiki/wiki/Yeva) explains that [Grand Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) might be inside.
+At the front entrance, a group of [Flaming Fists](../lore/flaming-fist.md) attempt to break down the door. Gauntlet [Yeva](../creatures/yeva.md) explains that [Grand Duke Ravengard](../creatures/ulder-ravengard.md) might be inside.
 
 There are several options to respond:
 
@@ -78,11 +78,11 @@ There are several options to respond:
 - [PALADIN] [STRENGTH] *Let out a rallying cry as you help the Fists push.* ONWARD! (DC 10)
 - [BARD] [PERFORMANCE] WE CAN DO IT! PUT YOUR BACKS INTO IT! *PUSH!* (DC 10)
 
-A successful Strength check smashes the door open, causing the Fists to rush inside. If [Wyll](https://bg3.wiki/wiki/Wyll) is present, he can be asked to help, and automatically kicks down the door without rolling a check. The party must go directly to the back of the room toward a set of stairs. The two remaining survivors, [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) and [Benryn](https://bg3.wiki/wiki/Benryn), are trapped in different rooms upstairs.
+A successful Strength check smashes the door open, causing the Fists to rush inside. If [Wyll](../creatures/wyll.md) is present, he can be asked to help, and automatically kicks down the door without rolling a check. The party must go directly to the back of the room toward a set of stairs. The two remaining survivors, [Counsellor Florrick](../creatures/florrick.md) and [Benryn](../creatures/benryn.md), are trapped in different rooms upstairs.
 
 ### Going through the adjacent building
 
-[Mirileth's](https://bg3.wiki/wiki/Mirileth) corpse is located upstairs in the adjacent building south of the burning building. Behind her, a bridge leads to a barricaded door. The party can destroy the door to directly enter the room where Benryn is trapped.
+[Mirileth's](../creatures/mirileth.md) corpse is located upstairs in the adjacent building south of the burning building. Behind her, a bridge leads to a barricaded door. The party can destroy the door to directly enter the room where Benryn is trapped.
 
 ### Freeing Benryn
 
@@ -119,25 +119,25 @@ If Benryn is freed, he asks how to escape the building.
 
 If *"Come on, follow me"* is chosen, Benryn joins the party temporarily. After removing the beams, an additional action is needed to save Benryn. Someone in the party must approach him and use the help action to help him up; otherwise, he stays knocked down. There is a barricaded door next to Benryn which can be destroyed, and leads to a safe area. Then, the party can control Benryn and have him dash out of the room.
 
-Saving Benryn grants the [Rescued from the Flames](https://bg3.wiki/wiki/Folk_Hero#Rescued_from_the_Flames) inspiration to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background. If Benryn dies while being rescued, or if the party approaches his room and does nothing to help him until the next long rest or fast travelling, party members with [Haunted One](https://bg3.wiki/wiki/Haunted_One) earn the [Fresh Kindle for the Fire](https://bg3.wiki/wiki/Haunted_One#Fresh_Kindle_for_the_Fire) inspiration.
+Saving Benryn grants the [Rescued from the Flames](../backgrounds/folk-hero.md) inspiration to party members with the [Folk Hero](../backgrounds/folk-hero.md) background. If Benryn dies while being rescued, or if the party approaches his room and does nothing to help him until the next long rest or fast travelling, party members with [Haunted One](../backgrounds/haunted-one.md) earn the [Fresh Kindle for the Fire](../backgrounds/haunted-one.md) inspiration.
 
 ### After saving Benryn
 
 Once Benryn exits the area, he runs toward his wife's corpse. If another route is taken, Benryn searches for Miri, imploring the party to help him. She is in the room south of where Benryn was pinned.
 
-If a party member speaks to Benryn, he reveals that the reason he and Miri were separated was because they had an argument over a [Dowry Ring](https://bg3.wiki/wiki/Dowry_Ring). The party can learn more about the ring by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on Miri's corpse. She reveals that it is hidden in the inn's barn.
+If a party member speaks to Benryn, he reveals that the reason he and Miri were separated was because they had an argument over a [Dowry Ring](../equipment/rings/dowry-ring.md). The party can learn more about the ring by using [Speak with Dead](../spells/level-3/speak-with-dead.md) on Miri's corpse. She reveals that it is hidden in the inn's barn.
 
-The party can find the Dowry Ring in a Gilded Chest in a haystack inside the inn's barn. The barn is located in the west compound of Waukeen's Rest at X: -99 Y: 619. A DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) must be passed on the haystack to discover the chest. The DC of this check is reduced to 0 if Miri's corpse has been communed with, though it is still possible to fail it by rolling a 1 (critical failure).
+The party can find the Dowry Ring in a Gilded Chest in a haystack inside the inn's barn. The barn is located in the west compound of Waukeen's Rest at X: -99 Y: 619. A DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) must be passed on the haystack to discover the chest. The DC of this check is reduced to 0 if Miri's corpse has been communed with, though it is still possible to fail it by rolling a 1 (critical failure).
 
-To complete the quest, the ring must be given to [Benryn](https://bg3.wiki/wiki/Benryn).
+To complete the quest, the ring must be given to [Benryn](../creatures/benryn.md).
 
 ## Quest rewards
 
-- [Dowry Ring](https://bg3.wiki/wiki/Dowry_Ring) - if not returned to [Benryn](https://bg3.wiki/wiki/Benryn)
+- [Dowry Ring](../equipment/rings/dowry-ring.md) - if not returned to [Benryn](../creatures/benryn.md)
 
 ## Notes and references
 
-1. ↑ Long resting or fast traveling to another location (including the camp) after approaching Waukeen's Rest [results](https://bg3.wiki/wiki/Time-sensitive_activities) in both Counsellor Florrick and Benryn dying. However, this does not happen as long as at least one party member stays within the area.
+1. ↑ Long resting or fast traveling to another location (including the camp) after approaching Waukeen's Rest [results](time-sensitive-activities.md) in both Counsellor Florrick and Benryn dying. However, this does not happen as long as at least one party member stays within the area.
 2. ↑ Dialogue file: [Act1/Plains/PLA_FlamingFists](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_FlamingFists.html)
 3. ↑ 3.0 3.1 Dialogue file: [Act1/Plains/PLA_StuckHalfElf](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_StuckHalfElf.html)
 4. ↑ Dialogue file: [Act1/Plains/PLA_StuckHalfElf_TryJoinParty](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_StuckHalfElf_TryJoinParty.html)

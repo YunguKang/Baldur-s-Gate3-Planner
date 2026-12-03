@@ -14,11 +14,11 @@ wiki_categories:
 
 # Avenge the Drowned
 
-**Avenge the Drowned** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It is started by speaking with [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Avenge the Drowned** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It is started by speaking with [Allandra Grey](../creatures/allandra-grey.md) in the [Lower City](../locations/lower-city.md).
 
 > “ You. You were to administer Umberlee's justice! Instead you **conspire** with the Abomination? He who sickened the harbour with blood so black the sea itself chokes? „
 
-— [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey), if the party sides with [Redhammer](https://bg3.wiki/wiki/Redhammer)
+— [Allandra Grey](../creatures/allandra-grey.md), if the party sides with [Redhammer](../creatures/redhammer.md)
 
 ## Objectives
 
@@ -66,11 +66,11 @@ Quest Complete
 
 ### Holli's Funeral
 
-Upon entering the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House), Untaken [Diomira Trellis](https://bg3.wiki/wiki/Diomira_Trellis) asks the party if they are there for the funeral. She proclaims all are welcome to celebrate the life of the waveservant [Holli Dylford](https://bg3.wiki/wiki/Holli_Dylford), who died while swimming in Grey Harbour. Moving further into the temple, a group of waveservants are singing around Holli's corpse at X: -229 Y: -261 while [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey), the Flood Tide of the temple, gives her the last rites.
+Upon entering the [Water Queen's House](../locations/water-queens-house.md), Untaken [Diomira Trellis](../creatures/diomira-trellis.md) asks the party if they are there for the funeral. She proclaims all are welcome to celebrate the life of the waveservant [Holli Dylford](../creatures/holli-dylford.md), who died while swimming in Grey Harbour. Moving further into the temple, a group of waveservants are singing around Holli's corpse at X: -229 Y: -261 while [Allandra Grey](../creatures/allandra-grey.md), the Flood Tide of the temple, gives her the last rites.
 
-If a party member speaks with Allandra, she explains more on how Holli died, and asks what they have brought to the funeral. If the party has not yet visited the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), they can say they have brought prayers, their sword to avenge Holli, or gold. Afterward, Allandra seeks the party's help in finding Holli's killer. She has little information other than the general location of Holli's death and the appearance of "black blood". See below if the party already visited the Iron Throne for an alternate way to get the quest reward even though this quest is unavailable.
+If a party member speaks with Allandra, she explains more on how Holli died, and asks what they have brought to the funeral. If the party has not yet visited the [Iron Throne](../locations/iron-throne.md), they can say they have brought prayers, their sword to avenge Holli, or gold. Afterward, Allandra seeks the party's help in finding Holli's killer. She has little information other than the general location of Holli's death and the appearance of "black blood". See below if the party already visited the Iron Throne for an alternate way to get the quest reward even though this quest is unavailable.
 
-Holli's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), although her answers are somewhat limited:
+Holli's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md), although her answers are somewhat limited:
 
 [1]
 
@@ -100,7 +100,7 @@ Holli's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wik
 
 ### Questioning the Fishermen
 
-Within Grey Harbour are two fishermen who witnessed Holli's death. [Gowlan](https://bg3.wiki/wiki/Gowlan) and [Fleer](https://bg3.wiki/wiki/Fleer) are on the docks north of the Water Queen's House, right beside the Grey Harbour Docks waypoint, at X: -213 Y: -155. At first, Gowlan asks the interacting party member if they know how to remove oil from wood. Regardless of the option chosen, he asks if they need anything:
+Within Grey Harbour are two fishermen who witnessed Holli's death. [Gowlan](../creatures/gowlan.md) and [Fleer](../creatures/fleer.md) are on the docks north of the Water Queen's House, right beside the Grey Harbour Docks waypoint, at X: -213 Y: -155. At first, Gowlan asks the interacting party member if they know how to remove oil from wood. Regardless of the option chosen, he asks if they need anything:
 
 [2]
 
@@ -116,13 +116,13 @@ If the first or second option are chosen, Gowlan tells the party member how they
 - What happened to her body?
 - Did you see anything else unusual?
 
-After picking the second option, Gowlan mentions he saw something in the water that seemed to approach [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo).
+After picking the second option, Gowlan mentions he saw something in the water that seemed to approach [Flymm Cargo](../locations/flymm-cargo.md).
 
 ### Flymm Cargo
 
-Flymm Cargo is further along the docks. The double metal doors at X: -169 Y: -150 can be lockpicked (DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)), and cause several [Worgs](https://bg3.wiki/wiki/Worg) within to attack. After defeating them the party can enter the basement via a hatch at X: -164 Y: -141. The entrance is covered by various trunks and crates which can be moved or destroyed to more easily access it.
+Flymm Cargo is further along the docks. The double metal doors at X: -169 Y: -150 can be lockpicked (DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)), and cause several [Worgs](../creatures/worg.md) within to attack. After defeating them the party can enter the basement via a hatch at X: -164 Y: -141. The entrance is covered by various trunks and crates which can be moved or destroyed to more easily access it.
 
-Deep within the basement of Flymm Cargo and past the machine parts storage room is an area with a submersible and [Redhammer](https://bg3.wiki/wiki/Redhammer) nearby. In the corner of the room at X: -1021 Y: 294 is [Redhammer's Journal](https://bg3.wiki/wiki/Redhammer%27s_Journal), which can further explain his motivations and involvement in the goings on of Flymm Cargo.
+Deep within the basement of Flymm Cargo and past the machine parts storage room is an area with a submersible and [Redhammer](../creatures/redhammer.md) nearby. In the corner of the room at X: -1021 Y: 294 is [Redhammer's Journal](../items/books/redhammers-journal.md), which can further explain his motivations and involvement in the goings on of Flymm Cargo.
 
 ### Confronting Redhammer
 
@@ -144,9 +144,9 @@ Redhammer asks if they are here to make good on it, in which case they can respo
 - You're as guilty as the people who imprisoned the Gondians. (begins combat)
 - You killed someone. You need to face justice. (begins combat)
 
-If one of the first three options is chosen, Redhammer takes the party to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne). Otherwise, he becomes hostile. If he is killed, the party can still pilot the submersible to the Iron Throne themselves by interacting with the top hatch.
+If one of the first three options is chosen, Redhammer takes the party to the [Iron Throne](../locations/iron-throne.md). Otherwise, he becomes hostile. If he is killed, the party can still pilot the submersible to the Iron Throne themselves by interacting with the top hatch.
 
-Waveservants,[4] led by Allandra Grey, arrive if the party chooses to go to the Iron Throne with Redhammer. They demand Redhammer come with them to face his consequences. The party can either hand him over or refuse, which starts a fight against all the waveservants. Siding with Redhammer first means losing out on the [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe) given by Allandra. However, she can be defeated and looted immediately after releasing Redhammer to her custody to obtain both the robe and [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle), a rare weapon. In this case, Redhammer allies with the party.
+Waveservants,[4] led by Allandra Grey, arrive if the party chooses to go to the Iron Throne with Redhammer. They demand Redhammer come with them to face his consequences. The party can either hand him over or refuse, which starts a fight against all the waveservants. Siding with Redhammer first means losing out on the [Wavemother's Robe](../equipment/armour/wavemothers-robe.md) given by Allandra. However, she can be defeated and looted immediately after releasing Redhammer to her custody to obtain both the robe and [Wavemother's Sickle](../equipment/weapons/wavemothers-sickle.md), a rare weapon. In this case, Redhammer allies with the party.
 
 If Redhammer is killed before traveling to the Iron Throne, Allandra Grey arrives and demands to know who is responsible for the "black blood" tainting the bay. The available responses are:
 
@@ -161,11 +161,11 @@ If the second option is chosen Allandra rewards the party with the Wavemother's 
 
 ### The party visited the Iron Throne before speaking with Allandra
 
-If the party visited the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) prior to speaking with Allandra the first time, the response that the party brought their sword to avenge Holli is not available, and Allandra does not give this quest. It is still possible to receive the [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe) from Allandra in this case by following these steps: after completing the Iron Throne but *before* speaking to Allandra the first time, kill [Redhammer](https://bg3.wiki/wiki/Redhammer). Then speak to Allandra, and respond with having brought nothing at all. Put 10 gold in the Water Queen's Offerings Chest and speak to Allandra again. She then tells the player character they are as changeable as the sea. The character will be shown as if to give a response but no options will be given. Press the spacebar or continue button on one's controller, and the option to tell Allandra the Beastmaster is dead becomes available. She thanks the party and gives the [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe).
+If the party visited the [Iron Throne](../locations/iron-throne.md) prior to speaking with Allandra the first time, the response that the party brought their sword to avenge Holli is not available, and Allandra does not give this quest. It is still possible to receive the [Wavemother's Robe](../equipment/armour/wavemothers-robe.md) from Allandra in this case by following these steps: after completing the Iron Throne but *before* speaking to Allandra the first time, kill [Redhammer](../creatures/redhammer.md). Then speak to Allandra, and respond with having brought nothing at all. Put 10 gold in the Water Queen's Offerings Chest and speak to Allandra again. She then tells the player character they are as changeable as the sea. The character will be shown as if to give a response but no options will be given. Press the spacebar or continue button on one's controller, and the option to tell Allandra the Beastmaster is dead becomes available. She thanks the party and gives the [Wavemother's Robe](../equipment/armour/wavemothers-robe.md).
 
 ## Quest rewards
 
-- [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe) - if the party sides with the Umberlees and kills Redhammer or hands him over to them.
+- [Wavemother's Robe](../equipment/armour/wavemothers-robe.md) - if the party sides with the Umberlees and kills Redhammer or hands him over to them.
 - If the party sides with Redhammer, he gives them 332 gold.
 
 ## Bugs
@@ -179,7 +179,7 @@ If the party visited the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) prior 
 1. ↑ Dialogue file: [Act3/LowerCity/WaterQueensHouse/LOW_WaterQueensHouse_HolliDylford_SpeakWithDead](https://dialog.moxifer.com/dialog/Act3/LowerCity/WaterQueensHouse/LOW_WaterQueensHouse_HolliDylford_SpeakWithDead.html)
 2. ↑ 2.0 2.1 Dialogue file: [Act3/LowerCity/DockWarehouse/LOW_DockWarehouse_FisherBrother](https://dialog.moxifer.com/dialog/Act3/LowerCity/DockWarehouse/LOW_DockWarehouse_FisherBrother.html)
 3. ↑ 3.0 3.1 Dialogue file: [Act3/LowerCity/LOW_BellyOfTheBeast_Beastmaster](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_BellyOfTheBeast_Beastmaster.html)
-4. ↑ Specifically [Dark Breaker Sherrill](https://bg3.wiki/wiki/Sherrill), [Slow-Boat Drubella](https://bg3.wiki/wiki/Drubella), [Dark Breaker Avgarioletta](https://bg3.wiki/wiki/Avgarioletta), [Seawind Flan Hawser](https://bg3.wiki/wiki/Flan_Hawser), [Dark Breaker Mikki Kori](https://bg3.wiki/wiki/Mikki_Kori), and [Untaken Glone](https://bg3.wiki/wiki/Glone)
+4. ↑ Specifically [Dark Breaker Sherrill](../creatures/sherrill.md), [Slow-Boat Drubella](../creatures/drubella.md), [Dark Breaker Avgarioletta](../creatures/avgarioletta.md), [Seawind Flan Hawser](../creatures/flan-hawser.md), [Dark Breaker Mikki Kori](../creatures/mikki-kori.md), and [Untaken Glone](../creatures/glone.md)
 5. ↑ Dialogue file: [ct3/LowerCity/LOW_BellyOfTheBeast_WaveservantsConfrontation](https://dialog.moxifer.com/dialog/ct3/LowerCity/LOW_BellyOfTheBeast_WaveservantsConfrontation.html)
-6. ↑ This quest intersects heavily with [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) and [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch). It is recommended to pick this quest up before finishing them, as Allandra may not offer it at all if the Gondians are already rescued from the Iron Throne.
+6. ↑ This quest intersects heavily with [Save the Gondians](save-the-gondians.md) and [Disable the Steel Watch](disable-the-steel-watch.md). It is recommended to pick this quest up before finishing them, as Allandra may not offer it at all if the Gondians are already rescued from the Iron Throne.
 7. ↑ If Gortash is defeated before completing this quest, Redhammer flees the city with the submersible, leaving the Iron Throne and all inhabitants to perish.

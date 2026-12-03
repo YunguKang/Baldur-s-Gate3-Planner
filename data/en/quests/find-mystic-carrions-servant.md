@@ -13,13 +13,13 @@ wiki_categories:
 
 # Find Mystic Carrion's Servant
 
-**Find Mystic Carrion's Servant** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) in [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion).
+**Find Mystic Carrion's Servant** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Mystic Carrion](../creatures/mystic-carrion.md) in [Philgrave's Mansion](../locations/philgraves-mansion.md).
 
 ## Objectives
 
 Find Thrumbo for Mystic Carrion.
 
-- We met Mystic Carrion, who promised to reward us if we bring back the body of one of his zombie servants, [Thrumbo](https://bg3.wiki/wiki/Thrumbo). He believes Thrumbo will still be somewhere in the Lower City.
+- We met Mystic Carrion, who promised to reward us if we bring back the body of one of his zombie servants, [Thrumbo](../creatures/thrumbo.md). He believes Thrumbo will still be somewhere in the Lower City.
 - We agreed to bring Thrumbo's body back to Mystic Carrion. He told us that Thrumbo has three other zombie companions. If we find them, they might be able to tell us where Thrumbo went.
 - We found a hidden note from Thrumbo addressed to his fellow zombie servants. He plans to buy a boat and row them all to freedom. They are to meet at the beach.
 - We found the zombie Morbus. He told us that Thrumbo's meeting point for them was 'down the stairs, across the sand'.
@@ -55,19 +55,19 @@ Quest Complete
 
 ## Walkthrough
 
-[Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) is encountered by entering [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) - either by lock-picking the stone wall, or using the hole in the wall at X: 29 Y: -166 to sneak in. It is also possible to use the secret passphrase that is found in a letter inside the hidden room of the Atelier in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate). Upon entering Philgrave's Mansion Mystic Carrion asks the party what they are doing because they do not have an appointment. He explains that he is a spirit medium who works with wealthy clients in the [Upper City](https://bg3.wiki/wiki/Upper_City). He believes that the party is too poor to seek his services, but asking *"Is there anything I can do for you?"* gets his attention. He does indeed have a job - seeking out his lost servant, [Thrumbo](https://bg3.wiki/wiki/Thrumbo).
+[Mystic Carrion](../creatures/mystic-carrion.md) is encountered by entering [Philgrave's Mansion](../locations/philgraves-mansion.md) - either by lock-picking the stone wall, or using the hole in the wall at X: 29 Y: -166 to sneak in. It is also possible to use the secret passphrase that is found in a letter inside the hidden room of the Atelier in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md). Upon entering Philgrave's Mansion Mystic Carrion asks the party what they are doing because they do not have an appointment. He explains that he is a spirit medium who works with wealthy clients in the [Upper City](../locations/upper-city.md). He believes that the party is too poor to seek his services, but asking *"Is there anything I can do for you?"* gets his attention. He does indeed have a job - seeking out his lost servant, [Thrumbo](../creatures/thrumbo.md).
 
 If the party destroyed any of Mystic Carrion's organs before ever meeting him, he is immediately hostile and the quest cannot be obtained. However the heart can still be obtained and destroyed, though in this case requiring Thrumbo's death.
 
 ### Finding Thrumbo
 
-Going upstairs in the mansion, there is an additional floor that a creature warns the party not to go up to, as it is dangerous. However, the party can walk right past him to the next floor. If they are spotted, a creature named [Ligus](https://bg3.wiki/wiki/Ligus) stops the party and states that they are not allowed to be on the floor, but he can be persuaded, deceived, or intimidated into letting the party stay. A locked room in the northwestern corner of the floor has a beggar's portrait at X: 5 Y: -150 which contains a note from Thrumbo, indicating that the party can meet him by the beach.
+Going upstairs in the mansion, there is an additional floor that a creature warns the party not to go up to, as it is dangerous. However, the party can walk right past him to the next floor. If they are spotted, a creature named [Ligus](../creatures/ligus.md) stops the party and states that they are not allowed to be on the floor, but he can be persuaded, deceived, or intimidated into letting the party stay. A locked room in the northwestern corner of the floor has a beggar's portrait at X: 5 Y: -150 which contains a note from Thrumbo, indicating that the party can meet him by the beach.
 
 The party can also try to find Thrumbo's allies the strange beggars to get more information about Thrumbo:
 
-- [Lumbar](https://bg3.wiki/wiki/Lumbar) is in an alley north of the [Basilisk Gate](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) at X: 125 Y: -28. He reveals the group was planning to escape by boat, so Thrumbo is probably by the water.
-- [Morbus](https://bg3.wiki/wiki/Morbus) is in the graveyard north of the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) at X: 22 Y: 17. He only remembers that Thrumbo told him **Down the stairs, across the sand.**
-- [Sacrum](https://bg3.wiki/wiki/Sacrum) is north of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods) at X: -78 Y: -98. He mentions to search for empty abandoned houses, especially the wardrobes.
+- [Lumbar](../creatures/lumbar.md) is in an alley north of the [Basilisk Gate](../locations/basilisk-gate-barracks.md) at X: 125 Y: -28. He reveals the group was planning to escape by boat, so Thrumbo is probably by the water.
+- [Morbus](../creatures/morbus.md) is in the graveyard north of the [Forge of the Nine](../locations/forge-of-the-nine.md) at X: 22 Y: 17. He only remembers that Thrumbo told him **Down the stairs, across the sand.**
+- [Sacrum](../creatures/sacrum.md) is north of [Beehive General Goods](../locations/beehive-general-goods.md) at X: -78 Y: -98. He mentions to search for empty abandoned houses, especially the wardrobes.
 
 Thrumbo's location is in a beach house by the docks that are east of Philgrave's Mansion at X: 56 Y: -120. He is hiding in a wardrobe. Interacting with the wardrobe causes Thrumbo to come out.
 
@@ -75,44 +75,44 @@ Telling Thrumbo that Mystic Carrion is seeking him causes Thrumbo to panic. He t
 
 ### Siding with Mystic Carrion
 
-Thrumbo can be attacked at any point after finding him. The party needs to kill him and pick up his corpse, then take it back to Mystic Carrion. Mystic Carrion instantly recognizes the scent of Thrumbo and takes his corpse. Choosing *"Not so fast. First, tell me about the reward you promised."* then *"Is that the going rate for canopic jars these days? I expected more."* opens Mystic Carrion up to potential bargaining. Passing a DC 20 [Intimidation](https://bg3.wiki/wiki/Intimidation) or [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) lets Carrion add in some gold to sweeten the deal.
+Thrumbo can be attacked at any point after finding him. The party needs to kill him and pick up his corpse, then take it back to Mystic Carrion. Mystic Carrion instantly recognizes the scent of Thrumbo and takes his corpse. Choosing *"Not so fast. First, tell me about the reward you promised."* then *"Is that the going rate for canopic jars these days? I expected more."* opens Mystic Carrion up to potential bargaining. Passing a DC 20 [Intimidation](../core-rules/skills/intimidation.md) or [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) lets Carrion add in some gold to sweeten the deal.
 
-Alternatively, if the party have travelled to the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) and found the [Funerary Jar Form and Function](https://bg3.wiki/wiki/Funerary_Jar_Form_and_Function) book, then there is an option to tell Thrumbo. He vomits out the heart which now can be collected. Mystic Carrion accepts this, which allows to complete the quest. Passing a DC 20 [Intimidation](https://bg3.wiki/wiki/Intimidation) or [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) adds in some gold.
+Alternatively, if the party have travelled to the [Ancient Lair](../locations/ancient-lair.md) in the [Undercity Ruins](../locations/undercity-ruins.md) and found the [Funerary Jar Form and Function](../items/other/funerary-jar-form-and-function.md) book, then there is an option to tell Thrumbo. He vomits out the heart which now can be collected. Mystic Carrion accepts this, which allows to complete the quest. Passing a DC 20 [Intimidation](../core-rules/skills/intimidation.md) or [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) adds in some gold.
 
-If bargained the party's services based on the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) then the party also receive the [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation).
+If bargained the party's services based on the quest [Free the Artist](free-the-artist.md) then the party also receive the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md).
 
-If he is not killed, Thrumbo remains in his hiding spot. If informing him that Mystic Carrion has the [Jar of Mystic Carrion's Heart](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Heart), he runs out and quickly disappears.
+If he is not killed, Thrumbo remains in his hiding spot. If informing him that Mystic Carrion has the [Jar of Mystic Carrion's Heart](../items/other/jar-of-mystic-carrions-heart.md), he runs out and quickly disappears.
 
 ### Siding with Thrumbo
 
-Siding with Thrumbo initiates [End Mystic Carrion's Immortality](https://bg3.wiki/wiki/End_Mystic_Carrion%27s_Immortality). To kill Mystic Carrion for good, his heart must be destroyed. After reading the [Funerary Jar Form and Function](https://bg3.wiki/wiki/Funerary_Jar_Form_and_Function) book, found in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), it is revealed that Mystic Carrion's heart is inside Thrumbo. Talking to him lets him vomit out the heart which now can be destroyed. The jar should be destroyed using ranged attacks, as it explodes on destruction dealing 8d6 [Fire](https://bg3.wiki/wiki/Fire).
+Siding with Thrumbo initiates [End Mystic Carrion's Immortality](end-mystic-carrions-immortality.md). To kill Mystic Carrion for good, his heart must be destroyed. After reading the [Funerary Jar Form and Function](../items/other/funerary-jar-form-and-function.md) book, found in the [Ancient Lair](../locations/ancient-lair.md) in the [Undercity Ruins](../locations/undercity-ruins.md), it is revealed that Mystic Carrion's heart is inside Thrumbo. Talking to him lets him vomit out the heart which now can be destroyed. The jar should be destroyed using ranged attacks, as it explodes on destruction dealing 8d6 [Fire](../core-rules/damage-types/fire.md).
 
-Mystic Carrion has also placed three of his other organs in jars around the [Lower City](https://bg3.wiki/wiki/Lower_City). Destroying these three canopic jars weakens Mystic Carrion, but are not necessary to permanently defeat him:
+Mystic Carrion has also placed three of his other organs in jars around the [Lower City](../locations/lower-city.md). Destroying these three canopic jars weakens Mystic Carrion, but are not necessary to permanently defeat him:
 
-- [Jar of Mystic Carrion's Brain](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Brain) is on a table in the Ancient Lair
-- [Jar of Mystic Carrion's Liver](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Liver) is in a Gilded Chest in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair)
-- [Jar of Mystic Carrion's Lungs](https://bg3.wiki/wiki/Jar_of_Mystic_Carrion%27s_Lungs) is in the basement of the [Graveyard's Mortuary](https://bg3.wiki/wiki/Mortuary)
+- [Jar of Mystic Carrion's Brain](../items/other/jar-of-mystic-carrions-brain.md) is on a table in the Ancient Lair
+- [Jar of Mystic Carrion's Liver](../items/other/jar-of-mystic-carrions-liver.md) is in a Gilded Chest in the [Ancient Lair](../locations/ancient-lair.md)
+- [Jar of Mystic Carrion's Lungs](../items/other/jar-of-mystic-carrions-lungs.md) is in the basement of the [Graveyard's Mortuary](https://bg3.wiki/wiki/Mortuary)
 
 After destroying the heart, Mystic Carrion can be killed permanently. The party must return to the mansion and fight against him to free Thrumbo and his friends once and for all. After killing Mystic Carrion, Thrumbo and his three friends move in the mansion. Thrumbo picks up where Carrion left off as a medium and merchant, selling the same items as his former master.
 
-Finally, the party can read the [Acquisitions Record](https://bg3.wiki/wiki/Acquisitions_Record) and take the [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation) from the Gilded Chest at the back of the room to progress [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist).
+Finally, the party can read the [Acquisitions Record](../items/books/acquisitions-record.md) and take the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) from the Gilded Chest at the back of the room to progress [Free the Artist](free-the-artist.md).
 
 ## Quest Rewards
 
-- [Crypt Lord Ring](https://bg3.wiki/wiki/Crypt_Lord_Ring) - Given by [Thrumbo](https://bg3.wiki/wiki/Thrumbo) if he was sided with.
-- [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation) - Either given by [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) if he was sided with, or found in the Gilded Chest in the back of the room if he was killed.
+- [Crypt Lord Ring](../equipment/rings/crypt-lord-ring.md) - Given by [Thrumbo](../creatures/thrumbo.md) if he was sided with.
+- [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) - Either given by [Mystic Carrion](../creatures/mystic-carrion.md) if he was sided with, or found in the Gilded Chest in the back of the room if he was killed.
 
 If Mystic Carrion is killed, he drops:
 
-- [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper)
-- [Hood of the Weave](https://bg3.wiki/wiki/Hood_of_the_Weave)
-- [Staff of Cherished Necromancy](https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy)
-- [Veil of the Morning](https://bg3.wiki/wiki/Veil_of_the_Morning)
+- [Armour of the Sporekeeper](../equipment/armour/armour-of-the-sporekeeper.md)
+- [Hood of the Weave](../equipment/headwear/hood-of-the-weave.md)
+- [Staff of Cherished Necromancy](../equipment/weapons/staff-of-cherished-necromancy.md)
+- [Veil of the Morning](../equipment/armour/veil-of-the-morning.md)
 - **Rusty Key**, used to unlock the Gilded Chest in the back of the room
 
 ## Notes
 
-- As of [4.1.1.3686210](https://bg3.wiki/wiki/Patch_notes) if having found Thrumbo through exploring before ever meeting Carrion and try a second conversation, Carrion assumes you are hostile and attacks. During the first conversation either immediately trade with him using the icon in the bottom left or ask to trade and do not ask about the job. The trade option ends the conversation and he assumes you accepted the quest.
+- As of [4.1.1.3686210](../meta/patch-notes.md) if having found Thrumbo through exploring before ever meeting Carrion and try a second conversation, Carrion assumes you are hostile and attacks. During the first conversation either immediately trade with him using the icon in the bottom left or ask to trade and do not ask about the job. The trade option ends the conversation and he assumes you accepted the quest.
 
 ## Bugs
 

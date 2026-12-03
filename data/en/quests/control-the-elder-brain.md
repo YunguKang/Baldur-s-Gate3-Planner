@@ -15,7 +15,7 @@ wiki_categories:
 
 # Control the Elder Brain
 
-**Control the Elder Brain** is a sub-quest of the [quest](https://bg3.wiki/wiki/Quest) [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3.
+**Control the Elder Brain** is a sub-quest of the [quest](quests.md) [Confront the Elder Brain](confront-the-elder-brain.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3.
 
 ## Objectives
 
@@ -30,9 +30,9 @@ Quest Complete
 
 ## Walkthrough
 
-During Act Three, the party members briefly ponder what they will do with the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) once it is confronted. This occurs during a camp event. Any decisions chosen do not lock in the choice from the party.
+During Act Three, the party members briefly ponder what they will do with the [Elder Brain](../creatures/elder-brain.md) once it is confronted. This occurs during a camp event. Any decisions chosen do not lock in the choice from the party.
 
-The true choice on what to do with the Elder Brain occurs at the very end of [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain). Once the Elder Brain, now a [Netherbrain](https://bg3.wiki/wiki/Netherbrain), is defeated using Karsus' Compulsion, a cutscene plays where the illithid in the party readies the [Netherstones](https://bg3.wiki/wiki/Netherstone) to destroy the Brain. The player character can decide to betray them and dominate the brain, rule by their side (if the illithid holding the Netherstones is the Emperor), or command them to destroy the brain. The following options all lead to an ending where the player character dominates the brain:
+The true choice on what to do with the Elder Brain occurs at the very end of [Confront the Elder Brain](confront-the-elder-brain.md). Once the Elder Brain, now a [Netherbrain](../creatures/the-netherbrain.md), is defeated using Karsus' Compulsion, a cutscene plays where the illithid in the party readies the [Netherstones](https://bg3.wiki/wiki/Netherstone) to destroy the Brain. The player character can decide to betray them and dominate the brain, rule by their side (if the illithid holding the Netherstones is the Emperor), or command them to destroy the brain. The following options all lead to an ending where the player character dominates the brain:
 
 [1]
 
@@ -60,7 +60,7 @@ Dark Urge characters get different options depending on whether or not they embr
 - Claim the Absolute in the name of Bhaal. Kill Orpheus.
 - Claim the Absolute in the name of Bhaal. Betray Karlach. *(if Karlach was transformed into an illithid)*
 
-If choosing one of the options to become the Absolute, the illithid party member is stabbed to death, and the brain is controlled by the player character as the new Absolute. All the tadpoled companions (aside from [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant) [Astarion](https://bg3.wiki/wiki/Astarion) or [Minthara](https://bg3.wiki/wiki/Minthara)) remain as thralls, their free will now gone.
+If choosing one of the options to become the Absolute, the illithid party member is stabbed to death, and the brain is controlled by the player character as the new Absolute. All the tadpoled companions (aside from [Vampire Ascendant](../features/passive/vampire-ascendant.md) [Astarion](../creatures/astarion.md) or [Minthara](../creatures/minthara.md)) remain as thralls, their free will now gone.
 
 ## Achievements
 

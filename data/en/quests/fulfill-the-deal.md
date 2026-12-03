@@ -14,7 +14,7 @@ wiki_categories:
 
 # Fulfill the Deal
 
-**Fulfill the Deal** is a sub-quest of the [quest](https://bg3.wiki/wiki/Quest) [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3.
+**Fulfill the Deal** is a sub-quest of the [quest](quests.md) [Deal with the Devil](deal-with-the-devil.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3.
 
 ## Objectives
 
@@ -31,19 +31,19 @@ Quest Complete
 
 ### Sharess' Caress
 
-[Mamzell Amira](https://bg3.wiki/wiki/Amira) can be encountered on the ground floor of Sharess' Caress by the front entrance. When asked what she has to offer, Amira mentions that a devil is in residence [Raphael](https://bg3.wiki/wiki/Raphael). At the bar, [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame) can be met, informing the party that Raphael wishes to speak with them.
+[Mamzell Amira](../creatures/amira.md) can be encountered on the ground floor of Sharess' Caress by the front entrance. When asked what she has to offer, Amira mentions that a devil is in residence [Raphael](../creatures/raphael.md). At the bar, [Korrilla](../creatures/korrilla-hearthflame.md) can be met, informing the party that Raphael wishes to speak with them.
 
-At the top floor [Raphael](https://bg3.wiki/wiki/Raphael) can be found in a room labelled the [Devil's Den](https://bg3.wiki/wiki/Devil%27s_Den). If [Kith'rak Voss](https://bg3.wiki/wiki/Voss) is alive, he is trying to make a deal with Raphael, but Raphael sends him away. He does, however, have a proposition for the party. Raphael is in possession of the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) which can break the cage that holds [Orpheus](https://bg3.wiki/wiki/Orpheus). In return, he wants the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus), which is being used to control the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain).
+At the top floor [Raphael](../creatures/raphael.md) can be found in a room labelled the [Devil's Den](../locations/devils-den.md). If [Kith'rak Voss](../creatures/voss.md) is alive, he is trying to make a deal with Raphael, but Raphael sends him away. He does, however, have a proposition for the party. Raphael is in possession of the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) which can break the cage that holds [Orpheus](../creatures/orpheus.md). In return, he wants the [Crown of Karsus](../items/other/crown-of-karsus.md), which is being used to control the [Elder Brain](../creatures/the-netherbrain.md).
 
-Raphael's proposal can be rejected or accepted. If rejected, he states that he will remain at Sharess' Caress for some time in case they change their mind. If accepted, he creates a [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract) and the party instantly feels a pang of regret, starting [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal).
+Raphael's proposal can be rejected or accepted. If rejected, he states that he will remain at Sharess' Caress for some time in case they change their mind. If accepted, he creates a [Soul-Sworn Contract](../world/soul-sworn-contract.md) and the party instantly feels a pang of regret, starting [Escape the Deal](escape-the-deal.md).
 
 ### Being forced to fulfill the deal
 
-If the party does not obtain the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer), either through making a deal with Raphael or stealing it from the House of Hope, then party's hand can be forced to fullfil Rapheal's deal. This occurs during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain). After the initial confrontation, the [Emperor](https://bg3.wiki/wiki/The_Emperor) steps in to protect the party from the [Netherbrain](https://bg3.wiki/wiki/Netherbrain) and shelters them in the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane). During this time, the Emperor states that only an illithid can hope to take down the Netherbrain in its current form and that the illithid must consume the power of Prince [Orpheus](https://bg3.wiki/wiki/Orpheus) in order to succeed. As an illithid, the Emperor says he can do this, and asks the [Netherstones](https://bg3.wiki/wiki/Netherstone) be relinquished to him.
+If the party does not obtain the [Orphic Hammer](../equipment/weapons/orphic-hammer.md), either through making a deal with Raphael or stealing it from the House of Hope, then party's hand can be forced to fullfil Rapheal's deal. This occurs during [Confront the Elder Brain](confront-the-elder-brain.md). After the initial confrontation, the [Emperor](../creatures/the-emperor.md) steps in to protect the party from the [Netherbrain](../creatures/the-netherbrain.md) and shelters them in the [Astral Plane](../locations/astral-plane.md). During this time, the Emperor states that only an illithid can hope to take down the Netherbrain in its current form and that the illithid must consume the power of Prince [Orpheus](../creatures/orpheus.md) in order to succeed. As an illithid, the Emperor says he can do this, and asks the [Netherstones](https://bg3.wiki/wiki/Netherstone) be relinquished to him.
 
 If choosing to say *"I don't believe a word you just said."* and then *"I will never trust you."*, then the Emperor becomes enraged and states that he has no other choice but to reassimilate into the Netherbrain. He leaves the party in the Astral Realm, with seemingly no options left to defeat the brain.
 
-In this case, Raphael appears within the Astral Prism. Now the party must sign a contract for the Orphic Hammer in exchange for the Crown of Karsus. Refusing to sign turns the party members into mind flayers who are then assimilated into the Netherbrain, causing a [Game Over](https://bg3.wiki/wiki/Game_Over_screens).
+In this case, Raphael appears within the Astral Prism. Now the party must sign a contract for the Orphic Hammer in exchange for the Crown of Karsus. Refusing to sign turns the party members into mind flayers who are then assimilated into the Netherbrain, causing a [Game Over](../core-rules/game-over-screens.md).
 
 ### After defeating the Netherbrain
 

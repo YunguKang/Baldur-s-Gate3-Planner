@@ -14,7 +14,7 @@ wiki_categories:
 
 # Aid the Underduke
 
-**Aid the Underduke** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Farlin](https://bg3.wiki/wiki/Farlin) in [Rivington](https://bg3.wiki/wiki/Rivington) or by visiting [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) and listening to [Earspoon](https://bg3.wiki/wiki/Earspoon) and [Borgus Elamin](https://bg3.wiki/wiki/Borgus_Elamin).
+**Aid the Underduke** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Farlin](../creatures/farlin.md) in [Rivington](../locations/rivington.md) or by visiting [Sharess' Caress](../locations/sharess-caress.md) and listening to [Earspoon](../creatures/earspoon.md) and [Borgus Elamin](../creatures/borgus-elamin.md).
 
 ## Objectives
 
@@ -93,19 +93,19 @@ Quest Complete
 
 ### The Guild and the Stone Lord
 
-The party can learn of the conflict between the [Stone Lord](https://bg3.wiki/wiki/Minsc) and the [Guild](https://bg3.wiki/wiki/Guild) in two places in [Rivington](https://bg3.wiki/wiki/Rivington): on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) and in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress).
+The party can learn of the conflict between the [Stone Lord](../creatures/minsc.md) and the [Guild](../lore/the-guild.md) in two places in [Rivington](../locations/rivington.md): on the [Western Beach](../locations/western-beach.md) and in [Sharess' Caress](../locations/sharess-caress.md).
 
 #### Rivington Beach
 
-On the Western Beach near Rivington, west of the South Span Checkpoint, the party can encounter members of the [Guild](https://bg3.wiki/wiki/Guild) led by [Farlin](https://bg3.wiki/wiki/Farlin), fighting a band of thugs serving the Stone Lord lead by [Cairos](https://bg3.wiki/wiki/Ca%C3%AFros) at X: -220 Y: 94.
+On the Western Beach near Rivington, west of the South Span Checkpoint, the party can encounter members of the [Guild](../lore/the-guild.md) led by [Farlin](../creatures/farlin.md), fighting a band of thugs serving the Stone Lord lead by [Cairos](../creatures/cairos.md) at X: -220 Y: 94.
 
-Standing back and watching or choosing a neutral path, results in supporting the Guild. As a [Bard](https://bg3.wiki/wiki/Bard), suggesting that the conflict be resolved by a round of flyting causes both sides to become hostile. If the members of the Guild are aided and survive, Farlin gives a reward of 674 gold afterwards. Additionally, one [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) can be found atop a barrel at X: -225 Y: 107 and two more can be found on the ship at X: -214 Y: 131.
+Standing back and watching or choosing a neutral path, results in supporting the Guild. As a [Bard](../classes/bard.md), suggesting that the conflict be resolved by a round of flyting causes both sides to become hostile. If the members of the Guild are aided and survive, Farlin gives a reward of 674 gold afterwards. Additionally, one [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md) can be found atop a barrel at X: -225 Y: 107 and two more can be found on the ship at X: -214 Y: 131.
 
 Overall, the choice of which side to join does not impact the later stages of this quest.
 
 #### Sharess' Caress
 
-Within Sharess' Caress, there are two men drinking on the ground floor, [Earspoon](https://bg3.wiki/wiki/Earspoon) and [Borgus Elamin](https://bg3.wiki/wiki/Borgus_Elamin) at X: 30 Y: 87. They are speaking about [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene). The party can either listen in (DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)) or state "Talking about Nine-Fingers? I've got business with her." (DC 10 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check)) The men talk a little more about the Guild's affairs, before questioning why the party members are still there:
+Within Sharess' Caress, there are two men drinking on the ground floor, [Earspoon](../creatures/earspoon.md) and [Borgus Elamin](../creatures/borgus-elamin.md) at X: 30 Y: 87. They are speaking about [Nine-Fingers Keene](../creatures/nine-fingers-keene.md). The party can either listen in (DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md)) or state "Talking about Nine-Fingers? I've got business with her." (DC 10 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)) The men talk a little more about the Guild's affairs, before questioning why the party members are still there:
 
 [1]
 
@@ -117,15 +117,15 @@ Within Sharess' Caress, there are two men drinking on the ground floor, [Earspoo
 - [DETECT THOUGHTS] [WISDOM] *Read the dwarf's mind.*
   - I need to talk to Nine-Fingers about Zenovia.
 
-If one check is passed, they refer the party to the [Guildhall](https://bg3.wiki/wiki/Guildhall), stating "Lower City. Basilisk Gate. Guildhall."
+If one check is passed, they refer the party to the [Guildhall](../locations/guildhall.md), stating "Lower City. Basilisk Gate. Guildhall."
 
 ### Entering the Guildhall
 
 There are several paths to the Guildhall.
 
-One route is to use the manhole at X: 127 Y: -30 in the alley north of the Basilisk Gate waypoint and smash through the western wall at X: 38 Y: 784. Following the path west leads to a locked door (DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) to the Guildhall.
+One route is to use the manhole at X: 127 Y: -30 in the alley north of the Basilisk Gate waypoint and smash through the western wall at X: 38 Y: 784. Following the path west leads to a locked door (DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) to the Guildhall.
 
-Alternatively, above ground, there is an alley at X: 57 Y: -101 guarded by [Tusgront](https://bg3.wiki/wiki/Tusgront) and several other Guild members. The party can attempt to enter the Guildhall by passing an ability check:
+Alternatively, above ground, there is an alley at X: 57 Y: -101 guarded by [Tusgront](../creatures/tusgront.md) and several other Guild members. The party can attempt to enter the Guildhall by passing an ability check:
 
 [2]
 
@@ -140,7 +140,7 @@ Alternatively, above ground, there is an alley at X: 57 Y: -101 guarded by [Tusg
 
 If Farlin is aided in Rivington, Tusgront instead instantly recognizes the party as allies of the Guild and allows them to enter.
 
-If a passive DC 7 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) check to notice the ring he is wearing was successful, the party can make a History check to recall the ring's meaning:
+If a passive DC 7 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) check to notice the ring he is wearing was successful, the party can make a History check to recall the ring's meaning:
 
 [2]
 
@@ -158,27 +158,27 @@ This unlocks several more options to pass Tusgront:
 - [BARBARIAN] [INTIMIDATION] I'm Nine Fingers new muscle. Let me pass, or I'l show you why I was hired. (DC 15)
 - Careful, that's the High Harper Jaheira you're speaking to. *(if Jaheira present)*
 
-Keene is in her office, initially discussing with Uktar the Guild's business. She can talk to the party about current affairs, notably, of her and her Guild searching for [Minsc of Rashemen](https://bg3.wiki/wiki/Minsc), who is going by the new title of the Stone Lord. He now works for the Absolute and is decimating the members of the Guild. However, the quest can only be progressed if Jaheira is present. In this case, Keene is well aware of the Harper's entrance into her territory. Otherwise, she asks the player character to bring Jaheira to her.
+Keene is in her office, initially discussing with Uktar the Guild's business. She can talk to the party about current affairs, notably, of her and her Guild searching for [Minsc of Rashemen](../creatures/minsc.md), who is going by the new title of the Stone Lord. He now works for the Absolute and is decimating the members of the Guild. However, the quest can only be progressed if Jaheira is present. In this case, Keene is well aware of the Harper's entrance into her territory. Otherwise, she asks the player character to bring Jaheira to her.
 
 Once Jaheira is present, Nine-Fingers informs the party that she intends to take the Stone Lord down, but she refuses to let the party confront Minsc themselves. However, there are plenty of other Guild members with loose lips. Also, reading the letter on a cabinet near Nine-Fingers' bed can progress the quest.
 
 ### Nine Fingers Keene's Plans
 
-- [Uktar](https://bg3.wiki/wiki/Uktar) at X: -30 Y: 754 reveals the plan if "The Quicker I deal with the Stone Lord, the quicker Nine-Fingers gets back to business" is selected
-- [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog) at X: -14 Y: 740 drunkenly gives away the information, if Jaheira is in the party or if his companion is properly persuaded.
-- [From the Desk of Rakath Glitterbeard, Head Banker](https://bg3.wiki/wiki/From_the_Desk_of_Rakath_Glitterbeard,_Head_Banker) in Keene's room at X: -37 Y: 763 can be read, which gives away her plans.
+- [Uktar](../creatures/uktar.md) at X: -30 Y: 754 reveals the plan if "The Quicker I deal with the Stone Lord, the quicker Nine-Fingers gets back to business" is selected
+- [Tut Thistlebog](../creatures/tut-thistlebog.md) at X: -14 Y: 740 drunkenly gives away the information, if Jaheira is in the party or if his companion is properly persuaded.
+- [From the Desk of Rakath Glitterbeard, Head Banker](../items/books/from-the-desk-of-rakath-glitterbeard-head-banker.md) in Keene's room at X: -37 Y: 763 can be read, which gives away her plans.
 
-The Guild intends to ambush Minsc at the [Counting House](https://bg3.wiki/wiki/Counting_House).
+The Guild intends to ambush Minsc at the [Counting House](../locations/the-counting-house.md).
 
 ### Entering the Counting House
 
-The Counting House is one of the most heavily secured banks in Baldur's Gate and a challenge to infiltrate. Several characters in the building hint that something unusual is happening and causing a service backlog that day. The party can speak to the Head Clerk [Bloris Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney) at X: -103 Y: -179 and, make him through a combination of dialogue options, [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) and Insight checks reveal that the Head Banker, [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard) has taken the Stone Lord into the vaults under highly irregular circumstances. Passing a Persuasion, Intimidation, or Deception convinces Meadhoney to write the party a bank pass. If [Jaheira](https://bg3.wiki/wiki/Jaheira) is present she automatically handles dialogue up to the ability checks and lowers the DC needed to pass.
+The Counting House is one of the most heavily secured banks in Baldur's Gate and a challenge to infiltrate. Several characters in the building hint that something unusual is happening and causing a service backlog that day. The party can speak to the Head Clerk [Bloris Meadhoney](../creatures/bloris-meadhoney.md) at X: -103 Y: -179 and, make him through a combination of dialogue options, [Detect Thoughts](../spells/level-2/detect-thoughts.md) and Insight checks reveal that the Head Banker, [Rakath Glitterbeard](../creatures/rakath-glitterbeard.md) has taken the Stone Lord into the vaults under highly irregular circumstances. Passing a Persuasion, Intimidation, or Deception convinces Meadhoney to write the party a bank pass. If [Jaheira](../creatures/jaheira.md) is present she automatically handles dialogue up to the ability checks and lowers the DC needed to pass.
 
-Both the bank pass and the code to get further into the vault can be pilfered by sneaking upstairs. The bank pass sits on a side table in the corner of the first room on the left at X: -103 Y: -185. In the second room the party can find the book [Flintdigger's Abridged Dwarven History](https://bg3.wiki/wiki/Flintdigger%27s_Abridged_Dwarven_History) at X: -93 Y: -181. A sneaky rogue can attempt to sneak past the guards, or there is a pipe that connects the two rooms that a wildshaped druid can pass through.
+Both the bank pass and the code to get further into the vault can be pilfered by sneaking upstairs. The bank pass sits on a side table in the corner of the first room on the left at X: -103 Y: -185. In the second room the party can find the book [Flintdigger's Abridged Dwarven History](../items/books/flintdiggers-abridged-dwarven-history.md) at X: -93 Y: -181. A sneaky rogue can attempt to sneak past the guards, or there is a pipe that connects the two rooms that a wildshaped druid can pass through.
 
-After gaining a bank pass, the party can present it to Cashguard [Captain Faril](https://bg3.wiki/wiki/Faril) who is guarding the way forward near Meadhoney. Down the stairs and to the east is another checkpoint, easily passed with the bank pass. There are a number of traps that are automatically disabled if showing a proper pass. Moving forward, the party can enter the vaults.
+After gaining a bank pass, the party can present it to Cashguard [Captain Faril](../creatures/faril.md) who is guarding the way forward near Meadhoney. Down the stairs and to the east is another checkpoint, easily passed with the bank pass. There are a number of traps that are automatically disabled if showing a proper pass. Moving forward, the party can enter the vaults.
 
-Once inside the vaults, the deepest area of the room is straight ahead. However, the door is locked and can be opened by a code. Entering the passcode to open the door by walking over four of the nine pressure plates in a correct order. Reading [Flintdigger's Abridged Dwarven History](https://bg3.wiki/wiki/Flintdigger%27s_Abridged_Dwarven_History) (in the Head Banker's office on the top floor, at X: -93 Y: -181) hints at the password being 1-3-5-6. There is a set of nine keys. By stepping on the correct four keys one at a time, the party can move forward. These keys are the top left, top right, the center key, and the middle right key. Alternatively, the code can be bypassed by creating an electrified water surface directly in front of the vault door, which causes it to open. This can be accomplished by using [Create Water](https://bg3.wiki/wiki/Create_Water) or throwing [Water](https://bg3.wiki/wiki/Water) on the floor, then dealing [Lightning](https://bg3.wiki/wiki/Lightning) damage on the wet surface. The door can also be [lockpicked](https://bg3.wiki/wiki/Thieves%27_Tools) with a critical success.
+Once inside the vaults, the deepest area of the room is straight ahead. However, the door is locked and can be opened by a code. Entering the passcode to open the door by walking over four of the nine pressure plates in a correct order. Reading [Flintdigger's Abridged Dwarven History](../items/books/flintdiggers-abridged-dwarven-history.md) (in the Head Banker's office on the top floor, at X: -93 Y: -181) hints at the password being 1-3-5-6. There is a set of nine keys. By stepping on the correct four keys one at a time, the party can move forward. These keys are the top left, top right, the center key, and the middle right key. Alternatively, the code can be bypassed by creating an electrified water surface directly in front of the vault door, which causes it to open. This can be accomplished by using [Create Water](../spells/level-1/create-water.md) or throwing [Water](../items/other/water.md) on the floor, then dealing [Lightning](../core-rules/damage-types/lightning.md) damage on the wet surface. The door can also be [lockpicked](../items/consumables/thieves-tools.md) with a critical success.
 
 If moving forward, the party can finally see Minsc in the flesh. Unfortunately, he disappears before he can be confronted. A group of Bhaalists attack the party as a parting gift. Once the Bhaalists have been defeated, the party must search for clues on where Minsc went. Approach the large vault at the end of the room at X: -691 Y: 873, which was completely smashed by Minsc, and a successful perception check shows mud from the sewers.
 
@@ -186,46 +186,46 @@ If moving forward, the party can finally see Minsc in the flesh. Unfortunately, 
 
 There are two possible ways to find Minsc: belowground and aboveground.
 
-Belowground, Minsc can be found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern). The party must jump the pipes above the caustic water at X: -186 Y: 883 and defeat the Bhaalists guarding the area. Going north, there is an area with a Sluice Valve, which is stuck. It can be unstuck with a successful athletic check and open up the door. Otherwise, it is necessary to interact with the temperature valve and the water level valve, timing it properly to open the door. The water level valve must be hit first, then after five seconds the temperature valve must be hit, too. That should open the door. Then, the party must walk through the sluice tunnel to find Minsc.
+Belowground, Minsc can be found in the [Abandoned Cistern](../locations/abandoned-cistern.md). The party must jump the pipes above the caustic water at X: -186 Y: 883 and defeat the Bhaalists guarding the area. Going north, there is an area with a Sluice Valve, which is stuck. It can be unstuck with a successful athletic check and open up the door. Otherwise, it is necessary to interact with the temperature valve and the water level valve, timing it properly to open the door. The water level valve must be hit first, then after five seconds the temperature valve must be hit, too. That should open the door. Then, the party must walk through the sluice tunnel to find Minsc.
 
-Aboveground, there is a garden area north of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) with a door which says "Keep Out." The party has to enter it. There are two pressure plates on the east and west walls of the room. A party member must step on each of them at the same time to enter a secret area. It is also possible to place boxes on the switches instead. Once the door is open, there is a Blast Mine right through the doorway (DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to spot it and DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to disarm it). In this room there is an ornate hatch that leads to the area Minsc is.
+Aboveground, there is a garden area north of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) with a door which says "Keep Out." The party has to enter it. There are two pressure plates on the east and west walls of the room. A party member must step on each of them at the same time to enter a secret area. It is also possible to place boxes on the switches instead. Once the door is open, there is a Blast Mine right through the doorway (DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to spot it and DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm it). In this room there is an ornate hatch that leads to the area Minsc is.
 
 ### Facing Minsc
 
-Once getting close to Minsc, a cutscene plays, showing [Minsc](https://bg3.wiki/wiki/Minsc) and a [Jaheira doppelganger](https://bg3.wiki/wiki/Jaheira_(doppelganger)) giving gold to a Zhentarim agent - either [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) or [Boss Friol](https://bg3.wiki/wiki/Friol), if Roah is dead. After finding Minsc again, he does not see reason, as his tadpole is controlling him. He immediately attacks the party, along with a number of doppelgangers and cultists. Meanwhile, Roah (or Friol) immediately flees to take on the Guildhall. The party must defeat the cultists and knock out Minsc using non-lethal attacks. Once all enemies have been defeated, he rises up and panics at the loss of a doppelganger, who had transformed into Jaheira to control him.
+Once getting close to Minsc, a cutscene plays, showing [Minsc](../creatures/minsc.md) and a [Jaheira doppelganger](../creatures/jaheira-doppelganger.md) giving gold to a Zhentarim agent - either [Roah Moonglow](../creatures/roah-moonglow.md) or [Boss Friol](../creatures/friol.md), if Roah is dead. After finding Minsc again, he does not see reason, as his tadpole is controlling him. He immediately attacks the party, along with a number of doppelgangers and cultists. Meanwhile, Roah (or Friol) immediately flees to take on the Guildhall. The party must defeat the cultists and knock out Minsc using non-lethal attacks. Once all enemies have been defeated, he rises up and panics at the loss of a doppelganger, who had transformed into Jaheira to control him.
 
-[The Emperor](https://bg3.wiki/wiki/The_Emperor) initially refuses to bring Minsc under his protection, stating that he is too unpredictable to help. However, he can be convinced to bring him under his protection. Jaheira must have been recruited before to protect Minsc. If Jaheira went alone or if she dies, then Minsc cannot be recruited.
+[The Emperor](../creatures/the-emperor.md) initially refuses to bring Minsc under his protection, stating that he is too unpredictable to help. However, he can be convinced to bring him under his protection. Jaheira must have been recruited before to protect Minsc. If Jaheira went alone or if she dies, then Minsc cannot be recruited.
 
-If Minsc is successfully freed from the Absolute's control, then he runs off to find his friend [Boo](https://bg3.wiki/wiki/Boo) by smashing into several walls. If Minsc dies, Boo spawns next to him although he cannot be interacted with.
+If Minsc is successfully freed from the Absolute's control, then he runs off to find his friend [Boo](../creatures/boo.md) by smashing into several walls. If Minsc dies, Boo spawns next to him although he cannot be interacted with.
 
 ### Returning to the Guildhall
 
 If they survived the previous battle, Roah (or Friol) approach the party upon returning to the Guildhall. If Roah (or Friol) or Minsc died in the previous battle, then the Zhentarim are automatically hostile and attack the party and the Guild. Otherwise, they propose an alliance - the Zhentarim are prepared to take down the Guild and reign as the new underlords of the city. The party can either accept an alliance with them or attack them and side with the Guild. If the Zhentarim have already been killed, Roah (or Friol) is surprised and cancels the takeover, as there are not enough agents to take over the Guild.
 
-If the supported faction leader survives the ensuing fight, they agree to support the party with every blade they have in the fight against the Absolute. If Roah (or Friol) was sided with, the party can tell her that they intend to take the Guild for themselves, causing another fight. Speaking to [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) as Minsc after the conflict has been resolved in the Guild's favor results in a conversation where it is necessary to convince Minsc not to start a fight.
+If the supported faction leader survives the ensuing fight, they agree to support the party with every blade they have in the fight against the Absolute. If Roah (or Friol) was sided with, the party can tell her that they intend to take the Guild for themselves, causing another fight. Speaking to [Nine-Fingers Keene](../creatures/nine-fingers-keene.md) as Minsc after the conflict has been resolved in the Guild's favor results in a conversation where it is necessary to convince Minsc not to start a fight.
 
 ## Quest Rewards
 
 ### Encounter on the Western Beach
 
-- [Backing the Established Players](https://bg3.wiki/wiki/Noble#Backing_the_Established_Players) ([Noble](https://bg3.wiki/wiki/Noble) background) - for siding with Farlin on the Western Beach
-- [Cleaning up the Scum](https://bg3.wiki/wiki/Haunted_One#Cleaning_up_the_Scum) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for killing both groups on the Western Beach
-- [Easy Pickings](https://bg3.wiki/wiki/Criminal#Easy_Pickings) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for killing both groups on the Western Beach
-- [Stacking the Deck](https://bg3.wiki/wiki/Criminal#Stacking_the_Deck) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for siding with Farlin on the Western Beach
+- [Backing the Established Players](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for siding with Farlin on the Western Beach
+- [Cleaning up the Scum](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for killing both groups on the Western Beach
+- [Easy Pickings](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for killing both groups on the Western Beach
+- [Stacking the Deck](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for siding with Farlin on the Western Beach
 
 ### The Guild supported
 
-- Support of the Guild in the final fight, as allies using the ability [Guildmaster Keene's Fixers](https://bg3.wiki/wiki/Guildmaster_Keene%27s_Fixers) for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [The Wealth of Morality](https://bg3.wiki/wiki/Noble#The_Wealth_of_Morality) ([Noble](https://bg3.wiki/wiki/Noble) background) - for picking either side in the conflict in the Guildhall
-- [Honour Among Thieves](https://bg3.wiki/wiki/Criminal#Honour_Among_Thieves) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for siding with the Guild in the fight in the Guildhall
-- [Woman of Her Word](https://bg3.wiki/wiki/Charlatan#Woman_of_Her_Word) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) - for siding with the Guild in the fight in the Guildhall
+- Support of the Guild in the final fight, as allies using the ability [Guildmaster Keene's Fixers](../features/actions/guildmaster-keenes-fixers.md) for [Gather Your Allies](gather-your-allies-quest.md)
+- [The Wealth of Morality](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for picking either side in the conflict in the Guildhall
+- [Honour Among Thieves](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for siding with the Guild in the fight in the Guildhall
+- [Woman of Her Word](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - for siding with the Guild in the fight in the Guildhall
 
 ### Zhentarim supported
 
-- Support of the Zhentarim in the final fight, as allies using the ability [Black Fist Enforcers](https://bg3.wiki/wiki/Black_Fist_Enforcers) for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [The Wealth of Morality](https://bg3.wiki/wiki/Noble#The_Wealth_of_Morality) ([Noble](https://bg3.wiki/wiki/Noble) background) - for picking either side in the conflict in the Guildhall
-- [It's Just Business](https://bg3.wiki/wiki/Criminal#It's_Just_Business) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for siding with the Zhentarim in the fight in the Guildhall
-- [Winged Serpent of Gold](https://bg3.wiki/wiki/Charlatan#Winged_Serpent_of_Gold) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) - for siding with the Zhentarim in the fight in the Guildhall
+- Support of the Zhentarim in the final fight, as allies using the ability [Black Fist Enforcers](../features/actions/black-fist-enforcers.md) for [Gather Your Allies](gather-your-allies-quest.md)
+- [The Wealth of Morality](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for picking either side in the conflict in the Guildhall
+- [It's Just Business](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for siding with the Zhentarim in the fight in the Guildhall
+- [Winged Serpent of Gold](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - for siding with the Zhentarim in the fight in the Guildhall
 
 ## Notes and references
 

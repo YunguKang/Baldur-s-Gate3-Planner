@@ -14,7 +14,7 @@ wiki_categories:
 
 # Retrieve Omeluum
 
-**Retrieve Omeluum** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It is triggered when talking to [Blurg](https://bg3.wiki/wiki/Blurg) in [The Lodge](https://bg3.wiki/wiki/The_Lodge) or when entering the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne)
+**Retrieve Omeluum** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It is triggered when talking to [Blurg](../creatures/blurg.md) in [The Lodge](../locations/the-lodge.md) or when entering the [Iron Throne](../locations/iron-throne.md)
 
 ## Objectives
 
@@ -42,11 +42,11 @@ Our actions angered the usually placid illithid Omeluum and caused it to attack 
 
 ### Act Three
 
-If [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg) was resolved without [Lady Esther](https://bg3.wiki/wiki/Esther) receiving the [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg), the party can meet [Omeluum's](https://bg3.wiki/wiki/Omeluum) companion [Blurg](https://bg3.wiki/wiki/Blurg) at the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge). Blurg informs the party that they both returned to Baldur's Gate to report to the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) their findings about the party's condition. However, shortly afterwards Omeluum decided to investigate the situation on its own and disappeared. Blurg tells that his friend believed the problem to be connected to the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute). He seems not to be overly concerned with Omeluum's whereabouts, but agrees if the party proposes to track the illithid down.
+If [Steal a Githyanki Egg](steal-a-githyanki-egg.md) was resolved without [Lady Esther](../creatures/esther.md) receiving the [Githyanki Egg](../items/other/githyanki-egg.md), the party can meet [Omeluum's](../creatures/omeluum.md) companion [Blurg](../creatures/blurg.md) at the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge). Blurg informs the party that they both returned to Baldur's Gate to report to the [Society of Brilliance](../lore/society-of-brilliance.md) their findings about the party's condition. However, shortly afterwards Omeluum decided to investigate the situation on its own and disappeared. Blurg tells that his friend believed the problem to be connected to the [Cult of the Absolute](../unsorted/absolute.md). He seems not to be overly concerned with Omeluum's whereabouts, but agrees if the party proposes to track the illithid down.
 
-There are no clear hints as to where to start searching, apart from Blurg's vague assumptions. However, if helping [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin) or the servants of [Umberlee](https://bg3.wiki/wiki/Umberlee) (quests [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) and [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned) respectively), Omeluum connects to the party telepathically upon docking at the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne). It altruistically prompts the party to save [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), who is also held in the underwater prison, and bides the party not to be concerned with its own fate. Nonetheless, it is possible to save the rogue illithid along with Ravengard and some (or all) [Gondian](https://bg3.wiki/wiki/Gond) captives.
+There are no clear hints as to where to start searching, apart from Blurg's vague assumptions. However, if helping [Zanner Toobin](../creatures/zanner-toobin.md) or the servants of [Umberlee](../creatures/umberlee.md) (quests [Save the Gondians](save-the-gondians.md) and [Avenge the Drowned](avenge-the-drowned.md) respectively), Omeluum connects to the party telepathically upon docking at the [Iron Throne](../locations/iron-throne.md). It altruistically prompts the party to save [Duke Ravengard](../creatures/ulder-ravengard.md), who is also held in the underwater prison, and bides the party not to be concerned with its own fate. Nonetheless, it is possible to save the rogue illithid along with Ravengard and some (or all) [Gondian](../creatures/gond.md) captives.
 
-Omeluum is held in a separate cell in the south-west corner of the Iron Throne, restrained to a surgical bed. It will become a temporary companion with the ability to [Teleport to Submersible](https://bg3.wiki/wiki/Teleport_to_Submersible).
+Omeluum is held in a separate cell in the south-west corner of the Iron Throne, restrained to a surgical bed. It will become a temporary companion with the ability to [Teleport to Submersible](../spells/level-5/teleport-to-submersible.md).
 
 Once rescued, Omeluum teleports to the Lodge. Unlike Blurg, it cannot be traded with, although it can be pickpocketed. To finish the quest, the party must speak with the illithid once more. Omeluum then tells the party that the Society of Brilliance will not actively help the party in its further battles, but provides the party with several items selected from the Society's vaults, in gratitude for the party saving it.
 
@@ -54,8 +54,8 @@ Once rescued, Omeluum teleports to the Lodge. Unlike Blurg, it cannot be traded 
 
 Omeluum will hand you a Pouch containing the following items:
 
-- [Fungal Bamboozler](https://bg3.wiki/wiki/Fungal_Bamboozler)
-- [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing)
-- [Scroll of Dimension Door](https://bg3.wiki/wiki/Scroll_of_Dimension_Door)
-- [Scroll of Sunbeam](https://bg3.wiki/wiki/Scroll_of_Sunbeam)
-- [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil)
+- [Fungal Bamboozler](../items/consumables/fungal-bamboozler.md)
+- [Potion of Supreme Healing](../items/consumables/potion-of-supreme-healing.md)
+- [Scroll of Dimension Door](../items/consumables/scroll-of-dimension-door.md)
+- [Scroll of Sunbeam](../items/consumables/scroll-of-sunbeam.md)
+- [Wizardsbane Oil](../items/consumables/wizardsbane-oil.md)

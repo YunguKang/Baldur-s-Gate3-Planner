@@ -14,13 +14,13 @@ wiki_categories:
 
 # Servant of None
 
-**Servant of None** is a personal [quest](https://bg3.wiki/wiki/Quest) for [Karlach's](https://bg3.wiki/wiki/Karlach) origin, immediately starting in the [Prologue](https://bg3.wiki/wiki/Prologue). It has one sub-quest: [Forging a Heart](https://bg3.wiki/wiki/Forging_a_Heart).
+**Servant of None** is a personal [quest](quests.md) for [Karlach's](../creatures/karlach.md) origin, immediately starting in the [Prologue](escape-the-nautiloid.md). It has one sub-quest: [Forging a Heart](forging-a-heart.md).
 
 > “ Ten years ago, I was sold to the archdevil Zariel - she put a hellfire engine in my chest and made me her prize soldier. But I've escaped now - thank you, mind flayers - and I've got a few scores to settle, if this engine doesn't burn me to ash first. I'll need people I can trust. An infernal mechanic. And a serious amount of luck. 
 > But you know what? I'm not worried. 
 > After ten years in the hells, I can take on anything. I've got my chance at freedom, and believe me - I'm going **home**. „
 
-— [Karlach](https://bg3.wiki/wiki/Karlach), introducing herself in the Character Creation Menu
+— [Karlach](../creatures/karlach.md), introducing herself in the Character Creation Menu
 
 ## Objectives
 
@@ -69,6 +69,6 @@ Quest Completed!
 
 ## Playing Karlach as an Origin
 
-Playing as an Origin naturally locks the player out of multiple interaction cutscenes which may occur when playing as any other character (including Custom *Tav* and the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))). Many cutscenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. Most, though, are augmented with Karlach's own feelings and memories, voiced by the [Narrator](https://bg3.wiki/wiki/Narrator) within the dialogue.[*verify*]
+Playing as an Origin naturally locks the player out of multiple interaction cutscenes which may occur when playing as any other character (including Custom *Tav* and the [Dark Urge](../creatures/the-dark-urge-origin.md)). Many cutscenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. Most, though, are augmented with Karlach's own feelings and memories, voiced by the [Narrator](../characters/credits-cast.md) within the dialogue.[*verify*]
 
-As a playable character, Karlach also has several unique cut-scenes connected to her involuntary conscription into [Zariel's](https://bg3.wiki/wiki/Zariel) army and to the problems caused by her hellish contraption's effects on herself and, by extension, those around her.[*verify*]
+As a playable character, Karlach also has several unique cut-scenes connected to her involuntary conscription into [Zariel's](../creatures/zariel.md) army and to the problems caused by her hellish contraption's effects on herself and, by extension, those around her.[*verify*]

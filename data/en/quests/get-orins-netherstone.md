@@ -16,11 +16,11 @@ wiki_categories:
 
 # Get Orin's Netherstone
 
-**Get Orin's Netherstone** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It is started automatically after entering [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) and long resting, or by entering the sewers for the first time.[1]
+**Get Orin's Netherstone** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It is started automatically after entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) and long resting, or by entering the sewers for the first time.[1]
 
 > “ Another Bhaalspawn, buried by our hand. Bhaal should learn better than to send his offspring against us - they might as well be babes, dropped bare-bottom into the Rashemen winter. „
 
-— [Minsc](https://bg3.wiki/wiki/Minsc), reflecting after the quest's completion[2]
+— [Minsc](../creatures/minsc.md), reflecting after the quest's completion[2]
 
 ## Objectives
 
@@ -77,19 +77,19 @@ Quest Complete
 
 ### Orin's Kidnapping
 
-[Orin the Red](https://bg3.wiki/wiki/Orin) kidnaps a party member under various circumstances. One event trigger is long resting after arriving in the [Lower City](https://bg3.wiki/wiki/Lower_City). Orin shapeshifts as the party member she abducts and speaks to the party. Orin only abducts characters who are at camp and not in the current party. If there are no eligible companions at camp (for example if only three party members were recruited at all, or by using a party limit extender mod), [Yenna](https://bg3.wiki/wiki/Yenna) is kidnapped instead. If Orin's kidnapping has not been triggered through a long rest, it can also be triggered in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). In this case, the event is mostly the same for each person - Orin, disguised as the kidnapping victim, appears grievously injured and begs the party to run away, explaining how they were brutally tortured by Orin. Then, Orin reveals herself and the kidnapping plot.
+[Orin the Red](../creatures/orin.md) kidnaps a party member under various circumstances. One event trigger is long resting after arriving in the [Lower City](../locations/lower-city.md). Orin shapeshifts as the party member she abducts and speaks to the party. Orin only abducts characters who are at camp and not in the current party. If there are no eligible companions at camp (for example if only three party members were recruited at all, or by using a party limit extender mod), [Yenna](../creatures/yenna.md) is kidnapped instead. If Orin's kidnapping has not been triggered through a long rest, it can also be triggered in the [Lower City Sewers](../locations/lower-city-sewers.md). In this case, the event is mostly the same for each person - Orin, disguised as the kidnapping victim, appears grievously injured and begs the party to run away, explaining how they were brutally tortured by Orin. Then, Orin reveals herself and the kidnapping plot.
 
-After Orin reveals she has a hostage, she states her demands. [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) bound her blade when the Chosen Three initially came together, making her unable to harm him. For this reason, she needs the party to step in and kill him. After this, she intends to face the party in a battle to the death - winner takes the Netherstones. As long as the party takes him down, she will not harm her captive. This initiates [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin%27s_Victim).
+After Orin reveals she has a hostage, she states her demands. [Enver Gortash](../creatures/enver-gortash.md) bound her blade when the Chosen Three initially came together, making her unable to harm him. For this reason, she needs the party to step in and kill him. After this, she intends to face the party in a battle to the death - winner takes the Netherstones. As long as the party takes him down, she will not harm her captive. This initiates [Rescue Orin's Victim](rescue-orins-victim.md).
 
-If [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash%27s_Netherstone) is completed first, Orin sends a blood to letter to camp titled "Congratulations on the Murder of Gortash." She tells the party, that they must now face the Murder Tribunal and become an unholy assassin of Bhaal, before they can face her. She gives the party a location - [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow%27s_Tombstones) and a password - 'Sicarius.' This starts [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal).
+If [Get Gortash's Netherstone](get-gortashs-netherstone.md) is completed first, Orin sends a blood to letter to camp titled "Congratulations on the Murder of Gortash." She tells the party, that they must now face the Murder Tribunal and become an unholy assassin of Bhaal, before they can face her. She gives the party a location - [Candulhallow's Tombstones](../locations/candulhallows-tombstones.md) and a password - 'Sicarius.' This starts [Impress the Murder Tribunal](impress-the-murder-tribunal.md).
 
-If not pursuing Gortash first, then [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders) (or [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)) must be completed. Finishing the quest also reveals the location and password for the tribunal.
+If not pursuing Gortash first, then [Investigate the Murders](investigate-the-murders.md) (or [Impress the Murder Tribunal](impress-the-murder-tribunal.md)) must be completed. Finishing the quest also reveals the location and password for the tribunal.
 
 ### Candulhallow's Tombstones
 
-Candulhallow's Tombstones is northeast of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) at X: 74 Y: 25. Its entrance can either be lockpicked, or opened by a key if the party successfully stopped the serial killings. The party must move into the back office room and remove the Butterfly on Skull painting at X: 87 Y: 15 to find a button. Pressing the button reveals a secret door. The only way to get past this door is to know the passphrase, Sicarius.
+Candulhallow's Tombstones is northeast of [Elfsong Tavern](../locations/elfsong-tavern.md) at X: 74 Y: 25. Its entrance can either be lockpicked, or opened by a key if the party successfully stopped the serial killings. The party must move into the back office room and remove the Butterfly on Skull painting at X: 87 Y: 15 to find a button. Pressing the button reveals a secret door. The only way to get past this door is to know the passphrase, Sicarius.
 
-Within the basement, there is a sign that says "[Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) this Way." This area is heavily trapped with grease barrels that alight if entering that way. Instead, the party can remain on the brick path on the right and enter the door to the [Murder Tribunal's](https://bg3.wiki/wiki/Murder_Tribunal) antechamber at X: -1302 Y: 519
+Within the basement, there is a sign that says "[Flaming Fists](../lore/flaming-fist.md) this Way." This area is heavily trapped with grease barrels that alight if entering that way. Instead, the party can remain on the brick path on the right and enter the door to the [Murder Tribunal's](../locations/murder-tribunal.md) antechamber at X: -1302 Y: 519
 
 ### Infiltrate the Murder Tribunal
 
@@ -97,7 +97,7 @@ The party must enter the Murder Tribunal Antechamber and speak to That Which Gua
 
 If the party chose not to pursue the serial killer Dolor, then he is at the Tribunal arguing with That Which Guards. That Which Guards states that only one murderer can go forth into the Tribunal. The party can tell Dolor to either go ahead, persuade him to fight against the Tribunal, or fight him to the death.
 
-If not fighting their way through, [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) is encountered, along with the [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), and [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai). The party can ask Sarevok various questions about how he is still alive, his ties to Orin, and about what the Murder Tribunal is.
+If not fighting their way through, [Sarevok Anchev](../creatures/sarevok-anchev.md) is encountered, along with the [Echo of Amelyssan](../creatures/echo-of-amelyssan.md), [Echo of Illasera](../creatures/echo-of-illasera.md), and [Echo of Sendai](../creatures/echo-of-sendai.md). The party can ask Sarevok various questions about how he is still alive, his ties to Orin, and about what the Murder Tribunal is.
 
 Sarevok states that there is no better mirror, in which to see the true nature of a killer than his victim. Thus, he summons the image of one of the murder victims. The spectre cannot speak, as the murderer stole its voice. Thus, the party must speak for it. Sarevok asks how the pitiful creature was slain:
 
@@ -118,24 +118,24 @@ Sarevok states that there is no better mirror, in which to see the true nature o
 - The deed is done - the details don't matter. (begins combat)
 - In combat. Honourably. (begins combat)
 
-If the soul was actually slain by the party, then no deception checks are needed. Choosing the first two options or the last option or failing the Deception checks make Sarevok and the echoes hostile. Otherwise, Sarevok leads the party to the Dread Lord's Abattoir, for the next challenge. Inside the abattoir is the hollyphant investigator, [Valeria](https://bg3.wiki/wiki/Valeria). Sarevok demands Valeria to be killed in order to be baptized as an Unholy Assassin of Bhaal. However the party can turn on Sarevok and attack him and free Valeria.
+If the soul was actually slain by the party, then no deception checks are needed. Choosing the first two options or the last option or failing the Deception checks make Sarevok and the echoes hostile. Otherwise, Sarevok leads the party to the Dread Lord's Abattoir, for the next challenge. Inside the abattoir is the hollyphant investigator, [Valeria](../creatures/valeria.md). Sarevok demands Valeria to be killed in order to be baptized as an Unholy Assassin of Bhaal. However the party can turn on Sarevok and attack him and free Valeria.
 
-An additional scene plays if either Minsc or Jaheira (or both) are in the party during the tribunal. Sarevok instantly recognizes them and accuses them of meddling in his father's affairs. The party can respond by stating they are sacrifices offered up to Bhaal and kill them or side with Jaheira / Minsc and attack the Tribunal or go through an [Intimidation](https://bg3.wiki/wiki/Intimidation) or [Performance](https://bg3.wiki/wiki/Performance) check to force Jaheira / Minsc to kneel before the Tribunal. Doing the latter satisfies Sarevok enough to allow the Tribunal to continue. Killing Jaheira / Minsc will more than satisfy the Tribunal so the questioning about the murdered victims is skipped entirely and Sarevok starts walking to the abattoir.
+An additional scene plays if either Minsc or Jaheira (or both) are in the party during the tribunal. Sarevok instantly recognizes them and accuses them of meddling in his father's affairs. The party can respond by stating they are sacrifices offered up to Bhaal and kill them or side with Jaheira / Minsc and attack the Tribunal or go through an [Intimidation](../core-rules/skills/intimidation.md) or [Performance](../core-rules/skills/performance.md) check to force Jaheira / Minsc to kneel before the Tribunal. Doing the latter satisfies Sarevok enough to allow the Tribunal to continue. Killing Jaheira / Minsc will more than satisfy the Tribunal so the questioning about the murdered victims is skipped entirely and Sarevok starts walking to the abattoir.
 
-The [Map to Bhaal Temple](https://bg3.wiki/wiki/Map_to_Bhaal_Temple) and the [Amulet of Bhaal](https://bg3.wiki/wiki/Amulet_of_Bhaal), which are needed to enter the Temple of Bhaal, can be acquired either as a reward from becoming an Unholy Assassin of Bhaal or looted from [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev).
+The [Map to Bhaal Temple](../items/books/map-to-bhaal-temple.md) and the [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md), which are needed to enter the Temple of Bhaal, can be acquired either as a reward from becoming an Unholy Assassin of Bhaal or looted from [Sarevok Anchev](../creatures/sarevok-anchev.md).
 
-A [Wooden Desk](https://bg3.wiki/wiki/Wooden_Desk) at X: -1239 Y: 531 contains [A page from Sarevok's book](https://bg3.wiki/wiki/A_page_from_Sarevok%27s_book), which if reveals, that Sarevok fathered Orin with his daughter Helena. This adds dialogue options, when talking with Orin and her mother in the Temple of Bhaal.
+A [Wooden Desk](../items/other/wooden-desk.md) at X: -1239 Y: 531 contains [A page from Sarevok's book](../items/books/a-page-from-sarevoks-book.md), which if reveals, that Sarevok fathered Orin with his daughter Helena. This adds dialogue options, when talking with Orin and her mother in the Temple of Bhaal.
 
 ### The Temple of Bhaal
 
-The entrance to the [Temple of Bhaal](https://bg3.wiki/wiki/Bhaal_Temple) is at the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) waypoint. A large stone door is blocking entry. It is immune to lock-picking but the doorway can be unlocked in a few other ways.
+The entrance to the [Temple of Bhaal](../locations/bhaal-temple.md) is at the [Undercity Ruins](../locations/undercity-ruins.md) waypoint. A large stone door is blocking entry. It is immune to lock-picking but the doorway can be unlocked in a few other ways.
 
 - Using a ranged attack on one of the two corpses hanging from the ceiling in the center of the room at X: -142 Y: 934
-- Casting [Knock](https://bg3.wiki/wiki/Knock) on it
-- Becoming an *Unholy Assassin* of [Bhaal](https://bg3.wiki/wiki/Bhaal) via [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- Showing [Amulet of Bhaal](https://bg3.wiki/wiki/Amulet_of_Bhaal)
+- Casting [Knock](../spells/level-2/knock.md) on it
+- Becoming an *Unholy Assassin* of [Bhaal](../creatures/bhaal.md) via [Impress the Murder Tribunal](impress-the-murder-tribunal.md)
+- Showing [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md)
 
-There is a long, winding path east to get to the Temple proper. Close to the entrance, an ambush of several unholy assassins occurs, detectable through a [Perception](https://bg3.wiki/wiki/Perception) check.
+There is a long, winding path east to get to the Temple proper. Close to the entrance, an ambush of several unholy assassins occurs, detectable through a [Perception](../core-rules/skills/perception.md) check.
 
 Once the door to the Temple is reached at X: 2 Y: 1006, the Amulet of Bhaal is necessary. The party must place the amulet against the door to gain entry. Orin can be found deep into the Temple.
 
@@ -143,9 +143,9 @@ Once the door to the Temple is reached at X: 2 Y: 1006, the Amulet of Bhaal is n
 
 The Chosen's Room at X: 96 Y: 991 is down the stairs behind Orin (opposite the Temple’s entrance). It can be reached through a tunnel on the northern path or stealth means such as invisibility.
 
-The room contains the corpse of Orin’s mother [Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev).[4] If [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) is used on Helena's corpse, additional dialogue check options can be made available when confronting Orin at the altar. To accomplish this, either of the *Who -* questions must be asked, followed by *Why did you try to kill your own daughter* and then *Did Orin know that Sarevok ordered you to kill her?*. Passing these new checks causes a conflict in Orin, resulting in her Slayer transformation being forced on her by Bhaal instead of her choosing to activate it.
+The room contains the corpse of Orin’s mother [Helena Anchev](../creatures/helena-anchev.md).[4] If [Speak with Dead](../spells/level-3/speak-with-dead.md) is used on Helena's corpse, additional dialogue check options can be made available when confronting Orin at the altar. To accomplish this, either of the *Who -* questions must be asked, followed by *Why did you try to kill your own daughter* and then *Did Orin know that Sarevok ordered you to kill her?*. Passing these new checks causes a conflict in Orin, resulting in her Slayer transformation being forced on her by Bhaal instead of her choosing to activate it.
 
-If an [Origin](https://bg3.wiki/wiki/Origin) other than the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) is chosen, then a dead white dragonborn labeled [Fallen Bhaalspawn](https://bg3.wiki/wiki/Fallen_Bhaalspawn) can be found lying on the ground.
+If an [Origin](../character-creation/origins.md) other than the [Dark Urge](../creatures/the-dark-urge-origin.md) is chosen, then a dead white dragonborn labeled [Fallen Bhaalspawn](../creatures/fallen-bhaalspawn.md) can be found lying on the ground.
 
 ### Confronting Orin
 
@@ -167,18 +167,18 @@ Orin's victim is shackled to an altar, which Orin holds the key to. Orin welcome
 
 If any check is failed or a non-check option is chosen, Orin kills the victim on the altar and then transforms into her Slayer form (a level 12 monstrosity) and initiates combat.
 
-If any check is passed, Orin still transforms and initiates [combat](https://bg3.wiki/wiki/Orin/Combat), but ignores the living victim and faces the party. The altar can be lockpicked during combat with a DC 25 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), freeing the victim and allowing them to fight alongside the party. Otherwise, the victim can be freed by looting the [Altar Key](https://bg3.wiki/wiki/Altar_Key) from Orin's remains; after which they thank the party and return to camp.
+If any check is passed, Orin still transforms and initiates [combat](../creatures/orin-combat.md), but ignores the living victim and faces the party. The altar can be lockpicked during combat with a DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), freeing the victim and allowing them to fight alongside the party. Otherwise, the victim can be freed by looting the [Altar Key](../items/other/altar-key.md) from Orin's remains; after which they thank the party and return to camp.
 
-Once the battle is completed, Orin is reduced to a lootable ‘gore pile’ and a cutscene shows the player character retrieving her dagger with the [Orin's Netherstone](https://bg3.wiki/wiki/Orin%27s_Netherstone) in it.
+Once the battle is completed, Orin is reduced to a lootable ‘gore pile’ and a cutscene shows the player character retrieving her dagger with the [Orin's Netherstone](../items/other/orins-netherstone.md) in it.
 
 ## Quest rewards
 
-- [Crimson Mischief](https://bg3.wiki/wiki/Crimson_Mischief)
-- [Mutilated Carapace](https://bg3.wiki/wiki/Mutilated_Carapace)
-- [Netherstone-Pommelled Bloodthirst](https://bg3.wiki/wiki/Bloodthirst) – separates on pick-up into:
-  - [Bloodthirst](https://bg3.wiki/wiki/Bloodthirst)
-  - [Orin's Netherstone](https://bg3.wiki/wiki/Orin%27s_Netherstone)
-- [Ring of Murderous Opportunity](https://bg3.wiki/wiki/Ring_of_Murderous_Opportunity)
+- [Crimson Mischief](../equipment/weapons/crimson-mischief.md)
+- [Mutilated Carapace](../equipment/armour/mutilated-carapace.md)
+- [Netherstone-Pommelled Bloodthirst](../equipment/weapons/bloodthirst.md) – separates on pick-up into:
+  - [Bloodthirst](../equipment/weapons/bloodthirst.md)
+  - [Orin's Netherstone](../items/other/orins-netherstone.md)
+- [Ring of Murderous Opportunity](../equipment/rings/ring-of-murderous-opportunity.md)
 
 ## Achievements
 

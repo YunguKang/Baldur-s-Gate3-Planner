@@ -16,7 +16,7 @@ wiki_categories:
 
 # Save the Grymforge Gnomes
 
-**Save the Grymforge Gnomes** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. The quest can be obtained by speaking with [Thulla](https://bg3.wiki/wiki/Thulla) at the Myconid Colony at [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto), after completing [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome).
+**Save the Grymforge Gnomes** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. The quest can be obtained by speaking with [Thulla](../creatures/thulla.md) at the Myconid Colony at [Ebonlake Grotto](../locations/ebonlake-grotto.md), after completing [Cure the Poisoned Gnome](cure-the-poisoned-gnome.md).
 
 ## Objectives
 
@@ -60,11 +60,11 @@ Quest Complete
 
 ## Walkthrough
 
-The plight of the Grymforge gnomes can first be learned about from Thulla at X: 83 Y: -97 in Ebonlake Grotto after curing her poison. She tries to leave but is too weak to move. Instead, she explains that members of her clan, the [Ironhands](https://bg3.wiki/wiki/Clan_Ironhand), have been captured by duergar at [Grymforge](https://bg3.wiki/wiki/Grymforge) and need help. Thulla begs the party to save them, starting the quest.
+The plight of the Grymforge gnomes can first be learned about from Thulla at X: 83 Y: -97 in Ebonlake Grotto after curing her poison. She tries to leave but is too weak to move. Instead, she explains that members of her clan, the [Ironhands](../lore/clan-ironhand.md), have been captured by duergar at [Grymforge](../locations/grymforge.md) and need help. Thulla begs the party to save them, starting the quest.
 
 ### Getting to Grymforge
 
-To get to Grymforge, the party must take a boat docked at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) near the Underdark Beach Waypoint. If the party has not undertaken [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders), [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle), or [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots), then they are stopped by [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal). Immediately upon entering Coal's proximity, he confronts the party, calling them "sun-scum" who are too loud. He says he plans to "hush" the party before they draw in something hungry with their noise and draws his axe. Depending on the race of the player character, Coal can be made to stand down:
+To get to Grymforge, the party must take a boat docked at the [Decrepit Village](../locations/decrepit-village.md) near the Underdark Beach Waypoint. If the party has not undertaken [Defeat the Duergar Intruders](defeat-the-duergar-intruders.md), [Avenge Glut's Circle](avenge-gluts-circle.md), or [Find the Missing Boots](find-the-missing-boots.md), then they are stopped by [Gekh Coal](../creatures/gekh-coal.md). Immediately upon entering Coal's proximity, he confronts the party, calling them "sun-scum" who are too loud. He says he plans to "hush" the party before they draw in something hungry with their noise and draws his axe. Depending on the race of the player character, Coal can be made to stand down:
 
 [1]
 
@@ -79,15 +79,15 @@ To get to Grymforge, the party must take a boat docked at the [Decrepit Village]
 - [DETECT THOUGHTS] [INSIGHT] Read the duergar's thoughts. (DC 10)
   - I follow the Absolute. Take your hand off that weapon.
 
-However, Coal never stands down if the interacting party member is a Deep Gnome, as he believes they are another runaway slave. Drow have an easier time convincing Coal to stand down (DC 10 vs 15), as he assumes that they are [True Souls](https://bg3.wiki/wiki/True_Soul). Additionally, if the party recruited [Glut](https://bg3.wiki/wiki/Glut), then Coal attacks on sight. He is joined by a group of duergar, and a few undead minions.
+However, Coal never stands down if the interacting party member is a Deep Gnome, as he believes they are another runaway slave. Drow have an easier time convincing Coal to stand down (DC 10 vs 15), as he assumes that they are [True Souls](../unsorted/absolute.md). Additionally, if the party recruited [Glut](../creatures/glut.md), then Coal attacks on sight. He is joined by a group of duergar, and a few undead minions.
 
-If the party manages to stop Coal from attacking, then he tells them not to get in the way of his hunt. If asked what he is doing down here, Coal responds that a runaway slave stole the boots of his superior, [Sergeant Thrinn's](https://bg3.wiki/wiki/Elenna_Thrinn). The slave is hiding amongst the [Myconid Circle](https://bg3.wiki/wiki/Ebonlake_Grotto) and he is waiting for her to eventually make a break for it. The party can offer to help Coal track down the missing boots, or tell him that it is not their problem, in which case he attacks.
+If the party manages to stop Coal from attacking, then he tells them not to get in the way of his hunt. If asked what he is doing down here, Coal responds that a runaway slave stole the boots of his superior, [Sergeant Thrinn's](../creatures/elenna-thrinn.md). The slave is hiding amongst the [Myconid Circle](../locations/ebonlake-grotto.md) and he is waiting for her to eventually make a break for it. The party can offer to help Coal track down the missing boots, or tell him that it is not their problem, in which case he attacks.
 
 To get on the boat, the party must either sneak onto it, defeat Coal and his minions, or show Coal the missing boots. If the party sneaks onto the boat, he becomes hostile after they return to the Decrepit Village.
 
 ### Arriving at Grymforge
 
-During the trip over, a group of duergar lead [Corsair Greymon](https://bg3.wiki/wiki/Greymon) approach and he questions the party on what they are doing on Coal's boat:
+During the trip over, a group of duergar lead [Corsair Greymon](../creatures/greymon.md) approach and he questions the party on what they are doing on Coal's boat:
 
 [2]
 
@@ -100,35 +100,35 @@ During the trip over, a group of duergar lead [Corsair Greymon](https://bg3.wiki
 - [INTIMIDATION] In the name of the Absolute - you *will* let me pass. (DC 10)
 - [ATHLETICS] *Push the duergar into the water.* (DC 15)
 
-If the player character passes the check then Greymon stands down and tells them to speak with the sergeant. Once docked, another duergar, [Morghal](https://bg3.wiki/wiki/Morghal) tries to extort money from the player character. They can tell her "I’m not giving you a single coin" and she backs off immediately. Following the path south leads to a cave-in, where a group of enslaved gnomes are being forced to chip away at the rocks at X: -635 Y: 311.
+If the player character passes the check then Greymon stands down and tells them to speak with the sergeant. Once docked, another duergar, [Morghal](../creatures/morghal.md) tries to extort money from the player character. They can tell her "I’m not giving you a single coin" and she backs off immediately. Following the path south leads to a cave-in, where a group of enslaved gnomes are being forced to chip away at the rocks at X: -635 Y: 311.
 
-If the party does not speak with Thulla, it is also possible to learn about the gnomes by speaking with [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) near the cave-in, if he was saved during [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome). He explains that he went to the [Underdark](https://bg3.wiki/wiki/Underdark) looking for his friend, [Wulbren](https://bg3.wiki/wiki/Wulbren), but was captured after unexpectedly encountering cultists in what was supposed to be an abandoned ruin. Lastly, eavesdropping on [Lunkbug](https://bg3.wiki/wiki/Lunkbug) and [Laridda](https://bg3.wiki/wiki/Laridda) (DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check)) results in the listener learning from Lunkbug that several gnomes are trapped in a cave-in with a True Soul named [Nere](https://bg3.wiki/wiki/Nere). They gnomes to clear out the cave-in, but the only explosives they had were taken by an escapee named [Philomeen](https://bg3.wiki/wiki/Philomeen). This starts [Find the Explosives](https://bg3.wiki/wiki/Find_the_Explosives).
+If the party does not speak with Thulla, it is also possible to learn about the gnomes by speaking with [Barcus Wroot](../creatures/barcus-wroot.md) near the cave-in, if he was saved during [Rescue the Gnome](rescue-the-gnome.md). He explains that he went to the [Underdark](../locations/underdark.md) looking for his friend, [Wulbren](../creatures/wulbren-bongle.md), but was captured after unexpectedly encountering cultists in what was supposed to be an abandoned ruin. Lastly, eavesdropping on [Lunkbug](../creatures/lunkbug.md) and [Laridda](../creatures/laridda.md) (DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md)) results in the listener learning from Lunkbug that several gnomes are trapped in a cave-in with a True Soul named [Nere](../creatures/nere.md). They gnomes to clear out the cave-in, but the only explosives they had were taken by an escapee named [Philomeen](../creatures/philomeen.md). This starts [Find the Explosives](https://bg3.wiki/wiki/Find_the_Explosives).
 
 ### Freeing the trapped gnomes
 
-To free the trapped gnomes, [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere) must be completed. Throw the explosives on the cave-in, or use spells, and Nere arrives. He is furious at being trapped and immediately takes it out on [Meerna](https://bg3.wiki/wiki/Meerna) whom he throws into the lava.[3]
+To free the trapped gnomes, [Free True Soul Nere](free-true-soul-nere.md) must be completed. Throw the explosives on the cave-in, or use spells, and Nere arrives. He is furious at being trapped and immediately takes it out on [Meerna](../creatures/meerna.md) whom he throws into the lava.[3]
 
-If the player character chooses to say nothing or "Finish the slaves, True Soul. For the Absolute," then Nere massacres all the gnomes. If the player character asks Nere not to kill innocents, Nere tells Thrinn to rip out their heart and feed it to the rothé. At this point, if the party made a deal with [Elder Brithvar](https://bg3.wiki/wiki/Brithvar) to kill Nere, he interjects and says that Nere owes the duergar money and he will get it from Nere's corpse. Nere then says he has changed his mind - he will spare the party if they defeat Brithvar and the other mutineers.
+If the player character chooses to say nothing or "Finish the slaves, True Soul. For the Absolute," then Nere massacres all the gnomes. If the player character asks Nere not to kill innocents, Nere tells Thrinn to rip out their heart and feed it to the rothé. At this point, if the party made a deal with [Elder Brithvar](../creatures/brithvar.md) to kill Nere, he interjects and says that Nere owes the duergar money and he will get it from Nere's corpse. Nere then says he has changed his mind - he will spare the party if they defeat Brithvar and the other mutineers.
 
 If the party sides with Nere, they must fight against
 
-- [Brithvar](https://bg3.wiki/wiki/Brithvar)
-- [Kur](https://bg3.wiki/wiki/Kur)
-- [Morghal](https://bg3.wiki/wiki/Morghal)
-- [Orgarth](https://bg3.wiki/wiki/Orgarth)
-- [Mirthis](https://bg3.wiki/wiki/Mirthis)
-- [Danna](https://bg3.wiki/wiki/Danna)
-- [Thudd](https://bg3.wiki/wiki/Thudd)
+- [Brithvar](../creatures/brithvar.md)
+- [Kur](../creatures/kur.md)
+- [Morghal](../creatures/morghal.md)
+- [Orgarth](../creatures/orgarth.md)
+- [Mirthis](../creatures/mirthis.md)
+- [Danna](../creatures/danna.md)
+- [Thudd](../creatures/thudd.md)
 
 If the party sides with Brithvar, they must fight against
 
-- [Nere](https://bg3.wiki/wiki/Nere)
-- [Elenna Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
-- [Dalthar](https://bg3.wiki/wiki/Dalthar)
-- [Drar](https://bg3.wiki/wiki/Drar)
-- [Greymon](https://bg3.wiki/wiki/Greymon)
-- [Fonmara](https://bg3.wiki/wiki/Fonmara)
-- [Dunnol](https://bg3.wiki/wiki/Dunnol)
+- [Nere](../creatures/nere.md)
+- [Elenna Thrinn](../creatures/elenna-thrinn.md)
+- [Dalthar](../creatures/dalthar.md)
+- [Drar](../creatures/drar.md)
+- [Greymon](../creatures/greymon.md)
+- [Fonmara](../creatures/fonmara.md)
+- [Dunnol](../creatures/dunnol.md)
 
 The gnomes can be saved either way. If the player character passes a wisdom check (DC 15) after the battle, they can choose *"Enter Nere's mind. The gnomes must be set free"*. Nere then sets the gnomes free and gives the party a task to inform the General that the temple cannot be entered from Grymforge.
 
@@ -136,17 +136,17 @@ If Brithvar is sided with, and the player character selects *"And the slaves? Wh
 
 ### Time sensitive quest
 
-As with freeing Nere, saving the gnomes is on a timer. The timer starts when a party member speaks with Nere by interacting with the rubble. The timer counts down each time the party [long rests](https://bg3.wiki/wiki/Long_Rest) or leaves the Grymforge region (either via boat or [fast travel](https://bg3.wiki/wiki/Waypoint)).
+As with freeing Nere, saving the gnomes is on a timer. The timer starts when a party member speaks with Nere by interacting with the rubble. The timer counts down each time the party [long rests](../core-rules/resting.md) or leaves the Grymforge region (either via boat or [fast travel](https://bg3.wiki/wiki/Waypoint)).
 
 The first time the timer counts down, a warning in the form of a cutscene with Nere is triggered. The second time the timer counts down, Nere dies, the cave-in is removed, all the duergar and gnomes depart, and the quest fails.
 
 Similarly, after fighting Nere, it is necessary to speak to the gnomes before taking a Long Rest, otherwise they leave.[*verify*]
 
-Speaking with [Beldron](https://bg3.wiki/wiki/Beldron) after the fight resolves the quest. He mentions that their leader, Wulbren, was abducted and sent to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), which starts [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren). If Barcus is alive, speaking to him reveals that he intends to pursue Wulbren. He can also be invited to camp, where he stays for a time before moving on.
+Speaking with [Beldron](../creatures/beldron.md) after the fight resolves the quest. He mentions that their leader, Wulbren, was abducted and sent to [Moonrise Towers](../locations/moonrise-towers.md), which starts [Rescue Wulbren](rescue-wulbren.md). If Barcus is alive, speaking to him reveals that he intends to pursue Wulbren. He can also be invited to camp, where he stays for a time before moving on.
 
 ## Quest rewards
 
-- [Breaker of Chains](https://bg3.wiki/wiki/Folk_Hero#Breaker_of_Chains) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
+- [Breaker of Chains](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
 
 ## Notes and references
 

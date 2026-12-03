@@ -14,11 +14,11 @@ wiki_categories:
 
 # Avenge the Ironhands
 
-**Avenge the Ironhands** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking to [Wulbren](https://bg3.wiki/wiki/Wulbren) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at the end of [Act Two](https://bg3.wiki/wiki/Act_Two) or by approaching the gate to [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Avenge the Ironhands** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking to [Wulbren](../creatures/wulbren-bongle.md) in [Moonrise Towers](../locations/moonrise-towers.md) at the end of [Act Two](acts/act-two.md) or by approaching the gate to [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Rivington](../locations/rivington.md).
 
-> “ When [he](https://bg3.wiki/wiki/Gortash) becomes Grand Duke, it will only get worse. Laws will change, freedoms will vanish, and soon you'll be accused and sentenced before you've even committed a crime. And the fucking [Gondians](https://bg3.wiki/wiki/Gondians) are to blame for all of it. „
+> “ When [he](../creatures/enver-gortash.md) becomes Grand Duke, it will only get worse. Laws will change, freedoms will vanish, and soon you'll be accused and sentenced before you've even committed a crime. And the fucking [Gondians](https://bg3.wiki/wiki/Gondians) are to blame for all of it. „
 
-— [Wulbren](https://bg3.wiki/wiki/Wulbren), assigning blame for Gortash's ascendancy
+— [Wulbren](../creatures/wulbren-bongle.md), assigning blame for Gortash's ascendancy
 
 ## Objectives
 
@@ -79,24 +79,24 @@ Quest Complete
 
 ### Finding Wulbren and the Ironhand Gnomes
 
-If Wulbren was rescued as part of [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren), he appears in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) after [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm) is completed. Here, he can be spoken to and mentions grand plans for the city of Baldur's Gate. This adds the quest to the quest log, but the bulk of the quest does not commence until [Act Three](https://bg3.wiki/wiki/Act_Three) starts.
+If Wulbren was rescued as part of [Rescue Wulbren](rescue-wulbren.md), he appears in [Moonrise Towers](../locations/moonrise-towers.md) after [Defeat Ketheric Thorm](defeat-ketheric-thorm.md) is completed. Here, he can be spoken to and mentions grand plans for the city of Baldur's Gate. This adds the quest to the quest log, but the bulk of the quest does not commence until [Act Three](acts/act-three.md) starts.
 
-The gnomes are encountered once the party approach the checkpoint and answer the [Flaming Fist's](https://bg3.wiki/wiki/Flaming_Fist) questions, having the [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) scan them. As the party is about to be arrested as enemies of the [Absolute](https://bg3.wiki/wiki/Absolute), some deep gnomes pop up and use a [Flashblinder](https://bg3.wiki/wiki/Flashblinder) grenade to disable the Steel Watcher. The Flaming Fists at the checkpoint give chase, and the gnomes run off somewhere to the east.
+The gnomes are encountered once the party approach the checkpoint and answer the [Flaming Fist's](../lore/flaming-fist.md) questions, having the [Steel Watcher](../races/steel-watcher.md) scan them. As the party is about to be arrested as enemies of the [Absolute](../unsorted/absolute.md), some deep gnomes pop up and use a [Flashblinder](../items/consumables/flashblinder.md) grenade to disable the Steel Watcher. The Flaming Fists at the checkpoint give chase, and the gnomes run off somewhere to the east.
 
-The deep gnome hideout can be accessed by climbing down a set of vines at X: 38 Y: 26. Approaching the cave triggers a DC 15 [Survival](https://bg3.wiki/wiki/Survival) [Check](https://bg3.wiki/wiki/Ability_check) which, if passed, reveals a set of footprints leading into the cave, leading to [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar).
+The deep gnome hideout can be accessed by climbing down a set of vines at X: 38 Y: 26. Approaching the cave triggers a DC 15 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) which, if passed, reveals a set of footprints leading into the cave, leading to [Angleiron's Cellar](../locations/rivington-general.md).
 
-After entering the cave, a deep gnome greets the party, stating Wulbren has not forgotten what they did for him at Moonrise Towers. Wulbren can be found in the southwestern room at X: -258 Y: -1084, along with [Barcus](https://bg3.wiki/wiki/Barcus_Wroot), if he survived. Wulbren asserts that the city has gone to hell and the [Gondians](https://bg3.wiki/wiki/Gondian) are responsible for it, as they created the Steel Watchers who are patrolling the city. Wulbren then asks the party to go along with his plan to end the Gondians and their creations once and for all.
+After entering the cave, a deep gnome greets the party, stating Wulbren has not forgotten what they did for him at Moonrise Towers. Wulbren can be found in the southwestern room at X: -258 Y: -1084, along with [Barcus](../creatures/barcus-wroot.md), if he survived. Wulbren asserts that the city has gone to hell and the [Gondians](https://bg3.wiki/wiki/Gondian) are responsible for it, as they created the Steel Watchers who are patrolling the city. Wulbren then asks the party to go along with his plan to end the Gondians and their creations once and for all.
 
 The decision taken by the party towards Wulbren's plan may grant one of the mutually exclusive inspirations:
 
-- [Keeping Your Hands Clean](https://bg3.wiki/wiki/Folk_Hero#Keeping_Your_Hands_Clean) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background) - refusal
-- [Explosive Artistry](https://bg3.wiki/wiki/Entertainer#Explosive_Artistry) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) - acceptance
+- [Keeping Your Hands Clean](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - refusal
+- [Explosive Artistry](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - acceptance
 
-Both these inspirations can be earned only in the initial dialogue with Wulbren. If agreed, the party also receives the [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb).
+Both these inspirations can be earned only in the initial dialogue with Wulbren. If agreed, the party also receives the [Runepowder Bomb](../items/consumables/runepowder-bomb.md).
 
 ### Destroying the Steel Watch Foundry
 
-> Main article: [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
+> Main article: [Disable the Steel Watch](disable-the-steel-watch.md)
 
 ### The Ironhands arrive
 
@@ -140,12 +140,12 @@ Or the party can instead support the Ironhand Gnomes resulting in a fight agains
 - Wulbren makes a good point - you must die for the city, Gondians.
 - Sorry Toobin - I guess this is it for you.
 
-If none of the hostages are saved from the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), or if [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin) does not survive - even if some other Godians survive, Wulbren then points out the dead bodies floating in the harbour. If the party previously told Zanner that they survived, he and the Gondians become hostile and attack the party automatically.
+If none of the hostages are saved from the [Iron Throne](../locations/iron-throne.md), or if [Obelia Toobin](../creatures/obelia-toobin.md) does not survive - even if some other Godians survive, Wulbren then points out the dead bodies floating in the harbour. If the party previously told Zanner that they survived, he and the Gondians become hostile and attack the party automatically.
 
 ## Quest rewards
 
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael) - a legendary weapon dropped by the Steel Watch Titan
-- A new ally for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) - potentially both the Ironhand Gnomes and the Gondians, or one or the other.
+- [Gontr Mael](../equipment/weapons/gontr-mael.md) - a legendary weapon dropped by the Steel Watch Titan
+- A new ally for [Gather Your Allies](gather-your-allies-quest.md) - potentially both the Ironhand Gnomes and the Gondians, or one or the other.
 
 ## Notes and references
 

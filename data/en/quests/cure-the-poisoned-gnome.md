@@ -16,7 +16,7 @@ wiki_categories:
 
 # Cure the Poisoned Gnome
 
-**Cure the Poisoned Gnome** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. The quest can be obtained by speaking with [Thulla](https://bg3.wiki/wiki/Thulla) at the Myconid Colony at [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto).
+**Cure the Poisoned Gnome** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. The quest can be obtained by speaking with [Thulla](../creatures/thulla.md) at the Myconid Colony at [Ebonlake Grotto](../locations/ebonlake-grotto.md).
 
 ## Objectives
 
@@ -46,9 +46,9 @@ Quest Complete
 
 ## Walkthrough
 
-[Thulla](https://bg3.wiki/wiki/Thulla) is a deep gnome slave taking refuge in the Myconid Colony. She is at X: 83 Y: -97, on the same mushroom platform as [Sovereign Spaw](https://bg3.wiki/wiki/Spaw).
+[Thulla](../creatures/thulla.md) is a deep gnome slave taking refuge in the Myconid Colony. She is at X: 83 Y: -97, on the same mushroom platform as [Sovereign Spaw](../creatures/spaw.md).
 
-When the party first encounters Thulla, a successful passive [Nature](https://bg3.wiki/wiki/Nature) check reveals that she has been poisoned by a wild weed from the Underdark. She is afflicted with [Duergar Poison](https://bg3.wiki/wiki/Duergar_Poison) and has had her health reduced. The interacting party member can make a Medicine check to determine that she can indeed be cured via antidotes or natural remedies:
+When the party first encounters Thulla, a successful passive [Nature](../core-rules/skills/nature.md) check reveals that she has been poisoned by a wild weed from the Underdark. She is afflicted with [Duergar Poison](../conditions/duergar-poison.md) and has had her health reduced. The interacting party member can make a Medicine check to determine that she can indeed be cured via antidotes or natural remedies:
 
 [1]
 
@@ -58,7 +58,7 @@ When the party first encounters Thulla, a successful passive [Nature](https://bg
 
 Once spoken with, Thulla must be cured within three Long Rests. After the third Long Rest, she dies and becomes a myconid husk.
 
-Thulla can be cured by items that remove the [Poisoned](https://bg3.wiki/wiki/Poisoned) condition:
+Thulla can be cured by items that remove the [Poisoned](../conditions/poisoned.md) condition:
 
 [1]
 
@@ -69,9 +69,9 @@ Thulla can be cured by items that remove the [Poisoned](https://bg3.wiki/wiki/Po
 - *Give her an Elixir of Poison Resistance.*
 - *Give her the noblestalk as a cure.*
 
-One of the possible items to cure Thulla is a [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote) in the possession [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal), who is in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) or by following the [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders) quest. Ceratin spells and abilities such as [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) also cure Thulla.
+One of the possible items to cure Thulla is a [Duergar Antidote](../items/consumables/duergar-antidote.md) in the possession [Gekh Coal](../creatures/gekh-coal.md), who is in the [Decrepit Village](../locations/decrepit-village.md) or by following the [Defeat the Duergar Intruders](defeat-the-duergar-intruders.md) quest. Ceratin spells and abilities such as [Lesser Restoration](../spells/level-2/lesser-restoration.md) also cure Thulla.
 
-After saving Thulla, she offers the [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed) she stole from [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) as a reward. She asks the party to go and save the rest of her clan of [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) who are being held captive in [Grymforge](https://bg3.wiki/wiki/Grymforge), thus opening up the quest [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes).
+After saving Thulla, she offers the [Boots of Speed](../equipment/footwear/boots-of-speed.md) she stole from [Sergeant Thrinn](../creatures/elenna-thrinn.md) as a reward. She asks the party to go and save the rest of her clan of [Ironhand Gnomes](../lore/clan-ironhand.md) who are being held captive in [Grymforge](../locations/grymforge.md), thus opening up the quest [Save the Grymforge Gnomes](save-the-grymforge-gnomes.md).
 
 Picking any of the following options result in Thulla dying and failing the quest:
 
@@ -81,11 +81,11 @@ Picking any of the following options result in Thulla dying and failing the ques
 - [PERSUASION] You're in a bad way. I could end your suffering, if you want. (DC 15)
   - *Give her a quick death.*
 
-Waiting 3 [long rests](https://bg3.wiki/wiki/Long_rest) also results in her death and a failing the quest.
+Waiting 3 [long rests](../core-rules/resting.md) also results in her death and a failing the quest.
 
 ## Quest rewards
 
-- [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed)
+- [Boots of Speed](../equipment/footwear/boots-of-speed.md)
 
 ## Notes and references
 

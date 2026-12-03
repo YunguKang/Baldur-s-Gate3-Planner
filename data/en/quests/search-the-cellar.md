@@ -51,15 +51,15 @@ Quest Complete
 
 ## Walkthrough
 
-The Apothecary's house is immediately south of Blighted Village waypoint at X: 34 Y: 394. The quest can be initiated by reading the [Apothecary's Ledger](https://bg3.wiki/wiki/Apothecary's_Ledger) on the counter at X: 35 Y: 381. The wooden hatch leading into the cellar is behind the counter at X: 33 Y: 378. Several useful items line the cellar's shelves, including healing potions and alchemical ingredients.
+The Apothecary's house is immediately south of Blighted Village waypoint at X: 34 Y: 394. The quest can be initiated by reading the [Apothecary's Ledger](../items/books/apothecarys-ledger.md) on the counter at X: 35 Y: 381. The wooden hatch leading into the cellar is behind the counter at X: 33 Y: 378. Several useful items line the cellar's shelves, including healing potions and alchemical ingredients.
 
 ### The Apothecary's Cellar
 
-On the northern wall of the cellar, hidden behind several crates, is a lever at X: -703 Y: -353. The lever opens a secret passage to an underground cemetery. Upon entering the cemetery, several coffins can be found strewn about. They contain skeletons which spring to life if their rest is disturbed. A mouldering casket north of the table at X: -663 Y: -314 contains a [Dark Journal](https://bg3.wiki/wiki/Dark_Journal) which reveals the owner of the apothecary was a [Red Wizard](https://forgottenrealms.fandom.com/wiki/Red_Wizard) pursued by [Zulkirs](https://forgottenrealms.fandom.com/wiki/Zulkir).
+On the northern wall of the cellar, hidden behind several crates, is a lever at X: -703 Y: -353. The lever opens a secret passage to an underground cemetery. Upon entering the cemetery, several coffins can be found strewn about. They contain skeletons which spring to life if their rest is disturbed. A mouldering casket north of the table at X: -663 Y: -314 contains a [Dark Journal](../items/books/dark-journal.md) which reveals the owner of the apothecary was a [Red Wizard](https://forgottenrealms.fandom.com/wiki/Red_Wizard) pursued by [Zulkirs](https://forgottenrealms.fandom.com/wiki/Zulkir).
 
 ### Passing the Ornate Mirror
 
-With knowledge from the above journal, the party can be more prepared if they approach the [Ornate Mirror](https://bg3.wiki/wiki/Ornate_Mirror) on the southern end of the cemetery at X: -654 Y: -346. The mirror comes to life and seeks to know who is speaking and whether they are an ally of [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth). The party can answer the mirror's questions, or attempt to bypass it.
+With knowledge from the above journal, the party can be more prepared if they approach the [Ornate Mirror](../meta/ornate-mirror.md) on the southern end of the cemetery at X: -654 Y: -346. The mirror comes to life and seeks to know who is speaking and whether they are an ally of [Ilyn Toth](../characters/ilyn-toth.md). The party can answer the mirror's questions, or attempt to bypass it.
 
 By casting [Invisibility](../disambiguation/invisibility-disambiguation.md) before the dialogue, or having [Astarion](../creatures/astarion.md) speak to the mirror, one can try to fool it into believing that one is Ilyn Toth himself. This requires having learned Ilyn Toth's name by reading his journal, and passing a DC 15 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md) or DC 10 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md). A failed roll results in the mirror punishing the party; see below.
 
@@ -76,14 +76,14 @@ Attempting and failing either roll leads to a punishment; see below. Otherwise, 
 
 ### Mirror puzzle
 
-Proving oneself as an ally of [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth) requires passing a series of questions. Reading the books located in the shop above, and throughout the cellar, provides clues about the correct choices.
+Proving oneself as an ally of [Ilyn Toth](../characters/ilyn-toth.md) requires passing a series of questions. Reading the books located in the shop above, and throughout the cellar, provides clues about the correct choices.
 
 The dialogue involves some automatic rolls that unlock different dialogue options, but these merely add flavor and are not necessarily what the mirror expects to hear. Alternatively, the interacting party member can still attempt various active rolls at this point to bypass the mirror's questioning, such as smashing the mirror or threatening it, if this was not already attempted before the questioning began.
 
 [1]
 
 -
-  - **Ornate Mirror**: What th-ink you of the zulkir known as [Szass Tam](https://bg3.wiki/wiki/Szass_Tam)?
+  - **Ornate Mirror**: What th-ink you of the zulkir known as [Szass Tam](../creatures/szass-tam.md)?
   - He's a great and powerful leader. *(unlocked by a DC 15 [History](../core-rules/skills/history.md) check; wrong choice)*
   - A foul lich. May he die a thousand more deaths. *(unlocked by a DC 15 History check; right choice)*
   - He's as fine a zulkir as ever lived! *(available if the History check failed; wrong choice)*
@@ -141,7 +141,7 @@ Making a wrong choice causes the mirror to unleash a flaming sphere, which float
 
 ### Ilyn Toth's laboratory
 
-Once the mirror opens the way forward, [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth)'s laboratory is revealed. The [Moonhaven Logbook](https://bg3.wiki/wiki/Moonhaven_Logbook) is at X: -668 Y: -355, which contains Toth's observations of the comings and goings of various individuals. The east wing of the laboratory contains a small enclave behind iron bars and a locked gate, as well as a few traps guarding it. This is where the [Necromancy of Thay](../items/books/necromancy-of-thay.md) is found, which initiates the quests [Unlock the Ancient Tome](unlock-the-ancient-tome.md) and [Destroy the Ancient Tome](destroy-the-ancient-tome.md).
+Once the mirror opens the way forward, [Ilyn Toth](../characters/ilyn-toth.md)'s laboratory is revealed. The [Moonhaven Logbook](../items/books/moonhaven-logbook.md) is at X: -668 Y: -355, which contains Toth's observations of the comings and goings of various individuals. The east wing of the laboratory contains a small enclave behind iron bars and a locked gate, as well as a few traps guarding it. This is where the [Necromancy of Thay](../items/books/necromancy-of-thay.md) is found, which initiates the quests [Unlock the Ancient Tome](unlock-the-ancient-tome.md) and [Destroy the Ancient Tome](destroy-the-ancient-tome.md).
 
 ## Quest rewards
 

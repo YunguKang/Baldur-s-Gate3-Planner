@@ -15,7 +15,7 @@ wiki_categories:
 
 # Find Ketheric Thorm's Relic
 
-**Find Ketheric Thorm's Relic** is a sub-[quest](quests.md) of [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with [Thisobald Thorm](../creatures/thisobald-thorm.md) in [The Waning Moon](../locations/the-waning-moon.md), by speaking to [Disciple Z'rell](../creatures/zrell.md) in [Moonrise Towers](../locations/moonrise-towers.md), or by reading [Balthazar's](../creatures/balthazar.md) diary in his chambers in Moonrise Towers.
+**Find Ketheric Thorm's Relic** is a sub-[quest](quests.md) of [Infiltrate Moonrise Towers](infiltrate-moonrise-towers.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with [Thisobald Thorm](../creatures/thisobald-thorm.md) in [The Waning Moon](../locations/the-waning-moon.md), by speaking to [Disciple Z'rell](../creatures/zrell.md) in [Moonrise Towers](../locations/moonrise-towers.md), or by reading [Balthazar's](../creatures/balthazar.md) diary in his chambers in Moonrise Towers.
 
 ## Objectives
 
@@ -111,21 +111,21 @@ Quest Complete
 
 ### Moonrise Towers
 
-Upon entering the Throne Room in [Moonrise Towers](../locations/moonrise-towers.md), Ketheric can be seen on a throne while [Z'rell](../creatures/zrell.md) is interrogating some goblins. [Fezzerk](https://bg3.wiki/wiki/Fezzerk) is one of the goblins from the [Blighted Village](../meta/blighted-village.md) and he pleads for his life. The party can attempt to plead their case with Ketheric, but he refuses to believe they have any worth and orders the party to handle it. He leaves for his quarters and Z'rell tells the party to do whatever they want with the goblins. The goblins can be killed, or set free. There is also the option to attack Thorm, but he walks away and tells Z'rell to deal with it, and the whole area becomes hostile.
+Upon entering the Throne Room in [Moonrise Towers](../locations/moonrise-towers.md), Ketheric can be seen on a throne while [Z'rell](../creatures/zrell.md) is interrogating some goblins. [Fezzerk](../creatures/fezzerk.md) is one of the goblins from the [Blighted Village](../meta/blighted-village.md) and he pleads for his life. The party can attempt to plead their case with Ketheric, but he refuses to believe they have any worth and orders the party to handle it. He leaves for his quarters and Z'rell tells the party to do whatever they want with the goblins. The goblins can be killed, or set free. There is also the option to attack Thorm, but he walks away and tells Z'rell to deal with it, and the whole area becomes hostile.
 
 After dealing with the goblins, Z'rell must be reported to. She is up the stairs behind the throne in the audience chamber. If speaking to her, she telepathically connects with the party to see how the goblins died. Next, she tries to figure out if the party is loyal to the Absolute. The party can attempt to distract her with romantic thoughts of their love interest (DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md)), fill their mind with fake love for the Absolute (DC 14 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)) or distract her with their hunger for power. [Monks](../classes/monk.md), [Rogues](../classes/rogue.md), or [Fighters](../classes/fighter.md) can use special dialogue options.
 
-If successful, Z'rell gives the party a new task - tracking down [Balthazar](../creatures/balthazar.md), a servant of Ketheric, who the cult has lost contact with. He was last seen at the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum). Z'rell gives the party a key to his room and instructs them to take a [Moonlantern](../equipment/weapons/moonlantern.md) and touch nothing else. However, the party can access a secret area in his room in order to start [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar's_Experiment).
+If successful, Z'rell gives the party a new task - tracking down [Balthazar](../creatures/balthazar.md), a servant of Ketheric, who the cult has lost contact with. He was last seen at the [Grand Mausoleum](../locations/grand-mausoleum.md). Z'rell gives the party a key to his room and instructs them to take a [Moonlantern](../equipment/weapons/moonlantern.md) and touch nothing else. However, the party can access a secret area in his room in order to start [Balthazar's Experiment](balthazars-experiment.md).
 
 #### Alternative Ways to Acquire the Quest
 
-There are two other ways to start the quest beyond speaking to Z'rell. The party can either pickpocket the key to Balthazar's room or loot it from Z'rell's corpse. Entering his room, where [Balthazar's Research Notes](https://bg3.wiki/wiki/Research_Notes_(Balthazar)) reveals his activities. If [Minthara](../creatures/minthara.md) is a member of the party, she also encourages the party to search Balthazar's room to find answers on the relic.
+There are two other ways to start the quest beyond speaking to Z'rell. The party can either pickpocket the key to Balthazar's room or loot it from Z'rell's corpse. Entering his room, where [Balthazar's Research Notes](../items/books/research-notes-balthazar.md) reveals his activities. If [Minthara](../creatures/minthara.md) is a member of the party, she also encourages the party to search Balthazar's room to find answers on the relic.
 
 If the party drink with Thisobald Thorm in the Waning Moon, they can learn a little bit more about Ketheric's secrets. After drinking three times with him, Thisobald starts ranting. "I - I know you. I knew, I know, I am knowing. You want father's personal mysterious - (secret) - secret. No, not, never! Father said, ordered, commanded. Don't say it, don't say it! The cage. Her cage. Talk and... perish, die, buried. Buried in Thorm tomb. Father told me." This grants a hint as to Ketheric's relic.
 
 ### The Relic
 
-Pursuing Balthazar leads the party to Grand Mausoleum; it is north of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing). The party must enter the Mausoleum after being accosted by [Raphael](https://bg3.wiki/wiki/Raphael) and there is a small puzzle to proceed forward. There are three paintings with buttons underneath them, press them in the following order to open the way: Moonrise Towers, Grief, General. Using the traversal gem, allows the party to enter the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
+Pursuing Balthazar leads the party to Grand Mausoleum; it is north of the [House of Healing](../locations/house-of-healing.md). The party must enter the Mausoleum after being accosted by [Raphael](../creatures/raphael.md) and there is a small puzzle to proceed forward. There are three paintings with buttons underneath them, press them in the following order to open the way: Moonrise Towers, Grief, General. Using the traversal gem, allows the party to enter the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
 
 ### Gauntlet of Shar
 
@@ -133,7 +133,7 @@ Pursuing Balthazar leads the party to Grand Mausoleum; it is north of the [House
 
 Once inside the Gauntlet of Shar, Balthazar's minions can be encountered, which triggers a combat with some [Dark Justiciars](../races/dark-justiciar.md) of [Shar](../creatures/shar.md). After the fight, Balthazar can be found in a room behind a big circular door. He introduces himself as a servant of Ketheric Thorm and that he is here to retrieve the [Nightsong](../creatures/aylin.md). He presses the party into helping him.
 
-If the party read [Research Notes (Balthazar)](https://bg3.wiki/wiki/Research_Notes_(Balthazar)) and knows the secret of the Nightsong, the party can reveal that they know and Balthazar asks why he should not just kill them right away:
+If the party read [Research Notes (Balthazar)](../items/books/research-notes-balthazar.md) and knows the secret of the Nightsong, the party can reveal that they know and Balthazar asks why he should not just kill them right away:
 
 [1]
 
@@ -167,11 +167,11 @@ If passed, Balthazar reveals that Ketheric Thorm's relic is the Nightsong, and t
 - [PERSUASION] You have resources to spare - give me something to aid my search. (DC 14) *(non-Rogue only)*
 - [ROGUE] [PERSUASION] For jobs like this it's good form to provide your operatives some extra resources. (DC 14)
 
-Passing this check rewards the party with the [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell) to summon [Flesh](https://bg3.wiki/wiki/Flesh).
+Passing this check rewards the party with the [Summon Golem Bell](../items/other/summon-golem-bell.md) to summon [Flesh](../creatures/flesh.md).
 
-On the conclusion of this conversation a combat triggers, where [Dark Justiciar Avengers](https://bg3.wiki/wiki/Justiciar_Avenger) attack both Balthazar's undead servants and the party. Once this combat is resolved, the party can speak with Balthazar further and learn more about the relic he is searching for.
+On the conclusion of this conversation a combat triggers, where [Dark Justiciar Avengers](../creatures/justiciar-avenger.md) attack both Balthazar's undead servants and the party. Once this combat is resolved, the party can speak with Balthazar further and learn more about the relic he is searching for.
 
-There is also the option to attack and kill Balthazar at any time after this encounter. It is also possible to fully avoid contact with Balthazar and his servants until entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell).
+There is also the option to attack and kill Balthazar at any time after this encounter. It is also possible to fully avoid contact with Balthazar and his servants until entering the [Shadowfell](../locations/shadowfell.md).
 
 #### Shar's trials
 
@@ -181,7 +181,7 @@ The party must then overcome each of [Shar's](../creatures/shar.md) trials and c
 
 **Entering Shadowfell locks the party out of many side quests, and pushes the party to the end of Act Two!**
 
-If Balthazar is not killed, he arrives in the Shadowfell immediately after the party, thanking them for their service in completing the trials. He floats ahead and tells the party to come with him to witness greatness. Once the party leap to the heart of the Shadowfell, they learn the Nightsong is not an object, but an aasimar woman named [Dame Aylin](../creatures/aylin.md), who has been held captive in a [Soul Cage](https://bg3.wiki/wiki/Soul_Caged_(Shadowfell)) by Balthazar to share her immortal life with Ketheric:
+If Balthazar is not killed, he arrives in the Shadowfell immediately after the party, thanking them for their service in completing the trials. He floats ahead and tells the party to come with him to witness greatness. Once the party leap to the heart of the Shadowfell, they learn the Nightsong is not an object, but an aasimar woman named [Dame Aylin](../creatures/aylin.md), who has been held captive in a [Soul Cage](../conditions/soul-caged-shadowfell.md) by Balthazar to share her immortal life with Ketheric:
 
 [2]
 
@@ -219,13 +219,13 @@ If Shadowheart is in the party, she can kill the Nightsong and become the Dark J
 
 If Shadowheart is not brought along, then she immediately confronts the party after returning from the Shadowfell. After cursing the party for denying her the destiny she would always dreamed of, Shadowheart then leaves the party permanently. Additionally, Aylin can only be killed by Shadowheart - otherwise, attempting to do so does nothing but annoy Aylin.
 
-If Aylin is freed, she thanks the party, and if it was Shadowheart who spared her, then she throws the Spear of Night into the abyss of the Shadowfell. However, Aylin grants her a new weapon as thanks - the [Moonlight Glaive](../equipment/weapons/moonlight-glaive.md). Then, Aylin flies off to face Ketheric. After leaving the Shadowfell, Shar subjects Shadowheart to unimaginable torment before sending her back to the mortal realm, and Shadowheart loses her favour. After completing [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm), upon speaking to Aylin in camp, Shadowheart is rewarded with [Selûne's Spear of Night](../equipment/weapons/selunes-spear-of-night.md).
+If Aylin is freed, she thanks the party, and if it was Shadowheart who spared her, then she throws the Spear of Night into the abyss of the Shadowfell. However, Aylin grants her a new weapon as thanks - the [Moonlight Glaive](../equipment/weapons/moonlight-glaive.md). Then, Aylin flies off to face Ketheric. After leaving the Shadowfell, Shar subjects Shadowheart to unimaginable torment before sending her back to the mortal realm, and Shadowheart loses her favour. After completing [Defeat Ketheric Thorm](defeat-ketheric-thorm.md), upon speaking to Aylin in camp, Shadowheart is rewarded with [Selûne's Spear of Night](../equipment/weapons/selunes-spear-of-night.md).
 
 #### Killing Aylin
 
-If Shadowheart kills the Nightsong, she becomes the Dark Justiciar and gains [Shar's Spear of Evening](../equipment/weapons/shars-spear-of-evening.md). However, the party lose a valuable ally in the Nightsong. There is a major consequence for Last Light Inn due to Shadowheart's actions. Isobel is overwhelmed and unable to sustain her protection magic over the Last Light Inn, causing all within to fall to the shadow curse. Shadowheart refers to this as cleansing the resistance to Lady Shar's will. Additionally, unlike instances where Isobel is kidnapped in [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Jaheira is nowhere to be found and does not aid the party in the Last Light Inn fight.
+If Shadowheart kills the Nightsong, she becomes the Dark Justiciar and gains [Shar's Spear of Evening](../equipment/weapons/shars-spear-of-evening.md). However, the party lose a valuable ally in the Nightsong. There is a major consequence for Last Light Inn due to Shadowheart's actions. Isobel is overwhelmed and unable to sustain her protection magic over the Last Light Inn, causing all within to fall to the shadow curse. Shadowheart refers to this as cleansing the resistance to Lady Shar's will. Additionally, unlike instances where Isobel is kidnapped in [Resolve the Abduction](resolve-the-abduction.md), Jaheira is nowhere to be found and does not aid the party in the Last Light Inn fight.
 
-Shadowheart has a secondary approval system, influencing the choices in [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) and Find Ketheric Thorm's Relic. For more information, see [Nightsong Points](https://bg3.wiki/wiki/Nightsong_Point).
+Shadowheart has a secondary approval system, influencing the choices in [Find the Nightsong](find-the-nightsong.md) and Find Ketheric Thorm's Relic. For more information, see [Nightsong Points](../core-rules/nightsong-point.md).
 
 ### Confronting Ketheric
 

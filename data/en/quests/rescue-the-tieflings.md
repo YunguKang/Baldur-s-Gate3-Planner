@@ -15,7 +15,7 @@ wiki_categories:
 
 # Rescue the Tieflings
 
-**Rescue the Tieflings** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3. It can be started by speaking with the [Tieflings](https://bg3.wiki/wiki/Tiefling) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+**Rescue the Tieflings** is a [quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with the [Tieflings](../races/tiefling.md) at the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Objectives
 
@@ -96,13 +96,13 @@ Quest Complete
 
 ## Walkthrough
 
-This quest appears only if the party completes [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) with the tiefling refugees and the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) protected. Within the Last Light Inn, [Cerys](https://bg3.wiki/wiki/Cerys) explains that their caravan was ambushed by cultists who killed many of the refugees and kidnapped some others, while only a few were able to escape to Last Light Inn. She further explains that while this happened, [Zevlor](https://bg3.wiki/wiki/Zevlor) betrayed them, saying they should all surrender. Speaking to [Alfira](https://bg3.wiki/wiki/Alfira) reveals that [Lakrissa](https://bg3.wiki/wiki/Lakrissa) was captured, doing so with [Rolan](https://bg3.wiki/wiki/Rolan) reveals that [Lia](https://bg3.wiki/wiki/Lia) and [Cal](https://bg3.wiki/wiki/Cal) were lost, and [Bex](https://bg3.wiki/wiki/Bex) likewise reveals that [Danis](https://bg3.wiki/wiki/Danis) was captured.
+This quest appears only if the party completes [Save the Refugees](save-the-refugees.md) with the tiefling refugees and the [Druid Grove](../locations/emerald-grove.md) protected. Within the Last Light Inn, [Cerys](../creatures/cerys.md) explains that their caravan was ambushed by cultists who killed many of the refugees and kidnapped some others, while only a few were able to escape to Last Light Inn. She further explains that while this happened, [Zevlor](../creatures/zevlor.md) betrayed them, saying they should all surrender. Speaking to [Alfira](../creatures/alfira.md) reveals that [Lakrissa](../creatures/lakrissa.md) was captured, doing so with [Rolan](../creatures/rolan.md) reveals that [Lia](../creatures/lia.md) and [Cal](../creatures/cal.md) were lost, and [Bex](../creatures/bex.md) likewise reveals that [Danis](../creatures/danis.md) was captured.
 
 ### Finding the Tieflings
 
-To find the tieflings' location, the party must go downstairs into the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) at X: -173 Y: -194. The entrance to the prison is west of the audience chamber, and can also be accessed outside by the docks. From the stairs entrance to the prison, the party must venture west to reach a hallway with prison cells; the tieflings are in the second cell to the right.[1]
+To find the tieflings' location, the party must go downstairs into the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) at X: -173 Y: -194. The entrance to the prison is west of the audience chamber, and can also be accessed outside by the docks. From the stairs entrance to the prison, the party must venture west to reach a hallway with prison cells; the tieflings are in the second cell to the right.[1]
 
-If a party member attempts to speak to the tieflings, they are initially confronted by a guard, who says that no one is allowed to talk to the prisoners, who are property of [Balthazar](https://bg3.wiki/wiki/Balthazar). The interacting party member has three options to respond with:
+If a party member attempts to speak to the tieflings, they are initially confronted by a guard, who says that no one is allowed to talk to the prisoners, who are property of [Balthazar](../creatures/balthazar.md). The interacting party member has three options to respond with:
 
 [2]
 
@@ -110,15 +110,15 @@ If a party member attempts to speak to the tieflings, they are initially confron
 - [PERSUASION] What are the prisoners going to do? Talk me to death? (DC 14)
 - My apologies - won't happen again.
 
-Alternatively, if one or more party members slip into the cells by [Misty Step](https://bg3.wiki/wiki/Misty_Step), [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form), or other means, the guards do not confront them.
+Alternatively, if one or more party members slip into the cells by [Misty Step](../spells/level-2/misty-step.md), [Gaseous Form](../spells/level-3/gaseous-form.md), or other means, the guards do not confront them.
 
-If a party member speaks with Lia, she explains that the imprisoned [deep gnomes](https://bg3.wiki/wiki/Deep_Gnome) have some kind of plan, but she does not know the details. The deep gnomes are two cells down from the tieflings.
+If a party member speaks with Lia, she explains that the imprisoned [deep gnomes](../races/gnome.md) have some kind of plan, but she does not know the details. The deep gnomes are two cells down from the tieflings.
 
-[Wulbren](https://bg3.wiki/wiki/Wulbren), the deep gnome leader, is initially suspicious why someone who walks around the prison like they own the place would want to help him:
+[Wulbren](../creatures/wulbren-bongle.md), the deep gnome leader, is initially suspicious why someone who walks around the prison like they own the place would want to help him:
 
 [3]
 
-- Barcus told me you were here, and asked me to help. *(if Barcus Wroot was saved in [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome) and subsequently rescued with the Grymforge gnomes)*
+- Barcus told me you were here, and asked me to help. *(if Barcus Wroot was saved in [Rescue the Gnome](rescue-the-gnome.md) and subsequently rescued with the Grymforge gnomes)*
 - [PERSUASION] I know the tieflings imprisoned here - I want to break you all out. (DC 10)
 - [BERSERKER] [INTIMIDATION] ACCEPT MY HELP. OR DIE. **CHOOSE.** (DC 6)
 - [BARBARIAN] [INTIMIDATION] Accept my help or die in this pit - choose. (DC 6)
@@ -141,13 +141,13 @@ Conversely, telling Wulbren to *"die for all I care"* nets negative approval:
 
 #### Leaving by Boat
 
-The party can choose to follow Wulbren's plan to escape, which involves giving him an object that can smash rocks. This can be any *weapon* which causes bludgeoning damage, such as a generic [Mace](https://bg3.wiki/wiki/Mace). [Wulbren's Hammer](https://bg3.wiki/wiki/Wulbren%27s_Hammer) can be found by climbing up the iron ladder in [The Warden's](https://bg3.wiki/wiki/The_Warden) office at X: 574 Y: -646. This area is guarded by a [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature)) and entering it is considered trespassing, so, if caught, the party have to either sneak or deceive / bribe their way out of being sent to jail. If the party obtains Wulbren's hammer, he is extremely grateful and assumed he would never see it again.
+The party can choose to follow Wulbren's plan to escape, which involves giving him an object that can smash rocks. This can be any *weapon* which causes bludgeoning damage, such as a generic [Mace](../equipment/weapons/mace.md). [Wulbren's Hammer](../equipment/weapons/wulbrens-hammer.md) can be found by climbing up the iron ladder in [The Warden's](../creatures/the-warden.md) office at X: 574 Y: -646. This area is guarded by a [Scrying Eye (creature)](../creatures/scrying-eye-creature.md) and entering it is considered trespassing, so, if caught, the party have to either sneak or deceive / bribe their way out of being sent to jail. If the party obtains Wulbren's hammer, he is extremely grateful and assumed he would never see it again.
 
 Once a bludgeoning weapon is obtained, the party must go back to Wulbren and talk to him. This initiates a trade screen where the item can be "donated" to Wulbren. Alternatively, the weapon can be thrown into Wulbren's cell and he picks it up. A party member can now speak with Wulbren and either tell him to start the escape attempt immediately or to wait until they are ready. If the party long rests or fast travels at this point, the deep gnomes begin the escape without the party. If the party remains in the vicinity when Wulbren breaks the wall, the guards become hostile and combat starts.
 
-One strategy to avoid combat is to get up the rocky ledge to the west of the cells by climbing or using [Fly](https://bg3.wiki/wiki/Fly_(class_action)), [Jump](https://bg3.wiki/wiki/Jump) or [Misty Step](https://bg3.wiki/wiki/Misty_Step). The ledge leads to the back area of the gnomes' cell at X: 568 Y: -612 and the tieflings' cell at X: 600 Y: -617. Both back walls of the cells can be broken down with Force damage. There is also a boat at X: 575 Y: -576 fixed with brittle chains. After breaking down the walls, the deep gnomes and tieflings run to the boat. The party should also run to the boat to aid the characters breaking the chains. While this happens, the prison guards – alerted by the Scrying Eyes, become hostile and try to hinder the prisoners from escaping. After defeating the guards, all surviving prisoners move to the boat, and the party must speak to Wulbren and decide if they want to accompany him to his next destination.
+One strategy to avoid combat is to get up the rocky ledge to the west of the cells by climbing or using [Fly](../features/actions/fly-class-action.md), [Jump](../features/actions/jump.md) or [Misty Step](../spells/level-2/misty-step.md). The ledge leads to the back area of the gnomes' cell at X: 568 Y: -612 and the tieflings' cell at X: 600 Y: -617. Both back walls of the cells can be broken down with Force damage. There is also a boat at X: 575 Y: -576 fixed with brittle chains. After breaking down the walls, the deep gnomes and tieflings run to the boat. The party should also run to the boat to aid the characters breaking the chains. While this happens, the prison guards – alerted by the Scrying Eyes, become hostile and try to hinder the prisoners from escaping. After defeating the guards, all surviving prisoners move to the boat, and the party must speak to Wulbren and decide if they want to accompany him to his next destination.
 
-The interacting party member can suggest going to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) if they have already been there. If they have not, then selecting *"I don't - but I'll join you on the boat. We'll see where we end up."* sends the escaped prisoners to the Last Light Inn and the party gets a cutscene similar to which they would from entering the Last Light Inn for the first time.
+The interacting party member can suggest going to [Last Light Inn](../locations/last-light-inn.md) if they have already been there. If they have not, then selecting *"I don't - but I'll join you on the boat. We'll see where we end up."* sends the escaped prisoners to the Last Light Inn and the party gets a cutscene similar to which they would from entering the Last Light Inn for the first time.
 
 ##### Left Behind
 
@@ -164,24 +164,24 @@ The prisoners can be forced to abandon Wulbren's plan and go through Moonrise To
 
 #### Cleaning Out the Prison before the escape
 
-The party can clear out the prison before dealing with the prisoners to safely ensure everyone survives the escape; the other characters of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) do not become hostile. An easy way to do this is to kill the Warden in her office, then wait. Enemies patrolling nearby intermittently walk in and can be slowly picked off. Alternatively, party members can stand at either end of the path next to the chasm and push the guards in with [Throw](https://bg3.wiki/wiki/Throw), [Shove](https://bg3.wiki/wiki/Shove), [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) or [Thunderwave](https://bg3.wiki/wiki/Thunderwave). A Scrying Eye killed in one hit only causes other Scrying Eyes to turn hostile. Once both of the Scrying Eyes are destroyed and the two guards which patrol in front of the prisoners' cells are defeated, the party can open the cells through the levers in the Warden's office, break the back walls of the cells or give Wulbren his hammer; the prisoners can then safely escape.
+The party can clear out the prison before dealing with the prisoners to safely ensure everyone survives the escape; the other characters of [Moonrise Towers](../locations/moonrise-towers.md) do not become hostile. An easy way to do this is to kill the Warden in her office, then wait. Enemies patrolling nearby intermittently walk in and can be slowly picked off. Alternatively, party members can stand at either end of the path next to the chasm and push the guards in with [Throw](../features/actions/throw.md), [Shove](../features/actions/shove.md), [Eldritch Blast](../spells/level-0/eldritch-blast.md) or [Thunderwave](../spells/level-1/thunderwave.md). A Scrying Eye killed in one hit only causes other Scrying Eyes to turn hostile. Once both of the Scrying Eyes are destroyed and the two guards which patrol in front of the prisoners' cells are defeated, the party can open the cells through the levers in the Warden's office, break the back walls of the cells or give Wulbren his hammer; the prisoners can then safely escape.
 
 ### Returning to Last Light
 
-Once the prisoners have escaped, the party can either go with them to Last Light Inn or fast travel there. If they speak with Alfira and Lakrissa (if she survived), they are rewarded with the [Potent Robe](https://bg3.wiki/wiki/Potent_Robe). Further behind the bar Lia and Cal reunite with Rolan. Finally, beneath the bridge leading north of the Last Light Inn, down the steps behind the ox stables, Danis rejoins Bex. The interacting party member is rewarded with some of [Bex's Handmade Cookies](https://bg3.wiki/wiki/Bex%27s_Handmade_Cookies). Once the party has spoken to all three of these groups (assuming they survive), this quest is completed.[4]
+Once the prisoners have escaped, the party can either go with them to Last Light Inn or fast travel there. If they speak with Alfira and Lakrissa (if she survived), they are rewarded with the [Potent Robe](../equipment/armour/potent-robe.md). Further behind the bar Lia and Cal reunite with Rolan. Finally, beneath the bridge leading north of the Last Light Inn, down the steps behind the ox stables, Danis rejoins Bex. The interacting party member is rewarded with some of [Bex's Handmade Cookies](../items/consumables/bexs-handmade-cookies.md). Once the party has spoken to all three of these groups (assuming they survive), this quest is completed.[4]
 
 ### Time Limit
 
-While this quest is not limited by long rests, there is a story limitation on it. If [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic) is completed, then once the party returns from the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), this quest automatically ends. When this happens, the quest says that the prisoners were never found.
+While this quest is not limited by long rests, there is a story limitation on it. If [Find Ketheric Thorm's Relic](find-ketheric-thorms-relic.md) is completed, then once the party returns from the [Shadowfell](../locations/shadowfell.md), this quest automatically ends. When this happens, the quest says that the prisoners were never found.
 
-The rewards must be collected before leaving [Act Two](https://bg3.wiki/wiki/Act_Two). The rescued tieflings do not grant their rewards if and when they are encountered in Baldur's Gate in [Act Three](https://bg3.wiki/wiki/Act_Three).
+The rewards must be collected before leaving [Act Two](acts/act-two.md). The rescued tieflings do not grant their rewards if and when they are encountered in Baldur's Gate in [Act Three](acts/act-three.md).
 
 ## Quest rewards
 
 Rescuing the gnomes as well as the tieflings grants the following inspiration:
 
-- [Always a Way Out](https://bg3.wiki/wiki/Criminal#Always_a_Way_Out) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Breakout!](https://bg3.wiki/wiki/Folk_Hero#Breakout!) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
+- [Always a Way Out](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Breakout!](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
 
 From Alfira:
 
@@ -189,9 +189,9 @@ From Alfira:
 - ~470 gp if all tieflings rescued. If only one tiefling survives, approximate 250 gp is rewarded instead.
 - Scrolls- 3 (1 very rare, 1rare, 1 common rarity).
 - Potions- 3 (randomized).
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial)
-- [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle)
-- [Potent Robe](https://bg3.wiki/wiki/Potent_Robe)
+- [Acid Vial](../items/consumables/acid-vial.md)
+- [Grease Bottle](../items/consumables/grease-bottle.md)
+- [Potent Robe](../equipment/armour/potent-robe.md)
 
 From Rolan:
 
@@ -200,7 +200,7 @@ From Rolan:
 
 From Bex:
 
-- [Bex's Handmade Cookies](https://bg3.wiki/wiki/Bex%27s_Handmade_Cookies)
+- [Bex's Handmade Cookies](../items/consumables/bexs-handmade-cookies.md)
 - ~55 EXP
 
 After talking to all 3 above:
@@ -212,4 +212,4 @@ After talking to all 3 above:
 1. ↑ As of Hotfix 6, taking the prisoners through Moonrise Towers has a number of odd glitches. Once the prisoners exit the prison to the docks, if any of the prisoners are left in the prison before the party moves to the docks, even if the prison has been cleared of enemies, then those prisoners remain in the prison and cannot be moved or spoken with. If the party fast travels or long rests, then they show up as dead.
 2. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_NGB_Jailbreak_SpeakToPrisonerCrime](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_NGB_Jailbreak_SpeakToPrisonerCrime.html)
 3. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_Jailbreak_Wulbren](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_Jailbreak_Wulbren.html)
-4. ↑ As of Patch 6, Danis may end up waiting at the Last Light Inn dock, as if waiting for the harper to clear them for entry, if the prisoners are released via the exit to the docks. To allow the party to complete the quest, the [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) cantrip can be used to bait him to proximity with Bex where engaging in dialogue with either character plays the regular cutscene. Alternatively, it is possible to use [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon) to carry Danis to Bex's location.
+4. ↑ As of Patch 6, Danis may end up waiting at the Last Light Inn dock, as if waiting for the harper to clear them for entry, if the prisoners are released via the exit to the docks. To allow the party to complete the quest, the [Minor Illusion](../spells/level-0/minor-illusion.md) cantrip can be used to bait him to proximity with Bex where engaging in dialogue with either character plays the regular cutscene. Alternatively, it is possible to use [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md) to carry Danis to Bex's location.

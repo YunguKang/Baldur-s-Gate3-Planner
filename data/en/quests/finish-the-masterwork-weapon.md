@@ -13,7 +13,7 @@ wiki_categories:
 
 # Finish the Masterwork Weapon
 
-**Finish the Masterwork Weapon** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. It can be acquired by picking up [Highcliff's Journal](https://bg3.wiki/wiki/Highcliff%27s_Journal) in one of the houses in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) or by looting [Highcliff's Blueprints](https://bg3.wiki/wiki/Highcliff%27s_Blueprints) in the basement of the same house.
+**Finish the Masterwork Weapon** is a [Quest](quests.md) in [Act One](acts/act-one.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. It can be acquired by picking up [Highcliff's Journal](../items/books/highcliffs-journal.md) in one of the houses in the [Blighted Village](../meta/blighted-village.md) or by looting [Highcliff's Blueprints](../items/books/highcliffs-blueprints.md) in the basement of the same house.
 
 ## Objectives
 
@@ -40,16 +40,16 @@ Quest Completed!
 
 ## Walkthrough
 
-After starting the quest, the [Sussur Tree Bark](https://bg3.wiki/wiki/Sussur_Tree_Bark) can be obtained from the Sussur Tree in the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow) in the [Underdark](https://bg3.wiki/wiki/Underdark) X: -14 Y: -138.
+After starting the quest, the [Sussur Tree Bark](../items/other/sussur-tree-bark.md) can be obtained from the Sussur Tree in the [Dread Hollow](../locations/dread-hollow.md) in the [Underdark](../locations/underdark.md) X: -14 Y: -138.
 
-To forge a weapon, use the blacksmith's bellows to light the furnace in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) / [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: -446 Y: -378. Once lit, Sussur Tree Bark must be [combined](https://bg3.wiki/wiki/Combining) with the furnace, which turns the flames from red to blue. Finally, using a plain dagger, greatsword, or sickle in the active furnace results in creating a Sussur weapon with +1 enchantment and the ability to silence on hit.
+To forge a weapon, use the blacksmith's bellows to light the furnace in the [Whispering Depths](../locations/whispering-depths.md) / [Blighted Village](../meta/blighted-village.md) at X: -446 Y: -378. Once lit, Sussur Tree Bark must be [combined](../core-rules/combining.md) with the furnace, which turns the flames from red to blue. Finally, using a plain dagger, greatsword, or sickle in the active furnace results in creating a Sussur weapon with +1 enchantment and the ability to silence on hit.
 
-Forging a Sussur weapon grants the inspiration [The Finest Ingredients](https://bg3.wiki/wiki/Guild_Artisan#The_Finest_Ingredients) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+Forging a Sussur weapon grants the inspiration [The Finest Ingredients](../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
 ## Quest rewards
 
 One of:
 
-- [Sussur Dagger](https://bg3.wiki/wiki/Sussur_Dagger)
-- [Sussur Greatsword](https://bg3.wiki/wiki/Sussur_Greatsword)
-- [Sussur Sickle](https://bg3.wiki/wiki/Sussur_Sickle)
+- [Sussur Dagger](../equipment/weapons/sussur-dagger.md)
+- [Sussur Greatsword](../equipment/weapons/sussur-greatsword.md)
+- [Sussur Sickle](../equipment/weapons/sussur-sickle.md)

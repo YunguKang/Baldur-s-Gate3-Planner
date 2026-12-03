@@ -14,7 +14,7 @@ wiki_categories:
 
 # Help Kith'rak Voss
 
-**Help Kith'rak Voss** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3 that is added after you speak with [Voss](https://bg3.wiki/wiki/Voss) after he approaches you in the camp.
+**Help Kith'rak Voss** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3 that is added after you speak with [Voss](../creatures/voss.md) after he approaches you in the camp.
 
 ## Objectives
 
@@ -77,24 +77,24 @@ Quest Complete
 
 ### Encountering Voss
 
-Kith'rak Voss initially approaches the party as part of [Discover the Artefact's Secrets](https://bg3.wiki/wiki/Discover_the_Artefact%27s_Secrets) and [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) personal quest, [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior). He is briefly seen in the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), where he refers the party to seek out the Githyanki Crèche inside [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+Kith'rak Voss initially approaches the party as part of [Discover the Artefact's Secrets](discover-the-artefacts-secrets.md) and [Lae'zel's](../creatures/laezel.md) personal quest, [The Githyanki Warrior](the-githyanki-warrior.md). He is briefly seen in the [Mountain Pass](../locations/mountain-pass.md), where he refers the party to seek out the Githyanki Crèche inside [Rosymorn Monastery](../locations/rosymorn-monastery.md).
 
-After meeting [Vlaakith](https://bg3.wiki/wiki/Vlaakith), leaving the [Astral Prism](https://bg3.wiki/wiki/Astral_Plane) and discussing with Lae'zel what happened inside, Voss approaches the camp, during a [long rest](https://bg3.wiki/wiki/Resting) (including a forced one, when moving outside the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)). He tells the party to help the person in the Astral Prism as much as they can. He explains that he and his warriors are going to Baldur's Gate and the party should meet with him at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress).
+After meeting [Vlaakith](../creatures/vlaakith.md), leaving the [Astral Prism](../locations/astral-plane.md) and discussing with Lae'zel what happened inside, Voss approaches the camp, during a [long rest](../core-rules/resting.md) (including a forced one, when moving outside the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)). He tells the party to help the person in the Astral Prism as much as they can. He explains that he and his warriors are going to Baldur's Gate and the party should meet with him at [Sharess' Caress](../locations/sharess-caress.md).
 
-Once reaching Sharess' Caress in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), the party can speak with the proprietor, [Mamzell Amira](https://bg3.wiki/wiki/Amira). She can be asked what she has to offer. Amira mentions that a devil is in residence - [Raphael](https://bg3.wiki/wiki/Raphael). At the bar, [Korrilla Hearthflame](https://bg3.wiki/wiki/Korrilla_Hearthflame) is also around, informing the party that Raphael wishes to speak with them. They both refer the party to the upper floor of the tavern.
+Once reaching Sharess' Caress in [Wyrm's Crossing](../locations/wyrms-crossing.md), the party can speak with the proprietor, [Mamzell Amira](../creatures/amira.md). She can be asked what she has to offer. Amira mentions that a devil is in residence - [Raphael](../creatures/raphael.md). At the bar, [Korrilla Hearthflame](../creatures/korrilla-hearthflame.md) is also around, informing the party that Raphael wishes to speak with them. They both refer the party to the upper floor of the tavern.
 
-At the top floor is the Devil's Den, and Raphael. Kith'rak Voss is inside trying to deal with Raphael, but Raphael sends him away. Voss tells the party that he waits outside to hear how their conversation with Raphael went. Raphael does indeed have a proposition for the party. He is in possession of the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) - a tool which can break the cage that holds [Orpheus](https://bg3.wiki/wiki/Orpheus). In return, he wants the party to retrieve the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus), which is being used to control the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain).
+At the top floor is the Devil's Den, and Raphael. Kith'rak Voss is inside trying to deal with Raphael, but Raphael sends him away. Voss tells the party that he waits outside to hear how their conversation with Raphael went. Raphael does indeed have a proposition for the party. He is in possession of the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) - a tool which can break the cage that holds [Orpheus](../creatures/orpheus.md). In return, he wants the party to retrieve the [Crown of Karsus](../items/other/crown-of-karsus.md), which is being used to control the [Elder Brain](../creatures/elder-brain.md).
 
 ### Obtaining the Hammer
 
-Raphael's proposal can be rejected or accepted, as part of [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil). If rejected, he states that he remains at Sharess' Caress for some time in case they change their mind. If accepted, he creates a [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract) and the party instantly feel a pang of regret, starting [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal). In this instance, Raphael immediately relinquishes the Hammer to the party.
+Raphael's proposal can be rejected or accepted, as part of [Deal with the Devil](deal-with-the-devil.md). If rejected, he states that he remains at Sharess' Caress for some time in case they change their mind. If accepted, he creates a [Soul-Sworn Contract](../world/soul-sworn-contract.md) and the party instantly feel a pang of regret, starting [Escape the Deal](escape-the-deal.md). In this instance, Raphael immediately relinquishes the Hammer to the party.
 
-There is also the option to steal the Orphic Hammer, by pursuing the quest [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus).
+There is also the option to steal the Orphic Hammer, by pursuing the quest [Free Orpheus](free-orpheus.md).
 
 ### Showing the Hammer to Voss
 
-If signing the deal with Raphael, the party can show it to Voss immediately. Voss gifts the party a [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane), a mighty weapon and a precious cultural item of the Githyanki. He then departs to prepare his forces to take on the Elder Brain. If refusing the deal, Voss relocates to the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) near the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) waypoint. There, he waits for the party and grants them the sword, if they show him the Orphic Hammer: after this he leaves to gather his forces. If Lae'zel has forsaken Vlaakith it is well worth having her in the party while speaking with Voss, as she gets multiple [Approval](https://bg3.wiki/wiki/Approval) boosts during the conversation and unique dialogue with Voss.
+If signing the deal with Raphael, the party can show it to Voss immediately. Voss gifts the party a [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md), a mighty weapon and a precious cultural item of the Githyanki. He then departs to prepare his forces to take on the Elder Brain. If refusing the deal, Voss relocates to the [Lower City Sewers](../locations/lower-city-sewers.md) near the [Undercity Ruins](../locations/undercity-ruins.md) waypoint. There, he waits for the party and grants them the sword, if they show him the Orphic Hammer: after this he leaves to gather his forces. If Lae'zel has forsaken Vlaakith it is well worth having her in the party while speaking with Voss, as she gets multiple [Approval](../core-rules/approval.md) boosts during the conversation and unique dialogue with Voss.
 
 ## Quest Rewards
 
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane)
+- [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md)

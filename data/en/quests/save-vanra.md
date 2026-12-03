@@ -15,12 +15,12 @@ wiki_categories:
 
 # Save Vanra
 
-**Save Vanra** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) in the [Lower City](https://bg3.wiki/wiki/Lower_City). This quest is only available if [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina) was completed in Act One.
+**Save Vanra** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Lora Bergauz](../creatures/lora-bergauz.md) in the [Lower City](../locations/lower-city.md). This quest is only available if [Save Mayrina](save-mayrina.md) was completed in Act One.
 
 > “ Varna, my sweet, big and strong you will grow
 > And across this land such evil we'll sow. „
 
-— [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), reciting a twisted lullabye[1] while in her [lair](https://bg3.wiki/wiki/The_Blushing_Mermaid#Ethel's_Lair) in the basement of the Blushing Mermaid
+— [Auntie Ethel](../creatures/auntie-ethel.md), reciting a twisted lullabye[1] while in her [lair](../locations/the-blushing-mermaid.md) in the basement of the Blushing Mermaid
 
 ## Objectives
 
@@ -85,45 +85,45 @@ Quest Complete
 
 ### A mother in distress
 
-Lora, a distressed mother, is in the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) at X: 155 Y: -14, angrily shouting at Blaze [Liara Portyr](https://bg3.wiki/wiki/Liara_Portyr). If a party member asks what is going on, Lora explains that her daughter, [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz) has gone missing and the Flaming Fist said she had a lead. She vents her frustration however, as she has explained it to Liara several times.
+Lora, a distressed mother, is in the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md) at X: 155 Y: -14, angrily shouting at Blaze [Liara Portyr](../creatures/liara-portyr.md). If a party member asks what is going on, Lora explains that her daughter, [Vanra](../creatures/vanra-bergauz.md) has gone missing and the Flaming Fist said she had a lead. She vents her frustration however, as she has explained it to Liara several times.
 
-A passive DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) reveals a faint trace of magic around Liara. Passing another Arcana check reveals that her memory has been magically tampered with, making her immediately forget why Lora is there at all:
+A passive DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) reveals a faint trace of magic around Liara. Passing another Arcana check reveals that her memory has been magically tampered with, making her immediately forget why Lora is there at all:
 
 [2]
 
 - [ARCANA] *Examine the Flaming Fist.* (DC 18)
 
-Regardless of option chosen, the party can choose to help Lora find her daughter, beginning the quest. Then Lora describes Vanra and adds that she was last seen at the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid).
+Regardless of option chosen, the party can choose to help Lora find her daughter, beginning the quest. Then Lora describes Vanra and adds that she was last seen at the [Blushing Mermaid](../locations/the-blushing-mermaid.md).
 
 ### Locating the hag
 
-After speaking to Lora, the party must investigate the Blushing Mermaid and speak to [Captain Grisly](https://bg3.wiki/wiki/Grisly), who was present during Vanra's abduction. If Lora has not been spoken to, then Grisly does not speak to the party and says she is too hungover to talk. Speaking to Grisly about Vanra's disappearance, she claims Lora has gone mad and is dangerous, threatening her customers. She states Vanra is not real, and is a delusion that Lora cooked up. Believing Lora to be a threat, she intends to put a hit out on her, and offers 3000 gp to the party if they are willing to take her out. [Rogues](https://bg3.wiki/wiki/Rogue) can ask Grisly to double the monetary reward and she agrees. If the party performs the deed and kills Lora, the quest is concluded with the amount of gold agreed and Ethel reveals herself.
+After speaking to Lora, the party must investigate the Blushing Mermaid and speak to [Captain Grisly](https://bg3.wiki/wiki/Grisly), who was present during Vanra's abduction. If Lora has not been spoken to, then Grisly does not speak to the party and says she is too hungover to talk. Speaking to Grisly about Vanra's disappearance, she claims Lora has gone mad and is dangerous, threatening her customers. She states Vanra is not real, and is a delusion that Lora cooked up. Believing Lora to be a threat, she intends to put a hit out on her, and offers 3000 gp to the party if they are willing to take her out. [Rogues](../classes/rogue.md) can ask Grisly to double the monetary reward and she agrees. If the party performs the deed and kills Lora, the quest is concluded with the amount of gold agreed and Ethel reveals herself.
 
-If, after being given Grisly's offer, the party choose *"Absolutely not - I refuse to do your dirty work."* then 'Grisly' drops the act and reveals herself to be [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), a hag. Grisly's true identity can also be exposed by finding a note in the Blushing Mermaid which contains a [report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow%27s), using terms like 'Auntie.' The note is inside a rosewood desk in the same room as Grisly at X: -123 Y: -93. Alternatively, the party can find their way to the Hag's Basement, which looks like a Hag's Lair, and find the real Captain Grisly. Afterwards, the party can confront Grisly with the information they found and she instantly drops the act. The hag also drops the act if the party attacks one of the [Tipplesome Patrons](https://bg3.wiki/wiki/Tipplesome_Patron) at the top floor of The Blushing Mermaid.
+If, after being given Grisly's offer, the party choose *"Absolutely not - I refuse to do your dirty work."* then 'Grisly' drops the act and reveals herself to be [Auntie Ethel](../creatures/auntie-ethel.md), a hag. Grisly's true identity can also be exposed by finding a note in the Blushing Mermaid which contains a [report on Old Garlow's](../items/books/report-on-old-garlows.md), using terms like 'Auntie.' The note is inside a rosewood desk in the same room as Grisly at X: -123 Y: -93. Alternatively, the party can find their way to the Hag's Basement, which looks like a Hag's Lair, and find the real Captain Grisly. Afterwards, the party can confront Grisly with the information they found and she instantly drops the act. The hag also drops the act if the party attacks one of the [Tipplesome Patrons](../creatures/tipplesome-patron.md) at the top floor of The Blushing Mermaid.
 
 ### Dealing with the hag
 
 After Ethel's identity is revealed, she tells the party that she ate Vanra, and the girl sits in her belly, slowly transforming into a new hag. She also tells the party that she would fight them, but does not want to exert herself while she is 'pregnant' - demanding they instead walk away and let her make a new hag. The party can tell her off, ask her to make a better offer, or walk away as she demands.
 
-If a party member "tells her off", she warns them not to tangle with her and that Vanra will die if they do, while she will resurrect again. Then, she disappears to her lair and several bar patrons transform into hostile redcaps. It is recommended to avoid killing any bystanders with AOE attacks during this fight, as this may trigger guards to join in against the party. If the party agrees to walk away, Ethel disappears, and the bar does not turn hostile. If a party member attempts to deal with Ethel by stating "make me an offer," then Ethel only deals with them if they did not kill her (or humiliate her by getting [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair)) during [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina). Otherwise, she says they lost that privilege when they killed her.
+If a party member "tells her off", she warns them not to tangle with her and that Vanra will die if they do, while she will resurrect again. Then, she disappears to her lair and several bar patrons transform into hostile redcaps. It is recommended to avoid killing any bystanders with AOE attacks during this fight, as this may trigger guards to join in against the party. If the party agrees to walk away, Ethel disappears, and the bar does not turn hostile. If a party member attempts to deal with Ethel by stating "make me an offer," then Ethel only deals with them if they did not kill her (or humiliate her by getting [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md)) during [Save Mayrina](save-mayrina.md). Otherwise, she says they lost that privilege when they killed her.
 
-If the party kills Lora, the [Amulet of Windrider](https://bg3.wiki/wiki/Amulet_of_Windrider) can be found on her corpse. By agreeing with Ethel's request to stay out of her business and not go after her, Ethel pledges her support to fight alongside the party in the final battle and is added to [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies). She also provides 3000 gold for "her favorite mommy-killer" as was previously agreed upon.
+If the party kills Lora, the [Amulet of Windrider](../equipment/amulets/amulet-of-windrider.md) can be found on her corpse. By agreeing with Ethel's request to stay out of her business and not go after her, Ethel pledges her support to fight alongside the party in the final battle and is added to [Gather Your Allies](gather-your-allies-quest.md). She also provides 3000 gold for "her favorite mommy-killer" as was previously agreed upon.
 
 ### The Hag's Basement
 
 The Hag's basement can be found by entering either the old oak door near the entrance to the Blushing Mermaid or the cellar door down the stairs in the same room Grisly was wandering. Jumping up on top of the alcohol barrels and moving towards the small passage starts an Investigation check. Succeeding reveals that the wall is an illusion the party can simply walk through, climb down a ladder, and through a set of double doors which can be unlocked with Auntie Ethel's Lair Key or by lockpicking the door.
 
-To the south of the double doors are several explosive traps, as well as four masked victims who become hostile if they detect the party. If the party instead moves east towards a door in the wooden wall (DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)), they can avoid fighting these victims. Continuing past the wooden wall, the party can encounter Ethel, if her identity was revealed. She becomes hostile and tells the party to die. If Ethel did not reveal herself, then this area is empty, allowing the party time to investigate. In this instance, Ethel does not appear unless a party member destroys one of her Pearlspore Bells.
+To the south of the double doors are several explosive traps, as well as four masked victims who become hostile if they detect the party. If the party instead moves east towards a door in the wooden wall (DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)), they can avoid fighting these victims. Continuing past the wooden wall, the party can encounter Ethel, if her identity was revealed. She becomes hostile and tells the party to die. If Ethel did not reveal herself, then this area is empty, allowing the party time to investigate. In this instance, Ethel does not appear unless a party member destroys one of her Pearlspore Bells.
 
 #### Using Hag's Bane
 
-If [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors) is already complete, then the party has a solution to rescue Vanra - [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane), a potion which can make a Hag throw up her victim. Hag's Bane can be crafted using [Alchemy](https://bg3.wiki/wiki/Alchemy) by using one Essence, which requires either three [Sylvan Stone](https://bg3.wiki/wiki/Sylvan_Stone), [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)), [Crystalline Lens](https://bg3.wiki/wiki/Crystalline_Lens), or any other type of Essence material. This must be combined with the [Ashes of Dried Fey Flower](https://bg3.wiki/wiki/Ashes_of_Dried_Fey_Flower) found in the safe of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place).
+If [Help the Hag Survivors](help-the-hag-survivors.md) is already complete, then the party has a solution to rescue Vanra - [Hag's Bane](../items/consumables/hags-bane.md), a potion which can make a Hag throw up her victim. Hag's Bane can be crafted using [Alchemy](../core-rules/alchemy.md) by using one Essence, which requires either three [Sylvan Stone](../items/other/sylvan-stone.md), [Timmask Spores](../items/other/timmask-spores-ingredient.md), [Crystalline Lens](../items/other/crystalline-lens.md), or any other type of Essence material. This must be combined with the [Ashes of Dried Fey Flower](../items/other/ashes-of-dried-fey-flower.md) found in the safe of [Old Garlow's Place](../locations/old-garlows-place.md).
 
-*[Ashes of Dried Fey Flower](https://bg3.wiki/wiki/Ashes_of_Dried_Fey_Flower) is not marked as Story Item, and thus can be easily used by mistake while preparing any other alchemical solution which requires ashes as a secondary component. For this reason, if a party member wants to use [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane) on Ethel, it is recommended to brew it immediately once the special component is obtained. The recipe for Hag's Bane falls into Grenades category of the Alchemy menu.*
+*[Ashes of Dried Fey Flower](../items/other/ashes-of-dried-fey-flower.md) is not marked as Story Item, and thus can be easily used by mistake while preparing any other alchemical solution which requires ashes as a secondary component. For this reason, if a party member wants to use [Hag's Bane](../items/consumables/hags-bane.md) on Ethel, it is recommended to brew it immediately once the special component is obtained. The recipe for Hag's Bane falls into Grenades category of the Alchemy menu.*
 
-When fighting against Ethel, throwing the Hag's Bane at her gives her the [Nauseous](https://bg3.wiki/wiki/Nauseous) condition, and she throws up Vanra. Using the potion must be done *before* Ethel is defeated, otherwise Vanra dies.
+When fighting against Ethel, throwing the Hag's Bane at her gives her the [Nauseous](../conditions/nauseous.md) condition, and she throws up Vanra. Using the potion must be done *before* Ethel is defeated, otherwise Vanra dies.
 
-Alternately, the Hag's Bane can be thrown at "Captain Grisly" while she is still in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid). She then transforms into Ethel, throws up Vanra, and teleports away, triggering the same redcap fight. Talking to Vanra after the fight results in her running home, completing the quest.
+Alternately, the Hag's Bane can be thrown at "Captain Grisly" while she is still in the [Blushing Mermaid](../locations/the-blushing-mermaid.md). She then transforms into Ethel, throws up Vanra, and teleports away, triggering the same redcap fight. Talking to Vanra after the fight results in her running home, completing the quest.
 
 #### Pearlspore Bells
 
@@ -135,17 +135,17 @@ The three Pearlspore Bells are at their respective locations:
 2. In the northeastern corner of the room at X: -2320 Y: -92
 3. On a cliff in the northwestern corner of the room, north of the gilded chest at X: -2351 Y: -96
 
-Each of them has the "Healing Pearl" status and 55 HP on Balanced [difficulty](https://bg3.wiki/wiki/Difficulty) and 97 HP on Tactician difficulty, as well as [Volatile Fungus](https://bg3.wiki/wiki/Volatile_Fungus), and [Fungal Resistance](https://bg3.wiki/wiki/Fungal_Resistance).
+Each of them has the "Healing Pearl" status and 55 HP on Balanced [difficulty](../core-rules/difficulty.md) and 97 HP on Tactician difficulty, as well as [Volatile Fungus](../conditions/volatile-fungus.md), and [Fungal Resistance](../conditions/fungal-resistance.md).
 
 #### Cutting out Vanra
 
 If Hag's Bane has not been crafted, it is still possible to save Vanra by cutting her out of Ethel's stomach. This is achieved by toggling non-lethal damage and defeating Ethel with fists or melee weapons. After Ethel is knocked out, there is an option to cut Vanra free of the hag.
 
-Using the Hag's Bane or cutting out Vanra results in **Save Vanra** being successfully completed, granting the inspiration [Child Protection Agents](https://bg3.wiki/wiki/Acolyte#Child_Protection_Agents) for characters with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.
+Using the Hag's Bane or cutting out Vanra results in **Save Vanra** being successfully completed, granting the inspiration [Child Protection Agents](../backgrounds/acolyte.md) for characters with the [Acolyte](../backgrounds/acolyte.md) background.
 
 ### Saving Grisly
 
-The same as her last hag den, Ethel has a number of humans of enthralled via their masks. Most of these individuals are too far gone to properly save, and simply mutter about their curses if Ethel is slain. However, one of them can be saved - the real Captain Grisly, who is forced to attack the party if they fight against Ethel, like the other servants. If Grisly is left alive after Ethel's defeat, she is freed from Ethel's influence and removes her mask. This can be done by ignoring her during the combat or by knocking her out and taking a [Long Rest](https://bg3.wiki/wiki/Resting#Long_Rest). Upon speaking to Grisly after Ethel's demise she is immensely grateful to the party for liberating her, and proclaims that the Blushing Mermaid is as much as the party's home as hers.
+The same as her last hag den, Ethel has a number of humans of enthralled via their masks. Most of these individuals are too far gone to properly save, and simply mutter about their curses if Ethel is slain. However, one of them can be saved - the real Captain Grisly, who is forced to attack the party if they fight against Ethel, like the other servants. If Grisly is left alive after Ethel's defeat, she is freed from Ethel's influence and removes her mask. This can be done by ignoring her during the combat or by knocking her out and taking a [Long Rest](../core-rules/resting.md). Upon speaking to Grisly after Ethel's demise she is immensely grateful to the party for liberating her, and proclaims that the Blushing Mermaid is as much as the party's home as hers.
 
 If the player knocks out (rather than kills) the other masked characters, attempting to remove their masks will draw the disapproval of Grisly for some reason. If the masks are successfully removed and the party revisits the area after a long rest, the characters will be awake, but appear as if the masks had not been removed. They continue the same behavior and dialogue as before, and even appear to have their masks equipped again. However, killing and/or knocking them out a second time will not result in another mask in their inventory.
 
@@ -153,17 +153,17 @@ If the player knocks out (rather than kills) the other masked characters, attemp
 
 Inspiration:
 
-- [Finding Vanra](https://bg3.wiki/wiki/Urchin#Finding_Vanra) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [Finding Vanra](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
 If Vanra is successfully saved, Lora grants the following rewards in her home, southwest of the Lower City Central waypoint at X: -61 Y: -91:
 
-- [Amulet of Windrider](https://bg3.wiki/wiki/Amulet_of_Windrider)
-- [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative)
+- [Amulet of Windrider](../equipment/amulets/amulet-of-windrider.md)
+- [Duellist's Prerogative](../equipment/weapons/duellists-prerogative.md)
 
 If Lora was killed on Ethel's orders:
 
 - 3000 gp **or** 6000 gp
-- [Veil of the Weird](https://bg3.wiki/wiki/Veil_of_the_Weird) - available through [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- [Veil of the Weird](../spells/level-0/veil-of-the-weird.md) - available through [Gather Your Allies](gather-your-allies-quest.md)
 
 ## Bugs
 

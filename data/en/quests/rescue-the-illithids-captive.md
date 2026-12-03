@@ -15,9 +15,9 @@ wiki_categories:
 
 # Rescue the Illithids' Captive
 
-**Rescue the Illithid's Captive** is a [quest](https://bg3.wiki/wiki/Quest) in the [Prologue](https://bg3.wiki/wiki/Prologue) of *Baldur's Gate 3*. It can be initiated by approaching [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) [Mind Flayer Pod](https://bg3.wiki/wiki/Mind_Flayer_Pod) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid).
+**Rescue the Illithid's Captive** is a [quest](quests.md) in the [Prologue](escape-the-nautiloid.md) of *Baldur's Gate 3*. It can be initiated by approaching [Shadowheart's](../creatures/shadowheart.md) [Mind Flayer Pod](../world/mind-flayer-pod.md) on the [Nautiloid](../locations/nautiloid.md).
 
-This quest is not available if the player chooses Shadowheart as their [Origin](https://bg3.wiki/wiki/Origin).
+This quest is not available if the player chooses Shadowheart as their [Origin](../character-creation/origins.md).
 
 ## Objectives
 
@@ -31,7 +31,7 @@ Find a way to release the captive.
 Talk to the half-elf.
 
 - **If the player character used the Eldritch Rune:** *"We opened the pod using an Eldritch Rune, and freed the captive. We should speak to her."*
-- **If the player character passed a [Strength](https://bg3.wiki/wiki/Strength) check as a [barbarian](https://bg3.wiki/wiki/Barbarian):** *"We forced the pod open using our brute strength, freeing the captive. We should speak to her."*
+- **If the player character passed a [Strength](../core-rules/abilities/strength.md) check as a [barbarian](../classes/barbarian.md):** *"We forced the pod open using our brute strength, freeing the captive. We should speak to her."*
 
 Quest Completed!
 
@@ -42,7 +42,7 @@ Quest Completed!
 
 ## Walkthrough
 
-After the first imp fight on the Nautiloid, the party must enter a room with two unconscious victims of the mind flayers, a [high elf](https://bg3.wiki/wiki/Sacrificed_Cultist_(high_elf)) and [human](https://bg3.wiki/wiki/Sacrificed_Cultist_(human)). Towards the north-east side of the room, [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is trapped in a mind flayer pod.
+After the first imp fight on the Nautiloid, the party must enter a room with two unconscious victims of the mind flayers, a [high elf](../creatures/sacrificed-cultist-high-elf.md) and [human](../creatures/sacrificed-cultist-human.md). Towards the north-east side of the room, [Shadowheart](../creatures/shadowheart.md) is trapped in a mind flayer pod.
 
 If speaking to Shadowheart, she suggests trying to open the pod by using a nearby panel. The party can try one of the following options to physically free her from the pod:
 
@@ -61,7 +61,7 @@ If examining the nearby console, an empty socket is revealed. Sorcerers, Warlock
 - [SORCERER] [WARLOCK] [WIZARD] [ARCANA] *There's magic at work here. Determine what kind.* (DC 7)
   - *Inscribe the device with the glyphs you sensed from the pod's warding runes.*
 
-Otherwise, the party must obtain an [Eldritch Rune](https://bg3.wiki/wiki/Eldritch_Rune) from a corpse in the far east room at X: 62 Y: -355 which can be inserted into the empty socket in the console to power it up. A further check can be made to reveal that the console controls the release of the pod:
+Otherwise, the party must obtain an [Eldritch Rune](../items/other/eldritch-rune.md) from a corpse in the far east room at X: 62 Y: -355 which can be inserted into the empty socket in the console to power it up. A further check can be made to reveal that the console controls the release of the pod:
 
 [2]
 
@@ -75,11 +75,11 @@ Lastly, there is a final ability check to use the tadpole for the first time:
 
 After opening the pod, the party can recruit Shadowheart or ignore her.
 
-If the player character fails the DC 2 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) to open the pod using the Eldritch Rune, it is possible try again with [Lae'zel](https://bg3.wiki/wiki/Lae%27zel). If both characters fail the check, Shadowheart remains trapped in the pod but can be found after the [Prologue](https://bg3.wiki/wiki/Prologue) in [Act One](https://bg3.wiki/wiki/Act_One).
+If the player character fails the DC 2 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) to open the pod using the Eldritch Rune, it is possible try again with [Lae'zel](../creatures/laezel.md). If both characters fail the check, Shadowheart remains trapped in the pod but can be found after the [Prologue](escape-the-nautiloid.md) in [Act One](acts/act-one.md).
 
 ## Quest rewards
 
-- [Shadowheart](https://bg3.wiki/wiki/Shadowheart) as a temporary companion while on the Nautiloid.
+- [Shadowheart](../creatures/shadowheart.md) as a temporary companion while on the Nautiloid.
 
 ## Notes and references
 

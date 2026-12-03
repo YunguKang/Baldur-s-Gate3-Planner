@@ -17,12 +17,12 @@ wiki_categories:
 |  | This page is in the process of being constructed or reformatted. You are welcome to contribute as well.<br>Last edited on 2026-09-12. If multiple days have passed since, this template should be removed. |
 |---|---|
 
-**The Blade of Frontiers** is a personal quest for [Wyll's](https://bg3.wiki/wiki/Wyll) [origin](https://bg3.wiki/wiki/Origin), immediately starting in the [Prologue](https://bg3.wiki/wiki/Prologue). It is titled the same as his Companion quest and has two sub-quests: [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke) and [Wyrmway](https://bg3.wiki/wiki/Wyrmway).
+**The Blade of Frontiers** is a personal quest for [Wyll's](../creatures/wyll.md) [origin](../character-creation/origins.md), immediately starting in the [Prologue](escape-the-nautiloid.md). It is titled the same as his Companion quest and has two sub-quests: [The Grand Duke](the-grand-duke.md) and [Wyrmway](wyrmway.md).
 
 > “ Seven years ago, I was exiled from Baldur's Gate, the city I call home. My name is Wyll, but the people of the Sword Coast call me **the Blade of Frontiers** - champion of the meek, defender of the innocent.The truth isn't quite so simple, but they're right about one thing. I hunt monsters, and I always catch my prey.
 >  My latest target is a devil, and I'm right on her tail. Once I'm through with her, she'll never escape the fires of the First Hell. „
 
-— [Wyll](https://bg3.wiki/wiki/Wyll), introducing himself in the Character Creation Menu
+— [Wyll](../creatures/wyll.md), introducing himself in the Character Creation Menu
 
 ## Objectives
 
@@ -127,9 +127,9 @@ Quest complete
 
 ## Playing as Wyll Origin
 
-Playing as an Origin naturally locks the player out of multiple interaction cut-scenes that may occur when playing as any other character (including Custom *Tav* and the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))). Many cut-scenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. Most, though, are augmented with Wyll's own feelings and memories, voiced by the Narrator within the dialogue.[*verify*]
+Playing as an Origin naturally locks the player out of multiple interaction cut-scenes that may occur when playing as any other character (including Custom *Tav* and the [Dark Urge](../creatures/the-dark-urge-origin.md)). Many cut-scenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. Most, though, are augmented with Wyll's own feelings and memories, voiced by the Narrator within the dialogue.[*verify*]
 
-As a playable character, Wyll also has several unique cut-scenes which are connected to him being coerced and tricked into a warlock pact, and subsequently being exiled from [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[*verify*]
+As a playable character, Wyll also has several unique cut-scenes which are connected to him being coerced and tricked into a warlock pact, and subsequently being exiled from [Baldur's Gate](../locations/baldurs-gate.md).[*verify*]
 
 ## Notes and references
 

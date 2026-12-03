@@ -14,7 +14,7 @@ wiki_categories:
 
 # Rescue Volo
 
-**Rescue Volo** is a [Quest](https://bg3.wiki/wiki/Quest) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One) of *Baldur's Gate 3*. It is initiated as soon as the party enter the area and engage with [Volothamp Geddarm](https://bg3.wiki/wiki/Volo), who has been captured and is forced to perform onstage.
+**Rescue Volo** is a [Quest](quests.md) in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](acts/act-one.md) of *Baldur's Gate 3*. It is initiated as soon as the party enter the area and engage with [Volothamp Geddarm](../creatures/volo.md), who has been captured and is forced to perform onstage.
 
 ## Objectives
 
@@ -39,13 +39,13 @@ Quest Complete
 
 ### Volo at the Emerald Grove
 
-[Volo](https://bg3.wiki/wiki/Volo) is in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 260 Y: 511 after the initial raid, trying to learn about what happened at the raid from [Bosk](https://bg3.wiki/wiki/Bosk). If a party member speaks with him, he asks questions and clearly embellishes their responses, including the addition of a Silver Dragon in the battle. Volo explains that the goblins are rumoured to have abandoned their god Maglubiyet in favour of the [Absolute](https://bg3.wiki/wiki/Absolute). He plans to slip into their camp to learn more. Afterwards, he soon departs for the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp).
+[Volo](../creatures/volo.md) is in the [Sacred Pool](../locations/sacred-pool.md) of the [Emerald Grove](../locations/emerald-grove.md) X: 260 Y: 511 after the initial raid, trying to learn about what happened at the raid from [Bosk](../creatures/bosk.md). If a party member speaks with him, he asks questions and clearly embellishes their responses, including the addition of a Silver Dragon in the battle. Volo explains that the goblins are rumoured to have abandoned their god Maglubiyet in favour of the [Absolute](../unsorted/absolute.md). He plans to slip into their camp to learn more. Afterwards, he soon departs for the [Goblin Camp](../locations/goblin-camp.md).
 
 ### Volo at the Goblin Camp
 
-Regardless of whether a party member speaks to Volo, he appears in the main courtyard of the Goblin Camp, where he cautiously regales the goblins with a ballad about their king, [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin). If Volo is spoken to, he tells the interacting party member to step back, as he is being held captive by the goblins. His captor, [Gribbo](https://bg3.wiki/wiki/Gribbo), notices and asks if he knows them.[1] This results in Gribbo kicking him off stage and escorting him back to his cage.
+Regardless of whether a party member speaks to Volo, he appears in the main courtyard of the Goblin Camp, where he cautiously regales the goblins with a ballad about their king, [Dror Ragzlin](../creatures/dror-ragzlin.md). If Volo is spoken to, he tells the interacting party member to step back, as he is being held captive by the goblins. His captor, [Gribbo](../creatures/gribbo.md), notices and asks if he knows them.[1] This results in Gribbo kicking him off stage and escorting him back to his cage.
 
-Volo's cage is in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) X: 333 Y: -8 in a small room north-east of [Priestess Gut](https://bg3.wiki/wiki/Gut). Gribbo guards the cage to her 'pigeon' and does not allow the party to speak to Volo. If a party member speaks to Gribbo, she reveals more about her intentions:
+Volo's cage is in the [Shattered Sanctum](../locations/shattered-sanctum.md) X: 333 Y: -8 in a small room north-east of [Priestess Gut](../creatures/gut.md). Gribbo guards the cage to her 'pigeon' and does not allow the party to speak to Volo. If a party member speaks to Gribbo, she reveals more about her intentions:
 
 [2]
 
@@ -75,19 +75,19 @@ If the interacting party member chooses the second option and attemps to bargain
 
 If the interacting party member tries to bribe her, she does not accept less than 250 gold. Otherwise, they can persuade or command her to relinquish the key. Gribbo can also be pickpocketed or killed to free Volo.
 
-Once Volo is freed, he thanks the party member who does so and requests to remain at their camp for some time. He drinks a [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) and flees.
+Once Volo is freed, he thanks the party member who does so and requests to remain at their camp for some time. He drinks a [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) and flees.
 
 ### Volo at camp
 
 Volo arrives at camp immediately after his rescue. He compliments the camp and explains his research on mind flayers, cultists, and the company of the party. Volo can be told that the party encountered mind flayers, to which Volo is incredulous that such creatures visited the Sword Coast. The player character can explain that a mind flayer implanted a tadpole into their skull, which casts him further into disbelief. Volo believes the player character only after performing an examination. If the player character asks Volo for help, he agrees to do his best, but that he needs time to research.
 
-After the next long rest, Volo claims he has a solution. He states the tadpole is behind the orbital socket and that an extraction should be simple. He produces a needle from his satchel and prepares for the 'surgery'. There are six opportunities to stop the surgery. Choosing 'Hold your breath' is the point of no return. After this, Volo uses an ice pick to extract the tadpole, but removes their entire eye instead. Feeling guilty, he replaces their eye with [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye_(passive_feature)) and quickly leaves.
+After the next long rest, Volo claims he has a solution. He states the tadpole is behind the orbital socket and that an extraction should be simple. He produces a needle from his satchel and prepares for the 'surgery'. There are six opportunities to stop the surgery. Choosing 'Hold your breath' is the point of no return. After this, Volo uses an ice pick to extract the tadpole, but removes their entire eye instead. Feeling guilty, he replaces their eye with [Volo's Ersatz Eye](../features/passive/volos-ersatz-eye-passive-feature.md) and quickly leaves.
 
-Eventually, Volo leaves with a note, stating he has urgent business in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Eventually, Volo leaves with a note, stating he has urgent business in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ### Meeting Volo in Baldur's Gate
 
-Once the party arrives in Baldur's Gate, Volo is in the [Lower City](https://bg3.wiki/wiki/Lower_City) in front of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). He has been kidnapped by a group of Absolutist cultists who claim that Volo poisoned the minds of innocent citizens with conspiracies. The party can stand by and watch him burn, or intervene and question the man's mob justice.
+Once the party arrives in Baldur's Gate, Volo is in the [Lower City](../locations/lower-city.md) in front of the [Steel Watch Foundry](../locations/steel-watch-foundry.md). He has been kidnapped by a group of Absolutist cultists who claim that Volo poisoned the minds of innocent citizens with conspiracies. The party can stand by and watch him burn, or intervene and question the man's mob justice.
 
 Defending Volo causes the cultists to become hostile. Volo must be rescued within a limited number of turns, as the cultists set fire to a trail of firewine leading to explosive barrels. A party member can rush toward Volo to help him, which will untie him and allow him to run to safety.
 
@@ -97,19 +97,19 @@ If a party member speaks to Volo after the battle, he thanks them profusely for 
 
 *If the party help Volo escape the Goblin Camp.*
 
-- [Blazer of Benevolence](https://bg3.wiki/wiki/Blazer_of_Benevolence)
+- [Blazer of Benevolence](../equipment/armour/blazer-of-benevolence.md)
 
 *If Volo's surgery is undertaken.*[3]
 
-- [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye_(passive_feature))
+- [Volo's Ersatz Eye](../features/passive/volos-ersatz-eye-passive-feature.md)
 
 *If Volo is saved a second time in Baldur's Gate.*
 
-- Volo becomes an ally in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies), granting [Volo's Guide to Monsters](https://bg3.wiki/wiki/Volo%27s_Guide_to_Monsters) during the [final quest](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+- Volo becomes an ally in [Gather Your Allies](gather-your-allies-quest.md), granting [Volo's Guide to Monsters](../conditions/volos-guide-to-monsters.md) during the [final quest](confront-the-elder-brain.md).
 
 ## Bugs
 
-- If during [Act One](https://bg3.wiki/wiki/Act_One) the player [poisons the booze tub](https://bg3.wiki/wiki/Goblin_Camp#Booze_tub) at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) before talking to Volo or [Gribbo](https://bg3.wiki/wiki/Gribbo), then Rescue Volo cannot be initiated. The player will be unable to interact with Volo and Gribbo will never take him to the cage at the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum). If Gribbo is killed at the camp under these conditions, Volo will run away and disappear.
+- If during [Act One](acts/act-one.md) the player [poisons the booze tub](../locations/goblin-camp.md) at the [Goblin Camp](../locations/goblin-camp.md) before talking to Volo or [Gribbo](../creatures/gribbo.md), then Rescue Volo cannot be initiated. The player will be unable to interact with Volo and Gribbo will never take him to the cage at the [Shattered Sanctum](../locations/shattered-sanctum.md). If Gribbo is killed at the camp under these conditions, Volo will run away and disappear.
 
 ## Notes and references
 

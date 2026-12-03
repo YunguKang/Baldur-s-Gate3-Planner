@@ -14,9 +14,9 @@ wiki_categories:
 
 # Save the First Druid
 
-**Save the First Druid** is a sub-[Quest](https://bg3.wiki/wiki/Quest) of [Act One's](https://bg3.wiki/wiki/Act_One) quest, [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). It can be started by speaking to [Rath](https://bg3.wiki/wiki/Rath) and [Nettie](https://bg3.wiki/wiki/Nettie) at the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+**Save the First Druid** is a sub-[Quest](quests.md) of [Act One's](acts/act-one.md) quest, [Save the Refugees](save-the-refugees.md). It can be started by speaking to [Rath](../creatures/rath.md) and [Nettie](../creatures/nettie.md) at the [Druid Grove](../locations/emerald-grove.md).
 
-This quest is the same as [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin).
+This quest is the same as [Rescue the Druid Halsin](rescue-the-druid-halsin.md).
 
 ## Objectives
 
@@ -72,13 +72,13 @@ Quest Complete
 
 ## Walkthrough
 
-> This section is an excerpt from [Rescue the Druid Halsin § Walkthrough](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin#Walkthrough).[edit]
+> This section is an excerpt from [Rescue the Druid Halsin § Walkthrough](rescue-the-druid-halsin.md).[edit]
 
-Information on Halsin can be found by speaking to Nettie during [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) or by speaking to Rath. Both Rath and Nettie are in the Inner Sanctum, which is accessible via the stone door north of the Sacred Pool. Mentioning to Rath that Kagha seems dangerous makes him lament that a snake has replaced their leader. Pressing for more information results in Rath revealing that Halsin disappeared at the goblin camp. Nettie discusses more about Halsin if the party is honest with her about their affliction and symptoms, stating that Halsin could better treat them if he was around.
+Information on Halsin can be found by speaking to Nettie during [Get Help from Healer Nettie](get-help-from-healer-nettie.md) or by speaking to Rath. Both Rath and Nettie are in the Inner Sanctum, which is accessible via the stone door north of the Sacred Pool. Mentioning to Rath that Kagha seems dangerous makes him lament that a snake has replaced their leader. Pressing for more information results in Rath revealing that Halsin disappeared at the goblin camp. Nettie discusses more about Halsin if the party is honest with her about their affliction and symptoms, stating that Halsin could better treat them if he was around.
 
-Halsin can be found in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) area at X: 393 Y: -60 of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), in the interior area of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp). While in his wildshape bear form, his goblin captors are harassing him, unaware of his identity. Details on how to approach the Goblin Camp and free Halsin are described below.
+Halsin can be found in the [Worg Pens](../locations/worg-pens.md) area at X: 393 Y: -60 of the [Shattered Sanctum](../locations/shattered-sanctum.md), in the interior area of the [Goblin Camp](../locations/goblin-camp.md). While in his wildshape bear form, his goblin captors are harassing him, unaware of his identity. Details on how to approach the Goblin Camp and free Halsin are described below.
 
-This quest can also be completed successfully by initiating the quest [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove). To accomplish this, the party must reveal the location of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) to [Minthara](https://bg3.wiki/wiki/Minthara), causing her to lead an assault on the grove. While besieging the grove, the party can betray her. This strategy lures a good portion of the goblin forces from the Goblin Camp to the grove, causing Halsin to free himself and return to the Grove, once the siege defence is successful.
+This quest can also be completed successfully by initiating the quest [Raid the Grove](raid-the-emerald-grove.md). To accomplish this, the party must reveal the location of the [Emerald Grove](../locations/emerald-grove.md) to [Minthara](../creatures/minthara.md), causing her to lead an assault on the grove. While besieging the grove, the party can betray her. This strategy lures a good portion of the goblin forces from the Goblin Camp to the grove, causing Halsin to free himself and return to the Grove, once the siege defence is successful.
 
 ### Entering the Goblin Camp
 
@@ -86,13 +86,13 @@ There are various check-point encounters on the path to the Goblin Camp. There a
 
 - A frontal assault.
   - This approach may lead to turning the entire camp hostile if an alarm drum is successfully sounded.
-- A mixture of diplomacy checks, such as [Persuasion](https://bg3.wiki/wiki/Persuasion) and [Deception](https://bg3.wiki/wiki/Deception).
+- A mixture of diplomacy checks, such as [Persuasion](../core-rules/skills/persuasion.md) and [Deception](../core-rules/skills/deception.md).
   - Alternatively, it is possible to brute force through all diplomacy checks by utilizing the [Tadpole Power](https://bg3.wiki/wiki/Tadpole_Power) during dialogue.
-  - [Drow](https://bg3.wiki/wiki/Drow), or characters disguised as one via the [Disguise Self](https://bg3.wiki/wiki/Disguise_Self) spell, have special dialogue options to bypass diplomacy checks.
-- Avoiding the check-points through [Stealth](https://bg3.wiki/wiki/Stealth) or finding an alternative path (i.e. approaching the camp from the north-west).
-  - Approaching from the north-western path requires the party to deal with some sleeping guards who can be woken accidentally if a jumping party member lands near them. A [Silence](https://bg3.wiki/wiki/Silence) spell can effectively prevent this.
+  - [Drow](../races/drow.md), or characters disguised as one via the [Disguise Self](../spells/level-1/disguise-self.md) spell, have special dialogue options to bypass diplomacy checks.
+- Avoiding the check-points through [Stealth](../core-rules/skills/stealth.md) or finding an alternative path (i.e. approaching the camp from the north-west).
+  - Approaching from the north-western path requires the party to deal with some sleeping guards who can be woken accidentally if a jumping party member lands near them. A [Silence](../spells/level-2/silence.md) spell can effectively prevent this.
 
-Upon successfully clearing or bypassing the check-points and entering the camp proper, it is possible to freely partake in Goblin Camp activities, converse with the partying goblins, and take on various side quests (more information on the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) page). Specifically for this quest, the party must venture into the interior of the temple.
+Upon successfully clearing or bypassing the check-points and entering the camp proper, it is possible to freely partake in Goblin Camp activities, converse with the partying goblins, and take on various side quests (more information on the [Goblin Camp](../locations/goblin-camp.md) page). Specifically for this quest, the party must venture into the interior of the temple.
 
 ### The Shattered Sanctum
 
@@ -100,83 +100,83 @@ There are three entrances into the Shattered Sanctum - the Heavy Oak Doors at X:
 
 *The Heavy Oak Doors:*
 
-- This entrance is guarded by [Warrior Trinzas](https://bg3.wiki/wiki/Trinzas), who can be persuaded through diplomacy, [Tadpole Powers](https://bg3.wiki/wiki/Tadpole_Power), or drow specific dialogue like the previous check-points.
+- This entrance is guarded by [Warrior Trinzas](../creatures/trinzas.md), who can be persuaded through diplomacy, [Tadpole Powers](https://bg3.wiki/wiki/Tadpole_Power), or drow specific dialogue like the previous check-points.
 - Violence is always a viable alternative, however, there is a risk the fighting draws the attention of other goblins in the area, leading to the alarms being sounded and all the goblins turning hostile.
 
 *The Passageway:*
 
-- The path to this entrance is "guarded" by three [Blast Mines](https://bg3.wiki/wiki/Blast_Mine) (two charged with [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud) and one with Explosion). Entering by this way places the party at the southeast corner of the Shattered Sanctum.
+- The path to this entrance is "guarded" by three [Blast Mines](../world/blast-mine.md) (two charged with [Poison Cloud](../core-rules/surfaces/poison-cloud.md) and one with Explosion). Entering by this way places the party at the southeast corner of the Shattered Sanctum.
 
 *The Cracked Wall:*
 
-- The wall is an object with 22 [Hit Points](https://bg3.wiki/wiki/Hit_Points), [Sturdy](https://bg3.wiki/wiki/Sturdy), and immunity to all [damage types](https://bg3.wiki/wiki/Damage_Types) except piercing (resistant) and force (vulnerable).
-- This makes force-damage items/spells/abilities that can clear the 10 damage threshold - like [Smokepowder Bombs](https://bg3.wiki/wiki/Smokepowder_Bomb) or [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) - ideal for breaking this wall.
-- There are sleeping guards situation close to the wall. If using the [Silence](https://bg3.wiki/wiki/Silence) spell on the explosion or the guards to cover the noise, a confrontation can be avoided.
+- The wall is an object with 22 [Hit Points](../core-rules/hit-points.md), [Sturdy](../conditions/sturdy.md), and immunity to all [damage types](../core-rules/damage.md) except piercing (resistant) and force (vulnerable).
+- This makes force-damage items/spells/abilities that can clear the 10 damage threshold - like [Smokepowder Bombs](../items/consumables/smokepowder-bomb.md) or [Eldritch Blast](../spells/level-0/eldritch-blast.md) - ideal for breaking this wall.
+- There are sleeping guards situation close to the wall. If using the [Silence](../spells/level-2/silence.md) spell on the explosion or the guards to cover the noise, a confrontation can be avoided.
 
-There is technically a fourth entrance to the temple from the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the [Underdark](https://bg3.wiki/wiki/Underdark), but that door is inaccessible externally, and must be be opened from inside of the Shattered Sanctum first via the Stone Discs or the wall Lever.
+There is technically a fourth entrance to the temple from the [Selûnite Outpost](../locations/selunite-outpost.md) in the [Underdark](../locations/underdark.md), but that door is inaccessible externally, and must be be opened from inside of the Shattered Sanctum first via the Stone Discs or the wall Lever.
 
 ### Freeing Halsin
 
-Once inside, the party must approach the ornate door at the eastern side of the Shattered Sanctum at X: 342 Y: 32 to enter the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens), where Halsin is held prisoner. As long as the alarm was not raised, no one stops the party, assuming they are either a [True Soul](https://bg3.wiki/wiki/True_Soul) or a welcomed visitor.
+Once inside, the party must approach the ornate door at the eastern side of the Shattered Sanctum at X: 342 Y: 32 to enter the [Worg Pens](../locations/worg-pens.md), where Halsin is held prisoner. As long as the alarm was not raised, no one stops the party, assuming they are either a [True Soul](../unsorted/absolute.md) or a welcomed visitor.
 
-Alternatively, a party member can also get taken to the Worg Pens by getting themselves captured - either by offending the goblins (i.e. getting caught pick-pocketing), or through the potential events of the [Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help) quest (drinking Gut's potion of sleep while not being resistant to it). In this case, the party member is taken to the prison at the Worg Pens, and has the option to break out and find Halsin that way.
+Alternatively, a party member can also get taken to the Worg Pens by getting themselves captured - either by offending the goblins (i.e. getting caught pick-pocketing), or through the potential events of the [Ask the Goblin Priestess for Help](ask-the-goblin-priestess-for-help.md) quest (drinking Gut's potion of sleep while not being resistant to it). In this case, the party member is taken to the prison at the Worg Pens, and has the option to break out and find Halsin that way.
 
-Regardless, once in the Worg Pen, approaching the cages triggers a cutscene where the goblins harass Halsin, who is disguised in his bear wildshape. Using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) allows the interacting party member to understand Halsin in his animal form. There are various dialogue options to react to the scenario. Regardless of what happens, in order to free Halsin, the goblins guarding the area must be fought, including [Butcher Vrak](https://bg3.wiki/wiki/Vrak) and [Beastmaster Zurk](https://bg3.wiki/wiki/Zurk).
+Regardless, once in the Worg Pen, approaching the cages triggers a cutscene where the goblins harass Halsin, who is disguised in his bear wildshape. Using [Speak with Animals](../spells/level-1/speak-with-animals.md) allows the interacting party member to understand Halsin in his animal form. There are various dialogue options to react to the scenario. Regardless of what happens, in order to free Halsin, the goblins guarding the area must be fought, including [Butcher Vrak](../creatures/vrak.md) and [Beastmaster Zurk](../creatures/zurk.md).
 
-At the start of the fight, the goblin youths that were harassing Halsin try to flee and call for assistance. If successful, they draw in the guards outside the doors - [Sharp-eye Neem](https://bg3.wiki/wiki/Neem), [Sharp-eye Eef](https://bg3.wiki/wiki/Eef), and [Sharp-eye Nass](https://bg3.wiki/wiki/Nass).
+At the start of the fight, the goblin youths that were harassing Halsin try to flee and call for assistance. If successful, they draw in the guards outside the doors - [Sharp-eye Neem](../creatures/neem.md), [Sharp-eye Eef](../creatures/eef.md), and [Sharp-eye Nass](../creatures/nass.md).
 
 Once freed, Halsin explains he came here with a group of adventurers to learn more about the mind flayer tadpoles, but was captured. He believes the goblin leaders are planning to assault the grove and offers to join the party as a temporary companion to escape. Accepting his offer turns the entire camp hostile. If Halsin's offer is rejected, he remains in the Worg Pens until the leaders are taken care of.
 
 ### Priestess Gut
 
-[Priestess Gut](https://bg3.wiki/wiki/Priestess_Gut) can be found in front of the giant throne immediately north of the front entrance at X: 297 Y: -18. She offers to brand the party with the [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute). Regardless of whether the brand is accepted, Gut recognises the party as fellow True Souls. She attempts to probe into the party's minds with her illithid powers. Allowing her to do this causes her to notice something is amiss. Explaining that it is the result of the tadpoles and asking if she can help, commences [Ask the Goblin Priestess for Help](https://bg3.wiki/wiki/Ask_the_Goblin_Priestess_for_Help). Gut says that the party should join her in her private chambers.
+[Priestess Gut](https://bg3.wiki/wiki/Priestess_Gut) can be found in front of the giant throne immediately north of the front entrance at X: 297 Y: -18. She offers to brand the party with the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md). Regardless of whether the brand is accepted, Gut recognises the party as fellow True Souls. She attempts to probe into the party's minds with her illithid powers. Allowing her to do this causes her to notice something is amiss. Explaining that it is the result of the tadpoles and asking if she can help, commences [Ask the Goblin Priestess for Help](ask-the-goblin-priestess-for-help.md). Gut says that the party should join her in her private chambers.
 
-Following her to her chambers, she says that she has a cure for the tadpole and a special cleansing potion must be taken first. However, an [Arcana](https://bg3.wiki/wiki/Arcana) check reveals that it is just a sleeping potion. If called out on this, or if the party member in question is resistant to sleeping potions (i.e. a drow, elf or half-elf), she becomes hostile, triggering several nearby goblins to do the same. However, if the potion is taken, she chains up the party member and says that she intends for them to become her pet squid. It is possible to break free with an [Acrobatics](https://bg3.wiki/wiki/Acrobatics) or [Strength](https://bg3.wiki/wiki/Strength) check ([Rogues](https://bg3.wiki/wiki/Rogue) do not need a check to break free). If nothing is done at all, a special cutscene is triggered where [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame) appears from a portal and assassinates both Gut and her Ogre guard. She then disappears after a brief conversation, warning the party to be more careful.
+Following her to her chambers, she says that she has a cure for the tadpole and a special cleansing potion must be taken first. However, an [Arcana](../core-rules/skills/arcana.md) check reveals that it is just a sleeping potion. If called out on this, or if the party member in question is resistant to sleeping potions (i.e. a drow, elf or half-elf), she becomes hostile, triggering several nearby goblins to do the same. However, if the potion is taken, she chains up the party member and says that she intends for them to become her pet squid. It is possible to break free with an [Acrobatics](../core-rules/skills/acrobatics.md) or [Strength](../core-rules/abilities/strength.md) check ([Rogues](../classes/rogue.md) do not need a check to break free). If nothing is done at all, a special cutscene is triggered where [Korrilla](../creatures/korrilla-hearthflame.md) appears from a portal and assassinates both Gut and her Ogre guard. She then disappears after a brief conversation, warning the party to be more careful.
 
 ### Minthara
 
-The drow [Minthara](https://bg3.wiki/wiki/Minthara) is in the northeastern corner of the Shattered Sanctum at X: 333 Y: 42. There is a [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature)) which must be dealt with before defeating her; otherwise, the entire camp is alerted. Minthara can easily be taken out after speaking with her, as she runs across the bridge to gather the troops. While she is running on the bridge, attack the bridge's posts and she falls into the chasm below. Otherwise, once the scrying eye is dealt with, only Minthara and her minions in the room become hostile, so the other two leaders can still be dealt with stealthily. If Minthara is only [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) instead of killed, she later can be recruited to the party in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The drow [Minthara](../creatures/minthara.md) is in the northeastern corner of the Shattered Sanctum at X: 333 Y: 42. There is a [Scrying Eye (creature)](../creatures/scrying-eye-creature.md) which must be dealt with before defeating her; otherwise, the entire camp is alerted. Minthara can easily be taken out after speaking with her, as she runs across the bridge to gather the troops. While she is running on the bridge, attack the bridge's posts and she falls into the chasm below. Otherwise, once the scrying eye is dealt with, only Minthara and her minions in the room become hostile, so the other two leaders can still be dealt with stealthily. If Minthara is only [Knocked Out](../conditions/knocked-out.md) instead of killed, she later can be recruited to the party in [Act Two](acts/act-two.md).
 
 ### Dror Ragzlin
 
-[Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) is unique because he is the only member of the trio who cannot be killed without alerting the two other leaders and the rest of the goblins; killing him, no matter how, turns the entire Shattered Sanctum and Goblin Camp hostile. For this reason, it is best to wrap up all business in the Goblin Camp and acquire the waypoint in the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the [Underdark](https://bg3.wiki/wiki/Underdark) below the Shattered Sanctum before killing or knocking him out.
+[Dror Ragzlin](../creatures/dror-ragzlin.md) is unique because he is the only member of the trio who cannot be killed without alerting the two other leaders and the rest of the goblins; killing him, no matter how, turns the entire Shattered Sanctum and Goblin Camp hostile. For this reason, it is best to wrap up all business in the Goblin Camp and acquire the waypoint in the [Selûnite Outpost](../locations/selunite-outpost.md) in the [Underdark](../locations/underdark.md) below the Shattered Sanctum before killing or knocking him out.
 
-Dror Ragzlin is in the throne room to the north, casting [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on an illithid corpse at X: 296 Y: 40. A cutscene automatically plays as the party enter the room, with Ragzlin asking if they would like to speak to a squid.
+Dror Ragzlin is in the throne room to the north, casting [Speak with Dead](../spells/level-3/speak-with-dead.md) on an illithid corpse at X: 296 Y: 40. A cutscene automatically plays as the party enter the room, with Ragzlin asking if they would like to speak to a squid.
 
-If Ragzlin communes with the illithid without party interference, its killer is revealed to be the party after the second question. This can be avoided by taking control of Ragzlin's questions with a DC 10 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) and asking questions other than who is the killer such as "Why was the Nautiloid in Faerûn?" Asking an obvious question like "Who is the Absolute?" causes Ragzlin to be suspicious of the party. Otherwise, if the party is exposed as the illithid's killer, they can talk Ragzlin down through a Persuasion check or by using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) to reveal that he likes being called the Absolute's Right Hand.
+If Ragzlin communes with the illithid without party interference, its killer is revealed to be the party after the second question. This can be avoided by taking control of Ragzlin's questions with a DC 10 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) and asking questions other than who is the killer such as "Why was the Nautiloid in Faerûn?" Asking an obvious question like "Who is the Absolute?" causes Ragzlin to be suspicious of the party. Otherwise, if the party is exposed as the illithid's killer, they can talk Ragzlin down through a Persuasion check or by using [Detect Thoughts](../spells/level-2/detect-thoughts.md) to reveal that he likes being called the Absolute's Right Hand.
 
 ### Back in the Worg Pens
 
-Halsin is grateful if the party return and report on the leaders' defeat, and is then willing to answer many questions about his knowledge of tadpoles, as well as the strange movements of Absolutists at Moonrise Towers. He tells the party to return to the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) where he will meet them again. Upon returning to the Sacred Pool area, Halsin confronts [Kagha](https://bg3.wiki/wiki/Kagha) about her actions. He either demotes her status to an initiate or casts her out entirely, depending on whether [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha) was completed.
+Halsin is grateful if the party return and report on the leaders' defeat, and is then willing to answer many questions about his knowledge of tadpoles, as well as the strange movements of Absolutists at Moonrise Towers. He tells the party to return to the [Emerald Grove](../locations/emerald-grove.md) where he will meet them again. Upon returning to the Sacred Pool area, Halsin confronts [Kagha](../creatures/kagha.md) about her actions. He either demotes her status to an initiate or casts her out entirely, depending on whether [Investigate Kagha](investigate-kagha.md) was completed.
 
 ### Getting the Rewards
 
-If speaking to Rath in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) at X: 463 Y: -30, he rewards the party for their service. In the [Enclave Library](https://bg3.wiki/wiki/Enclave_Library) there is a giant stone wolf statue in the room. There are four plaques surrounding the wolf. The party must combine the rune with the empty socket at X: -463 Y: 24. After interacting with all four runes simultaneously, a hidden staircase is revealed, which leads to a [special treasure room](https://bg3.wiki/wiki/Hidden_Vault).
+If speaking to Rath in the [Inner Sanctum](../locations/inner-sanctum.md) at X: 463 Y: -30, he rewards the party for their service. In the [Enclave Library](../locations/inner-sanctum.md) there is a giant stone wolf statue in the room. There are four plaques surrounding the wolf. The party must combine the rune with the empty socket at X: -463 Y: 24. After interacting with all four runes simultaneously, a hidden staircase is revealed, which leads to a [special treasure room](https://bg3.wiki/wiki/Hidden_Vault).
 
 ## Quest rewards
 
-> This section is an excerpt from [Rescue the Druid Halsin § Quest rewards](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin#Quest_rewards).[edit]
+> This section is an excerpt from [Rescue the Druid Halsin § Quest rewards](rescue-the-druid-halsin.md).[edit]
 
-- [Elixir of Poison Resistance](https://bg3.wiki/wiki/Elixir_of_Poison_Resistance)
-- [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking) - 3x
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) - 2x
-- [Robe of Summer](https://bg3.wiki/wiki/Robe_of_Summer)
-- [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship) - 2x
-- [Scroll of Hold Person](https://bg3.wiki/wiki/Scroll_of_Hold_Person)
-- [Sorrow](https://bg3.wiki/wiki/Sorrow)
-- [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin)
-- [Halsin](https://bg3.wiki/wiki/Halsin) joins camp, and can become a potential companion in Act Two.
+- [Elixir of Poison Resistance](../items/consumables/elixir-of-poison-resistance.md)
+- [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md) - 3x
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) - 2x
+- [Robe of Summer](../equipment/armour/robe-of-summer.md)
+- [Scroll of Animal Friendship](../items/consumables/scroll-of-animal-friendship.md) - 2x
+- [Scroll of Hold Person](../items/consumables/scroll-of-hold-person.md)
+- [Sorrow](../equipment/weapons/sorrow.md)
+- [Wyvern Toxin](../items/consumables/wyvern-toxin.md)
+- [Halsin](../creatures/halsin.md) joins camp, and can become a potential companion in Act Two.
 
 ## Companion approval
 
-> This section is an excerpt from [Rescue the Druid Halsin § Companion approval](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin#Companion_approval).[edit]
+> This section is an excerpt from [Rescue the Druid Halsin § Companion approval](rescue-the-druid-halsin.md).[edit]
 
 - Release Halsin from the worg pens: +1
 
 ## Notes
 
-> This section is an excerpt from [Rescue the Druid Halsin § Notes](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin#Notes).[edit]
+> This section is an excerpt from [Rescue the Druid Halsin § Notes](rescue-the-druid-halsin.md).[edit]
 
-- Once Dror Ragzlin is killed, the entire goblin camp, inside and out, becomes hostile. If the party spared [Sazza](https://bg3.wiki/wiki/Sazza) from Minthara, Sazza may voice disapproval but does *not* become hostile. Thus, the [She Cannot Be Caged!](https://bg3.wiki/wiki/Guide:She_Cannot_Be_Caged!) achievement can still be achieved.
-- Traveling to [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) and back causes Halsin to die, concluding this quest. This happens even if the party avoid any long rests during the transition, either forced or voluntary.
-- If having travelled to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) before doing a long rest, the celebration does not trigger. Then [Halsin](https://bg3.wiki/wiki/Halsin) can be found waiting at the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool), where the party can talk to him; this works after talking to [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in Act Two. The "Celebrate at camp" objective is skipped in this case.[*verify*]
+- Once Dror Ragzlin is killed, the entire goblin camp, inside and out, becomes hostile. If the party spared [Sazza](../creatures/sazza.md) from Minthara, Sazza may voice disapproval but does *not* become hostile. Thus, the [She Cannot Be Caged!](https://bg3.wiki/wiki/Guide:She_Cannot_Be_Caged!) achievement can still be achieved.
+- Traveling to [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) and back causes Halsin to die, concluding this quest. This happens even if the party avoid any long rests during the transition, either forced or voluntary.
+- If having travelled to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) before doing a long rest, the celebration does not trigger. Then [Halsin](../creatures/halsin.md) can be found waiting at the [Sacred Pool](../locations/sacred-pool.md), where the party can talk to him; this works after talking to [Art Cullagh](../creatures/art-cullagh.md) in the [Last Light Inn](../locations/last-light-inn.md) in Act Two. The "Celebrate at camp" objective is skipped in this case.[*verify*]

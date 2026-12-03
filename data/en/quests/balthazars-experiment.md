@@ -16,11 +16,11 @@ wiki_categories:
 
 # Balthazar's Experiment
 
-**Balthazar's Experiment** is a sub-quest of both [Gale's](https://bg3.wiki/wiki/Gale) [Companion quest](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) and his [Origin quest](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep_(Origin)). It is automatically triggered when the party investigates the ritual circle in [Balthazar's](https://bg3.wiki/wiki/Balthazar) secret study in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+**Balthazar's Experiment** is a sub-quest of both [Gale's](../creatures/gale.md) [Companion quest](the-wizard-of-waterdeep.md) and his [Origin quest](the-wizard-of-waterdeep-origin.md). It is automatically triggered when the party investigates the ritual circle in [Balthazar's](../creatures/balthazar.md) secret study in [Moonrise Towers](../locations/moonrise-towers.md).
 
 > “ But don't pry - the last person who snooped into his secrets lost their head. I believe he uses it as a chamber pot. „
 
-— [Z'rell](https://bg3.wiki/wiki/Z%27rell), handing over the keys to Balthazar's chambers
+— [Z'rell](../creatures/zrell.md), handing over the keys to Balthazar's chambers
 
 ## Objectives (Companion quest)
 
@@ -54,11 +54,11 @@ Quest Complete
 
 ## Walkthrough
 
-This quest can be started by interacting with the ritual circle which is in the secret workshop behind the bookshelves in [Balthazar's](https://bg3.wiki/wiki/Balthazar) chambers in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). To begin the quest, a party member must interact with the ritual circle, which starts a cutscene; they can then tell [Gale](https://bg3.wiki/wiki/Gale) to craft the Shadow Lantern. Player characters with the [Wizard](https://bg3.wiki/wiki/Wizard) class have unique dialogue options with Gale during this dialogue, and can mention the Weavepasha *Acham el Jhotos* as the conversation moves forward. Also, if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is present and loyal to Shar, she encourages Gale to think for himself, craft the [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern), and spread [Shar's](https://bg3.wiki/wiki/Shar) will. If she follows [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) at this point in the story, she instead encourages Gale to destroy the ritual circle by saying *"...The last thing we need is someone of your potential becoming enthralled with Shar's magic..."*
+This quest can be started by interacting with the ritual circle which is in the secret workshop behind the bookshelves in [Balthazar's](../creatures/balthazar.md) chambers in [Moonrise Towers](../locations/moonrise-towers.md). To begin the quest, a party member must interact with the ritual circle, which starts a cutscene; they can then tell [Gale](../creatures/gale.md) to craft the Shadow Lantern. Player characters with the [Wizard](../classes/wizard.md) class have unique dialogue options with Gale during this dialogue, and can mention the Weavepasha *Acham el Jhotos* as the conversation moves forward. Also, if [Shadowheart](../creatures/shadowheart.md) is present and loyal to Shar, she encourages Gale to think for himself, craft the [Shadow Lantern](../equipment/weapons/shadow-lantern.md), and spread [Shar's](../creatures/shar.md) will. If she follows [Selûne](../creatures/selune.md) at this point in the story, she instead encourages Gale to destroy the ritual circle by saying *"...The last thing we need is someone of your potential becoming enthralled with Shar's magic..."*
 
-If allowed to do so himself, Gale walks over to the ritual circle and opens the [item combination dialog](https://bg3.wiki/wiki/Combining). He can then create a [Shadow Lantern](https://bg3.wiki/wiki/Shadow_Lantern) by combining a [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern) and [Dead Pixie](https://bg3.wiki/wiki/Dead_Pixie), both next to the ritual circle. Crafting the Shadow Lantern completes this quest.
+If allowed to do so himself, Gale walks over to the ritual circle and opens the [item combination dialog](../core-rules/combining.md). He can then create a [Shadow Lantern](../equipment/weapons/shadow-lantern.md) by combining a [Broken Moonlantern](../items/other/broken-moonlantern.md) and [Dead Pixie](../items/other/dead-pixie.md), both next to the ritual circle. Crafting the Shadow Lantern completes this quest.
 
-Alternatively, Gale can be told to erase the ritual circle, in which case he gains the condition [Mystra's Benevolence](https://bg3.wiki/wiki/Mystra%27s_Benevolence) until the next [Long Rest](https://bg3.wiki/wiki/Long_Rest). He can be spoken with afterwards, and he mentions feeling the presence of [Mystra](https://bg3.wiki/wiki/Mystra). If the party member is a Wizard, Sorcerer, or Cleric of Mystra they can mention they felt it too.
+Alternatively, Gale can be told to erase the ritual circle, in which case he gains the condition [Mystra's Benevolence](../conditions/mystras-benevolence.md) until the next [Long Rest](../core-rules/resting.md). He can be spoken with afterwards, and he mentions feeling the presence of [Mystra](../creatures/mystra.md). If the party member is a Wizard, Sorcerer, or Cleric of Mystra they can mention they felt it too.
 
 Lastly, the player character can insist on crafting the Shadow Lantern themselves, with one of the following options:
 
@@ -68,7 +68,7 @@ Lastly, the player character can insist on crafting the Shadow Lantern themselve
 - [ARCANA] *Attempt to use the ritual circle yourself. Pick up the ingredients and craft the shadow lantern.* (DC 30)
 - [SHADOWHEART] [WIZARD] [ARCANA] *Attempt to craft the shadow lantern yourself.* (DC 30)
 
-If the player character fails the Arcana save, the ritual circle explodes dealing 2d6 [Force](https://bg3.wiki/wiki/Force) to nearby characters.
+If the player character fails the Arcana save, the ritual circle explodes dealing 2d6 [Force](../core-rules/damage-types/force.md) to nearby characters.
 
 If the player character is successful in crafting the lantern on their own, they can speak with Gale afterwards, who issues a barbed retort: *"If you'd prefer to rely on beginner's luck than*my*myriad experiences in studying such magics, who am I to judge? Now, give my magical expertise is of*limited*use to you, was there something else you wanted to ask me about?"*
 

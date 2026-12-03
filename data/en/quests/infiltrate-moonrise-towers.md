@@ -15,7 +15,7 @@ wiki_categories:
 
 # Infiltrate Moonrise Towers
 
-**Infiltrate Moonrise Towers** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3. It can be started in various ways after entering the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+**Infiltrate Moonrise Towers** is a [Quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started in various ways after entering the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Objectives
 
@@ -106,43 +106,43 @@ Quest Complete
 
 ### Meeting The Harpers
 
-If the party uses the elevator in [Grymforge](https://bg3.wiki/wiki/Grymforge) as part of [Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark), they arrive at a Sharran worship site. Directly ahead is an Absolutist Expedition Trunk with torches and various potions which can be lockpicked (DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)). The party must move west to find an exit to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and [Elminster](https://bg3.wiki/wiki/Elminster) for [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) if he was not encountered already, and reach the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield). Right by the exit are two braziers - the party can light them and take the torches, as they are useful for avoiding the shadow curse. To avoid succumbing to it, a party member must hold a lit torch, or otherwise be illuminated (such as by the [Light](https://bg3.wiki/wiki/Light) cantrip, or the passive effect of the [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander)). The party must continue exploring westward to encounter some [Harper](https://bg3.wiki/wiki/Harper) Scouts, led by [Lassandra](https://bg3.wiki/wiki/Lassandra). The Harpers are suspicious and as they order the party forward, a harper named [Yonas](https://bg3.wiki/wiki/Yonas) is taken by a [Shadow](https://bg3.wiki/wiki/Shadow_(creature)) and transformed by the shadow curse. A fight breaks out between the newly transformed Yonas and seven Shadows against the remaining Harpers.
+If the party uses the elevator in [Grymforge](../locations/grymforge.md) as part of [Travel through the Underdark](travel-through-the-underdark.md), they arrive at a Sharran worship site. Directly ahead is an Absolutist Expedition Trunk with torches and various potions which can be lockpicked (DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)). The party must move west to find an exit to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Elminster](../creatures/elminster.md) for [The Wizard of Waterdeep](the-wizard-of-waterdeep.md) if he was not encountered already, and reach the [Ruined Battlefield](../locations/ruined-battlefield.md). Right by the exit are two braziers - the party can light them and take the torches, as they are useful for avoiding the shadow curse. To avoid succumbing to it, a party member must hold a lit torch, or otherwise be illuminated (such as by the [Light](../spells/level-0/light.md) cantrip, or the passive effect of the [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md)). The party must continue exploring westward to encounter some [Harper](https://bg3.wiki/wiki/Harper) Scouts, led by [Lassandra](../creatures/lassandra.md). The Harpers are suspicious and as they order the party forward, a harper named [Yonas](../creatures/yonas.md) is taken by a [Shadow](../creatures/shadow-creature.md) and transformed by the shadow curse. A fight breaks out between the newly transformed Yonas and seven Shadows against the remaining Harpers.
 
-After the Shadows are defeated, Lassandra thanks the party and urges them to carry a torch, as it is enough for the edges of the Shadow-Cursed Land. She tells them there is one place safe from the curse, the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and marks it on the map.
+After the Shadows are defeated, Lassandra thanks the party and urges them to carry a torch, as it is enough for the edges of the Shadow-Cursed Land. She tells them there is one place safe from the curse, the [Last Light Inn](../locations/last-light-inn.md), and marks it on the map.
 
 ### Meeting The Absolutists
 
-If the party enters the shadow-cursed lands via the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) route, as part of [Travel through the Mountain Pass](https://bg3.wiki/wiki/Travel_through_the_Mountain_Pass), then a goblin greets the interacting party member and asks if they are the [True Souls](https://bg3.wiki/wiki/True_Soul) the goblin is expecting. The goblin tells them to grab a torch, stick to the light as much as possible, and go to the rendezvous point to wait for the guide to Moonrise Towers. This starts [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy).
+If the party enters the shadow-cursed lands via the [Mountain Pass](../locations/mountain-pass.md) route, as part of [Travel through the Mountain Pass](travel-through-the-mountain-pass.md), then a goblin greets the interacting party member and asks if they are the [True Souls](../unsorted/absolute.md) the goblin is expecting. The goblin tells them to grab a torch, stick to the light as much as possible, and go to the rendezvous point to wait for the guide to Moonrise Towers. This starts [Follow the Convoy](follow-the-convoy.md).
 
-If the party approaches the rendezvous point, an orc named [Kansif](https://bg3.wiki/wiki/Kansif) asks the interacting party member if they have what is needed to summon the guide. To summon the Drider guide, as Vez explains, a special lyre is needed - the [Spider's Lyre](https://bg3.wiki/wiki/Spider%27s_Lyre). It can be obtained by:
+If the party approaches the rendezvous point, an orc named [Kansif](../creatures/kansif.md) asks the interacting party member if they have what is needed to summon the guide. To summon the Drider guide, as Vez explains, a special lyre is needed - the [Spider's Lyre](../items/other/spiders-lyre.md). It can be obtained by:
 
-- Looting it off [Minthara's](https://bg3.wiki/wiki/Minthara) corpse if she was killed or knocked out during [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- Minthara gifting it if she is sided with during [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- Rescuing [Nere](https://bg3.wiki/wiki/Nere) in [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere) and siding with him
+- Looting it off [Minthara's](../creatures/minthara.md) corpse if she was killed or knocked out during [Defeat the Goblins](defeat-the-goblins.md)
+- Minthara gifting it if she is sided with during [Raid the Grove](raid-the-emerald-grove.md)
+- Rescuing [Nere](../creatures/nere.md) in [Free True Soul Nere](free-true-soul-nere.md) and siding with him
 
-Once the lyre is produced, a DC 16 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check) is prompted, but the result is the same whether it is passed or failed - though the guide makes a snide comment if not successful. Performing using the lyre also grants the [Plucking the Lyre's Web](https://bg3.wiki/wiki/Entertainer#Plucking_the_Lyre's_Web) to characters with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background.
+Once the lyre is produced, a DC 16 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md) is prompted, but the result is the same whether it is passed or failed - though the guide makes a snide comment if not successful. Performing using the lyre also grants the [Plucking the Lyre's Web](../backgrounds/entertainer.md) to characters with the [Entertainer](../backgrounds/entertainer.md) background.
 
-If no active party member has the lyre, then they can summon the guide using illithid powers (DC 14 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check)). Additionally, Barbarians, Sorcerers, Bards, Clerics, and Paladins all have special dialogue options to summon the guide.
+If no active party member has the lyre, then they can summon the guide using illithid powers (DC 14 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md)). Additionally, Barbarians, Sorcerers, Bards, Clerics, and Paladins all have special dialogue options to summon the guide.
 
 #### Travelling to Moonrise
 
-The guide is a Drider named [Kar'niss](https://bg3.wiki/wiki/Kar%27niss). He owns a functioning [Moonlantern](https://bg3.wiki/wiki/Moonlantern) and has been tasked with shuttling cultist initiates to Moonrise Towers. He ferries the party to Moonrise, and they must remain within the glow of his Moonlantern to stave off the shadow curse.
+The guide is a Drider named [Kar'niss](../creatures/karniss.md). He owns a functioning [Moonlantern](../equipment/weapons/moonlantern.md) and has been tasked with shuttling cultist initiates to Moonrise Towers. He ferries the party to Moonrise, and they must remain within the glow of his Moonlantern to stave off the shadow curse.
 
 During the trek, a group of Harpers ambush the convoy. The party can betray the convoy and help the Harpers, or fight alongside the convoy in the hopes of being more convincing at Moonrise. If they side with the Harpers, the Harpers take the drider's Moonlantern and refer the party to the Last Light Inn. If the party remains with the convoy, Kar'niss safely guides those present to the front entrance to Moonrise Towers.
 
 ### The Last Light Inn
 
-Once the party arrives at the Last Light Inn, a Harper calls for [Jaheira](https://bg3.wiki/wiki/Jaheira), who is instantly wary of the party and summons vines to stop the player character. She produces a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) and explains that the mind flayer tadpoles react to those infected. She brings the specimen up to the player character and it reacts, causing Jaheira to believe they are True Souls. If the tieflings were saved during [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), then [Mol](https://bg3.wiki/wiki/Mol) approaches to vouch for the playercharacter, explaining that they protected the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+Once the party arrives at the Last Light Inn, a Harper calls for [Jaheira](../creatures/jaheira.md), who is instantly wary of the party and summons vines to stop the player character. She produces a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md) and explains that the mind flayer tadpoles react to those infected. She brings the specimen up to the player character and it reacts, causing Jaheira to believe they are True Souls. If the tieflings were saved during [Save the Refugees](save-the-refugees.md), then [Mol](../creatures/mol.md) approaches to vouch for the playercharacter, explaining that they protected the [Druid Grove](../locations/emerald-grove.md).
 
-If the tieflings were not saved, either by ignoring the Grove or by raiding it, then [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor) comes to their aid. Although he clearly does not recognize the playercharacter, he communes with them telepathically. He tells Jaheira that they helped him fight off cultists, so they can be trusted.
+If the tieflings were not saved, either by ignoring the Grove or by raiding it, then [Marcus Falgor](../creatures/marcus-falgor.md) comes to their aid. Although he clearly does not recognize the playercharacter, he communes with them telepathically. He tells Jaheira that they helped him fight off cultists, so they can be trusted.
 
-Jaheira is shocked at how that is possible and demands answers. She insists on knowing the whole truth and does not accept any vaguery. Producing the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) gets Jaheira to back down, and she then invites the party in for a drink. If the wine is smelled first (DC 10 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_check), or DC 10 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_check) for rogues and druids), a hint of Klauthgrass is detected - a truth serum. Jaheira's trust can be earned regardless of whether the serum is drunk and the question she asks is the same - is the parasite changing the player character? Jaheira refuses to believe an assertion that the parasite is not doing anything, but she does believes they are resisting the urge to change.
+Jaheira is shocked at how that is possible and demands answers. She insists on knowing the whole truth and does not accept any vaguery. Producing the [Mysterious Artefact](../items/other/mysterious-artefact.md) gets Jaheira to back down, and she then invites the party in for a drink. If the wine is smelled first (DC 10 [Medicine](../core-rules/skills/medicine.md) [Check](../core-rules/abilities.md), or DC 10 [Medicine](../core-rules/skills/medicine.md) [Check](../core-rules/abilities.md) for rogues and druids), a hint of Klauthgrass is detected - a truth serum. Jaheira's trust can be earned regardless of whether the serum is drunk and the question she asks is the same - is the parasite changing the player character? Jaheira refuses to believe an assertion that the parasite is not doing anything, but she does believes they are resisting the urge to change.
 
-Once Jaheira trusts the party, she explains the situation. The leader of Moonrise Towers is a man named [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), who she has fought before. He is immensely powerful and gifted with immortality. The Harpers have come to find a way to stop the cult and kill Thorm once and for all. The Harpers have had little luck, but Jaheira believes they can make a difference by infiltrating Moonrise as a True Soul.
+Once Jaheira trusts the party, she explains the situation. The leader of Moonrise Towers is a man named [Ketheric Thorm](../creatures/ketheric-thorm.md), who she has fought before. He is immensely powerful and gifted with immortality. The Harpers have come to find a way to stop the cult and kill Thorm once and for all. The Harpers have had little luck, but Jaheira believes they can make a difference by infiltrating Moonrise as a True Soul.
 
 ### The Abduction
 
-After Jaheira starts to trust the party, she refers them upstairs to gain a blessing from [Isobel](https://bg3.wiki/wiki/Isobel_Thorm) a cleric of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) who is the one responsible for keeping Last Light Inn shielded. Isobel is on the balcony, finishing a prayer to Selûne in order to strengthen the wards around the Inn. If they speak to her, Isobel strengthens the party's resistance to the curse with a [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne), and if the Harpers took Kar'niss' Moonlantern, she gives it to them. After the party is done talking with Isobel, chaos breaks out in the Inn. A Flaming Fist named [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) reveals himself to be a True Soul tasked with kidnapping Isobel and bringing her back to Moonrise Towers. Sensing the tadpoles in the party, he tells them to aid him. This starts [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction). The party can either turn on the Harpers or choose to fight off Marcus. Additionally, a winged horror swoops in and kidnaps Mol, if she is alive.
+After Jaheira starts to trust the party, she refers them upstairs to gain a blessing from [Isobel](../creatures/isobel.md) a cleric of [Selûne](../creatures/selune.md) who is the one responsible for keeping Last Light Inn shielded. Isobel is on the balcony, finishing a prayer to Selûne in order to strengthen the wards around the Inn. If they speak to her, Isobel strengthens the party's resistance to the curse with a [Blessing of Selûne](../conditions/blessing-of-selune.md), and if the Harpers took Kar'niss' Moonlantern, she gives it to them. After the party is done talking with Isobel, chaos breaks out in the Inn. A Flaming Fist named [Marcus](../creatures/marcus-falgor.md) reveals himself to be a True Soul tasked with kidnapping Isobel and bringing her back to Moonrise Towers. Sensing the tadpoles in the party, he tells them to aid him. This starts [Resolve the Abduction](resolve-the-abduction.md). The party can either turn on the Harpers or choose to fight off Marcus. Additionally, a winged horror swoops in and kidnaps Mol, if she is alive.
 
 If the tieflings are not saved, the events play out somewhat differently. After Jaheira backs down, Marcus can be spoken to in Isobel's room upstairs, where he reveals being sent to kidnap the cleric. The party can either attack him, or go down and report it to Jaheira with a high enough persuasion or deception roll. If Jaheira is convinced of his betrayal, she tells the party to protect Isobel while she gathers her most trusted Harpers. However, the decision to fight Marcus or aid him remains the same.
 
@@ -157,15 +157,15 @@ If Isobel is kidnapped or dies, the protection around the Inn vanishes. All of t
 
 ### Moonrise Towers
 
-After entering Moonrise Towers, the party is urged to proceed to the audience chamber. Upon entering it, Ketheric sits on a throne while one of his minions, [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell), interrogates a group of characters about what happened at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One). Depending on several things the party did during Act One, several variations are possible.
+After entering Moonrise Towers, the party is urged to proceed to the audience chamber. Upon entering it, Ketheric sits on a throne while one of his minions, [Disciple Z'rell](../creatures/zrell.md), interrogates a group of characters about what happened at the [Goblin Camp](../locations/goblin-camp.md) during [Act One](acts/act-one.md). Depending on several things the party did during Act One, several variations are possible.
 
 They include:
 
-- [Minthara](https://bg3.wiki/wiki/Minthara) begging for mercy, which leads to the quest [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara%27s_Fate) being added to the journal.
-- [Fezzerk](https://bg3.wiki/wiki/Fezzerk) acting as the primary "speaking" goblin character, with or without Minthara present.
-- [Sazza](https://bg3.wiki/wiki/Sazza) being part of the goblin group if she was freed from the [Grove](https://bg3.wiki/wiki/Emerald_Grove) and spared in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum). She can also act as the primary "speaking" goblin character if Fezzerk is not present.
-- A goblin named [Darra](https://bg3.wiki/wiki/Darra) may take on the speaking role usually occupied by Fezzerk if he is not encountered during Act One or if he is killed prior to this scene and Sazza is also not there. Darra has been observed to be accompanied by a second goblin named [Racha](https://bg3.wiki/wiki/Racha).
-- A goblin named [Drenn](https://bg3.wiki/wiki/Drenn) is always present in this scene.[*verify*]
+- [Minthara](../creatures/minthara.md) begging for mercy, which leads to the quest [Decide Minthara's Fate](decide-mintharas-fate.md) being added to the journal.
+- [Fezzerk](../creatures/fezzerk.md) acting as the primary "speaking" goblin character, with or without Minthara present.
+- [Sazza](../creatures/sazza.md) being part of the goblin group if she was freed from the [Grove](../locations/emerald-grove.md) and spared in the [Shattered Sanctum](../locations/shattered-sanctum.md). She can also act as the primary "speaking" goblin character if Fezzerk is not present.
+- A goblin named [Darra](../creatures/darra.md) may take on the speaking role usually occupied by Fezzerk if he is not encountered during Act One or if he is killed prior to this scene and Sazza is also not there. Darra has been observed to be accompanied by a second goblin named [Racha](../creatures/racha.md).
+- A goblin named [Drenn](../creatures/drenn.md) is always present in this scene.[*verify*]
 
 During this scene, the interacting party member is allowed to select dialogue options which "insert" them into the interrogation, or they can remain silent until other outcomes prompt them to respond.
 
@@ -196,21 +196,21 @@ There are different options to "prove" faith to Z'rell. They include:
 - [WISDOM] *Overwhelm her by unleashing a wave of hatred as you prepare to attack.* (DC 21)
 - [FIGHTER] [WISDOM] *Bring to mind your years of rigorous combat training - show her the depths of your dedication.* (DC 21)
 
-If Z'rell is convinced of their faith, the [No Peeking!](https://bg3.wiki/wiki/Urchin#No_Peeking!) inspiration is granted for party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background and Z'rell gives them a new task - track down [Balthazar](https://bg3.wiki/wiki/Balthazar), a servant of Thorm's whom the cult has lost contact with. He was last seen at the Thorm Mausoleum. If the player character passes a check, they may be given the option to press Z'rell for further details about the mission and / or Z'rell's personal thoughts about it.
+If Z'rell is convinced of their faith, the [No Peeking!](../backgrounds/urchin.md) inspiration is granted for party members with the [Urchin](../backgrounds/urchin.md) background and Z'rell gives them a new task - track down [Balthazar](../creatures/balthazar.md), a servant of Thorm's whom the cult has lost contact with. He was last seen at the Thorm Mausoleum. If the player character passes a check, they may be given the option to press Z'rell for further details about the mission and / or Z'rell's personal thoughts about it.
 
-Z'rell gives the party member a key to Balthazar's room and instructs them to take a Moonlantern and touch nothing else. However, the party can access a secret area in his room to start [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar%27s_Experiment).
+Z'rell gives the party member a key to Balthazar's room and instructs them to take a Moonlantern and touch nothing else. However, the party can access a secret area in his room to start [Balthazar's Experiment](balthazars-experiment.md).
 
 ### The Relic
 
-Pursuing Balthazar on the path of [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic) leads the party to [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum), north of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing). After solving a small puzzle in the Mausoleum, the party enters the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), where they must overcome each of Shar's trials and collect the [Umbral Gems](https://bg3.wiki/wiki/Umbral_Gem) to gain access to the Shadowfell. Then they must decide the [Nightsong's](https://bg3.wiki/wiki/Aylin) fate.
+Pursuing Balthazar on the path of [Find Ketheric Thorm's Relic](find-ketheric-thorms-relic.md) leads the party to [Grand Mausoleum](../locations/grand-mausoleum.md), north of the [House of Healing](../locations/house-of-healing.md). After solving a small puzzle in the Mausoleum, the party enters the [Gauntlet of Shar](../locations/gauntlet-of-shar.md), where they must overcome each of Shar's trials and collect the [Umbral Gems](../items/other/umbral-gem.md) to gain access to the Shadowfell. Then they must decide the [Nightsong's](../creatures/aylin.md) fate.
 
-The final meeting with Ketheric proceeds differently depending on if the party aided or sabotaged him. However, it always results in the subsequent quest [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm).
+The final meeting with Ketheric proceeds differently depending on if the party aided or sabotaged him. However, it always results in the subsequent quest [Defeat Ketheric Thorm](defeat-ketheric-thorm.md).
 
 ### Assaulting Moonrise Towers
 
-If the party sabotaged Ketheric by either freeing or killing the Nightsong, Ketheric loses his immortality. If the Last Light Inn is still intact, the party can join [Jaheira](https://bg3.wiki/wiki/Jaheira), the [Harpers](https://bg3.wiki/wiki/Harpers), and the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) in a frontal assault on Moonrise Towers against a large number of cultists. If ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27) and the other gnolls were freed, they also join the fight on the party's side. Once the main floor is taken, Jaheira can be persuaded to come with the party to the rooftop, where Thorm awaits.
+If the party sabotaged Ketheric by either freeing or killing the Nightsong, Ketheric loses his immortality. If the Last Light Inn is still intact, the party can join [Jaheira](../creatures/jaheira.md), the [Harpers](../lore/harpers.md), and the [Flaming Fists](../lore/flaming-fist.md) in a frontal assault on Moonrise Towers against a large number of cultists. If ['Barnabus'](../creatures/barnabus.md) and the other gnolls were freed, they also join the fight on the party's side. Once the main floor is taken, Jaheira can be persuaded to come with the party to the rooftop, where Thorm awaits.
 
-There is an entirely optional battle in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), where the party can fight alongside several Flaming Fists against a group of undead led by a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and some Myrkulite cultists. Doing so grants the [A Bone To Pick](https://bg3.wiki/wiki/Soldier#A_Bone_To_Pick) inspiration to party members with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+There is an entirely optional battle in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), where the party can fight alongside several Flaming Fists against a group of undead led by a [Death Shepherd](../creatures/death-shepherd.md) and some Myrkulite cultists. Doing so grants the [A Bone To Pick](../backgrounds/soldier.md) inspiration to party members with the [Soldier](../backgrounds/soldier.md) background.
 
 On the rooftop, there is a brief moment to speak with Thorm. The player character can try to convince him that he can still redeem himself and stop the madness.
 
@@ -228,7 +228,7 @@ Both these options lead to following attempt to convince Ketheric to surrender:
 - [INTIMIDATION] I may or I may not. But if you try to attack me, I *will* crush your skull. (DC 30)
 - [DECEPTION] A higher power wants you to live. (DC 30)
 
-However, if the party found and read [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric) in general's chambers, the initial check might be reduced significantly:
+However, if the party found and read [Letter to Ketheric](../items/books/letter-to-ketheric.md) in general's chambers, the initial check might be reduced significantly:
 
 [2]
 
@@ -236,23 +236,23 @@ However, if the party found and read [Letter to Ketheric](https://bg3.wiki/wiki/
 
 Even if he is convinced, he must still be fought, but convincing him here gives the option to convince him again later.
 
-If Aylin is freed, she joins the party in the battle. Once Thorm is defeated, a tentacle appears to whisk him and Aylin away deeper into Moonrise. This completes the quest and grants the [Devastation of the Absolute](https://bg3.wiki/wiki/Soldier#Devastation_of_the_Absolute) inspiration to party members with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+If Aylin is freed, she joins the party in the battle. Once Thorm is defeated, a tentacle appears to whisk him and Aylin away deeper into Moonrise. This completes the quest and grants the [Devastation of the Absolute](../backgrounds/soldier.md) inspiration to party members with the [Soldier](../backgrounds/soldier.md) background.
 
 ### An Audience with the Absolute
 
-If the party lets Balthazar take [Aylin](https://bg3.wiki/wiki/Aylin) to Moonrise Towers, he instructs the interacting party member to meet him there to receive Ketheric Thorm's favour. Once they arrive and speak to Z'rell, she only lets the party proceed if [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction) is complete. Ketheric's demeanor during his audience varies depending on whether the party captured Isobel alive, killed her, or sabotaged the mission. If the encounter was resolved beforehand, then Z'rell lets the party up to face judgement.
+If the party lets Balthazar take [Aylin](../creatures/aylin.md) to Moonrise Towers, he instructs the interacting party member to meet him there to receive Ketheric Thorm's favour. Once they arrive and speak to Z'rell, she only lets the party proceed if [Resolve the Abduction](resolve-the-abduction.md) is complete. Ketheric's demeanor during his audience varies depending on whether the party captured Isobel alive, killed her, or sabotaged the mission. If the encounter was resolved beforehand, then Z'rell lets the party up to face judgement.
 
 If Isobel is kidnapped, Thorm thanks the party and tells them to pray at the altar as a reward. If Isobel died, then he tells them to pray for the Absolute's justice. Either way, a tentacle appears behind the party as they pray at the altar and detects their Astral Prism. Thorm, who knows that the party possess the relic and that it cannot be taken for some reason, commands the tentacle to take the party down to Balthazar's lab, where he wants find a way to sever the connection.
 
-In the lab the party members find themselves trapped in Profane Wombs. After escaping the wombs, Balthazar must be defeated. He is joined by several undead servants. If the party killed [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) and [Minthara](https://bg3.wiki/wiki/Minthara), then their undead corpses are among the servants.
+In the lab the party members find themselves trapped in Profane Wombs. After escaping the wombs, Balthazar must be defeated. He is joined by several undead servants. If the party killed [Dror Ragzlin](../creatures/dror-ragzlin.md) and [Minthara](../creatures/minthara.md), then their undead corpses are among the servants.
 
 ## Related quests
 
-- [Capture Isobel the Selûnite Cleric](https://bg3.wiki/wiki/Capture_Isobel_the_Sel%C3%BBnite_Cleric)
-- [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic)
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Capture Isobel the Selûnite Cleric](capture-isobel-the-selunite-cleric.md)
+- [Find Ketheric Thorm's Relic](find-ketheric-thorms-relic.md)
+- [Follow the Convoy](follow-the-convoy.md)
+- [Resolve the Abduction](resolve-the-abduction.md)
+- [Seek Protection from the Shadow Curse](seek-protection-from-the-shadow-curse.md)
 
 ## Notes and references
 

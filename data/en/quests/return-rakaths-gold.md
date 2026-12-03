@@ -14,7 +14,7 @@ wiki_categories:
 
 # Return Rakath's Gold
 
-**Return Rakath's Gold** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard) in the [Counting House](https://bg3.wiki/wiki/Counting_House).
+**Return Rakath's Gold** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Rakath Glitterbeard](../creatures/rakath-glitterbeard.md) in the [Counting House](../locations/the-counting-house.md).
 
 ## Objectives
 
@@ -51,9 +51,9 @@ Quest Complete
 
 ## Walkthrough
 
-Once the Counting House has been entered as part of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and [The High Harper](https://bg3.wiki/wiki/The_High_Harper), a cutscene triggers, showing [Minsc](https://bg3.wiki/wiki/Minsc) and a false ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger)) robbing the bank. The duo leaves, while a group of [Bhaalist cultists](https://bg3.wiki/wiki/Bhaal) attack the party and the cashguards in the vault.
+Once the Counting House has been entered as part of [Aid the Underduke](aid-the-underduke.md) and [The High Harper](the-high-harper.md), a cutscene triggers, showing [Minsc](../creatures/minsc.md) and a false ['Jaheira'](../creatures/jaheira-doppelganger.md) robbing the bank. The duo leaves, while a group of [Bhaalist cultists](../creatures/bhaal.md) attack the party and the cashguards in the vault.
 
-Once the fight is over, the party must speak with [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard) to start the quest.[1] He explains he was working with the [Guild](https://bg3.wiki/wiki/Guild) to lure in Minsc and defeat him using a mimic. Since that failed, nearly all the gold in the vaults was stolen, which means many innocent Baldurians will wake up poor the next day.
+Once the fight is over, the party must speak with [Rakath Glitterbeard](../creatures/rakath-glitterbeard.md) to start the quest.[1] He explains he was working with the [Guild](../lore/the-guild.md) to lure in Minsc and defeat him using a mimic. Since that failed, nearly all the gold in the vaults was stolen, which means many innocent Baldurians will wake up poor the next day.
 
 The party must search for clues on where Minsc went. Approach the large vault at the end of the room at X: -691 Y: 873, which was completely smashed by Minsc, and a successful perception check shows mud from the sewers.
 
@@ -61,21 +61,21 @@ The party must search for clues on where Minsc went. Approach the large vault at
 
 There are two possible ways to find Minsc: belowground and aboveground.
 
-Belowground, Minsc moves to the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern). The party must jump the pipes above the caustic water at X: -186 Y: 883 and defeat the Bhaalists guarding the area. Going north, there is an area with a Sluice Valve, which is stuck. It can be unstuck with a successful athletic check to open the door. Otherwise, it is necessary to interact with the temperature valve and the water level valve, timing it properly to open the door. A party member must hit the water level valve first, then wait five seconds before hitting the temperature valve; this should successfully open the door. The party can then walk through the sluice tunnel to find Minsc.
+Belowground, Minsc moves to the [Abandoned Cistern](../locations/abandoned-cistern.md). The party must jump the pipes above the caustic water at X: -186 Y: 883 and defeat the Bhaalists guarding the area. Going north, there is an area with a Sluice Valve, which is stuck. It can be unstuck with a successful athletic check to open the door. Otherwise, it is necessary to interact with the temperature valve and the water level valve, timing it properly to open the door. A party member must hit the water level valve first, then wait five seconds before hitting the temperature valve; this should successfully open the door. The party can then walk through the sluice tunnel to find Minsc.
 
-Aboveground is a garden area north (directly west of The Lodge) of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) with a door that simply says "Keep Out." After the party enters, two pressure plates can be found on the east and west walls of the room, which must be stepped at the same time to enter a secret area. In this area is an ornate hatch which leads to the area where Minsc is.
+Aboveground is a garden area north (directly west of The Lodge) of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) with a door that simply says "Keep Out." After the party enters, two pressure plates can be found on the east and west walls of the room, which must be stepped at the same time to enter a secret area. In this area is an ornate hatch which leads to the area where Minsc is.
 
 ### Facing Minsc
 
-Once a party member gets close to Minsc, a cutscene plays, showing Minsc and a Jaheira doppelganger giving gold to a [Zhentarim](https://bg3.wiki/wiki/Zhentarim) agent - either [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) or [Friol](https://bg3.wiki/wiki/Friol), if Roah is dead. If a party member attacks before this cutscene plays, the Jaheira doppelganger will still have the gold. After finding Minsc again, he does not see reason, as his tadpole is controlling him. He immediately attacks the party, along with a number of doppelgangers and cultists. Meanwhile, Roah or Friol immediately flees to take on the [Guildhall](https://bg3.wiki/wiki/Guildhall). *To save Minsc he must be knocked out by using non-lethal attacks.* Once all enemies are defeated, Minsc rises up and panics at the loss of the doppelganger who had transformed into Jaheira to control him.
+Once a party member gets close to Minsc, a cutscene plays, showing Minsc and a Jaheira doppelganger giving gold to a [Zhentarim](../lore/zhentarim.md) agent - either [Roah Moonglow](../creatures/roah-moonglow.md) or [Friol](../creatures/friol.md), if Roah is dead. If a party member attacks before this cutscene plays, the Jaheira doppelganger will still have the gold. After finding Minsc again, he does not see reason, as his tadpole is controlling him. He immediately attacks the party, along with a number of doppelgangers and cultists. Meanwhile, Roah or Friol immediately flees to take on the [Guildhall](../locations/guildhall.md). *To save Minsc he must be knocked out by using non-lethal attacks.* Once all enemies are defeated, Minsc rises up and panics at the loss of the doppelganger who had transformed into Jaheira to control him.
 
-[The Emperor](https://bg3.wiki/wiki/The_Emperor) initially refuses to bring Minsc under his protection, stating that he is too unpredictable to help. However, the Emperor can be convinced to bring him under his protection, particularly with [Jaheira](https://bg3.wiki/wiki/Jaheira) in the active party. If Jaheira is not in the party, then Minsc can still be shown images of Jaheira alive and well, allowing him to be recruited. If Jaheira is dead, Minsc cannot be recruited.
+[The Emperor](../creatures/the-emperor.md) initially refuses to bring Minsc under his protection, stating that he is too unpredictable to help. However, the Emperor can be convinced to bring him under his protection, particularly with [Jaheira](../creatures/jaheira.md) in the active party. If Jaheira is not in the party, then Minsc can still be shown images of Jaheira alive and well, allowing him to be recruited. If Jaheira is dead, Minsc cannot be recruited.
 
-If Minsc is successfully recruited, he immediately runs off to find his friend [Boo](https://bg3.wiki/wiki/Boo) by smashing into several walls.
+If Minsc is successfully recruited, he immediately runs off to find his friend [Boo](../creatures/boo.md) by smashing into several walls.
 
 ### Returning to the Guildhall
 
-If Roah or Friol survived the previous battle, returning to the [Guildhall](https://bg3.wiki/wiki/Guildhall) results in them approaching the party. If Roah or Friol died in the previous battle with Minsc, then the Zhentarim are automatically hostile and attack the party and the members of the Guild. Otherwise, they propose an alliance - the Zhentarim are prepared to take down the Guild and reign as the new underlords of the city. If the party sides with the Guild or betray the Zhentarim after siding with them during the fight, then the party can loot a pouch of stolen gold from Roah or Friol's corpse after the battle. Otherwise, if Roah survived and the party wants to complete this quest, a party member must buy the gold and the pouch from her inventory for 10,001 [Gold](https://bg3.wiki/wiki/Gold), which is slightly over twice the value of the gold and armor reward from Rakath.[2]
+If Roah or Friol survived the previous battle, returning to the [Guildhall](../locations/guildhall.md) results in them approaching the party. If Roah or Friol died in the previous battle with Minsc, then the Zhentarim are automatically hostile and attack the party and the members of the Guild. Otherwise, they propose an alliance - the Zhentarim are prepared to take down the Guild and reign as the new underlords of the city. If the party sides with the Guild or betray the Zhentarim after siding with them during the fight, then the party can loot a pouch of stolen gold from Roah or Friol's corpse after the battle. Otherwise, if Roah survived and the party wants to complete this quest, a party member must buy the gold and the pouch from her inventory for 10,001 [Gold](../items/other/gold.md), which is slightly over twice the value of the gold and armor reward from Rakath.[2]
 
 ### Repaying Rakath
 
@@ -97,7 +97,7 @@ All the checks are DC 20. If Minsc is present, then the checks are reduced to DC
 
 - 400 experience
 - 2635 gp, for returning the stolen gold to Rakath
-- [High Security Vault nº9 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA9_Key), which is inside the giant vault and contains [Elegant Studded Leather](https://bg3.wiki/wiki/Elegant_Studded_Leather)[4]
+- [High Security Vault nº9 Key](../items/other/high-security-vault-no9-key.md), which is inside the giant vault and contains [Elegant Studded Leather](../equipment/armour/elegant-studded-leather.md)[4]
 
 ## Notes and references
 

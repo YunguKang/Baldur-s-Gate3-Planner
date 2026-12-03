@@ -16,9 +16,9 @@ wiki_categories:
 
 # The Blade of Frontiers
 
-> This article is about the companion quest. For the origin quest with the same name, see [The Blade of Frontiers (Origin)](https://bg3.wiki/wiki/The_Blade_of_Frontiers_(Origin)).
+> This article is about the companion quest. For the origin quest with the same name, see [The Blade of Frontiers (Origin)](the-blade-of-frontiers-origin.md).
 
-**The Blade of Frontiers** is the [Companion](https://bg3.wiki/wiki/Companion) [Quest](https://bg3.wiki/wiki/Quest) for [Wyll](https://bg3.wiki/wiki/Wyll). It is automatically added to the journal when he joins the party inside the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+**The Blade of Frontiers** is the [Companion](../characters/companions.md) [Quest](quests.md) for [Wyll](../creatures/wyll.md). It is automatically added to the journal when he joins the party inside the [Druid Grove](../locations/emerald-grove.md).
 
 ## Objectives
 
@@ -99,27 +99,27 @@ Wyll’s story spans the entire game.
 
 ### Recruiting Wyll
 
-[Wyll](https://bg3.wiki/wiki/Wyll) is first encountered when he joins the fight outside of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). Afterwards, he moves inside the grove and is training young Tiefling refugees. He can be recruited to the party, and explains that he is hunting a devil named [Karlach](https://bg3.wiki/wiki/Karlach).
+[Wyll](../creatures/wyll.md) is first encountered when he joins the fight outside of the [Emerald Grove](../locations/emerald-grove.md). Afterwards, he moves inside the grove and is training young Tiefling refugees. He can be recruited to the party, and explains that he is hunting a devil named [Karlach](../creatures/karlach.md).
 
 ### Hunt down Karlach
 
-> Main article: [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
+> Main article: [Hunt the Devil](hunt-the-devil.md)
 
-Karlach is down the hill from the [Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House). She can be spoken to and recruited, freed or killed. If Wyll is in the party, the two have a confrontation.
+Karlach is down the hill from the [Toll House](../locations/the-risen-road.md). She can be spoken to and recruited, freed or killed. If Wyll is in the party, the two have a confrontation.
 
 If Karlach is recruited to the party before speaking to Wyll, he shows up at camp to confront her. Wyll or Karlach can each be asked to leave, be killed, or the situation can be resolved peacefully.
 
-If Karlach is encountered and recruited without Wyll in the party, they have a confrontation the next [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+If Karlach is encountered and recruited without Wyll in the party, they have a confrontation the next [Long Rest](../core-rules/resting.md).
 
 ### Meeting Mizora
 
-During a long rest, [Mizora](https://bg3.wiki/wiki/Mizora) manifests at camp. If Karlach was (or is) killed, she gifts Wyll the [Infernal Robe](https://bg3.wiki/wiki/Infernal_Robe). Otherwise, she punishes Wyll and his appearance permanently changes.
+During a long rest, [Mizora](../creatures/mizora.md) manifests at camp. If Karlach was (or is) killed, she gifts Wyll the [Infernal Robe](../equipment/armour/infernal-robe.md). Otherwise, she punishes Wyll and his appearance permanently changes.
 
 ### Rescue Zariel's Asset
 
-Mizora manifests a second time either at camp or near the entrance of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), this time to request the party rescue one of Zariel's assets, who is trapped at Moonrise Towers. During this conversation, she can be persuaded to end [Wyll's](https://bg3.wiki/wiki/Wyll) contract in exchange for rescuing the asset.
+Mizora manifests a second time either at camp or near the entrance of [Moonrise Towers](../locations/moonrise-towers.md), this time to request the party rescue one of Zariel's assets, who is trapped at Moonrise Towers. During this conversation, she can be persuaded to end [Wyll's](../creatures/wyll.md) contract in exchange for rescuing the asset.
 
-Zariel's asset is not in Moonrise Towers proper, rather it can only be saved after entering the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony). Here, it is revealed that Mizora herself is the asset, being trapped within a pod in the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre).
+Zariel's asset is not in Moonrise Towers proper, rather it can only be saved after entering the [Mind Flayer Colony](../locations/mind-flayer-colony.md). Here, it is revealed that Mizora herself is the asset, being trapped within a pod in the [Tadpoling Centre](../locations/tadpoling-centre.md).
 
 The party, noticing an opportunity, can try to negotiate Wyll's contract or simply free her:
 
@@ -153,35 +153,35 @@ If Wyll is present, the party can ask Mizora for a reward for going through the 
 
 - [PERSUASION] You'd think we'd get a reward for going through all this trouble. (DC 14)
 
-Successfully persuading her results in her gifting the [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier) to Wyll and grants another +3 approval.
+Successfully persuading her results in her gifting the [Infernal Rapier](../equipment/weapons/infernal-rapier.md) to Wyll and grants another +3 approval.
 
 ### Mizora at Wyrm's Crossing
 
-After reaching [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act 3](https://bg3.wiki/wiki/Act_3), Mizora can be found loitering in Wyrm's Rock Fortress or just before the transition to the [Lower City](https://bg3.wiki/wiki/Lower_City). She asks that the party attend Gortash's ordination. Afterwards, she offers to save Duke Ravengard if Wyll keeps his contract. (See [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) for this sub-quest).
+After reaching [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act 3](https://bg3.wiki/wiki/Act_3), Mizora can be found loitering in Wyrm's Rock Fortress or just before the transition to the [Lower City](../locations/lower-city.md). She asks that the party attend Gortash's ordination. Afterwards, she offers to save Duke Ravengard if Wyll keeps his contract. (See [Rescue the Grand Duke](rescue-the-grand-duke.md) for this sub-quest).
 
 ### The Great Wyrm
 
-> Main article: [Wyrmway](https://bg3.wiki/wiki/Wyrmway)
+> Main article: [Wyrmway](wyrmway.md)
 
-If Duke Ravengard is saved, he gives the party the quest to gather the aid of the great wyrm [Ansur](https://bg3.wiki/wiki/Ansur).
+If Duke Ravengard is saved, he gives the party the quest to gather the aid of the great wyrm [Ansur](../creatures/ansur.md).
 
-If the Duke perishes, or Wyll breaks his pact, walking around in the [Lower City](https://bg3.wiki/wiki/Lower_City) may trigger an encounter with [Counsellor Florrick](https://bg3.wiki/wiki/Florrick), who confronts the party and accuses Wyll of killing his father. If Florrick is dead or still imprisoned, [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) takes her place. If he is in the party, Wyll retorts that this is disinformation being spread by Mizora. Talking Florrick or Eltan down results in her providing the necessary information to begin the quest. If they cannot be dissuaded from attacking, the information can also be claimed from the corpse of either Florrick or Eltan.
+If the Duke perishes, or Wyll breaks his pact, walking around in the [Lower City](../locations/lower-city.md) may trigger an encounter with [Counsellor Florrick](../creatures/florrick.md), who confronts the party and accuses Wyll of killing his father. If Florrick is dead or still imprisoned, [Cordula Eltan](../creatures/cordula-eltan.md) takes her place. If he is in the party, Wyll retorts that this is disinformation being spread by Mizora. Talking Florrick or Eltan down results in her providing the necessary information to begin the quest. If they cannot be dissuaded from attacking, the information can also be claimed from the corpse of either Florrick or Eltan.
 
-Ansur can be found by travelling to [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison). Here, the party must travel down the western passage way to find two dragon sconces. The sconces must be hit with electricity damage to light them. Past the new opening is [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway). After the Wyrmway's trials are completed, the long deceased corpse of Ansur is finally seen and, after re-animating, must be defeated.
+Ansur can be found by travelling to [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md). Here, the party must travel down the western passage way to find two dragon sconces. The sconces must be hit with electricity damage to light them. Past the new opening is [The Wyrmway](../locations/the-wyrmway.md). After the Wyrmway's trials are completed, the long deceased corpse of Ansur is finally seen and, after re-animating, must be defeated.
 
 > “ You and your allies slayed the undead terror that was once the great Ansur. You are stronger than even the great wyrm.
 > You will be the one to part the storms and lead the people through. You, not Ansur, are the savior we need. „
 
-— [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), speaking to Wyll at camp after defeating Ansur
+— [Ulder Ravengard](../creatures/ulder-ravengard.md), speaking to Wyll at camp after defeating Ansur
 
-If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is dead, and Wyll's father is alive and spoken with at camp after [Ansur](https://bg3.wiki/wiki/Ansur) is defeated, Ulder Ravengard states his intent to make Wyll the Next Grand Duke. Wyll then expresses hesitation with this idea. Wyll can decide to become the Blade of Avernus, or follow his father's political path as Grand Duke of Baldur's Gate. If Wyll chose to break his contract with Mizora and is allowed to decide for himself, he remains the Blade of Frontiers.[*verify*] If spoken with afterwards, Wyll and other camp [companions](https://bg3.wiki/wiki/Companion) comment on his decision.
+If [Enver Gortash](../creatures/enver-gortash.md) is dead, and Wyll's father is alive and spoken with at camp after [Ansur](../creatures/ansur.md) is defeated, Ulder Ravengard states his intent to make Wyll the Next Grand Duke. Wyll then expresses hesitation with this idea. Wyll can decide to become the Blade of Avernus, or follow his father's political path as Grand Duke of Baldur's Gate. If Wyll chose to break his contract with Mizora and is allowed to decide for himself, he remains the Blade of Frontiers.[*verify*] If spoken with afterwards, Wyll and other camp [companions](../characters/companions.md) comment on his decision.
 
-Additionally, the player character can ask Wyll about his plans after the Nertherbrain is defeated. If they do and Wyll chose to break his contract with Mizora, a hidden perception check occurs; if passed, they notice Wyll is keeping something from them. The player character can press the matter, upon which Wyll reveals his plans to hunt down and kill Mizora. A successful DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) allows the player character to talk him out of it, stating, *"There are better ways to help the people of the Sword Coast."*
+Additionally, the player character can ask Wyll about his plans after the Nertherbrain is defeated. If they do and Wyll chose to break his contract with Mizora, a hidden perception check occurs; if passed, they notice Wyll is keeping something from them. The player character can press the matter, upon which Wyll reveals his plans to hunt down and kill Mizora. A successful DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) allows the player character to talk him out of it, stating, *"There are better ways to help the people of the Sword Coast."*
 
 ## Rewards
 
-- [Infernal Rapier](https://bg3.wiki/wiki/Infernal_Rapier) - for freeing Mizora in the Mind Flayer Colony, if Wyll is present she is persuaded to give the party a reward for their troubles.
-- [Infernal Robe](https://bg3.wiki/wiki/Infernal_Robe) - if Wyll is recruited and kills Karlach, Mizora give this on the following Long Rest.
+- [Infernal Rapier](../equipment/weapons/infernal-rapier.md) - for freeing Mizora in the Mind Flayer Colony, if Wyll is present she is persuaded to give the party a reward for their troubles.
+- [Infernal Robe](../equipment/armour/infernal-robe.md) - if Wyll is recruited and kills Karlach, Mizora give this on the following Long Rest.
 
 ## Companion approval
 
@@ -192,7 +192,7 @@ If Wyll is the origin character:
 - Defending Karlach from Mizora +5
 - Giving up Karlach to Mizora -5
 
-If a character other than Wyll is [Origin](https://bg3.wiki/wiki/Origin):
+If a character other than Wyll is [Origin](../character-creation/origins.md):
 
 - Defending Karlach from Mizora +1 +5 +1 +1
 - Offering to give up Karlach to Mizora -1 -5 -1 -1
@@ -215,7 +215,7 @@ If a character other than Wyll is [Origin](https://bg3.wiki/wiki/Origin):
 
 ## Bugs
 
-- During the scenes where Mizora visits the party camp at night to speak with Wyll, he wears his [default camp clothing](https://bg3.wiki/wiki/Wyll%27s_Earthy_Garb) in its starting color, even if it is dyed or he has different camp clothing equipped.
+- During the scenes where Mizora visits the party camp at night to speak with Wyll, he wears his [default camp clothing](../items/other/wylls-earthy-garb.md) in its starting color, even if it is dyed or he has different camp clothing equipped.
 - If the Wyrmway and Ansur are completed before saving Duke Ravengard, Wyll can be stuck saying the party needs to return to camp and tell Ravengard, and has other conversation options.
 
 ## Notes and references

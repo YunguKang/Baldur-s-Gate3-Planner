@@ -15,11 +15,11 @@ wiki_categories:
 
 # Find the Missing Shipment
 
-**Find the Missing Shipment** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be started by approaching the trapped [Rugan](https://bg3.wiki/wiki/Rugan) and [Olly](https://bg3.wiki/wiki/Olly) at [the Risen Road](https://bg3.wiki/wiki/The_Risen_Road), finding the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) and speaking with [Zarys](https://bg3.wiki/wiki/Zarys) there, or reading a note found on the corpse of one of her missing agents.
+**Find the Missing Shipment** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by approaching the trapped [Rugan](../creatures/rugan.md) and [Olly](../creatures/olly.md) at [the Risen Road](../locations/the-risen-road.md), finding the [Zhentarim Basement](../locations/zhentarim-basement.md) and speaking with [Zarys](../creatures/zarys.md) there, or reading a note found on the corpse of one of her missing agents.
 
 > “ She **was** very clear that we shouldn't open it... but what if we did, though? „
 
-— [Astarion](https://bg3.wiki/wiki/Astarion), on opening Pandora's heavy chest
+— [Astarion](../creatures/astarion.md), on opening Pandora's heavy chest
 
 ## Objectives
 
@@ -97,7 +97,7 @@ Quest Complete
 
 ## Walkthrough
 
-Finding the Missing Shipment is started either by encountering [Rugan](https://bg3.wiki/wiki/Rugan) and [Olly](https://bg3.wiki/wiki/Olly) on The [Risen Road](https://bg3.wiki/wiki/Risen_Road) or by entering the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout) in [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) and speaking with Zarys. Either approach leads to the same result - encountering the [Gnolls](https://bg3.wiki/wiki/Gnoll) attacking the guards and deciding what to do with the locked chest.
+Finding the Missing Shipment is started either by encountering [Rugan](../creatures/rugan.md) and [Olly](../creatures/olly.md) on The [Risen Road](../locations/the-risen-road.md) or by entering the [Zhentarim Hideout](../locations/zhentarim-basement.md) in [Waukeen's Rest](../locations/waukeens-rest.md) and speaking with Zarys. Either approach leads to the same result - encountering the [Gnolls](../races/gnoll.md) attacking the guards and deciding what to do with the locked chest.
 
 ### Rugan and Olly
 
@@ -105,7 +105,7 @@ The two Zhentarim guards are trapped in a cave near the Risen Road, surrounded b
 
 If the duo are saved (regardless of how the party enter), they are both grateful for the assistance.
 
-Aside from saving the pair, the party can also let them die. This can occur by Long Resting instead of confronting the gnolls, by sneaking past Rugan and Olly through the back entrance (stealing their belongings and then returning to the main cave mouth), or by commanding the gnoll Warlord [Flind](https://bg3.wiki/wiki/Flind) to kill the humans inside the cave. The option to commune with Flind's tadpole occurs within the first few rounds of combat. Flind can also be commanded to feast on herself, her pack, or to retreat.
+Aside from saving the pair, the party can also let them die. This can occur by Long Resting instead of confronting the gnolls, by sneaking past Rugan and Olly through the back entrance (stealing their belongings and then returning to the main cave mouth), or by commanding the gnoll Warlord [Flind](../creatures/flind.md) to kill the humans inside the cave. The option to commune with Flind's tadpole occurs within the first few rounds of combat. Flind can also be commanded to feast on herself, her pack, or to retreat.
 
 [1]
 
@@ -152,21 +152,21 @@ After this successful check, Rugan relinquishes the chest to the party. It is po
 - [BARBARIAN] [INTIMIDATION] CARGO'S **MINE** NOW. **GET OUT.** (DC 10)
 - [BARBARIAN] [INTIMIDATION] Cargo's mine now. **Goodbye.** (DC 10) *(if cargo is still there)*
 
-Doing so will also grant the inspiration [Hero for Hire](https://bg3.wiki/wiki/Urchin#Hero_for_Hire) for party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background.
+Doing so will also grant the inspiration [Hero for Hire](../backgrounds/urchin.md) for party members with the [Urchin](../backgrounds/urchin.md) background.
 
-If Rugan is not persuaded, the party can also steal the chest or lockpick it open (DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check). If the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) inside is taken, the chest is considered stolen. If the chest was unlocked, even without taking anything out of it, Zarys considers this a violation of the agreement and orders her henchmen to attack.
+If Rugan is not persuaded, the party can also steal the chest or lockpick it open (DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). If the [Iron Flask](../items/consumables/iron-flask.md) inside is taken, the chest is considered stolen. If the chest was unlocked, even without taking anything out of it, Zarys considers this a violation of the agreement and orders her henchmen to attack.
 
 If Rugan dies, Olly simply hands over the shipment, saying it's bad luck. He runs off afterwards.
 
 ### The Zhentarim hideout
 
-The entry to the hideout is marked on the map if it was learned from Rugan; either through normal dialogue after saving him, or by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on his corpse. Regardless, it is easily found with a thorough investigation of the surroundings of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest): The entry is in the basement of a barn, to the west of the main building of the inn.
+The entry to the hideout is marked on the map if it was learned from Rugan; either through normal dialogue after saving him, or by using [Speak with Dead](../spells/level-3/speak-with-dead.md) on his corpse. Regardless, it is easily found with a thorough investigation of the surroundings of [Waukeen's Rest](../locations/waukeens-rest.md): The entry is in the basement of a barn, to the west of the main building of the inn.
 
-When the shabby door of the barn, which has some crates in front of it, is first approached, a passive DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) is triggered. Upon success, the party notice someone moving around inside. The person in question is [Salazon](https://bg3.wiki/wiki/Salazon), crouched behind some shelves and waiting to ambush the party. Regardless of whether he was noticed, entering the barn automatically initiates dialogue.
+When the shabby door of the barn, which has some crates in front of it, is first approached, a passive DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is triggered. Upon success, the party notice someone moving around inside. The person in question is [Salazon](../creatures/salazon.md), crouched behind some shelves and waiting to ambush the party. Regardless of whether he was noticed, entering the barn automatically initiates dialogue.
 
-If Salazon was already noticed with the passive perception check, and the party had learned the passphrase from Rugan, it can be recited immediately without further checks. If Salazon was noticed, but the party do not know the passphrase, then a DC 10 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Check](https://bg3.wiki/wiki/Ability_check) must be passed to convince him to wait and listen.
+If Salazon was already noticed with the passive perception check, and the party had learned the passphrase from Rugan, it can be recited immediately without further checks. If Salazon was noticed, but the party do not know the passphrase, then a DC 10 [Dexterity](../core-rules/abilities/dexterity.md) [Check](../core-rules/abilities.md) must be passed to convince him to wait and listen.
 
-If Salazon is not noticed, but the passphrase is known, then a DC 10 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Check](https://bg3.wiki/wiki/Ability_check) must be passed to recite it in time. If he is not noticed, and the passphrase is not known, then a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) check must be passed to convince him to wait and hear the party out.
+If Salazon is not noticed, but the passphrase is known, then a DC 10 [Dexterity](../core-rules/abilities/dexterity.md) [Check](../core-rules/abilities.md) must be passed to recite it in time. If he is not noticed, and the passphrase is not known, then a DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) check must be passed to convince him to wait and hear the party out.
 
 When not using the passphrase, but convincing Salazon to wait and listen, the following Dopts are possible to make him stand down:
 
@@ -185,13 +185,13 @@ When not using the passphrase, but convincing Salazon to wait and listen, the fo
 
 With or without passphrase, convincing Salazon to stand down results in him handing over a key, and telling that the entry is hidden behind a wardrobe in the basement. He remains upstairs, unaware of any fights that the party may start inside the hideout. Another copy of the key is found within a crate in the same room as the wardrobe itself.
 
-If any check during the dialogue with Salazon fails, he blows up a large number of [Firewine Barrels](https://bg3.wiki/wiki/Firewine_Barrel) near the entry, dealing 6d6 fire damage in an area, and setting the ground on fire. The explosion's damage can be halved with a dexterity saving throw, whose DC depends on Salazon's stats, as he is considered the attacker. (DC 8 + intelligence bonus + proficiency bonus; total DC 12 in balanced difficulty.) He then disappears immediately, later appearing inside the hideout near Zarys, meaning that there is one more opponent if starting a fight. In this case, going down into the barn's basement triggers a DC 15 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check), though this has no significance: Failing it lets the player character wonder where Salazon went, and succeeding it lets them notice a breeze, wondering where it comes from. The wardrobe hiding the hideout's entry is visible either way. It can be unlocked with a key found in a crate nearby, lock picked, or destroyed to reveal the entry.
+If any check during the dialogue with Salazon fails, he blows up a large number of [Firewine Barrels](../items/consumables/firewine-barrel.md) near the entry, dealing 6d6 fire damage in an area, and setting the ground on fire. The explosion's damage can be halved with a dexterity saving throw, whose DC depends on Salazon's stats, as he is considered the attacker. (DC 8 + intelligence bonus + proficiency bonus; total DC 12 in balanced difficulty.) He then disappears immediately, later appearing inside the hideout near Zarys, meaning that there is one more opponent if starting a fight. In this case, going down into the barn's basement triggers a DC 15 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md), though this has no significance: Failing it lets the player character wonder where Salazon went, and succeeding it lets them notice a breeze, wondering where it comes from. The wardrobe hiding the hideout's entry is visible either way. It can be unlocked with a key found in a crate nearby, lock picked, or destroyed to reveal the entry.
 
 Even if Salazon had attacked the party with the explosion, the Zhents are not immediately hostile when the hideout is entered. The same Dopts are available regardless of how the encounter with Salazon went. Befriending the Zhents and then talking to him in the hideout, after he had tried to blow up the party, lets him apologize.
 
 ### Returning the shipment
 
-Depending on the fate of Rugan and the Shipment, the party may receive access to [Brem's](https://bg3.wiki/wiki/Brem) special stock, access to the special stock and [Harold](https://bg3.wiki/wiki/Harold), or no reward:
+Depending on the fate of Rugan and the Shipment, the party may receive access to [Brem's](../creatures/brem.md) special stock, access to the special stock and [Harold](../equipment/weapons/harold.md), or no reward:
 
 - If Rugan and Olly die, at the hands of the gnolls or the party,[4] the party can return the shipment for both rewards.
   - If the party opens the shipment[*verify*] and then returns it, the Zhentarim become hostile, rendering both rewards unobtainable. This occurs whether or not the iron flask was removed.
@@ -203,33 +203,33 @@ Depending on the fate of Rugan and the Shipment, the party may receive access to
     - Join the Zhentarim by killing Rugan as a gesture, after which they are tasked with delivering the shipment to Baldur's Gate. Brem opens his special stock, but Harold is *not* given to the party.
     - Rescue Rugan by killing the Zhentarim, yielding no rewards.
 
-Becoming a friend of the Zhentarim also grants the inspiration [Friend of the Family](https://bg3.wiki/wiki/Criminal#Friend_of_the_Family) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+Becoming a friend of the Zhentarim also grants the inspiration [Friend of the Family](../backgrounds/criminal.md) to party members with the [Criminal](../backgrounds/criminal.md) background.
 
 ### The Guildhall
 
-In [Act Three](https://bg3.wiki/wiki/Act_Three), the unopened chest can be delivered to Zhentarim agents in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). The party must turn the shipment over to [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra) to receive a reward consisting of a larger sum of [Gold](https://bg3.wiki/wiki/Gold) and her thanks. It is not possible to deliver the shipment to Nine-Fingers.
+In [Act Three](acts/act-three.md), the unopened chest can be delivered to Zhentarim agents in the [Guildhall](../locations/guildhall.md) in the [Lower City Sewers](../locations/lower-city-sewers.md). The party must turn the shipment over to [Slick Inatra](../creatures/slick-inatra.md) to receive a reward consisting of a larger sum of [Gold](../items/other/gold.md) and her thanks. It is not possible to deliver the shipment to Nine-Fingers.
 
 If the Zhentarim successfully recovered the shipment back in Act One (either if Rugan is saved and allowed to leave with it, or if it is returned to Zarys unopened by the party themselves), Slick Intara still carries the strongbox and it may be looted from her corpse.
 
 ## Quest rewards
 
-- *Special Stock* of [Brem](https://bg3.wiki/wiki/Brem), if Zarys is befriended[6]
-- [Harold](https://bg3.wiki/wiki/Harold) - if the chest is returned to Zarys unopened[7]
-- [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) - if the chest is opened
+- *Special Stock* of [Brem](../creatures/brem.md), if Zarys is befriended[6]
+- [Harold](../equipment/weapons/harold.md) - if the chest is returned to Zarys unopened[7]
+- [Iron Flask](../items/consumables/iron-flask.md) - if the chest is opened
 
 ## Notable loot
 
-- [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen), on Flind's body
-- [Reason's Grasp](https://bg3.wiki/wiki/Reason%27s_Grasp), in a locked chest in the cave, behind Rugan and Olly, after climbing a ladder
-- [Shattered Flail](https://bg3.wiki/wiki/Shattered_Flail), on Flind's body
-- [Speedy Reply](https://bg3.wiki/wiki/Speedy_Reply), on a dead caravan agent killed by the gnolls
+- [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md), on Flind's body
+- [Reason's Grasp](../equipment/handwear/reasons-grasp.md), in a locked chest in the cave, behind Rugan and Olly, after climbing a ladder
+- [Shattered Flail](../equipment/weapons/shattered-flail.md), on Flind's body
+- [Speedy Reply](../equipment/weapons/speedy-reply.md), on a dead caravan agent killed by the gnolls
 
 ## Notes and references
 
 1. ↑ Dialogue file: [Act1/Plains/PLA_ConflictedFlind_Flind](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ConflictedFlind_Flind.html)
 2. ↑ 2.0 2.1 2.2 Dialogue file: [Act1/Plains/PLA_ZhentShipment_Agent_001](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ZhentShipment_Agent_001.html)
 3. ↑ Dialogue file: [Act1/Plains/PLA_EscapingZhentarim](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_EscapingZhentarim.html)
-4. ↑ If the party [Long Rests](https://bg3.wiki/wiki/Long_Rest) after approaching the cave, the gnolls kill both Zhentarim agents.
+4. ↑ If the party [Long Rests](../core-rules/resting.md) after approaching the cave, the gnolls kill both Zhentarim agents.
 5. ↑ If they are not in the basement when the party visits, taking a long rest unblocks the progression.
 6. ↑ Even if one had initially intended to steal the shipment, with or without Rugan's cooperation
 7. ↑ Not possible if it was taken from Rugan without killing him (by force or by making a deal with him), unless he is killed immediately afterwards.

@@ -14,7 +14,7 @@ wiki_categories:
 
 # Find Rolan in the Shadows
 
-**Find Rolan in the Shadows** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3. It can be started by speaking with the tiefling children at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+**Find Rolan in the Shadows** is a [Quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with the tiefling children at the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Objectives
 
@@ -47,13 +47,13 @@ Quest Complete
 
 ## Walkthrough
 
-If [Rolan](https://bg3.wiki/wiki/Rolan) was convinced to defend the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) in [Act One](https://bg3.wiki/wiki/Act_One) and the Grove was defended during [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), Rolan appears in the Last Light Inn. He is at the bar (X: -78 Y: 148) drunkenly arguing with two tiefling children, [Umi](https://bg3.wiki/wiki/Umi) and [Ide](https://bg3.wiki/wiki/Ide), who are refusing to give him more alcohol. If the party talks to him, he blames them for the loss of his siblings [Cal](https://bg3.wiki/wiki/Cal) and [Lia](https://bg3.wiki/wiki/Lia), who were taken after a group of [Absolute](https://bg3.wiki/wiki/The_Absolute) cultists ambushed the refugees. Rolan wanted to abandon the refugees and go their own way, but the party convinced him to stay and made Cal and Lia feel like heroes. He doesn't know if they're alive or dead, and he is determined to save them himself.
+If [Rolan](../creatures/rolan.md) was convinced to defend the [Druid Grove](../locations/emerald-grove.md) in [Act One](acts/act-one.md) and the Grove was defended during [Save the Refugees](save-the-refugees.md), Rolan appears in the Last Light Inn. He is at the bar (X: -78 Y: 148) drunkenly arguing with two tiefling children, [Umi](../creatures/umi.md) and [Ide](../creatures/ide.md), who are refusing to give him more alcohol. If the party talks to him, he blames them for the loss of his siblings [Cal](../creatures/cal.md) and [Lia](../creatures/lia.md), who were taken after a group of [Absolute](../unsorted/absolute.md) cultists ambushed the refugees. Rolan wanted to abandon the refugees and go their own way, but the party convinced him to stay and made Cal and Lia feel like heroes. He doesn't know if they're alive or dead, and he is determined to save them himself.
 
-Regardless of if the party speaks to Rolan or not, he disappears after [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction). The party can find him at the southern end of the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) and southeast of the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -52 Y: -110. When the party gets close to his location, he is attacked by several [Shadows](https://bg3.wiki/wiki/Shadow). If the party joins the battle and saves him, he admits he was trying to get to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) to see if his siblings were there. He is upset that the party had to rescue him, but agrees to return to the Inn, where he'll wait for his family to return.
+Regardless of if the party speaks to Rolan or not, he disappears after [Resolve the Abduction](resolve-the-abduction.md). The party can find him at the southern end of the [Ruined Battlefield](../locations/ruined-battlefield.md) and southeast of the [Reithwin Tollhouse](../locations/reithwin-tollhouse.md) at X: -52 Y: -110. When the party gets close to his location, he is attacked by several [Shadows](../races/shadow.md). If the party joins the battle and saves him, he admits he was trying to get to [Moonrise Towers](../locations/moonrise-towers.md) to see if his siblings were there. He is upset that the party had to rescue him, but agrees to return to the Inn, where he'll wait for his family to return.
 
 ## Quest rewards
 
-Saving Rolan grants the inspiration [Saving the Prodigious](https://bg3.wiki/wiki/Folk_Hero#Saving_the_Prodigious) to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+Saving Rolan grants the inspiration [Saving the Prodigious](../backgrounds/folk-hero.md) to party members with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 ## Notes
 

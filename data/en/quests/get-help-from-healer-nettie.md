@@ -15,7 +15,7 @@ wiki_categories:
 
 # Get Help from Healer Nettie
 
-**Get Help from Healer Nettie** is a sub-[quest](https://bg3.wiki/wiki/Quest) of [Act One's](https://bg3.wiki/wiki/Act_One) main quest, [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure). It can be started by inquiring about a healer with [Nymessa](https://bg3.wiki/wiki/Nymessa) and [Damays](https://bg3.wiki/wiki/Damays) or various individuals at the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+**Get Help from Healer Nettie** is a sub-[quest](quests.md) of [Act One's](acts/act-one.md) main quest, [Find a Cure](find-a-cure.md). It can be started by inquiring about a healer with [Nymessa](../creatures/nymessa.md) and [Damays](../creatures/damays.md) or various individuals at the [Druid Grove](../locations/emerald-grove.md).
 
 ## Objectives
 
@@ -51,19 +51,19 @@ Quest Complete
 
 ## Walkthrough
 
-[Nettie](https://bg3.wiki/wiki/Nettie) is within the [Emerald Grove](https://bg3.wiki/wiki/Druid_Grove), in the room beyond the lounge where [Kagha](https://bg3.wiki/wiki/Kagha) and [Rath](https://bg3.wiki/wiki/Rath) are situated. She does not help until the player character admits to their infection by a Mindflayer Tadpole. She invites them to join her in the library room deeper within the sanctum to talk.
+[Nettie](../creatures/nettie.md) is within the [Emerald Grove](../locations/emerald-grove.md), in the room beyond the lounge where [Kagha](../creatures/kagha.md) and [Rath](../creatures/rath.md) are situated. She does not help until the player character admits to their infection by a Mindflayer Tadpole. She invites them to join her in the library room deeper within the sanctum to talk.
 
-Once inside the room, she locks the door behind the party members who have have already moved into the room and [Fast Travel](https://bg3.wiki/wiki/Ancient_Sigil_Circle) is not possible for those party members. Approaching Nettie initiates a conversation.
+Once inside the room, she locks the door behind the party members who have have already moved into the room and [Fast Travel](../core-rules/ancient-sigil-circle.md) is not possible for those party members. Approaching Nettie initiates a conversation.
 
 ### Being truthful with Nettie
 
-If the interacting player character informs her of the various symptoms the party have been experiencing, then Nettie is honest in kind. She does not have a cure, and was instead planning to euthanize the party before they could transform. Nettie then offers to let the party go free if they swear to consume a [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin) to kill themselves at the first signs of turning. If they agree and swear to Nettie's demands, she informs them of the current situation in the Grove and urges them to [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin). If the party member refuses, she attacks in hopes of stopping the party before they transform and harm others.
+If the interacting player character informs her of the various symptoms the party have been experiencing, then Nettie is honest in kind. She does not have a cure, and was instead planning to euthanize the party before they could transform. Nettie then offers to let the party go free if they swear to consume a [Wyvern Toxin](../items/consumables/wyvern-toxin.md) to kill themselves at the first signs of turning. If they agree and swear to Nettie's demands, she informs them of the current situation in the Grove and urges them to [Rescue the Druid Halsin](rescue-the-druid-halsin.md). If the party member refuses, she attacks in hopes of stopping the party before they transform and harm others.
 
 ### Not being truthful with Nettie
 
 If the player character refuses to provide any details of their symptoms, she asks to touch their hand without explanation.
 
-If the player characters offers their hand to Nettie, the Druid slices it with the poisoned plant [Kelemvor's Kiss Branch](https://bg3.wiki/wiki/Kelemvor%27s_Kiss_Branch), inflicting the player character with a special [Poisoned](https://bg3.wiki/wiki/Poisoned) condition called [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door_(stage_1)), which inflicts a -2 penalty to all [Ability Scores](https://bg3.wiki/wiki/Ability_Scores), and continues to worsen after [Resting](https://bg3.wiki/wiki/Resting).
+If the player characters offers their hand to Nettie, the Druid slices it with the poisoned plant [Kelemvor's Kiss Branch](../items/other/kelemvors-kiss-branch.md), inflicting the player character with a special [Poisoned](../conditions/poisoned.md) condition called [At Death's Door](../conditions/at-deaths-door-stage-1.md), which inflicts a -2 penalty to all [Ability Scores](../core-rules/abilities.md), and continues to worsen after [Resting](../core-rules/resting.md).
 
 If the player character refuses to offer their hand, Nettie tries to slice it regardless. The player character must then pass an ability check to avoid this:
 
@@ -124,29 +124,29 @@ Listed below are options to obtain the antidote, which is on Nettie, at this poi
   - [ARCANA] Magic can cure me if you can't. I know the Weave well! (DC 10) *(if playing as Gale)*
     - [INTELLIGENCE] You said there were others like me - we need to cure this, or your kin will never be safe. (DC 10)
 
-- Attack Nettie and loot her body for the [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus).
-- Pick-pocket the Elixir of Silvanus from Nettie. She turns hostile once she discovers it missing. However, this allows the party to fight against her without the [At Death's Door](https://bg3.wiki/wiki/At_Death%27s_Door) debuff.
+- Attack Nettie and loot her body for the [Elixir of Silvanus](../items/consumables/elixir-of-silvanus.md).
+- Pick-pocket the Elixir of Silvanus from Nettie. She turns hostile once she discovers it missing. However, this allows the party to fight against her without the [At Death's Door](../conditions/at-deaths-door.md) debuff.
 
 If a party member gets the antidote through dialogue with Nettie, she then offers to let the party go free as long as they swear to commit suicide prior to turning. Refusing once again leads to a fight.
 
 #### Brewing an antidote
 
-It is possible to learn to brew an antidote. In the room where the party originally found Nettie healing the bird, there is a book named [On Antidotes](https://bg3.wiki/wiki/On_Antidotes) on a desk by the cauldron. Reading the book teaches how to craft an [Antidote](https://bg3.wiki/wiki/Antidote). Combining [Salts of Mugwort](https://bg3.wiki/wiki/Salts_of_Mugwort) with any suspension allows to brew an antidote. Antidotes found elsewhere also work for curing the poison.[2]
+It is possible to learn to brew an antidote. In the room where the party originally found Nettie healing the bird, there is a book named [On Antidotes](../items/books/on-antidotes.md) on a desk by the cauldron. Reading the book teaches how to craft an [Antidote](../items/consumables/antidote.md). Combining [Salts of Mugwort](../items/other/salts-of-mugwort.md) with any suspension allows to brew an antidote. Antidotes found elsewhere also work for curing the poison.[2]
 
-Three [Mugworts](https://bg3.wiki/wiki/Mugwort) are in the Druid's Quarters, required to extract the salts. The room Nettie locks the party in has three [Bullywug Trumpets](https://bg3.wiki/wiki/Bullywug_Trumpet) which allow them to extract a suspension, altogehter providing all the ingredients needed to brew an antidote. Picking up the Bullywug Trumpet nearest to Nettie triggers a dialogue line where she tells the party to stop searching for an antidote as they will not find one.
+Three [Mugworts](../items/other/mugwort.md) are in the Druid's Quarters, required to extract the salts. The room Nettie locks the party in has three [Bullywug Trumpets](../items/other/bullywug-trumpet.md) which allow them to extract a suspension, altogehter providing all the ingredients needed to brew an antidote. Picking up the Bullywug Trumpet nearest to Nettie triggers a dialogue line where she tells the party to stop searching for an antidote as they will not find one.
 
 It is possible to brew the antidote ahead of speaking with Nettie or simply bring one found elsewhere in the world. Should the player character get poisoned, they then have the option to cure themselves immediately, which causes Nettie to give up, and loop back to offering the party a chance to leave if they swear to kill themselves should they start to transform.
 
 ### If Nettie is killed
 
-The party remain trapped within the library. To escape, they must loot Nettie's Circlet, the [Key of the Ancients](https://bg3.wiki/wiki/Key_of_the_Ancients) which opens the stone slab doors. The party can use this to return to the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove), or head towards the [Underground Passage](https://bg3.wiki/wiki/Underground_Passage).
+The party remain trapped within the library. To escape, they must loot Nettie's Circlet, the [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md) which opens the stone slab doors. The party can use this to return to the [Druid Grove](../locations/emerald-grove.md), or head towards the [Underground Passage](../locations/underground-passage.md).
 
 ## Quest rewards
 
-- [Key of the Ancients](https://bg3.wiki/wiki/Key_of_the_Ancients)
-- [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin)
+- [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md)
+- [Wyvern Toxin](../items/consumables/wyvern-toxin.md)
 
 ## Notes and references
 
 1. ↑ 1.0 1.1 1.2 1.3 Dialogue file: [Act1/DEN/DEN_Apprentice_Cyanide](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Apprentice_Cyanide.html)
-2. ↑ Prior to [Patch #1](https://bg3.wiki/wiki/Patch_Notes) the party was able to read the book [Flora of the Dalelands](https://bg3.wiki/wiki/Flora_of_the_Dalelands) in the Druid's Quarters to learn that the poison Nettie used on them is known as 'Kelemvor's Kiss'. The book also taught the party how to brew an [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus) by adding a [Mugwort Bundle](https://bg3.wiki/wiki/Mugwort_Bundle) to the Cauldron of Boiling Theriac to cure the poison. This would also have granted the inspiration "The Apprentice Turns Master" for the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.
+2. ↑ Prior to [Patch #1](../meta/patch-notes.md) the party was able to read the book [Flora of the Dalelands](../items/books/flora-of-the-dalelands.md) in the Druid's Quarters to learn that the poison Nettie used on them is known as 'Kelemvor's Kiss'. The book also taught the party how to brew an [Elixir of Silvanus](../items/consumables/elixir-of-silvanus.md) by adding a [Mugwort Bundle](../items/other/mugwort-bundle.md) to the Cauldron of Boiling Theriac to cure the poison. This would also have granted the inspiration "The Apprentice Turns Master" for the [Guild Artisan](../backgrounds/guild-artisan.md) background.

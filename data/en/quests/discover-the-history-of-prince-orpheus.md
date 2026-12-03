@@ -15,7 +15,7 @@ wiki_categories:
 
 # Discover the History of Prince Orpheus
 
-**Discover the History of Prince Orpheus** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3 that is added whenever a related story item is examined.
+**Discover the History of Prince Orpheus** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3 that is added whenever a related story item is examined.
 
 ## Objectives
 
@@ -43,17 +43,17 @@ Quest Complete
 
 To complete this quest it is necessary to retrieve the following three **Engraved Githyanki Discs**
 
-- [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal)
-- [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice)
-- [Orpheus, Prince of the Comet, Part Three: Resurrection](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Three:_Resurrection)
+- [Orpheus, Prince of the Comet, Part One: Betrayal](../items/other/orpheus-prince-of-the-comet-part-one-betrayal.md)
+- [Orpheus, Prince of the Comet, Part Two: Sacrifice](../items/other/orpheus-prince-of-the-comet-part-two-sacrifice.md)
+- [Orpheus, Prince of the Comet, Part Three: Resurrection](../items/other/orpheus-prince-of-the-comet-part-three-resurrection.md)
 
 > “ Thank your good fortunes I'm a tolerant woman, or I'd have sliced off a few toes for suggesting it. „
 
-— [Lae'zel](https://bg3.wiki/wiki/Lae%27zel), chastising the player character for wondering if the assertion in the [first Engraved Githyanki Disc](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal) might be true
+— [Lae'zel](../creatures/laezel.md), chastising the player character for wondering if the assertion in the [first Engraved Githyanki Disc](../items/other/orpheus-prince-of-the-comet-part-one-betrayal.md) might be true
 
 ### The Arcane Tower
 
-The first **Engraved Githyanki Disc** is on the third floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) on a bookshelf at at X: -31 Y: -296, although an additional disc, [The Careful Art of Tir'su Ciphers](https://bg3.wiki/wiki/The_Careful_Art_of_Tir%27su_Ciphers) at X: -34 Y: -288 is needed to interpret it. The disc is on a nearby desk on the same floor.
+The first **Engraved Githyanki Disc** is on the third floor of the [Arcane Tower](../locations/arcane-tower.md) on a bookshelf at at X: -31 Y: -296, although an additional disc, [The Careful Art of Tir'su Ciphers](../items/other/the-careful-art-of-tirsu-ciphers.md) at X: -34 Y: -288 is needed to interpret it. The disc is on a nearby desk on the same floor.
 
 Upon interacting with any of the discs, a cutscene plays and the party can attempt a number of options:
 
@@ -64,13 +64,13 @@ Upon interacting with any of the discs, a cutscene plays and the party can attem
 - [INVESTIGATION] *Seek a pattern in the writing.* (DC 20)
 - [GITHYANKI] [HISTORY] *Recall your language lessons, try to arrange the symbols in a coherent order.* (DC 12)
 
-If the Investigation or History check is passed, the party translates the disc. If [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) is available, she translates the disc herself without any checks and reads it to the party.
+If the Investigation or History check is passed, the party translates the disc. If [Lae'zel](../creatures/laezel.md) is available, she translates the disc herself without any checks and reads it to the party.
 
-Once the disc is read, its title changes to [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal).
+Once the disc is read, its title changes to [Orpheus, Prince of the Comet, Part One: Betrayal](../items/other/orpheus-prince-of-the-comet-part-one-betrayal.md).
 
 ### The Githyanki Crèche
 
-The second disc is at [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), in the Classroom at X: 1357 Y: -769, where a young student named [Youth Varrl](https://bg3.wiki/wiki/Varrl), who has been beaten badly in combat, can be found. He is being berated by his teacher, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk), who says his next battle must be to the death. The party can obtain the disc by either talking Kethk into sparing Varrl, letting him die and them looting the body, or [stealing](https://bg3.wiki/wiki/Pickpocketing) the disc from him.
+The second disc is at [Crèche Y'llek](../locations/creche-yllek.md), in the Classroom at X: 1357 Y: -769, where a young student named [Youth Varrl](../creatures/varrl.md), who has been beaten badly in combat, can be found. He is being berated by his teacher, [Sa'varsh Kethk](../creatures/kethk.md), who says his next battle must be to the death. The party can obtain the disc by either talking Kethk into sparing Varrl, letting him die and them looting the body, or [stealing](../core-rules/stealing.md) the disc from him.
 
 If the party talks to Kethk, they have the following options:
 
@@ -84,7 +84,7 @@ If the party talks to Kethk, they have the following options:
 - [DARK URGE] *Stand back and relish the blood-show.*
 - *Watch what happens.*
 
-The last three result in Varrl being killed, either by Kethk or fellow student [Youth Astyl](https://bg3.wiki/wiki/Astyl), if present. If the party offers to fight the boy themselves, Varrl refuses, and the party can decide to attack, attack non-lethally, or refuse to attack:
+The last three result in Varrl being killed, either by Kethk or fellow student [Youth Astyl](../creatures/astyl.md), if present. If the party offers to fight the boy themselves, Varrl refuses, and the party can decide to attack, attack non-lethally, or refuse to attack:
 
 [2]
 
@@ -97,9 +97,9 @@ The last three result in Varrl being killed, either by Kethk or fellow student [
 - [GITHYANKI] [DEXTERITY] *Try to stop yourself. Attack without killing him.* (DC 16)
 - [DEXTERITY] *Make a non-fatal attack.* (DC 16) *(if not Dark Urge or Githyanki)*
 
-Attacking non-lethally [knocks out](https://bg3.wiki/wiki/Knocked_Out) Varrl, who can then be subsequently healed. He does not recover on his own (not even after a long rest). Otherwise, Varrl is killed, either by the player character's hand or by Kethk.
+Attacking non-lethally [knocks out](../conditions/knocked-out.md) Varrl, who can then be subsequently healed. He does not recover on his own (not even after a long rest). Otherwise, Varrl is killed, either by the player character's hand or by Kethk.
 
-If Varrl survives, he can be spoken with afterwards. Varrl then confesses his doubts on the teachings of [Vlaakith](https://bg3.wiki/wiki/Vlaakith) but stops short of naming who the player character reminds him of. The player character can then attempt to obtain the name from him with one of the following options:
+If Varrl survives, he can be spoken with afterwards. Varrl then confesses his doubts on the teachings of [Vlaakith](../creatures/vlaakith.md) but stops short of naming who the player character reminds him of. The player character can then attempt to obtain the name from him with one of the following options:
 
 [3]
 
@@ -111,7 +111,7 @@ If Varrl survives, he can be spoken with afterwards. Varrl then confesses his do
 - [DETECT THOUGHTS] *Seek the name the boy refuses to reveal.*
   - I'm just like Orpheus?
 
-If successful, he reveals the story of [Orpheus](https://bg3.wiki/wiki/Orpheus) and offers the party [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice).
+If successful, he reveals the story of [Orpheus](../creatures/orpheus.md) and offers the party [Orpheus, Prince of the Comet, Part Two: Sacrifice](../items/other/orpheus-prince-of-the-comet-part-two-sacrifice.md).
 
 The party can then ask for the book using Intimidation or Deception or Persuasion:
 
@@ -127,7 +127,7 @@ The party can then ask for the book using Intimidation or Deception or Persuasio
 - [PERSUASION] You endanger yourself by carrying this around. It must be disposed of. (DC 14) *(if not Lae'zel)*
 - [LAE'ZEL] You endanger yourself by carrying this around. It must be disposed of.
 
-Optionally, if the party read [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal) from the Arcane Tower in the Underdark, they can share that chapter with him:
+Optionally, if the party read [Orpheus, Prince of the Comet, Part One: Betrayal](../items/other/orpheus-prince-of-the-comet-part-one-betrayal.md) from the Arcane Tower in the Underdark, they can share that chapter with him:
 
 [3]
 
@@ -137,11 +137,11 @@ Varrl then offers the second part without any checks required.
 
 ### Moonrise Towers
 
-The third and final **Engraved Githyanki Disc** [Orpheus, Prince of the Comet, Part Three: Resurrection](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Three:_Resurrection) is at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). It can be retrieved as part of [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) after gaining access to the upper floor. The slate is on a bookshelf in [Balthazar's](https://bg3.wiki/wiki/Balthazar) room at X: -127 Y: -182. The party can either lockpick the door or gain the key from Disciple [Z'rell](https://bg3.wiki/wiki/Z%27rell).
+The third and final **Engraved Githyanki Disc** [Orpheus, Prince of the Comet, Part Three: Resurrection](../items/other/orpheus-prince-of-the-comet-part-three-resurrection.md) is at [Moonrise Towers](../locations/moonrise-towers.md). It can be retrieved as part of [Infiltrate Moonrise Towers](infiltrate-moonrise-towers.md) after gaining access to the upper floor. The slate is on a bookshelf in [Balthazar's](../creatures/balthazar.md) room at X: -127 Y: -182. The party can either lockpick the door or gain the key from Disciple [Z'rell](../creatures/zrell.md).
 
 ### The Fate of Prince Orpheus
 
-The party can learn the fate of Prince Orpheus at the start of [Act Three](https://bg3.wiki/wiki/Act_Three), during [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector). After finishing the quest, [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus) is initiated.
+The party can learn the fate of Prince Orpheus at the start of [Act Three](acts/act-three.md), during [Help Your Protector](help-your-protector.md). After finishing the quest, [Free Orpheus](free-orpheus.md) is initiated.
 
 ## Notes and references
 

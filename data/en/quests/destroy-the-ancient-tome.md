@@ -32,8 +32,8 @@ Quest Complete
 
 ## Walkthrough
 
-The Necromancy of Thay is obtained during [Search the Cellar](search-the-cellar.md) in the apothecary's secret laboratory, accessible past the [Ornate Mirror](https://bg3.wiki/wiki/Ornate_Mirror). Removing the book from its trapped room initiates a quest to either [Unlock the Necromancy of Thay's secrets](unlock-the-ancient-tome.md) or destroy it forever.
+The Necromancy of Thay is obtained during [Search the Cellar](search-the-cellar.md) in the apothecary's secret laboratory, accessible past the [Ornate Mirror](../meta/ornate-mirror.md). Removing the book from its trapped room initiates a quest to either [Unlock the Necromancy of Thay's secrets](unlock-the-ancient-tome.md) or destroy it forever.
 
-The book can only be destroyed by dropping it on the ground and attacking it with [Radiant](../core-rules/damage-types/radiant.md) damage, like [Guiding Bolt](../spells/level-1/guiding-bolt.md). Three hostile [Shadows](../races/shadow.md) are spawned upon its destruction. Throwing a bottle of [Holy Water](https://bg3.wiki/wiki/Holy_Water) at the book doesn't work. Throwing the book into a chasm causes it to bounce back to the thrower.
+The book can only be destroyed by dropping it on the ground and attacking it with [Radiant](../core-rules/damage-types/radiant.md) damage, like [Guiding Bolt](../spells/level-1/guiding-bolt.md). Three hostile [Shadows](../races/shadow.md) are spawned upon its destruction. Throwing a bottle of [Holy Water](../items/consumables/holy-water.md) at the book doesn't work. Throwing the book into a chasm causes it to bounce back to the thrower.
 
 Destroying the book nets disapproval from [Astarion](../creatures/astarion.md), but approval from [Karlach](../creatures/karlach.md), [Lae'zel](../creatures/laezel.md), and [Wyll](../creatures/wyll.md).[*verify*]

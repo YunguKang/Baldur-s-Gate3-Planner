@@ -15,7 +15,7 @@ wiki_categories:
 
 # Find the Missing Boots
 
-**Find the Missing Boots** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It is initiated by speaking with [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal) at the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Find the Missing Boots** is a [Quest](quests.md) in [Act One](acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is initiated by speaking with [Gekh Coal](../creatures/gekh-coal.md) at the [Decrepit Village](../locations/decrepit-village.md) in the [Underdark](../locations/underdark.md).
 
 ## Objectives
 
@@ -70,13 +70,13 @@ Gekh is in the Decrepit Village north of the Underdark Beach Waypoint. Immediate
 - [DETECT THOUGHTS] [INSIGHT] Read the duergar's thoughts. (DC 10)
   - I follow the Absolute. Take your hand off that weapon.
 
-However, Coal never stands down if the player character is a Deep Gnome, as he believes they are another runaway slave. Drow have an easier time convincing Coal to stand down (DC 10 vs 15), as he assumes they are a [True Soul](https://bg3.wiki/wiki/True_Soul). Additionally, if the party recruited [Glut](https://bg3.wiki/wiki/Glut) as part of [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle), then Coal attacks on sight. He is joined by a group of duergar, and a few undead minions.
+However, Coal never stands down if the player character is a Deep Gnome, as he believes they are another runaway slave. Drow have an easier time convincing Coal to stand down (DC 10 vs 15), as he assumes they are a [True Soul](../unsorted/absolute.md). Additionally, if the party recruited [Glut](../creatures/glut.md) as part of [Avenge Glut's Circle](avenge-gluts-circle.md), then Coal attacks on sight. He is joined by a group of duergar, and a few undead minions.
 
-If the party manages to stop Coal from attacking, he tells them not to get in the way of his hunt. If asked what he is doing down here, Coal responds that a runaway slave stole his [Sergeant Thrinn's](https://bg3.wiki/wiki/Elenna_Thrinn) [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed).[3] The runaway is hiding amongst the [Myconid Circle](https://bg3.wiki/wiki/Ebonlake_Grotto) and he is waiting for her to eventually make a break for it. The party can offer to help Coal track down the missing boots, or tell him it is not their problem, in which case he attacks.
+If the party manages to stop Coal from attacking, he tells them not to get in the way of his hunt. If asked what he is doing down here, Coal responds that a runaway slave stole his [Sergeant Thrinn's](../creatures/elenna-thrinn.md) [Boots of Speed](../equipment/footwear/boots-of-speed.md).[3] The runaway is hiding amongst the [Myconid Circle](../locations/ebonlake-grotto.md) and he is waiting for her to eventually make a break for it. The party can offer to help Coal track down the missing boots, or tell him it is not their problem, in which case he attacks.
 
-At [Thulla](https://bg3.wiki/wiki/Thulla) X: 83 Y: -97 is the deep gnome runaway taking refuge in the Myconid Colony. She can be found on the same mushroom platform as [Sovereign Spaw](https://bg3.wiki/wiki/Spaw). When the party first encounter Thulla, she is afflicted with Duegar Poison with reduced health. Once the party speak with Thulla, she dies if not cured within three Long Rests and becomes a myconid husk. The boots cannot be pickpocketed off Thulla if she becomes a myconid husk, but they can be looted off her corpse if she is killed. If the party cures Thulla as part of [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome), she relinquishes the boots as a reward. Otherwise, choosing "[INVESTIGATION] She's helpless. Check if she has anything worth taking" (DC 10) and choosing "Take the boots" allows the interaction party member to take them without her consent.
+At [Thulla](../creatures/thulla.md) X: 83 Y: -97 is the deep gnome runaway taking refuge in the Myconid Colony. She can be found on the same mushroom platform as [Sovereign Spaw](../creatures/spaw.md). When the party first encounter Thulla, she is afflicted with Duegar Poison with reduced health. Once the party speak with Thulla, she dies if not cured within three Long Rests and becomes a myconid husk. The boots cannot be pickpocketed off Thulla if she becomes a myconid husk, but they can be looted off her corpse if she is killed. If the party cures Thulla as part of [Cure the Poisoned Gnome](cure-the-poisoned-gnome.md), she relinquishes the boots as a reward. Otherwise, choosing "[INVESTIGATION] She's helpless. Check if she has anything worth taking" (DC 10) and choosing "Take the boots" allows the interaction party member to take them without her consent.
 
-If the party then return to the Decrepit Village and speak to Coal, he states he will stay and clean up while the party sees to returning the boots. Interacting with the boat on the dock lets the party enter [Grymforge](https://bg3.wiki/wiki/Grymforge) even if Coal is dead. During the trip over, a group of duergar on another boat led by [Corsair Greymon](https://bg3.wiki/wiki/Greymon) questions the party on what they are doing on Coal's boat:
+If the party then return to the Decrepit Village and speak to Coal, he states he will stay and clean up while the party sees to returning the boots. Interacting with the boat on the dock lets the party enter [Grymforge](../locations/grymforge.md) even if Coal is dead. During the trip over, a group of duergar on another boat led by [Corsair Greymon](../creatures/greymon.md) questions the party on what they are doing on Coal's boat:
 
 [4]
 
@@ -89,19 +89,19 @@ If the party then return to the Decrepit Village and speak to Coal, he states he
 - [INTIMIDATION] In the name of the Absolute - you *will* let me pass. (DC 10)
 - [ATHLETICS] *Push the duergar into the water.* (DC 15)
 
-Succeeding the check results in the Corsair standing down, telling the party to speak with Sergeant Thrinn. Once docked, another duergar, [Morghal](https://bg3.wiki/wiki/Morghal) tries to extort money from the party. Telling her *"I’m not giving you a single coin"* results in her backing off immediately.
+Succeeding the check results in the Corsair standing down, telling the party to speak with Sergeant Thrinn. Once docked, another duergar, [Morghal](../creatures/morghal.md) tries to extort money from the party. Telling her *"I’m not giving you a single coin"* results in her backing off immediately.
 
-Thrinn is in front of a cave-in in the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) X: -626 Y: 331. If the party speak to her about the boots she rewards them with a choice between two items. She also informs them about a trapped True Soul, [Nere](https://bg3.wiki/wiki/Nere), starting [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere).
+Thrinn is in front of a cave-in in the [Abandoned Refuge](../locations/abandoned-refuge.md) X: -626 Y: 331. If the party speak to her about the boots she rewards them with a choice between two items. She also informs them about a trapped True Soul, [Nere](../creatures/nere.md), starting [Free True Soul Nere](free-true-soul-nere.md).
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
-- [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
-- [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
+- [Avenge Glut's Circle](avenge-gluts-circle.md)
+- [Cure the Poisoned Gnome](cure-the-poisoned-gnome.md)
+- [Defeat the Duergar Intruders](defeat-the-duergar-intruders.md)
 
 ## Quest rewards
 
-- The party can choose either [Bracing Band](https://bg3.wiki/wiki/Bracing_Band) or [Armour of Uninhibited Kushigo](https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo) if the boots are returned to Thrinn.
+- The party can choose either [Bracing Band](../equipment/rings/bracing-band.md) or [Armour of Uninhibited Kushigo](../equipment/armour/armour-of-uninhibited-kushigo.md) if the boots are returned to Thrinn.
 
 ## Companion approval
 
@@ -109,7 +109,7 @@ Thrinn is in front of a cave-in in the [Abandoned Refuge](https://bg3.wiki/wiki/
 
 ## Notes and references
 
-1. ↑ Once the dialogue with Gekh Coal is exhausted, the duergar can be fought and killed while still being able to complete this quest, since the character for turning them in is in [Grymforge](https://bg3.wiki/wiki/Grymforge).
+1. ↑ Once the dialogue with Gekh Coal is exhausted, the duergar can be fought and killed while still being able to complete this quest, since the character for turning them in is in [Grymforge](../locations/grymforge.md).
 2. ↑ Dialogue file: [Act1/Underdark/UND_LoneDuergar](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_LoneDuergar.html)
-3. ↑ The boots can be retrieved from Thrinn, should the party turn on her during [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere).
+3. ↑ The boots can be retrieved from Thrinn, should the party turn on her during [Free True Soul Nere](free-true-soul-nere.md).
 4. ↑ Dialogue file: [Act1/Underdark/UND_DarkLake_RaftEvent](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_DarkLake_RaftEvent.html)

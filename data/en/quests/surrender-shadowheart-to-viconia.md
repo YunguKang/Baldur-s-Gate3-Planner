@@ -14,7 +14,7 @@ wiki_categories:
 
 # Surrender Shadowheart to Viconia
 
-**Surrender Shadowheart to Viconia** is a sub-quest of the [quest](https://bg3.wiki/wiki/Quest) [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Viconia](https://bg3.wiki/wiki/Viconia_DeVir) in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief).
+**Surrender Shadowheart to Viconia** is a sub-quest of the [quest](quests.md) [Investigate the House of Grief](investigate-the-house-of-grief.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Viconia](../creatures/viconia-devir.md) in the [House of Grief](../locations/house-of-grief.md).
 
 ## Objectives
 
@@ -32,9 +32,9 @@ Quest Complete
 
 ## Walkthrough
 
-This quest begins during [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief).
+This quest begins during [Investigate the House of Grief](investigate-the-house-of-grief.md).
 
-Entering the hidden door in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) transports the party to the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace). Deep in the heart of the cloister is [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir), with a group of Sharran cultists. She explains she knows the party has the artefact in their possession and that she needs it to destroy the Absolute. Viconia initially attempts to negotiate in a way which keeps blades sheathed:[1]
+Entering the hidden door in the [House of Grief](../locations/house-of-grief.md) transports the party to the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md). Deep in the heart of the cloister is [Viconia DeVir](../creatures/viconia-devir.md), with a group of Sharran cultists. She explains she knows the party has the artefact in their possession and that she needs it to destroy the Absolute. Viconia initially attempts to negotiate in a way which keeps blades sheathed:[1]
 
 [2]
 
@@ -76,16 +76,16 @@ If the first choice is selected, the Sharrans take Shadowheart away.
 
 Surrendering Shadowheart to Viconia results in her permanently leaving the party. Viconia thanks the party and commits to helping in the final battle against the Absolute.
 
-If Shadowheart has left the party permanently before (and is considered dead), Viconia complains she should have the one who killed Shadowheart and then attacks the party, unless they succeed on a DC 30 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check).
+If Shadowheart has left the party permanently before (and is considered dead), Viconia complains she should have the one who killed Shadowheart and then attacks the party, unless they succeed on a DC 30 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).
 
 ## Quest rewards
 
-- If Shadowheart is given over to the cultists, Viconia and her Sharran subjects become allies in the fight against the Absolute and are added to the list of allies in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
-- If Shadowheart is a [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) of [Shar](https://bg3.wiki/wiki/Shar), she replaces Viconia as the Mother Superior. The same support in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) is then provided by Shadowheart instead.
+- If Shadowheart is given over to the cultists, Viconia and her Sharran subjects become allies in the fight against the Absolute and are added to the list of allies in [Gather Your Allies](gather-your-allies-quest.md).
+- If Shadowheart is a [Dark Justiciar](../races/dark-justiciar.md) of [Shar](../creatures/shar.md), she replaces Viconia as the Mother Superior. The same support in [Gather Your Allies](gather-your-allies-quest.md) is then provided by Shadowheart instead.
 
 ## Notes and references
 
-1. ↑ Attempting to enter the Threshold of Loss door instantly causes the Sharran guard standing near the door, [Fidelian Lamona](https://bg3.wiki/wiki/Lamona) to become permanently hostile, which also makes Viconia and the rest of the cultists temporarily hostile. It is possible to enter and use the Chamber of Loss, dispatch the hostile guard, evade the rest of the Sharrans, and then come back for dialogue.
+1. ↑ Attempting to enter the Threshold of Loss door instantly causes the Sharran guard standing near the door, [Fidelian Lamona](../creatures/lamona.md) to become permanently hostile, which also makes Viconia and the rest of the cultists temporarily hostile. It is possible to enter and use the Chamber of Loss, dispatch the hostile guard, evade the rest of the Sharrans, and then come back for dialogue.
 2. ↑ 2.0 2.1 Dialogue file: [Act3/LowerCity/LOW_SharGrotto_ConfrontViconia_NoShadowheart#node-42](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SharGrotto_ConfrontViconia_NoShadowheart#node-42.html)
 3. ↑ Dialogue file: [Companions/ShadowHeart_InParty2](https://dialog.moxifer.com/dialog/Companions/ShadowHeart_InParty2.html)
 4. ↑ Dialogue file: [Companions/Origin_Moments/LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_COM](https://dialog.moxifer.com/dialog/Companions/Origin_Moments/LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_COM.html)

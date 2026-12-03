@@ -17,9 +17,9 @@ wiki_categories:
 
 # In Case of Death...
 
-**In Case of Death...** is a sub-quest of both [Gale's](https://bg3.wiki/wiki/Gale) [Companion quest](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep) and his [Origin quest](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep_(Origin)). It is triggered when Gale dies for the first time. A magical projection of Gale appears to warn the party that *"many lives"* depend on his return within two days, and it would be in everyone's best interest to revive him sooner rather than later.
+**In Case of Death...** is a sub-quest of both [Gale's](../creatures/gale.md) [Companion quest](the-wizard-of-waterdeep.md) and his [Origin quest](the-wizard-of-waterdeep-origin.md). It is triggered when Gale dies for the first time. A magical projection of Gale appears to warn the party that *"many lives"* depend on his return within two days, and it would be in everyone's best interest to revive him sooner rather than later.
 
-*Warning:* On the *third* [long rest](https://bg3.wiki/wiki/Long_rest) after Gale dies, a special *[Game Over](https://bg3.wiki/wiki/Game_Over)* is triggered.
+*Warning:* On the *third* [long rest](../core-rules/resting.md) after Gale dies, a special *[Game Over](https://bg3.wiki/wiki/Game_Over)* is triggered.
 
 ## Objectives (Companion Quest)
 
@@ -82,18 +82,18 @@ Quest Complete
 
 ## Walkthrough
 
-If [Gale](https://bg3.wiki/wiki/Gale) dies for the first time after he is recruited into the party,[1][2] his corpse starts to release a [Necrotic Aura](https://bg3.wiki/wiki/Necrotic_Aura), which damages all nearby creatures. A magical projection of Gale then appears and asks the party to resurrect him within two days.*[See: Bugs]* To do so, a rather elaborate procedure for summoning up a [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection) has been prepared. This scroll resurrects any party member with all their hit points.
+If [Gale](../creatures/gale.md) dies for the first time after he is recruited into the party,[1][2] his corpse starts to release a [Necrotic Aura](../conditions/necrotic-aura.md), which damages all nearby creatures. A magical projection of Gale then appears and asks the party to resurrect him within two days.*[See: Bugs]* To do so, a rather elaborate procedure for summoning up a [Scroll of True Resurrection](../items/consumables/scroll-of-true-resurrection.md) has been prepared. This scroll resurrects any party member with all their hit points.
 
-It is not necessary to obtain or use this scroll to resurrect Gale; any resurrection method (including a [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)) satisfies the quest.
+It is not necessary to obtain or use this scroll to resurrect Gale; any resurrection method (including a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)) satisfies the quest.
 
 To get Gale's special scroll, a party member must perform the following steps:
 
-1. Grab [Gale's Pouch](https://bg3.wiki/wiki/Gale%27s_Pouch) off his corpse
+1. Grab [Gale's Pouch](../items/other/gales-pouch.md) off his corpse
 2. Pull the purple thread in a counter-clockwise fashion
 3. Take the flute and play the notes D-E-A-D
-4. Address the [Magma Mephit](https://bg3.wiki/wiki/Magma_Mephit) with *"K'ha'ssji'trach'ash"* and hand over Gale's letter
+4. Address the [Magma Mephit](../creatures/magma-mephit.md) with *"K'ha'ssji'trach'ash"* and hand over Gale's letter
 
-The scroll can then be used to resurrect Gale or saved for later use on any [Dead](https://bg3.wiki/wiki/Dead) companion. If saved, Gale must be revived some other way. Completing In Case of Death... grants the [Reanimator](https://bg3.wiki/wiki/Sage#Reanimator) inspiration to characters with the [Sage](https://bg3.wiki/wiki/Sage) background.[3]
+The scroll can then be used to resurrect Gale or saved for later use on any [Dead](../conditions/dead.md) companion. If saved, Gale must be revived some other way. Completing In Case of Death... grants the [Reanimator](../backgrounds/sage.md) inspiration to characters with the [Sage](../backgrounds/sage.md) background.[3]
 
 The only way to botch the protocol completely is to pull *all* the threads in the second step and continue doing so after a warning; the pouch then disappears, and Gale must be revived some other way. Other errors allow the interacting party member to try again.
 
@@ -117,17 +117,17 @@ If the check is successfully passed, he answers one question, but nevertheless r
 
 ## Reward
 
-- [Scroll of True Resurrection](https://bg3.wiki/wiki/Scroll_of_True_Resurrection) – if Gale's protocol is followed
+- [Scroll of True Resurrection](../items/consumables/scroll-of-true-resurrection.md) – if Gale's protocol is followed
 
 ## Notes and references
 
 1. ↑ If Gale dies for the first time only after his [Netherese Orb](https://bg3.wiki/wiki/Netherese_Orb) has been stabilised, this quest is inaccessible and cannot be completed.
-2. ↑ If Gale's first death occurs because he is sacrificed to [BOOOAL](https://bg3.wiki/wiki/BOOOAL), and he is sacrificed before his orb is stabilised, this quest cannot be completed, potentially [softlocking](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms%23softlock) the game, as the party is then forced to complete the game within three [long rests](https://bg3.wiki/wiki/Long_rest), lest Gale's orb explode with no way of preventing it.
-3. ↑ As Gale has this background himself, he can also obtain this inspiration, but only if played as an [Origin](https://bg3.wiki/wiki/Origin). In this case, it is granted as soon as the party member interacting with his pouch obtains the Scroll of True Resurrection. If Gale is a recruited companion, only *another* character with the Sage background can earn the inspiration.
+2. ↑ If Gale's first death occurs because he is sacrificed to [BOOOAL](../creatures/boooal.md), and he is sacrificed before his orb is stabilised, this quest cannot be completed, potentially [softlocking](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms%23softlock) the game, as the party is then forced to complete the game within three [long rests](../core-rules/resting.md), lest Gale's orb explode with no way of preventing it.
+3. ↑ As Gale has this background himself, he can also obtain this inspiration, but only if played as an [Origin](../character-creation/origins.md). In this case, it is granted as soon as the party member interacting with his pouch obtains the Scroll of True Resurrection. If Gale is a recruited companion, only *another* character with the Sage background can earn the inspiration.
 4. ↑ 4.0 4.1 Dialogue file: [Companions/ORI_Resurrected_WRD_Gale](https://dialog.moxifer.com/dialog/Companions/ORI_Resurrected_WRD_Gale.html)
 
 ## Bugs
 
-- The first time Gale dies anywhere, the game tries to put the pouch in the closest party member's inventory, which then triggers the quest and can let Gale's projection appear. However, the pouch is a `Local Item` which only spawns in the [Wilderness](https://bg3.wiki/wiki/Wilderness) region. So, if Gale dies on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), or anywhere in [Act Two](https://bg3.wiki/wiki/Act_Two), he cannot get the pouch, his projection does not appear, and the quest is not triggered.
+- The first time Gale dies anywhere, the game tries to put the pouch in the closest party member's inventory, which then triggers the quest and can let Gale's projection appear. However, the pouch is a `Local Item` which only spawns in the [Wilderness](../locations/wilderness.md) region. So, if Gale dies on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), in [Crèche Y'llek](../locations/creche-yllek.md), or anywhere in [Act Two](acts/act-two.md), he cannot get the pouch, his projection does not appear, and the quest is not triggered.
   - If Gale dies for the first time *outside* the Wilderness, is revived by other means, and then dies again *in* the Wilderness, his projection still appears if a party member gets in range; Gale's projection then gives the quest to the party, but not the pouch. This is because the game only tries to spawn the pouch in the interacting party member's inventory the *first* time he dies, and in this instance, it already tried (and failed) to do so outside the Wilderness. The quest can still be completed, and Gale still delivers his normal post-resurrection dialogue, though the Scroll of True Resurrection cannot be obtained.
     - Conversely, if the party leaves the Wilderness and then returns there without Gale ever having died, Gale can still die there and be revived by any means, and this quest can be completed normally; doing so still allows the Scroll of True Resurrection to be obtained.

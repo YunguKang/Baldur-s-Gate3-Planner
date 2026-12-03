@@ -13,7 +13,7 @@ wiki_categories:
 
 # Reclaim the Blue Jay's Nest
 
-**Reclaim the Blue Jay's Nest** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be started by speaking with [Blue Jay](https://bg3.wiki/wiki/Blue_Jay) at [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail).
+**Reclaim the Blue Jay's Nest** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by speaking with [Blue Jay](../creatures/blue-jay.md) at [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md).
 
 ## Objectives
 
@@ -37,16 +37,16 @@ Quest Complete
 
 ## Walkthrough
 
-The Blue Jay can be found along the trail leading between the cable car stops X: -57 Y: -19. If spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the Blue Jay asks the party to get rid of the giant eagles that stole its nest on the roof of [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+The Blue Jay can be found along the trail leading between the cable car stops X: -57 Y: -19. If spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md), the Blue Jay asks the party to get rid of the giant eagles that stole its nest on the roof of [Rosymorn Monastery](../locations/rosymorn-monastery.md).
 
-After defeating the [Giant Eagle](https://bg3.wiki/wiki/Xavier) and [Ancient Giant Eagle](https://bg3.wiki/wiki/Ancient_Giant_Eagle), the party can return to the Blue Jay. At some point later, the Blue Jay relocates to the nest on the roof. When the quest is complete, it marks a treasure location on their map as *Blue Jay's Find* at X: -5 Y: -29.
+After defeating the [Giant Eagle](../creatures/xavier.md) and [Ancient Giant Eagle](../creatures/ancient-giant-eagle.md), the party can return to the Blue Jay. At some point later, the Blue Jay relocates to the nest on the roof. When the quest is complete, it marks a treasure location on their map as *Blue Jay's Find* at X: -5 Y: -29.
 
 ## Quest rewards
 
-10 [XP](https://bg3.wiki/wiki/Experience) and a random assortment of low-value items looted from the buried chest at the marked location.
+10 [XP](../core-rules/experience.md) and a random assortment of low-value items looted from the buried chest at the marked location.
 
 ## Notes
 
-- The buried chest can be revealed at any point by passing a DC 25 [Survival](https://bg3.wiki/wiki/Survival) [Check](https://bg3.wiki/wiki/Ability_check) or simply digging at that location.
+- The buried chest can be revealed at any point by passing a DC 25 [Survival](../core-rules/skills/survival.md) [Check](../core-rules/abilities.md) or simply digging at that location.
 - If the Eagles are defeated using non-lethal damage, the Blue Jay swoops in and kills them while they are incapacitated.
 - The Blue Jay can reveal through dialogue that it stole the nest it is currently inhabiting. Additionally, since Giant Eagles are Neutral Good aligned in *Dungeons and Dragons 5E*, and their nest is too big for the Blue Jay, it is possible that the Jay is trying to steal the Eagles' nest.

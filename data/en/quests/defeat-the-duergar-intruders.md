@@ -15,7 +15,7 @@ wiki_categories:
 
 # Defeat the Duergar Intruders
 
-**Defeat the Duergar Intruders** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be initiated by approaching the Myconid Colony at [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) peacefully, and speaking with [Sovereign Spaw](https://bg3.wiki/wiki/Spaw).
+**Defeat the Duergar Intruders** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be initiated by approaching the Myconid Colony at [Ebonlake Grotto](../locations/ebonlake-grotto.md) peacefully, and speaking with [Sovereign Spaw](../creatures/spaw.md).
 
 ## Objectives
 
@@ -43,7 +43,7 @@ Quest Complete
 
 ## Walkthrough
 
-Ebonlake Grotto is in the northeastern corner of the [Underdark](https://bg3.wiki/wiki/Underdark), and Sovereign Spaw is on a mushroom platform in the heart of the Grotto at X: 78 Y: -102. As the party approaches the Grotto, a group of myconids approach and confront them on why they are in the Underdark. There are several options to enter the Grotto peacefully:
+Ebonlake Grotto is in the northeastern corner of the [Underdark](../locations/underdark.md), and Sovereign Spaw is on a mushroom platform in the heart of the Grotto at X: 78 Y: -102. As the party approaches the Grotto, a group of myconids approach and confront them on why they are in the Underdark. There are several options to enter the Grotto peacefully:
 
 [1]
 
@@ -63,7 +63,7 @@ Ebonlake Grotto is in the northeastern corner of the [Underdark](https://bg3.wik
 - [BARD] *Hum a peaceful tune in harmony with the sovereign.*
 - [BARBARIAN] [INTIMIDATION] ***ROAR.*** (DC 5)
 
-If the origin character is a [Duergar](https://bg3.wiki/wiki/Duergar) or has one as a companion, it is harder to convince the sovereign not to become hostile:
+If the origin character is a [Duergar](../races/dwarf.md) or has one as a companion, it is harder to convince the sovereign not to become hostile:
 
 [1]
 
@@ -75,22 +75,22 @@ If the origin character is a [Duergar](https://bg3.wiki/wiki/Duergar) or has one
 - [BARBARIAN] [INTIMIDATION] ***ROAR.*** (DC 10)
 - [DUERGAR] You dare call me rot? I'll kill you. (begins combat)
 
-If things are resolved peacefully with the sovereign, it explains that a group of Duergar slaughtered the myconids and greatly reduced their numbers. The duergar responsible are still lurking within the [Underdark](https://bg3.wiki/wiki/Underdark) and the myconid circle is imperilled unless they are defeated. Spaw asks the party to deal with these duergar. Agreeing to help initiates the quest.[2]
+If things are resolved peacefully with the sovereign, it explains that a group of Duergar slaughtered the myconids and greatly reduced their numbers. The duergar responsible are still lurking within the [Underdark](../locations/underdark.md) and the myconid circle is imperilled unless they are defeated. Spaw asks the party to deal with these duergar. Agreeing to help initiates the quest.[2]
 
-The duergar are in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) to the south-west at X: 11 Y: -195. If [Thulla](https://bg3.wiki/wiki/Thulla) is cured in [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome), she marks their location on the map. The duergar in question are led by [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal), who instantly becomes hostile if the party recruited [Glut](https://bg3.wiki/wiki/Glut) for [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle).[3] Gekh Coal is joined by several duergar allies - [Lurgan](https://bg3.wiki/wiki/Lurgan), [Holvik](https://bg3.wiki/wiki/Holvik), and [Novice Garmor](https://bg3.wiki/wiki/Garmor). Several [Reanimated Corpses](https://bg3.wiki/wiki/Reanimated_Corpse) are also controlled by the duergar.[4]
+The duergar are in the [Decrepit Village](../locations/decrepit-village.md) to the south-west at X: 11 Y: -195. If [Thulla](../creatures/thulla.md) is cured in [Cure the Poisoned Gnome](cure-the-poisoned-gnome.md), she marks their location on the map. The duergar in question are led by [Gekh Coal](../creatures/gekh-coal.md), who instantly becomes hostile if the party recruited [Glut](../creatures/glut.md) for [Avenge Glut's Circle](avenge-gluts-circle.md).[3] Gekh Coal is joined by several duergar allies - [Lurgan](../creatures/lurgan.md), [Holvik](../creatures/holvik.md), and [Novice Garmor](../creatures/garmor.md). Several [Reanimated Corpses](../creatures/reanimated-corpse.md) are also controlled by the duergar.[4]
 
-Once the duergar are dealt with, the party must return to Spaw. It thanks the interacting party member and tells them how to get their reward; the cave behind the Guardian Gate at X: 56 Y: -89, which holds the treasure is north of Spaw's location. Most of the important items are on the pale corpse of [Xargrim](https://bg3.wiki/wiki/Xargrim), including a book needed for [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest)).
+Once the duergar are dealt with, the party must return to Spaw. It thanks the interacting party member and tells them how to get their reward; the cave behind the Guardian Gate at X: 56 Y: -89, which holds the treasure is north of Spaw's location. Most of the important items are on the pale corpse of [Xargrim](../creatures/xargrim.md), including a book needed for [The Adamantine Forge](adamantine-forge-quest.md).
 
-Spaw names the player character Peacebringer, and tells them that it has one more quest for them. There is a Drow called [Nere](https://bg3.wiki/wiki/Nere) in [Grymforge](https://bg3.wiki/wiki/Grymforge) who has also hurt the myconids. Spaw wants his head brought to it, starting [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head).
+Spaw names the player character Peacebringer, and tells them that it has one more quest for them. There is a Drow called [Nere](../creatures/nere.md) in [Grymforge](../locations/grymforge.md) who has also hurt the myconids. Spaw wants his head brought to it, starting [Deliver Nere's Head](deliver-neres-head.md).
 
 ## Quest rewards
 
-- [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) until next long rest.
+- [Bliss Spores](../conditions/bliss-spores.md) until next long rest.
 - Access to the vine-blocked section:
-  - [Flumph Mating Rituals](https://bg3.wiki/wiki/Flumph_Mating_Rituals) (on the dead drow)
-  - [Icy Metal](https://bg3.wiki/wiki/Icy_Metal) (on the dead drow)
-  - [Shadow of Menzoberranzan](https://bg3.wiki/wiki/Shadow_of_Menzoberranzan)
-- [Entitled](https://bg3.wiki/wiki/Noble#Entitled) ([Noble](https://bg3.wiki/wiki/Noble) backgrounds)
+  - [Flumph Mating Rituals](../items/books/flumph-mating-rituals.md) (on the dead drow)
+  - [Icy Metal](../items/other/icy-metal.md) (on the dead drow)
+  - [Shadow of Menzoberranzan](../equipment/headwear/shadow-of-menzoberranzan.md)
+- [Entitled](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) backgrounds)
 
 ## Companion approval
 
@@ -99,6 +99,6 @@ Spaw names the player character Peacebringer, and tells them that it has one mor
 ## Notes and references
 
 1. ↑ 1.0 1.1 Dialogue file: [Act1/Underdark/UND_MyconidCircle_CheckpointGuard_000](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_MyconidCircle_CheckpointGuard_000.html)
-2. ↑ This can be completed without combat by lying to the Sovereign about having already killed the duergar. (Tested with having met them before talking to the Sovereign) [Bard][Deception]DC20 Doing this will make it impossible to start [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
+2. ↑ This can be completed without combat by lying to the Sovereign about having already killed the duergar. (Tested with having met them before talking to the Sovereign) [Bard][Deception]DC20 Doing this will make it impossible to start [Avenge Glut's Circle](avenge-gluts-circle.md)
 3. ↑ Avenge Glut's Circle has the same goal and brings Glut along as an attached follower.
 4. ↑ If the party defeats the duergar but have not yet spoken to Spaw, revealing Glut's treachery automatically completes both quests at once, but also prevents Spaw from granting the Bliss Spores buff as a reward.

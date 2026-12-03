@@ -16,7 +16,7 @@ wiki_categories:
 
 # Open Your Scars
 
-**Open Your Scars** is a sub-quest of the [Quest](https://bg3.wiki/wiki/Quest) [The Urge](https://bg3.wiki/wiki/The_Urge) for the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3.
+**Open Your Scars** is a sub-quest of the [Quest](quests.md) [The Urge](the-urge.md) for the [Dark Urge](../creatures/the-dark-urge-origin.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3.
 
 ## Objectives
 
@@ -39,21 +39,21 @@ This quest can be started at various points during Acts Two and Three (or not at
 
 ### Ketheric Thorm
 
-Upon reaching [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in Act Two, [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) holds court in the throne room. Once they are pulled into the conversation, the Dark Urge must draw Ketheric's attention by yelling "Don't kill them!", or "Hear, hear!". Ketheric then remarks that he is surprised to see the Urge here again, but gives them no further information on their past.
+Upon reaching [Moonrise Towers](../locations/moonrise-towers.md) in Act Two, [Ketheric Thorm](../creatures/ketheric-thorm.md) holds court in the throne room. Once they are pulled into the conversation, the Dark Urge must draw Ketheric's attention by yelling "Don't kill them!", or "Hear, hear!". Ketheric then remarks that he is surprised to see the Urge here again, but gives them no further information on their past.
 
 If Minthara was knocked unconscious in Act One, it is still possible to get the dialogue mentioned above if either doing nothing, attempting to use the tadpole on Ketheric, or failing the other dialogue checks.
 
 ### The Moonrise crack
 
-High up on the rafters in Moonrise Towers is a [cracked wall](https://bg3.wiki/wiki/Cracked_wall) (X: -127 Y: -178), which can be spotted with a DC 5 [Wisdom](https://bg3.wiki/wiki/Wisdom) check. The Urge can interact with it, and even chose to reach their arm inside. The slimy thing in the wall wraps its tendrils around the Urge's arm, but they should remain still. The tendrils then tighten, and the presence reveals itself to be the [Absolute](https://bg3.wiki/wiki/Absolute). The Absolute calls the Dark Urge by name, and unveils that the Urge was part of the Grand Design, but they left the Absolute a slave of the Chosen and are now instead a "flaw".
+High up on the rafters in Moonrise Towers is a [cracked wall](../meta/cracked-wall.md) (X: -127 Y: -178), which can be spotted with a DC 5 [Wisdom](../core-rules/abilities/wisdom.md) check. The Urge can interact with it, and even chose to reach their arm inside. The slimy thing in the wall wraps its tendrils around the Urge's arm, but they should remain still. The tendrils then tighten, and the presence reveals itself to be the [Absolute](../unsorted/absolute.md). The Absolute calls the Dark Urge by name, and unveils that the Urge was part of the Grand Design, but they left the Absolute a slave of the Chosen and are now instead a "flaw".
 
 ### Kressa the Myrkulite
 
-Within the barracks of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) under Moonrise, [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) recognises the Dark Urge. While not expecting the Urge to talk or have awareness, Kressa explains how she watched over and healed them, and learned about the parasites. Kressa eventually became obsessed with the Urge, cutting them open to explore their innards, enjoying the way they fought back, that they were "*indomitable*".
+Within the barracks of the [Mind Flayer Colony](../locations/mind-flayer-colony.md) under Moonrise, [Kressa Bonedaughter](../creatures/kressa-bonedaughter.md) recognises the Dark Urge. While not expecting the Urge to talk or have awareness, Kressa explains how she watched over and healed them, and learned about the parasites. Kressa eventually became obsessed with the Urge, cutting them open to explore their innards, enjoying the way they fought back, that they were "*indomitable*".
 
 ### Ruptured mind flayer pod
 
-Inside the tadpolling centre in the Mind Flayer Colony the Urge finds a broken illithid pod. They can investigate the pod to find that it seems abandoned, rather than just empty, with a dusty and bloody interior. If The Dark Urge passes a passive [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check), they infer from the blood and broken casing that the occupant took a lot of damage while inside, trying to fight back, and throwing themselves against the glass to try and break free. They can then pick one of the following dialogue choices to investigate further:
+Inside the tadpolling centre in the Mind Flayer Colony the Urge finds a broken illithid pod. They can investigate the pod to find that it seems abandoned, rather than just empty, with a dusty and bloody interior. If The Dark Urge passes a passive [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md), they infer from the blood and broken casing that the occupant took a lot of damage while inside, trying to fight back, and throwing themselves against the glass to try and break free. They can then pick one of the following dialogue choices to investigate further:
 
 [1]
 
@@ -61,20 +61,20 @@ Inside the tadpolling centre in the Mind Flayer Colony the Urge finds a broken i
 - [INVESTIGATION] *Try to discern how long this pod has been empty.* (DC 10)
 - Humour me, Astarion, can you give this blood a smell? *(if Astarion present)*
 
-With a successful Charisma check, the Urge remembers a laughing woman who taunted and betrayed them. With a successful Investigation check, they find that the blood is still somewhat fresh. Further, if [Astarion](https://bg3.wiki/wiki/Astarion) is present, the Dark Urge can ask him to smell the blood. If Astarion has bitten and drank blood from the Dark Urge previously, Astarion recognizes the taste of the blood as theirs, even though it is stale. If the Dark Urge has not let Astarion drink their blood, Astarion humorously comments that he is "not some bloodhound".
+With a successful Charisma check, the Urge remembers a laughing woman who taunted and betrayed them. With a successful Investigation check, they find that the blood is still somewhat fresh. Further, if [Astarion](../creatures/astarion.md) is present, the Dark Urge can ask him to smell the blood. If Astarion has bitten and drank blood from the Dark Urge previously, Astarion recognizes the taste of the blood as theirs, even though it is stale. If the Dark Urge has not let Astarion drink their blood, Astarion humorously comments that he is "not some bloodhound".
 
 ### Enver Gortash
 
-Upon reaching [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in Act Three, [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) invites the Dark Urge to his coronation in the fortress' audience hall. Gortash greets the Urge warmly, calling them his "favourite assassin". From Gortash, the Urge learns of their original involvement in the Absolute plot; Gortash and the Urge initiated the plot, obtaining the Crown and then uniting the Dead Three. He will further explain how the Urge vanished and [Orin the Red](https://bg3.wiki/wiki/Orin) took their place, claiming to the others that she now spoke for the temple of Bhaal.
+Upon reaching [Wyrm's Crossing](../locations/wyrms-crossing.md) in Act Three, [Enver Gortash](../creatures/enver-gortash.md) invites the Dark Urge to his coronation in the fortress' audience hall. Gortash greets the Urge warmly, calling them his "favourite assassin". From Gortash, the Urge learns of their original involvement in the Absolute plot; Gortash and the Urge initiated the plot, obtaining the Crown and then uniting the Dead Three. He will further explain how the Urge vanished and [Orin the Red](../creatures/orin.md) took their place, claiming to the others that she now spoke for the temple of Bhaal.
 
 ### Helsik
 
-The diabolist [Helsik](https://bg3.wiki/wiki/Helsik) recognises the Dark Urge if they visit her store, the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee), in the [Lower City](https://bg3.wiki/wiki/Lower_City). If the Urge can ask Helsik how she know them, she explains that she is the "Latchkeeper of the Nine Hells"; someone who breaks people into the Hells. Helsik says that she opened a portal for Gortash and the Urge, and that they stole the Crown of Karsus from the Archdevil [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles)' vault, gaining the attention of [Raphael](https://bg3.wiki/wiki/Raphael).
+The diabolist [Helsik](../creatures/helsik.md) recognises the Dark Urge if they visit her store, the [Devil's Fee](../locations/devils-fee.md), in the [Lower City](../locations/lower-city.md). If the Urge can ask Helsik how she know them, she explains that she is the "Latchkeeper of the Nine Hells"; someone who breaks people into the Hells. Helsik says that she opened a portal for Gortash and the Urge, and that they stole the Crown of Karsus from the Archdevil [Mephistopheles](../creatures/mephistopheles.md)' vault, gaining the attention of [Raphael](../creatures/raphael.md).
 
 ## Bugs
 
-- Bringing [Karlach](https://bg3.wiki/wiki/Karlach) with the Dark Urge to Gortash's coronation at [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) may bug out the opening conversation with Gortash and prevent his journal entry from appearing in "Open Your Scars".
-- If [Minthara](https://bg3.wiki/wiki/Minthara) is alive and being judged by Ketheric in his throne room instead of the goblins, then the journal entry on Ketheric Thorm may not be logged in the sub-quest, even if the Dark Urge engages in conversation with Ketheric by asking "You know me? You know my madness?".
+- Bringing [Karlach](../creatures/karlach.md) with the Dark Urge to Gortash's coronation at [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) may bug out the opening conversation with Gortash and prevent his journal entry from appearing in "Open Your Scars".
+- If [Minthara](../creatures/minthara.md) is alive and being judged by Ketheric in his throne room instead of the goblins, then the journal entry on Ketheric Thorm may not be logged in the sub-quest, even if the Dark Urge engages in conversation with Ketheric by asking "You know me? You know my madness?".
 
 ## Notes and references
 

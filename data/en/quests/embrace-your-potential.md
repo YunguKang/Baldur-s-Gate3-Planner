@@ -46,7 +46,7 @@ Quest Complete
 
 Embrace Your Potential occurs once a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md) has been discovered. It unlocks the use of the Illithid skill tree.
 
-The next step in the quest occurs after [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector). Now revealed as the [the Emperor](../creatures/the-emperor.md), an illithid, it implores party members to embrace their potential as illithids. It grants an [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) which evolves its user into a [Partial-illithid](../races/partial-illithid.md). The tadpole's immense knowledge can be used on all [companions](../characters/companions.md) in the party, but not [Hirelings](../core-rules/hirelings.md).
+The next step in the quest occurs after [Help Your Protector](help-your-protector.md). Now revealed as the [the Emperor](../creatures/the-emperor.md), an illithid, it implores party members to embrace their potential as illithids. It grants an [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) which evolves its user into a [Partial-illithid](../races/partial-illithid.md). The tadpole's immense knowledge can be used on all [companions](../characters/companions.md) in the party, but not [Hirelings](../core-rules/hirelings.md).
 
 The player character can commune with the Astral-Touched Tadpole immediately upon receiving it from the Emperor, or try to refuse - though if they have used any parasite specimens already, they must pass a DC 21 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) check to decline doing so. A successful refusal still results in the player character receiving the Astral-Touched Tadpole as an inventory item.
 
@@ -90,7 +90,7 @@ If the player character breaks into his mind, one of the following options can c
 
 ### Gale
 
-[Gale](https://bg3.wiki/wiki/Gale) takes the Astral-Touched Tadpole, regardless of whether the player character has become half-illithid themselves.
+[Gale](../creatures/gale.md) takes the Astral-Touched Tadpole, regardless of whether the player character has become half-illithid themselves.
 
 [2]
 

@@ -14,11 +14,11 @@ wiki_categories:
 
 # Find the Missing Letters
 
-**Find the Missing Letters** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Danzo Arkwright](https://bg3.wiki/wiki/Danzo_Arkwright) at [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers).
+**Find the Missing Letters** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Danzo Arkwright](../creatures/danzo-arkwright.md) at [Sword Coast Couriers](../locations/sword-coast-couriers.md).
 
 > “ State your purpose, ground-walker, I don't have all day. „
 
-— [Commander Lightfeather](https://bg3.wiki/wiki/Commander_Lightfeather), admonishing the player character after his introduction.
+— [Commander Lightfeather](../creatures/commander-lightfeather.md), admonishing the player character after his introduction.
 
 ## Objectives
 
@@ -52,7 +52,7 @@ Quest Complete
 
 ### Speaking with Danzo
 
-Speaking to Postmaster Arkwright at [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 13 Y: 10 initiates a conversation about mail not being guaranteed.
+Speaking to Postmaster Arkwright at [Sword Coast Couriers](../locations/sword-coast-couriers.md) at X: 13 Y: 10 initiates a conversation about mail not being guaranteed.
 
 [1]
 
@@ -73,22 +73,22 @@ If agreeing to search for the missing pigeons, Danzo mentions that he will pay a
 
 ### The pigeon fleet
 
-Using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the surviving pigeons can be spoken to for information. They are on the upper level of the back room of the Posthouse at X: 27 Y: 14. The "leader" of the pigeons, [Commander Lightfeather](https://bg3.wiki/wiki/Commander_Lightfeather), tells the party that intelligence on the source of the missing comrades is in short supply, but that their enemies flanked them "on the west side, not one rooftop away."
+Using [Speak with Animals](../spells/level-1/speak-with-animals.md), the surviving pigeons can be spoken to for information. They are on the upper level of the back room of the Posthouse at X: 27 Y: 14. The "leader" of the pigeons, [Commander Lightfeather](../creatures/commander-lightfeather.md), tells the party that intelligence on the source of the missing comrades is in short supply, but that their enemies flanked them "on the west side, not one rooftop away."
 
 Speaking with Commander Lightfeather grants the following inspiration:
 
-- [Enlisted Avian](https://bg3.wiki/wiki/Outlander#Enlisted_Avian) ([Outlander](https://bg3.wiki/wiki/Outlander) background)
-- [Reporting for Duty](https://bg3.wiki/wiki/Soldier#Reporting_for_Duty) ([Soldier](https://bg3.wiki/wiki/Soldier) background) - only if the interacting character used the line *"Er, Lieutenant [name]..."*
+- [Enlisted Avian](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background)
+- [Reporting for Duty](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - only if the interacting character used the line *"Er, Lieutenant [name]..."*
 
 ### Confronting the pigeon-killer
 
-The culprit lurks on the rooftop of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple). The party must go to the kitchen and exit outside via the north door, then head east and around the building, where there are vines that allow roof access at X: -50 Y: 11. Alternately, a character with [Flight](https://bg3.wiki/wiki/Flight), sufficiently high jump distance, or a teleportation spell such as [Dimension Door](https://bg3.wiki/wiki/Dimension_Door) can get onto the roof directly from outside.
+The culprit lurks on the rooftop of the [Open Hand Temple](../locations/open-hand-temple.md). The party must go to the kitchen and exit outside via the north door, then head east and around the building, where there are vines that allow roof access at X: -50 Y: 11. Alternately, a character with [Flight](../conditions/flight.md), sufficiently high jump distance, or a teleportation spell such as [Dimension Door](../spells/level-4/dimension-door.md) can get onto the roof directly from outside.
 
-The culprit, a [Tressym](https://bg3.wiki/wiki/Tressym), is at X: -45 Y: -4 in a nest of pigeon remains. The [Bundle of Letters](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope)) is on the ground nearby. She can be attacked and killed, with the [Ring of Blink](https://bg3.wiki/wiki/Ring_of_Blink) and [Tressym Collar](https://bg3.wiki/wiki/Tressym_Collar) looted from her body.
+The culprit, a [Tressym](https://bg3.wiki/wiki/Tressym), is at X: -45 Y: -4 in a nest of pigeon remains. The [Bundle of Letters](../items/books/bundle-of-letters-envelope.md) is on the ground nearby. She can be attacked and killed, with the [Ring of Blink](../equipment/rings/ring-of-blink.md) and [Tressym Collar](../equipment/amulets/tressym-collar.md) looted from her body.
 
-Alternately, the party can approach her. A successful Perception check notes that this Tressym has a collar with [Gale's](https://bg3.wiki/wiki/Gale) name, revealing her identity as his friend, [Tara](https://bg3.wiki/wiki/Tara). If Gale is in the party, he instantly recognizes Tara. Choosing to ask Gale to have her not to eat any more pigeons causes Tara to fly away, without any checks necessary.
+Alternately, the party can approach her. A successful Perception check notes that this Tressym has a collar with [Gale's](../creatures/gale.md) name, revealing her identity as his friend, [Tara](../creatures/tara.md). If Gale is in the party, he instantly recognizes Tara. Choosing to ask Gale to have her not to eat any more pigeons causes Tara to fly away, without any checks necessary.
 
-If Gale is not in the party, then Tara can still be interacted with, starting with a passive DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to notice the Ring of Blink and Bundle of Letters in the nest.
+If Gale is not in the party, then Tara can still be interacted with, starting with a passive DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to notice the Ring of Blink and Bundle of Letters in the nest.
 
 [2]
 
@@ -102,7 +102,7 @@ Successfully passing any of the checks gains the Ring of Blink. Regardless of wh
 
 Alternately, one party member can keep Tara occupied in a conversation while another runs up and grabs the letters. This enrages her and causes her to spit a fireball before flying off.
 
-If [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) is active, but the passive Perception to notice the letters is failed, then Tara denies having anything to do with the fallen pigeons. The following options are present:
+If [Speak with Animals](../spells/level-1/speak-with-animals.md) is active, but the passive Perception to notice the letters is failed, then Tara denies having anything to do with the fallen pigeons. The following options are present:
 
 [2]
 
@@ -133,14 +133,14 @@ Choosing *"Enjoy your feast"* once again makes Tara leave without any promises. 
 
 Gaining the letters by any means grants the following inspiration:
 
-- [Cat's Got Your Tongue?](https://bg3.wiki/wiki/Outlander#Cat's_Got_Your_Tongue?) ([Outlander](https://bg3.wiki/wiki/Outlander) background)
-- [Interrupted Communications](https://bg3.wiki/wiki/Noble#Interrupted_Communications) ([Noble](https://bg3.wiki/wiki/Noble) background)
+- [Cat's Got Your Tongue?](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background)
+- [Interrupted Communications](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
 
 ### Reading the letters
 
 After picking up the bundle of letters, they can either be returned intact, or opened to read.
 
-Opening the bundle reveals three letters: [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry), [Anonymous letter](https://bg3.wiki/wiki/Anonymous_letter_(Sword_Coast_Couriers)), and [Letter about Taxes](https://bg3.wiki/wiki/Letter_about_Taxes). The Postmaster Shipment Inquiry reveals that Danzo is corresponding with [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) and warning her about the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask), involving him in [Zhentarim](https://bg3.wiki/wiki/Zhentarim) activities.
+Opening the bundle reveals three letters: [Postmaster Shipment Enquiry](../items/books/postmaster-shipment-enquiry.md), [Anonymous letter](../items/books/anonymous-letter-sword-coast-couriers.md), and [Letter about Taxes](../items/books/letter-about-taxes.md). The Postmaster Shipment Inquiry reveals that Danzo is corresponding with [Roah Moonglow](../creatures/roah-moonglow.md) and warning her about the [Iron Flask](../items/consumables/iron-flask.md), involving him in [Zhentarim](../lore/zhentarim.md) activities.
 
 ### Danzo's Fate
 

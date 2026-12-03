@@ -14,7 +14,7 @@ wiki_categories:
 
 # Get Help from Auntie Ethel
 
-**Get Help from Auntie Ethel** is a sub-[quest](https://bg3.wiki/wiki/Quest) of [Act One's](https://bg3.wiki/wiki/Act_One) main quest, [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure). It can be initiated by speaking with [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) at the Druid Grove, or running into her south of the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+**Get Help from Auntie Ethel** is a sub-[quest](quests.md) of [Act One's](acts/act-one.md) main quest, [Find a Cure](find-a-cure.md). It can be initiated by speaking with [Auntie Ethel](../creatures/auntie-ethel.md) at the Druid Grove, or running into her south of the [Blighted Village](../meta/blighted-village.md).
 
 ## Objectives
 
@@ -38,9 +38,9 @@ Quest Complete
 
 ### Meeting Ethel
 
-Ethel can be found in two different places. She can first be encountered in [The Hollow](https://bg3.wiki/wiki/The_Hollow) within the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) X: 192 Y: 544, where she runs a small shop selling lotions and potions. Ethel notices that the party looks ill, and they can reveal that they were infected with a mind flayer tadpole. Ethel states that she can help, but that she doesn't have the supplies at the Grove. She invites the party to visit her at her house in the wetlands.
+Ethel can be found in two different places. She can first be encountered in [The Hollow](../locations/the-hollow.md) within the [Emerald Grove](../locations/emerald-grove.md) X: 192 Y: 544, where she runs a small shop selling lotions and potions. Ethel notices that the party looks ill, and they can reveal that they were infected with a mind flayer tadpole. Ethel states that she can help, but that she doesn't have the supplies at the Grove. She invites the party to visit her at her house in the wetlands.
 
-Ethel can also be encountered southwest of the Blighted Village, in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) X: 45 Y: 313. Here, Ethel is confronted by two men, the brothers [Johl](https://bg3.wiki/wiki/Johl) and [Demir](https://bg3.wiki/wiki/Demir), who accuse her of kidnapping their sister, [Mayrina](https://bg3.wiki/wiki/Mayrina). The party can intervene on behalf of the brothers or Ethel. If the party sticks up for Ethel, she invites them back to her house.
+Ethel can also be encountered southwest of the Blighted Village, in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) X: 45 Y: 313. Here, Ethel is confronted by two men, the brothers [Johl](../creatures/johl.md) and [Demir](../creatures/demir.md), who accuse her of kidnapping their sister, [Mayrina](../creatures/mayrina.md). The party can intervene on behalf of the brothers or Ethel. If the party sticks up for Ethel, she invites them back to her house.
 
 ### Ethel's bargain
 
@@ -48,12 +48,12 @@ Ethel can also be encountered southwest of the Blighted Village, in the [Sunlit 
 > Bracelets that hold the power of ten men, mirrors that capture the soul...
 > I'll be heading home soon. Here. Let me mark it on your map - just in case. „
 
-— [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), speaking to a Wizard player character about the strong magic needed to deal with their tadpole
+— [Auntie Ethel](../creatures/auntie-ethel.md), speaking to a Wizard player character about the strong magic needed to deal with their tadpole
 
 Ethel's house X: -47 Y: 266 is in the southwestern area of the Sunlit Wetlands/Putrid Bog. She greets the party and regardless of whether she was told or not, states she's well aware of the tadpole in their heads. Luckily, she has experience removing them. She offers the party a deal - sacrifice one of their eyes and she will remove the tadpole.
 
-If the party agrees, Ethel transforms into her true form, a hag, and asks if she should take the left or right eye. After choosing, Ethel takes the eye and enchants it, giving the party member the trait Hag-Eyed. After this is done, she tries to fulfil her part of the bargain by removing the tadpole. Unfortunately, the tadpole fights against the removal. Ethel is unable to remove it, as it has been enchanted by Netherese magic. If asked about the eye, she says she fulfilled her part of the bargain and that she didn't agree to remove a Netherese tadpole. As a token of rare good faith from a hag, Ethel will give [Auntie Ethel's Charm](https://bg3.wiki/wiki/Auntie_Ethel%27s_Charm) to the party after the attempted removal.
+If the party agrees, Ethel transforms into her true form, a hag, and asks if she should take the left or right eye. After choosing, Ethel takes the eye and enchants it, giving the party member the trait Hag-Eyed. After this is done, she tries to fulfil her part of the bargain by removing the tadpole. Unfortunately, the tadpole fights against the removal. Ethel is unable to remove it, as it has been enchanted by Netherese magic. If asked about the eye, she says she fulfilled her part of the bargain and that she didn't agree to remove a Netherese tadpole. As a token of rare good faith from a hag, Ethel will give [Auntie Ethel's Charm](../items/consumables/auntie-ethels-charm.md) to the party after the attempted removal.
 
 ## Consequences
 
-Depending on dialogue choices, a character who still has both eyes can allow Auntie Ethel to attempt to remove the tadpole. This will fail and result in the major, permanent debuff [Paid the Price](https://bg3.wiki/wiki/Paid_the_Price_(condition)), which gives +1 to [Intimidation](https://bg3.wiki/wiki/Intimidation) checks but disadvantage on [Perception](https://bg3.wiki/wiki/Perception) checks along with disadvantage when attacking Hags.
+Depending on dialogue choices, a character who still has both eyes can allow Auntie Ethel to attempt to remove the tadpole. This will fail and result in the major, permanent debuff [Paid the Price](https://bg3.wiki/wiki/Paid_the_Price_(condition)), which gives +1 to [Intimidation](../core-rules/skills/intimidation.md) checks but disadvantage on [Perception](../core-rules/skills/perception.md) checks along with disadvantage when attacking Hags.

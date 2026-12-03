@@ -16,7 +16,7 @@ wiki_categories:
 
 # Rescue Wulbren
 
-**Rescue Wulbren** is a [quest](https://bg3.wiki/wiki/Quest) completable in [Act Two](https://bg3.wiki/wiki/Act_Two) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It can initially be started in [Act One](https://bg3.wiki/wiki/Act_One) after completing the quest [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes) and discovering that the other gnomes were taken to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). Otherwise, it can be started when encountering [Wulbren](https://bg3.wiki/wiki/Wulbren) in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison).
+**Rescue Wulbren** is a [quest](quests.md) completable in [Act Two](acts/act-two.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It can initially be started in [Act One](acts/act-one.md) after completing the quest [Save the Grymforge Gnomes](save-the-grymforge-gnomes.md) and discovering that the other gnomes were taken to [Moonrise Towers](../locations/moonrise-towers.md). Otherwise, it can be started when encountering [Wulbren](../creatures/wulbren-bongle.md) in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md).
 
 ## Objectives
 
@@ -81,13 +81,13 @@ Quest Complete
 
 ## Walkthrough
 
-If [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes) is completed, it is revealed by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) that Wulbren and some of the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) were kidnapped and sent to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) on account of his knowledge of runepowder. This dialogue is unchanged even if the party frees Wulbren before visiting Grymforge. If [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) was completed with the tiefling refugees and the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) was saved, the tieflings are also present. Otherwise, the party can learn about Wulbren by exploring [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). If the tieflings in the prison are spoken with first, they explain that the gnomes are up to something, but they do not know what.[1]
+If [Save the Grymforge Gnomes](save-the-grymforge-gnomes.md) is completed, it is revealed by [Barcus Wroot](../creatures/barcus-wroot.md) that Wulbren and some of the [Ironhand Gnomes](../lore/clan-ironhand.md) were kidnapped and sent to [Moonrise Towers](../locations/moonrise-towers.md) on account of his knowledge of runepowder. This dialogue is unchanged even if the party frees Wulbren before visiting Grymforge. If [Save the Refugees](save-the-refugees.md) was completed with the tiefling refugees and the [Druid Grove](../locations/emerald-grove.md) was saved, the tieflings are also present. Otherwise, the party can learn about Wulbren by exploring [Moonrise Towers Prison](../locations/moonrise-towers-prison.md). If the tieflings in the prison are spoken with first, they explain that the gnomes are up to something, but they do not know what.[1]
 
 ### Finding Wulbren
 
 To find Wulbren’s location, the party must go downstairs into the Moonrise Towers Prison at X: -173 Y: -194. The entrance to the prison is east to the audience chamber, and can also be accessed outside by the docks. From the stairs entrance to the prison, the party must go west to find a hallway with prison cells. Wulbren is in the fourth cell to the right at X: 569 Y: -626.
 
-If attempting to speak to Wulbren, one of the prison guards intervenes and says that no one is allowed to talk to the prisoners, who are property of [Balthazar](https://bg3.wiki/wiki/Balthazar). The party has three options to respond with:
+If attempting to speak to Wulbren, one of the prison guards intervenes and says that no one is allowed to talk to the prisoners, who are property of [Balthazar](../creatures/balthazar.md). The party has three options to respond with:
 
 [2]
 
@@ -95,13 +95,13 @@ If attempting to speak to Wulbren, one of the prison guards intervenes and says 
 - [PERSUASION] What are the prisoners going to do? Talk me to death? (DC 14)
 - My apologies - won't happen again.
 
-Alternatively, if slipping into the cells by [Misty Step](https://bg3.wiki/wiki/Misty_Step), [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form), or other means, the guards do not confront the party.
+Alternatively, if slipping into the cells by [Misty Step](../spells/level-2/misty-step.md), [Gaseous Form](../spells/level-3/gaseous-form.md), or other means, the guards do not confront the party.
 
 Wulbren is initially suspicious of the party, asking why someone who walks around the prison like they own the place would want to help him:
 
 [3]
 
-- Barcus told me you were here, and asked me to help. *(if Barcus Wroot was saved in [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome) and subsequently rescued with the Grymforge gnomes)*
+- Barcus told me you were here, and asked me to help. *(if Barcus Wroot was saved in [Rescue the Gnome](rescue-the-gnome.md) and subsequently rescued with the Grymforge gnomes)*
 - [PERSUASION] I know the tieflings imprisoned here - I want to break you all out. (DC 10)
 - [BERSERKER] [INTIMIDATION] ACCEPT MY HELP. OR DIE. **CHOOSE.** (DC 6)
 - [BARBARIAN] [INTIMIDATION] Accept my help or die in this pit - choose. (DC 6)
@@ -124,13 +124,13 @@ Conversely, telling Wulbren to "die for all you care" nets negative approval:
 
 #### Leaving by Boat
 
-The party can choose to follow Wulbren's plan to escape, which involves giving him an object that can smash rocks. This can be any *weapon* which causes bludgeoning damage, such as a generic [Mace](https://bg3.wiki/wiki/Mace). [Wulbren's Hammer](https://bg3.wiki/wiki/Wulbren%27s_Hammer) can be found by climbing up the iron ladder in the [Warden's](https://bg3.wiki/wiki/The_Warden) office at X: 574 Y: -646. This area is guarded by a [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature)) and entering it is considered trespassing, so, if caught, the party must either sneak or deceive / bribe their way out of being sent to jail. If obtaining his hammer specifically, Wulbren is extremely grateful as he assumed he would never see it again. This also grants the inspiration [Escape Artisan](https://bg3.wiki/wiki/Criminal#Escape_Artisan) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+The party can choose to follow Wulbren's plan to escape, which involves giving him an object that can smash rocks. This can be any *weapon* which causes bludgeoning damage, such as a generic [Mace](../equipment/weapons/mace.md). [Wulbren's Hammer](../equipment/weapons/wulbrens-hammer.md) can be found by climbing up the iron ladder in the [Warden's](../creatures/the-warden.md) office at X: 574 Y: -646. This area is guarded by a [Scrying Eye (creature)](../creatures/scrying-eye-creature.md) and entering it is considered trespassing, so, if caught, the party must either sneak or deceive / bribe their way out of being sent to jail. If obtaining his hammer specifically, Wulbren is extremely grateful as he assumed he would never see it again. This also grants the inspiration [Escape Artisan](../backgrounds/criminal.md) to party members with the [Criminal](../backgrounds/criminal.md) background.
 
-Once a bludgeoning weapon has been acquired, the party must go back to Wulbren and talk to him. This initiates a trade screen where the item can be "donated" to Wulbren. Alternatively, the weapon can be thrown into Wulbren's cell and he will pick it up. Either option grants the [Simple Tools, Great Works](https://bg3.wiki/wiki/Guild_Artisan#Simple_Tools,_Great_Works) inspiration to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background. The party can now speak with Wulbren and either tell him to start the escape attempt immediately or to wait until the party is ready. If long resting or fast travelling at this point, the deep gnomes begin the escape without the party. If standing around when Wulbren breaks the wall, the guards become hostile and combat starts.
+Once a bludgeoning weapon has been acquired, the party must go back to Wulbren and talk to him. This initiates a trade screen where the item can be "donated" to Wulbren. Alternatively, the weapon can be thrown into Wulbren's cell and he will pick it up. Either option grants the [Simple Tools, Great Works](../backgrounds/guild-artisan.md) inspiration to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background. The party can now speak with Wulbren and either tell him to start the escape attempt immediately or to wait until the party is ready. If long resting or fast travelling at this point, the deep gnomes begin the escape without the party. If standing around when Wulbren breaks the wall, the guards become hostile and combat starts.
 
-One strategy to avoid combat is to get up the rocky ledge to the west of the cells by climbing or using [Fly](https://bg3.wiki/wiki/Fly_(class_action)), [Jump](https://bg3.wiki/wiki/Jump), or [Misty Step](https://bg3.wiki/wiki/Misty_Step). The ledge leads to the back area of the gnomes' cell at X: 568 Y: -612 and the tieflings' cell at X: 600 Y: -617. Both back walls of the cells can be broken down with Force damage. There is also a boat at X: 575 Y: -576 fixed with brittle chains. After breaking down the walls, the deep gnomes and tieflings run to the boat. The party should also run to the boat to aid the characters breaking the chains. While this happens, the prison guards, alerted by the Scrying Eyes become hostile and try to hinder the prisoners from escaping. After defeating the guards, when all surviving prisoners are at the boat, the party must speak to Wulbren and decide if they want to accompany him to his next destination.
+One strategy to avoid combat is to get up the rocky ledge to the west of the cells by climbing or using [Fly](../features/actions/fly-class-action.md), [Jump](../features/actions/jump.md), or [Misty Step](../spells/level-2/misty-step.md). The ledge leads to the back area of the gnomes' cell at X: 568 Y: -612 and the tieflings' cell at X: 600 Y: -617. Both back walls of the cells can be broken down with Force damage. There is also a boat at X: 575 Y: -576 fixed with brittle chains. After breaking down the walls, the deep gnomes and tieflings run to the boat. The party should also run to the boat to aid the characters breaking the chains. While this happens, the prison guards, alerted by the Scrying Eyes become hostile and try to hinder the prisoners from escaping. After defeating the guards, when all surviving prisoners are at the boat, the party must speak to Wulbren and decide if they want to accompany him to his next destination.
 
-The party can suggest going to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) if they have already been there. If the party have not, then selecting *"I don't - but I'll join you on the boat. We'll see where we end up."* sends the prisoners to the Last Light Inn and the party get a cutscene similar to which they would get from entering the Last Light Inn for the first time.
+The party can suggest going to [Last Light Inn](../locations/last-light-inn.md) if they have already been there. If the party have not, then selecting *"I don't - but I'll join you on the boat. We'll see where we end up."* sends the prisoners to the Last Light Inn and the party get a cutscene similar to which they would get from entering the Last Light Inn for the first time.
 
 #### Leaving by Foot
 
@@ -138,33 +138,33 @@ The prisoners can be forced to abandon Wulbren's plan and go through Moonrise To
 
 #### Cleaning Out the Prison
 
-The party can clear out the prison before dealing with the prisoners to safely ensure everyone survives the escape; the other characters of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) do not become hostile. An easy way to do this is to kill the Warden in her office, then wait. Enemies patrolling nearby intermittently walk in and can be slowly picked off. Alternatively, the party members can stand at either end of the path next to the chasm and push the guards in with [Throw](https://bg3.wiki/wiki/Throw), [Shove](https://bg3.wiki/wiki/Shove), [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) or [Thunderwave](https://bg3.wiki/wiki/Thunderwave). A Scrying Eye killed in one hit does not cause other Scrying Eyes to turn hostile. Once both of the Scrying Eyes are destroyed and the two guards which patrol in front of the prisoners' cells are killed, the party can open the cells through the levers in the Warden's office, break the back walls of the cells or give Wulbren his hammer and the prisoners can safely escape.
+The party can clear out the prison before dealing with the prisoners to safely ensure everyone survives the escape; the other characters of [Moonrise Towers](../locations/moonrise-towers.md) do not become hostile. An easy way to do this is to kill the Warden in her office, then wait. Enemies patrolling nearby intermittently walk in and can be slowly picked off. Alternatively, the party members can stand at either end of the path next to the chasm and push the guards in with [Throw](../features/actions/throw.md), [Shove](../features/actions/shove.md), [Eldritch Blast](../spells/level-0/eldritch-blast.md) or [Thunderwave](../spells/level-1/thunderwave.md). A Scrying Eye killed in one hit does not cause other Scrying Eyes to turn hostile. Once both of the Scrying Eyes are destroyed and the two guards which patrol in front of the prisoners' cells are killed, the party can open the cells through the levers in the Warden's office, break the back walls of the cells or give Wulbren his hammer and the prisoners can safely escape.
 
 It is possible for the tieflings and gnomes to become separated; if the tieflings take more than three turns to arrive at the boat after Wulbren has already hammered it free, then the gnomes depart without them. The tieflings attempt to leave out the side door of the prison, a long and treacherous path that also includes that the Absolutist Zealots and Adepts stationed on the outside perimeter of Moonrise Towers have to be dealt with.
 
 #### Returning to Last Light
 
-Once the prisoners have escaped, the party can go with them to Last Light Inn or fast travel there. Speaking to [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) (or Wulbren if he is dead) resolves the quest.
+Once the prisoners have escaped, the party can go with them to Last Light Inn or fast travel there. Speaking to [Barcus Wroot](../creatures/barcus-wroot.md) (or Wulbren if he is dead) resolves the quest.
 
 ### Time Limit
 
-While this quest is not limited by long rests, there is a story limitation. If [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic) is completed, then once returning from the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), this quest automatically ends. When this happens, the quest journal says that the other prisoners were never found. The bodies of the dead prisoners can later be found in the [Oubliette](https://bg3.wiki/wiki/Oubliette).
+While this quest is not limited by long rests, there is a story limitation. If [Find Ketheric Thorm's Relic](find-ketheric-thorms-relic.md) is completed, then once returning from the [Shadowfell](../locations/shadowfell.md), this quest automatically ends. When this happens, the quest journal says that the other prisoners were never found. The bodies of the dead prisoners can later be found in the [Oubliette](../locations/oubliette.md).
 
 ## Quest rewards
 
-- [Brilliant Retort](https://bg3.wiki/wiki/Brilliant_Retort) given by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot).
-- [In the Palm of My Hand](https://bg3.wiki/wiki/Guild_Artisan#In_the_Palm_of_My_Hand) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background) - upon receiving the Brilliant Retort
+- [Brilliant Retort](../items/consumables/brilliant-retort.md) given by [Barcus Wroot](../creatures/barcus-wroot.md).
+- [In the Palm of My Hand](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background) - upon receiving the Brilliant Retort
 
 Helping both the tieflings and the gnomes escape:
 
-- [Always a Way Out](https://bg3.wiki/wiki/Criminal#Always_a_Way_Out) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Breakout!](https://bg3.wiki/wiki/Folk_Hero#Breakout!) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Bugging Out](https://bg3.wiki/wiki/Urchin#Bugging_Out) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [Always a Way Out](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Breakout!](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Bugging Out](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
 Giving Wulbren tools to help him break the prison walls:
 
-- [Escape Artisan](https://bg3.wiki/wiki/Criminal#Escape_Artisan) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Simple Tools, Great Works](https://bg3.wiki/wiki/Guild_Artisan#Simple_Tools,_Great_Works) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background)
+- [Escape Artisan](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Simple Tools, Great Works](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
 
 ## Bugs
 

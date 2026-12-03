@@ -14,11 +14,11 @@ wiki_categories:
 
 # Investigate Cazador's Palace
 
-**Investigate Cazador's Palace** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Ulma](https://bg3.wiki/wiki/Ulma) in [Rivington](https://bg3.wiki/wiki/Rivington) or the vampire spawn at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse).
+**Investigate Cazador's Palace** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Ulma](../creatures/ulma.md) in [Rivington](../locations/rivington.md) or the vampire spawn at [Fraygo's Flophouse](../locations/fraygos-flophouse.md).
 
 > “ You want me to march into the lion's den and rescue your children, but I promise you, they're already dead. „
 
-— [Astarion](https://bg3.wiki/wiki/Astarion) speaking to Ulma about their lost children.
+— [Astarion](../creatures/astarion.md) speaking to Ulma about their lost children.
 
 ## Objectives
 
@@ -85,27 +85,27 @@ Quest Complete
 
 #### Finding the spawn
 
-Two of [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) spawn, [Petras](https://bg3.wiki/wiki/Petras) and [Dalyria](https://bg3.wiki/wiki/Dalyria), can be found chatting about the Black Mass in [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) on the upper floor at X: -21 Y: 76. [Astarion](https://bg3.wiki/wiki/Astarion) immediately threatens them for information, but can be persuaded to hold back. Unfortunately, they know little, except that preparations for the Black Mass are well underway. It also becomes clear these spawn believe they too will become ascended if the ritual is successful.
+Two of [Cazador's](../creatures/cazador-szarr.md) spawn, [Petras](../creatures/petras.md) and [Dalyria](../creatures/dalyria.md), can be found chatting about the Black Mass in [Fraygo's Flophouse](../locations/fraygos-flophouse.md) on the upper floor at X: -21 Y: 76. [Astarion](../creatures/astarion.md) immediately threatens them for information, but can be persuaded to hold back. Unfortunately, they know little, except that preparations for the Black Mass are well underway. It also becomes clear these spawn believe they too will become ascended if the ritual is successful.
 
 #### The Gur Camp
 
-There is a [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 102 Y: -12 led by [Ulma](https://bg3.wiki/wiki/Ulma). Ulma tells the party that Cazador has done immense damage to her tribe and even stolen their children. She wants them back, or at least be avenged if the children are already dead. If Astarion is in the party, he can be told that vengeance is the least he can do for the Gur, which he agrees to. Ulma states the Gur have tried and failed to infiltrate [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) but a spawn such as he could do it.
+There is a [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) at X: 102 Y: -12 led by [Ulma](../creatures/ulma.md). Ulma tells the party that Cazador has done immense damage to her tribe and even stolen their children. She wants them back, or at least be avenged if the children are already dead. If Astarion is in the party, he can be told that vengeance is the least he can do for the Gur, which he agrees to. Ulma states the Gur have tried and failed to infiltrate [Szarr Palace](../locations/szarr-palace.md) but a spawn such as he could do it.
 
 ### Potential Abduction
 
-Several of Astarion's fellow vampire spawn attempt to kidnap him after the party has entered the Lower City and is long resting. Failing to stop them before Astarion is reduced to 1 HP results in him being kidnapped and sent to Cazador's palace. Once there, he is tortured by [Godey](https://bg3.wiki/wiki/Godey), who magically compels Astarion to obey Cazador. Although this requires a saving throw, even if failed, the tadpole within Astarion emits a psionic wave which disrupts the spell. Godey becomes hostile after failing to collar Astarion and must be defeated. The party can then regroup with Astarion in the kennels.
+Several of Astarion's fellow vampire spawn attempt to kidnap him after the party has entered the Lower City and is long resting. Failing to stop them before Astarion is reduced to 1 HP results in him being kidnapped and sent to Cazador's palace. Once there, he is tortured by [Godey](../creatures/godey.md), who magically compels Astarion to obey Cazador. Although this requires a saving throw, even if failed, the tadpole within Astarion emits a psionic wave which disrupts the spell. Godey becomes hostile after failing to collar Astarion and must be defeated. The party can then regroup with Astarion in the kennels.
 
 ### Cazador's Palace
 
-Although located in the [Upper City](https://bg3.wiki/wiki/Upper_City), Szarr Palace only can be accessed from the [Lower City](https://bg3.wiki/wiki/Lower_City) by climbing stairs in the Central Watch Tower at the Lower City Central Wall [Waypoint](https://bg3.wiki/wiki/Waypoint) at X: -53 Y: -64 or by [jumping](https://bg3.wiki/wiki/Jump) (or similar) from the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) to the palace's ramparts.
+Although located in the [Upper City](../locations/upper-city.md), Szarr Palace only can be accessed from the [Lower City](../locations/lower-city.md) by climbing stairs in the Central Watch Tower at the Lower City Central Wall [Waypoint](https://bg3.wiki/wiki/Waypoint) at X: -53 Y: -64 or by [jumping](../features/actions/jump.md) (or similar) from the roof of the [Devil's Fee](../locations/devils-fee.md) to the palace's ramparts.
 
-The party must walk north on the wall and can then enter Szarr Palace South Tower door. If [Astarion](https://bg3.wiki/wiki/Astarion) is in the party, he mentions the party can sneak inside through it.
+The party must walk north on the wall and can then enter Szarr Palace South Tower door. If [Astarion](../creatures/astarion.md) is in the party, he mentions the party can sneak inside through it.
 
-[Jaryd](https://bg3.wiki/wiki/Jaryd), [Reklan](https://bg3.wiki/wiki/Reklan), and [Merony](https://bg3.wiki/wiki/Merony) guard the top of the ladder in the South Tower. They are all [charmed](https://bg3.wiki/wiki/Charm_Person) and can be persuaded to let the party continue with [Intimidation](https://bg3.wiki/wiki/Intimidation) or [Deception](https://bg3.wiki/wiki/Deception) checks, with Astarion or [Rogues](https://bg3.wiki/wiki/Rogue) getting Advantage on the [Deception](https://bg3.wiki/wiki/Deception) check. Alternatively, casting [Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) on the guards cancels the charm effect and causes them to leave the area. If combat is initiated before or after Calm Emotions is cast, the guards become or remain hostile.[1] Characters who climb the ladder to where the guards stand are drawn into dialog unless invisible.
+[Jaryd](../creatures/jaryd.md), [Reklan](../creatures/reklan.md), and [Merony](../creatures/merony.md) guard the top of the ladder in the South Tower. They are all [charmed](../spells/level-1/charm-person.md) and can be persuaded to let the party continue with [Intimidation](../core-rules/skills/intimidation.md) or [Deception](../core-rules/skills/deception.md) checks, with Astarion or [Rogues](../classes/rogue.md) getting Advantage on the [Deception](../core-rules/skills/deception.md) check. Alternatively, casting [Calm Emotions](../spells/level-2/calm-emotions.md) on the guards cancels the charm effect and causes them to leave the area. If combat is initiated before or after Calm Emotions is cast, the guards become or remain hostile.[1] Characters who climb the ladder to where the guards stand are drawn into dialog unless invisible.
 
 If Astarion is present, choosing him to start the dialogue with the charmed guards results in them reacting peacefully to the party. They are astonished at seeing Astarion outside the palace on the cusp of the ceremony's beginning, and hurry him to participate.
 
-If spoken with, several [giant rats](https://bg3.wiki/wiki/Giant_Rat) in this room warn the party many others have entered, but were later found dead from the *"large hairy fangy ones"*.
+If spoken with, several [giant rats](../creatures/giant-rat.md) in this room warn the party many others have entered, but were later found dead from the *"large hairy fangy ones"*.
 
 The stairs lead to the door to the empty Upper Tower and the Szarr Palace ramparts. Upon approaching, the door unlocks on its own, which Astarion (if present) calls suspicious. The party can enter the palace proper through the Szarr Palace door.
 
@@ -118,11 +118,11 @@ The party must unlock the door to the ballroom to proceed further. The party can
 - [HISTORY] *Try to decipher the text on the door.* (DC 25)
 - [INVESTIGATION] *Examine the hollow in the door.* (DC 15)
 
-Passing these skill checks reveals that to enter the ballroom, the [Szarr Family Ring](https://bg3.wiki/wiki/Szarr_Family_Ring) and a passphrase (found in the [Kozakuran Dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary)) must be obtained.
+Passing these skill checks reveals that to enter the ballroom, the [Szarr Family Ring](../equipment/rings/szarr-family-ring.md) and a passphrase (found in the [Kozakuran Dictionary](../items/books/kozakuran-dictionary.md)) must be obtained.
 
 #### The Signet Ring
 
-[Vilhelm](https://bg3.wiki/wiki/Vilhelm) can be persuaded or deceived into revealing that Godey has the signet ring which unlocks the door. Godey is in the kennels in the lower floor, waiting in ambush at X: -1289 Y: 982, but a perception check reveals him and he can be called out. If Astarion is in the party, Godey asks what he has brought him:
+[Vilhelm](../creatures/vilhelm.md) can be persuaded or deceived into revealing that Godey has the signet ring which unlocks the door. Godey is in the kennels in the lower floor, waiting in ambush at X: -1289 Y: 982, but a perception check reveals him and he can be called out. If Astarion is in the party, Godey asks what he has brought him:
 
 [3]
 
@@ -145,7 +145,7 @@ Succeeding a check results in Godey relinquishing the ring. Otherwise, he become
 
 A note upstairs on the Chamberlain's desk at X: -1243 Y: 976 suggests that one of the spawn has misplaced the dictionary used to decipher the passphrases.
 
-The [Kozakuran Dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary), which is brimming with deadly necrotic magic, can be found on the lower floor in the guest room at X: -1299 Y: 967. Here, the the cursed corpse of [Victoria](https://bg3.wiki/wiki/Victoria) afflicts [Vitality Drain](https://bg3.wiki/wiki/Vitality_Drain) (4d6+4 [Necrotic](https://bg3.wiki/wiki/Necrotic) per turn) upon anyone entering, Casting [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) on Victoria's body ends her [Sapping Curse](https://bg3.wiki/wiki/Sapping_Curse) and makes the room safe. It is also possible to use an [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance) to mitigate the damage. Alternatively, the party can use [Jump](https://bg3.wiki/wiki/Jump) or [Fly](https://bg3.wiki/wiki/Fly_(class_action)) to bypass the hazard entirely.
+The [Kozakuran Dictionary](../items/books/kozakuran-dictionary.md), which is brimming with deadly necrotic magic, can be found on the lower floor in the guest room at X: -1299 Y: 967. Here, the the cursed corpse of [Victoria](../creatures/victoria.md) afflicts [Vitality Drain](../conditions/vitality-drain.md) (4d6+4 [Necrotic](../core-rules/damage-types/necrotic.md) per turn) upon anyone entering, Casting [Remove Curse](../spells/level-3/remove-curse.md) on Victoria's body ends her [Sapping Curse](../conditions/sapping-curse.md) and makes the room safe. It is also possible to use an [Elixir of Necrotic Resistance](../items/consumables/elixir-of-necrotic-resistance.md) to mitigate the damage. Alternatively, the party can use [Jump](../features/actions/jump.md) or [Fly](../features/actions/fly-class-action.md) to bypass the hazard entirely.
 
 The dictionary is in a mahogany wardrobe to the east of the bed. Reading the book reveals the phrase needed to enter the ballroom.
 
@@ -155,27 +155,27 @@ Once in the ballroom, a number of werewolves notice the party. They state no one
 
 ### Cazador's Dungeon
 
-After descending the elevator, a hallway to the west connects to Cazador's chambers. It contains the skull of Cazador's former master, [Vellioth](https://bg3.wiki/wiki/Vellioth), and by interacting with the skull and passing three DC 15 Wisdom checks, the party can gain more information about him. They also receive the [Black Mass Scroll](https://bg3.wiki/wiki/Black_Mass_Scroll), whether the checks are passed or not.
+After descending the elevator, a hallway to the west connects to Cazador's chambers. It contains the skull of Cazador's former master, [Vellioth](../creatures/vellioth.md), and by interacting with the skull and passing three DC 15 Wisdom checks, the party can gain more information about him. They also receive the [Black Mass Scroll](../items/books/black-mass-scroll.md), whether the checks are passed or not.
 
-To the north are several people in cages, all turned to vampire spawn, who call out to the party. If Astarion is present, one man recognizes him: [Sebastian](https://bg3.wiki/wiki/Sebastian), the first victim Astarion brought back to Cazador. Sebastian can be persuaded or deceived into revealing that only with [Cazador's staff](https://bg3.wiki/wiki/Woe) can the cages be unlocked. The cell across the way contains several Gur children turned to vampire spawn who can also be interacted with. If they are told that Ulma sent the party, they also share that the staff is the key to opening the cells.
+To the north are several people in cages, all turned to vampire spawn, who call out to the party. If Astarion is present, one man recognizes him: [Sebastian](../creatures/sebastian.md), the first victim Astarion brought back to Cazador. Sebastian can be persuaded or deceived into revealing that only with [Cazador's staff](../equipment/weapons/woe.md) can the cages be unlocked. The cell across the way contains several Gur children turned to vampire spawn who can also be interacted with. If they are told that Ulma sent the party, they also share that the staff is the key to opening the cells.
 
 #### A Special Weapon
 
-Within Cazador's dungeon, a lower level can be reached using [Feather Fall](https://bg3.wiki/wiki/Feather_Fall), [Misty Step](https://bg3.wiki/wiki/Misty_Step), or [Fly](https://bg3.wiki/wiki/Fly_(class_action)) to jump down the hallway to the northwest of the elevator. Alternatively, a button below the western room can be activated with a ranged weapon, causing a massive chandelier to begin travelling up and down: this can be used an an ersatz elevator to travel to and from the lower level.
+Within Cazador's dungeon, a lower level can be reached using [Feather Fall](../spells/level-1/feather-fall.md), [Misty Step](../spells/level-2/misty-step.md), or [Fly](../features/actions/fly-class-action.md) to jump down the hallway to the northwest of the elevator. Alternatively, a button below the western room can be activated with a ranged weapon, causing a massive chandelier to begin travelling up and down: this can be used an an ersatz elevator to travel to and from the lower level.
 
-On the lower level, the [Pelorsun Blade](https://bg3.wiki/wiki/Pelorsun_Blade) can be found in a room to the east, in a buried and trapped rosewood casket at X: -1926 Y: 853. This weapon deals radiant damage, which is highly effective against Cazador. Additionally, a locked (DC 30) crypt gate is here connecting to the [Lower City Sewers - Gloomy Ascent](https://bg3.wiki/wiki/Lower_City_Sewers). However, the dungeon cannot be reached from the sewers until the gate is unlocked from this side.
+On the lower level, the [Pelorsun Blade](../equipment/weapons/pelorsun-blade.md) can be found in a room to the east, in a buried and trapped rosewood casket at X: -1926 Y: 853. This weapon deals radiant damage, which is highly effective against Cazador. Additionally, a locked (DC 30) crypt gate is here connecting to the [Lower City Sewers - Gloomy Ascent](../locations/lower-city-sewers.md). However, the dungeon cannot be reached from the sewers until the gate is unlocked from this side.
 
 ### Confronting Cazador
 
-[Cazador](https://bg3.wiki/wiki/Cazador) is in the ritual chamber north of the prisoners' cells.
+[Cazador](../creatures/cazador-szarr.md) is in the ritual chamber north of the prisoners' cells.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) is in the active party, he concludes the dialogue by attacking Cazador in a rage, only to be trapped in a ritual circle ([Sacrificial Lamb](https://bg3.wiki/wiki/Sacrificial_Lamb)). If Astarion is not grouped with the rest of the active party and speaks with Cazador alone, he must pass a Constitution check or be imprisoned. Cazador then attacks, along with several bats, werewolves, and fallen Gur hunters. If imprisoned, Astarion can be rescued via the [Help](https://bg3.wiki/wiki/Help) action, allowing him to rejoin the fight, in which case Cazador and Astarion engage in additional repartee during the battle. If Astarion is not released in three turns, the ritual succeeds, and Cazador becomes a **Vampire Ascendant**.
+If [Astarion](../creatures/astarion.md) is in the active party, he concludes the dialogue by attacking Cazador in a rage, only to be trapped in a ritual circle ([Sacrificial Lamb](../conditions/sacrificial-lamb.md)). If Astarion is not grouped with the rest of the active party and speaks with Cazador alone, he must pass a Constitution check or be imprisoned. Cazador then attacks, along with several bats, werewolves, and fallen Gur hunters. If imprisoned, Astarion can be rescued via the [Help](../features/actions/help.md) action, allowing him to rejoin the fight, in which case Cazador and Astarion engage in additional repartee during the battle. If Astarion is not released in three turns, the ritual succeeds, and Cazador becomes a **Vampire Ascendant**.
 
 If Astarion is not in the party, then Cazador can be persuaded to allow the party to leave so they can return with Astarion, or they can start a fight with him without Astarion. If Astarion was never recruited, or if he was killed (such as staking him in camp), then he takes part in the ritual as a zombie.
 
 If Astarion is in the party, but kept well back out of sight (e.g. up at the top of the stairs), then the fight begins without Astarion. However, if Astarion attempts to join the fight later and Cazador is still alive, the battle is interrupted by the cut scene in which Cazador traps Astarion in the ritual.
 
-[This fight](https://bg3.wiki/wiki/Cazador/Combat) can be very challenging. Cazador is a high-level spellcaster and gains power from the ritual victims, inflicting high necrotic damage to nearby party members. However, his profound weakness is [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity_(condition)), which can be easily caused by casting [Daylight](https://bg3.wiki/wiki/Daylight) prior to the battle and then reapplying it in new locations as he tries to escape from the sun's rays. Protecting the party's Daylight caster with [Sanctuary](https://bg3.wiki/wiki/Sanctuary) can help keep the situation from getting out of control. On lower difficulty levels he can also be pushed off the platform to his death. However, unlike most enemies, he then returns to his coffin, where he can be looted or otherwise interacted with.
+[This fight](https://bg3.wiki/wiki/Cazador/Combat) can be very challenging. Cazador is a high-level spellcaster and gains power from the ritual victims, inflicting high necrotic damage to nearby party members. However, his profound weakness is [Sunlight Hypersensitivity](../conditions/sunlight-hypersensitivity-condition.md), which can be easily caused by casting [Daylight](../spells/level-3/daylight.md) prior to the battle and then reapplying it in new locations as he tries to escape from the sun's rays. Protecting the party's Daylight caster with [Sanctuary](../spells/level-1/sanctuary.md) can help keep the situation from getting out of control. On lower difficulty levels he can also be pushed off the platform to his death. However, unlike most enemies, he then returns to his coffin, where he can be looted or otherwise interacted with.
 
 ### Outcomes
 
@@ -183,13 +183,13 @@ Once Cazador is defeated, he returns to his coffin in an attempt to enter a heal
 
 #### Ending 1: Astarion completes the Rite of Profane Ascension
 
-If the party agree to assist Astarion (or if [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) [Shadowheart](https://bg3.wiki/wiki/Shadowheart) or [Minthara](https://bg3.wiki/wiki/Minthara) is present while the player character is unavailable), he completes the Rite of Profane Ascension by carving the runes into Cazador's back and sacrificing him, along with the six spawn compelled to directly participate, and the seven thousand imprisoned souls. Astarion becomes a [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant) and gains new powers, though this also arguably promotes the darker parts of his personality. When [Ulma](https://bg3.wiki/wiki/Ulma) and the Gur arrive, they find him responsible for the deaths of their children and seek to destroy him - although this encounter can theoretically be avoided by sneaking out through the lower level of the dungeon.
+If the party agree to assist Astarion (or if [Dark Justiciar](../races/dark-justiciar.md) [Shadowheart](../creatures/shadowheart.md) or [Minthara](../creatures/minthara.md) is present while the player character is unavailable), he completes the Rite of Profane Ascension by carving the runes into Cazador's back and sacrificing him, along with the six spawn compelled to directly participate, and the seven thousand imprisoned souls. Astarion becomes a [Vampire Ascendant](../features/passive/vampire-ascendant.md) and gains new powers, though this also arguably promotes the darker parts of his personality. When [Ulma](../creatures/ulma.md) and the Gur arrive, they find him responsible for the deaths of their children and seek to destroy him - although this encounter can theoretically be avoided by sneaking out through the lower level of the dungeon.
 
 #### Ending 2: Astarion is persuaded not to complete the Rite of Profane Ascension
 
 If Astarion is persuaded not to use the ritual, he kills Cazador without performing the Rite of Profane Ascension, and remains a vampire spawn for the rest of his days, albeit forever free of his former master.
 
-Astarion has the choice to kill the seven thousand victims, release them, or leave them in their cells. If the prisoners are freed, the other spawn lead them to live in the Underdark. Astarion sees killing the victims as mercy, as they never learned how to control their hunger. Freeing the vampire spawn grants the [Chained, Unfortunate Souls](https://bg3.wiki/wiki/Folk_Hero#Chained,_Unfortunate_Souls) to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background. If he decides to leave them, Astarion breaks Cazador's staff and says that he is done with this place and done with all of them, although breaking the staff renders it unavailable as a quest reward. Regardless of his choice, the Gur do not attack Astarion and see him as having redeemed himself. If any other vampire spawn are killed during the Cazador fight or no other Tadpoles companions are present, the ritual cannot be completed and Astarion kills Cazador without attempting to perform it, and moves onto the choice regarding the imprisoned spawn. The dialogue with the Gur and the other companions proceeds as if Astarion chose to give up on the ritual himself.
+Astarion has the choice to kill the seven thousand victims, release them, or leave them in their cells. If the prisoners are freed, the other spawn lead them to live in the Underdark. Astarion sees killing the victims as mercy, as they never learned how to control their hunger. Freeing the vampire spawn grants the [Chained, Unfortunate Souls](../backgrounds/folk-hero.md) to party members with the [Folk Hero](../backgrounds/folk-hero.md) background. If he decides to leave them, Astarion breaks Cazador's staff and says that he is done with this place and done with all of them, although breaking the staff renders it unavailable as a quest reward. Regardless of his choice, the Gur do not attack Astarion and see him as having redeemed himself. If any other vampire spawn are killed during the Cazador fight or no other Tadpoles companions are present, the ritual cannot be completed and Astarion kills Cazador without attempting to perform it, and moves onto the choice regarding the imprisoned spawn. The dialogue with the Gur and the other companions proceeds as if Astarion chose to give up on the ritual himself.
 
 #### Ending 3: Astarion is refused or cannot be persuaded to stop the rite
 
@@ -203,8 +203,8 @@ If Astarion is allowed to start the ritual, the party can interrupt him by killi
 
 The party must choose what to do with the staff upon Cazador's death:
 
-1. If they use it to free the prisoners, then there is an interaction with [Ulma](https://bg3.wiki/wiki/Ulma) on the way out regarding setting all the vampire spawn loose. The quest ends without the promise to come to the aid of the party.
-2. If they destroy the prisoners with the staff's dark magic, then there is an interaction with [Ulma](https://bg3.wiki/wiki/Ulma) on the way out with a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) for killing their children. The quest may end without the promise of their aid depending on the party's choices.
+1. If they use it to free the prisoners, then there is an interaction with [Ulma](../creatures/ulma.md) on the way out regarding setting all the vampire spawn loose. The quest ends without the promise to come to the aid of the party.
+2. If they destroy the prisoners with the staff's dark magic, then there is an interaction with [Ulma](../creatures/ulma.md) on the way out with a DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) for killing their children. The quest may end without the promise of their aid depending on the party's choices.
 3. If they destroy the staff so the vampiric prisoners can never escape, then the Gur are left to handle the children on their own and thank the party for one last chance to see them. The quest ends without the promise of their aid.
 
 In this scenario there is an option to let Astarion know Cazador is dead, in which case he becomes upset Cazador was killed without him and that the player character has cursed him to live as a vampire spawn forever.
@@ -213,19 +213,19 @@ In this scenario there is an option to let Astarion know Cazador is dead, in whi
 
 If Cazador is defeated:
 
-- [Rhapsody](https://bg3.wiki/wiki/Rhapsody) as loot from Cazador
-- [Woe](https://bg3.wiki/wiki/Woe) as loot or automatic reward[4]
+- [Rhapsody](../equipment/weapons/rhapsody.md) as loot from Cazador
+- [Woe](../equipment/weapons/woe.md) as loot or automatic reward[4]
 
 If Cazador is defeated and Astarion does not complete the Rite of Profane Ascension:
 
-- Aid of Ulma and the Gur for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- Aid of Ulma and the Gur for [Gather Your Allies](gather-your-allies-quest.md)
 
 If Cazador is defeated and Astarion completes the Rite of Profane Ascension:
 
-- Aid of Astarion's Servants of the Night for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
-- Astarion gains the passive feature [Vampire Ascendant](https://bg3.wiki/wiki/Vampire_Ascendant) which grants the actions [Ascendant Bite](https://bg3.wiki/wiki/Ascendant_Bite) and [Misty Escape](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant)), and an additional 1d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to weapon and unarmed attacks.
+- Aid of Astarion's Servants of the Night for [Gather Your Allies](gather-your-allies-quest.md).
+- Astarion gains the passive feature [Vampire Ascendant](../features/passive/vampire-ascendant.md) which grants the actions [Ascendant Bite](../features/actions/ascendant-bite.md) and [Misty Escape](../features/actions/misty-escape-vampire-ascendant.md), and an additional 1d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage to weapon and unarmed attacks.
 
-- Underneath the stairs leading down to Cazador's coffin, is a small nook with a pair of scrolls racks, a pressure plate trap and a scroll titled [Vampires before Vellioth](https://bg3.wiki/wiki/Vampires_before_Vellioth) which shows the line of Master Vampires in Baldur's Gate going back 880 years.
+- Underneath the stairs leading down to Cazador's coffin, is a small nook with a pair of scrolls racks, a pressure plate trap and a scroll titled [Vampires before Vellioth](../items/books/vampires-before-vellioth.md) which shows the line of Master Vampires in Baldur's Gate going back 880 years.
 
 ## Bugs
 

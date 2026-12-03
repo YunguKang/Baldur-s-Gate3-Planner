@@ -14,7 +14,7 @@ wiki_categories:
 
 # Return the Locket
 
-**Return the Locket** is a [quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be started by speaking with [Barth](https://bg3.wiki/wiki/Barth) or [Meli](https://bg3.wiki/wiki/Meli) at the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+**Return the Locket** is a [quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by speaking with [Barth](../creatures/barth.md) or [Meli](../creatures/meli.md) at the [Druid Grove](../locations/emerald-grove.md).
 
 ## Objectives
 
@@ -40,7 +40,7 @@ Quest Complete
 
 ## Walkthrough
 
-When the party first enters the [Hollow](https://bg3.wiki/wiki/Hollow), an event occurs with one of [Aradin's](https://bg3.wiki/wiki/Aradin_Beno) adventurers, [Barth](https://bg3.wiki/wiki/Barth), and a young tiefling child, [Meli](https://bg3.wiki/wiki/Meli). Upon approaching Barth at X: 168 Y: 544, Meli pickpockets him, stealing a [Brass Locket](https://bg3.wiki/wiki/Brass_Locket). Barth realizes he has been robbed and chases the child. If nothing is done, Barth eventually attacks Meli and is dragged away by guards.
+When the party first enters the [Hollow](../locations/the-hollow.md), an event occurs with one of [Aradin's](../creatures/aradin-beno.md) adventurers, [Barth](../creatures/barth.md), and a young tiefling child, [Meli](../creatures/meli.md). Upon approaching Barth at X: 168 Y: 544, Meli pickpockets him, stealing a [Brass Locket](../equipment/amulets/brass-locket.md). Barth realizes he has been robbed and chases the child. If nothing is done, Barth eventually attacks Meli and is dragged away by guards.
 
 The party can intervene by speaking with Barth or Meli. Meli continuously denies that he has the locket, while Barth insists it was him. The dialogue options change depending on whether or not Arabella is alive.
 
@@ -93,7 +93,7 @@ There are similar options as if Barth was sided with, however there is another o
 
 ### Doing nothing
 
-Alternatively, the party can opt to do nothing, which leads to an altercation where Barth slaps Meli, who then calls for [Ikaron](https://bg3.wiki/wiki/Ikaron).
+Alternatively, the party can opt to do nothing, which leads to an altercation where Barth slaps Meli, who then calls for [Ikaron](../creatures/ikaron.md).
 
 [1]
 
@@ -103,7 +103,7 @@ Alternatively, the party can opt to do nothing, which leads to an altercation wh
 
 ### Ikaron arrives
 
-If the party fails to intimidate Meli or does not get involved, [Ikaron](https://bg3.wiki/wiki/Ikaron) approaches. He asks what is going on; the party can either call Meli a thief, and convince the guard to side with Barth by passing a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), or side with Meli to let him get off free.
+If the party fails to intimidate Meli or does not get involved, [Ikaron](../creatures/ikaron.md) approaches. He asks what is going on; the party can either call Meli a thief, and convince the guard to side with Barth by passing a DC 15 [Persuasion](../core-rules/skills/persuasion.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), or side with Meli to let him get off free.
 
 Additionally, the a party member can pickpocket Meli before speaking to him, in which case a new dialogue option appears:
 
@@ -115,7 +115,7 @@ If this happens, Meli is suitably impressed and runs off; the locket can be retu
 
 ### Returning the locket to Barth
 
-Lastly, if Meli escapes, the locket is stored inside a thief's chest at the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout). Lockpicking the chest and stealing the locket back allows the party to return the locket to Barth. He then is grateful and also thanks party if they stopped him from slapping Meli because he lost his cool.
+Lastly, if Meli escapes, the locket is stored inside a thief's chest at the [Tiefling Hideout](../locations/tiefling-hideout.md). Lockpicking the chest and stealing the locket back allows the party to return the locket to Barth. He then is grateful and also thanks party if they stopped him from slapping Meli because he lost his cool.
 
 [2]
 
@@ -143,17 +143,17 @@ Lastly, if Meli escapes, the locket is stored inside a thief's chest at the [Tie
 
 Depending on the party's decision to side with Barth or Meli:
 
-- [Family Comes First](https://bg3.wiki/wiki/Urchin#Family_Comes_First) ([Urchin](https://bg3.wiki/wiki/Urchin) background) - if Meli was convinced to tell the truth about the amulet
-- [Protect Your Own](https://bg3.wiki/wiki/Urchin#Protect_Your_Own) ([Urchin](https://bg3.wiki/wiki/Urchin) background) - for protecting Meli
+- [Family Comes First](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) - if Meli was convinced to tell the truth about the amulet
+- [Protect Your Own](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) - for protecting Meli
 
 These two inspirations are mutually exclusive.
 
-The sheer finding out of Meli's thievery is one of the ways to set a necessary condition for obtaining the inspiration [Paying It Forward](https://bg3.wiki/wiki/Urchin#Paying_It_Forward), also for characters with [Urchin](https://bg3.wiki/wiki/Urchin) background, but only if Meli *was not* hurt by Barth.[3]
+The sheer finding out of Meli's thievery is one of the ways to set a necessary condition for obtaining the inspiration [Paying It Forward](../backgrounds/urchin.md), also for characters with [Urchin](../backgrounds/urchin.md) background, but only if Meli *was not* hurt by Barth.[3]
 
-Also, if a party member tells Barth they got the locket back, but does not give or sell it back, he becomes hostile. Defeating him is one of the ways to earn the inspiration [Blood Price](https://bg3.wiki/wiki/Criminal#Blood_Price) ([Criminal](https://bg3.wiki/wiki/Criminal) background).
+Also, if a party member tells Barth they got the locket back, but does not give or sell it back, he becomes hostile. Defeating him is one of the ways to earn the inspiration [Blood Price](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background).
 
 ## Notes and references
 
 1. ↑ 1.0 1.1 1.2 1.3 1.4 1.5 Dialogue file: [Act1/DEN/DEN_Thieflings_RobbedAdventurer](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Thieflings_RobbedAdventurer.html)
 2. ↑ Dialogue file: [Act1/DEN/DEN_Thieflings_Adventurer_Solo](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Thieflings_Adventurer_Solo.html)
-3. ↑ Other conditions are not allowing [Arabella](https://bg3.wiki/wiki/Arabella) and / or [Mirkon](https://bg3.wiki/wiki/Mirkon) die, and letting [Silfy](https://bg3.wiki/wiki/Silfy) go if the party catches her on robbing them.
+3. ↑ Other conditions are not allowing [Arabella](../creatures/arabella.md) and / or [Mirkon](../creatures/mirkon.md) die, and letting [Silfy](../creatures/silfy.md) go if the party catches her on robbing them.

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Help the Devilish Ox
 
-**Help the Devilish Ox** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Help the Devilish Ox** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with the [Strange Ox](../creatures/strange-ox.md) in [Rivington](../locations/rivington.md).
 
 ## Objectives
 
@@ -42,9 +42,9 @@ Quest Complete
 
 ## Walkthrough
 
-In order to receive this quest, the Strange Ox must have survived in both the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) and [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) and must not have been attacked by the party at Last Light Inn. There are also cutoff points for the quest: failed interactions with the Ox, crossing into the [Lower City](https://bg3.wiki/wiki/Lower_City), or progressing the main storyline too far – a recommendation would be to trigger this quest in the earliest stages of [Act Three](https://bg3.wiki/wiki/Act_Three).
+In order to receive this quest, the Strange Ox must have survived in both the [Druid Grove](../locations/emerald-grove.md) and [Last Light Inn](../locations/last-light-inn.md) and must not have been attacked by the party at Last Light Inn. There are also cutoff points for the quest: failed interactions with the Ox, crossing into the [Lower City](../locations/lower-city.md), or progressing the main storyline too far – a recommendation would be to trigger this quest in the earliest stages of [Act Three](acts/act-three.md).
 
-The Strange Ox can be found in [Rivington](https://bg3.wiki/wiki/Rivington), inside a stable near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) X: 41 Y: -143. A DC 15 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) indicates that the Ox is indeed the Strange Ox from past encounters. Using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) allows its quest to be undertaken. The Ox says that it is delighted to see the party. It then further elaborates that it is trying to get into the city proper. After this, the following options appear:
+The Strange Ox can be found in [Rivington](../locations/rivington.md), inside a stable near the [Requisitioned Barn](../locations/requisitioned-barn.md) X: 41 Y: -143. A DC 15 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) indicates that the Ox is indeed the Strange Ox from past encounters. Using [Speak with Animals](../spells/level-1/speak-with-animals.md) allows its quest to be undertaken. The Ox says that it is delighted to see the party. It then further elaborates that it is trying to get into the city proper. After this, the following options appear:
 
 [1]
 
@@ -55,7 +55,7 @@ The Strange Ox can be found in [Rivington](https://bg3.wiki/wiki/Rivington), ins
 
 ### Smuggle the ox
 
-If the dialogue option, *"I suppose so. What form will you take?"* is chosen, the Ox transforms into a [Strange Apple](https://bg3.wiki/wiki/Strange_Apple), which the party must pick up to complete the quest.*[See: Bugs]* This Strange Apple spawns on the ground, making it easy to miss. Forgetting the apple causes the quest to fail upon entering the [Lower City](https://bg3.wiki/wiki/Lower_City), and losing out on its possible reward. The journal reads, *"We decided not to bring the strange creature into the city,"* even though the party can go back, retrieve the apple, and bring it there; the quest remains uncompleted. If properly brought to the Lower City upon entering for the first time, the Ox declares, *"Oh-ho! Thank you for the lift, my friend. Thank you very much indeed. Ta-ta!"* The quest then ends, and it disappears, leaving behind the [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring) and a [Slightly Slimy Note](https://bg3.wiki/wiki/Slightly_Slimy_Note).
+If the dialogue option, *"I suppose so. What form will you take?"* is chosen, the Ox transforms into a [Strange Apple](../items/other/strange-apple.md), which the party must pick up to complete the quest.*[See: Bugs]* This Strange Apple spawns on the ground, making it easy to miss. Forgetting the apple causes the quest to fail upon entering the [Lower City](../locations/lower-city.md), and losing out on its possible reward. The journal reads, *"We decided not to bring the strange creature into the city,"* even though the party can go back, retrieve the apple, and bring it there; the quest remains uncompleted. If properly brought to the Lower City upon entering for the first time, the Ox declares, *"Oh-ho! Thank you for the lift, my friend. Thank you very much indeed. Ta-ta!"* The quest then ends, and it disappears, leaving behind the [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md) and a [Slightly Slimy Note](../items/books/slightly-slimy-note.md).
 
 ### Attack the strange creature
 
@@ -67,19 +67,19 @@ If the dialogue option, *"Not until you tell me exactly what you are,"* is chose
 - Fine. I'll help you. Let us leave it at that.
 - Then you go your way, and I'll go mine.
 
-If the dialogue option, *"I assure you I do. Tell me what you really are, or I'll strike you down myself,"* is chosen, the Ox transforms into a level 9 [ooze](https://bg3.wiki/wiki/Ooze) and attacks.
+If the dialogue option, *"I assure you I do. Tell me what you really are, or I'll strike you down myself,"* is chosen, the Ox transforms into a level 9 [ooze](../creatures/ooze.md) and attacks.
 
 If the quest was accepted, the party can still attack the Strange Apple, causing the Ox to reveal its true form and begin combat. This can be done even after the quest has failed.
 
-Once defeated (200 xp), it drops the [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity), the [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring), and two random high-quality gems (e.g., [Diamond](https://bg3.wiki/wiki/Diamond) and [Jade](https://bg3.wiki/wiki/Jade)).
+Once defeated (200 xp), it drops the [Hat of Fire Acuity](../equipment/headwear/hat-of-fire-acuity.md), the [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md), and two random high-quality gems (e.g., [Diamond](../items/other/diamond.md) and [Jade](../items/other/jade.md)).
 
 ## Quest rewards
 
 If smuggling the Strange Ox and safely delivering it to the Lower City:
 
-- [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring) – if the ring was obtained earlier, the Ox leaves a random potion of moderate value in place of the ring.*[See: Bugs]*
-- The Strange Ox also becomes an ally as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) and can be summoned with [An Apple a Day](https://bg3.wiki/wiki/An_Apple_a_Day) during the final battle against [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain).
-- Because the Strange Ox remains alive, the party cannot receive the [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity).
+- [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md) – if the ring was obtained earlier, the Ox leaves a random potion of moderate value in place of the ring.*[See: Bugs]*
+- The Strange Ox also becomes an ally as part of [Gather Your Allies](gather-your-allies-quest.md) and can be summoned with [An Apple a Day](../features/actions/an-apple-a-day.md) during the final battle against [The Netherbrain](../creatures/the-netherbrain.md).
+- Because the Strange Ox remains alive, the party cannot receive the [Hat of Fire Acuity](../equipment/headwear/hat-of-fire-acuity.md).
 
 ## Bugs
 

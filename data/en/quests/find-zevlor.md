@@ -13,7 +13,7 @@ wiki_categories:
 
 # Find Zevlor
 
-**Find Zevlor** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3. It can be started by speaking with the tieflings at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+**Find Zevlor** is a [Quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with the tieflings at the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Objectives
 
@@ -45,20 +45,20 @@ Quest Complete
 
 ## Walkthrough
 
-This quest appears only for those who completed [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) with the tiefling refugees and the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) protected.
+This quest appears only for those who completed [Save the Refugees](save-the-refugees.md) with the tiefling refugees and the [Druid Grove](../locations/emerald-grove.md) protected.
 
 ### Speaking with the Tieflings
 
-The party learns about the fate of the refugees by speaking to the survivors at Last Light Inn or by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on the corpse of [Locke](https://bg3.wiki/wiki/Locke) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing). Locke's corpse claims that [Zevlor](https://bg3.wiki/wiki/Zevlor) betrayed the tieflings and they had to run away. Speaking with [Arabella](https://bg3.wiki/wiki/Arabella) as part of [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents) can elaborate on this a little more.
+The party learns about the fate of the refugees by speaking to the survivors at Last Light Inn or by using [Speak with Dead](../spells/level-3/speak-with-dead.md) on the corpse of [Locke](../creatures/locke.md) in the [House of Healing](../locations/house-of-healing.md). Locke's corpse claims that [Zevlor](../creatures/zevlor.md) betrayed the tieflings and they had to run away. Speaking with [Arabella](../creatures/arabella.md) as part of [Find Arabella's Parents](find-arabellas-parents.md) can elaborate on this a little more.
 
 ### Finding Zevlor
 
-Zevlor cannot be found until after [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic) / [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) is resolved and the party has left [Shadowfell](https://bg3.wiki/wiki/Shadowfell). This occurs towards the end of Act Two. If the party explores [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) or [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), there is seemingly no trace of Zevlor and he isn't with the other tiefling prisoners. Within the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), the remains of tiefling caravan can be found, where Zevlor attempted to force a surrender.
+Zevlor cannot be found until after [Find Ketheric Thorm's Relic](find-ketheric-thorms-relic.md) / [Find the Nightsong](find-the-nightsong.md) is resolved and the party has left [Shadowfell](../locations/shadowfell.md). This occurs towards the end of Act Two. If the party explores [Moonrise Towers](../locations/moonrise-towers.md) or [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), there is seemingly no trace of Zevlor and he isn't with the other tiefling prisoners. Within the [Ruined Battlefield](../locations/ruined-battlefield.md), the remains of tiefling caravan can be found, where Zevlor attempted to force a surrender.
 
-Zevlor can be found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in the Tadpoling Centre, where he is trapped inside a Mind Flayer Pod X: 694 Y: 14. The Neural Apparatus to open the pods, including Zevlor's, is located to the northeast of the room X: 689 Y: 17. The party has the option to either open the pods, purge them, or leave them alone.
+Zevlor can be found in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in the Tadpoling Centre, where he is trapped inside a Mind Flayer Pod X: 694 Y: 14. The Neural Apparatus to open the pods, including Zevlor's, is located to the northeast of the room X: 689 Y: 17. The party has the option to either open the pods, purge them, or leave them alone.
 
-If the pods are purged, everyone dies, both the transformed mindflayers and those not infected yet. If the pods are opened, a battle begins between four [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and six [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer). The party is joined by the uninfected, including Zevlor. After the battle, if Zevlor survives, he explains that he was called to by The Absolute and enthralled by it, as it offered him the return of his Paladin status. He feels immense regret and promises to lead the other survivors to safety, completing the quest.
+If the pods are purged, everyone dies, both the transformed mindflayers and those not infected yet. If the pods are opened, a battle begins between four [Mind Flayers](../creatures/mind-flayer-creature.md) and six [Intellect Devourers](../creatures/intellect-devourer.md). The party is joined by the uninfected, including Zevlor. After the battle, if Zevlor survives, he explains that he was called to by The Absolute and enthralled by it, as it offered him the return of his Paladin status. He feels immense regret and promises to lead the other survivors to safety, completing the quest.
 
 ## Quest Rewards
 
-- Zevlor and a Hellrider Squad as an ally for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
+- Zevlor and a Hellrider Squad as an ally for [Gather Your Allies](gather-your-allies-quest.md)

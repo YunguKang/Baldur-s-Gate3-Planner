@@ -13,7 +13,7 @@ wiki_categories:
 
 # Deal with the Gnomes
 
-**Deal with the Gnomes** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Manip Falcäo](https://bg3.wiki/wiki/Falc%C3%A4o) in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Deal with the Gnomes** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Manip Falcäo](../creatures/falcao.md) in [Rivington](../locations/rivington.md).
 
 ## Objectives
 
@@ -43,21 +43,21 @@ Quest Complete
 
 ## Walkthrough
 
-[Manip Falcäo](https://bg3.wiki/wiki/Falc%C3%A4o) can be found at the South Span Checkpoint. The quest is triggered on approaching the checkpoint, answering the [Flaming Fists'](https://bg3.wiki/wiki/Flaming_Fist) questions and being scanned by the Steel Watcher. As the party is about to be arrested as enemies of the Absolute, a group of rebel gnomes pop up and use a Sunflash grenade to disable the machine. The Flaming Fists at the checkpoint give chase, including Manip Falcäo. Immediately after the attack, he can be found on the side of the checkpoint, unable to chase after the gnomes. Otherwise, if the party wait too long, he moves inside one of the buildings near the checkpoint at X: (-11 Y: 53.
+[Manip Falcäo](../creatures/falcao.md) can be found at the South Span Checkpoint. The quest is triggered on approaching the checkpoint, answering the [Flaming Fists'](../lore/flaming-fist.md) questions and being scanned by the Steel Watcher. As the party is about to be arrested as enemies of the Absolute, a group of rebel gnomes pop up and use a Sunflash grenade to disable the machine. The Flaming Fists at the checkpoint give chase, including Manip Falcäo. Immediately after the attack, he can be found on the side of the checkpoint, unable to chase after the gnomes. Otherwise, if the party wait too long, he moves inside one of the buildings near the checkpoint at X: (-11 Y: 53.
 
-Falcäo states that the gnomes have been a scourge upon his checkpoint, causing panic, and request that a brave adventurer cut them down. The Fists are unavailable to do the task, as they are busy guarding the gates for [Enver Gortash's](https://bg3.wiki/wiki/Enver_Gortash) coronation. Thus, he seeks out the party to do the deed.
+Falcäo states that the gnomes have been a scourge upon his checkpoint, causing panic, and request that a brave adventurer cut them down. The Fists are unavailable to do the task, as they are busy guarding the gates for [Enver Gortash's](../creatures/enver-gortash.md) coronation. Thus, he seeks out the party to do the deed.
 
 The gnome hideout can be accessed by climbing down a set of vines at X: (38 Y: 26. Climbing down starts a survival check which, if passed, shows a set of footprints leading to a cave.
 
-After the hideout is found, the party can speak to the gnome leader, [Wulbren](https://bg3.wiki/wiki/Wulbren), before cutting him down. If "The Fists sent me to crush your resistence. Time to die." is chosen, then the entire hideout becomes hostile. Or, the party can attack Wulbren without any talking. Killing him and looting his body grants the item [Wulbren's Head](https://bg3.wiki/wiki/Wulbren%27s_Head). The rest of the gnomes do not need to be killed to complete the quest.
+After the hideout is found, the party can speak to the gnome leader, [Wulbren](../creatures/wulbren-bongle.md), before cutting him down. If "The Fists sent me to crush your resistence. Time to die." is chosen, then the entire hideout becomes hostile. Or, the party can attack Wulbren without any talking. Killing him and looting his body grants the item [Wulbren's Head](../items/other/wulbrens-head.md). The rest of the gnomes do not need to be killed to complete the quest.
 
 When the party return to Manip Falcäo, he thanks them for destroying the gnome leadership and tells them to keep their noses clean, lest they suffer the same fate.
 
 ## Quest rewards
 
 - 800 Gold
-- [Buyable Loyalty](https://bg3.wiki/wiki/Criminal#Buyable_Loyalty) ([Criminal](https://bg3.wiki/wiki/Criminal) backgrounds)
-- [Removing Chaotic Actors](https://bg3.wiki/wiki/Soldier#Removing_Chaotic_Actors) ([Soldier](https://bg3.wiki/wiki/Soldier) backgrounds)
+- [Buyable Loyalty](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) backgrounds)
+- [Removing Chaotic Actors](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) backgrounds)
 
 ## Companion approval
 
@@ -75,8 +75,8 @@ Rejecting the quest:
 
 ## Notes
 
-- If this quest is completed, [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands) also autocompletes, as Wulbren's desire for revenge dies with him.
+- If this quest is completed, [Avenge the Ironhands](avenge-the-ironhands.md) also autocompletes, as Wulbren's desire for revenge dies with him.
 
 ## Bugs
 
-- If Wulbren is killed or exiled by [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) outside the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) as part of [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) quest, his head cannot be looted making this quest impossible to complete.
+- If Wulbren is killed or exiled by [Barcus Wroot](../creatures/barcus-wroot.md) outside the [Steel Watch Foundry](../locations/steel-watch-foundry.md) as part of [Disable the Steel Watch](disable-the-steel-watch.md) quest, his head cannot be looted making this quest impossible to complete.

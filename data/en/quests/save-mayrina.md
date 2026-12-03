@@ -14,7 +14,7 @@ wiki_categories:
 
 # Save Mayrina
 
-**Save Mayrina** is a [Quest](quests.md) in [Act One](acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). The quest is acquired by running into an argument between [Auntie Ethel](../creatures/auntie-ethel.md) and [Mayrina's](https://bg3.wiki/wiki/Mayrina) brothers - [Johl](https://bg3.wiki/wiki/Johl) and [Demir](https://bg3.wiki/wiki/Demir), south of the [Blighted Village](../meta/blighted-village.md).
+**Save Mayrina** is a [Quest](quests.md) in [Act One](acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). The quest is acquired by running into an argument between [Auntie Ethel](../creatures/auntie-ethel.md) and [Mayrina's](../creatures/mayrina.md) brothers - [Johl](../creatures/johl.md) and [Demir](../creatures/demir.md), south of the [Blighted Village](../meta/blighted-village.md).
 
 ## Objectives
 
@@ -82,7 +82,7 @@ Quest Complete
 
 ### Confrontation with Mayrina's brothers
 
-Ethel can later be encountered again, southwest of the [Blighted Village](../meta/blighted-village.md) at X: 45 Y: 313, just after entering the Sunlit Wetlands. Here, [Johl](https://bg3.wiki/wiki/Johl) and [Demir](https://bg3.wiki/wiki/Demir) are accusing her of kidnapping their sister, Mayrina. During this confrontation, the party can choose to side with Ethel, side with the brothers, or refuse to get involved.
+Ethel can later be encountered again, southwest of the [Blighted Village](../meta/blighted-village.md) at X: 45 Y: 313, just after entering the Sunlit Wetlands. Here, [Johl](../creatures/johl.md) and [Demir](../creatures/demir.md) are accusing her of kidnapping their sister, Mayrina. During this confrontation, the party can choose to side with Ethel, side with the brothers, or refuse to get involved.
 
 If the party sides with Ethel to protect her from the brothers, a fight is initiated in which Ethel remains passive. After the party defeats the brothers, Ethel asks them to come to her teahouse so she can thank them properly. When taking this option, the brothers can be knocked out with non-lethal attacks instead of killed, which is the only way to canonically save their lives in the game.[1]
 
@@ -105,7 +105,7 @@ Ethel reproaches the party, saying they were supposed to rush to her defense. Sh
 
 ### Ethel's teahouse
 
-Auntie Ethel's house is at X: -47 Y: 266 in the southwestern area of the Sunlit Wetlands/Putrid Bog. She greets the party and, regardless of if she was told previously or not, states she is well aware of the tadpoles in their heads. In the teahouse, Auntie Ethel berates a young woman, revealed to be [Mayrina](https://bg3.wiki/wiki/Mayrina), for not finishing her pie. If Ethel is not yet hostile, the party can initiate [Get Help from Auntie Ethel](https://bg3.wiki/wiki/Get_Help_from_Auntie_Ethel). Regardless of the conversation choices, Ethel transports Mayrina further into her lair, done with her complaints about being full.
+Auntie Ethel's house is at X: -47 Y: 266 in the southwestern area of the Sunlit Wetlands/Putrid Bog. She greets the party and, regardless of if she was told previously or not, states she is well aware of the tadpoles in their heads. In the teahouse, Auntie Ethel berates a young woman, revealed to be [Mayrina](../creatures/mayrina.md), for not finishing her pie. If Ethel is not yet hostile, the party can initiate [Get Help from Auntie Ethel](get-help-from-auntie-ethel.md). Regardless of the conversation choices, Ethel transports Mayrina further into her lair, done with her complaints about being full.
 
 #### Overgrown Tunnel
 
@@ -128,7 +128,7 @@ An Arcana check reveals that the door is an illusion and can simply be walked th
 - [OATH OF THE ANCIENTS] [PERSUASION] The hag is perversion of nature, and I am sworn to strike her down - you have nothing to fear from me. (DC 10)
 - [OATH OF THE CROWN] [PERSUASION] Open for me, and the hag will pay for her crimes. You have my word. (DC 10)
 
-Through the door are four thralls of Ethel: [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)), [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(Overgrown_Tunnel)), [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror_(Overgrown_Tunnel)), and [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel)). They become hostile upon detecting the party.[5]
+Through the door are four thralls of Ethel: [Mask of Regret](../creatures/mask-of-regret-overgrown-tunnel.md), [Mask of Servitude](../creatures/mask-of-servitude-overgrown-tunnel.md), [Mask of Terror](../creatures/mask-of-terror-overgrown-tunnel.md), and [Mask of Vengeance](../creatures/mask-of-vengeance-overgrown-tunnel.md). They become hostile upon detecting the party.[5]
 
 On the table next to the door are [Whispering Masks](../equipment/headwear/whispering-mask.md). If a party member wears one, a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) is made every turn. If failed, they become a Hag's Pawn (controlled by Auntie Ethel) and attack the party; if all party members equip the masks, a Game Over screen appears. The negative effects of the masks can be prevented by casting [Protection from Evil and Good](../spells/level-1/protection-from-evil-and-good.md) before equipping one. Only one party member needs to wear a mask to let the full party pass through the door. The masks also prevent the hag thralls from becoming hostile towards character(s) wearing them; any others need to sneak past to avoid confrontation.
 
@@ -136,7 +136,7 @@ Past the Hag's thralls is a waterfall and a winding path filled with noxious fum
 
 ### Facing Ethel
 
-Once reaching the bottom of the path, [Mayrina](https://bg3.wiki/wiki/Mayrina) can be seen in a cage. On proceeding further Ethel appears and a fight starts.[6][7]
+Once reaching the bottom of the path, [Mayrina](../creatures/mayrina.md) can be seen in a cage. On proceeding further Ethel appears and a fight starts.[6][7]
 
 During the fight Ethel attemps to destroy the cage with fire. If the cage is destroyed by fire or other means, Mayrina dies. The spell [Create Water](../spells/level-1/create-water.md) or a thrown container of water puts out the fire, as well as a simple [Ray of Frost](../spells/level-0/ray-of-frost.md) cantrip or [Arrow of Ice](../items/consumables/arrow-of-ice.md). Regardless of how much damage was done to her upstairs, Ethel starts at full health and, at the start of her turn, summons illusory copies of herself. These copies have all of her regular spells and abilities but are destroyed after taking any damage. The real Ethel keeps her place in the initiative order, and can be distinguished by this. If they are alive and conscious, Ethel also summons the masked victims from the Overgrown Tunnel and sets them on the party.
 
@@ -188,14 +188,14 @@ Sparing Ethel is considered as oath breaking for [Oath of the Ancients](../class
 
 ### After dealing with Ethel
 
-The Acrid Workshop area here has some treasure, some writings that provide more context and background information, and a Mushroom Circle which can be used to teleport the party back outside to the back of the house. Behind the teahouse is the body of Mayrina's husband, [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) at X: -69 Y: 224. The wand [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce), found in the Workshop, can be used to raise Connor as a zombie.[12] The party can choose whether to give the wand to Mayrina to take her ex-husband with her or keep it for themselves. If kept, it changes to [Second Marriage](https://bg3.wiki/wiki/Second_Marriage) and can be used at any time to summon Connor as a zombie follower.
+The Acrid Workshop area here has some treasure, some writings that provide more context and background information, and a Mushroom Circle which can be used to teleport the party back outside to the back of the house. Behind the teahouse is the body of Mayrina's husband, [Connor Vinderblad](../creatures/connor-vinderblad.md) at X: -69 Y: 224. The wand [Bitter Divorce](../items/other/bitter-divorce.md), found in the Workshop, can be used to raise Connor as a zombie.[12] The party can choose whether to give the wand to Mayrina to take her ex-husband with her or keep it for themselves. If kept, it changes to [Second Marriage](../items/other/second-marriage.md) and can be used at any time to summon Connor as a zombie follower.
 
-Giving Mayrina [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce) to raise Connor from the dead results in approval: +1 +1 +1
+Giving Mayrina [Bitter Divorce](../items/other/bitter-divorce.md) to raise Connor from the dead results in approval: +1 +1 +1
 
 ## Quest rewards
 
 - [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md) if a deal is made with Ethel.
-- [Second Marriage](https://bg3.wiki/wiki/Second_Marriage) if the party choose to keep the wand.
+- [Second Marriage](../items/other/second-marriage.md) if the party choose to keep the wand.
 - [Staff of Crones](../equipment/weapons/staff-of-crones.md)
 
 ## Notes and references
@@ -204,11 +204,11 @@ Giving Mayrina [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce) to raise C
 2. ↑ 2.0 2.1 Dialogue file: [Act1/Swamp/HAG_HagAmbush_Brothers_Recruitment](https://dialog.moxifer.com/dialog/Act1/Swamp/HAG_HagAmbush_Brothers_Recruitment.html)
 3. ↑ If their bodies aren't found for any reason, Ethel may claim that she sent the brothers off to "Sutton Farm," north of Baldur's Gate. However, internal voice acting notes in the game's dialogue files reveal that this is a lie, and she has in fact killed them.
 4. ↑ Dialogue file: [Act1/HagLair/HAG_HagLair_TalkingDoor](https://dialog.moxifer.com/dialog/Act1/HagLair/HAG_HagLair_TalkingDoor.html)
-5. ↑ Non-lethal damage can be used to knock out the Hag's thralls and save them. On returning to them after Ethel is defeated, they have regained consciousness, and the [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)) has regained her sanity, though the others have not. She can later appear as part of [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors) in [Act Three](acts/act-three.md).
+5. ↑ Non-lethal damage can be used to knock out the Hag's thralls and save them. On returning to them after Ethel is defeated, they have regained consciousness, and the [Mask of Regret](../creatures/mask-of-regret-overgrown-tunnel.md) has regained her sanity, though the others have not. She can later appear as part of [Help the Hag Survivors](help-the-hag-survivors.md) in [Act Three](acts/act-three.md).
 6. ↑ It is possible to spawn the Hag without entering combat immediately by [flying](../disambiguation/fly.md) or [teleporting](../spells/level-2/misty-step.md) to the orb, using it to lower the cage and releasing Mayrina, then talking to Mayrina to make the Hag appear. The party can hide and sneak down the right path and, when they get close to the orb, jump to it to avoid alerting Ethel as well. Ethel's red cone of sight can be seen whilst hiding even when she herself is invisible; all hiding or invisible creatures in the game have red cones of sight, making it very easy to determine their location.
 7. ↑ It is possible to avoid the fight by staying on the path to the right. The party can enter the last chamber and even leave via the Mushroom Circle (and take a Long Rest outside). After that the party can return, and run up to the cage to trigger the fight with Ethel.
 8. ↑ Using non-lethal damage on the Hag knocks her out and bypasses the surrender cutscene.
 9. ↑ 9.0 9.1 9.2 9.3 Dialogue file: [Act1/HagLair/HAG_HagLair_HagBegsForMercy](https://dialog.moxifer.com/dialog/Act1/HagLair/HAG_HagLair_HagBegsForMercy.html)
 10. ↑ One way to manipulate which party member she talks with is to cast silence on her, and have all but the party member chosen to talk with her gathered within the silence bubble. This forces her to leave the silence bubble in order for her to talk and also forces her to speak with the only party member who is not currently silenced. It is recommended to use Karlach (or a high charisma [Barbarian](../classes/barbarian.md)) for this check, as she has high intimidation and a Dopt unique to barbarian that gives her advantage on the check.[*verify*]
-11. ↑ It is possible to get Auntie Ethel's Hair, free Mayrina, and kill Ethel in the same encounter, but this is difficult to achieve and could be considered an exploit. Before combat, one party member must be positioned out of sight and hide. They must remain disengaged from combat throughout the fight. When the bargaining dialogue triggers, the hidden party member must be brought close, but still out of the Hag's line of sight. Then the conversation choices from the **"Free Mayrina *and* keep the Hag's Hair both"** section must be made to secure both the Hair and Mayrina's freedom. However, the dialogue must not be ended. If the hidden party member is chosen while the conversation is still active, a prompt appears to choose which ability score the Hair increases. After the selection, with the Hair now in the party's inventory, Ethel can be killed by the hidden party member before the dialogue concludes. After Ethel is dead, [Efrin](https://bg3.wiki/wiki/Efrin_Hammerborn) and [Lorin](https://bg3.wiki/wiki/Lorin) can be spoken with and leave safely. If [Mask of Regret (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel)) was knocked out rather than killed, a conversation with her becomes available after a long rest.
+11. ↑ It is possible to get Auntie Ethel's Hair, free Mayrina, and kill Ethel in the same encounter, but this is difficult to achieve and could be considered an exploit. Before combat, one party member must be positioned out of sight and hide. They must remain disengaged from combat throughout the fight. When the bargaining dialogue triggers, the hidden party member must be brought close, but still out of the Hag's line of sight. Then the conversation choices from the **"Free Mayrina *and* keep the Hag's Hair both"** section must be made to secure both the Hair and Mayrina's freedom. However, the dialogue must not be ended. If the hidden party member is chosen while the conversation is still active, a prompt appears to choose which ability score the Hair increases. After the selection, with the Hair now in the party's inventory, Ethel can be killed by the hidden party member before the dialogue concludes. After Ethel is dead, [Efrin](../creatures/efrin-hammerborn.md) and [Lorin](../creatures/lorin.md) can be spoken with and leave safely. If [Mask of Regret (Overgrown Tunnel)](../creatures/mask-of-regret-overgrown-tunnel.md) was knocked out rather than killed, a conversation with her becomes available after a long rest.
 12. ↑ Using the wand Bitter Divorce to raise Connor triggers Oath Breaking for Oath of the Ancients Paladins.

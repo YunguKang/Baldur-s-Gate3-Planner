@@ -14,7 +14,7 @@ wiki_categories:
 
 # Help the Spirit of the Amulet
 
-**Help the Spirit of the Amulet** is a [Quest](quests.md) acquired in [Act One](acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It can be started in [Grymforge](../locations/grymforge.md), by reading the [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal) or by picking up the [Sentient Amulet](../disambiguation/sentient-amulet.md). It cannot be completed until [Act Three](acts/act-three.md) of the game.
+**Help the Spirit of the Amulet** is a [Quest](quests.md) acquired in [Act One](acts/act-one.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md). It can be started in [Grymforge](../locations/grymforge.md), by reading the [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md) or by picking up the [Sentient Amulet](../disambiguation/sentient-amulet.md). It cannot be completed until [Act Three](acts/act-three.md) of the game.
 
 ## Objectives
 
@@ -52,17 +52,17 @@ Quest Complete
 
 #### The Grymforge
 
-Within [Grymforge](../locations/grymforge.md), the party can find a skeleton of a Dark Justiciar at X: -654 Y: 424, which contains a [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal). The Journal's entry mentions a cursed amulet that provided great power but also caused the wearer to laugh uncontrollably. The Justiciar wrote that he threw the amulet into the lava. Reading the journal starts the quest to track the precious magical item down.
+Within [Grymforge](../locations/grymforge.md), the party can find a skeleton of a Dark Justiciar at X: -654 Y: 424, which contains a [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md). The Journal's entry mentions a cursed amulet that provided great power but also caused the wearer to laugh uncontrollably. The Justiciar wrote that he threw the amulet into the lava. Reading the journal starts the quest to track the precious magical item down.
 
 #### The Adamantine Forge
 
-To find the amulet, the party must reach the [Adamantine Forge](../locations/adamantine-forge-location.md) itself. There, from the forge platform in its upper position, the party can jump to reach the side cave half-full of molten lava at X: -570 Y: 229. The lava here is unlike all other places; upon approach it is boiling and bursting, popping bubbles that leave [Fire](../core-rules/surfaces/fire-surface.md) behind. Successful passive checks (DC 10 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md), DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md)) allow the observer to understand the reason for this phenomena: a [Lava Elemental (creature)](https://bg3.wiki/wiki/Lava_Elemental_(creature)) is wandering around the cave.
+To find the amulet, the party must reach the [Adamantine Forge](../locations/adamantine-forge-location.md) itself. There, from the forge platform in its upper position, the party can jump to reach the side cave half-full of molten lava at X: -570 Y: 229. The lava here is unlike all other places; upon approach it is boiling and bursting, popping bubbles that leave [Fire](../core-rules/surfaces/fire-surface.md) behind. Successful passive checks (DC 10 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md), DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md)) allow the observer to understand the reason for this phenomena: a [Lava Elemental (creature)](../creatures/lava-elemental-creature.md) is wandering around the cave.
 
 The elemental itself is aggressive and attacks on sight. Defeating it makes the way to the amulet much easier because the boiling, bursting, and popping bubbles which leave Fire surfaces behind stop after its death. However, fighting it might be troublesome, because it restores full health each turn while it is standing in lava. Spells like [Bone Chill](../spells/level-0/bone-chill.md) may prove be useful.
 
-In the middle of the cave is a rocky "island", where a locked Adamantine chest stands, inside which is the [Sentient Amulet](../equipment/amulets/sentient-amulet-rare.md), along with small amount of gold, a random gem and two Uncommon elixirs (see below).[1] The chest can be opened with the [Adamantine Key](https://bg3.wiki/wiki/Adamantine_Key) found on a skeleton on the sides of the lava lake at X: -619 Y: 244 or lockpicked (DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)).
+In the middle of the cave is a rocky "island", where a locked Adamantine chest stands, inside which is the [Sentient Amulet](../equipment/amulets/sentient-amulet-rare.md), along with small amount of gold, a random gem and two Uncommon elixirs (see below).[1] The chest can be opened with the [Adamantine Key](../items/other/adamantine-key.md) found on a skeleton on the sides of the lava lake at X: -619 Y: 244 or lockpicked (DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)).
 
-If the [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal) was not found before, the quest is triggered by picking up the amulet.
+If the [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md) was not found before, the quest is triggered by picking up the amulet.
 
 Once the amulet is picked up, the interacting party member feels the urge to laugh, which can be resisted:
 
@@ -102,7 +102,7 @@ The quest cannot be ultimately resolved until near the beginning of [Act Three](
 
 The [Open Hand Temple](../locations/open-hand-temple.md) where Shirra Clarwen worships is in [Rivington](../locations/rivington.md) at X: -19 Y: -5, north of the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
-Once inside the Open Hand Temple, the party can encounter its second-in-charge [Sister Yannis](../creatures/yannis.md) at X: -44 Y: -6 having an argument with Investigator [Valeria](https://bg3.wiki/wiki/Valeria). They are discussing the recent murder of [Father Lorgan](https://bg3.wiki/wiki/Lorgan), which Valeria is charged with investigating. After they finish their conversation, Valeria leaves, and the party can speak to Yannis about the murder. Through the dialogue, there is an option to ask the Ilmaterian where to find Shirra Clarwen; Yannis then explains that Shirra passed away last year and was buried in the temple crypt.
+Once inside the Open Hand Temple, the party can encounter its second-in-charge [Sister Yannis](../creatures/yannis.md) at X: -44 Y: -6 having an argument with Investigator [Valeria](../creatures/valeria.md). They are discussing the recent murder of [Father Lorgan](../creatures/lorgan.md), which Valeria is charged with investigating. After they finish their conversation, Valeria leaves, and the party can speak to Yannis about the murder. Through the dialogue, there is an option to ask the Ilmaterian where to find Shirra Clarwen; Yannis then explains that Shirra passed away last year and was buried in the temple crypt.
 
 #### The Crypt
 
@@ -127,9 +127,9 @@ If successful, it is revealed that bearing the madness will grant the [Tasha's H
 
 If refusing to bear the curse, or stopping partway through absorbing it, the Monk's Manifestation inside Shirra Clarwen's corpse becomes hostile. He raises the three other corpses in the crypt as [Greater Zombies](../creatures/greater-zombie.md) to attack the party:
 
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
+- [Flinster Sunseeker](../creatures/flinster-sunseeker.md)
+- [Raloric Windbane](../creatures/raloric-windbane.md)
+- [Suttida Attana](../creatures/suttida-attana.md)
 
 #### Dealing with the curse
 

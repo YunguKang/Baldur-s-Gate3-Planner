@@ -14,7 +14,7 @@ wiki_categories:
 
 # Travel to Moonrise Towers
 
-**Travel to Moonrise Towers** is a sub-[Quest](https://bg3.wiki/wiki/Quest) part of [Act One's](https://bg3.wiki/wiki/Act_One) main quest [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure). It can be initiated by talking to [Halsin](https://bg3.wiki/wiki/Halsin) or [Minthara](https://bg3.wiki/wiki/Minthara), depending on the outcome of the quest [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), after each branch's respective [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at the [Campsite](https://bg3.wiki/wiki/Campsite).
+**Travel to Moonrise Towers** is a sub-[Quest](quests.md) part of [Act One's](acts/act-one.md) main quest [Find a Cure](find-a-cure.md). It can be initiated by talking to [Halsin](../creatures/halsin.md) or [Minthara](../creatures/minthara.md), depending on the outcome of the quest [Save the Refugees](save-the-refugees.md), after each branch's respective [celebration](../locations/tiefling-refugee-celebration.md) at the [Campsite](../locations/campsite.md).
 
 ## Objectives
 
@@ -40,10 +40,10 @@ Quest Completed!
 
 ## Walkthrough
 
-The quest is divided into two subquests, reflective of the two paths to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands):
+The quest is divided into two subquests, reflective of the two paths to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md):
 
-- [Travel through the Mountain Pass](https://bg3.wiki/wiki/Travel_through_the_Mountain_Pass)
-- [Travel through the Underdark](https://bg3.wiki/wiki/Travel_through_the_Underdark)
+- [Travel through the Mountain Pass](travel-through-the-mountain-pass.md)
+- [Travel through the Underdark](travel-through-the-underdark.md)
 
 ## Achievements
 

@@ -15,9 +15,9 @@ wiki_categories:
 
 # Vlaakith's Will
 
-**Vlaakith's Will** is a sub-quest of [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) personal quest, [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior_(Origin)). It is initiated in [Act Three](https://bg3.wiki/wiki/Act_Three) if the player character accepts an offer from [Queen Vlaakith](https://bg3.wiki/wiki/Vlaakith) when she visits their camp.
+**Vlaakith's Will** is a sub-quest of [Lae'zel's](../creatures/laezel.md) personal quest, [The Githyanki Warrior](the-githyanki-warrior-origin.md). It is initiated in [Act Three](acts/act-three.md) if the player character accepts an offer from [Queen Vlaakith](../creatures/vlaakith.md) when she visits their camp.
 
-This quest is an alternative path to Lae'zel's other sub-quest, [The Prince of the Comet](https://bg3.wiki/wiki/The_Prince_of_the_Comet_(Quest)), wherein Vlaakith's offer is rejected.
+This quest is an alternative path to Lae'zel's other sub-quest, [The Prince of the Comet](the-prince-of-the-comet-quest.md), wherein Vlaakith's offer is rejected.
 
 ## Objectives
 
@@ -39,18 +39,18 @@ Quest complete
 
 ## Walkthrough
 
-Early in Act Three, [Vlaakith](https://bg3.wiki/wiki/Vlaakith) appears at the campsite during the [Long Rest](https://bg3.wiki/wiki/Long_Rest) upon entering [Rivington](https://bg3.wiki/wiki/Rivington) in the form of an astral projection and demands that [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) kill [Orpheus](https://bg3.wiki/wiki/Orpheus), promising to anoint her as her Chosen.
+Early in Act Three, [Vlaakith](../creatures/vlaakith.md) appears at the campsite during the [Long Rest](../core-rules/resting.md) upon entering [Rivington](../locations/rivington.md) in the form of an astral projection and demands that [Lae'zel](../creatures/laezel.md) kill [Orpheus](../creatures/orpheus.md), promising to anoint her as her Chosen.
 
-Here, if Lae'zel learned the truth from [Voss](https://bg3.wiki/wiki/Voss) and became intent on overthrowing Vlaakith, she can be convinced to change her mind again:
+Here, if Lae'zel learned the truth from [Voss](../creatures/voss.md) and became intent on overthrowing Vlaakith, she can be convinced to change her mind again:
 
 [1]
 
 - [PERSUASION] Kneel, Lae'zel. To be the god-queen's Chosen is an extraordinary honour. (DC 30)
 - [WISDOM] *Connect with Lae'zel's parasite. 'Commander of Dragons. This is your destiny.'* (DC 30)
 
-Otherwise, Lae'zel has the option to turn Vlaakith down, and continue with the quest [The Prince of the Comet](https://bg3.wiki/wiki/The_Prince_of_the_Comet). Depending on how previous events concerning this part of the plot unfolded earlier in the game (e.g., both learning the truth about Orpheus *and* being betrayed by Vlaakith upon exiting the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact) at the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)), Lae'zel may automatically refuse her demands - without any intervention by the player character.
+Otherwise, Lae'zel has the option to turn Vlaakith down, and continue with the quest [The Prince of the Comet](../disambiguation/the-prince-of-the-comet.md). Depending on how previous events concerning this part of the plot unfolded earlier in the game (e.g., both learning the truth about Orpheus *and* being betrayed by Vlaakith upon exiting the [Astral Prism](../items/other/mysterious-artefact.md) at the [Crèche Y'llek](../locations/creche-yllek.md)), Lae'zel may automatically refuse her demands - without any intervention by the player character.
 
-If Lae'zel refuses, no actual consequences occur, although Vlaakith threatens that Lae'zel will be hunted down by her dragon-riding warriors. The sub-quest may be resolved in the final episodes of the game, when the party gains access inside the Astral Prism, or after the fight with the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain).
+If Lae'zel refuses, no actual consequences occur, although Vlaakith threatens that Lae'zel will be hunted down by her dragon-riding warriors. The sub-quest may be resolved in the final episodes of the game, when the party gains access inside the Astral Prism, or after the fight with the [Netherbrain](../creatures/the-netherbrain.md).
 
 ## Notes and references
 

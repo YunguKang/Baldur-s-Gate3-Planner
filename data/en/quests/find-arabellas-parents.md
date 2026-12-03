@@ -13,7 +13,7 @@ wiki_categories:
 
 # Find Arabella's Parents
 
-**Find Arabella's Parents** is a [Quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with [Arabella](../creatures/arabella.md) in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town).
+**Find Arabella's Parents** is a [Quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with [Arabella](../creatures/arabella.md) in [Reithwin Town](../locations/reithwin-town.md).
 
 ## Objectives
 
@@ -51,13 +51,13 @@ Quest Complete
 
 ### Meeting Arabella
 
-If the party saved Arabella during [Save Arabella](https://bg3.wiki/wiki/Save_Arabella) and protected the [Druid Grove](../locations/emerald-grove.md) as part of [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), Arabella will travel to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) along with the other tiefling refugees. Arabella can be found at the gates of the [Reithwin Town Graveyard](https://bg3.wiki/wiki/Reithwin_Town#Graveyard_and_the_Grand_Mausoleum) at X: -153 Y: 15, north of the [Sharran monument](https://bg3.wiki/wiki/Reithwin_Town#Sharran_Sanctuary) and west of the [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild). When the party approaches, she calls out to them. A pair of Shadows attack, and Arabella restrains them with magical vines. If asked how she got these powers, she explains she was changed after touching the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus) and now has strange magical abilities. [Bards](../classes/bard.md), [Druids](../classes/druid.md), and [Wizards](../classes/wizard.md) have some unique conversation options about her new powers.
+If the party saved Arabella during [Save Arabella](save-arabella.md) and protected the [Druid Grove](../locations/emerald-grove.md) as part of [Save the Refugees](save-the-refugees.md), Arabella will travel to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) along with the other tiefling refugees. Arabella can be found at the gates of the [Reithwin Town Graveyard](../locations/reithwin-town.md) at X: -153 Y: 15, north of the [Sharran monument](../locations/reithwin-town.md) and west of the [Mason's Guild](../locations/masons-guild.md). When the party approaches, she calls out to them. A pair of Shadows attack, and Arabella restrains them with magical vines. If asked how she got these powers, she explains she was changed after touching the [Idol of Silvanus](../items/other/idol-of-silvanus.md) and now has strange magical abilities. [Bards](../classes/bard.md), [Druids](../classes/druid.md), and [Wizards](../classes/wizard.md) have some unique conversation options about her new powers.
 
 The party can ask Arabella if she can teach them how to use her magic, or simply worry about her well-being. She says she was separated from her parents after the refugees were ambushed by [Absolute](../unsorted/absolute.md) cultists, and [Zevlor](../creatures/zevlor.md) failed to protect them. She managed to run away but lost sight of her parents, and is now looking for them. Arabella asks if the party would be willing to find them, to which they can either agree or say they will do it if she teaches them her nature magic. Arabella then asks if she can stay at their camp until her parents are found, as the vines will not hold the Shadows forever. If the party agrees, she stays in camp next to [Withers](../creatures/withers.md). Giving Arabella shelter in the camp grants the [Greatness Thrust Upon Them](../backgrounds/folk-hero.md) inspiration to characters with [Folk Hero](../backgrounds/folk-hero.md) background. If the party refuse either to find her parents or to let her stay at camp, she runs off into the shadow curse. After a long rest, her corpse can be found and spoken to next to an entangled shadow at X: -176 Y: -67.
 
 ### Finding Arabella's parents
 
-Arabella's parents, [Locke](https://bg3.wiki/wiki/Locke) and [Komira](https://bg3.wiki/wiki/Komira), can be found in the children's ward of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) X: -185 Y: 12, in the eastern wing. There, their bodies are tended to by [Anna Lidwin](../creatures/anna-lidwin.md). If the party talks to Sister Lidwin, she does not understand they are dead. She thinks she can still save them and "attends" to Locke's body. With a [Deception](../core-rules/skills/deception.md) or [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), she can be convinced that her "patients" are cured.
+Arabella's parents, [Locke](../creatures/locke.md) and [Komira](../creatures/komira.md), can be found in the children's ward of the [House of Healing](../locations/house-of-healing.md) X: -185 Y: 12, in the eastern wing. There, their bodies are tended to by [Anna Lidwin](../creatures/anna-lidwin.md). If the party talks to Sister Lidwin, she does not understand they are dead. She thinks she can still save them and "attends" to Locke's body. With a [Deception](../core-rules/skills/deception.md) or [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), she can be convinced that her "patients" are cured.
 
 Locke's corpse can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md). He confirms Komira is his wife and Arabella is his daughter. If asked how he died, he explains that he and his wife ran to the House of Healing after the ambush on the refugees, believing it to be abandoned. They were attacked by the surgeon sisters. He does not know where Zevlor is. Komira's corpse refuses to speak.
 
@@ -69,7 +69,7 @@ If Arabella goes to camp, she grows a bond with Withers, and is able to take the
 
 Revealing the truth to Arabella, either upon first meeting or at camp, grants the [Realities of War](../backgrounds/soldier.md) inspiration to characters with the [Soldier](../backgrounds/soldier.md) background.[1]
 
-Arabella remains in camp until the end of Act Two, at which point she ventures off alone. She informs the player character of her decision, leaving them a [note](https://bg3.wiki/wiki/Letter_from_Arabella_(Camp)). It can be obtained from Withers by triggering the special dilogue line with him after entering Act Three.
+Arabella remains in camp until the end of Act Two, at which point she ventures off alone. She informs the player character of her decision, leaving them a [note](../items/books/letter-from-arabella-camp.md). It can be obtained from Withers by triggering the special dilogue line with him after entering Act Three.
 
 As long as the news of her parents' deaths is broken to her and she survives, she can be found in Act Three. If she is never told what happened to her parents, she will instead leave a note and depart the game for good.
 
@@ -80,7 +80,7 @@ As long as the news of her parents' deaths is broken to her and she survives, sh
 
 ## Consequences
 
-If Arabella is sent to camp and eventually told of her parents' deaths, she will return in [Act Three](acts/act-three.md). She can be found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), west of the City Sewers Waypoint. If spoken to, she says she will help the party with the final battle, becoming an ally for the quest [Gather Your Allies](gather-your-allies-quest.md). If she is never told of her parents' deaths, she instead departs the game.
+If Arabella is sent to camp and eventually told of her parents' deaths, she will return in [Act Three](acts/act-three.md). She can be found in the [Lower City Sewers](../locations/lower-city-sewers.md), west of the City Sewers Waypoint. If spoken to, she says she will help the party with the final battle, becoming an ally for the quest [Gather Your Allies](gather-your-allies-quest.md). If she is never told of her parents' deaths, she instead departs the game.
 
 ## Companion approval
 

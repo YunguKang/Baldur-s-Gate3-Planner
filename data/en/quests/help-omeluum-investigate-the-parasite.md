@@ -15,7 +15,7 @@ wiki_categories:
 
 # Help Omeluum Investigate the Parasite
 
-**Help Omeluum Investigate the Parasite** is a sub-[quest](quests.md) of [Act One's](acts/act-one.md) main quest, [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure). It can be initiated by speaking with [Blurg](../creatures/blurg.md) and [Omeluum](../creatures/omeluum.md) at [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) (the Myconid Colony), and informing them of the parasite.
+**Help Omeluum Investigate the Parasite** is a sub-[quest](quests.md) of [Act One's](acts/act-one.md) main quest, [Find a Cure](find-a-cure.md). It can be initiated by speaking with [Blurg](../creatures/blurg.md) and [Omeluum](../creatures/omeluum.md) at [Ebonlake Grotto](../locations/ebonlake-grotto.md) (the Myconid Colony), and informing them of the parasite.
 
 ## Objectives
 
@@ -47,7 +47,7 @@ Quest Completed!
 
 ## Walkthrough
 
-Talking to [Omeluum](../creatures/omeluum.md) and agreeing to its plan to brew the potion starts the quest.[1] To complete this quest, the party must obtain [Tongue of Madness](../items/other/tongue-of-madness.md) and [Timmask Spores](../items/other/timmask-spores-ingredient.md) and bring them to Omeluum. These mushrooms are in the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower).
+Talking to [Omeluum](../creatures/omeluum.md) and agreeing to its plan to brew the potion starts the quest.[1] To complete this quest, the party must obtain [Tongue of Madness](../items/other/tongue-of-madness.md) and [Timmask Spores](../items/other/timmask-spores-ingredient.md) and bring them to Omeluum. These mushrooms are in the [Arcane Tower](../locations/arcane-tower.md).
 
 However, it is also possible to get both mushrooms without entering the tower. For Timmask Spores, the party can approach a Timmask mushroom in turn based mode and pick up the spores before they disappear. Tongue of Madness can be bought from [Derryth Bonecloak](../creatures/derryth-bonecloak.md).
 
@@ -83,7 +83,7 @@ Once Omeluum starts psionically probing, the tadpole resists, and the party memb
 - [WISDOM] *Draw on your willpower and resist.* (DC 10) *(if not a Monk)*
 - [INTELLIGENCE] *Focus on the present, not the illusions.* (DC 10)
 
-If the party member fails the saving throw, they gain the [Tongue of Madness](https://bg3.wiki/wiki/Tongue_of_Madness_(condition)) condition for 5 turns, which gives them [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) checks.
+If the party member fails the saving throw, they gain the [Tongue of Madness](../conditions/tongue-of-madness-condition.md) condition for 5 turns, which gives them [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) checks.
 
 #### Third saving throw
 
@@ -98,7 +98,7 @@ The interacting party member must finally attempt a second saving throw, this ti
 - [WISDOM] *Resist the panic from within.* (DC 15) *(if not a Barbarian or Cleric)*
 - [INTELLIGENCE] *Wall off your mind from the psionic seizure.* (DC 15)
 
-The party member gets a unique [Dazed](https://bg3.wiki/wiki/Dazed_(Omeluum's_Draught)) condition for 5 turns if they fail this save.[3]
+The party member gets a unique [Dazed](../conditions/dazed-omeluums-draught.md) condition for 5 turns if they fail this save.[3]
 
 #### Survival Instinct
 
@@ -115,7 +115,7 @@ The interacting party member can either buy this ring or convince Omeluum to giv
 - How about I tell you more about that nautiloid? Every last detail.
   - [PERFORMANCE] *Give a dramatic retelling of your time on the mind flayer ship. (DC 10)*
   - [INTELLIGENCE] *Offer a detailed, logical analysis of the nautiloid.* (DC 10)
-  - [INTELLIGENCE] *Enrich your story with details from the designs you found on the nautiloid.* (DC 10) *(if the party read the [Rune Slate](https://bg3.wiki/wiki/Rune_Slate) during the [Prologue](escape-the-nautiloid.md))*
+  - [INTELLIGENCE] *Enrich your story with details from the designs you found on the nautiloid.* (DC 10) *(if the party read the [Rune Slate](../items/other/rune-slate.md) during the [Prologue](escape-the-nautiloid.md))*
 - [PERSUASION] I wouldn't be in this situation if it wasn't for a mind flayer. You owe me. (DC 15) *(if not a Githyanki or Duergar)*
 - [DUERGAR] [GITHYANKI] [PERSUASION] Your people enslaved mine. The debt is yours to repay. (DC 15)
 - [INTIMIDATION] Either give me the ring, or I'll run you through. (DC 20) *(if not a Barbarian)*

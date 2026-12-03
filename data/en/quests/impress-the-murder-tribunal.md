@@ -15,7 +15,7 @@ wiki_categories:
 
 # Impress the Murder Tribunal
 
-**Impress the Murder Tribunal** is a sub-quest of the [quest](quests.md) [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It is started automatically after entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) and long resting, or by entering the sewers for the first time.
+**Impress the Murder Tribunal** is a sub-quest of the [quest](quests.md) [Get Orin's Netherstone](get-orins-netherstone.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It is started automatically after entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) and long resting, or by entering the sewers for the first time.
 
 ## Objectives
 
@@ -59,11 +59,11 @@ Quest Complete
 
 ### Orin's Demands
 
-If [Enver Gortash](../creatures/enver-gortash.md) is killed as part of [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone), [Orin](../creatures/orin.md) sends a bloody note to the party's camp, titled "Congratulations on the Murder of Gortash!" She states that, in order to face her, the player character must first become an *Unholy Assassin* of [Bhaal](../creatures/bhaal.md) by facing the Murder Tribunal before they can challenge her. Gortash's hand can be used to enter the Tribunal.
+If [Enver Gortash](../creatures/enver-gortash.md) is killed as part of [Get Gortash's Netherstone](get-gortashs-netherstone.md), [Orin](../creatures/orin.md) sends a bloody note to the party's camp, titled "Congratulations on the Murder of Gortash!" She states that, in order to face her, the player character must first become an *Unholy Assassin* of [Bhaal](../creatures/bhaal.md) by facing the Murder Tribunal before they can challenge her. Gortash's hand can be used to enter the Tribunal.
 
 ### Olfaith Olumssdottir
 
-If a party member acquires the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment) and chooses to murder one of the victims on the list, or one of two [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) officers investigating the murder cases, [Valeria](https://bg3.wiki/wiki/Valeria) and [Devella Fountainhead](../creatures/devella-fountainhead.md), [Olfaith Olumssdottir](https://bg3.wiki/wiki/Olfaith_Olumssdottir) appears and tells them they have potential as a murderer. He gives them a list of targets and says if they kill another person on the list (or two, if a Flaming Fist officer was murdered instead) and remove their hand, they can become an *Unholy Assassin* of Bhaal. After two murder targets from the list are killed, Olfaith appears again and congratulates the player character. He tells them to go to [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow's_Tombstones) and gives them the secret passphrase - 'Sicarius.'
+If a party member acquires the [Bloodstained Parchment](../items/books/bloodstained-parchment.md) and chooses to murder one of the victims on the list, or one of two [Flaming Fist](../lore/flaming-fist.md) officers investigating the murder cases, [Valeria](../creatures/valeria.md) and [Devella Fountainhead](../creatures/devella-fountainhead.md), [Olfaith Olumssdottir](../creatures/olfaith-olumssdottir.md) appears and tells them they have potential as a murderer. He gives them a list of targets and says if they kill another person on the list (or two, if a Flaming Fist officer was murdered instead) and remove their hand, they can become an *Unholy Assassin* of Bhaal. After two murder targets from the list are killed, Olfaith appears again and congratulates the player character. He tells them to go to [Candulhallow's Tombstones](../locations/candulhallows-tombstones.md) and gives them the secret passphrase - 'Sicarius.'
 
 ### Dolor
 
@@ -71,19 +71,19 @@ A third way to face the Tribunal is by [pickpocketing](../core-rules/skills/slei
 
 ### Candulhallow's Tombstones
 
-Candulhallow's Tombstones is northeast of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) at X: 74 Y: 25. Its entrance can either be lockpicked, or a key can be used if the party killed Dolor. The party must move into the back office room and remove the Butterfly on Skull painting at X: 87 Y: 15 to find a button. Pressing the button reveals a secret door. The only way to get past this door is to know the passphrase, *Sicarius*.
+Candulhallow's Tombstones is northeast of [Elfsong Tavern](../locations/elfsong-tavern.md) at X: 74 Y: 25. Its entrance can either be lockpicked, or a key can be used if the party killed Dolor. The party must move into the back office room and remove the Butterfly on Skull painting at X: 87 Y: 15 to find a button. Pressing the button reveals a secret door. The only way to get past this door is to know the passphrase, *Sicarius*.
 
 ### Murder Tribunal
 
-Upon entering the party can find a sign which says *"[Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) this Way."*, pointing to the way to the left. However, this area is heavily trapped with grease barrels which alight if a creature goes in that direction. Instead, the party should remain on the brick path on the right and enter by the door to the [Murder Tribunal's](https://bg3.wiki/wiki/Murder_Tribunal) antechamber at X: -1302 Y: 519.
+Upon entering the party can find a sign which says *"[Flaming Fists](../lore/flaming-fist.md) this Way."*, pointing to the way to the left. However, this area is heavily trapped with grease barrels which alight if a creature goes in that direction. Instead, the party should remain on the brick path on the right and enter by the door to the [Murder Tribunal's](../locations/murder-tribunal.md) antechamber at X: -1302 Y: 519.
 
-A party member must then speak to [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards), which provides a riddle, *"Present me well from gifts thine own, or I shall rend thy flesh from bone."* The interacting party member must choose *"I killed to be here - and took the victim's hand as proof"* to proceed. They can use the [Hand Bag](https://bg3.wiki/wiki/Hand_Bag) from Dolor, the hands taken from any victims they chose to kill, or [Gortash's Hand](https://bg3.wiki/wiki/Gortash's_Hand) to gain entry. For the [Dark Urge](../creatures/the-dark-urge-origin.md), [Gale's Severed Hand](https://bg3.wiki/wiki/Gale's_Severed_Hand) can be used as well. Choosing any other option results in a fight with the guards, and the other characters in the Murder Tribunal become hostile as well.
+A party member must then speak to [That Which Guards](../creatures/that-which-guards.md), which provides a riddle, *"Present me well from gifts thine own, or I shall rend thy flesh from bone."* The interacting party member must choose *"I killed to be here - and took the victim's hand as proof"* to proceed. They can use the [Hand Bag](../items/other/hand-bag.md) from Dolor, the hands taken from any victims they chose to kill, or [Gortash's Hand](../items/other/gortashs-hand.md) to gain entry. For the [Dark Urge](../creatures/the-dark-urge-origin.md), [Gale's Severed Hand](../items/other/gales-severed-hand.md) can be used as well. Choosing any other option results in a fight with the guards, and the other characters in the Murder Tribunal become hostile as well.
 
 #### Dolor rare encounter
 
-An unusual encounter occurs if [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) is murdered by the party before he can be attacked at his [boutique](https://bg3.wiki/wiki/Facemaker's_Boutique) by Dolor and his assassins *and* Dolor is still alive following his assassination attempt against [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry) at the [wine festival](../locations/highberrys-home.md); it does not matter if he kills Cora or not or even if his [Hand Bag](https://bg3.wiki/wiki/Hand_Bag) containing the hands from his previous kills have been pickpocketed or not. When the above criteria are met, Dolor shows up at Tribunal's entrance and demands entry, only to be denied by the Guardians because only one contender may enter and there are two who seek to become Unholy Assassins.
+An unusual encounter occurs if [Figaro Pennygood](../creatures/figaro-pennygood.md) is murdered by the party before he can be attacked at his [boutique](../locations/facemakers-boutique.md) by Dolor and his assassins *and* Dolor is still alive following his assassination attempt against [Cora Highberry](../creatures/cora-highberry.md) at the [wine festival](../locations/highberrys-home.md); it does not matter if he kills Cora or not or even if his [Hand Bag](../items/other/hand-bag.md) containing the hands from his previous kills have been pickpocketed or not. When the above criteria are met, Dolor shows up at Tribunal's entrance and demands entry, only to be denied by the Guardians because only one contender may enter and there are two who seek to become Unholy Assassins.
 
-Dolor recognizes the player character if they met during the events at the wine festival and accuses them of not being as faithful to Bhaal as he is. If they did not meet or the player character was disguised, his dialogue is different. In any case, [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards) demands a duel between the two contenders and Dolor happily obliges. The party has three options:
+Dolor recognizes the player character if they met during the events at the wine festival and accuses them of not being as faithful to Bhaal as he is. If they did not meet or the player character was disguised, his dialogue is different. In any case, [That Which Guards](../creatures/that-which-guards.md) demands a duel between the two contenders and Dolor happily obliges. The party has three options:
 
 - Fighting Dolor to the death.
 - Telling Dolor to go ahead, which causes the Guardians to also turn against the party since they are intruders and not contenders after all.
@@ -93,7 +93,7 @@ If the first option is chosen, That Which Guards is satisfied and unlocks the do
 
 #### Facing the Tribunal
 
-After gaining access, the party comes face to face with Sarevok Anchev, along with the [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai), and [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera). The player character can ask various questions about Sarevok and how he is still alive, his ties to Orin, and information about what the Murder Tribunal is. Meeting Sarevok grants the [Villain of the Ages](../backgrounds/entertainer.md) to party members with the [Entertainer](../backgrounds/entertainer.md) background.
+After gaining access, the party comes face to face with Sarevok Anchev, along with the [Echo of Amelyssan](../creatures/echo-of-amelyssan.md), [Echo of Sendai](../creatures/echo-of-sendai.md), and [Echo of Illasera](../creatures/echo-of-illasera.md). The player character can ask various questions about Sarevok and how he is still alive, his ties to Orin, and information about what the Murder Tribunal is. Meeting Sarevok grants the [Villain of the Ages](../backgrounds/entertainer.md) to party members with the [Entertainer](../backgrounds/entertainer.md) background.
 
 Sarevok states that there is no better mirror in which to see the true nature of a killer than his victim. Thus, he summons the image of one of the murder victims. The spectre cannot speak, as the murderer stole its voice. Thus, the interacting party member must speak for it. Sarevok asks how the pitiful creature was slain.
 
@@ -131,12 +131,12 @@ In any case, after Sarevok is convinced, he leads the party to the Dread Lord's 
 
 ### Aftermath
 
-After completing [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone), the party can revisit the Murder Tribunal. If Sarevok is still alive, he expresses admiration for the party's deeds, and then starts a fight.
+After completing [Get Orin's Netherstone](get-orins-netherstone.md), the party can revisit the Murder Tribunal. If Sarevok is still alive, he expresses admiration for the party's deeds, and then starts a fight.
 
 ## Quest rewards
 
 - [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md)
-- [Map to Bhaal Temple](https://bg3.wiki/wiki/Map_to_Bhaal_Temple)
+- [Map to Bhaal Temple](../items/books/map-to-bhaal-temple.md)
 - [Sarevok's Horned Helmet](../equipment/headwear/sarevoks-horned-helmet.md)
 - [Sword of Chaos](../equipment/weapons/sword-of-chaos.md)
 
@@ -149,14 +149,14 @@ If Valeria is saved, the party gains the following:
 
 If Valeria is killed, and the player becomes an Unholy Assassin:
 
-- The [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal) becomes available to trade with, who sells unique Bhaalist-themed gear.
+- The [Echo of Abazigal](../creatures/echo-of-abazigal.md) becomes available to trade with, who sells unique Bhaalist-themed gear.
 - [Death of Innocence](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
 - [Liturgy of Blood](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
 - [Titles for the Collection](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](investigate-the-murders.md)
 
 ## Achievements
 
@@ -164,9 +164,9 @@ If Valeria is killed, and the player becomes an Unholy Assassin:
 
 ## Bugs
 
-- If [Olfaith](https://bg3.wiki/wiki/Olfaith_Olumssdottir) shows up by murdering up Valeria or Devella Fountainhead instead of a target on the murder list, he does not reappear when two targets from the list have been murdered.
+- If [Olfaith](../creatures/olfaith-olumssdottir.md) shows up by murdering up Valeria or Devella Fountainhead instead of a target on the murder list, he does not reappear when two targets from the list have been murdered.
 - Olfaith can show up even if this quest has been completed, including if the party has slain the entire murder tribunal and / or Orin.
-- If [Dolor](../creatures/dolor.md) is alive but the exact conditions listed here are not satisfied, then he does not initially show up at the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) but only after the player character becomes the *Unholy Assassin* of Bhaal. He is then seen arguing with the Guardian but he cannot be interacted with.
+- If [Dolor](../creatures/dolor.md) is alive but the exact conditions listed here are not satisfied, then he does not initially show up at the [Murder Tribunal](../locations/murder-tribunal.md) but only after the player character becomes the *Unholy Assassin* of Bhaal. He is then seen arguing with the Guardian but he cannot be interacted with.
 
 ## Notes and references
 

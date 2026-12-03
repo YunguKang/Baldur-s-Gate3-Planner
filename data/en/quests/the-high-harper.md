@@ -107,7 +107,7 @@ Quest Complete
 
 ### Meeting the Harpers
 
-After Jaheira is recruited at the end of Act Two, she informs the party of a Harper safehouse in Wyrm's Crossing, in a shop called [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) X: -6 Y: 133. As the party enters the outer city and passes the shop, party chatter points out the shop, which is on the west end of Wyrm's Crossing, across from [Carm's Garms](https://bg3.wiki/wiki/Carm's_Garms). Upon entering the shop and speaking to the shopkeeper, [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) greets the party, although Jaheira tells him to skip the pleasantries if she is in the party. With Jaheira in the party, Entharl gives the key to a secret room at X: -18 Y: 138 and the Harpers are waiting down the iron ladder. If Jaheira is not in the party, then selecting *"Jaheira sent me. I'm to meet some Harpers here"* and choosing either subsequent choice has Entharl relinquish the key. This interaction must occur prior to entering the [Lower City](../locations/lower-city.md) or Jaheira informs Danthelon that the Harpers have been infiltrated by Doppelgangers entry to the basement is not possible anymore.
+After Jaheira is recruited at the end of Act Two, she informs the party of a Harper safehouse in Wyrm's Crossing, in a shop called [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) X: -6 Y: 133. As the party enters the outer city and passes the shop, party chatter points out the shop, which is on the west end of Wyrm's Crossing, across from [Carm's Garms](../locations/carms-garms.md). Upon entering the shop and speaking to the shopkeeper, [Entharl Danthelon](../creatures/entharl-danthelon.md) greets the party, although Jaheira tells him to skip the pleasantries if she is in the party. With Jaheira in the party, Entharl gives the key to a secret room at X: -18 Y: 138 and the Harpers are waiting down the iron ladder. If Jaheira is not in the party, then selecting *"Jaheira sent me. I'm to meet some Harpers here"* and choosing either subsequent choice has Entharl relinquish the key. This interaction must occur prior to entering the [Lower City](../locations/lower-city.md) or Jaheira informs Danthelon that the Harpers have been infiltrated by Doppelgangers entry to the basement is not possible anymore.
 
 Once down below, Harper [Geraldus](../creatures/geraldus.md) greets the party with a strange greeting - *"May Selûne's Tears shine on this meeting."* He again emphasizes Selûne's Tears a few moments later. A successful Insight check reveals that Geraldus is not nervous, but terrified, and is using Selune's Tears as some sort of code. Jaheira mentions that the Harpers remind her of [Marcus](../creatures/marcus-falgor.md), implying that they are traitors laying a trap. Choosing to strike while Jaheira has them distracted makes the enemies [Surprised](../conditions/surprised.md).
 
@@ -117,21 +117,21 @@ With the Harpers gone, Jaheira needs a moment to think. She tells the party she 
 
 ### Entering the Guildhall
 
-There are several paths to the Guildhall. The fastest route is to use the manhole X: 127 Y: -30 in the alley north of the Basilisk Gate waypoint and smash through the western wall X: 38 Y: 784. Follow the path west and there is a locked door to the Guildhall. Lockpicking it (DC 20) grants easy entry. Above ground is an alley X: 57 Y: -101 guarded by [Tusgront](https://bg3.wiki/wiki/Tusgront) and several other Guild members. If [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) was started and the party aided Farlin in Rivington, they are instantly recognized as allies of the Guild and allowed entry. If Jaheira is in the party, selecting *"Careful, that's the High Harper Jaheira you're speaking to"* smooths the way without any checks. Otherwise, a Deception, Intimidation, or Persuasion check allows passage.
+There are several paths to the Guildhall. The fastest route is to use the manhole X: 127 Y: -30 in the alley north of the Basilisk Gate waypoint and smash through the western wall X: 38 Y: 784. Follow the path west and there is a locked door to the Guildhall. Lockpicking it (DC 20) grants easy entry. Above ground is an alley X: 57 Y: -101 guarded by [Tusgront](../creatures/tusgront.md) and several other Guild members. If [Aid the Underduke](aid-the-underduke.md) was started and the party aided Farlin in Rivington, they are instantly recognized as allies of the Guild and allowed entry. If Jaheira is in the party, selecting *"Careful, that's the High Harper Jaheira you're speaking to"* smooths the way without any checks. Otherwise, a Deception, Intimidation, or Persuasion check allows passage.
 
 Keene is in her office, well aware of the Harper's entrance into her territory. She informs the party that she knows of Minsc already, and he is going by the new title of the Stone Lord. He now works for the Absolute and is decimating the members of the Guild. For that reason, she intends to take him down, but refuses to let the party confront Minsc themselves. However, there are plenty of other Guild members with loose lips.
 
 ### Nine Fingers Keene's Plans
 
-- [Uktar](https://bg3.wiki/wiki/Uktar) X: -30 Y: 754 reveals the plan if "The Quicker I deal with the Stone Lord, the quicker Nine-Fingers gets back to business" is selected
-- [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog) X: -14 Y: 740 drunkenly gives away the information, if Jaheira is in the party or if his companion is properly persuaded. [The Professor](https://bg3.wiki/wiki/The_Professor) points the party toward Tut when asked about the plan
-- A note X: -37 Y: 763, [From the Desk of Rakath Glitterbeard, Head Banker](https://bg3.wiki/wiki/From_the_Desk_of_Rakath_Glitterbeard,_Head_Banker), in Keene's room can be read which gives away her plans.
+- [Uktar](../creatures/uktar.md) X: -30 Y: 754 reveals the plan if "The Quicker I deal with the Stone Lord, the quicker Nine-Fingers gets back to business" is selected
+- [Tut Thistlebog](../creatures/tut-thistlebog.md) X: -14 Y: 740 drunkenly gives away the information, if Jaheira is in the party or if his companion is properly persuaded. [The Professor](../creatures/the-professor.md) points the party toward Tut when asked about the plan
+- A note X: -37 Y: 763, [From the Desk of Rakath Glitterbeard, Head Banker](../items/books/from-the-desk-of-rakath-glitterbeard-head-banker.md), in Keene's room can be read which gives away her plans.
 
 The Guild intends to ambush Minsc at the [Counting House](../locations/the-counting-house.md).
 
 ### Entering the Counting House
 
-The Counting House is one of the most heavily secured banks in Baldur's Gate, making it a challenge to infiltrate. Entering the building, [Head Clerk Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney) X: -103 Y: -179 can be asked about the Stone Lord. He explains that the man was brought down by the head banker, [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard). The party can use Persuasion, Intimidation, or Deception to convince Meadhoney to write them a bank pass so that they can catch up to Minsc.
+The Counting House is one of the most heavily secured banks in Baldur's Gate, making it a challenge to infiltrate. Entering the building, [Head Clerk Meadhoney](../creatures/bloris-meadhoney.md) X: -103 Y: -179 can be asked about the Stone Lord. He explains that the man was brought down by the head banker, [Rakath Glitterbeard](../creatures/rakath-glitterbeard.md). The party can use Persuasion, Intimidation, or Deception to convince Meadhoney to write them a bank pass so that they can catch up to Minsc.
 
 Both the bank pass and the code to get further into the vault can be pilfered by sneaking upstairs. The bank pass sits on a side table in the corner of the first room on the left X: -103 Y: -185. The secret to getting further into the vault is hidden in a book in the second room. A rogue can attempt to sneak past the guards, or there is a pipe which connects the two rooms that a wildshaped druid can pass through. A date is circled in the book - 1356, which provides a valuable hint to enter the deepest vault.
 
@@ -143,7 +143,7 @@ Once the Bhaalists are defeated, the party must search for clues on where Minsc 
 
 ### Into the Sewers
 
-Minsc can be found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern). There are two possible ways to find Minsc: belowground and aboveground.
+Minsc can be found in the [Abandoned Cistern](../locations/abandoned-cistern.md). There are two possible ways to find Minsc: belowground and aboveground.
 
 - Belowground, the party must traverse the pipes above the caustic water X: -186 Y: 883 and defeat the Bhaalists guarding the area. To the north is an area with a Sluice Valve, which is stuck. It can be unstuck and opened with a successful Athletics check. Otherwise, the party must interact with the temperature valve and the water level valve, timing them properly to open the door. Hitting the water level valve first and then waiting five seconds before hitting the temperature valve should successfully open the door. Then, after a walk through the sluice tunnel, the party can find Minsc.
 
@@ -157,7 +157,7 @@ If Minsc dies here, Jaheira **massively** disapproves, condemns the party, and l
 
 The Emperor initially refuses to bring Minsc under his protection, stating that he is too unpredictable to help. However, he can be convinced to bring Minsc under his protection, particularly with Jaheira present. If Jaheira is not present, then Minsc can still be shown images of Jaheira alive and well, allowing him to be recruited. If Jaheira is dead, Minsc cannot be recruited.
 
-If Minsc is successfully recruited, he rushes off to find his friend [Boo](https://bg3.wiki/wiki/Boo), smashing through several walls to the north. Following him and subsequently talking to Minsc and Jaheira resolves the quest.
+If Minsc is successfully recruited, he rushes off to find his friend [Boo](../creatures/boo.md), smashing through several walls to the north. Following him and subsequently talking to Minsc and Jaheira resolves the quest.
 
 It is also possible to enter the Stone Lord's hideout *before* witnessing the Counting House trap for him. In this case, only the pack of Absolutists (including several "common" doppelgangers) is present in the Cistern. Eliminating them preemptively leaves the party to fight only with false Jaheira, Roah Moonglow and Minsc later.
 

@@ -14,7 +14,7 @@ wiki_categories:
 
 # Punish the Wicked
 
-**Punish the Wicked** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Two](https://bg3.wiki/wiki/Act_Two) of Baldur's Gate 3. It can be started by speaking with [He Who Was](https://bg3.wiki/wiki/He_Who_Was) in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield).
+**Punish the Wicked** is a [quest](quests.md) in [Act Two](acts/act-two.md) of Baldur's Gate 3. It can be started by speaking with [He Who Was](../creatures/he-who-was.md) in the [Ruined Battlefield](../locations/ruined-battlefield.md).
 
 ## Objectives
 
@@ -39,9 +39,9 @@ Quest Complete
 
 ## Walkthrough
 
-A [shadar-kai](https://bg3.wiki/wiki/Shadar-kai) called He Who Was can be found at the Ruined Battlefield east of the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: 126 Y: 105. He has a ritual circle set up and is using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on a corpse. He Who Was initially tells the party to clear off, but his white raven suggests they might be able to help. He explains that the woman is [Madeline](https://bg3.wiki/wiki/Madeline), and that she was a murderer. She worked at [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) and kept logs on all her patrons, betraying their secrets to the [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar). He asks the party to find [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger) at the tavern and bring it back.
+A [shadar-kai](../races/shadar-kai.md) called He Who Was can be found at the Ruined Battlefield east of the [Last Light Inn](../locations/last-light-inn.md) at X: 126 Y: 105. He has a ritual circle set up and is using [Speak with Dead](../spells/level-3/speak-with-dead.md) on a corpse. He Who Was initially tells the party to clear off, but his white raven suggests they might be able to help. He explains that the woman is [Madeline](../creatures/madeline.md), and that she was a murderer. She worked at [The Waning Moon](../locations/the-waning-moon.md) and kept logs on all her patrons, betraying their secrets to the [Dark Justiciars](../races/dark-justiciar.md). He asks the party to find [Madeline's Ledger](../items/books/madelines-ledger.md) at the tavern and bring it back.
 
-The Waning Moon is in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), east of the Tollhouse and west of the road to the Baldur's Gate Waypoint. The ledger is behind the bar, under a loose plank at X: -223 Y: -78 which is detected with a Perception check.
+The Waning Moon is in [Reithwin Town](../locations/reithwin-town.md), east of the Tollhouse and west of the road to the Baldur's Gate Waypoint. The ledger is behind the bar, under a loose plank at X: -223 Y: -78 which is detected with a Perception check.
 
 If handing the ledger to He Who Was, he performs a ritual to channel Madeline's spirit through his own body, allowing the party to speak to her.
 
@@ -65,18 +65,18 @@ There are several ways to deal with Madeline after learning of her story:
 - [GOOD CLERIC] [PERSUASION] By the light of the one I serve, I forgive you. This wasn't your doing. (DC 10)
 - [EVIL CLERIC] [PERSUASION] Stab yourself. Rip your stomach open. Feel the pain of your friends - only then will you be free. (DC 6)
 
-If Madeline is made to stab herself once, or is shamed as a coward, then He Who Was is satisfied with the results and gives the party the [Raven Gloves](https://bg3.wiki/wiki/Raven_Gloves) as a reward. This grants the [No Rest for the Wicked](https://bg3.wiki/wiki/Acolyte#No_Rest_for_the_Wicked) inspiration to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.
+If Madeline is made to stab herself once, or is shamed as a coward, then He Who Was is satisfied with the results and gives the party the [Raven Gloves](../equipment/handwear/raven-gloves.md) as a reward. This grants the [No Rest for the Wicked](../backgrounds/acolyte.md) inspiration to party members with the [Acolyte](../backgrounds/acolyte.md) background.
 
-If forgiving her, or making her stab herself a second time, he becomes enraged and attack the party. Each stab inflicts 5 damage, which carry over into combat. The inspiration [Let Sleeping Dogs Lie](https://bg3.wiki/wiki/Acolyte#Let_Sleeping_Dogs_Lie) is granted instead for party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.[2]
+If forgiving her, or making her stab herself a second time, he becomes enraged and attack the party. Each stab inflicts 5 damage, which carry over into combat. The inspiration [Let Sleeping Dogs Lie](../backgrounds/acolyte.md) is granted instead for party members with the [Acolyte](../backgrounds/acolyte.md) background.[2]
 
 Failing any of the rolls has the connection fade, and while He Who Was is slightly disappointed, he still rewards the party's efforts.
 
-[The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) has a special interaction with Madeline if they previously killed their dearest companion. They share this with her and say there can be no atonement for such a deed, at which point Madeline becomes overwhelmed with guilt and fades away, with the same results as shaming her for her cowardice but requiring no Persuasion checks. He Who Was also comments on the Dark Urge's guilt, but does not attack.
+[The Dark Urge](../creatures/the-dark-urge-origin.md) has a special interaction with Madeline if they previously killed their dearest companion. They share this with her and say there can be no atonement for such a deed, at which point Madeline becomes overwhelmed with guilt and fades away, with the same results as shaming her for her cowardice but requiring no Persuasion checks. He Who Was also comments on the Dark Urge's guilt, but does not attack.
 
-[Paladins](https://bg3.wiki/wiki/Paladin) will break their Oaths during this quest if certain actions are taken:
+[Paladins](../classes/paladin.md) will break their Oaths during this quest if certain actions are taken:
 
-- [Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance): Forgive Madeline, prevent her from going through with stabbing herself, or attack He Who Was before the ritual starts
-- [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) / [Oath of the Ancients](https://bg3.wiki/wiki/Oath_of_the_Ancients) / [Oath of the Crown](https://bg3.wiki/wiki/Oath_of_the_Crown): Make Madeline stab herself, or call her a coward
+- [Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md): Forgive Madeline, prevent her from going through with stabbing herself, or attack He Who Was before the ritual starts
+- [Oath of Devotion](../classes/subclasses/oath-of-devotion.md) / [Oath of the Ancients](../classes/subclasses/oath-of-the-ancients.md) / [Oath of the Crown](../classes/subclasses/oath-of-the-crown.md): Make Madeline stab herself, or call her a coward
 
 ## Companion approval
 
@@ -93,7 +93,7 @@ Failing any of the rolls has the connection fade, and while He Who Was is slight
 
 ## Quest rewards
 
-- [Raven Gloves](https://bg3.wiki/wiki/Raven_Gloves) – if Madeline is stabbed only once or called a coward
+- [Raven Gloves](../equipment/handwear/raven-gloves.md) – if Madeline is stabbed only once or called a coward
 
 ## Notes and references
 

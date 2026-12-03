@@ -13,7 +13,7 @@ wiki_categories:
 
 # Find Doni
 
-**Find Doni** is a [quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of *Baldur's Gate 3*. It can be initiated by speaking with [Rikka](https://bg3.wiki/wiki/Rikka) at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Find Doni** is a [quest](quests.md) in [Act One](acts/act-one.md) of *Baldur's Gate 3*. It can be initiated by speaking with [Rikka](../creatures/rikka.md) at the [Emerald Grove](../locations/emerald-grove.md).
 
 ## Objectives
 
@@ -35,14 +35,14 @@ Quest Complete
 
 ## Walkthrough
 
-The quest to find [Doni](https://bg3.wiki/wiki/Doni) only occurs if the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) leaders are alive and learn the location of the Emerald Grove. In this instance, the goblins come to raid the Grove while the tieflings and druids prepare for the assault. [Rikka](https://bg3.wiki/wiki/Rikka) instructed all the tiefling children to remain in their hideout so that she can lock the hatch to keep them safe. However, Doni has gone missing and Rikka is unable to lock the hatch until he is found.
+The quest to find [Doni](../creatures/doni.md) only occurs if the [Goblin Camp](../locations/goblin-camp.md) leaders are alive and learn the location of the Emerald Grove. In this instance, the goblins come to raid the Grove while the tieflings and druids prepare for the assault. [Rikka](../creatures/rikka.md) instructed all the tiefling children to remain in their hideout so that she can lock the hatch to keep them safe. However, Doni has gone missing and Rikka is unable to lock the hatch until he is found.
 
 Rikka wanders the nearby oxen area in search of Doni at X: 215 Y: 555. Doni can be found by the Sacred Pool in front of the door to the Inner Sanctum at X: 225 Y: 526. The druids have locked themselves inside while Doni is outside grunting. The party can encourage Doni to return to the hatch by telling him, *Go rejoin the others, kid.* Doni will run toward the hatch, where Rikka soon finds him. After Doni is found, the party must hurry back to Rikka to resolve the quest, who is grateful that Doni is safe.
 
 ## Quest rewards
 
-- 35 [XP](https://bg3.wiki/wiki/Experience)
+- 35 [XP](../core-rules/experience.md)
 
 ## Notes
 
-- Sometimes[*verify*] the option to move Doni along will not appear. In this instance, using [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) can send Doni bit by bit towards Rikka until he is close enough to be seen by her, or vice versa with Rikka moving towards Doni. Afterwards, Rikka will go to the refugees camp in [The Hollow](https://bg3.wiki/wiki/The_Hollow), at the site that [Bex](https://bg3.wiki/wiki/Bex) and [Danis](https://bg3.wiki/wiki/Danis) were staying previously. Once there, the party can speak with Rikka to complete the quest.
+- Sometimes[*verify*] the option to move Doni along will not appear. In this instance, using [Minor Illusion](../spells/level-0/minor-illusion.md) can send Doni bit by bit towards Rikka until he is close enough to be seen by her, or vice versa with Rikka moving towards Doni. Afterwards, Rikka will go to the refugees camp in [The Hollow](../locations/the-hollow.md), at the site that [Bex](../creatures/bex.md) and [Danis](../creatures/danis.md) were staying previously. Once there, the party can speak with Rikka to complete the quest.

@@ -16,11 +16,11 @@ wiki_categories:
 
 # Save Arabella
 
-**Save Arabella** is a [Quest](https://bg3.wiki/wiki/Quest) available in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), and begins when nearing the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool). [Kagha](https://bg3.wiki/wiki/Kagha), acting leader of the druids, is holding a tiefling child captive. Her parents want to make sure she is okay.
+**Save Arabella** is a [Quest](quests.md) available in the [Emerald Grove](../locations/emerald-grove.md), and begins when nearing the [Sacred Pool](../locations/sacred-pool.md). [Kagha](../creatures/kagha.md), acting leader of the druids, is holding a tiefling child captive. Her parents want to make sure she is okay.
 
 > “ Girl? You mean **parasite**. „
 
-— [Kagha](https://bg3.wiki/wiki/Kagha), lover of all nature's children
+— [Kagha](../creatures/kagha.md), lover of all nature's children
 
 ## Objectives
 
@@ -42,9 +42,9 @@ Return to Arabella's Parents.
 
 ## Walkthrough
 
-Upon approaching the [Druid's Chambers](https://bg3.wiki/wiki/Druid%27s_Chambers), the party can encounter a group of [Tiefling Refugees](https://bg3.wiki/wiki/Tiefling_Refugees) arguing with the druids inside. [Komira](https://bg3.wiki/wiki/Komira) and [Locke](https://bg3.wiki/wiki/Locke) ask the party to head into the Chambers and check on their daughter [Arabella](https://bg3.wiki/wiki/Arabella). Arabella was caught stealing the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus), a component that can be used in a magical ritual; the druids are using it in this way to seal off the Grove from outsiders.
+Upon approaching the [Druid's Chambers](https://bg3.wiki/wiki/Druid's_Chambers), the party can encounter a group of [Tiefling Refugees](../lore/tiefling-refugees.md) arguing with the druids inside. [Komira](../creatures/komira.md) and [Locke](../creatures/locke.md) ask the party to head into the Chambers and check on their daughter [Arabella](../creatures/arabella.md). Arabella was caught stealing the [Idol of Silvanus](../items/other/idol-of-silvanus.md), a component that can be used in a magical ritual; the druids are using it in this way to seal off the Grove from outsiders.
 
-The druids at the gate initially try to stop the party but, unless attacked or ignored repeatedly, soon relent and let them through. Upon entering the Druid's Chambers, Arabella can be found standing in judgement in front of [Kagha](https://bg3.wiki/wiki/Kagha). Also present are some other druids and Kagha's restless, venomous snake [Teela](https://bg3.wiki/wiki/Teela). The party can watch and do nothing, in which case Teela bites and kills Arabella. If choosing to attack, a large-scale fight begins between the druids and the tieflings in the whole grove, where the druid [Rath](https://bg3.wiki/wiki/Rath) then fights on the side of the tieflings.
+The druids at the gate initially try to stop the party but, unless attacked or ignored repeatedly, soon relent and let them through. Upon entering the Druid's Chambers, Arabella can be found standing in judgement in front of [Kagha](../creatures/kagha.md). Also present are some other druids and Kagha's restless, venomous snake [Teela](../creatures/teela.md). The party can watch and do nothing, in which case Teela bites and kills Arabella. If choosing to attack, a large-scale fight begins between the druids and the tieflings in the whole grove, where the druid [Rath](../creatures/rath.md) then fights on the side of the tieflings.
 
 To avoid both, the death of Arabella and the start of a fight, the party can attempt to reason with Kagha:
 
@@ -80,16 +80,16 @@ If the check is failed, there is another chance to convince Kagha to see reason:
 - [PERSUASION] Let the child go, so she can spread word to the others of your might. (DC 10)
 - [TIEFLING] [PERSUASION] Let the child go, so she can spread word to the others of your might. (DC 15)
 
-If succeeding any of these checks, Arabella is saved. Otherwise, [Teela](https://bg3.wiki/wiki/Teela) bites and kills Arabella. Whatever the outcome, the party can report it to her parents, which completes the quest.
+If succeeding any of these checks, Arabella is saved. Otherwise, [Teela](../creatures/teela.md) bites and kills Arabella. Whatever the outcome, the party can report it to her parents, which completes the quest.
 
 ### Consequences
 
-If [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) is resolved in favor of the tieflings, Arabella's fate has significant consequences:
+If [Save the Refugees](save-the-refugees.md) is resolved in favor of the tieflings, Arabella's fate has significant consequences:
 
-- Arabella's survival is a key factor in [Kagha's fate](https://bg3.wiki/wiki/Kagha#Kagha's_fate)
+- Arabella's survival is a key factor in [Kagha's fate](../creatures/kagha.md)
 - If Arabella survives, she can be found in:
-  - [Act Two](https://bg3.wiki/wiki/Act_Two), starting the quest [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents)
-  - [Act Three](https://bg3.wiki/wiki/Act_Three), as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) (provided she survives Act Two)
+  - [Act Two](acts/act-two.md), starting the quest [Find Arabella's Parents](find-arabellas-parents.md)
+  - [Act Three](acts/act-three.md), as part of [Gather Your Allies](gather-your-allies-quest.md) (provided she survives Act Two)
 
 ## Companion Approval
 
@@ -97,18 +97,18 @@ Passing a Persuasion or Nature check:
 
 +8 +5 -1 +5 +5
 
-Passing the Intimidation check as Lae'zel or talking to Teela with [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) as a Druid:
+Passing the Intimidation check as Lae'zel or talking to Teela with [Speak with Animals](../spells/level-1/speak-with-animals.md) as a Druid:
 
 +8
 
-In either case, if Gale has been recruited, his approval increases even if he is not present. This is one of several actions which advance the first stage of his personal quest, [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep).
+In either case, if Gale has been recruited, his approval increases even if he is not present. This is one of several actions which advance the first stage of his personal quest, [The Wizard of Waterdeep](the-wizard-of-waterdeep.md).
 
 ## Quest rewards
 
 - 45 XP
-- [Komira's Locket](https://bg3.wiki/wiki/Komira%27s_Locket), if Arabella is saved
-- [Not On My Watch](https://bg3.wiki/wiki/Urchin#Not_On_My_Watch) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Snake Whisperer](https://bg3.wiki/wiki/Folk_Hero#Snake_Whisperer) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
+- [Komira's Locket](../equipment/amulets/komiras-locket.md), if Arabella is saved
+- [Not On My Watch](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Snake Whisperer](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
 
 ## Notes and references
 

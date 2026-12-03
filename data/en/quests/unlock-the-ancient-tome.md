@@ -72,7 +72,7 @@ The [Necromancy of Thay](../items/books/necromancy-of-thay.md) can be obtained d
 
 There are two ways to find the [Dark Amethyst](../items/other/dark-amethyst.md) needed to unlock the book.
 
-One is to enter the blacksmith's basement north of the Blighted Village waypoint (this is also the same basement where [Finish the Masterwork Weapon](https://bg3.wiki/wiki/Finish_the_Masterwork_Weapon) is completed). One of the northern walls is cracked and can be destroyed with force damage, which leads to the Whispering Depths.
+One is to enter the blacksmith's basement north of the Blighted Village waypoint (this is also the same basement where [Finish the Masterwork Weapon](finish-the-masterwork-weapon.md) is completed). One of the northern walls is cracked and can be destroyed with force damage, which leads to the Whispering Depths.
 
 The other way is to investigate the well X: 23 Y: 400 north of the waypoint. Choose "[INVESTIGATION] Peer into the well" and then climb the bucket rope ladder down into the well to arrive at the cave. Inside the cave is an Apprentice's Pack X: -494 Y: -364 which has more information on the stone's whereabouts. The Dark Amethyst is deeper in the cave, in the western area at X: -563 Y: -353, below the [Spider Matriarch's](../creatures/phase-spider-matriarch.md) webs. Either sneak past the horde of spiders, or defeat them all. Defeating the matriarch grants the [Poisoner's Robe](../equipment/armour/poisoners-robe.md).
 
@@ -83,7 +83,7 @@ With both the Dark Amethyst and the *Necromancy of Thay* in the party's inventor
 Once unlocked, there are several options for the book:
 
 - Open and read it
-- Give it to [Astarion](../creatures/astarion.md) or [Gale](https://bg3.wiki/wiki/Gale)
+- Give it to [Astarion](../creatures/astarion.md) or [Gale](../creatures/gale.md)
 - Drop it and proceed with [Destroy the Ancient Tome](destroy-the-ancient-tome.md)
 
 If opened and read, the reading party member must pass three Wisdom saving throws to avoid being cursed. See the [Necromancy of Thay](../items/books/necromancy-of-thay.md) for full details on this interaction. Turning at least one page of the book grants the reader the [Speak with Dead](../spells/level-3/speak-with-dead.md) spell and the [Forbidden Knowledge](../features/passive/forbidden-knowledge.md) buff. Once all three saving throws are passed, the book snaps shut. Choosing to give the book to Astarion grants approval points from him and a special cutscene at camp.
@@ -98,7 +98,7 @@ There are several hints about the *Necromancy of Thay* and the *Tharchiate Codex
 
 - A book on necromantic tomes on the rooftop of [Moonrise Towers](../locations/moonrise-towers.md) also makes reference to the *Tharchiate Codex*.
 - [Mystic Carrion](../creatures/mystic-carrion.md) in the [Lower City](../locations/lower-city.md) of Baldur's Gate can be paid to reveal that the [Sorcerous Sundries](../locations/sorcerous-sundries.md) holds the Codex in its [Sorcerous Vault](../locations/sorcerous-vault.md).
-- [Gale](https://bg3.wiki/wiki/Gale) and [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) will also reveal that Sorcerous Sundries holds the Codex in the Sorcerous Vault.
+- [Gale](../creatures/gale.md) and [Tolna Tome-Monger](../creatures/tolna-tome-monger.md) will also reveal that Sorcerous Sundries holds the Codex in the Sorcerous Vault.
 
 The *Tharchiate Codex* is in the **Elminster** section of the Vault, which can be unlocked by opening doors in this order: Silverhand -> Evocation -> Wish. If the *Necromancy of Thay* was given to Astarion or Gale, they must be the controlled character and also hold The Tharchiate Codex in order to fully comprehend the text and unlock its secrets.
 

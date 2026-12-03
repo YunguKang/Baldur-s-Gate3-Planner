@@ -14,7 +14,7 @@ wiki_categories:
 
 # Get Past the Rubble
 
-**Get Past the Rubble** is a sub-[quest](https://bg3.wiki/wiki/Quest) of [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be started by speaking with [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall) at [Grymforge](https://bg3.wiki/wiki/Grymforge) or using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to speak to the deep rothé.[1]
+**Get Past the Rubble** is a sub-[quest](quests.md) of [The Adamantine Forge](adamantine-forge-quest.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by speaking with [Herdmaster Skarjall](../creatures/skarjall.md) at [Grymforge](../locations/grymforge.md) or using [Speak with Animals](../spells/level-1/speak-with-animals.md) to speak to the deep rothé.[1]
 
 ## Objectives
 
@@ -32,7 +32,7 @@ Quest Complete
 
 ## Walkthrough
 
-After entering [Grymforge](https://bg3.wiki/wiki/Grymforge), the party can climb the stairs and travel north to encounter [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall) at X: -668 Y: 442. Skarjall orders the party to whip the [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) that are clearing out rubble. If asked why, passing a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) causes Skarjall to show the party a piece of [Adamantine Slag](https://bg3.wiki/wiki/Adamantine_Slag), revealing the presence of nearby adamantine. He offers to pay the party in gold if they clear the rubble, but asserts that the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) is clan property.
+After entering [Grymforge](../locations/grymforge.md), the party can climb the stairs and travel north to encounter [Herdmaster Skarjall](../creatures/skarjall.md) at X: -668 Y: 442. Skarjall orders the party to whip the [Deep Rothé](../creatures/deep-rothe.md) that are clearing out rubble. If asked why, passing a DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) causes Skarjall to show the party a piece of [Adamantine Slag](../items/other/adamantine-slag.md), revealing the presence of nearby adamantine. He offers to pay the party in gold if they clear the rubble, but asserts that the [Adamantine Forge](../locations/adamantine-forge-location.md) is clan property.
 
 The party's interaction with the deep rothé can impact how the rubble is cleared:
 
@@ -57,11 +57,11 @@ The party's interaction with the deep rothé can impact how the rubble is cleare
 - [ANIMAL HANDLING] *Display your palms and murmur soft, low reassurances.* (DC 15)
 - [ANIMAL HANDLING] *Meet its eyes. Show it how calm you are - all is well.* (DC 15)
 
-If the rothé are convinced to continue working, Skarjall turns on the party, saying he wants all the spoils for himself. Then the rothé aid the party in defeating him. If the party convince the rothé to turn on their masters, then they can be asked to clear out the rubble afterwards. The rubble can also be destroyed using bludgeoning or force damage (i.e. spells like [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) or [Smokepowder Bombs](https://bg3.wiki/wiki/Smokepowder_Bomb).
+If the rothé are convinced to continue working, Skarjall turns on the party, saying he wants all the spoils for himself. Then the rothé aid the party in defeating him. If the party convince the rothé to turn on their masters, then they can be asked to clear out the rubble afterwards. The rubble can also be destroyed using bludgeoning or force damage (i.e. spells like [Eldritch Blast](../spells/level-0/eldritch-blast.md) or [Smokepowder Bombs](../items/consumables/smokepowder-bomb.md).
 
-In combat, Skarjall is joined by [Grundril](https://bg3.wiki/wiki/Grundril) and [Morgya](https://bg3.wiki/wiki/Morgya). The rest of the fortress remains neutral to the party during and after the battle.
+In combat, Skarjall is joined by [Grundril](../creatures/grundril.md) and [Morgya](../creatures/morgya.md). The rest of the fortress remains neutral to the party during and after the battle.
 
-The party can earn 80 [XP](https://bg3.wiki/wiki/Experience) at the start of the fight if the rothé are convinced to turn on their masters. Each duergar rewards 75 XP. Finally, asking the rothé to destroy the rubble rewards another 80 XP.
+The party can earn 80 [XP](../core-rules/experience.md) at the start of the fight if the rothé are convinced to turn on their masters. Each duergar rewards 75 XP. Finally, asking the rothé to destroy the rubble rewards another 80 XP.
 
 ## Companion approval
 
@@ -72,9 +72,9 @@ The party can earn 80 [XP](https://bg3.wiki/wiki/Experience) at the start of the
 
 ## Related quests
 
-- [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest))
+- [The Adamantine Forge](adamantine-forge-quest.md)
 
 ## Notes and references
 
-1. ↑ This quest is entirely optional - the Adamantine Forge can be accessed in other ways, such as using [Misty Step](https://bg3.wiki/wiki/Misty_Step) or [Fly](https://bg3.wiki/wiki/Fly_(class_action)). See [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest)) for more details.
+1. ↑ This quest is entirely optional - the Adamantine Forge can be accessed in other ways, such as using [Misty Step](../spells/level-2/misty-step.md) or [Fly](../features/actions/fly-class-action.md). See [The Adamantine Forge](adamantine-forge-quest.md) for more details.
 2. ↑ 2.0 2.1 Dialogue file: [Act1/Underdark/UND_FearfulRothe_Rothe_001](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_FearfulRothe_Rothe_001.html)

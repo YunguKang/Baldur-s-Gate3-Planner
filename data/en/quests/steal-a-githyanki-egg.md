@@ -14,7 +14,7 @@ wiki_categories:
 
 # Steal a Githyanki Egg
 
-**Steal a Githyanki Egg** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by speaking with [Lady Esther](../creatures/esther.md) at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass).
+**Steal a Githyanki Egg** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by speaking with [Lady Esther](../creatures/esther.md) at the [Mountain Pass](../locations/mountain-pass.md).
 
 ## Objectives
 
@@ -45,7 +45,7 @@ Quest Complete
 
 ## Walkthrough
 
-Lady Esther is found northeast of the Trielta Crags Waypoint in the Mountain Pass at X: -43 Y: -128. There [Esther](../creatures/esther.md) asks the party if they have seen the "stupid little hive" known as the crèche. She explains that she was chased off after trying to buy a githyanki egg. The [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) asked her to acquire one of their roe so they can incubate it and, once it hatches, raise the spawn in their tradition. Esther asks the party to acquire an egg for her, and says she will reward the party handsomely for their service.
+Lady Esther is found northeast of the Trielta Crags Waypoint in the Mountain Pass at X: -43 Y: -128. There [Esther](../creatures/esther.md) asks the party if they have seen the "stupid little hive" known as the crèche. She explains that she was chased off after trying to buy a githyanki egg. The [Society of Brilliance](../lore/society-of-brilliance.md) asked her to acquire one of their roe so they can incubate it and, once it hatches, raise the spawn in their tradition. Esther asks the party to acquire an egg for her, and says she will reward the party handsomely for their service.
 
 The party can insist on payment upfront with a successful DC 21 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), agree to do the task, refuse, or kill Esther outright.
 
@@ -61,7 +61,7 @@ After moving west and following the stairs to the north, the party can reach the
 
 ### Acquiring the egg
 
-The Hatchery northwest of the Crèche Y'llek Waypoint at X: 1322 Y: -781 is filled with a number of dangerous traps, as well as acid. To avoid getting damaged the party can use the rocks. The overseer, [Varsh Ko'kuu](https://bg3.wiki/wiki/Ko'kuu), can be met on the cliff overlooking the egg at X: 1289 Y: -759. Speaking with him reveals that there is only one egg remaining, which has a limited time to hatch before it will be destroyed by [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn).
+The Hatchery northwest of the Crèche Y'llek Waypoint at X: 1322 Y: -781 is filled with a number of dangerous traps, as well as acid. To avoid getting damaged the party can use the rocks. The overseer, [Varsh Ko'kuu](../creatures/kokuu.md), can be met on the cliff overlooking the egg at X: 1289 Y: -759. Speaking with him reveals that there is only one egg remaining, which has a limited time to hatch before it will be destroyed by [Kith'rak Therezzyn](../creatures/therezzyn.md).
 
 [1]
 
@@ -98,7 +98,7 @@ If Ko'kuu is convinced to give up the egg, he provides [Varsh Ko'kuu's Boots](..
 Once the party return to Esther, there are several options:
 
 - Esther can be given the egg, after which she rewards the party, or told the egg was destroyed, which turns her hostile.
-- Esther can be given an [Owlbear Egg](https://bg3.wiki/wiki/Owlbear_Egg) and convinced to take it with one of the following options:
+- Esther can be given an [Owlbear Egg](../items/consumables/owlbear-egg.md) and convinced to take it with one of the following options:
 
 [2]
 
@@ -119,13 +119,13 @@ Once the party return to Esther, there are several options:
 
 ## Consequences
 
-If Esther is given a genuine githyanki egg, its grown progeny appears up in a portal at the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the [Lower City](../locations/lower-city.md) in [Act Three](acts/act-three.md). The githyanki is now fully grown, going by the name [Ptaris](https://bg3.wiki/wiki/Ptaris). He reveals that he was raised by Lady Esther and a dwarf named [Havkelaag](../creatures/havkelaag.md), who sped up his aging. As a result of the Society's rigid upbringing, Ptaris murdered both of them and other Society members (including [Omeluum](../creatures/omeluum.md)). He becomes aggressive to the party if he is not convinced that the Ptarian code he was raised by was wrong. Additionally, if the egg is given to Esther, the quest [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum) does not appear during [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians).
+If Esther is given a genuine githyanki egg, its grown progeny appears up in a portal at the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the [Lower City](../locations/lower-city.md) in [Act Three](acts/act-three.md). The githyanki is now fully grown, going by the name [Ptaris](../creatures/ptaris.md). He reveals that he was raised by Lady Esther and a dwarf named [Havkelaag](../creatures/havkelaag.md), who sped up his aging. As a result of the Society's rigid upbringing, Ptaris murdered both of them and other Society members (including [Omeluum](../creatures/omeluum.md)). He becomes aggressive to the party if he is not convinced that the Ptarian code he was raised by was wrong. Additionally, if the egg is given to Esther, the quest [Retrieve Omeluum](retrieve-omeluum.md) does not appear during [Save the Gondians](save-the-gondians.md).
 
-If the egg was taken and then given away, regardless of who it was given to, [Orpheus](../creatures/orpheus.md) confronts the party about their choice if he is freed during [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus).
+If the egg was taken and then given away, regardless of who it was given to, [Orpheus](../creatures/orpheus.md) confronts the party about their choice if he is freed during [Free Orpheus](free-orpheus.md).
 
-If the egg was not given away and Lae'zel survives until the [Epilogue](https://bg3.wiki/wiki/Epilogue), she reveals that the egg has hatched, and that she has named the boy "Xan" ("freedom" in the Gith language). She notes with pride that he will have the chance to choose whatever path in life which calls to him.
+If the egg was not given away and Lae'zel survives until the [Epilogue](acts/epilogue.md), she reveals that the egg has hatched, and that she has named the boy "Xan" ("freedom" in the Gith language). She notes with pride that he will have the chance to choose whatever path in life which calls to him.
 
-If the egg was not given away or left with Lae'zel, but instead left in the camp chest of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) before the final battle, then the newspaper clippings in the epilogue have an article title alluding to the egg hatching, and the newborn Gith crawling around the bar.
+If the egg was not given away or left with Lae'zel, but instead left in the camp chest of the [Elfsong Tavern](../locations/elfsong-tavern.md) before the final battle, then the newspaper clippings in the epilogue have an article title alluding to the egg hatching, and the newborn Gith crawling around the bar.
 
 ## Bugs
 

@@ -21,7 +21,7 @@ wiki_categories:
 
 > “ What is my greatest fear? Myself. „
 
-— [The Dark Urge](../creatures/the-dark-urge-origin.md), as a possible answer to their own question when asked of them in turn while on a [date night](https://bg3.wiki/wiki/Karlach/Romance#Act_Three) with [Karlach](../creatures/karlach.md)
+— [The Dark Urge](../creatures/the-dark-urge-origin.md), as a possible answer to their own question when asked of them in turn while on a [date night](../characters/subpages/karlach-romance.md) with [Karlach](../creatures/karlach.md)
 
 D
 
@@ -103,7 +103,7 @@ Who am I? I can choose...
 
 #### Discovering the Urge
 
-After breaking free from the [Mind Flayer Pod](https://bg3.wiki/wiki/Mind_Flayer_Pod) the character realizes they are suffering from a severe loss of memory. Soon they also realize that for an unknown reason they have violent urges.
+After breaking free from the [Mind Flayer Pod](../world/mind-flayer-pod.md) the character realizes they are suffering from a severe loss of memory. Soon they also realize that for an unknown reason they have violent urges.
 
 Right after [escaping](escape-the-nautiloid.md) the [nautiloid](../locations/nautiloid.md), inspecting the corpse of the Mangled Fisher at the [Ravaged Beach](../locations/ravaged-beach.md) makes the Dark Urge smile and passing a DC 7 [Intelligence](../core-rules/abilities/intelligence.md) check reveals memory flashes of a thousand different dead.
 
@@ -129,7 +129,7 @@ It is recommended to do the Intelligence check first since selecting the Investi
 
 If passed there is no confrontation the next day. Failing the roll leads to the same result as choosing **Option 2**.
 
-[Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute) is automatically added to the Dark Urge's inventory after waking up, if Alfira had not given it to them previously.
+[Lihala's Lute](../items/other/lihalas-lute.md) is automatically added to the Dark Urge's inventory after waking up, if Alfira had not given it to them previously.
 
 #### Option 2: Go back to sleep
 
@@ -159,13 +159,13 @@ If the Dark Urge is held responsible for Alfira's murder, most companions in pri
 
 #### Quill Grootslang
 
-If Alfira is killed or [knocked out](../conditions/knocked-out.md) prior to starting this Long Rest, [Quil Grootslang](../creatures/quil-grootslang.md) shows up instead. The scene is otherwise identical. Alternatively, if the Dark Urge is killed after Alfira or Quil appears but before ending the night, the above cutscenes will not play; the Urge may then be resurrected the next day. In this scenario the bard is **still** revealed as having been ritually sacrificed at dawn, but when [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears he admits to managing the Urge's affairs in their absence. In this case, the player character receives neither the earlier Inspiration point nor [The Deathstalker Mantle](../equipment/cloaks/the-deathstalker-mantle.md).
+If Alfira is killed or [knocked out](../conditions/knocked-out.md) prior to starting this Long Rest, [Quil Grootslang](../creatures/quil-grootslang.md) shows up instead. The scene is otherwise identical. Alternatively, if the Dark Urge is killed after Alfira or Quil appears but before ending the night, the above cutscenes will not play; the Urge may then be resurrected the next day. In this scenario the bard is **still** revealed as having been ritually sacrificed at dawn, but when [Sceleritas Fel](../creatures/sceleritas-fel.md) appears he admits to managing the Urge's affairs in their absence. In this case, the player character receives neither the earlier Inspiration point nor [The Deathstalker Mantle](../equipment/cloaks/the-deathstalker-mantle.md).
 
 ## Quotes
 
 > “ Everyone hates you. „
 
-— [White Raven](https://bg3.wiki/wiki/Raven_(white)), speaking to the Dark Urge, if they have Speak with Animals active
+— [White Raven](../creatures/raven-white.md), speaking to the Dark Urge, if they have Speak with Animals active
 
 > “ Not as much as I hate myself. „
 
@@ -174,7 +174,7 @@ If Alfira is killed or [knocked out](../conditions/knocked-out.md) prior to star
 > “ Good. You should hate yourself - you're vicious and hateful and cruel. Everyone who loves you will suffer and die!
 > Slitting your own throat would be a kindness. HAH! „
 
-— [White Raven](https://bg3.wiki/wiki/Raven_(white)), with a barbed (and possibly prescient) retort to The Dark Urge
+— [White Raven](../creatures/raven-white.md), with a barbed (and possibly prescient) retort to The Dark Urge
 
 ## Achievements
 

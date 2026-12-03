@@ -14,7 +14,7 @@ wiki_categories:
 
 # Forging a Heart
 
-**Forging a Heart** is a sub-[quest](https://bg3.wiki/wiki/Quest) of the quest [Servant of None](https://bg3.wiki/wiki/Servant_of_None) for [Karlach's](https://bg3.wiki/wiki/Karlach) origin in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. Karlach's infernal engine needs repairing by an infernal mechanic, the nearest being [Dammon](https://bg3.wiki/wiki/Dammon), who can be found at his makeshift forge in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Forging a Heart** is a sub-[quest](quests.md) of the quest [Servant of None](servant-of-none.md) for [Karlach's](../creatures/karlach.md) origin in [Act One](acts/act-one.md) of Baldur's Gate 3. Karlach's infernal engine needs repairing by an infernal mechanic, the nearest being [Dammon](../creatures/dammon.md), who can be found at his makeshift forge in the [Emerald Grove](../locations/emerald-grove.md).
 
 ## Objectives
 
@@ -76,18 +76,18 @@ Quest Completed!
 
 ## Walkthrough
 
-Karlach's engine can receive two upgrades from Dammon, who can be found in a new location during each Act: [The Hollow](https://bg3.wiki/wiki/The_Hollow) during Act One, [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during Act Two, and the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine) during Act Three.
+Karlach's engine can receive two upgrades from Dammon, who can be found in a new location during each Act: [The Hollow](../locations/the-hollow.md) during Act One, [Last Light Inn](../locations/last-light-inn.md) during Act Two, and the [Forge of the Nine](../locations/forge-of-the-nine.md) during Act Three.
 
 If the first upgrade is done in The Grove, then Dammon says he needs to think further on how he can help Karlach. He does not have a clear idea until after meeting up with him again in the Last Light Inn. If initially encountering Dammon at the Last Light Inn, both upgrades can be received after a Long Rest. If Dammon is not met before but then in Baldur's Gate, both upgrades can be received at the Forge of the Nine after a Long Rest.
 
 ### Emerald Grove
 
-Dammon examines Karlach's engine, and relays it might be repaired, but he needs some [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron). During Act One, it can be found at the following locations:
+Dammon examines Karlach's engine, and relays it might be repaired, but he needs some [Infernal Iron](../items/other/infernal-iron.md). During Act One, it can be found at the following locations:
 
-- Inside a chest in the basement of a house in [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) at X: -434 Y: -370
-- Inside [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) Treasure Crates in [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 298 Y: 66
-- Inside a trapped chest, in a locked room in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) at X: 285 Y: -165
-- Purchased from or given by Stonemason [Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](https://bg3.wiki/wiki/Grymforge) at X: -662 Y: 375
+- Inside a chest in the basement of a house in [Blighted Village](../meta/blighted-village.md) at X: -434 Y: -370
+- Inside [Dror Ragzlin's](../creatures/dror-ragzlin.md) Treasure Crates in [Shattered Sanctum](../locations/shattered-sanctum.md) at X: 298 Y: 66
+- Inside a trapped chest, in a locked room in the [Zhentarim Basement](../locations/zhentarim-basement.md) at X: 285 Y: -165
+- Purchased from or given by Stonemason [Kith](../creatures/kith.md) in [Grymforge](../locations/grymforge.md) at X: -662 Y: 375
 
 Karlach can return to Dammon with the iron, which improves her condition, but does not completely stabilise it.
 
@@ -95,16 +95,16 @@ If Dammon dies (for example, during the raid on the grove), there are no other i
 
 ### Last Light Inn
 
-If Dammon survives Act One and the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), he can be found at the Last Light Inn. He needs another piece of infernal iron to make more improvements; any remaining iron from Act One can still be retrieved at this point, otherwise more can be found in the Shadow-Cursed Lands:
+If Dammon survives Act One and the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), he can be found at the Last Light Inn. He needs another piece of infernal iron to make more improvements; any remaining iron from Act One can still be retrieved at this point, otherwise more can be found in the Shadow-Cursed Lands:
 
-- In the [Reithwin Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) at X: -106 Y: 17
-- Inside an opulent chest in the vault room near [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) at X: -821 Y: -752.
+- In the [Reithwin Mason's Guild](../locations/masons-guild.md) at X: -106 Y: 17
+- Inside an opulent chest in the vault room near [Balthazar](../creatures/balthazar.md) in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) at X: -821 Y: -752.
 
 This time, Dammon's repairs allow Karlach to safely touch others.
 
 ### Lower City
 
-During Act Three, Dammon can be found at the Forge of the Nine in the [Lower City](https://bg3.wiki/wiki/Lower_City), to give one last tune up to Karlach's engine. He again needs infernal iron, which can now only be retrieved from locations in and around Baldur's Gate:
+During Act Three, Dammon can be found at the Forge of the Nine in the [Lower City](../locations/lower-city.md), to give one last tune up to Karlach's engine. He again needs infernal iron, which can now only be retrieved from locations in and around Baldur's Gate:
 
-- Found on the floor in [Flymm Cargo's Basement](https://bg3.wiki/wiki/Flymm_Cargo#Basement) at X: -1078 Y: 312
-- Carried by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+- Found on the floor in [Flymm Cargo's Basement](../locations/flymm-cargo.md) at X: -1078 Y: 312
+- Carried by [Steel Watchers](../races/steel-watcher.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md)

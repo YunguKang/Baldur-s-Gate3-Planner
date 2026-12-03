@@ -14,7 +14,7 @@ wiki_categories:
 
 # Steal the Sacred Idol
 
-**Steal the Sacred Idol** is a [Quest](https://bg3.wiki/wiki/Quest) in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be initiated by speaking with [Mol](https://bg3.wiki/wiki/Mol) after earning her trust by helping the various tiefling children in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove).
+**Steal the Sacred Idol** is a [Quest](quests.md) in the [Druid Grove](../locations/emerald-grove.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be initiated by speaking with [Mol](../creatures/mol.md) after earning her trust by helping the various tiefling children in the [Druid Grove](../locations/emerald-grove.md).
 
 ## Objectives
 
@@ -52,37 +52,37 @@ Quest Complete
 
 In order to receive this quest, the party must be on good terms with the tiefling children in the Grove. A variety of quests influence how Mol sees them:
 
-- [Find Your Belongings](https://bg3.wiki/wiki/Find_Your_Belongings) - Not threatening the tiefling children
-- [Investigate the Beach](https://bg3.wiki/wiki/Investigate_the_Beach) - Saving [Mirkon](https://bg3.wiki/wiki/Mirkon) from the Harpies
-- [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket) - Resolving the conflict with [Meli](https://bg3.wiki/wiki/Meli) keeping the locket
-- [Save Arabella](https://bg3.wiki/wiki/Save_Arabella) - Saving [Arabella](https://bg3.wiki/wiki/Arabella) from Teela
+- [Find Your Belongings](find-your-belongings.md) - Not threatening the tiefling children
+- [Investigate the Beach](investigate-the-beach.md) - Saving [Mirkon](../creatures/mirkon.md) from the Harpies
+- [Return the Locket](return-the-locket.md) - Resolving the conflict with [Meli](../creatures/meli.md) keeping the locket
+- [Save Arabella](save-arabella.md) - Saving [Arabella](../creatures/arabella.md) from Teela
 
-The most effective way to gain Mol's respect is to rescue Mirkon. He informs the party about the location of the [tiefling hideout](https://bg3.wiki/wiki/Tiefling_Hideout) and the password needed to enter, allowing a simple path forward. Once inside, Mol greets the party and thanks them for all the good deeds they've done for the children. Choosing *Thought you might need help with something* results in Mol requesting the party steal the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus) as revenge for hurting Arabella and the other tiefling refugees. Agreeing to steal the idol starts the quest. If not choosing the dialogue option to help Mol the party is locked out of the quest and its reward.
+The most effective way to gain Mol's respect is to rescue Mirkon. He informs the party about the location of the [tiefling hideout](../locations/tiefling-hideout.md) and the password needed to enter, allowing a simple path forward. Once inside, Mol greets the party and thanks them for all the good deeds they've done for the children. Choosing *Thought you might need help with something* results in Mol requesting the party steal the [Idol of Silvanus](../items/other/idol-of-silvanus.md) as revenge for hurting Arabella and the other tiefling refugees. Agreeing to steal the idol starts the quest. If not choosing the dialogue option to help Mol the party is locked out of the quest and its reward.
 
 ### Stealing the Idol
 
-The Idol of Silvanus is in the center of the Sacred Pool X: 243 Y: 507 right in the middle of the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) ritual and surrounded by druids.
+The Idol of Silvanus is in the center of the Sacred Pool X: 243 Y: 507 right in the middle of the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) ritual and surrounded by druids.
 
 #### Combat
 
-> Main article: [Emerald Grove/Combat](https://bg3.wiki/wiki/Emerald_Grove/Combat)
+> Main article: [Emerald Grove/Combat](../locations/emerald-grove-combat.md)
 
-Stealing the idol while the ritual is underway starts a cutscene where a signal is given and the druids commence a pre-arranged slaughter of every tiefling within the Grove. The druids also become hostile to the party with the notable exception of [Rath](https://bg3.wiki/wiki/Rath) and [Silver](https://bg3.wiki/wiki/Silver) who side with the tieflings. As the fight happens in real time, careful planning is required to avert a massacre. The final stand takes place in the makeshift prison where all the tiefling civilians are holed up. If enough of them are killed then [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) fails.
+Stealing the idol while the ritual is underway starts a cutscene where a signal is given and the druids commence a pre-arranged slaughter of every tiefling within the Grove. The druids also become hostile to the party with the notable exception of [Rath](../creatures/rath.md) and [Silver](../creatures/silver.md) who side with the tieflings. As the fight happens in real time, careful planning is required to avert a massacre. The final stand takes place in the makeshift prison where all the tiefling civilians are holed up. If enough of them are killed then [Save the Refugees](save-the-refugees.md) fails.
 
 #### Assassination
 
-If the druids in the ritual circle are killed through [Stealth](https://bg3.wiki/wiki/Stealth), the party can safely take the idol. The quest says *"now the druids are attacking the tieflings"* but the massacre cutscene does not trigger and no such attack occurs.
+If the druids in the ritual circle are killed through [Stealth](../core-rules/skills/stealth.md), the party can safely take the idol. The quest says *"now the druids are attacking the tieflings"* but the massacre cutscene does not trigger and no such attack occurs.
 
 #### Peacefully ending the rite
 
-Completing the quest [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid), or [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), ends the Rite of Thorns. Once the rite ends, this quest can no longer be started, and stealing the idol no longer immediately triggers grove wide combat – making it significantly easier to finish this quest if it was previously acquired. The idol can be discreetly stolen. Even if the party is caught, combat can be averted with a DC 15 [Deception](https://bg3.wiki/wiki/Deception) or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check). Alternatively it is possible to steal the idol and fast travel away before being confronted about the theft.
+Completing the quest [Investigate Kagha](investigate-kagha.md), [Save the First Druid](save-the-first-druid.md), or [Defeat the Goblins](defeat-the-goblins.md), ends the Rite of Thorns. Once the rite ends, this quest can no longer be started, and stealing the idol no longer immediately triggers grove wide combat – making it significantly easier to finish this quest if it was previously acquired. The idol can be discreetly stolen. Even if the party is caught, combat can be averted with a DC 15 [Deception](../core-rules/skills/deception.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md). Alternatively it is possible to steal the idol and fast travel away before being confronted about the theft.
 
 ## Quest rewards
 
-- [Ring of Protection](https://bg3.wiki/wiki/Ring_of_Protection)
-- [Heretic](https://bg3.wiki/wiki/Criminal#Heretic) ([Criminal](https://bg3.wiki/wiki/Criminal) background)
-- [Idolatry](https://bg3.wiki/wiki/Urchin#Idolatry) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Treefather's Sorrow](https://bg3.wiki/wiki/Acolyte#Treefather's_Sorrow) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background) - *only along with killing the grove druids*.
+- [Ring of Protection](../equipment/rings/ring-of-protection.md)
+- [Heretic](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
+- [Idolatry](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Treefather's Sorrow](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background) - *only along with killing the grove druids*.
 
 ## Notes
 

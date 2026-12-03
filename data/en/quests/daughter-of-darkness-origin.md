@@ -17,13 +17,13 @@ wiki_categories:
 |  | This page is in the process of being constructed or reformatted. You are welcome to contribute as well.<br>Last edited on 2026-09-12. If multiple days have passed since, this template should be removed. |
 |---|---|
 
-**Daughter of Darkness** is a personal quest for [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) [origin](https://bg3.wiki/wiki/Origin), immediately starting in the [Prologue](https://bg3.wiki/wiki/Prologue). It is titled the same as her Companion quest and has two sub-quests: [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar) and [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face).
+**Daughter of Darkness** is a personal quest for [Shadowheart's](../creatures/shadowheart.md) [origin](../character-creation/origins.md), immediately starting in the [Prologue](escape-the-nautiloid.md). It is titled the same as her Companion quest and has two sub-quests: [The Chosen of Shar](the-chosen-of-shar.md) and [A Familiar Face](a-familiar-face.md).
 
 > “ My name is Shadowheart, loyal servant of Shar, goddess of darkness and loss. There is little more I can tell you than that. 
 > My Lady Shar tasked me with a mission of such secrecy that I surrendered great swathes of my memory in order to safeguard the knowledge of it. All I know is that I must bring the artefact I hold to Baldur's Gate, and that **nothing** can stand in my way. 
 > My goddess is watching. „
 
-— [Shadowheart](https://bg3.wiki/wiki/Shadowheart), introducing herself in the Character Creation Menu
+— [Shadowheart](../creatures/shadowheart.md), introducing herself in the Character Creation Menu
 
 ## Objectives
 
@@ -124,6 +124,6 @@ Quest complete
 
 ## Playing as Shadowheart Origin
 
-Playing as an Origin naturally locks the player out of multiple interaction cutscenes that may occur when playing as any other character (including Custom ***Tav*** and The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))). Many cutscenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. Most, though, are augmented with Shadowheart's own feelings and memories, voiced by the [Narrator](https://bg3.wiki/wiki/Narrator) within the dialogue.[*verify*]
+Playing as an Origin naturally locks the player out of multiple interaction cutscenes that may occur when playing as any other character (including Custom ***Tav*** and The [Dark Urge](../creatures/the-dark-urge-origin.md)). Many cutscenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. Most, though, are augmented with Shadowheart's own feelings and memories, voiced by the [Narrator](../characters/credits-cast.md) within the dialogue.[*verify*]
 
 As a playable character, Shadowheart also has several unique cutscenes which are connected to her voluntary memory loss and the flashbacks of her true story.[*verify*]

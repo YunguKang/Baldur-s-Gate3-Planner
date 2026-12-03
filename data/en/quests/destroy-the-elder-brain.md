@@ -15,7 +15,7 @@ wiki_categories:
 
 # Destroy the Elder Brain
 
-**Destroy the Elder Brain** is a sub-quest of the [quest](https://bg3.wiki/wiki/Quest) [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3.
+**Destroy the Elder Brain** is a sub-quest of the [quest](quests.md) [Confront the Elder Brain](confront-the-elder-brain.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3.
 
 ## Objectives
 
@@ -30,11 +30,11 @@ Quest Complete
 
 ## Walkthrough
 
-During [Act Three](https://bg3.wiki/wiki/Act_Three), multiple scenes and conversations allow the party to contemplate what they will 'do' with the Elder Brain once they finally have all three [Netherstones](https://bg3.wiki/wiki/Netherstone) and confront the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain). Conversations with specific characters *may* lock the player out of some options, such as a situation where an option provided by a friendly character will be lost if a decision causes them to become permanently hostile.
+During [Act Three](acts/act-three.md), multiple scenes and conversations allow the party to contemplate what they will 'do' with the Elder Brain once they finally have all three [Netherstones](https://bg3.wiki/wiki/Netherstone) and confront the [Elder Brain](../creatures/elder-brain.md). Conversations with specific characters *may* lock the player out of some options, such as a situation where an option provided by a friendly character will be lost if a decision causes them to become permanently hostile.
 
 More contemplative scenes - such as camp conversations with multiple different "speaking" characters, or "internal monologue" style scenes where the narrator is mostly the sole speaker - have not been confirmed to lock or unlock the party from pursuing other ending outcomes.
 
-The true choice on what to do with the Elder Brain occur at the very end of [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain). Once the Elder Brain, now a [Netherbrain](https://bg3.wiki/wiki/Netherbrain), is defeated using Karsus' Compulsion, a cutscene plays where the illithid in the party uses the Netherstones to destroy the Brain.
+The true choice on what to do with the Elder Brain occur at the very end of [Confront the Elder Brain](confront-the-elder-brain.md). Once the Elder Brain, now a [Netherbrain](../creatures/the-netherbrain.md), is defeated using Karsus' Compulsion, a cutscene plays where the illithid in the party uses the Netherstones to destroy the Brain.
 
 Depending on the party's decisions prior to passing the "point of no return", the exact choices available to the player character in this interaction **will vary significantly.** Only a few specific choices result in the destruction of the Netherbrain, and the text of these choices is reasonably self-explanatory. The resolution of this quest - whether the player character actually destroys the brain or not - technically moves this quest into the "Completed" section of the journal.
 
@@ -49,7 +49,7 @@ Depending on the party's decisions prior to passing the "point of no return", th
 - *Betray Karlach. Dominate the brain. Become the Absolute.*
 - *Implore the Emperor to dominate the brain and rule the world, with you by his side.*
 
-Choose the first option and the Netherbrain is destroyed; it falls into the Chionthar River and explodes. The party members manage to safely wash up on the docks, starting the [Endings](https://bg3.wiki/wiki/Endings) and then the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+Choose the first option and the Netherbrain is destroyed; it falls into the Chionthar River and explodes. The party members manage to safely wash up on the docks, starting the [Endings](../meta/endings.md) and then the [Epilogue](acts/epilogue.md).
 
 The Dark Urge has slightly different options:
 

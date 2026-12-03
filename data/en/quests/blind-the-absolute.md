@@ -16,7 +16,7 @@ wiki_categories:
 
 # Blind the Absolute
 
-**Blind the Absolute** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) of Baldur's Gate 3. It can be started by talking to [Brithvar](https://bg3.wiki/wiki/Brithvar) in [Grymforge](https://bg3.wiki/wiki/Grymforge) and convincing him to double-cross [Nere](https://bg3.wiki/wiki/Nere).
+**Blind the Absolute** is a [Quest](quests.md) in [Act One](acts/act-one.md) of Baldur's Gate 3. It can be started by talking to [Brithvar](../creatures/brithvar.md) in [Grymforge](../locations/grymforge.md) and convincing him to double-cross [Nere](../creatures/nere.md).
 
 ## Objectives
 
@@ -35,7 +35,7 @@ Quest Complete
 
 ## Walkthrough
 
-Elder [Brithvar](https://bg3.wiki/wiki/Brithvar) can be found near the room with the cave-in at X: -626 Y: 354, having a conversation with Stone Guard [Kur](https://bg3.wiki/wiki/Kur). They are discussing how the gnomes will not be able to clear out the cave-in without explosives. One of the gnomes had recently run away with a barrel of explosives, which someone needs to track down to get [Nere](https://bg3.wiki/wiki/Nere) out.
+Elder [Brithvar](../creatures/brithvar.md) can be found near the room with the cave-in at X: -626 Y: 354, having a conversation with Stone Guard [Kur](../creatures/kur.md). They are discussing how the gnomes will not be able to clear out the cave-in without explosives. One of the gnomes had recently run away with a barrel of explosives, which someone needs to track down to get [Nere](../creatures/nere.md) out.
 
 If speaking with Brithvar, he is instantly suspicious of the party. He can smell the True Soul 'stink' on them. If the player character admits to being a True Soul, both Brithvar and Kur become hostile. If denying being a True Soul, there is a chance to work with the duergar mutineers:
 
@@ -49,9 +49,9 @@ If speaking with Brithvar, he is instantly suspicious of the party. He can smell
 - [WISDOM] *Cast Detect Thoughts.* (DC 11)
   - That's not me you smell. You must still be catching Nere's scent.
 
-If successful in convincing Brithvar that the party members are not cultists, he offers an opportunity for gold: freeing [Nere](https://bg3.wiki/wiki/Nere), then taking him down and stealing *his* gold. The party would get a cut of the spoils. A successful DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) with *"Sounds good. I expect half the spoils."* gains an extra payout. Brithvar says that the party must deal with the [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature)) first, to prevent more True Souls come running when they realise what is happening. The party can also ask him for leads on getting Nere out, to which he refers them to the gnomes.
+If successful in convincing Brithvar that the party members are not cultists, he offers an opportunity for gold: freeing [Nere](../creatures/nere.md), then taking him down and stealing *his* gold. The party would get a cut of the spoils. A successful DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) with *"Sounds good. I expect half the spoils."* gains an extra payout. Brithvar says that the party must deal with the [Scrying Eye (creature)](../creatures/scrying-eye-creature.md) first, to prevent more True Souls come running when they realise what is happening. The party can also ask him for leads on getting Nere out, to which he refers them to the gnomes.
 
-The party can wait for the scrying eye to patrol a more remote area to take it down. Its basic patrol route is from inside the cave-in room, down the stairs, to the dock area, and back. It can begin following the party if they act suspiciously (i.e. hiding in front of the eye), but quickly returns to its route. If the eye follows the party, this allows to lead it to a secluded place to destroy. There are several secluded spots around which can be used for fulfilling the quest, such as the room below [Magmar's](https://bg3.wiki/wiki/Magmar) guarding post.
+The party can wait for the scrying eye to patrol a more remote area to take it down. Its basic patrol route is from inside the cave-in room, down the stairs, to the dock area, and back. It can begin following the party if they act suspiciously (i.e. hiding in front of the eye), but quickly returns to its route. If the eye follows the party, this allows to lead it to a secluded place to destroy. There are several secluded spots around which can be used for fulfilling the quest, such as the room below [Magmar's](../creatures/magmar.md) guarding post.
 
 If the party is caught killing the scrying eye, a guard confronts the killer.[2] At this point, the guard can still be persuaded or deceived into standing down, otherwise the duergar become hostile.[3]
 

@@ -15,7 +15,7 @@ wiki_categories:
 
 # Free the Artist
 
-**Free the Artist** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act One](https://bg3.wiki/wiki/Act_One) and [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It is started by speaking with [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) at the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) in Act One and does not resume until Act Three in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Free the Artist** is a [Quest](quests.md) in [Act One](acts/act-one.md) and [Act Three](acts/act-three.md) of Baldur's Gate 3. It is started by speaking with [Oskar Fevras](../creatures/oskar-fevras.md) at the [Zhentarim Basement](../locations/zhentarim-basement.md) in Act One and does not resume until Act Three in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Objectives
 
@@ -120,7 +120,7 @@ Quest Complete
 
 ### The Zhentarim Hideout
 
-During Act One, to find Oskar, the Zhentarim Hideout must first be located. It is in a barn west of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), at the shabby door at X: -113 Y: 613. The party is automatically aware of the Zhentarim Hideout depending on how [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) was dealt with. If the party undertakes this quest and manages to spare Rugan's life, he shares the location of the hideout along with the password need to enter. With a successful perception check, the party notices a man, [Salazon](https://bg3.wiki/wiki/Salazon), crouching behind some shelves. Reciting the password *"Little serpent, long shadow"* has him stand down immediately and provide the key to a wardrobe which leads into the hideout. If the party does not have the password, there are several other options to get past him:
+During Act One, to find Oskar, the Zhentarim Hideout must first be located. It is in a barn west of [Waukeen's Rest](../locations/waukeens-rest.md), at the shabby door at X: -113 Y: 613. The party is automatically aware of the Zhentarim Hideout depending on how [Find the Missing Shipment](find-the-missing-shipment.md) was dealt with. If the party undertakes this quest and manages to spare Rugan's life, he shares the location of the hideout along with the password need to enter. With a successful perception check, the party notices a man, [Salazon](../creatures/salazon.md), crouching behind some shelves. Reciting the password *"Little serpent, long shadow"* has him stand down immediately and provide the key to a wardrobe which leads into the hideout. If the party does not have the password, there are several other options to get past him:
 
 [1]
 
@@ -135,7 +135,7 @@ During Act One, to find Oskar, the Zhentarim Hideout must first be located. It i
 - [WILD MAGIC] [PERSUASION] Every spell I cast could be my last. You think I fear death? (DC 15)
 - [WIZARD] [PERSUASION] That spell, in close quarters? You're going to hurt yourself. (DC 15)
 
-Having Salazon stand down allows the Zhentarim to be dealt with peacefully. Enter the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) and follow the path down to encounter [Brem](https://bg3.wiki/wiki/Brem) at X: 295 Y: -250. Brem is a trader for the Zhentarim and is holding an artist, [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras), hostage. He offers to have Oskar paint a portrait, for a fee. Speaking to Brem before Oskar provides unique dialogue options to persuade him that Oskar is more trouble than he is worth.
+Having Salazon stand down allows the Zhentarim to be dealt with peacefully. Enter the [Zhentarim Basement](../locations/zhentarim-basement.md) and follow the path down to encounter [Brem](../creatures/brem.md) at X: 295 Y: -250. Brem is a trader for the Zhentarim and is holding an artist, [Oskar Fevras](../creatures/oskar-fevras.md), hostage. He offers to have Oskar paint a portrait, for a fee. Speaking to Brem before Oskar provides unique dialogue options to persuade him that Oskar is more trouble than he is worth.
 
 If the interacting party member choosing *"A 'pet artist'?"* to ask Brem more about Oskar, he explains they found him wandering the wilds, and that he *"needed protection"*. Choosing '*Protection'. It sounds a bit more like kidnapping.* unlocks a dialogue about letting Oskar go:
 
@@ -150,40 +150,40 @@ If the interacting party member choosing *"A 'pet artist'?"* to ask Brem more ab
 - [PALADIN] [PERSUASION] Slavekeeping's bad for business with any halfway-moral customer. Let him go. (DC 15)
 - [GITHYANKI] [INTIMIDATION] Here's my offer: give me your slave, or become mine. (DC 15) +1 +1 +1 +1 +1
 
-Choosing *"Fine, I'll buy him. How much?"* causes Brem to name a price: 1,000 gold. This price can be reduced to 600 gold with a successful DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 20 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check).[3]
+Choosing *"Fine, I'll buy him. How much?"* causes Brem to name a price: 1,000 gold. This price can be reduced to 600 gold with a successful DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 20 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md).[3]
 
-If a party member speaks to Oskar to inform him of the good news, more information can be gleaned about Oskar - he is engaged to a wealthy woman but conflicted about leaving behind his first love. He asks for more gold for the road, stating his fiancé can repay the party handsomely for rescuing him. Regardless of paying up, he successfully escapes and returns to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), granting the following inspiration:
+If a party member speaks to Oskar to inform him of the good news, more information can be gleaned about Oskar - he is engaged to a wealthy woman but conflicted about leaving behind his first love. He asks for more gold for the road, stating his fiancé can repay the party handsomely for rescuing him. Regardless of paying up, he successfully escapes and returns to [Baldur's Gate](../locations/baldurs-gate.md), granting the following inspiration:
 
-- [An Artist in Need](https://bg3.wiki/wiki/Guild_Artisan#An_Artist_in_Need) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background)
-- [The Price of Ink](https://bg3.wiki/wiki/Entertainer#The_Price_of_Ink) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
+- [An Artist in Need](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
+- [The Price of Ink](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 
 ### Lady Jannath's Estate
 
-Once in Act Three, the party can attempt to meet with Oskar in Baldur's Gate. Oskar can be sought out within the [Lower City](https://bg3.wiki/wiki/Lower_City) at [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) at X: -254 Y: -76. A butler named [Tarhun Mnemonis](https://bg3.wiki/wiki/Tarhun_Mnemonis) guards the door. Tarhun explains that [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) sent away all the servants on vacation, including him. As he is on vacation, he cannot stop anyone from entering the estate, though he does warn against it. While the conversation is ongoing, screaming and banging can be heard from within the mansion.
+Once in Act Three, the party can attempt to meet with Oskar in Baldur's Gate. Oskar can be sought out within the [Lower City](../locations/lower-city.md) at [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) at X: -254 Y: -76. A butler named [Tarhun Mnemonis](../creatures/tarhun-mnemonis.md) guards the door. Tarhun explains that [Lady Jannath](../creatures/fireliia-jannath.md) sent away all the servants on vacation, including him. As he is on vacation, he cannot stop anyone from entering the estate, though he does warn against it. While the conversation is ongoing, screaming and banging can be heard from within the mansion.
 
-On entering the mansion through the front door, it becomes apparent something ghostly is occurring: chairs and various objects are floating and, as the party climbs the stairs, they start to attack. Use [dashes](https://bg3.wiki/wiki/Dash) and [jumps](https://bg3.wiki/wiki/Jump) to reach Lady Jannath and a possessed Oskar, who are in a bedroom behind double doors on the third floor at X: -251 Y: -55 (second floor if coming from the rear entrance).
+On entering the mansion through the front door, it becomes apparent something ghostly is occurring: chairs and various objects are floating and, as the party climbs the stairs, they start to attack. Use [dashes](../features/actions/dash.md) and [jumps](../features/actions/jump.md) to reach Lady Jannath and a possessed Oskar, who are in a bedroom behind double doors on the third floor at X: -251 Y: -55 (second floor if coming from the rear entrance).
 
-After a short cutscene, three [Poltergeists](https://bg3.wiki/wiki/Poltergeist) spawn and attack the party. [Knocking out](https://bg3.wiki/wiki/Knocked_Out) Oskar immediately kills the three poltergeists. Killing Oscar causes Jannath to immediately kick the party out and prematurely end the quest. If the party cannot knock Oskar out and instead kills the poltergeists manually, they turn invisible. [Volo's Ersatz Eye](https://bg3.wiki/wiki/Volo%27s_Ersatz_Eye) and other sources of [See Invisibility](https://bg3.wiki/wiki/See_Invisibility) can help in this encounter. [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) and [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) are also helpful.
+After a short cutscene, three [Poltergeists](../creatures/poltergeist.md) spawn and attack the party. [Knocking out](../conditions/knocked-out.md) Oskar immediately kills the three poltergeists. Killing Oscar causes Jannath to immediately kick the party out and prematurely end the quest. If the party cannot knock Oskar out and instead kills the poltergeists manually, they turn invisible. [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md) and other sources of [See Invisibility](../spells/level-2/see-invisibility.md) can help in this encounter. [Faerie Fire](../spells/level-1/faerie-fire.md) and [Spirit Guardians](../spells/level-3/spirit-guardians.md) are also helpful.
 
 Once the poltergeists are dealt with, Jannath pleads with the party to help her. She needs discretion, which is why she sent the servants away. She notes there appears to be something off about the atelier at the top floor and directs the party to investigate there. Also, they can find the clues on what exactly they should look for while exploring the estate office on the first floor: a note on the desk telling about a secret cubby constructed in the atelier.*[See: Bugs]*
 
-If one or more party members go to the atelier they must deal with a number of cursed skulls. The skulls deal thunder damage, knocking back those who approach. Using [Silence](https://bg3.wiki/wiki/Silence) can stop the skulls from casting their spells. The party can then use [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) or throw a bludgeoning weapon with the thrown property at them, which destroys them in one attack. Also [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) can be useful to be rid of the skulls.
+If one or more party members go to the atelier they must deal with a number of cursed skulls. The skulls deal thunder damage, knocking back those who approach. Using [Silence](../spells/level-2/silence.md) can stop the skulls from casting their spells. The party can then use [Remove Curse](../spells/level-3/remove-curse.md) or throw a bludgeoning weapon with the thrown property at them, which destroys them in one attack. Also [Spirit Guardians](../spells/level-3/spirit-guardians.md) can be useful to be rid of the skulls.
 
-Once in the atelier at X: -268 Y: -52, a perception check reveals a strange wall. The wall can be accessed by a trick with Oskar's portraits. Taking the portrait of Oskar that is leaning against the western wall and then combining it with the empty easel opens up an additional section of the room and the possessed portrait within. There is also a locked chest behind the portrait. Lockpick the chest (DC 20) and read the [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras) within. The letter reveals Oskar was corresponding with someone named [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) who was helping him with his ghostly problems.
+Once in the atelier at X: -268 Y: -52, a perception check reveals a strange wall. The wall can be accessed by a trick with Oskar's portraits. Taking the portrait of Oskar that is leaning against the western wall and then combining it with the empty easel opens up an additional section of the room and the possessed portrait within. There is also a locked chest behind the portrait. Lockpick the chest (DC 20) and read the [Letter to Oskar Fevras](../items/books/letter-to-oskar-fevras.md) within. The letter reveals Oskar was corresponding with someone named [Mystic Carrion](../creatures/mystic-carrion.md) who was helping him with his ghostly problems.
 
 ### Mystic Carrion's Mansion
 
-The party must venture to [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) at X: -8 Y: -158 to find Mystic Carrion. The western wall can be destroyed, lockpicked, or the passphrase from Oskar's letter can be used to open it.
+The party must venture to [Philgrave's Mansion](../locations/philgraves-mansion.md) at X: -8 Y: -158 to find Mystic Carrion. The western wall can be destroyed, lockpicked, or the passphrase from Oskar's letter can be used to open it.
 
-Talking to Mystic Carrion about Oskar lets Mystic Carrion remember dealing with him. He offers a solution - the [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation) - for the price of 3,000 gold. He is, however, willing to waive the fee if the party agrees to find his missing servant, [Thrumbo](https://bg3.wiki/wiki/Thrumbo), as part of [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant). If Mystic Carrion is ultimately killed, the Torch is in a gilded chest behind where he was originally encountered at X: 18 Y: -162.
+Talking to Mystic Carrion about Oskar lets Mystic Carrion remember dealing with him. He offers a solution - the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) - for the price of 3,000 gold. He is, however, willing to waive the fee if the party agrees to find his missing servant, [Thrumbo](../creatures/thrumbo.md), as part of [Find Mystic Carrion's Servant](find-mystic-carrions-servant.md). If Mystic Carrion is ultimately killed, the Torch is in a gilded chest behind where he was originally encountered at X: 18 Y: -162.
 
 ### Returning to Lady Jannath's Estate
 
-However the Torch is acquired, the party must bring it back to the atelier and equip it. The torch must then be used on the possessed portrait, if it is equipped as a torch, an off-hand melee attack must be performed to free the spirit of [Kerri Evenfield](https://bg3.wiki/wiki/Echo_of_a_Lost_Love). Doing so grants an inspiration:
+However the Torch is acquired, the party must bring it back to the atelier and equip it. The torch must then be used on the possessed portrait, if it is equipped as a torch, an off-hand melee attack must be performed to free the spirit of [Kerri Evenfield](../creatures/echo-of-a-lost-love.md). Doing so grants an inspiration:
 
-- [Flames of Passion](https://bg3.wiki/wiki/Guild_Artisan#Flames_of_Passion) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background)
-- [True Exorcism](https://bg3.wiki/wiki/Acolyte#True_Exorcism) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background)
-- [Using the Proper Means](https://bg3.wiki/wiki/Sage#Using_the_Proper_Means) ([Sage](https://bg3.wiki/wiki/Sage) background)
+- [Flames of Passion](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
+- [True Exorcism](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
+- [Using the Proper Means](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 
 Kerri is enraged that Oskar trapped her, and wants revenge. However, she can be persuaded or intimidated into backing down from killing Oskar:
 
@@ -212,16 +212,16 @@ If the interacting party member passes a check, she is then confused and starts 
 - [PALADIN] [PERSUASION] Calm, spirit. Tell us of your fate, then your soul shall be freed - I swear it. (DC 18)
 - [OATHBREAKER] [PERSUASION] I won't let your soul be bound unjustly, spirit. Tell us of your fate, and you will be freed. (DC 18)
 
-Otherwise, she attacks the party with two [Vengeful Souls](https://bg3.wiki/wiki/Vengeful_Soul) and two [Tormented Souls](https://bg3.wiki/wiki/Tormented_Soul). After defeating her and the souls, all the invisible Poltergeists throughout the house die. If the party convinced Kerri to leave, or defeated her and Oskar survived the fight, characters with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background are awarded with the [The Throes of Love](https://bg3.wiki/wiki/Entertainer#The_Throes_of_Love) inspiration.
+Otherwise, she attacks the party with two [Vengeful Souls](../creatures/vengeful-soul.md) and two [Tormented Souls](../creatures/tormented-soul.md). After defeating her and the souls, all the invisible Poltergeists throughout the house die. If the party convinced Kerri to leave, or defeated her and Oskar survived the fight, characters with the [Entertainer](../backgrounds/entertainer.md) background are awarded with the [The Throes of Love](../backgrounds/entertainer.md) inspiration.
 
 If the party saves Oskar by fighting Kerri then Lady Jannath is upset about Oskar putting them in danger. The party can choose to help Oskar or tell Lady Jannath the truth.
 
-If both Oskar and his marriage are saved, he is immensely grateful and offers to paint a [Personal Portrait](https://bg3.wiki/wiki/Personal_Portrait) as a reward. He goes up to the atelier and starts painting whenever the party is ready. If a [romanced companion](https://bg3.wiki/wiki/Romance) is in the active party when Oskar paints a portrait of the player character, they comment on how attractive it makes the player character look. He also allows the title to be chosen by the party, which does not affect the price of the portrait. Obtaining the portrait grants the [Painted Hero](https://bg3.wiki/wiki/Folk_Hero#Painted_Hero) inspiration to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.[5]
+If both Oskar and his marriage are saved, he is immensely grateful and offers to paint a [Personal Portrait](../items/other/personal-portrait.md) as a reward. He goes up to the atelier and starts painting whenever the party is ready. If a [romanced companion](../world/romance.md) is in the active party when Oskar paints a portrait of the player character, they comment on how attractive it makes the player character look. He also allows the title to be chosen by the party, which does not affect the price of the portrait. Obtaining the portrait grants the [Painted Hero](../backgrounds/folk-hero.md) inspiration to party members with the [Folk Hero](../backgrounds/folk-hero.md) background.[5]
 
 ## Quest rewards
 
-- [Personal Portrait](https://bg3.wiki/wiki/Personal_Portrait) painted by Oskar Fevras for saving both him and his marriage, which can be sold for 1500 gold.
-- [Till Death Do Us Part](https://bg3.wiki/wiki/Till_Death_Do_Us_Part) and [After Death Do Us Part](https://bg3.wiki/wiki/After_Death_Do_Us_Part) for fighting Kerri and telling Jannath the truth; Oskar leaves and drop *After Death Do Us Part* on the floor just outside the bedroom.[6]
+- [Personal Portrait](../items/other/personal-portrait.md) painted by Oskar Fevras for saving both him and his marriage, which can be sold for 1500 gold.
+- [Till Death Do Us Part](../equipment/rings/till-death-do-us-part.md) and [After Death Do Us Part](../equipment/rings/after-death-do-us-part.md) for fighting Kerri and telling Jannath the truth; Oskar leaves and drop *After Death Do Us Part* on the floor just outside the bedroom.[6]
 - Leaving Oskar to Kerri also rewards *After Death Do Us Part*.
 
 ## Bugs
@@ -229,7 +229,7 @@ If both Oskar and his marriage are saved, he is immensely grateful and offers to
 - Prior to Patch 7, the portrait painted by Oskar would not always have been that of the party member who spoke with him.
 - The poltergeists in Lady Jannath’s mansion can behave erratically, skipping multiple turns in a row without taking any actions.
 - The party can visit Mystic Carrion and ask for assistance with Oskar's condition before they visit Lady Jannath's Estate, despite having no way to know about him becoming possessed.
-- In the strongbox in the estate office a [letter](https://bg3.wiki/wiki/For_The_Discerning_Eyes_of_Oskar_Fevras_ONLY) can be found, mentioning *"a certain portrait in the certain room"*, which gives the party clues on what they should be looking for. However, as of current game version, this letter appears in the safe if Lady Jannath's Estate is hosting an art exhibition (and not if the mansion is haunted), which in turn happens if Oskar Fevras was not saved in [Act One](https://bg3.wiki/wiki/Act_One) and therefore has not returned to his bride.
+- In the strongbox in the estate office a [letter](../items/books/for-the-discerning-eyes-of-oskar-fevras-only.md) can be found, mentioning *"a certain portrait in the certain room"*, which gives the party clues on what they should be looking for. However, as of current game version, this letter appears in the safe if Lady Jannath's Estate is hosting an art exhibition (and not if the mansion is haunted), which in turn happens if Oskar Fevras was not saved in [Act One](acts/act-one.md) and therefore has not returned to his bride.
 
 ## Notes and references
 
@@ -238,4 +238,4 @@ If both Oskar and his marriage are saved, he is immensely grateful and offers to
 3. ↑ The party can also continue this quest if they chose to buy Oskar and treat him as a slave, resulting in him fleeing the party on bad terms. This all seems to be forgotten by Oscar when the party arrives at Baldur's Gate, and the quest continues as normal, though it is not updated anymore when going through its further stages.
 4. ↑ 4.0 4.1 Dialogue file: [Act3/LowerCity/LOW_OskarsBeloved_Kerri](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_OskarsBeloved_Kerri.html)
 5. ↑ It is possible to obtain multiple paintings by talking to Oskar with different characters.
-6. ↑ The bugged nature of [After Death Do Us Part](https://bg3.wiki/wiki/After_Death_Do_Us_Part) makes it a very useful item. As such, it may be advisable to fight Kerri, and then tell Jannath the truth, to obtain it.
+6. ↑ The bugged nature of [After Death Do Us Part](../equipment/rings/after-death-do-us-part.md) makes it a very useful item. As such, it may be advisable to fight Kerri, and then tell Jannath the truth, to obtain it.

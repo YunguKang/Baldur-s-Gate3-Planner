@@ -14,7 +14,7 @@ wiki_categories:
 
 # Find the 'Stern Librarian' Ffion
 
-**Find the 'Stern Librarian' Ffion** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with the [Mamzell Amira](https://bg3.wiki/wiki/Amira) in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress).
+**Find the 'Stern Librarian' Ffion** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with the [Mamzell Amira](../creatures/amira.md) in [Sharess' Caress](../locations/sharess-caress.md).
 
 ## Objectives
 
@@ -46,27 +46,27 @@ Quest Complete
 
 ### Speaking with Mamzell Amira
 
-The proprietor of Sharess' Caress is on the bottom floor, near the front entrance. Speaking to Mamzell Amira has her telling the party that they look like the type of people who need *a sturdy dwarf, a leather whip. She gives - you receive.* Regardless of the response, she says that it's a shame, as [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind), her 'Stern Librarian', is out for the day.
+The proprietor of Sharess' Caress is on the bottom floor, near the front entrance. Speaking to Mamzell Amira has her telling the party that they look like the type of people who need *a sturdy dwarf, a leather whip. She gives - you receive.* Regardless of the response, she says that it's a shame, as [Ffion Goldgrind](../creatures/ffion-goldgrind.md), her 'Stern Librarian', is out for the day.
 
-Selecting *Will this 'Stern Librarian of yours be back tomorrow?* has Amira admitting that she doesn't know and that Ffion has gone missing. Selecting *You need help. Let me find Ffion for you* has Amira graciously accepting the help. She provides [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess%27_Caress_Rooms_Key), the key to Elminster's Library - Ffion's pleasure room.
+Selecting *Will this 'Stern Librarian of yours be back tomorrow?* has Amira admitting that she doesn't know and that Ffion has gone missing. Selecting *You need help. Let me find Ffion for you* has Amira graciously accepting the help. She provides [Sharess' Caress Rooms Key](../items/other/sharess-caress-rooms-key.md), the key to Elminster's Library - Ffion's pleasure room.
 
 ### Elminster's Library
 
-Elminster's Library is up two flights of stairs from the ground floor, and out the door X: 7 Y: 98. Once inside, [Ffion's Journal](https://bg3.wiki/wiki/Ffion%27s_Journal) can be found on the desk next to the bed X: 5 Y: 98. The journal states that *he's getting worse* and that *the others in the Flophouse know it too*, which points to the next location in the investigation: Fraygo's Flophouse.
+Elminster's Library is up two flights of stairs from the ground floor, and out the door X: 7 Y: 98. Once inside, [Ffion's Journal](../items/books/ffions-journal.md) can be found on the desk next to the bed X: 5 Y: 98. The journal states that *he's getting worse* and that *the others in the Flophouse know it too*, which points to the next location in the investigation: Fraygo's Flophouse.
 
 ### The Flophouse
 
-[Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) X: -6 Y: 72 is across the way from Sharess' Caress. After going up the stairs of the Flophouse, a ladder X: -12 Y: 87 can be taken up to the top floor. On this floor, a red wardrobe can be found X: -17 Y: Y:82.
+[Fraygo's Flophouse](../locations/fraygos-flophouse.md) X: -6 Y: 72 is across the way from Sharess' Caress. After going up the stairs of the Flophouse, a ladder X: -12 Y: 87 can be taken up to the top floor. On this floor, a red wardrobe can be found X: -17 Y: Y:82.
 
 There are multiple ways to get into the secret room on the uppermost floor of the Flophouse:
 
-- Passing a DC 25 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)
-- Using the spell [Knock](https://bg3.wiki/wiki/Knock)
-- Completing [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders) and obtaining the [Flowery Key](https://bg3.wiki/wiki/Flowery_Key).[1]
+- Passing a DC 25 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)
+- Using the spell [Knock](../spells/level-2/knock.md)
+- Completing [Solve the Open Hand Temple Murders](solve-the-open-hand-temple-murders.md) and obtaining the [Flowery Key](../items/other/flowery-key.md).[1]
 
 With a perception check, (X:-13, Y:76).
 
-With a successful DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check), blood can be noticed on the floor near the bed. Examining the blood, followed by DC 10 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check), allows the party to find Ffion Goldgrind's body hidden beneath the bed. [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) can be used to communicate with the murdered Ffion:
+With a successful DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md), blood can be noticed on the floor near the bed. Examining the blood, followed by DC 10 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md), allows the party to find Ffion Goldgrind's body hidden beneath the bed. [Speak with Dead](../spells/level-3/speak-with-dead.md) can be used to communicate with the murdered Ffion:
 
 [2]
 
@@ -134,13 +134,13 @@ Telling Amira "I found Ffion's corpse. She's been murdered" has her grateful for
 
 ## Quest rewards
 
-- Quality time with the drow twins, [Sorn Orlith](https://bg3.wiki/wiki/Sorn_Orlith) and [Nym Orlith](https://bg3.wiki/wiki/Nym_Orlith).
+- Quality time with the drow twins, [Sorn Orlith](../creatures/sorn-orlith.md) and [Nym Orlith](../creatures/nym-orlith.md).
 
 ## Related quests
 
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Solve the Open Hand Temple Murders](solve-the-open-hand-temple-murders.md)
 
 ## Notes and references
 
-1. ↑ This quest intersects with [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders). Picking up the bloodstained parchment and giving it to [Valeria](https://bg3.wiki/wiki/Valeria) provides proof of a Bhaalist plot - and completes the quest.
+1. ↑ This quest intersects with [Solve the Open Hand Temple Murders](solve-the-open-hand-temple-murders.md). Picking up the bloodstained parchment and giving it to [Valeria](../creatures/valeria.md) provides proof of a Bhaalist plot - and completes the quest.
 2. ↑ Dialogue file: [Act3/Wyrm/WYR_Flophouse_Mother_Dead](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_Flophouse_Mother_Dead.html)

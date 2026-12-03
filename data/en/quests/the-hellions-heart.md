@@ -14,7 +14,7 @@ wiki_categories:
 
 # The Hellion's Heart
 
-**The Hellion's Heart** is a sub-quest of [Karlach's](https://bg3.wiki/wiki/Karlach) [Companion](https://bg3.wiki/wiki/Companion) [quest](https://bg3.wiki/wiki/Quest), [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend).
+**The Hellion's Heart** is a sub-quest of [Karlach's](../creatures/karlach.md) [Companion](../characters/companions.md) [quest](quests.md), [Our Fiery Friend](our-fiery-friend.md).
 
 ## Objectives
 
@@ -59,31 +59,31 @@ Quest Complete
 
 ## Walkthrough
 
-The Hellion's Heart begins after Karlach is recruited and opens up about her Infernal Engine. For example, if Karlach was taken to defeat the Paladins of [Tyr](https://bg3.wiki/wiki/Tyr) as part of [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil), she admits that the engine has been running hot since she left [Avernus](https://bg3.wiki/wiki/Avernus) and that she needs to find an infernal mechanic.
+The Hellion's Heart begins after Karlach is recruited and opens up about her Infernal Engine. For example, if Karlach was taken to defeat the Paladins of [Tyr](../creatures/tyr.md) as part of [Hunt the Devil](hunt-the-devil.md), she admits that the engine has been running hot since she left [Avernus](../locations/avernus.md) and that she needs to find an infernal mechanic.
 
 ### Finding an Infernal Mechanic
 
 It's possible to catch up with the infernal mechanic in three places:
 
-- At the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove), in [The Hollow](https://bg3.wiki/wiki/The_Hollow).
-- At the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), in the barn.
-- In the Lower City, at the [Forge of the Nine](https://bg3.wiki/wiki/Forge_of_the_Nine)
+- At the [Druid Grove](../locations/emerald-grove.md), in [The Hollow](../locations/the-hollow.md).
+- At the [Last Light Inn](../locations/last-light-inn.md), in the barn.
+- In the Lower City, at the [Forge of the Nine](../locations/forge-of-the-nine.md)
 
-The mechanic is a tiefling named [Dammon](https://bg3.wiki/wiki/Dammon). When the city of [Elturel](https://bg3.wiki/wiki/Elturel) fell to Avernus, Dammon was there and was put to work as a mechanic. Upon meeting Karlach, he recognizes that her heart is from the hells. He believes he can help her, but needs to materials to do so. He has spotted several pieces of [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) on his travels and believes it is needed to aid Karlach.
+The mechanic is a tiefling named [Dammon](../creatures/dammon.md). When the city of [Elturel](../lore/elturel.md) fell to Avernus, Dammon was there and was put to work as a mechanic. Upon meeting Karlach, he recognizes that her heart is from the hells. He believes he can help her, but needs to materials to do so. He has spotted several pieces of [Infernal Iron](../items/other/infernal-iron.md) on his travels and believes it is needed to aid Karlach.
 
-There are many places Dammon can die. During the raid on the Grove in [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove), Dammon can become a casualty. Dammon can die during an attack on the Last Light Inn by [Fist Marcus](https://bg3.wiki/wiki/Marcus_Falgor) and his minions. If Dammon reaches Baldur's Gate, he's safe so long as the party doesn't randomly murder him.
+There are many places Dammon can die. During the raid on the Grove in [Raid the Grove](raid-the-emerald-grove.md), Dammon can become a casualty. Dammon can die during an attack on the Last Light Inn by [Fist Marcus](../creatures/marcus-falgor.md) and his minions. If Dammon reaches Baldur's Gate, he's safe so long as the party doesn't randomly murder him.
 
 ### Infernal Iron Locations
 
 There are several different places to find Infernal Iron. Karlach's heart only needs two to get all upgrades from Dammon. Possible locations include:
 
-- In the basement of the Blacksmith's House in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) - in the chest with the [Steelforged Sword](https://bg3.wiki/wiki/Steelforged_Sword)
-- In the locked room above [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) throne in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)
-- Received or traded from [Kith](https://bg3.wiki/wiki/Kith) in [Grymforge](https://bg3.wiki/wiki/Grymforge) if all three checks are passed about the Ruins
-- Inside the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild) in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
-- In the locked room on the left in the back of the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement)
+- In the basement of the Blacksmith's House in the [Blighted Village](../meta/blighted-village.md) - in the chest with the [Steelforged Sword](../equipment/weapons/steelforged-sword.md)
+- In the locked room above [Dror Ragzlin's](../creatures/dror-ragzlin.md) throne in the [Shattered Sanctum](../locations/shattered-sanctum.md)
+- Received or traded from [Kith](../creatures/kith.md) in [Grymforge](../locations/grymforge.md) if all three checks are passed about the Ruins
+- Inside the [Mason's Guild](../locations/masons-guild.md) in [Reithwin Town](../locations/reithwin-town.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
+- In the locked room on the left in the back of the [Zhentarim Basement](../locations/zhentarim-basement.md)
 
-See [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron) for a full list of locations where to find.
+See [Infernal Iron](../items/other/infernal-iron.md) for a full list of locations where to find.
 
 ### Upgrading Karlach's Heart
 
@@ -97,6 +97,6 @@ If the first upgrade is done in the Grove, Dammon says he must think more about 
 
 ## Notes
 
-- Although the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) have unique interactions to Karlach's infernal engine and the [Gondians](https://bg3.wiki/wiki/Gondian) worked with infernal iron, there are no options to pursue more solutions for Karlach past the two upgrades with Dammon.
-- Letting Dammon upgrade Karlach's infernal engine the first time grants her the [Heart of Iron](https://bg3.wiki/wiki/Heart_of_Iron)Unknown action passive feature.
-- Later, when Dammon does another upgrade it will further upgrade Karlach's infernal engine, replacing her previous bonus with [Heart Ablaze](https://bg3.wiki/wiki/Heart_Ablaze)Unknown action.
+- Although the [Steel Watchers](../races/steel-watcher.md) have unique interactions to Karlach's infernal engine and the [Gondians](https://bg3.wiki/wiki/Gondian) worked with infernal iron, there are no options to pursue more solutions for Karlach past the two upgrades with Dammon.
+- Letting Dammon upgrade Karlach's infernal engine the first time grants her the [Heart of Iron](../features/passive/heart-of-iron.md)Unknown action passive feature.
+- Later, when Dammon does another upgrade it will further upgrade Karlach's infernal engine, replacing her previous bonus with [Heart Ablaze](../features/passive/heart-ablaze.md)Unknown action.

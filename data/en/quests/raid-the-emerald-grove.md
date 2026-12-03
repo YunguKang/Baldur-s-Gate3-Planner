@@ -16,7 +16,7 @@ wiki_categories:
 
 # Raid the Emerald Grove
 
-**Raid the Grove** is a sub-[quest](quests.md) of the [Emerald Grove's](../locations/emerald-grove.md) main quest [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). It can be initiated by talking to [Minthara](../creatures/minthara.md) in the [Shattered Sanctum](../locations/shattered-sanctum.md) within the [Goblin Camp](../locations/goblin-camp.md) and telling her the location of the grove.
+**Raid the Grove** is a sub-[quest](quests.md) of the [Emerald Grove's](../locations/emerald-grove.md) main quest [Save the Refugees](save-the-refugees.md). It can be initiated by talking to [Minthara](../creatures/minthara.md) in the [Shattered Sanctum](../locations/shattered-sanctum.md) within the [Goblin Camp](../locations/goblin-camp.md) and telling her the location of the grove.
 
 ## Objectives
 
@@ -83,9 +83,9 @@ Quest Complete
 |  | This topic has a [community guide](https://bg3.wiki/wiki/Guide:Raid_the_Emerald_Grove). |
 |---|---|
 
-Raiding the [Emerald Grove](../locations/emerald-grove.md) can be started either by talking to [Minthara](../creatures/minthara.md) in the Shattered Sanctum alone, or by completing [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza) and accompanying [Sazza](https://bg3.wiki/wiki/Sazza) to inform Minthara about the Grove. Once the goblin forces are aware of the Grove's location, they mobilize to raid it. Minthara bids the party go back to the Grove and infiltrate it from within. The raid occurs after the next Long Rest.
+Raiding the [Emerald Grove](../locations/emerald-grove.md) can be started either by talking to [Minthara](../creatures/minthara.md) in the Shattered Sanctum alone, or by completing [Save the Goblin Sazza](save-the-goblin-sazza.md) and accompanying [Sazza](../creatures/sazza.md) to inform Minthara about the Grove. Once the goblin forces are aware of the Grove's location, they mobilize to raid it. Minthara bids the party go back to the Grove and infiltrate it from within. The raid occurs after the next Long Rest.
 
-Once back at the Grove, the druids and tieflings have moved in response to the goblin's movements. The druids lock themselves into the [Inner Sanctum](../locations/inner-sanctum.md) and refuse to shelter any outlanders.[1] [Rikka](https://bg3.wiki/wiki/Rikka) gathers the tiefling children, starting [Find Doni](https://bg3.wiki/wiki/Find_Doni) if the party agrees to help her.
+Once back at the Grove, the druids and tieflings have moved in response to the goblin's movements. The druids lock themselves into the [Inner Sanctum](../locations/inner-sanctum.md) and refuse to shelter any outlanders.[1] [Rikka](../creatures/rikka.md) gathers the tiefling children, starting [Find Doni](find-doni.md) if the party agrees to help her.
 
 To start the raid, a party member must speak to [Zevlor](../creatures/zevlor.md) on the ramparts at X: 192 Y: 446 It is possible to tell him the party betrayed the tieflings, starting the battle early, or speak with him further for more information on his strategy. If Zevlor believes the party members are on his side, he instructs them to sound the war horn once they are ready to start the raid. Immediately after sounding the horn the goblins appear, as well as Minthara, who orders the player character to open the gate.
 
@@ -113,7 +113,7 @@ The player character can also refuse instead:
 - [DRUID] This place is sacred to Silvanus - the Absolute has no power here.
 - [PALADIN] *I will not bring death to this sacred place, Minthara.* *(Non-Oathbreaker only)*
 
-If the party opens the gate, Minthara and the Goblin raiders become allies while the tieflings and Wyll (if present) become enemies. The party must, together with Minthara and the goblins, move through the grove in sections clearing out all that remain. On returning to Minthara after the battle she tells the player character she will meet them at camp for the [victory celebration](https://bg3.wiki/wiki/Goblin_Celebration) with the goblins. There Minthara congratulates the player character and rewards them with a gift from the [Absolute](../unsorted/absolute.md) - a [True Soul](../unsorted/absolute.md) tadpole. After the night ends, Minthara tells the player character that they must go to [Moonrise Towers](../locations/moonrise-towers.md) to find their place in the Absolute's Grand Design. She provides a [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre) and explains that a servant of hers can lead the party through the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) where Moonrise Towers is located. This instrument can also be pickpocketed from her, which results in a *second* instrument being generated should she later be recruited as a companion. Then, she leaves, stating that she is gathering the troops to meet the party at Moonrise Towers. This starts [Travel to Moonrise Towers](https://bg3.wiki/wiki/Travel_to_Moonrise_Towers).
+If the party opens the gate, Minthara and the Goblin raiders become allies while the tieflings and Wyll (if present) become enemies. The party must, together with Minthara and the goblins, move through the grove in sections clearing out all that remain. On returning to Minthara after the battle she tells the player character she will meet them at camp for the [victory celebration](../locations/goblin-celebration.md) with the goblins. There Minthara congratulates the player character and rewards them with a gift from the [Absolute](../unsorted/absolute.md) - a [True Soul](../unsorted/absolute.md) tadpole. After the night ends, Minthara tells the player character that they must go to [Moonrise Towers](../locations/moonrise-towers.md) to find their place in the Absolute's Grand Design. She provides a [Spider's Lyre](../items/other/spiders-lyre.md) and explains that a servant of hers can lead the party through the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) where Moonrise Towers is located. This instrument can also be pickpocketed from her, which results in a *second* instrument being generated should she later be recruited as a companion. Then, she leaves, stating that she is gathering the troops to meet the party at Moonrise Towers. This starts [Travel to Moonrise Towers](travel-to-moonrise-towers.md).
 
 Refusing her instructions and protecting the grove results in the tieflings acting as allies. After the battle the surviving tieflings speak to the player character and thank them for their help, then celebrate at camp. If [Halsin](../creatures/halsin.md) is alive, he appears to congratulate the player character and explains the strange movements occurring at Moonrise Towers. He tells them that the best shot at curing their tadpoles is going there, and offers to go with them.
 
@@ -121,39 +121,39 @@ Refusing her instructions and protecting the grove results in the tieflings acti
 
 ### Cult of the Absolute
 
-- [Booyahg Benta](https://bg3.wiki/wiki/Benta)
-- [Brawler Gurd](https://bg3.wiki/wiki/Gurd)
-- [Bugbear](https://bg3.wiki/wiki/Bugbear_(creature))
-- [Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
-- [Goblin Warlock](https://bg3.wiki/wiki/Goblin_Warlock)
-- [Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior) x2
+- [Booyahg Benta](../creatures/benta.md)
+- [Brawler Gurd](../creatures/gurd.md)
+- [Bugbear](../creatures/bugbear-creature.md)
+- [Goblin Booyahg](../creatures/goblin-booyahg.md)
+- [Goblin Warlock](../creatures/goblin-warlock.md)
+- [Goblin Warrior](../creatures/goblin-warrior.md) x2
 - [Minthara](../creatures/minthara.md)
-- [Ogre Brute](https://bg3.wiki/wiki/Ogre_Brute)
-- [Rozzak](https://bg3.wiki/wiki/Rozzak)
-- [Sapper Dextor](https://bg3.wiki/wiki/Dextor)
-- [Sharp-Eye Eef](https://bg3.wiki/wiki/Eef)
-- [Sapper Gald](https://bg3.wiki/wiki/Gald)
-- [Sapper Moke](https://bg3.wiki/wiki/Moke)
-- [Sharp-Eye Nass](https://bg3.wiki/wiki/Nass)
-- [Sharp-Eye Neem](https://bg3.wiki/wiki/Neem)
-- [Sharp-Eye Zami](https://bg3.wiki/wiki/Zami)
-- [Skrut](https://bg3.wiki/wiki/Skrut)
-- [Sword Spider](https://bg3.wiki/wiki/Sword_Spider) x2
-- [Warrior Clack](https://bg3.wiki/wiki/Clack)
-- [Warrior Jawn](https://bg3.wiki/wiki/Clack)
-- [Zurga](https://bg3.wiki/wiki/Zurga)
+- [Ogre Brute](../creatures/ogre-brute.md)
+- [Rozzak](../creatures/rozzak.md)
+- [Sapper Dextor](../creatures/dextor.md)
+- [Sharp-Eye Eef](../creatures/eef.md)
+- [Sapper Gald](../creatures/gald.md)
+- [Sapper Moke](../creatures/moke.md)
+- [Sharp-Eye Nass](../creatures/nass.md)
+- [Sharp-Eye Neem](../creatures/neem.md)
+- [Sharp-Eye Zami](../creatures/zami.md)
+- [Skrut](../creatures/skrut.md)
+- [Sword Spider](../creatures/sword-spider.md) x2
+- [Warrior Clack](../creatures/clack.md)
+- [Warrior Jawn](../creatures/clack.md)
+- [Zurga](../creatures/zurga.md)
 
 ### Emerald Grove
 
-- [Asharak](https://bg3.wiki/wiki/Asharak)
-- [Arka](https://bg3.wiki/wiki/Arka)
-- [Elegis](https://bg3.wiki/wiki/Elegis)
+- [Asharak](../creatures/asharak.md)
+- [Arka](../creatures/arka.md)
+- [Elegis](../creatures/elegis.md)
 - [Zevlor](../creatures/zevlor.md)
 
 ## Quest rewards
 
 - [Gift from the Absolute](../items/consumables/gift-from-the-absolute.md) - if the party sides with the goblins
-- [Minthara](../creatures/minthara.md) can become a [Companion](../characters/companions.md) in Act Two. If the party sides with the tieflings, she must be knocked unconscious in the fight[3] with a [Non-Lethal Attack](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks).
+- [Minthara](../creatures/minthara.md) can become a [Companion](../characters/companions.md) in Act Two. If the party sides with the tieflings, she must be knocked unconscious in the fight[3] with a [Non-Lethal Attack](../features/passive/toggle-non-lethal-attacks.md).
 
 ## Companion approval and Inspiration
 
@@ -164,7 +164,7 @@ The ultimate choice between siding with Zevlor or Minthara may grant one or more
 - The inspiration [Camaraderie in Bloodthirst](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - granted at the ramparts
 - The inspiration [Guardian of the Forgotten](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - granted at the ramparts
 - The inspiration [Morally Acceptable Massacre](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - granted at the ramparts
-- The inspiration [Slaughter's Prize](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - this one require finishing all fights within the grove and the [Hollow](../locations/the-hollow.md) and report to Minthara in [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove)
+- The inspiration [Slaughter's Prize](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - this one require finishing all fights within the grove and the [Hollow](../locations/the-hollow.md) and report to Minthara in [Secluded Cove](../locations/secluded-cove.md)
 
 ## Consequences
 
@@ -174,9 +174,9 @@ Choosing to raid the grove with the goblin forces has immense, far-reaching cons
 
 - [Karlach](../creatures/karlach.md) and [Wyll](../creatures/wyll.md) leave the party (or cannot be recruited if they have not already been).
 - [Halsin](../creatures/halsin.md) is not available as a companion.
-- [Gale](https://bg3.wiki/wiki/Gale) leaves the party unless an Insight or Deception check is passed.
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) cannot be undertaken in Act Two.
-- Loss of many rare equipment items, as the traders [Dammon](../creatures/dammon.md) and [Mattis](https://bg3.wiki/wiki/Mattis) cannot be traded with in Acts Two and Three.
+- [Gale](../creatures/gale.md) leaves the party unless an Insight or Deception check is passed.
+- [Lift the Shadow Curse](lift-the-shadow-curse.md) cannot be undertaken in Act Two.
+- Loss of many rare equipment items, as the traders [Dammon](../creatures/dammon.md) and [Mattis](../creatures/mattis.md) cannot be traded with in Acts Two and Three.
 - Halsin, [Arabella](../creatures/arabella.md), Dammon, and [Zevlor](../creatures/zevlor.md) cannot be recruited for [Gather Your Allies](gather-your-allies-quest.md).
 - [Rolan](../creatures/rolan.md) cannot be recruited for [Gather Your Allies](gather-your-allies-quest.md) if he was convinced to stay and defend the Grove earlier.
 - All unfinished quests involving the Grove cannot be successfully completed.
@@ -196,7 +196,7 @@ A somewhat different set of consequences is incurred if the party chooses to lea
 - Karlach's Infernal Engine cannot be repaired because Dammon dies.
 - Halsin cannot be recruited as companion, and *spontaneously dies* in his last known location, even if previously saved from the Goblins.
 - Gale permanently leaves the party.
-- The quest [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse), if started, cannot be successfully completed.
+- The quest [Lift the Shadow Curse](lift-the-shadow-curse.md), if started, cannot be successfully completed.
 - Loss of many rare equipment items, as the then dead traders Dammon and Mattis will not be present in Acts Two or Three.
 - Halsin, Arabella, Dammon, and Zevlor cannot be recruited for [Gather Your Allies](gather-your-allies-quest.md).
 - Rolan cannot be recruited for [Gather Your Allies](gather-your-allies-quest.md) if he was convinced to stay and defend the Grove earlier.
@@ -206,7 +206,7 @@ A somewhat different set of consequences is incurred if the party chooses to lea
 
 ## Notes and references
 
-1. ↑ Should the tieflings and druids have [fought](https://bg3.wiki/wiki/Emerald_Grove/Combat) previously, the sanctum remains both open and empty. In this event Rath and Silver relocate to the front of the stone door leading to the secluded chamber.
+1. ↑ Should the tieflings and druids have [fought](../locations/emerald-grove-combat.md) previously, the sanctum remains both open and empty. In this event Rath and Silver relocate to the front of the stone door leading to the secluded chamber.
 2. ↑ 2.0 2.1 Dialogue file: [Act1/DEN/DEN_AttackOnDen_RaidersArriveBeforeFight](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_RaidersArriveBeforeFight.html)
 3. ↑ Before patch 5 this method also required polymorphing her into a sheep, and transporting her to Moonrise manually.
 4. ↑ Also, this locks the party out of obtaining the [A Headless Horde](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background), as its condition demands all three leaders to be killed in the Shattered Sanctum.

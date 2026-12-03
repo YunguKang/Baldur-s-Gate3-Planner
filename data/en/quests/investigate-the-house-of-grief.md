@@ -14,7 +14,7 @@ wiki_categories:
 
 # Investigate the House of Grief
 
-**Investigate the House of Grief** is a [quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking with [Arves](https://bg3.wiki/wiki/Arves) in the [Lower City](https://bg3.wiki/wiki/Lower_City).[1]
+**Investigate the House of Grief** is a [quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking with [Arves](../creatures/arves.md) in the [Lower City](../locations/lower-city.md).[1]
 
 ## Objectives
 
@@ -66,7 +66,7 @@ Quest Complete
 
 ### A Wandering Merchant
 
-In the northwestern corner of the [Lower City](https://bg3.wiki/wiki/Lower_City), west of the Baldur's Gate waypoint (across the bridge), the party can encounter a confused merchant named [Arves](https://bg3.wiki/wiki/Arves) at X: -252 Y: -2. The man appears dazed, and is fixated on a squirrel in a tree. Probing further causes the party to learn that the man's memories have been tampered with.
+In the northwestern corner of the [Lower City](../locations/lower-city.md), west of the Baldur's Gate waypoint (across the bridge), the party can encounter a confused merchant named [Arves](../creatures/arves.md) at X: -252 Y: -2. The man appears dazed, and is fixated on a squirrel in a tree. Probing further causes the party to learn that the man's memories have been tampered with.
 
 The party can choose to study the man's appearance to note he is a man of means, possibly a junior council member:
 
@@ -78,19 +78,19 @@ The party can choose to study the man's appearance to note he is a man of means,
 
 Arves asks the party if they know where he lives, to which the party can say they do not know or that they doubt that he is even from around here. If asked what he does remember, he states he only knows that he was very sad but is not anymore; his memories have been taken.
 
-Up the stairs from Arves is the [House of Grief](https://bg3.wiki/wiki/House_of_Grief). [Mirie](https://bg3.wiki/wiki/Mirie) is at the front desk, where she welcomes the party. She asks if the party is here to be unburdened and that she senses a deep sadness within them. The party can agree, to which she charges a 1,000 gold fee. [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) presence in the party waives the fee entirely. Mirie unlocks the door to the backroom and tells the party to sit on the bench.
+Up the stairs from Arves is the [House of Grief](../locations/house-of-grief.md). [Mirie](../creatures/mirie.md) is at the front desk, where she welcomes the party. She asks if the party is here to be unburdened and that she senses a deep sadness within them. The party can agree, to which she charges a 1,000 gold fee. [Shadowheart's](../creatures/shadowheart.md) presence in the party waives the fee entirely. Mirie unlocks the door to the backroom and tells the party to sit on the bench.
 
 ### Mapping of the Heart
 
-The [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart) begins once the bench is sat on. An Inquirer of Grief appears and begins asking questions. With a successful [Perception](https://bg3.wiki/wiki/Perception) check, the interacting party member realizes that the Inquirer is using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) to probe through their thoughts. Selecting *"Drop the act. You're not here to help - you're trying to dig around in my thoughts."* ends the Mapping prematurely. If continuing to answer the questions, the party is diagnosed with either a [Craven Heart](https://bg3.wiki/wiki/Craven_Heart), [False Heart](https://bg3.wiki/wiki/False_Heart), [Jealous Heart](https://bg3.wiki/wiki/Jealous_Heart), [Melancholy Heart](https://bg3.wiki/wiki/Melancholy_Heart), [Prying Heart](https://bg3.wiki/wiki/Prying_Heart), or [Violent Heart](https://bg3.wiki/wiki/Violent_Heart).
+The [Mapping of the Heart](../locations/mapping-of-the-heart.md) begins once the bench is sat on. An Inquirer of Grief appears and begins asking questions. With a successful [Perception](../core-rules/skills/perception.md) check, the interacting party member realizes that the Inquirer is using [Detect Thoughts](../spells/level-2/detect-thoughts.md) to probe through their thoughts. Selecting *"Drop the act. You're not here to help - you're trying to dig around in my thoughts."* ends the Mapping prematurely. If continuing to answer the questions, the party is diagnosed with either a [Craven Heart](../conditions/craven-heart.md), [False Heart](../conditions/false-heart.md), [Jealous Heart](../conditions/jealous-heart.md), [Melancholy Heart](../conditions/melancholy-heart.md), [Prying Heart](../conditions/prying-heart.md), or [Violent Heart](../conditions/violent-heart.md).
 
-After the Mapping, the Inquirer lowers her hood and reveals herself to be [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir), the Mother Superior of the [Shar](https://bg3.wiki/wiki/Shar) enclave.[3] She wants to speak to the party further, so she invites them to enter a hidden door in the room to talk further in the building.
+After the Mapping, the Inquirer lowers her hood and reveals herself to be [Viconia DeVir](../creatures/viconia-devir.md), the Mother Superior of the [Shar](../creatures/shar.md) enclave.[3] She wants to speak to the party further, so she invites them to enter a hidden door in the room to talk further in the building.
 
-If Shadowheart is in the party and sits on the bench, Viconia foregoes the Mapping and reveals herself, telling Shadowheart she has much to discuss. Shadowheart is always diagnosed with a [Wayward Heart](https://bg3.wiki/wiki/Wayward_Heart).
+If Shadowheart is in the party and sits on the bench, Viconia foregoes the Mapping and reveals herself, telling Shadowheart she has much to discuss. Shadowheart is always diagnosed with a [Wayward Heart](../conditions/wayward-heart.md).
 
 ### Speaking to Viconia
 
-Entering the hidden door transports the party to the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace). Deep within the cloister they find Viconia with a group of Sharran cultists. She reveals that she knows the party carries the artefact and that she needs it to destroy the Absolute. Viconia first tries to negotiate to keep blades sheathed:
+Entering the hidden door transports the party to the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md). Deep within the cloister they find Viconia with a group of Sharran cultists. She reveals that she knows the party carries the artefact and that she needs it to destroy the Absolute. Viconia first tries to negotiate to keep blades sheathed:
 
 [4]
 
@@ -109,19 +109,19 @@ Selecting the first option has Viconia demanding the artefact in exchange for th
 - [PERSUASION] The artefact alone can't save you. Best if we unite against a common enemy - the Absolute. (DC 20)
 - *Attack.*
 
-If the Intimidation or Persuasion checks are passed, then Viconia relents. However, she demands that Shadowheart be handed over. The party can either agree, which starts [Surrender Shadowheart to Viconia](https://bg3.wiki/wiki/Surrender_Shadowheart_to_Viconia), or refuse, which starts a [fight against Viconia and her followers](https://bg3.wiki/wiki/Viconia_DeVir/Combat). Defeating Viconia or giving Shadowheart over to her resolves the quest.
+If the Intimidation or Persuasion checks are passed, then Viconia relents. However, she demands that Shadowheart be handed over. The party can either agree, which starts [Surrender Shadowheart to Viconia](surrender-shadowheart-to-viconia.md), or refuse, which starts a [fight against Viconia and her followers](../creatures/viconia-devir-combat.md). Defeating Viconia or giving Shadowheart over to her resolves the quest.
 
-If Shadowheart has left the party permanently before (and is considered [Dead](https://bg3.wiki/wiki/Dead)), Viconia complains that it should have been her who killed Shadowheart. She then attacks the party, unless they succeed on a DC 30 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check).
+If Shadowheart has left the party permanently before (and is considered [Dead](../conditions/dead.md)), Viconia complains that it should have been her who killed Shadowheart. She then attacks the party, unless they succeed on a DC 30 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).
 
 ## Quest rewards
 
-- If Shadowheart is given over to Viconia, then Viconia and the Sharrans are enlisted as allies in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
-- If Shadowheart is now a Dark Justiciar of [Shar](https://bg3.wiki/wiki/Shar), she replaces Viconia as the Mother Superior. The same support in Gather Your Allies is then provided by Shadowheart instead.
-- [Knives in the Dark](https://bg3.wiki/wiki/Soldier#Knives_in_the_Dark) ([Soldier](https://bg3.wiki/wiki/Soldier) backgrounds) - if the sharrans are all killed.
+- If Shadowheart is given over to Viconia, then Viconia and the Sharrans are enlisted as allies in [Gather Your Allies](gather-your-allies-quest.md).
+- If Shadowheart is now a Dark Justiciar of [Shar](../creatures/shar.md), she replaces Viconia as the Mother Superior. The same support in Gather Your Allies is then provided by Shadowheart instead.
+- [Knives in the Dark](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) backgrounds) - if the sharrans are all killed.
 
 ## Notes and references
 
-1. ↑ This quest heavily intersects with Shadowheart's personal quest, [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness); bringing Shadowheart along is encouraged, as doing so allows for unique dialogue and interactions.
+1. ↑ This quest heavily intersects with Shadowheart's personal quest, [Daughter of Darkness](daughter-of-darkness.md); bringing Shadowheart along is encouraged, as doing so allows for unique dialogue and interactions.
 2. ↑ Dialogue file: [Act3/LowerCity/LOW_HouseOfGrief_ConfusedMerchant](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_HouseOfGrief_ConfusedMerchant.html)
-3. ↑ [Jaheira](https://bg3.wiki/wiki/Jaheira) and [Minsc](https://bg3.wiki/wiki/Minsc) have special interactions with Viconia if they are present when meeting her: • In the room where the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart) takes place, they comment on the reunion.<br>• If Viconia is defeated in combat in the Sharran Cloister, is spared by the party and then spoken to, Jaheira/Minsc tell her how she lost her way.<br>• Choosing to spare Viconia earns approval with Jaheira; choosing to kill her earns approval with Minsc.
+3. ↑ [Jaheira](../creatures/jaheira.md) and [Minsc](../creatures/minsc.md) have special interactions with Viconia if they are present when meeting her: • In the room where the [Mapping of the Heart](../locations/mapping-of-the-heart.md) takes place, they comment on the reunion.<br>• If Viconia is defeated in combat in the Sharran Cloister, is spared by the party and then spoken to, Jaheira/Minsc tell her how she lost her way.<br>• Choosing to spare Viconia earns approval with Jaheira; choosing to kill her earns approval with Minsc.
 4. ↑ 4.0 4.1 Dialogue file: [Act3/LowerCity/LOW_SharGrotto_ConfrontViconia_NoShadowheart](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SharGrotto_ConfrontViconia_NoShadowheart.html)

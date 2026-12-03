@@ -15,13 +15,13 @@ wiki_categories:
 
 # The Githyanki Warrior
 
-> This article is about the companion quest. For the origin quest with the same name, see [The Githyanki Warrior (Origin)](https://bg3.wiki/wiki/The_Githyanki_Warrior_(Origin)).
+> This article is about the companion quest. For the origin quest with the same name, see [The Githyanki Warrior (Origin)](the-githyanki-warrior-origin.md).
 
-**The Githyanki Warrior** is the [Companion](https://bg3.wiki/wiki/Companion) [Quest](https://bg3.wiki/wiki/Quest) for [Lae'zel](https://bg3.wiki/wiki/Lae%27zel). It is automatically added to the journal when she formally joins the party in [Act One](https://bg3.wiki/wiki/Act_One).
+**The Githyanki Warrior** is the [Companion](../characters/companions.md) [Quest](quests.md) for [Lae'zel](../creatures/laezel.md). It is automatically added to the journal when she formally joins the party in [Act One](acts/act-one.md).
 
 > “ **Yisk Gith'ka tavki krash'ht** - the githyanki *will* be free. „
 
-— [Lae'zel](https://bg3.wiki/wiki/Lae%27zel), after affirming the player character's decision to steal the Orphic Hammer from the House of Hope.
+— [Lae'zel](../creatures/laezel.md), after affirming the player character's decision to steal the Orphic Hammer from the House of Hope.
 
 ## Objectives
 
@@ -274,31 +274,31 @@ Quest Complete
 
 ### Recruiting Lae'zel
 
-Lae'zel is first encountered on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue), but can only become a full companion in [Act One](https://bg3.wiki/wiki/Act_One). If Lae'zel survives the Nautiloid crash, she is trapped in a cage north of the Roadside Cliffs [Waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle) at X: 224 Y: 372. If Lae'zel dies on the Nautiloid, her corpse is on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) and can be revived using a [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify). Lae'zel can also be encountered at [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) near the Githyanki patrol.
+Lae'zel is first encountered on the [Nautiloid](../locations/nautiloid.md) in the [Prologue](escape-the-nautiloid.md), but can only become a full companion in [Act One](acts/act-one.md). If Lae'zel survives the Nautiloid crash, she is trapped in a cage north of the Roadside Cliffs [Waypoint](../core-rules/ancient-sigil-circle.md) at X: 224 Y: 372. If Lae'zel dies on the Nautiloid, her corpse is on the [Ravaged Beach](../locations/ravaged-beach.md) and can be revived using a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md). Lae'zel can also be encountered at [Mountain Pass](../locations/mountain-pass.md) near the Githyanki patrol.
 
 ### Finding the crèche
 
-> Main article: [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)
+> Main article: [Find the Githyanki Crèche](find-the-githyanki-creche.md)
 
-Immediately upon recruiting Lae'zel, she insists on traveling to the nearest crèche. She claims the crèche houses a [Zaith'isk](https://bg3.wiki/wiki/Zaith%27isk), a sacred device which can cure the infected of their tadpoles through purification. If [Free Lae'zel](https://bg3.wiki/wiki/Free_Lae%27zel) is completed, it is revealed that a [Tiefling](https://bg3.wiki/wiki/Tiefling) named [Zorru](https://bg3.wiki/wiki/Zorru) recently encountered a Githyanki patrol. Zorru is in the [Druid Grove](https://bg3.wiki/wiki/Druid_Grove) near the storage barn. If Zorru is spoken to while Lae'zel is present, he admits encountering Githyanki near the Mountain Pass.
+Immediately upon recruiting Lae'zel, she insists on traveling to the nearest crèche. She claims the crèche houses a [Zaith'isk](../world/zaithisk.md), a sacred device which can cure the infected of their tadpoles through purification. If [Free Lae'zel](free-laezel.md) is completed, it is revealed that a [Tiefling](../races/tiefling.md) named [Zorru](../creatures/zorru.md) recently encountered a Githyanki patrol. Zorru is in the [Druid Grove](../locations/emerald-grove.md) near the storage barn. If Zorru is spoken to while Lae'zel is present, he admits encountering Githyanki near the Mountain Pass.
 
-When party arrive at the Mountain Pass, they can encounter [Kith'rak Voss](https://bg3.wiki/wiki/Voss) and a squadron of Githyanki. If Voss is spoken with, he interrogates the player character on the location of a stolen Githyanki artefact, polyhedric and inscribed with Githyanki runes. If [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is present, she realises he is hunting for the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) she carries. If Voss learns that the party possess the artefact or are infected with tadpoles, the Githyanki become hostile. Otherwise, Voss instructs them to proceed to the crèche, and the encounter ends peacefully.
+When party arrive at the Mountain Pass, they can encounter [Kith'rak Voss](../creatures/voss.md) and a squadron of Githyanki. If Voss is spoken with, he interrogates the player character on the location of a stolen Githyanki artefact, polyhedric and inscribed with Githyanki runes. If [Shadowheart](../creatures/shadowheart.md) is present, she realises he is hunting for the [Mysterious Artefact](../items/other/mysterious-artefact.md) she carries. If Voss learns that the party possess the artefact or are infected with tadpoles, the Githyanki become hostile. Otherwise, Voss instructs them to proceed to the crèche, and the encounter ends peacefully.
 
 #### Conflict at camp
 
-During a [Long Rest](https://bg3.wiki/wiki/Resting) after the Githyanki encounter, [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) confronts [Shadowheart](https://bg3.wiki/wiki/Shadowheart) over the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact). Lae'zel demands possession of the artefact, but Shadowheart adamantly refuses. Although they state an agreement to a duel at sunrise to settle their conflict, Shadowheart has no intention of leaving her victory to chance and the player character wakes up during the night to her holding a knife to Lae'zel's neck. If nothing is done, Shadowheart slits Lae'zel's neck and smashes her parasite as it crawls out. The player character can defend Lae'zel, causing Shadowheart to become permanently hostile, or persuade Shadowheart to peacefully end the conflict by passing a DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check).
+During a [Long Rest](../core-rules/resting.md) after the Githyanki encounter, [Lae'zel](../creatures/laezel.md) confronts [Shadowheart](../creatures/shadowheart.md) over the [Mysterious Artefact](../items/other/mysterious-artefact.md). Lae'zel demands possession of the artefact, but Shadowheart adamantly refuses. Although they state an agreement to a duel at sunrise to settle their conflict, Shadowheart has no intention of leaving her victory to chance and the player character wakes up during the night to her holding a knife to Lae'zel's neck. If nothing is done, Shadowheart slits Lae'zel's neck and smashes her parasite as it crawls out. The player character can defend Lae'zel, causing Shadowheart to become permanently hostile, or persuade Shadowheart to peacefully end the conflict by passing a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).
 
 #### Arriving at the crèche
 
-[Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) is in the basement of the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery). [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) is in the [infirmary](https://bg3.wiki/wiki/Creche_Y%27llek#Infirmary) there, where she claims she can purify the party of infection through use of a Zaith'isk. If the interacting party member agrees to purification, they can learn that the true purpose of a Zaith'isk is to extract the memories of the infected and then kill them. Whoever steps in the Zaith'isk must undergo saving throws to prevent -2 debuffs to [Wisdom](https://bg3.wiki/wiki/Wisdom), [Intelligence](https://bg3.wiki/wiki/Intelligence), and [Constitution](https://bg3.wiki/wiki/Constitution) respectively. These debuffs can be removed by consuming a [Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen). The Zaith'isk ultimately explodes. Lae'zel questions whether the Ghustil was corrupted or there is another traitor amongst the Githyanki, and demands the party report her to [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn).
+[Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) is in the basement of the [Rosymorn Monastery](../locations/rosymorn-monastery.md). [Ghustil Stornugoss](../creatures/stornugoss.md) is in the [infirmary](https://bg3.wiki/wiki/Creche_Y'llek#Infirmary) there, where she claims she can purify the party of infection through use of a Zaith'isk. If the interacting party member agrees to purification, they can learn that the true purpose of a Zaith'isk is to extract the memories of the infected and then kill them. Whoever steps in the Zaith'isk must undergo saving throws to prevent -2 debuffs to [Wisdom](../core-rules/abilities/wisdom.md), [Intelligence](../core-rules/abilities/intelligence.md), and [Constitution](../core-rules/abilities/constitution.md) respectively. These debuffs can be removed by consuming a [Tadpole](../items/consumables/mind-flayer-parasite-specimen.md). The Zaith'isk ultimately explodes. Lae'zel questions whether the Ghustil was corrupted or there is another traitor amongst the Githyanki, and demands the party report her to [Kith'rak Therezzyn](../creatures/therezzyn.md).
 
 #### Confronting the Inquisitor
 
-In [Kith'rak Therezzyn's](https://bg3.wiki/wiki/Therezzyn) Chambers, she is berated by Inquisitor [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/W%27wargaz). A pathway leading through the Captain's Chamber is blocked by a Githyanki Barrier Disruptor at X: 1390 Y: -757. To open the path, a [Gith Shard](https://bg3.wiki/wiki/Gith_Shard) must be obtained from [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn). Inquisitor W'wargaz recognizes the party and allows them entry. Alternatively, if the Kith'rak is shown the artefact, she demands that the player character speak with the Inquisitor immediately. If Lae'zel suspects the existence of the traitor, there is an option to accuse the doctor or [Kith'rak Voss](https://bg3.wiki/wiki/Voss) before Therezzyn demands the artifact.
+In [Kith'rak Therezzyn's](../creatures/therezzyn.md) Chambers, she is berated by Inquisitor [Ch'r'ai W'wargaz](../creatures/wwargaz.md). A pathway leading through the Captain's Chamber is blocked by a Githyanki Barrier Disruptor at X: 1390 Y: -757. To open the path, a [Gith Shard](../items/other/gith-shard.md) must be obtained from [Kith'rak Therezzyn](../creatures/therezzyn.md). Inquisitor W'wargaz recognizes the party and allows them entry. Alternatively, if the Kith'rak is shown the artefact, she demands that the player character speak with the Inquisitor immediately. If Lae'zel suspects the existence of the traitor, there is an option to accuse the doctor or [Kith'rak Voss](../creatures/voss.md) before Therezzyn demands the artifact.
 
-In the Inquisitor's Chambers, W’wargaz bids the player character to speak with him. If they refuse, he grows impatient and becomes hostile. If the player character speaks with him, he reveals the Githyanki have been following the party's movements because of their involvement with the [Absolute](https://bg3.wiki/wiki/Absolute).
+In the Inquisitor's Chambers, W’wargaz bids the player character to speak with him. If they refuse, he grows impatient and becomes hostile. If the player character speaks with him, he reveals the Githyanki have been following the party's movements because of their involvement with the [Absolute](../unsorted/absolute.md).
 
-The Inquisitor then demands the artefact. The player character can ask questions or attempt to offer the artefact, which causes [Vlaakith](https://bg3.wiki/wiki/Vlaakith) to appear through the Planecaster. Vlaakith demands the party kneel before her:
+The Inquisitor then demands the artefact. The player character can ask questions or attempt to offer the artefact, which causes [Vlaakith](../creatures/vlaakith.md) to appear through the Planecaster. Vlaakith demands the party kneel before her:
 
 [1]
 
@@ -311,7 +311,7 @@ The Inquisitor then demands the artefact. The player character can ask questions
 - [GITHYANKI] *Kneel before Vlaakith, your queen.*
 - *Kneel.* *(non-Githyanki only)*
 
-Vlaakith then questions the player character on how they came to be in possession of the artefact, which is actually an [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact). She reveals that there is someone inside, who she claims is a compromised agent of the mind flayers, and commands the party to enter it and kill them. The player character can respond with any of the following:
+Vlaakith then questions the player character on how they came to be in possession of the artefact, which is actually an [Astral Prism](../items/other/mysterious-artefact.md). She reveals that there is someone inside, who she claims is a compromised agent of the mind flayers, and commands the party to enter it and kill them. The player character can respond with any of the following:
 
 [1]
 
@@ -336,29 +336,29 @@ Vlaakith then questions the player character on how they came to be in possessio
   - [OATH OF THE ANCIENTS] My oath is sworn to the ancient magic of this world - not your astral empire. I owe you nothing.
   - [OATH OF THE CROWN] I obey the just laws of this realm, not the unjust laws of the Astral Plane.
 
-If the player character repeatedly mocks her godhood, Vlaakith casts the 9th-level spell [Wish](https://forgottenrealms.fandom.com/wiki/Wish), killing the party and causing a [Game-Over](https://bg3.wiki/wiki/Game_Over_screens).
+If the player character repeatedly mocks her godhood, Vlaakith casts the 9th-level spell [Wish](https://forgottenrealms.fandom.com/wiki/Wish), killing the party and causing a [Game-Over](../core-rules/game-over-screens.md).
 
-If the player character simply refuses her demand to enter the prism, W’wargaz and the other Githyanki in the room become hostile. The Ch'r'ai is joined in combat by [Ardent Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath), [Raider Kyrr'a'ath](https://bg3.wiki/wiki/Kyrr%27a%27ath), [Warrior Brelal'reth](https://bg3.wiki/wiki/Brelal%27reth), and [Ardent Qu'th](https://bg3.wiki/wiki/Qu%27th).
+If the player character simply refuses her demand to enter the prism, W’wargaz and the other Githyanki in the room become hostile. The Ch'r'ai is joined in combat by [Ardent Jhe'rezath](../creatures/jherezath.md), [Raider Kyrr'a'ath](../creatures/kyrraath.md), [Warrior Brelal'reth](../creatures/brelalreth.md), and [Ardent Qu'th](../creatures/quth.md).
 
 If the party enters the prism, they can meet the [Dream Visitor](https://bg3.wiki/wiki/Dream_Visitor), who will only speak with the player character. The Dream Visitor explains that the power used to protect the party from the Absolute was stolen from the Githyanki. Additionally, the Visitor knows Vlaakith's empire is illegitimate and she does not possess the same power that Mother [Gith](https://forgottenrealms.fandom.com/wiki/Gith) did. The Visitor believes this is why Vlaakith wants them dead. The Visitor kneels and offers a blade to the player character, stating they can strike down the Dream Visitor if they believe it is right, but this is merely a test to reveal the player character's true intentions towards them. If fatally struck, the Dream Visitor appears to die from the wound, but then returns and expresses disappointment at the betrayal.
 
-After this conversation, the party returns to the Material Plane. If the Inquisitor is still alive, he immediately attacks them and the entire crèche becomes hostile. The party can fight their way through, attempt to sneak out, or escape through the Secret Stairway from the quest [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander).
+After this conversation, the party returns to the Material Plane. If the Inquisitor is still alive, he immediately attacks them and the entire crèche becomes hostile. The party can fight their way through, attempt to sneak out, or escape through the Secret Stairway from the quest [Find the Blood of Lathander](find-the-blood-of-lathander.md).
 
 ### Vlaakith or Orpheus
 
-The betrayal by the Inquisitor causes Lae'zel to question her loyalty. While she wants to believe that Vlaakith is testing her faith, she can be swayed by Kith'rak Voss, who enters the camp during a [Long Rest](https://bg3.wiki/wiki/Resting). If Lae'zel agrees to listen to him, Voss claims that Vlaakith is a pretender and the true Prince, [Orpheus](https://bg3.wiki/wiki/Orpheus), is the key to their race's future. He asks the party to meet him at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), which initiates [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith%27rak_Voss). If Lae'zel refuses to listen to Voss, he becomes hostile, and it is revealed that he planned to meet a [mysterious contact](https://bg3.wiki/wiki/Raphael) at Sharess' Caress.
+The betrayal by the Inquisitor causes Lae'zel to question her loyalty. While she wants to believe that Vlaakith is testing her faith, she can be swayed by Kith'rak Voss, who enters the camp during a [Long Rest](../core-rules/resting.md). If Lae'zel agrees to listen to him, Voss claims that Vlaakith is a pretender and the true Prince, [Orpheus](../creatures/orpheus.md), is the key to their race's future. He asks the party to meet him at [Sharess' Caress](../locations/sharess-caress.md) in [Baldur's Gate](../locations/baldurs-gate.md), which initiates [Help Kith'rak Voss](help-kithrak-voss.md). If Lae'zel refuses to listen to Voss, he becomes hostile, and it is revealed that he planned to meet a [mysterious contact](../creatures/raphael.md) at Sharess' Caress.
 
-An alternative path opens up by avoiding the confrontation with Vlaakith. The simplest way to do this is by avoiding the crèche entirely. However, another option is to avoid the Inquisitor in his chambers and instead move to the western hallway. Here, there are two statues that open the way to a secret stairway. If the party enters this stairway and makes it past the traps (documented in [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)), it can obtain [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander). Choosing to do this without first using the Dawnmaster's Crest activates a Solar Machine which destroys the entire crèche (and kills any party members who fail to escape in time).
+An alternative path opens up by avoiding the confrontation with Vlaakith. The simplest way to do this is by avoiding the crèche entirely. However, another option is to avoid the Inquisitor in his chambers and instead move to the western hallway. Here, there are two statues that open the way to a secret stairway. If the party enters this stairway and makes it past the traps (documented in [Find the Blood of Lathander](find-the-blood-of-lathander.md)), it can obtain [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md). Choosing to do this without first using the Dawnmaster's Crest activates a Solar Machine which destroys the entire crèche (and kills any party members who fail to escape in time).
 
-If the creche storyline is not fully resolved (either by destroying the creche or speaking to the inquisitor), then Lae'zel eventually confronts the player character and says that she intends to go back, unless they pass a DC 6 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check). And because Lae'zel was not betrayed by Vlaakith, she happily obeys her queen.
+If the creche storyline is not fully resolved (either by destroying the creche or speaking to the inquisitor), then Lae'zel eventually confronts the player character and says that she intends to go back, unless they pass a DC 6 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md). And because Lae'zel was not betrayed by Vlaakith, she happily obeys her queen.
 
 ### Vlaakith's Final Offer
 
 > “ Glad to see I'm not the only one on the wrong side of an omnipotent authority figure. „
 
-— [Gale](https://bg3.wiki/wiki/Gale), on Lae'zel's rebuke of Vlaakith's demands to slay Orpheus
+— [Gale](../creatures/gale.md), on Lae'zel's rebuke of Vlaakith's demands to slay Orpheus
 
-In [Act Three](https://bg3.wiki/wiki/Act_Three), after the first [Long Rest](https://bg3.wiki/wiki/Long_Rest) upon entering [Rivington](https://bg3.wiki/wiki/Rivington), Vlaakith appears as a giant projection in the sky above camp. She comments on Lae'zel (depending on if she was betrayed at the crèche), and commands her to return to the Astral Prism and slay Orpheus. In doing so, she states she will reward Lae'zel with the title *Baht t'Vlaakith*, or Commander of Dragons.
+In [Act Three](acts/act-three.md), after the first [Long Rest](../core-rules/resting.md) upon entering [Rivington](../locations/rivington.md), Vlaakith appears as a giant projection in the sky above camp. She comments on Lae'zel (depending on if she was betrayed at the crèche), and commands her to return to the Astral Prism and slay Orpheus. In doing so, she states she will reward Lae'zel with the title *Baht t'Vlaakith*, or Commander of Dragons.
 
 If Lae'zel learns the truth from Voss and intends to continue to pledge loyalty to Vlaakith, the party can convince her otherwise:
 
@@ -393,41 +393,41 @@ If Vlaakith does not betray Lae'zel, Voss does not appear in camp and cannot be 
 
 ### Freeing Orpheus
 
-> Main article: [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus)
+> Main article: [Free Orpheus](free-orpheus.md)
 
-Regardless of whose cause Lae'zel commits herself to, her objective remains the same: Free Orpheus from the Astral Prism; either to liberate him or slay him in Vlaakith's name. Well aware that the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) is the only thing capable of breaking Orpheus' bonds, [Raphael](https://bg3.wiki/wiki/Raphael) approaches the party with an offer as part of [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil): in exchange for the hammer, which he has in his possession, the party will surrender the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) after defeating the Elder Brain. [Gale](https://bg3.wiki/wiki/Gale) vehemently opposes the deal, as he has designs on the crown himself, while Lae'zel chastises the player character for sacrificing her people's future if the offer is declined. The quest can proceed in one of two ways, depending on the party's decision with Raphael's offer:
+Regardless of whose cause Lae'zel commits herself to, her objective remains the same: Free Orpheus from the Astral Prism; either to liberate him or slay him in Vlaakith's name. Well aware that the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) is the only thing capable of breaking Orpheus' bonds, [Raphael](../creatures/raphael.md) approaches the party with an offer as part of [Deal with the Devil](deal-with-the-devil.md): in exchange for the hammer, which he has in his possession, the party will surrender the [Crown of Karsus](../items/other/crown-of-karsus.md) after defeating the Elder Brain. [Gale](../creatures/gale.md) vehemently opposes the deal, as he has designs on the crown himself, while Lae'zel chastises the player character for sacrificing her people's future if the offer is declined. The quest can proceed in one of two ways, depending on the party's decision with Raphael's offer:
 
-- If the deal is refused, breaking into Raphael's [House of Hope](https://bg3.wiki/wiki/House_of_Hope) to steal the Orphic Hammer becomes the next objective of the quest Free Orpheus.
-- If the deal is accepted, the quest [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal) instead begins, which progresses in much the same way, the only difference being that the contracted party members must steal their contracts instead of the hammer.
+- If the deal is refused, breaking into Raphael's [House of Hope](../locations/house-of-hope.md) to steal the Orphic Hammer becomes the next objective of the quest Free Orpheus.
+- If the deal is accepted, the quest [Escape the Deal](escape-the-deal.md) instead begins, which progresses in much the same way, the only difference being that the contracted party members must steal their contracts instead of the hammer.
 
-When shown the hammer as part of [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith%27rak_Voss), Voss rewards the party with his [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane).
+When shown the hammer as part of [Help Kith'rak Voss](help-kithrak-voss.md), Voss rewards the party with his [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md).
 
 ### Back in the Astral Prism
 
-> Main article: [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
+> Main article: [Confront the Elder Brain](confront-the-elder-brain.md)
 
-However the party obtain the Orphic Hammer, they must wait for an opportunity to re-enter the Astral Prism. This does not happen until the player character fails to control the Elder Brain, as it has transformed into a much more powerful being, a [Netherbrain](https://bg3.wiki/wiki/Netherbrain). [The Emperor](https://bg3.wiki/wiki/The_Emperor) rescues the party by spiriting them away into the Astral Prism. Here it is revealed that the Emperor plans to assimilate Orpheus to gain his powers, and then take on the Netherbrain.
+However the party obtain the Orphic Hammer, they must wait for an opportunity to re-enter the Astral Prism. This does not happen until the player character fails to control the Elder Brain, as it has transformed into a much more powerful being, a [Netherbrain](../creatures/the-netherbrain.md). [The Emperor](../creatures/the-emperor.md) rescues the party by spiriting them away into the Astral Prism. Here it is revealed that the Emperor plans to assimilate Orpheus to gain his powers, and then take on the Netherbrain.
 
 If Lae'zel is still aligned with Vlaakith, she is happy to let the Emperor assimilate Orpheus, as it fulfills her mission for her queen. If the party causes the Emperor to leave and rejoin the Netherbrain, Lae'zel must be convinced to delay her assassination until after the Netherbrain has been destroyed.
 
-If Lae'zel abandoned Vlaakith and is brought to the Astral Prism, a DC 30 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) must be passed to assimilate Orpheus without her becoming hostile. Otherwise, Lae'zel turns on the party and must be killed. The party can instead refuse the Emperor and free Orpheus. Without an illithid, however, *someone* must choose to transform - the player character, [Karlach](https://bg3.wiki/wiki/Karlach) or Orpheus himself. Lae'zel becomes distressed with Orpheus if he decides to become an illithid, but does not become hostile as a result.
+If Lae'zel abandoned Vlaakith and is brought to the Astral Prism, a DC 30 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) must be passed to assimilate Orpheus without her becoming hostile. Otherwise, Lae'zel turns on the party and must be killed. The party can instead refuse the Emperor and free Orpheus. Without an illithid, however, *someone* must choose to transform - the player character, [Karlach](../creatures/karlach.md) or Orpheus himself. Lae'zel becomes distressed with Orpheus if he decides to become an illithid, but does not become hostile as a result.
 
-Additionally, if the party seeks to free Orpheus but did not go to the House of Hope, Raphael appears with the Orphic Hammer, but now the party is forced to [Fulfill the Deal](https://bg3.wiki/wiki/Fulfill_the_Deal) and hand over the Crown of Karsus after the battle.
+Additionally, if the party seeks to free Orpheus but did not go to the House of Hope, Raphael appears with the Orphic Hammer, but now the party is forced to [Fulfill the Deal](fulfill-the-deal.md) and hand over the Crown of Karsus after the battle.
 
 ### Lae'zel's choice
 
-Lae'zel's quest culminates in one final choice after the Netherbrain is defeated. She can choose to either return to the Astral Sea with Orpheus or Vlaakith (or alone to start a rebellion in Orpheus' name), or she can be persuaded to remain with her newly found friends in Faerun. For player characters who chose to romance Lae'zel, they can ride off with her on a [Red Dragon](https://bg3.wiki/wiki/Red_Dragon).
+Lae'zel's quest culminates in one final choice after the Netherbrain is defeated. She can choose to either return to the Astral Sea with Orpheus or Vlaakith (or alone to start a rebellion in Orpheus' name), or she can be persuaded to remain with her newly found friends in Faerun. For player characters who chose to romance Lae'zel, they can ride off with her on a [Red Dragon](../creatures/red-dragon.md).
 
 ## Related quests
 
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-- [Discover the Artefact's Secrets](https://bg3.wiki/wiki/Discover_the_Artefact%27s_Secrets)
-- [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus)
-- [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)
-- [Free Lae'zel](https://bg3.wiki/wiki/Free_Lae%27zel)
-- [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus)
-- [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith%27rak_Voss)
-- [The Prince of the Comet](https://bg3.wiki/wiki/The_Prince_of_the_Comet_(Quest))
+- [Deal with the Devil](deal-with-the-devil.md)
+- [Discover the Artefact's Secrets](discover-the-artefacts-secrets.md)
+- [Discover the History of Prince Orpheus](discover-the-history-of-prince-orpheus.md)
+- [Find the Githyanki Crèche](find-the-githyanki-creche.md)
+- [Free Lae'zel](free-laezel.md)
+- [Free Orpheus](free-orpheus.md)
+- [Help Kith'rak Voss](help-kithrak-voss.md)
+- [The Prince of the Comet](the-prince-of-the-comet-quest.md)
 
 ## Notes and references
 

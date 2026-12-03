@@ -15,11 +15,11 @@ wiki_categories:
 
 # Get Gortash's Netherstone
 
-**Get Gortash's Netherstone** is a [Quest](https://bg3.wiki/wiki/Quest) in [Act Three](https://bg3.wiki/wiki/Act_Three) of Baldur's Gate 3. It can be started by speaking to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) in the audience chamber above [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress).
+**Get Gortash's Netherstone** is a [Quest](quests.md) in [Act Three](acts/act-three.md) of Baldur's Gate 3. It can be started by speaking to [Enver Gortash](../creatures/enver-gortash.md) in the audience chamber above [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md).
 
 > “ Oh, goodie. Now we can go see Gortash, dangle this stone in front of him, and watch him beg before we slit his throat... right? „
 
-— [Karlach](https://bg3.wiki/wiki/Karlach), relishing the prospect[1]
+— [Karlach](../creatures/karlach.md), relishing the prospect[1]
 
 ## Objectives
 
@@ -71,7 +71,7 @@ Quest Complete
 
 ## Walkthrough
 
-After arriving in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), the party needs to make their way from [Rivington](https://bg3.wiki/wiki/Rivington) to Wyrm's Rock Fortress to get through to the [Lower City](https://bg3.wiki/wiki/Lower_City). When the party completes [Find a way into Wyrm's Rock fortress](https://bg3.wiki/wiki/Find_a_way_into_Wyrm%27s_Rock_fortress), they can enter the fortress. Once they do, a Steel Watcher instantly stops them and tells them they are intruding. However, the Watcher is taken over by the voice of Gortash, who invites them to his coronation where they can speak about the future of the [Netherstones](https://bg3.wiki/wiki/Netherstone).
+After arriving in [Baldur's Gate](../locations/baldurs-gate.md), the party needs to make their way from [Rivington](../locations/rivington.md) to Wyrm's Rock Fortress to get through to the [Lower City](../locations/lower-city.md). When the party completes [Find a way into Wyrm's Rock fortress](https://bg3.wiki/wiki/Find_a_way_into_Wyrm's_Rock_fortress), they can enter the fortress. Once they do, a Steel Watcher instantly stops them and tells them they are intruding. However, the Watcher is taken over by the voice of Gortash, who invites them to his coronation where they can speak about the future of the [Netherstones](https://bg3.wiki/wiki/Netherstone).
 
 After entering the Audience Hall and approaching Gortash, he speaks to the party and offers an alliance, and then completes his coronation as Archduke of the city. From there, the party must decide what to do with him.
 
@@ -79,37 +79,37 @@ After entering the Audience Hall and approaching Gortash, he speaks to the party
 
 Once the party arrives at Wyrm's Rock Fortress, they can choose to do battle with Gortash at any point after meeting him in the Audience Hall. Gortash can be fought with before his coronation has even ended. If the Steel Watch has not been disabled, then the fight is significantly more difficult. The party can also force Gortash's hand to some extent. If they speak to him without Orin's Netherstone, he gives them one warning not to come back until they have it. Trying to speak to him again causes him to be hostile to the party.
 
-If Gortash is defeated without his Steel Watch disabled, then [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) takes over the Steel Watch and uses them to destroy the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). It then takes control of the remaining Steel Watchers.
+If Gortash is defeated without his Steel Watch disabled, then [Elder Brain](../creatures/elder-brain.md) takes over the Steel Watch and uses them to destroy the [Steel Watch Foundry](../locations/steel-watch-foundry.md). It then takes control of the remaining Steel Watchers.
 
 ### Disable the Steel Watch
 
-> Main article: [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
+> Main article: [Disable the Steel Watch](disable-the-steel-watch.md)
 
-In order to weaken Gortash's grip on the city, the party can undertake *Disable the Steel Watch*. Completing this quest results in all the Steel Watchers around the city falling about, making the battle against Gortash easier. If the party goes to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) during this quest, Gortash warns them not to go there. If they do, this signals the end of any kind of deal between him and the party. He and the entire Wyrm's Rock Fortress become hostile upon approach.
+In order to weaken Gortash's grip on the city, the party can undertake *Disable the Steel Watch*. Completing this quest results in all the Steel Watchers around the city falling about, making the battle against Gortash easier. If the party goes to the [Iron Throne](../locations/iron-throne.md) during this quest, Gortash warns them not to go there. If they do, this signals the end of any kind of deal between him and the party. He and the entire Wyrm's Rock Fortress become hostile upon approach.
 
 ### Gortash's Bargain
 
-> Main article: [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash%27s_Bargain)
+> Main article: [Consider Gortash's Bargain](consider-gortashs-bargain.md)
 
-On arriving at Wyrm's Rock Fortress, Gortash invites the party to his coronation as Archduke. If the attending and speaking with Gortash, he offers the party a pact - he will not attack them so long as they leave him and his Steel Watch alone. If the party agree to take [Orin's Netherstone](https://bg3.wiki/wiki/Orin%27s_Netherstone) and return to him, he will rule the city together with them. A DC 15 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) reveals he fully intends to share his kingdom with the party.
+On arriving at Wyrm's Rock Fortress, Gortash invites the party to his coronation as Archduke. If the attending and speaking with Gortash, he offers the party a pact - he will not attack them so long as they leave him and his Steel Watch alone. If the party agree to take [Orin's Netherstone](../items/other/orins-netherstone.md) and return to him, he will rule the city together with them. A DC 15 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) reveals he fully intends to share his kingdom with the party.
 
-If taking Gortash up on his offer, he asks the party to give the Netherstones to him. If agreeing, he turns on the party, as he sees them as weak-willed. If the party refuse twice, then he tells them he was simply testing them, making sure they have the backbone to make proper allies. Gortash tells the party to keep the stones and meet him at the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) so that they can take control of the Elder Brain. However, in the confrontation with the brain, regardless of what happens, it kills Gortash, forcing the party to take the last Netherstone.
+If taking Gortash up on his offer, he asks the party to give the Netherstones to him. If agreeing, he turns on the party, as he sees them as weak-willed. If the party refuse twice, then he tells them he was simply testing them, making sure they have the backbone to make proper allies. Gortash tells the party to keep the stones and meet him at the [Morphic Pool](../locations/morphic-pool.md) so that they can take control of the Elder Brain. However, in the confrontation with the brain, regardless of what happens, it kills Gortash, forcing the party to take the last Netherstone.
 
-In order to ally with Gortash, the party must give up on [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands), [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke), and [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch). The party also should not have killed his parents in the Lower City at [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers). If these actions occur, Gortash sees it as a violation of his agreement and turns hostile to the party.
+In order to ally with Gortash, the party must give up on [Avenge the Ironhands](avenge-the-ironhands.md), [Save the Gondians](save-the-gondians.md), [Rescue the Grand Duke](rescue-the-grand-duke.md), and [Disable the Steel Watch](disable-the-steel-watch.md). The party also should not have killed his parents in the Lower City at [Flymm's Cobblers](../locations/flymms-cobblers.md). If these actions occur, Gortash sees it as a violation of his agreement and turns hostile to the party.
 
 ## Quest Rewards
 
-- [Cloth of Authority](https://bg3.wiki/wiki/Cloth_of_Authority)
-- [Fabricated Arbalest](https://bg3.wiki/wiki/Fabricated_Arbalest)
-- [Gortash's Hand](https://bg3.wiki/wiki/Gortash%27s_Hand)
-- [Netherstone-Studded Gauntlet](https://bg3.wiki/wiki/Netherstone-Studded_Gauntlet) – separates on pick-up into:
-  - [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant)
-  - [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash%27s_Netherstone)
-- [Tyrannical Jackboots](https://bg3.wiki/wiki/Tyrannical_Jackboots)
+- [Cloth of Authority](../equipment/armour/cloth-of-authority.md)
+- [Fabricated Arbalest](../equipment/weapons/fabricated-arbalest.md)
+- [Gortash's Hand](../items/other/gortashs-hand.md)
+- [Netherstone-Studded Gauntlet](../equipment/handwear/netherstone-studded-gauntlet.md) – separates on pick-up into:
+  - [Gauntlet of the Tyrant](../equipment/handwear/gauntlet-of-the-tyrant.md)
+  - [Gortash's Netherstone](../items/other/gortashs-netherstone.md)
+- [Tyrannical Jackboots](../equipment/footwear/tyrannical-jackboots.md)
 
 ## Related Quests
 
-[Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash%27s_Bargain)
+[Consider Gortash's Bargain](consider-gortashs-bargain.md)
 
 ## Achievements
 

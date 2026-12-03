@@ -15,9 +15,9 @@ wiki_categories:
 
 # Decide Minthara's Fate
 
-**Decide Minthara's Fate** is a quest available upon entering [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two), provided [Minthara](https://bg3.wiki/wiki/Minthara) survived the previous act. Specifically, this quest is available in Act Two if the party side with Minthara during the [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove) *or* if they knocked her out *or* proceeded without defeating her.
+**Decide Minthara's Fate** is a quest available upon entering [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](acts/act-two.md), provided [Minthara](../creatures/minthara.md) survived the previous act. Specifically, this quest is available in Act Two if the party side with Minthara during the [Raid the Emerald Grove](raid-the-emerald-grove.md) *or* if they knocked her out *or* proceeded without defeating her.
 
-Successful completion unlocks Minthara as a possible companion. If Minthara [dies](https://bg3.wiki/wiki/Dead_(condition)) at any point during this quest, it completes and she cannot be revived.
+Successful completion unlocks Minthara as a possible companion. If Minthara [dies](../conditions/dead.md) at any point during this quest, it completes and she cannot be revived.
 
 ## Objectives
 
@@ -50,19 +50,19 @@ Quest Complete
 
 > “ I want to be clear - letting Minthara tag along with us was your idea. So if you wake up with a dagger to your throat, that's on you. „
 
-— [Astarion](https://bg3.wiki/wiki/Astarion), speaking to the player character after Minthara is recruited
+— [Astarion](../creatures/astarion.md), speaking to the player character after Minthara is recruited
 
 ### Reunions
 
-If Minthara survives [Act One](https://bg3.wiki/wiki/Act_One), the party encounter her in Moonrise Towers, where she is judged by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) and [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell). Regardless of success or failure with any checks, Minthara is ultimately taken away to have her mind erased unless the party intervene.
+If Minthara survives [Act One](acts/act-one.md), the party encounter her in Moonrise Towers, where she is judged by [Ketheric Thorm](../creatures/ketheric-thorm.md) and [Disciple Z'rell](../creatures/zrell.md). Regardless of success or failure with any checks, Minthara is ultimately taken away to have her mind erased unless the party intervene.
 
 ### Fighting to free Minthara
 
-If the party attack when she is being taken downstairs, all inhabitants of Moonrise turn hostile, starting a tough fight. Minthara must then be escorted out, although she fights with the party as an ally. Using skill checks to talk the way out peacefully is then not possible anymore and [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) cannot be completed.
+If the party attack when she is being taken downstairs, all inhabitants of Moonrise turn hostile, starting a tough fight. Minthara must then be escorted out, although she fights with the party as an ally. Using skill checks to talk the way out peacefully is then not possible anymore and [Infiltrate Moonrise Towers](infiltrate-moonrise-towers.md) cannot be completed.
 
 ### Avoiding the fight and speaking to the Inquisitors
 
-If the party decline to fight, Minthara is moved downstairs to [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), where the Deep Gnomes [Sumera](https://bg3.wiki/wiki/Sumera) and [Jasin](https://bg3.wiki/wiki/Jasin) start to break and, ultimately, erase her mind. They can be allowed to do so, which brings the quest to an early end. Otherwise, the gnomes can be convinced to let the player character take over:
+If the party decline to fight, Minthara is moved downstairs to [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), where the Deep Gnomes [Sumera](../creatures/sumera.md) and [Jasin](../creatures/jasin.md) start to break and, ultimately, erase her mind. They can be allowed to do so, which brings the quest to an early end. Otherwise, the gnomes can be convinced to let the player character take over:
 
 [1]
 
@@ -71,7 +71,7 @@ If the party decline to fight, Minthara is moved downstairs to [Moonrise Towers 
 
 #### Talking to Minthara
 
-If the player character successfully steps in and takes over, Minthara is initially unable to speak as she battles the [Absolute](https://bg3.wiki/wiki/Absolute), which is working to break her mind. Passing a DC 18 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) allows communication with her:
+If the player character successfully steps in and takes over, Minthara is initially unable to speak as she battles the [Absolute](../unsorted/absolute.md), which is working to break her mind. Passing a DC 18 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) allows communication with her:
 
 [1]
 
@@ -94,15 +94,15 @@ The player character can then attempt to free her:
 
 Successfully passing one of the ability checks convinces Sumera and Jasin to leave. A failure of any check leads to either fighting against the inquisitors or allowing Minthara's mind to be erased.
 
-The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) gains the inspiration [Soulful Lobotomy](https://bg3.wiki/wiki/Haunted_One#Soulful_Lobotomy) if they personally erase Minthara's mind.
+The [Dark Urge](../creatures/the-dark-urge-origin.md) gains the inspiration [Soulful Lobotomy](../backgrounds/haunted-one.md) if they personally erase Minthara's mind.
 
 ### Attacking the Inquisitors
 
-If the party attack Sumera and Jasin, Minthara assists in the fight as an ally of the party. After both are defeated, she asks to be escorted out of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+If the party attack Sumera and Jasin, Minthara assists in the fight as an ally of the party. After both are defeated, she asks to be escorted out of [Moonrise Towers](../locations/moonrise-towers.md).
 
 ### Escaping
 
-If freed, regardless of the method used, Minthara must be escorted out of Moonrise Towers. It is not possible to go to [camp](https://bg3.wiki/wiki/Camp) or use a [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle) to obtain her freedom; the party and Minthara must leave on foot.
+If freed, regardless of the method used, Minthara must be escorted out of Moonrise Towers. It is not possible to go to [camp](../locations/campsite.md) or use a [waypoint](../core-rules/ancient-sigil-circle.md) to obtain her freedom; the party and Minthara must leave on foot.
 
 If released from Sumera and Jasin's inquisition, Minthara becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) to the player character; she cannot be equipped with gear, but can be controlled with her (unarmed) attacks and spells. However, if she picks up a weapon from the ground, she automatically equips it and thus can use it in combat.
 
@@ -127,23 +127,23 @@ Zealot Malik and Zealot Merim, at the entrance of Moonrise Towers:
 - [INTIMIDATION] She goes where I take her - get out of my way. (DC 14)
 - [DECEPTION] She's entirely repurposed, and has no will of her own. (DC 14)
 
-Alternatively, the party can try to avoid these encounters, such as with [Stealth](https://bg3.wiki/wiki/Stealth) or by casting [Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) on Minthara. One possible path is heading north-east from the docks and then crossing the broken section of the pathway by using [Jump](https://bg3.wiki/wiki/Jump).
+Alternatively, the party can try to avoid these encounters, such as with [Stealth](../core-rules/skills/stealth.md) or by casting [Invisibility](../spells/level-2/invisibility-spell.md) on Minthara. One possible path is heading north-east from the docks and then crossing the broken section of the pathway by using [Jump](../features/actions/jump.md).
 
-If the prison guards are already dead but the Ironhand gnomes have not been freed yet, completing [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren) and escaping by boat offers an escape route.
+If the prison guards are already dead but the Ironhand gnomes have not been freed yet, completing [Rescue Wulbren](rescue-wulbren.md) and escaping by boat offers an escape route.
 
 ### Afterwards
 
-Once Minthara leaves the boundaries of Moonrise Towers, she can be spoken with and either told to go her own way or head to camp where she can finally be recruited as [Companion](https://bg3.wiki/wiki/Companion).[4]
+Once Minthara leaves the boundaries of Moonrise Towers, she can be spoken with and either told to go her own way or head to camp where she can finally be recruited as [Companion](../characters/companions.md).[4]
 
 ## Quest rewards
 
 - Aside from loot and combat XP, only successfully escorting Minthara out offers the following rewards.
 - If Minthara was given the camp's location
   - 145 XP
-  - [Minthara](https://bg3.wiki/wiki/Minthara) as a companion
+  - [Minthara](../creatures/minthara.md) as a companion
   - The following inspirations are gained for freeing and recruiting Minthara on wrap up:
-    - [Nobleborn as Below, so Above](https://bg3.wiki/wiki/Noble#Nobleborn_as_Below,_so_Above) ([Noble](https://bg3.wiki/wiki/Noble) background)
-    - [Twice Scorned, Twice Abandoned](https://bg3.wiki/wiki/Urchin#Twice_Scorned,_Twice_Abandoned) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+    - [Nobleborn as Below, so Above](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
+    - [Twice Scorned, Twice Abandoned](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 - If Minthara escaped but went her own way
   - 65 XP
 
@@ -152,4 +152,4 @@ Once Minthara leaves the boundaries of Moonrise Towers, she can be spoken with a
 1. ↑ 1.0 1.1 1.2 Dialogue file: [Act2/MoonriseTowers/MOO_MintharaFate_Torture](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_MintharaFate_Torture.html)
 2. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_NGB_MintharaFate_SpottedWithMinthara](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_NGB_MintharaFate_SpottedWithMinthara.html)
 3. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_MintharaFate_Checkpoint](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_MintharaFate_Checkpoint.html)
-4. ↑ Be aware that if Minthara is recruited as a companion and returns to Moonrise Towers while Ketheric Thorm is still alive, and she is not near the player character or another tadpole-infected companion, she will be (whether [disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)) or not) attacked if seen by tower guards or other principal followers of [the Absolute](https://bg3.wiki/wiki/Absolute). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding a fight is desired, it is recommended that companion Minthara remain within sight of a tadpole-infected party member while in Moonrise Towers.
+4. ↑ Be aware that if Minthara is recruited as a companion and returns to Moonrise Towers while Ketheric Thorm is still alive, and she is not near the player character or another tadpole-infected companion, she will be (whether [disguised](../conditions/disguise-self-condition.md) or not) attacked if seen by tower guards or other principal followers of [the Absolute](../unsorted/absolute.md). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding a fight is desired, it is recommended that companion Minthara remain within sight of a tadpole-infected party member while in Moonrise Towers.

@@ -17,13 +17,13 @@ wiki_categories:
 |  | This page is in the process of being constructed or reformatted. You are welcome to contribute as well.<br>Last edited on 2026-09-12. If multiple days have passed since, this template should be removed. |
 |---|---|
 
-**The Githyanki Warrior** is a personal quest for [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) when played as [Origin](https://bg3.wiki/wiki/Origin), and starts in [Act One](https://bg3.wiki/wiki/Act_One). It is titled the same as her Companion quest and has two sub-quests: [The Prince of the Comet](https://bg3.wiki/wiki/The_Prince_of_the_Comet_(Quest)) and [Vlaakith's Will](https://bg3.wiki/wiki/Vlaakith%27s_Will).
+**The Githyanki Warrior** is a personal quest for [Lae'zel](../creatures/laezel.md) when played as [Origin](../character-creation/origins.md), and starts in [Act One](acts/act-one.md). It is titled the same as her Companion quest and has two sub-quests: [The Prince of the Comet](the-prince-of-the-comet-quest.md) and [Vlaakith's Will](vlaakiths-will.md).
 
 > “ Since I was born in the cold reaches of Wildspace, I have known but one purpose: to wield a silver sword and ride a red dragon in service of my regent, the githyanki queen Vlaakith.
 >  My first step on this path is to slay a mind flayer and bring its head to my queen. There is no flesh I will not carve and no barrier I will not shatter to see it done. I am the one who sunders, I am the Undying Queen's most unshakeable warrior. 
 > I am Lae'zel of K'liir. „
 
-— [Lae'zel](https://bg3.wiki/wiki/Lae%27zel), introducing herself in the Character Creation Menu
+— [Lae'zel](../creatures/laezel.md), introducing herself in the Character Creation Menu
 
 ## Objectives
 
@@ -226,8 +226,8 @@ Quest Complete
 
 ## Playing as Lae'zel Origin
 
-Playing Lae'zel as Origin naturally locks the player out of certain interaction cutscenes that may otherwise occur with other characters (including Custom *Tav* and the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin))). Many cutscenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. However, most are augmented with Lae'zel's own feelings and memories, voiced by the [Narrator](https://bg3.wiki/wiki/Narrator) within the dialogue.[*verify*]
+Playing Lae'zel as Origin naturally locks the player out of certain interaction cutscenes that may otherwise occur with other characters (including Custom *Tav* and the [Dark Urge](../creatures/the-dark-urge-origin.md)). Many cutscenes concerning various interactions with other companions, NPCs and the environment, are left intact in their core. However, most are augmented with Lae'zel's own feelings and memories, voiced by the [Narrator](../characters/credits-cast.md) within the dialogue.[*verify*]
 
 As a playable character, Lae'zel also has several unique cut-scenes connected to her gradually unearthing the true story of her people - and to the inevitable and mutually exclusive choice she must make.[*verify*]
 
-When [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) is chosen as origin, [Losiir](https://bg3.wiki/wiki/Losiir) becomes a [temporary companion](https://bg3.wiki/wiki/Temporary_companion) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) and is recruited at the same location as Lae'zel would be in a non-origin playthrough. Losiir has almost identical statistics and features to Lae'zel, but instead wields a [Scimitar](https://bg3.wiki/wiki/Scimitar) and a [Longbow](https://bg3.wiki/wiki/Longbow), and starts with the [Defence](https://bg3.wiki/wiki/Defence) [fighting style](https://bg3.wiki/wiki/Fighting_style). Losiir dies in the Nautiloid crash, and cannot be revived.
+When [Lae'zel](../creatures/laezel.md) is chosen as origin, [Losiir](../creatures/losiir.md) becomes a [temporary companion](https://bg3.wiki/wiki/Temporary_companion) on the [Nautiloid](../locations/nautiloid.md) and is recruited at the same location as Lae'zel would be in a non-origin playthrough. Losiir has almost identical statistics and features to Lae'zel, but instead wields a [Scimitar](../equipment/weapons/scimitar.md) and a [Longbow](../equipment/weapons/longbow.md), and starts with the [Defence](../features/passive/defence.md) [fighting style](../features/other/fighting-style.md). Losiir dies in the Nautiloid crash, and cannot be revived.
