@@ -14,7 +14,7 @@ wiki_categories:
 
 # Elturel
 
-**Elturel** is a city in the Western Heartlands of West [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). The [Risen Road](https://bg3.wiki/wiki/The_Risen_Road) connects [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and Elturel, running parallel to the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar). The [Hellriders](https://bg3.wiki/wiki/Hellriders) were once the city's primary armed force.
+**Elturel** is a city in the Western Heartlands of West [Faerûn](../locations/faerun.md). The [Risen Road](../locations/the-risen-road.md) connects [Baldur's Gate](../locations/baldurs-gate.md) and Elturel, running parallel to the [River Chionthar](../locations/river-chionthar.md). The [Hellriders](hellriders.md) were once the city's primary armed force.
 
 > “ Trundling, mashing, mincing, crushing, grinding, blasting, biting! Hear their peeling thunder, their roaring flames, their clicking, whirring, metallic melody, and know that the hellfire engines of Avernus are on the move! „
 
@@ -22,17 +22,17 @@ wiki_categories:
 
 ## Overview
 
-Elturel was briefly dragged into [Avernus](https://bg3.wiki/wiki/Avernus) as part of an infernal conspiracy, a terrible event referred to as "The Descent" or "The Fall of Elturel". After the city returned to the Heartland surface, fear and distrust led to the exile of Elturel's [Tieflings](https://bg3.wiki/wiki/Tiefling). The [tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees), led by former Hellrider [Zevlor](https://bg3.wiki/wiki/Zevlor), can be first encountered in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One) and then throughout [Act Two](https://bg3.wiki/wiki/Act_Two) and [Act Three](https://bg3.wiki/wiki/Act_Three).
+Elturel was briefly dragged into [Avernus](../locations/avernus.md) as part of an infernal conspiracy, a terrible event referred to as "The Descent" or "The Fall of Elturel". After the city returned to the Heartland surface, fear and distrust led to the exile of Elturel's [Tieflings](../races/tiefling.md). The [tiefling refugees](tiefling-refugees.md), led by former Hellrider [Zevlor](../creatures/zevlor.md), can be first encountered in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md) and then throughout [Act Two](../quests/acts/act-two.md) and [Act Three](../quests/acts/act-three.md).
 
-Elturel's Descent is the main plot of the 2019 Dungeons & Dragons adventure [Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus), which was developed and released as a prequel to *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+Elturel's Descent is the main plot of the 2019 Dungeons & Dragons adventure [Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus), which was developed and released as a prequel to *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Related items
 
-- [Hellfire Engine Crossbow](https://bg3.wiki/wiki/Hellfire_Engine_Crossbow)
-- [Hellish Landscape](https://bg3.wiki/wiki/Hellish_Landscape)
-- [Tarnished Locket](https://bg3.wiki/wiki/Tarnished_Locket)
+- [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md)
+- [Hellish Landscape](../items/other/hellish-landscape.md)
+- [Tarnished Locket](../equipment/amulets/tarnished-locket.md)
 
 ## Related literature
 
-- [Eyewitness Account](https://bg3.wiki/wiki/Eyewitness_Account)
-- [NO CAUSE FOR ALARM](https://bg3.wiki/wiki/NO_CAUSE_FOR_ALARM)
+- [Eyewitness Account](../items/books/eyewitness-account.md)
+- [NO CAUSE FOR ALARM](../items/books/no-cause-for-alarm.md)

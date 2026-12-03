@@ -13,69 +13,69 @@ wiki_categories:
 
 # Clan Flameshade
 
-**Clan Flameshade** is a faction of [Duergar](https://bg3.wiki/wiki/Duergar) from the [Underdark](https://bg3.wiki/wiki/Underdark). They were hired as mercenaries by [Nere](https://bg3.wiki/wiki/Nere) to enslave others and employ them in the [Grymforge](https://bg3.wiki/wiki/Grymforge).
+**Clan Flameshade** is a faction of [Duergar](../races/dwarf.md) from the [Underdark](../locations/underdark.md). They were hired as mercenaries by [Nere](../creatures/nere.md) to enslave others and employ them in the [Grymforge](../locations/grymforge.md).
 
 ## Background
 
-Members of Clan Flameshade can be found throughout [Grymforge](https://bg3.wiki/wiki/Grymforge), either torturing gnome slaves from [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand), manning checkpoints or exploring Grymforge and its history. They are led by [Elder Brithvar](https://bg3.wiki/wiki/Brithvar), who can be convinced to double-cross [Nere](https://bg3.wiki/wiki/Nere).
+Members of Clan Flameshade can be found throughout [Grymforge](../locations/grymforge.md), either torturing gnome slaves from [Clan Ironhand](clan-ironhand.md), manning checkpoints or exploring Grymforge and its history. They are led by [Elder Brithvar](../creatures/brithvar.md), who can be convinced to double-cross [Nere](../creatures/nere.md).
 
-According to the [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue with [Skarjall](https://bg3.wiki/wiki/Skarjall) the clan came from the city of [Dunspeirrin](https://forgottenrealms.fandom.com/wiki/Dunspeirrin) beneath the [Orsraun Mountains](https://forgottenrealms.fandom.com/wiki/Orsraun_Mountains).
+According to the [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue with [Skarjall](../creatures/skarjall.md) the clan came from the city of [Dunspeirrin](https://forgottenrealms.fandom.com/wiki/Dunspeirrin) beneath the [Orsraun Mountains](https://forgottenrealms.fandom.com/wiki/Orsraun_Mountains).
 
 ## Members
 
 ### Loyal to Clan Flameshade
 
-- [Elder Brithvar](https://bg3.wiki/wiki/Brithvar)
-- [Danna](https://bg3.wiki/wiki/Danna)
-- [Gergerann](https://bg3.wiki/wiki/Gergerann)
-- [Grundril](https://bg3.wiki/wiki/Grundril)
-- [Kirgrath](https://bg3.wiki/wiki/Kirgrath)
-- [Kith](https://bg3.wiki/wiki/Kith)
-- [Kur](https://bg3.wiki/wiki/Kur)
-- [Magmar](https://bg3.wiki/wiki/Magmar)
-- [Mirthis](https://bg3.wiki/wiki/Mirthis)
-- [Morghal](https://bg3.wiki/wiki/Morghal)
-- [Morgya](https://bg3.wiki/wiki/Morgya)
-- [Orgarth](https://bg3.wiki/wiki/Orgarth)
-- [Pistle](https://bg3.wiki/wiki/Pistle)
-- [Skarjall](https://bg3.wiki/wiki/Skarjall)
-- [Thudd](https://bg3.wiki/wiki/Thudd)
+- [Elder Brithvar](../creatures/brithvar.md)
+- [Danna](../creatures/danna.md)
+- [Gergerann](../creatures/gergerann.md)
+- [Grundril](../creatures/grundril.md)
+- [Kirgrath](../creatures/kirgrath.md)
+- [Kith](../creatures/kith.md)
+- [Kur](../creatures/kur.md)
+- [Magmar](../creatures/magmar.md)
+- [Mirthis](../creatures/mirthis.md)
+- [Morghal](../creatures/morghal.md)
+- [Morgya](../creatures/morgya.md)
+- [Orgarth](../creatures/orgarth.md)
+- [Pistle](../creatures/pistle.md)
+- [Skarjall](../creatures/skarjall.md)
+- [Thudd](../creatures/thudd.md)
 
 ### Loyal to the Absolute
 
-- [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
-- [Argram](https://bg3.wiki/wiki/Argram)
-- [Bonna](https://bg3.wiki/wiki/Bonna)
-- [Brathwen](https://bg3.wiki/wiki/Brathwen)
-- [Corsair Greymon](https://bg3.wiki/wiki/Greymon)
-- [Dalthar](https://bg3.wiki/wiki/Dalthar)
-- [Drar](https://bg3.wiki/wiki/Drar)
-- [Dunnol](https://bg3.wiki/wiki/Dunnol)
-- [Fonmara](https://bg3.wiki/wiki/Fonmara)
-- [Garmor](https://bg3.wiki/wiki/Garmor)
-- [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
-- [Grumm](https://bg3.wiki/wiki/Grumm)
-- [Holvik](https://bg3.wiki/wiki/Holvik)
-- [Hurk](https://bg3.wiki/wiki/Hurk)
-- [Jerris](https://bg3.wiki/wiki/Jerris)
-- [Kettel](https://bg3.wiki/wiki/Kettel)
-- [Lurgan](https://bg3.wiki/wiki/Lurgan)
-- [Murmath](https://bg3.wiki/wiki/Murmath)
-- [Viss](https://bg3.wiki/wiki/Viss)
+- [Sergeant Thrinn](../creatures/elenna-thrinn.md)
+- [Argram](../creatures/argram.md)
+- [Bonna](../creatures/bonna.md)
+- [Brathwen](../creatures/brathwen.md)
+- [Corsair Greymon](../creatures/greymon.md)
+- [Dalthar](../creatures/dalthar.md)
+- [Drar](../creatures/drar.md)
+- [Dunnol](../creatures/dunnol.md)
+- [Fonmara](../creatures/fonmara.md)
+- [Garmor](../creatures/garmor.md)
+- [Gekh Coal](../creatures/gekh-coal.md)
+- [Grumm](../creatures/grumm.md)
+- [Holvik](../creatures/holvik.md)
+- [Hurk](../creatures/hurk.md)
+- [Jerris](../creatures/jerris.md)
+- [Kettel](../creatures/kettel.md)
+- [Lurgan](../creatures/lurgan.md)
+- [Murmath](../creatures/murmath.md)
+- [Viss](../creatures/viss.md)
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
-- [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
-- [Find Explosives](https://bg3.wiki/wiki/Find_Explosives)
-- [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Avenge Glut's Circle](../quests/avenge-gluts-circle.md)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md)
+- [Defeat the Duergar Intruders](../quests/defeat-the-duergar-intruders.md)
+- [Find Explosives](../quests/find-explosives.md)
+- [Find the Missing Boots](../quests/find-the-missing-boots.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Get Past the Rubble](../quests/get-past-the-rubble.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Related locations
 
-- [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village)
-- [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- [Decrepit Village](../locations/decrepit-village.md)
+- [Grymforge](../locations/grymforge.md)

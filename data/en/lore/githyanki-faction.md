@@ -13,139 +13,139 @@ wiki_categories:
 
 # Githyanki (faction)
 
-The **Githyanki (faction)**, is the galactic kingdom of the [Githyanki](https://bg3.wiki/wiki/Githyanki) race that is spread across the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane). It is a martial and meritocratic society, with no regard for blood ties and a strong focus on combat.
+The **Githyanki (faction)**, is the galactic kingdom of the [Githyanki](../races/githyanki.md) race that is spread across the [Astral Plane](../locations/astral-plane.md). It is a martial and meritocratic society, with no regard for blood ties and a strong focus on combat.
 
 ## Background
 
-The Githyanki were founded by [Gith](https://forgottenrealms.fandom.com/wiki/Gith), who freed them from their oppression under the [Illithid](https://bg3.wiki/wiki/Illithid) Empire, and forged them into a militaristic society determined to eliminate all the Mind Flayers that once ruled over them. Seeking an alliance with [Tiamat](https://bg3.wiki/wiki/Tiamat), she ventured into the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells), only to mysteriously disappear and be succeeded by [Vlaakith I](https://forgottenrealms.fandom.com/wiki/Vlaakith_I) who forged an alliance with Tiamat in return for the alliance of [Red Dragons](https://bg3.wiki/wiki/Red_Dragon).
+The Githyanki were founded by [Gith](https://forgottenrealms.fandom.com/wiki/Gith), who freed them from their oppression under the [Illithid](../races/mind-flayer.md) Empire, and forged them into a militaristic society determined to eliminate all the Mind Flayers that once ruled over them. Seeking an alliance with [Tiamat](deities.md), she ventured into the [Nine Hells](../locations/nine-hells.md), only to mysteriously disappear and be succeeded by [Vlaakith I](https://forgottenrealms.fandom.com/wiki/Vlaakith_I) who forged an alliance with Tiamat in return for the alliance of [Red Dragons](../creatures/red-dragon.md).
 
-The Githyanki are currently ruled by [Vlaakith CLVII](https://bg3.wiki/wiki/Vlaakith), a descendant of the original Vlaakith who became a [Lich](https://forgottenrealms.fandom.com/wiki/Lich) to continue her rule eternally.
+The Githyanki are currently ruled by [Vlaakith CLVII](../creatures/vlaakith.md), a descendant of the original Vlaakith who became a [Lich](https://forgottenrealms.fandom.com/wiki/Lich) to continue her rule eternally.
 
 ## Members
 
 ### Queen
 
-- [Vlaakith](https://bg3.wiki/wiki/Vlaakith)
+- [Vlaakith](../creatures/vlaakith.md)
 
 ### Ch'r'ai
 
-- [Har'rak](https://bg3.wiki/wiki/Har%27rak)
-- [Tska'an](https://bg3.wiki/wiki/Tska%27an)
-- [W'wargaz](https://bg3.wiki/wiki/W%27wargaz)
+- [Har'rak](../creatures/harrak.md)
+- [Tska'an](../creatures/tskaan.md)
+- [W'wargaz](../creatures/wwargaz.md)
 
 ### Kith'raki
 
-- [Voss](https://bg3.wiki/wiki/Voss)
-- [Therezzyn](https://bg3.wiki/wiki/Therezzyn)
+- [Voss](../creatures/voss.md)
+- [Therezzyn](../creatures/therezzyn.md)
 
 ### Sarth
 
-- [Baretha](https://bg3.wiki/wiki/Baretha)
+- [Baretha](../creatures/baretha.md)
 
 ### Veterans
 
-- [Gish Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins)
-- [Gish Zhendila](https://bg3.wiki/wiki/Zhendila)
-- [Raider Nimba'as](https://bg3.wiki/wiki/Nimba%27as)
-- [Raider Ly'iss](https://bg3.wiki/wiki/Ly%27iss)
-- [Raider Zunii](https://bg3.wiki/wiki/Zunii)
-- [Warrior Bradi'ith](https://bg3.wiki/wiki/Bradi%27ith)
-- [Warrior Ma'athal](https://bg3.wiki/wiki/Ma%27athal)
+- [Gish Ghush'ins](../creatures/ghushins.md)
+- [Gish Zhendila](../creatures/zhendila.md)
+- [Raider Nimba'as](../creatures/nimbaas.md)
+- [Raider Ly'iss](../creatures/lyiss.md)
+- [Raider Zunii](../creatures/zunii.md)
+- [Warrior Bradi'ith](../creatures/bradiith.md)
+- [Warrior Ma'athal](../creatures/maathal.md)
 
 ### Ardents
 
-- [G'nuril](https://bg3.wiki/wiki/G%27nuril)
-- [Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath)
-- [Kur'ashk](https://bg3.wiki/wiki/Kur%27ashk)
-- [Lin'a'an](https://bg3.wiki/wiki/Lin%27a%27an)
-- [Qu'th](https://bg3.wiki/wiki/Qu%27th)
-- [Vraalsith](https://bg3.wiki/wiki/Vraalsith)
+- [G'nuril](../creatures/gnuril.md)
+- [Jhe'rezath](../creatures/jherezath.md)
+- [Kur'ashk](../creatures/kurashk.md)
+- [Lin'a'an](../creatures/linaan.md)
+- [Qu'th](../creatures/quth.md)
+- [Vraalsith](../creatures/vraalsith.md)
 
 ### Gish
 
-- [Far'aag](https://bg3.wiki/wiki/Far%27aag)
-- [For'reth](https://bg3.wiki/wiki/For%27reth)
-- [Umr'a'ac](https://bg3.wiki/wiki/Umr%27a%27ac)
-- [Yy'rul](https://bg3.wiki/wiki/Yy%27rul)
+- [Far'aag](../creatures/faraag.md)
+- [For'reth](../creatures/forreth.md)
+- [Umr'a'ac](../creatures/umraac.md)
+- [Yy'rul](../creatures/yyrul.md)
 
 ### Raiders
 
-- [Add'ath](https://bg3.wiki/wiki/Add%27ath)
-- [Ahu'u'rag](https://bg3.wiki/wiki/Ahu%27u%27rag)
-- [Chost](https://bg3.wiki/wiki/Chost)
-- [Chy'raagh](https://bg3.wiki/wiki/Chy%27raagh)
-- [G'r'ath](https://bg3.wiki/wiki/G%27r%27ath)
-- [Helag](https://bg3.wiki/wiki/Helag)
-- [Jy'ir](https://bg3.wiki/wiki/Jy%27ir)
-- [Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Kyrr'a'ath](https://bg3.wiki/wiki/Kyrr%27a%27ath)
-- [Ra'gur](https://bg3.wiki/wiki/Ra%27gur)
-- [Un'n](https://bg3.wiki/wiki/Un%27n)
-- [Voss' Raider](https://bg3.wiki/wiki/Voss%27_Raider)
-- [Zar'an](https://bg3.wiki/wiki/Zar%27an)
-- [Zastri](https://bg3.wiki/wiki/Zastri)
-- [Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-- [Zerentha](https://bg3.wiki/wiki/Zerentha)
+- [Add'ath](../creatures/addath.md)
+- [Ahu'u'rag](../creatures/ahuurag.md)
+- [Chost](../creatures/chost.md)
+- [Chy'raagh](../creatures/chyraagh.md)
+- [G'r'ath](../creatures/grath.md)
+- [Helag](../creatures/helag.md)
+- [Jy'ir](../creatures/jyir.md)
+- [Kharyk](../creatures/kharyk.md)
+- [Kyrr'a'ath](../creatures/kyrraath.md)
+- [Ra'gur](../creatures/ragur.md)
+- [Un'n](../creatures/unn.md)
+- [Voss' Raider](../creatures/voss-raider.md)
+- [Zar'an](../creatures/zaran.md)
+- [Zastri](../creatures/zastri.md)
+- [Zeddi'in](../creatures/zeddiin.md)
+- [Zerentha](../creatures/zerentha.md)
 
 ### Warriors
 
-- [Brelal'reth](https://bg3.wiki/wiki/Brelal%27reth)
-- [Ch'guth](https://bg3.wiki/wiki/Ch%27guth)
-- [Dor'il](https://bg3.wiki/wiki/Dor%27il)
-- [Ith'dul](https://bg3.wiki/wiki/Ith%27dul)
-- [Khunaruth](https://bg3.wiki/wiki/Khunaruth)
-- [Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk)
-- [Ni'ima](https://bg3.wiki/wiki/Ni%27ima)
-- [Qen](https://bg3.wiki/wiki/Qen)
-- [Vu'un](https://bg3.wiki/wiki/Vu%27un)
-- [Xon'ar'as](https://bg3.wiki/wiki/Xon%27ar%27as)
-- [Yr'rk](https://bg3.wiki/wiki/Yr%27rk)
+- [Brelal'reth](../creatures/brelalreth.md)
+- [Ch'guth](../creatures/chguth.md)
+- [Dor'il](../creatures/doril.md)
+- [Ith'dul](../creatures/ithdul.md)
+- [Khunaruth](../creatures/khunaruth.md)
+- [Ma'aryk](../creatures/maaryk.md)
+- [Ni'ima](../creatures/niima.md)
+- [Qen](../creatures/qen.md)
+- [Vu'un](../creatures/vuun.md)
+- [Xon'ar'as](../creatures/xonaras.md)
+- [Yr'rk](../creatures/yrrk.md)
 
 ### Youth
 
-- [Astyl](https://bg3.wiki/wiki/Astyl)
-- [Ba'akreth](https://bg3.wiki/wiki/Ba%27akreth)
-- [Dyrr'kas](https://bg3.wiki/wiki/Dyrr%27kas)
-- [Mirya'al](https://bg3.wiki/wiki/Mirya%27al)
-- [Pyrindath](https://bg3.wiki/wiki/Pyrindath)
-- [Qun'irel](https://bg3.wiki/wiki/Qun%27irel)
-- [Rheg'zel](https://bg3.wiki/wiki/Rheg%27zel)
-- [Tra'an](https://bg3.wiki/wiki/Tra%27an)
-- [Varrl](https://bg3.wiki/wiki/Varrl)
-- [Vis'kiir](https://bg3.wiki/wiki/Vis%27kiir)
-- [Zar'a'ath](https://bg3.wiki/wiki/Zar%27a%27ath)
+- [Astyl](../creatures/astyl.md)
+- [Ba'akreth](../creatures/baakreth.md)
+- [Dyrr'kas](../creatures/dyrrkas.md)
+- [Mirya'al](../creatures/miryaal.md)
+- [Pyrindath](../creatures/pyrindath.md)
+- [Qun'irel](../creatures/qunirel.md)
+- [Rheg'zel](../creatures/rhegzel.md)
+- [Tra'an](../creatures/traan.md)
+- [Varrl](../creatures/varrl.md)
+- [Vis'kiir](../creatures/viskiir.md)
+- [Zar'a'ath](../creatures/zaraath.md)
 
 ### Other
 
-- [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)
-- [Ghu'stil Stornugoss](https://bg3.wiki/wiki/Stornugoss)
-- [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk)
-- [Varsh Ko'kuu](https://bg3.wiki/wiki/Ko%27kuu)
+- [A'jak'nir Jeera](../creatures/jeera.md)
+- [Ghu'stil Stornugoss](../creatures/stornugoss.md)
+- [Sa'varsh Kethk](../creatures/kethk.md)
+- [Varsh Ko'kuu](../creatures/kokuu.md)
 
 ## Related items
 
-- [Githyanki set](https://bg3.wiki/wiki/Githyanki_set)
+- [Githyanki set](../equipment/sets/githyanki-set.md)
 
-- [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact)
-- [Elaborate Slate](https://bg3.wiki/wiki/Elaborate_Slate)
-- [Qua'nith Psionic Detector](https://bg3.wiki/wiki/Qua%27nith_Psionic_Detector)
-- [Silver Sword of the Astral Plane](https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane)
-- [Voss' Silver Sword](https://bg3.wiki/wiki/Voss%27_Silver_Sword)
+- [Astral Prism](../items/other/mysterious-artefact.md)
+- [Elaborate Slate](../items/other/elaborate-slate.md)
+- [Qua'nith Psionic Detector](../items/other/quanith-psionic-detector.md)
+- [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md)
+- [Voss' Silver Sword](../equipment/weapons/voss-silver-sword.md)
 
 ## Related literature
 
-- **[Githyanki Slates](https://bg3.wiki/wiki/Githyanki_Slates)**
+- **[Githyanki Slates](githyanki-slates.md)**
 
-- [How to Track an Illithid](https://bg3.wiki/wiki/How_to_Track_an_Illithid)
-- [Infirmary Records](https://bg3.wiki/wiki/Infirmary_Records)
-- [Bloodied Note](https://bg3.wiki/wiki/Bloodied_Note)
-- [Confiscated Book](https://bg3.wiki/wiki/Confiscated_Book)
-- [Ghustil Stornugoss' Research Notes](https://bg3.wiki/wiki/Ghustil_Stornugoss%27_Research_Notes)
-- [How to Track an Illithid](https://bg3.wiki/wiki/How_to_Track_an_Illithid)
-- ['Hshar'lak Voss'](https://bg3.wiki/wiki/%27Hshar%27lak_Voss%27)
+- [How to Track an Illithid](../items/books/how-to-track-an-illithid.md)
+- [Infirmary Records](../items/books/infirmary-records.md)
+- [Bloodied Note](../items/books/bloodied-note.md)
+- [Confiscated Book](../items/books/confiscated-book.md)
+- [Ghustil Stornugoss' Research Notes](../items/books/ghustil-stornugoss-research-notes.md)
+- [How to Track an Illithid](../items/books/how-to-track-an-illithid.md)
+- ['Hshar'lak Voss'](../items/other/hsharlak-voss.md)
 
 ## Related locations
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
-- [Crèche K'liir](https://bg3.wiki/wiki/Cr%C3%A8che_K%27liir)
-- [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+- [Astral Plane](../locations/astral-plane.md)
+- [Crèche K'liir](creche-kliir.md)
+- [Crèche Y'llek](../locations/creche-yllek.md)

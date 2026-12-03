@@ -13,7 +13,7 @@ wiki_categories:
 
 # Draconic Vocabulary
 
-A non-exhaustive list of [Draconic](https://bg3.wiki/wiki/Dragonborn) words and phrases that appear in the game.
+A non-exhaustive list of [Draconic](../races/dragonborn.md) words and phrases that appear in the game.
 
 ## Vocabulary
 

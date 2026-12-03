@@ -13,28 +13,28 @@ wiki_categories:
 
 # Hellriders
 
-**Hellriders** are an elite cavalry unity and the primary armed force of [Elturel](https://bg3.wiki/wiki/Elturel).
+**Hellriders** are an elite cavalry unity and the primary armed force of [Elturel](elturel.md).
 
 ## Overview
 
-The Hellriders are well-known for their cavalry and handsome mounts. In the epilogue, [Zevlor](https://bg3.wiki/wiki/Zevlor) reveals that the Hellriders [have no oath](https://bg3.wiki/wiki/Oathbreaker). Their [Hellrider Clerics](https://bg3.wiki/wiki/Hellrider_Cleric) worshiped the lawful neutral deity [Helm](https://bg3.wiki/wiki/Helm_(deity)), whose domains are [Life](https://bg3.wiki/wiki/Life_Domain), [Light](https://bg3.wiki/wiki/Light_Domain), and Twilight. This makes sense as the Hellrider Cleric uses the subclass feature [Radiance of the Dawn](https://bg3.wiki/wiki/Radiance_of_the_Dawn) of the Light Domain as well as Life Domain healing spells. As their deity's alignment is lawful neutral, they were likely [Oath of Devotion](https://bg3.wiki/wiki/Oath_of_Devotion) Paladins in their antebellum.
+The Hellriders are well-known for their cavalry and handsome mounts. In the epilogue, [Zevlor](../creatures/zevlor.md) reveals that the Hellriders [have no oath](../classes/subclasses/oathbreaker.md). Their [Hellrider Clerics](../creatures/hellrider-cleric.md) worshiped the lawful neutral deity [Helm](../creatures/helm-deity.md), whose domains are [Life](../classes/subclasses/life-domain.md), [Light](../classes/subclasses/light-domain.md), and Twilight. This makes sense as the Hellrider Cleric uses the subclass feature [Radiance of the Dawn](../features/actions/radiance-of-the-dawn.md) of the Light Domain as well as Life Domain healing spells. As their deity's alignment is lawful neutral, they were likely [Oath of Devotion](../classes/subclasses/oath-of-devotion.md) Paladins in their antebellum.
 
 ## Involvement
 
-If [Zevlor](https://bg3.wiki/wiki/Zevlor) survives to Act Three, the party can summon Hellrider allies with the action [Hellrider Platoon](https://bg3.wiki/wiki/Hellrider_Platoon) during their [confrontation](https://bg3.wiki/wiki/Confront_the_Elder_Brain) with the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain).
+If [Zevlor](../creatures/zevlor.md) survives to Act Three, the party can summon Hellrider allies with the action [Hellrider Platoon](../features/actions/hellrider-platoon.md) during their [confrontation](../quests/confront-the-elder-brain.md) with the [Elder Brain](../creatures/the-netherbrain.md).
 
 ## Notable Hellriders
 
-- [Hellrider Cleric](https://bg3.wiki/wiki/Hellrider_Cleric)
-- [Hellrider Paladin](https://bg3.wiki/wiki/Hellrider_Paladin)
-- [Tilses](https://bg3.wiki/wiki/Tilses)
-- [Zevlor](https://bg3.wiki/wiki/Zevlor)
+- [Hellrider Cleric](../creatures/hellrider-cleric.md)
+- [Hellrider Paladin](../creatures/hellrider-paladin.md)
+- [Tilses](../creatures/tilses.md)
+- [Zevlor](../creatures/zevlor.md)
 
 ## Related items
 
-- [Hellrider Longbow](https://bg3.wiki/wiki/Hellrider_Longbow)
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider%27s_Pride)
+- [Hellrider Longbow](../equipment/weapons/hellrider-longbow.md)
+- [Hellrider's Pride](../equipment/handwear/hellriders-pride.md)
 
 ## Related literature
 
-- [Regarding Strange Riders in These Parts](https://bg3.wiki/wiki/Regarding_Strange_Riders_in_These_Parts)
+- [Regarding Strange Riders in These Parts](../items/books/regarding-strange-riders-in-these-parts.md)

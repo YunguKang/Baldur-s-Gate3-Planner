@@ -13,54 +13,54 @@ wiki_categories:
 
 # Shadow Curse
 
-> For the location see: [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), for the quest to lift the curse see: [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+> For the location see: [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), for the quest to lift the curse see: [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
 
 The **Shadow Curse** is a corrupted, necrotic curse that drains the life and light from the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Involvement
 
-Creatures that venture into it without a source of light suffer the effects of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)), and do not last long before dying or becoming [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+Creatures that venture into it without a source of light suffer the effects of the [Shadow Curse](../conditions/shadow-curse-condition.md), and do not last long before dying or becoming [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 Party members with the [Outlander](../backgrounds/outlander.md) background earn the inspiration [Embracing the Environment](../backgrounds/outlander.md) for surviving two rounds of damage under the Shadow Curse.
 
-The quest [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) can be completed to restore the land to its natural state, make the land's spirit whole once again, and remove Ketheric's undying grip. This is possible through the knowledge of [Art Cullagh](../creatures/art-cullagh.md), a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who knew one of the spirits, and [Halsin](../creatures/halsin.md), a druid who had witnessed the original descent of the curse and then spent decades studying it.
+The quest [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md) can be completed to restore the land to its natural state, make the land's spirit whole once again, and remove Ketheric's undying grip. This is possible through the knowledge of [Art Cullagh](../creatures/art-cullagh.md), a [Flaming Fist](flaming-fist.md) who knew one of the spirits, and [Halsin](../creatures/halsin.md), a druid who had witnessed the original descent of the curse and then spent decades studying it.
 
 ## Traversing through the Shadow Curse
 
-In less dense areas of the curse, it is possible to travel safely with any form of light, such as [Torches](../equipment/weapons/torch.md) or spells like [Daylight](../spells/level-3/daylight.md). Speaking with [Isobel](../creatures/isobel.md) at [Last Light Inn](../locations/last-light-inn.md) can grant the whole party the [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne) which lets characters traverse such areas without a source of light. These areas don't affect [Shadowheart](../creatures/shadowheart.md) regardless of light sources, unless she chooses to spare the [Nightsong](../creatures/aylin.md), after which this protection is removed from her.
+In less dense areas of the curse, it is possible to travel safely with any form of light, such as [Torches](../equipment/weapons/torch.md) or spells like [Daylight](../spells/level-3/daylight.md). Speaking with [Isobel](../creatures/isobel.md) at [Last Light Inn](../locations/last-light-inn.md) can grant the whole party the [Blessing of Selûne](../conditions/blessing-of-selune.md) which lets characters traverse such areas without a source of light. These areas don't affect [Shadowheart](../creatures/shadowheart.md) regardless of light sources, unless she chooses to spare the [Nightsong](../creatures/aylin.md), after which this protection is removed from her.
 
-In more dense areas, light is snuffed out and it becomes necessary to have a [Moonlantern](../equipment/weapons/moonlantern.md) or the [Pixie Blessing](https://bg3.wiki/wiki/Pixie_Blessing). Shadowheart's protection has no effect in such areas.
+In more dense areas, light is snuffed out and it becomes necessary to have a [Moonlantern](../equipment/weapons/moonlantern.md) or the [Pixie Blessing](../conditions/pixie-blessing.md). Shadowheart's protection has no effect in such areas.
 
-The [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) condition can be removed with [Remove Curse](../spells/level-3/remove-curse.md). However, leaving and re-entering an affected area re-applies the condition.[1]
+The [Shadow Curse](../conditions/shadow-curse-condition.md) condition can be removed with [Remove Curse](../spells/level-3/remove-curse.md). However, leaving and re-entering an affected area re-applies the condition.[1]
 
 ## History
 
 Before they became cursed, the Shadow-Cursed Lands were known as a refuge for followers of [Selûne](../creatures/selune.md). [Moonrise Towers](../locations/moonrise-towers.md) itself, built by the Thorm family architect, was a symbol of devotion to Selûne.[2] [Ketheric Thorm](../creatures/ketheric-thorm.md) and his family lived there happily for many years, until his daughter died, causing him to turn to [Shar](../creatures/shar.md) in grief.
 
-Ketheric marshalled an army of [Dark Justiciars](../races/dark-justiciar.md) to bring the world into shadow, but they were defeated by the allied [Harpers](https://bg3.wiki/wiki/Harpers) and Emerald Grove druids, and the orthon [Yurgir](https://bg3.wiki/wiki/Yurgir), who had been pacted by the Thorm mason.[3]
+Ketheric marshalled an army of [Dark Justiciars](../races/dark-justiciar.md) to bring the world into shadow, but they were defeated by the allied [Harpers](harpers.md) and Emerald Grove druids, and the orthon [Yurgir](../creatures/yurgir.md), who had been pacted by the Thorm mason.[3]
 
-As his last stand, Ketheric released his lady Shar's power upon the land in the form of the Shadow Curse. The curse split the land's spirit in two, trapping half of them in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), the other half remaining in the cursed land. The land itself became twisted and necrotic, causing harm to any who ventured into it, and a cursed form of undeath to those who remained too long in the deepest reaches.
+As his last stand, Ketheric released his lady Shar's power upon the land in the form of the Shadow Curse. The curse split the land's spirit in two, trapping half of them in the [Shadowfell](../locations/shadowfell.md), the other half remaining in the cursed land. The land itself became twisted and necrotic, causing harm to any who ventured into it, and a cursed form of undeath to those who remained too long in the deepest reaches.
 
-The two halves of the land spirit were [Oliver](https://bg3.wiki/wiki/Oliver), who remained within the cursed land at the [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows), and [Thaniel](https://bg3.wiki/wiki/Thaniel), who had been trapped in the Shadowfell. A [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) by the name of [Art Cullagh](../creatures/art-cullagh.md) had been sent to investigate the growing Sharran enclave in the area that had occurred prior to the curse,[4] also became trapped. There, he met Thaniel, and the two looked after one another.
+The two halves of the land spirit were [Oliver](../creatures/oliver.md), who remained within the cursed land at the [House in Deep Shadows](../locations/house-in-deep-shadows.md), and [Thaniel](../creatures/thaniel.md), who had been trapped in the Shadowfell. A [Flaming Fist](flaming-fist.md) by the name of [Art Cullagh](../creatures/art-cullagh.md) had been sent to investigate the growing Sharran enclave in the area that had occurred prior to the curse,[4] also became trapped. There, he met Thaniel, and the two looked after one another.
 
 In more recent times, the necromancer [Balthazar](../creatures/balthazar.md) discovered a way to traverse within more dense areas of the curse by using [Pixie](../creatures/pixie.md) dust. He created [Moonlanterns](../equipment/weapons/moonlantern.md), which were then installed around Moonrise Towers in order for the [Cult of the Absolute](../unsorted/absolute.md) to be stationed there.
 
 ## See also
 
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse) (quest)
-- [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) (condition)
+- [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md) (quest)
+- [Shadow Curse](../conditions/shadow-curse-condition.md) (condition)
 - [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) (location)
-- [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) (condition)
+- [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md) (condition)
 
 ## Related literature
 
-- [Detailed Report](https://bg3.wiki/wiki/Detailed_Report), notes on the nature of the Shadow Curse, presumably written by [Halsin](../creatures/halsin.md)
-- [Observations on the Shadow Curse](https://bg3.wiki/wiki/Observations_on_the_Shadow_Curse)
-- [Olam's Journal](https://bg3.wiki/wiki/Olam's_Journal), a journal chronicling the first month of the shadow curse
+- [Detailed Report](../items/books/detailed-report.md), notes on the nature of the Shadow Curse, presumably written by [Halsin](../creatures/halsin.md)
+- [Observations on the Shadow Curse](../items/books/observations-on-the-shadow-curse.md)
+- [Olam's Journal](../items/books/olams-journal.md), a journal chronicling the first month of the shadow curse
 
 ## Notes and references
 
 1. ↑ [Video evidence using Patch #8 with no mods](https://www.youtube.com/watch?v=TZFVH5-2Hxw&t=75)
-2. ↑ "My proudest work reached for the stars and sought to dry Selûne's tears." - [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason)
-3. ↑ "I sought out the devil Raphael... He promised to destroy my master's army..." - [Infernal Mason](https://bg3.wiki/wiki/Infernal_Mason)
-4. ↑ [Flaming Fist Writ of Command](https://bg3.wiki/wiki/Flaming_Fist_Writ_of_Command)
+2. ↑ "My proudest work reached for the stars and sought to dry Selûne's tears." - [Infernal Mason](../creatures/infernal-mason.md)
+3. ↑ "I sought out the devil Raphael... He promised to destroy my master's army..." - [Infernal Mason](../creatures/infernal-mason.md)
+4. ↑ [Flaming Fist Writ of Command](../items/books/flaming-fist-writ-of-command.md)

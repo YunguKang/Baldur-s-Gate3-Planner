@@ -17,11 +17,11 @@ The **Guild** is a criminal organization run by Guildmaster [Nine-Fingers Keene]
 
 ## About the Guild
 
-The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is located beneath the [Lower City](../locations/lower-city.md).
+The Guild's stronghold, the [Guildhall](../locations/guildhall.md), is located beneath the [Lower City](../locations/lower-city.md).
 
 ## Related locations
 
-- [Guildhall](https://bg3.wiki/wiki/Guildhall)
+- [Guildhall](../locations/guildhall.md)
 
 ## Members
 
@@ -31,76 +31,76 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 
 ### Nine-Fingers' Bodyguards
 
-- [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)
+- [Lady Ague](../creatures/lady-ague.md)
 - [Lady Croup](../creatures/lady-croup.md)
 - [Lady Flux](../creatures/lady-flux.md)
-- [Lady Quinsy](https://bg3.wiki/wiki/Lady_Quinsy)
-- [Lady Lockjaw](https://bg3.wiki/wiki/Lady_Lockjaw)
+- [Lady Quinsy](../creatures/lady-quinsy.md)
+- [Lady Lockjaw](../creatures/lady-lockjaw.md)
 
 ### Entrance Guards
 
-- [Don't-Call-Me-Runt](https://bg3.wiki/wiki/Don't-Call-Me-Runt)
-- [Skeeve Stabwell](https://bg3.wiki/wiki/Skeeve_Stabwell)
-- [Sledge Pettifeet](https://bg3.wiki/wiki/Sledge_Pettifeet)
-- [Sparks Musgravel](https://bg3.wiki/wiki/Sparks_Musgravel)
-- [Terse Torvalt](https://bg3.wiki/wiki/Terse_Torvalt)
-- [Tusgront](https://bg3.wiki/wiki/Tusgront)
+- [Don't-Call-Me-Runt](../creatures/dont-call-me-runt.md)
+- [Skeeve Stabwell](../creatures/skeeve-stabwell.md)
+- [Sledge Pettifeet](../creatures/sledge-pettifeet.md)
+- [Sparks Musgravel](../creatures/sparks-musgravel.md)
+- [Terse Torvalt](../creatures/terse-torvalt.md)
+- [Tusgront](../creatures/tusgront.md)
 
 ### Farlin's Gang
 
-- [Archer Velicia](https://bg3.wiki/wiki/Archer_Velicia)
-- [Bug Bludgeon](https://bg3.wiki/wiki/Bug_Bludgeon)
+- [Archer Velicia](../creatures/archer-velicia.md)
+- [Bug Bludgeon](../creatures/bug-bludgeon.md)
 - [Farlin](../creatures/farlin.md)
-- [Charming Latham](https://bg3.wiki/wiki/Charming_Latham)
+- [Charming Latham](../creatures/charming-latham.md)
 
 ### Rivington Rats
 
-> See also: [Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats)
+> See also: [Rivington Rats](rivington-rats.md)
 
-- [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster)
+- [Dimples Backster](../creatures/dimples-backster.md)
 - [Gleeful Clong](../creatures/gleeful-clong.md)
-- [Earspoon](https://bg3.wiki/wiki/Earspoon)
-- [Scarpers](https://bg3.wiki/wiki/Scarpers)
+- [Earspoon](../creatures/earspoon.md)
+- [Scarpers](../creatures/scarpers.md)
 - [Zenovia Dawg](../creatures/zenovia-dawg.md)
 
 ### Bursar Uktar and his Guards
 
-- [Uktar](https://bg3.wiki/wiki/Uktar)
-- [Elliot](https://bg3.wiki/wiki/Elliot)
-- [Snapbone](https://bg3.wiki/wiki/Snapbone)
+- [Uktar](../creatures/uktar.md)
+- [Elliot](../creatures/elliot.md)
+- [Snapbone](../creatures/snapbone.md)
 
 ### Fetcher's Brats
 
-- [Happy Hands](https://bg3.wiki/wiki/Happy_Hands)
-- [Li'l Fezmor](https://bg3.wiki/wiki/Li'l_Fezmor)
+- [Happy Hands](../creatures/happy-hands.md)
+- [Li'l Fezmor](../creatures/lil-fezmor.md)
 
 ### Other Guild Members
 
-- [Babyjowls](https://bg3.wiki/wiki/Babyjowls)
-- [Bad Twin Bubbins](https://bg3.wiki/wiki/Bad_Twin_Bubbins)
-- [Blades Bakstir](https://bg3.wiki/wiki/Blades_Bakstir)
-- [Cheeky Nora](https://bg3.wiki/wiki/Cheeky_Nora)
-- [Cutter Violet](https://bg3.wiki/wiki/Cutter_Violet)
-- [Doozy the Dunce](https://bg3.wiki/wiki/Doozy_the_Dunce)
-- [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson)
-- [Mango](https://bg3.wiki/wiki/Mango)
-- [The Professor](https://bg3.wiki/wiki/The_Professor)
-- [Three-Piece](https://bg3.wiki/wiki/Three-Piece)
+- [Babyjowls](../creatures/babyjowls.md)
+- [Bad Twin Bubbins](../creatures/bad-twin-bubbins.md)
+- [Blades Bakstir](../creatures/blades-bakstir.md)
+- [Cheeky Nora](../creatures/cheeky-nora.md)
+- [Cutter Violet](../creatures/cutter-violet.md)
+- [Doozy the Dunce](../creatures/doozy-the-dunce.md)
+- [Happy Hoarson](../creatures/happy-hoarson.md)
+- [Mango](../creatures/mango.md)
+- [The Professor](../creatures/the-professor.md)
+- [Three-Piece](../creatures/three-piece.md)
 
 ### Traders and Affiliates
 
-- [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat)
-- [Mol](https://bg3.wiki/wiki/Mol)
-- [Severn](https://bg3.wiki/wiki/Severn)
-- [Sticky Dondo](https://bg3.wiki/wiki/Sticky_Dondo)
+- [Lyrux Goldthroat](../creatures/lyrux-goldthroat.md)
+- [Mol](../creatures/mol.md)
+- [Severn](../creatures/severn.md)
+- [Sticky Dondo](../creatures/sticky-dondo.md)
 
 ### Visitors
 
-- [Floridor](https://bg3.wiki/wiki/Floridor)
-- [Hans Feather](https://bg3.wiki/wiki/Hans_Feather)
-- [Magpie Davys](https://bg3.wiki/wiki/Magpie_Davys)
-- [Phostlethwaite](https://bg3.wiki/wiki/Phostlethwaite)
-- [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog)
+- [Floridor](../creatures/floridor.md)
+- [Hans Feather](../creatures/hans-feather.md)
+- [Magpie Davys](../creatures/magpie-davys.md)
+- [Phostlethwaite](../creatures/phostlethwaite.md)
+- [Tut Thistlebog](../creatures/tut-thistlebog.md)
 
 ## Related items
 
@@ -108,23 +108,23 @@ The Guild's stronghold, the [Guildhall](https://bg3.wiki/wiki/Guildhall), is loc
 
 ## Related literature
 
-- [A PARDON](https://bg3.wiki/wiki/A_PARDON)
-- [Eyes and Ears Report](https://bg3.wiki/wiki/Eyes_and_Ears_Report)
-- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil's_Fee_Observer's_Report)
-- [Guildmaster's Orders](https://bg3.wiki/wiki/Guildmaster's_Orders)
-- [Old notes](https://bg3.wiki/wiki/Old_notes)
-- [Queen of Kingpins](https://bg3.wiki/wiki/Queen_of_Kingpins)
-- [Register of Goods Received](https://bg3.wiki/wiki/Register_of_Goods_Received)
-- [Seeking Letter of Credit](https://bg3.wiki/wiki/Seeking_Letter_of_Credit)
-- [Scroll (Amphol dossier)](https://bg3.wiki/wiki/Scroll_(Amphol_dossier))
-- [Scroll (Edwynna dossier)](https://bg3.wiki/wiki/Scroll_(Edwynna_dossier))
-- [Scroll (Hoots Hooligan dossier)](https://bg3.wiki/wiki/Scroll_(Hoots_Hooligan_dossier))
-- [Scroll (Lady Durinbold dossier)](https://bg3.wiki/wiki/Scroll_(Lady_Durinbold_dossier))
-- [Scroll (Party dossier)](https://bg3.wiki/wiki/Scroll_(dossier))
-- [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
-- [The Guild: Hidden Rulers of Baldur's Gate](https://bg3.wiki/wiki/The_Guild:_Hidden_Rulers_of_Baldur's_Gate)
-- [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
-- [You've Got Friends in the Guild](https://bg3.wiki/wiki/You've_Got_Friends_in_the_Guild)
+- [A PARDON](../items/books/a-pardon.md)
+- [Eyes and Ears Report](../items/books/eyes-and-ears-report.md)
+- [Devil's Fee Observer's Report](../items/books/devils-fee-observers-report.md)
+- [Guildmaster's Orders](../items/books/guildmasters-orders.md)
+- [Old notes](../items/books/old-notes.md)
+- [Queen of Kingpins](../items/books/queen-of-kingpins.md)
+- [Register of Goods Received](../items/books/register-of-goods-received.md)
+- [Seeking Letter of Credit](../items/books/seeking-letter-of-credit.md)
+- [Scroll (Amphol dossier)](../items/books/scroll-amphol-dossier.md)
+- [Scroll (Edwynna dossier)](../items/books/scroll-edwynna-dossier.md)
+- [Scroll (Hoots Hooligan dossier)](../items/books/scroll-hoots-hooligan-dossier.md)
+- [Scroll (Lady Durinbold dossier)](../items/books/scroll-lady-durinbold-dossier.md)
+- [Scroll (Party dossier)](../items/books/scroll-dossier.md)
+- [Skeletons in Patriar Closets](../items/books/skeletons-in-patriar-closets.md)
+- [The Guild: Hidden Rulers of Baldur's Gate](../items/books/the-guild-hidden-rulers-of-baldurs-gate.md)
+- [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md)
+- [You've Got Friends in the Guild](../items/books/youve-got-friends-in-the-guild.md)
 
 ## Notes
 

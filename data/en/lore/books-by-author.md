@@ -13,985 +13,985 @@ wiki_categories:
 
 # Books by Author
 
-A list of [Books](https://bg3.wiki/wiki/Books) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) organized by author.
+A list of [Books](books.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md) organized by author.
 
 Other forms of written material can be found at:
 
-- [Slates](https://bg3.wiki/wiki/Slates) - readable slates, stone tablets, and other carved material
-- [Notes](https://bg3.wiki/wiki/Notes) - letters, notes, maps, and other short written material
+- [Slates](slates.md) - readable slates, stone tablets, and other carved material
+- [Notes](notes.md) - letters, notes, maps, and other short written material
 
 ## A
 
-- **A Gullible Prick**: [Reflections of a Gullible Prick](https://bg3.wiki/wiki/Reflections_of_a_Gullible_Prick)
+- **A Gullible Prick**: [Reflections of a Gullible Prick](../items/books/reflections-of-a-gullible-prick.md)
 
 - **Adrielle**
-  - [Calishem Awaits](https://bg3.wiki/wiki/Calishem_Awaits)
-  - [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
-  - [The Hag's Bane](https://bg3.wiki/wiki/The_Hag%27s_Bane)
+  - [Calishem Awaits](../items/books/calishem-awaits.md)
+  - [Helm-Embossed Journal](../items/books/helm-embossed-journal.md)
+  - [The Hag's Bane](../items/books/the-hags-bane.md)
 
-- **Aelis Siryasius**: [Scorched Book](https://bg3.wiki/wiki/Scorched_Book)
+- **Aelis Siryasius**: [Scorched Book](../items/books/scorched-book.md)
 
-- **Alan Alyth**: [Rules for Elfsong Customers](https://bg3.wiki/wiki/Rules_for_Elfsong_Customers)
+- **Alan Alyth**: [Rules for Elfsong Customers](../items/books/rules-for-elfsong-customers.md)
 
-- **Alderleaf**: [The Wonders of Phandalin](https://bg3.wiki/wiki/The_Wonders_of_Phandalin)
+- **Alderleaf**: [The Wonders of Phandalin](../items/books/the-wonders-of-phandalin.md)
 
 - **Alexander Rainforest**
-  - [Cheese Record](https://bg3.wiki/wiki/Cheese_Record)
-  - [Tombstone Shop Notes](https://bg3.wiki/wiki/Tombstone_Shop_Notes)
+  - [Cheese Record](../items/books/cheese-record.md)
+  - [Tombstone Shop Notes](../items/books/tombstone-shop-notes.md)
 
-- **Alfira**: [Folksongs of Faerûn](https://bg3.wiki/wiki/Folksongs_of_Faer%C3%BBn)
+- **Alfira**: [Folksongs of Faerûn](../items/books/folksongs-of-faerun.md)
 
-- **Alwin Stedd**: [Stedd's Virtues of Unions](https://bg3.wiki/wiki/Stedd%27s_Virtues_of_Unions)
+- **Alwin Stedd**: [Stedd's Virtues of Unions](../items/books/stedds-virtues-of-unions.md)
 
-- **Alys**: [Talis: Divination without Magic](https://bg3.wiki/wiki/Talis:_Divination_without_Magic)
+- **Alys**: [Talis: Divination without Magic](../items/books/talis-divination-without-magic.md)
 
-- **Amadine Heartwood**: [A Hunter's Guide to Hags](https://bg3.wiki/wiki/A_Hunter%27s_Guide_to_Hags)
+- **Amadine Heartwood**: [A Hunter's Guide to Hags](../items/books/a-hunters-guide-to-hags.md)
 
 - **Amanita Szarr**
-  - [Alturiak 1477](https://bg3.wiki/wiki/Alturiak_1477)
-  - [Diseases of the Blood](https://bg3.wiki/wiki/Diseases_of_the_Blood)
-  - [The Tourmaline Depths](https://bg3.wiki/wiki/The_Tourmaline_Depths)
+  - [Alturiak 1477](../items/books/alturiak-1477.md)
+  - [Diseases of the Blood](../items/books/diseases-of-the-blood.md)
+  - [The Tourmaline Depths](../items/books/the-tourmaline-depths.md)
 
-- **Anti-Hag Support Group**: [Hag Research Notes](https://bg3.wiki/wiki/Hag_Research_Notes)
+- **Anti-Hag Support Group**: [Hag Research Notes](../items/books/hag-research-notes.md)
 
 - **Antwun Dufay**
-  - [Dufay's Diary](https://bg3.wiki/wiki/Dufay%27s_Diary)
-  - [Ledger: Blood Donors](https://bg3.wiki/wiki/Ledger:_Blood_Donors)
-  - [Party Planner](https://bg3.wiki/wiki/Party_Planner)
+  - [Dufay's Diary](../items/books/dufays-diary.md)
+  - [Ledger: Blood Donors](../items/books/ledger-blood-donors.md)
+  - [Party Planner](../items/books/party-planner.md)
 
 - **Araj Oblodra**
-  - [A Breakthrough at Last](https://bg3.wiki/wiki/A_Breakthrough_at_Last)
-  - [Enver... Is your blood sweet?](https://bg3.wiki/wiki/Enver..._Is_your_blood_sweet%3F)
-  - [Glory to the House of Oblodra](https://bg3.wiki/wiki/Glory_to_the_House_of_Oblodra)
-  - [To be bitten](https://bg3.wiki/wiki/To_be_bitten)
+  - [A Breakthrough at Last](../items/books/a-breakthrough-at-last.md)
+  - [Enver... Is your blood sweet?](../items/books/enver-is-your-blood-sweet.md)
+  - [Glory to the House of Oblodra](../items/books/glory-to-the-house-of-oblodra.md)
+  - [To be bitten](../items/books/to-be-bitten.md)
 
-- **Arfur Gregorio**: [Arfur's Private Musings](https://bg3.wiki/wiki/Arfur%27s_Private_Musings)
+- **Arfur Gregorio**: [Arfur's Private Musings](../items/books/arfurs-private-musings.md)
 
-- **Avery Sonshal**: [Ledger of Production: Explosives](https://bg3.wiki/wiki/Ledger_of_Production:_Explosives)
+- **Avery Sonshal**: [Ledger of Production: Explosives](../items/books/ledger-of-production-explosives.md)
 
 ## B
 
-- **Baelen Bonecloak**: [Baelen's Alchemical Notes](https://bg3.wiki/wiki/Baelen%27s_Alchemical_Notes)
+- **Baelen Bonecloak**: [Baelen's Alchemical Notes](../items/books/baelens-alchemical-notes.md)
 
-- **Bagida**: [Bagida's Diary](https://bg3.wiki/wiki/Bagida%27s_Diary)
+- **Bagida**: [Bagida's Diary](../items/books/bagidas-diary.md)
 
 - **Balthazar**
-  - [Attention Acolytes](https://bg3.wiki/wiki/Attention_Acolytes)
-  - [Balthazar Personal Notes: 2](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_2)
-  - [Balthazar Personal Notes: 3](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_3)
-  - [Balthazar's Notes](https://bg3.wiki/wiki/Balthazar%27s_Notes)
-  - [Clasped Book](https://bg3.wiki/wiki/Clasped_Book)
-  - [Research Notes](https://bg3.wiki/wiki/Research_Notes)
-  - [Soul Cage Research](https://bg3.wiki/wiki/Soul_Cage_Research)
-  - [Stained Book (Thorm Mausoleum)](https://bg3.wiki/wiki/Stained_Book_(Thorm_Mausoleum))
+  - [Attention Acolytes](../items/books/attention-acolytes.md)
+  - [Balthazar Personal Notes: 2](../items/books/balthazar-personal-notes-2.md)
+  - [Balthazar Personal Notes: 3](../items/books/balthazar-personal-notes-3.md)
+  - [Balthazar's Notes](../items/books/balthazars-notes.md)
+  - [Clasped Book](../disambiguation/clasped-book.md)
+  - [Research Notes](../disambiguation/research-notes.md)
+  - [Soul Cage Research](../items/books/soul-cage-research.md)
+  - [Stained Book (Thorm Mausoleum)](../items/books/stained-book-thorm-mausoleum.md)
 
 - **Barcus Wroot**
-  - [Barcus' Log](https://bg3.wiki/wiki/Barcus%27_Log)
-  - [Writings of a Wroot](https://bg3.wiki/wiki/Writings_of_a_Wroot)
+  - [Barcus' Log](../items/books/barcus-log.md)
+  - [Writings of a Wroot](../items/books/writings-of-a-wroot.md)
 
-- **Bentan the Devout**: [Lo! A Most Joyous Sensation!](https://bg3.wiki/wiki/Lo!_A_Most_Joyous_Sensation!)
+- **Bentan the Devout**: [Lo! A Most Joyous Sensation!](../items/books/lo-a-most-joyous-sensation.md)
 
 - **Bigby**
-  - [Impractical Magic, Volume 1](https://bg3.wiki/wiki/Impractical_Magic,_Volume_1)
-  - [Impractical Magic, Volume 2](https://bg3.wiki/wiki/Impractical_Magic,_Volume_2)
+  - [Impractical Magic, Volume 1](../items/books/impractical-magic-volume-1.md)
+  - [Impractical Magic, Volume 2](../items/books/impractical-magic-volume-2.md)
 
-- **Blurg**: [Meticulous Notes](https://bg3.wiki/wiki/Meticulous_Notes)
+- **Blurg**: [Meticulous Notes](../items/books/meticulous-notes.md)
 
-- **Bombasto**: [Bombasto's Journal](https://bg3.wiki/wiki/Bombasto%27s_Journal)
+- **Bombasto**: [Bombasto's Journal](../items/books/bombastos-journal.md)
 
-- **Brie Kurdstreiner**: [The Book of Cheesomancy](https://bg3.wiki/wiki/The_Book_of_Cheesomancy)
+- **Brie Kurdstreiner**: [The Book of Cheesomancy](../items/books/the-book-of-cheesomancy.md)
 
-- **Brithvar**: [Elder's Journal](https://bg3.wiki/wiki/Elder%27s_Journal)
+- **Brithvar**: [Elder's Journal](../items/books/elders-journal.md)
 
-- **Brother Wellan**: [Last Notes of a Monk](https://bg3.wiki/wiki/Last_Notes_of_a_Monk)
+- **Brother Wellan**: [Last Notes of a Monk](../items/books/last-notes-of-a-monk.md)
 
-- **Bumpo**: [The Realm According to Bumpo](https://bg3.wiki/wiki/The_Realm_According_to_Bumpo)
+- **Bumpo**: [The Realm According to Bumpo](../items/books/the-realm-according-to-bumpo.md)
 
 ## C
 
-- **Carmen Pennygood**: [Ideas for New Outfits](https://bg3.wiki/wiki/Ideas_for_New_Outfits)
+- **Carmen Pennygood**: [Ideas for New Outfits](../items/books/ideas-for-new-outfits.md)
 
 - **Catrine**
-  - [A New Blasphemy: Bloodletting and Sanguine Arcana](https://bg3.wiki/wiki/A_New_Blasphemy:_Bloodletting_and_Sanguine_Arcana)
-  - [The Most Holy Sermons of Lashbearer Catrine](https://bg3.wiki/wiki/The_Most_Holy_Sermons_of_Lashbearer_Catrine)
+  - [A New Blasphemy: Bloodletting and Sanguine Arcana](../items/books/a-new-blasphemy-bloodletting-and-sanguine-arcana.md)
+  - [The Most Holy Sermons of Lashbearer Catrine](../items/books/the-most-holy-sermons-of-lashbearer-catrine.md)
 
 - **Cazador Szarr**
-  - [Meditations of a Vampire Lord](https://bg3.wiki/wiki/Meditations_of_a_Vampire_Lord)
-  - [Power Structure of Baldur's Gate](https://bg3.wiki/wiki/Power_Structure_of_Baldur%27s_Gate)
+  - [Meditations of a Vampire Lord](../items/books/meditations-of-a-vampire-lord.md)
+  - [Power Structure of Baldur's Gate](../items/books/power-structure-of-baldurs-gate.md)
 
-- **Cherish Holdomen**: [Elminster by Cherish Holdomen](https://bg3.wiki/wiki/Elminster_by_Cherish_Holdomen)
+- **Cherish Holdomen**: [Elminster by Cherish Holdomen](../items/books/elminster-by-cherish-holdomen.md)
 
-- **Cherish Hollow**: [The Amiable Art of Necromancy](https://bg3.wiki/wiki/The_Amiable_Art_of_Necromancy)
+- **Cherish Hollow**: [The Amiable Art of Necromancy](../items/books/the-amiable-art-of-necromancy.md)
 
-- **Chervis**: [Accounting Book - II](https://bg3.wiki/wiki/Accounting_Book_-_II)
+- **Chervis**: [Accounting Book - II](../items/books/accounting-book-ii.md)
 
 - **Church of Ilmater**
-  - [An End to Suffering](https://bg3.wiki/wiki/An_End_to_Suffering)
-  - [Credo of the Rack-Stricken Lord](https://bg3.wiki/wiki/Credo_of_the_Rack-Stricken_Lord)
-  - [Divine Rapture of Ilmater](https://bg3.wiki/wiki/Divine_Rapture_of_Ilmater)
-  - [Ilmatari Combat Manual](https://bg3.wiki/wiki/Ilmatari_Combat_Manual)
-  - [Order of Ilmatari Service](https://bg3.wiki/wiki/Order_of_Ilmatari_Service)
-  - [Plea of Rest](https://bg3.wiki/wiki/Plea_of_Rest)
-  - [Prayers of Repent](https://bg3.wiki/wiki/Prayers_of_Repent)
-  - [Register of Temple Deadspeakers](https://bg3.wiki/wiki/Register_of_Temple_Deadspeakers)
-  - [Sarevok Anchev: A Study in Suffering](https://bg3.wiki/wiki/Sarevok_Anchev:_A_Study_in_Suffering)
-  - [Tenets of the Broken God](https://bg3.wiki/wiki/Tenets_of_the_Broken_God)
-  - [The Suffering Masses](https://bg3.wiki/wiki/The_Suffering_Masses)
-  - [The Would-Be Saint](https://bg3.wiki/wiki/The_Would-Be_Saint)
+  - [An End to Suffering](../items/books/an-end-to-suffering.md)
+  - [Credo of the Rack-Stricken Lord](../items/books/credo-of-the-rack-stricken-lord.md)
+  - [Divine Rapture of Ilmater](../items/books/divine-rapture-of-ilmater.md)
+  - [Ilmatari Combat Manual](../items/books/ilmatari-combat-manual.md)
+  - [Order of Ilmatari Service](../items/books/order-of-ilmatari-service.md)
+  - [Plea of Rest](../items/books/plea-of-rest.md)
+  - [Prayers of Repent](../items/books/prayers-of-repent.md)
+  - [Register of Temple Deadspeakers](../items/books/register-of-temple-deadspeakers.md)
+  - [Sarevok Anchev: A Study in Suffering](../items/books/sarevok-anchev-a-study-in-suffering.md)
+  - [Tenets of the Broken God](../items/books/tenets-of-the-broken-god.md)
+  - [The Suffering Masses](../items/books/the-suffering-masses.md)
+  - [The Would-Be Saint](../items/books/the-would-be-saint.md)
 
 - **Church of Lathander**
-  - [Dusty Prayerbook](https://bg3.wiki/wiki/Dusty_Prayerbook)
-  - [Guestbook of Rosymorn Abbey](https://bg3.wiki/wiki/Guestbook_of_Rosymorn_Abbey)
-  - [His Holy Blood, Vol. 1, Dawnmaster Dovaer](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._1,_Dawnmaster_Dovaer)
-  - [His Holy Blood, Vol. 2, Paladin Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._2,_Paladin_Vaseid)
-  - [His Holy Blood, Vol. 3, Dawnmaster Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._3,_Dawnmaster_Vaseid)
-  - [Journal of a Novice Monk](https://bg3.wiki/wiki/Journal_of_a_Novice_Monk)
-  - [Log of Visitors to Rosymorn Monastery](https://bg3.wiki/wiki/Log_of_Visitors_to_Rosymorn_Monastery)
-  - [Mantras and Meditations of the Sun Soul](https://bg3.wiki/wiki/Mantras_and_Meditations_of_the_Sun_Soul)
-  - [Observations on the Shadow Curse](https://bg3.wiki/wiki/Observations_on_the_Shadow_Curse)
-  - [Record of Complaints](https://bg3.wiki/wiki/Record_of_Complaints)
-  - [The Parables of Dawnmaster Vaseid](https://bg3.wiki/wiki/The_Parables_of_Dawnmaster_Vaseid)
-  - [Winery Records](https://bg3.wiki/wiki/Winery_Records)
+  - [Dusty Prayerbook](../items/books/dusty-prayerbook.md)
+  - [Guestbook of Rosymorn Abbey](../items/books/guestbook-of-rosymorn-abbey.md)
+  - [His Holy Blood, Vol. 1, Dawnmaster Dovaer](../items/books/his-holy-blood-vol-1-dawnmaster-dovaer.md)
+  - [His Holy Blood, Vol. 2, Paladin Vaseid](../items/books/his-holy-blood-vol-2-paladin-vaseid.md)
+  - [His Holy Blood, Vol. 3, Dawnmaster Vaseid](../items/books/his-holy-blood-vol-3-dawnmaster-vaseid.md)
+  - [Journal of a Novice Monk](../items/books/journal-of-a-novice-monk.md)
+  - [Log of Visitors to Rosymorn Monastery](../items/books/log-of-visitors-to-rosymorn-monastery.md)
+  - [Mantras and Meditations of the Sun Soul](../items/books/mantras-and-meditations-of-the-sun-soul.md)
+  - [Observations on the Shadow Curse](../items/books/observations-on-the-shadow-curse.md)
+  - [Record of Complaints](../items/books/record-of-complaints.md)
+  - [The Parables of Dawnmaster Vaseid](../items/books/the-parables-of-dawnmaster-vaseid.md)
+  - [Winery Records](../items/books/winery-records.md)
 
 - **Church of Selûne**
-  - [Ancient Selûnite Journal](https://bg3.wiki/wiki/Ancient_Sel%C3%BBnite_Journal)
-  - [Faded Logbook (Selûnite, 124)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_124))
-  - [Faded Logbook (Selûnite, 182)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_182))
-  - [Logbook of Sendings](https://bg3.wiki/wiki/Logbook_of_Sendings)
-  - [Selûnite Journal](https://bg3.wiki/wiki/Sel%C3%BBnite_Journal)
-  - [Selûnite Prayer Book](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Book)
-  - [Tattered Notes](https://bg3.wiki/wiki/Tattered_Notes)
-  - [Yearning for the Moon](https://bg3.wiki/wiki/Yearning_for_the_Moon)
+  - [Ancient Selûnite Journal](../items/books/ancient-selunite-journal.md)
+  - [Faded Logbook (Selûnite, 124)](../items/books/faded-logbook-selunite-124.md)
+  - [Faded Logbook (Selûnite, 182)](../items/books/faded-logbook-selunite-182.md)
+  - [Logbook of Sendings](../items/books/logbook-of-sendings.md)
+  - [Selûnite Journal](../items/books/selunite-journal.md)
+  - [Selûnite Prayer Book](../items/books/selunite-prayer-book.md)
+  - [Tattered Notes](../items/books/tattered-notes.md)
+  - [Yearning for the Moon](../items/books/yearning-for-the-moon.md)
 
 - **Church of Shar**
-  - [Abandoned Journal (Gauntlet of Shar)](https://bg3.wiki/wiki/Abandoned_Journal_(Gauntlet_of_Shar))
-  - [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart)
-  - [Artefact Mission: Agent Roster](https://bg3.wiki/wiki/Artefact_Mission:_Agent_Roster)
-  - [Artefact Mission: Challenges](https://bg3.wiki/wiki/Artefact_Mission:_Challenges)
-  - [Canticles of the Dark Mistress](https://bg3.wiki/wiki/Canticles_of_the_Dark_Mistress)
-  - [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar)
-  - [Client List](https://bg3.wiki/wiki/Client_List)
-  - [Confronting the False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
-  - [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar%27s_Journal)
-  - [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar%27s_Plea)
-  - [Denying the Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
-  - [Dusty Book](https://bg3.wiki/wiki/Dusty_Book)
-  - [Emboldening the Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
-  - [Forge Construction Log](https://bg3.wiki/wiki/Forge_Construction_Log)
-  - [Forging Success](https://bg3.wiki/wiki/Forging_Success)
-  - [Grymforge: A History](https://bg3.wiki/wiki/Grymforge:_A_History)
-  - [Interrogation in Three Levels](https://bg3.wiki/wiki/Interrogation_in_Three_Levels)
-  - [Lunar Dark Lies](https://bg3.wiki/wiki/Lunar_Dark_Lies)
-  - [Mistress of the Night and Friends](https://bg3.wiki/wiki/Mistress_of_the_Night_and_Friends)
-  - [Reconciling the Jealous Heart](https://bg3.wiki/wiki/Reconciling_the_Jealous_Heart)
-  - [Reflections Upon the Mirror of Loss](https://bg3.wiki/wiki/Reflections_Upon_the_Mirror_of_Loss)
-  - [Sharran Registry](https://bg3.wiki/wiki/Sharran_Registry)
-  - [Sharran's Journal](https://bg3.wiki/wiki/Sharran%27s_Journal)
-  - [Soothing the Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
-  - [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-  - [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-  - [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-  - [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light%27s_Love)
-  - [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-  - [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
-  - [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
-  - [The Gauntlet of Shar](https://bg3.wiki/wiki/The_Gauntlet_of_Shar)
-  - [The Glories of the Nightsinger](https://bg3.wiki/wiki/The_Glories_of_the_Nightsinger)
-  - [The Great Furnace of Grymforge](https://bg3.wiki/wiki/The_Great_Furnace_of_Grymforge)
-  - [The Unburdening](https://bg3.wiki/wiki/The_Unburdening)
-  - [The Unclaimed](https://bg3.wiki/wiki/The_Unclaimed)
-  - [The Ways of the Heart: An Introduction](https://bg3.wiki/wiki/The_Ways_of_the_Heart:_An_Introduction)
-  - [Tome of the Faith-leap Trial](https://bg3.wiki/wiki/Tome_of_the_Faith-leap_Trial)
-  - [Tome of the Self-Same Trial](https://bg3.wiki/wiki/Tome_of_the_Self-Same_Trial)
-  - [Tome of the Soft-Step Trial](https://bg3.wiki/wiki/Tome_of_the_Soft-Step_Trial)
-  - [Warming the Melancholy Heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)
+  - [Abandoned Journal (Gauntlet of Shar)](../items/books/abandoned-journal-gauntlet-of-shar.md)
+  - [Absolving the Wayward Heart](../items/books/absolving-the-wayward-heart.md)
+  - [Artefact Mission: Agent Roster](../items/books/artefact-mission-agent-roster.md)
+  - [Artefact Mission: Challenges](../items/books/artefact-mission-challenges.md)
+  - [Canticles of the Dark Mistress](../items/books/canticles-of-the-dark-mistress.md)
+  - [Captives of Shar](../items/books/captives-of-shar.md)
+  - [Client List](../items/books/client-list.md)
+  - [Confronting the False Heart](../items/books/confronting-the-false-heart.md)
+  - [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md)
+  - [Dark Justiciar's Plea](../items/books/dark-justiciars-plea.md)
+  - [Denying the Prying Heart](../items/books/denying-the-prying-heart.md)
+  - [Dusty Book](../items/books/dusty-book.md)
+  - [Emboldening the Craven Heart](../items/books/emboldening-the-craven-heart.md)
+  - [Forge Construction Log](../items/books/forge-construction-log.md)
+  - [Forging Success](../items/books/forging-success.md)
+  - [Grymforge: A History](../items/books/grymforge-a-history.md)
+  - [Interrogation in Three Levels](../items/books/interrogation-in-three-levels.md)
+  - [Lunar Dark Lies](../items/books/lunar-dark-lies.md)
+  - [Mistress of the Night and Friends](../items/books/mistress-of-the-night-and-friends.md)
+  - [Reconciling the Jealous Heart](../items/books/reconciling-the-jealous-heart.md)
+  - [Reflections Upon the Mirror of Loss](../items/books/reflections-upon-the-mirror-of-loss.md)
+  - [Sharran Registry](../items/books/sharran-registry.md)
+  - [Sharran's Journal](../items/books/sharrans-journal.md)
+  - [Soothing the Violent Heart](../items/books/soothing-the-violent-heart.md)
+  - [Teachings of Loss: Dark Justiciar](../items/books/teachings-of-loss-dark-justiciar.md)
+  - [Teachings of Loss: Endless Dark](../items/books/teachings-of-loss-endless-dark.md)
+  - [Teachings of Loss: Forgetting and Loss](../items/books/teachings-of-loss-forgetting-and-loss.md)
+  - [Teachings of Loss: Light's Love](../items/books/teachings-of-loss-lights-love.md)
+  - [Teachings of Loss: Oblivion](../items/books/teachings-of-loss-oblivion.md)
+  - [Teachings of Loss: Own Secret](../items/books/teachings-of-loss-own-secret.md)
+  - [Teachings of Loss: The Nightsinger](../items/books/teachings-of-loss-the-nightsinger.md)
+  - [The Gauntlet of Shar](../items/books/the-gauntlet-of-shar.md)
+  - [The Glories of the Nightsinger](../items/books/the-glories-of-the-nightsinger.md)
+  - [The Great Furnace of Grymforge](../items/books/the-great-furnace-of-grymforge.md)
+  - [The Unburdening](../items/books/the-unburdening.md)
+  - [The Unclaimed](../items/books/the-unclaimed.md)
+  - [The Ways of the Heart: An Introduction](../items/books/the-ways-of-the-heart-an-introduction.md)
+  - [Tome of the Faith-leap Trial](../items/books/tome-of-the-faith-leap-trial.md)
+  - [Tome of the Self-Same Trial](../items/books/tome-of-the-self-same-trial.md)
+  - [Tome of the Soft-Step Trial](../items/books/tome-of-the-soft-step-trial.md)
+  - [Warming the Melancholy Heart](../items/books/warming-the-melancholy-heart.md)
 
 - **Church of Umberlee**
-  - [Acquisitions](https://bg3.wiki/wiki/Acquisitions)
-  - [Ceremonial Practices for Initiate Umberlants](https://bg3.wiki/wiki/Ceremonial_Practices_for_Initiate_Umberlants)
-  - [Counting the Conchs](https://bg3.wiki/wiki/Counting_the_Conchs)
-  - [Night-Night, Pirate Ship](https://bg3.wiki/wiki/Night-Night,_Pirate_Ship)
-  - [Sacred Shark Recipes](https://bg3.wiki/wiki/Sacred_Shark_Recipes)
-  - [Shanties for the Bitch Queen](https://bg3.wiki/wiki/Shanties_for_the_Bitch_Queen)
-  - [Supplications to Umberlee](https://bg3.wiki/wiki/Supplications_to_Umberlee)
-  - [The Sea Queen's Wrath](https://bg3.wiki/wiki/The_Sea_Queen%27s_Wrath)
+  - [Acquisitions](../items/books/acquisitions.md)
+  - [Ceremonial Practices for Initiate Umberlants](../items/books/ceremonial-practices-for-initiate-umberlants.md)
+  - [Counting the Conchs](../items/books/counting-the-conchs.md)
+  - [Night-Night, Pirate Ship](../items/books/night-night-pirate-ship.md)
+  - [Sacred Shark Recipes](../items/books/sacred-shark-recipes.md)
+  - [Shanties for the Bitch Queen](../items/books/shanties-for-the-bitch-queen.md)
+  - [Supplications to Umberlee](../items/books/supplications-to-umberlee.md)
+  - [The Sea Queen's Wrath](../items/books/the-sea-queens-wrath.md)
 
 - **Circle of the Emerald Grove**
-  - [Druid Notebook](https://bg3.wiki/wiki/Druid_Notebook)
-  - [Druids' Ledger](https://bg3.wiki/wiki/Druids%27_Ledger)
+  - [Druid Notebook](../items/books/druid-notebook.md)
+  - [Druids' Ledger](../items/books/druids-ledger.md)
 
-- **Clan Ironhand**: [Ironhand Gnomes: Our Grievances](https://bg3.wiki/wiki/Ironhand_Gnomes:_Our_Grievances)
+- **Clan Ironhand**: [Ironhand Gnomes: Our Grievances](../items/books/ironhand-gnomes-our-grievances.md)
 
-- **Clerk Zollerix**: [Accounting Book - III](https://bg3.wiki/wiki/Accounting_Book_-_III)
+- **Clerk Zollerix**: [Accounting Book - III](../items/books/accounting-book-iii.md)
 
-- **Colin Meringue**: [A Sprinter's Guide to Goblins](https://bg3.wiki/wiki/A_Sprinter%27s_Guide_to_Goblins)
+- **Colin Meringue**: [A Sprinter's Guide to Goblins](../items/books/a-sprinters-guide-to-goblins.md)
 
-- **Cosomel Ixithir**: [Scaled Scions of Abeir](https://bg3.wiki/wiki/Scaled_Scions_of_Abeir)
+- **Cosomel Ixithir**: [Scaled Scions of Abeir](../items/books/scaled-scions-of-abeir.md)
 
-- **Cristina Suelto**: [Suelto's Ethics of War](https://bg3.wiki/wiki/Suelto%27s_Ethics_of_War)
+- **Cristina Suelto**: [Suelto's Ethics of War](../items/books/sueltos-ethics-of-war.md)
 
 - **Cult of Bane**
-  - [Bane's Book of Admonitions](https://bg3.wiki/wiki/Bane%27s_Book_of_Admonitions)
-  - [Manipulations and Motivations: Sacrifice](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Sacrifice)
+  - [Bane's Book of Admonitions](../items/books/banes-book-of-admonitions.md)
+  - [Manipulations and Motivations: Sacrifice](../items/books/manipulations-and-motivations-sacrifice.md)
 
 - **Cult of Bhaal**
-  - [Legacy Ledger](https://bg3.wiki/wiki/Legacy_Ledger)
-  - [Our Enemies' Fate](https://bg3.wiki/wiki/Our_Enemies%27_Fate)
-  - [Surveillance Notes](https://bg3.wiki/wiki/Surveillance_Notes)
-  - [The Lord of Murder's Songbook](https://bg3.wiki/wiki/The_Lord_of_Murder%27s_Songbook)
-  - [Wealth Offering to Bhaal](https://bg3.wiki/wiki/Wealth_Offering_to_Bhaal)
+  - [Legacy Ledger](../items/books/legacy-ledger.md)
+  - [Our Enemies' Fate](../items/books/our-enemies-fate.md)
+  - [Surveillance Notes](../items/books/surveillance-notes.md)
+  - [The Lord of Murder's Songbook](../items/books/the-lord-of-murders-songbook.md)
+  - [Wealth Offering to Bhaal](../items/books/wealth-offering-to-bhaal.md)
 
-- **Cult of Lolth**: [The Velkynvelve Pursuit](https://bg3.wiki/wiki/The_Velkynvelve_Pursuit)
+- **Cult of Lolth**: [The Velkynvelve Pursuit](../items/books/the-velkynvelve-pursuit.md)
 
 - **Cult of the Absolute**
-  - [The Absolute End](https://bg3.wiki/wiki/The_Absolute_End)
-  - [The Easy Life](https://bg3.wiki/wiki/The_Easy_Life)
+  - [The Absolute End](../items/books/the-absolute-end.md)
+  - [The Easy Life](../items/books/the-easy-life.md)
 
 ## D
 
-- **Dal Lightspark**: [Harper Journal](https://bg3.wiki/wiki/Harper_Journal)
+- **Dal Lightspark**: [Harper Journal](../items/books/harper-journal.md)
 
-- **Dalyria**: [Dalyria's Journal](https://bg3.wiki/wiki/Dalyria%27s_Journal)
+- **Dalyria**: [Dalyria's Journal](../items/books/dalyrias-journal.md)
 
-- **Dame Inia**: [Evil's Ascent](https://bg3.wiki/wiki/Evil%27s_Ascent)
+- **Dame Inia**: [Evil's Ascent](../items/books/evils-ascent.md)
 
-- **Dammon**: [Dammon's Journal](https://bg3.wiki/wiki/Dammon%27s_Journal)
+- **Dammon**: [Dammon's Journal](../items/books/dammons-journal.md)
 
-- **Danzo Arkwright**: [Life of Beaky](https://bg3.wiki/wiki/Life_of_Beaky)
+- **Danzo Arkwright**: [Life of Beaky](../items/books/life-of-beaky.md)
 
 - **Dark Urge**
-  - [Concerning Orin the Red](https://bg3.wiki/wiki/Concerning_Orin_the_Red)
-  - [Test Mission with Gortash](https://bg3.wiki/wiki/Test_Mission_with_Gortash)
+  - [Concerning Orin the Red](../items/books/concerning-orin-the-red.md)
+  - [Test Mission with Gortash](../items/books/test-mission-with-gortash.md)
 
-- **Dawsen Kiltmaker**: [Dawsen Kiltmaker's Confession](https://bg3.wiki/wiki/Dawsen_Kiltmaker%27s_Confession)
+- **Dawsen Kiltmaker**: [Dawsen Kiltmaker's Confession](../items/books/dawsen-kiltmakers-confession.md)
 
-- **Dead Drow**: [Hide-Bound Journal](https://bg3.wiki/wiki/Hide-Bound_Journal)
+- **Dead Drow**: [Hide-Bound Journal](../items/books/hide-bound-journal.md)
 
-- **Derryth Bonecloak**: [Derryth's Journal](https://bg3.wiki/wiki/Derryth%27s_Journal)
+- **Derryth Bonecloak**: [Derryth's Journal](../items/books/derryths-journal.md)
 
-- **Devella Fountainhead**: [Bhaal Cult Resurgence](https://bg3.wiki/wiki/Bhaal_Cult_Resurgence)
+- **Devella Fountainhead**: [Bhaal Cult Resurgence](../items/books/bhaal-cult-resurgence.md)
 
-- **Dhunyl**: [Letter concerning Gravenhollow](https://bg3.wiki/wiki/Letter_concerning_Gravenhollow)
+- **Dhunyl**: [Letter concerning Gravenhollow](../items/books/letter-concerning-gravenhollow.md)
 
-- **Dizby**: [I Told Jorkens](https://bg3.wiki/wiki/I_Told_Jorkens)
+- **Dizby**: [I Told Jorkens](../items/books/i-told-jorkens.md)
 
-- **Donnick**: [SOUPS OF THE REALMS BY BROTHER DONNICK](https://bg3.wiki/wiki/SOUPS_OF_THE_REALMS_BY_BROTHER_DONNICK)
+- **Donnick**: [SOUPS OF THE REALMS BY BROTHER DONNICK](../items/books/soups-of-the-realms-by-brother-donnick.md)
 
-- **Dorghan**: [Dorghan's Diary](https://bg3.wiki/wiki/Dorghan%27s_Diary)
+- **Dorghan**: [Dorghan's Diary](../items/books/dorghans-diary.md)
 
-- **Dravo Flymm**: [Cobbler's Ledger](https://bg3.wiki/wiki/Cobbler%27s_Ledger)
+- **Dravo Flymm**: [Cobbler's Ledger](../items/books/cobblers-ledger.md)
 
 ## E
 
-- **Edwynna**: [Flaming Fist New Recruit Booklet](https://bg3.wiki/wiki/Flaming_Fist_New_Recruit_Booklet)
+- **Edwynna**: [Flaming Fist New Recruit Booklet](../items/books/flaming-fist-new-recruit-booklet.md)
 
-- **Elegis**: [Refugee's Journal](https://bg3.wiki/wiki/Refugee%27s_Journal)
+- **Elegis**: [Refugee's Journal](../items/books/refugees-journal.md)
 
 - **Eliette**
-  - [Bloody Journal](https://bg3.wiki/wiki/Bloody_Journal)
-  - [Burnt Journal](https://bg3.wiki/wiki/Burnt_Journal)
-  - [Tattered Journal](https://bg3.wiki/wiki/Tattered_Journal)
-  - [Web-Covered Journal](https://bg3.wiki/wiki/Web-Covered_Journal)
+  - [Bloody Journal](../items/books/bloody-journal.md)
+  - [Burnt Journal](../items/books/burnt-journal.md)
+  - [Tattered Journal](../items/books/tattered-journal.md)
+  - [Web-Covered Journal](../items/books/web-covered-journal.md)
 
 - **Elizabeth M. Soot**
-  - [A Brush with Evil: On Hags](https://bg3.wiki/wiki/A_Brush_with_Evil:_On_Hags)
-  - [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye)
+  - [A Brush with Evil: On Hags](../items/books/a-brush-with-evil-on-hags.md)
+  - [The Evil Eye](../items/books/the-evil-eye.md)
 
 - **Elminster**
-  - [Harping By Moonlight: An Approach To Life](https://bg3.wiki/wiki/Harping_By_Moonlight:_An_Approach_To_Life)
-  - [Myth Drannan Amphigory](https://bg3.wiki/wiki/Myth_Drannan_Amphigory)
-  - [Songs of the Wind](https://bg3.wiki/wiki/Songs_of_the_Wind)
+  - [Harping By Moonlight: An Approach To Life](../items/books/harping-by-moonlight-an-approach-to-life.md)
+  - [Myth Drannan Amphigory](../items/books/myth-drannan-amphigory.md)
+  - [Songs of the Wind](../items/books/songs-of-the-wind.md)
 
-- **Embra Coyle**: [Wizards of Note: Lorroakan (Editor's Edition)](https://bg3.wiki/wiki/Wizards_of_Note:_Lorroakan_(Editor%27s_Edition))
+- **Embra Coyle**: [Wizards of Note: Lorroakan (Editor's Edition)](../items/books/wizards-of-note-lorroakan-editors-edition.md)
 
 - **Enver Gortash**
-  - [Accelerated Grand Design](https://bg3.wiki/wiki/Accelerated_Grand_Design)
-  - [Curfew (Confidential Orders)](https://bg3.wiki/wiki/Curfew_(Confidential_Orders))
-  - [Evading the Elder Brain](https://bg3.wiki/wiki/Evading_the_Elder_Brain)
-  - [Journal of Enver Gortash](https://bg3.wiki/wiki/Journal_of_Enver_Gortash)
-  - [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda)
-  - [Prison Log](https://bg3.wiki/wiki/Prison_Log)
-  - [Schematic Compendium](https://bg3.wiki/wiki/Schematic_Compendium)
-  - [Scrapbook of Letters](https://bg3.wiki/wiki/Scrapbook_of_Letters)
-  - [Suspended Ceremorphosis](https://bg3.wiki/wiki/Suspended_Ceremorphosis)
-  - [The Astral Prism Heist](https://bg3.wiki/wiki/The_Astral_Prism_Heist)
-  - [The Grand Design](https://bg3.wiki/wiki/The_Grand_Design)
-  - [The Ultimate State](https://bg3.wiki/wiki/The_Ultimate_State)
-  - [To Take Control](https://bg3.wiki/wiki/To_Take_Control)
+  - [Accelerated Grand Design](../items/books/accelerated-grand-design.md)
+  - [Curfew (Confidential Orders)](../items/books/curfew-confidential-orders.md)
+  - [Evading the Elder Brain](../items/books/evading-the-elder-brain.md)
+  - [Journal of Enver Gortash](../items/books/journal-of-enver-gortash.md)
+  - [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md)
+  - [Prison Log](../items/books/prison-log.md)
+  - [Schematic Compendium](../items/books/schematic-compendium.md)
+  - [Scrapbook of Letters](../items/books/scrapbook-of-letters.md)
+  - [Suspended Ceremorphosis](../items/books/suspended-ceremorphosis.md)
+  - [The Astral Prism Heist](../items/books/the-astral-prism-heist.md)
+  - [The Grand Design](../items/books/the-grand-design.md)
+  - [The Ultimate State](../items/books/the-ultimate-state.md)
+  - [To Take Control](../items/books/to-take-control.md)
 
-- **Estra Stir**: [Estra's Insights](https://bg3.wiki/wiki/Estra%27s_Insights)
+- **Estra Stir**: [Estra's Insights](../items/books/estras-insights.md)
 
-- **Ettvard Needle**: [Needle's Points: Tips for Top Stories](https://bg3.wiki/wiki/Needle%27s_Points:_Tips_for_Top_Stories)
+- **Ettvard Needle**: [Needle's Points: Tips for Top Stories](../items/books/needles-points-tips-for-top-stories.md)
 
-- **Euphadora Greatquill**: [One Foot, Two Feet, Well Met, We'll Meet](https://bg3.wiki/wiki/One_Foot,_Two_Feet,_Well_Met,_We%27ll_Meet)
+- **Euphadora Greatquill**: [One Foot, Two Feet, Well Met, We'll Meet](../items/books/one-foot-two-feet-well-met-well-meet.md)
 
 ## F
 
 - **Father Lorgan**
-  - [Meditations, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Meditations,_Vol._1,_Father_Lorgan)
-  - [On the Weary, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/On_the_Weary,_Vol._1,_Father_Lorgan)
+  - [Meditations, Vol. 1, Father Lorgan](../items/books/meditations-vol-1-father-lorgan.md)
+  - [On the Weary, Vol. 1, Father Lorgan](../items/books/on-the-weary-vol-1-father-lorgan.md)
 
-- **Felix Farrahd**: [Official Will](https://bg3.wiki/wiki/Official_Will)
+- **Felix Farrahd**: [Official Will](../items/books/official-will.md)
 
 - **Ffion Goldgrind**
-  - [Diary, 1492DR, Ffion Goldgrind](https://bg3.wiki/wiki/Diary,_1492DR,_Ffion_Goldgrind)
-  - [Ffion's Journal](https://bg3.wiki/wiki/Ffion%27s_Journal)
+  - [Diary, 1492DR, Ffion Goldgrind](../items/books/diary-1492dr-ffion-goldgrind.md)
+  - [Ffion's Journal](../items/books/ffions-journal.md)
 
-- **Fig**: [Battle Plans](https://bg3.wiki/wiki/Battle_Plans)
+- **Fig**: [Battle Plans](../items/books/battle-plans.md)
 
-- **Figaro Pennygood**: [Facemaker, Tastemaker](https://bg3.wiki/wiki/Facemaker,_Tastemaker)
+- **Figaro Pennygood**: [Facemaker, Tastemaker](../items/books/facemaker-tastemaker.md)
 
 - **Fireliia Jannath**
-  - [Art Show Schedule](https://bg3.wiki/wiki/Art_Show_Schedule)
-  - [Lady Jannath's Journal](https://bg3.wiki/wiki/Lady_Jannath%27s_Journal)
-  - [The Book of Suitors](https://bg3.wiki/wiki/The_Book_of_Suitors)
+  - [Art Show Schedule](../items/books/art-show-schedule.md)
+  - [Lady Jannath's Journal](../items/books/lady-jannaths-journal.md)
+  - [The Book of Suitors](../items/books/the-book-of-suitors.md)
 
 - **Flaming Fist**
-  - [A History of the Flaming Fist](https://bg3.wiki/wiki/A_History_of_the_Flaming_Fist)
-  - [Baldur's Gate Protectors](https://bg3.wiki/wiki/Baldur%27s_Gate_Protectors)
-  - [Codicilliary Rules of Engagements for the Flaming Fist](https://bg3.wiki/wiki/Codicilliary_Rules_of_Engagements_for_the_Flaming_Fist)
-  - [Donation Record](https://bg3.wiki/wiki/Donation_Record)
-  - [Lessons from the Boiler](https://bg3.wiki/wiki/Lessons_from_the_Boiler)
-  - [Profiling Methods](https://bg3.wiki/wiki/Profiling_Methods)
-  - [Refugee Arrival Record](https://bg3.wiki/wiki/Refugee_Arrival_Record)
-  - [Registry of Citizens' Complaints](https://bg3.wiki/wiki/Registry_of_Citizens%27_Complaints)
-  - [Scorching Street - A Flaming Fist Ruleset](https://bg3.wiki/wiki/Scorching_Street_-_A_Flaming_Fist_Ruleset)
-  - [Stock Haul For Armoury](https://bg3.wiki/wiki/Stock_Haul_For_Armoury)
+  - [A History of the Flaming Fist](../items/books/a-history-of-the-flaming-fist.md)
+  - [Baldur's Gate Protectors](../items/books/baldurs-gate-protectors.md)
+  - [Codicilliary Rules of Engagements for the Flaming Fist](../items/books/codicilliary-rules-of-engagements-for-the-flaming-fist.md)
+  - [Donation Record](../items/books/donation-record.md)
+  - [Lessons from the Boiler](../items/books/lessons-from-the-boiler.md)
+  - [Profiling Methods](../items/books/profiling-methods.md)
+  - [Refugee Arrival Record](../items/books/refugee-arrival-record.md)
+  - [Registry of Citizens' Complaints](../items/books/registry-of-citizens-complaints.md)
+  - [Scorching Street - A Flaming Fist Ruleset](../items/books/scorching-street-a-flaming-fist-ruleset.md)
+  - [Stock Haul For Armoury](../items/books/stock-haul-for-armoury.md)
 
-- **Flintdigger**: [Flintdigger's Abridged Dwarven History](https://bg3.wiki/wiki/Flintdigger%27s_Abridged_Dwarven_History)
+- **Flintdigger**: [Flintdigger's Abridged Dwarven History](../items/books/flintdiggers-abridged-dwarven-history.md)
 
-- **Franc Peartree**: [Enhanced' Weapons - Sales Ledger](https://bg3.wiki/wiki/Enhanced%27_Weapons_-_Sales_Ledger)
+- **Franc Peartree**: [Enhanced' Weapons - Sales Ledger](../items/books/enhanced-weapons-sales-ledger.md)
 
-- **Fynris Flatrock**: [On Sloth, Gluttony, and Vice](https://bg3.wiki/wiki/On_Sloth,_Gluttony,_and_Vice)
+- **Fynris Flatrock**: [On Sloth, Gluttony, and Vice](../items/books/on-sloth-gluttony-and-vice.md)
 
 ## G
 
 - **Gerringothe Thorm**
-  - [Gerringothe's Logbook](https://bg3.wiki/wiki/Gerringothe%27s_Logbook)
-  - [Tollhouse Ledger](https://bg3.wiki/wiki/Tollhouse_Ledger)
+  - [Gerringothe's Logbook](../items/books/gerringothes-logbook.md)
+  - [Tollhouse Ledger](../disambiguation/tollhouse-ledger.md)
 
-- **Githyanki (faction)**: [How to Track an Illithid](https://bg3.wiki/wiki/How_to_Track_an_Illithid)
+- **Githyanki (faction)**: [How to Track an Illithid](../items/books/how-to-track-an-illithid.md)
 
 - **Golbraith Stredivas**
-  - [Bundle of Letters (book)](https://bg3.wiki/wiki/Bundle_of_Letters_(book))
-  - [Confidant of a Duke](https://bg3.wiki/wiki/Confidant_of_a_Duke)
-  - [On Psionic Manipulations and Countermeasures](https://bg3.wiki/wiki/On_Psionic_Manipulations_and_Countermeasures)
+  - [Bundle of Letters (book)](../items/books/bundle-of-letters-book.md)
+  - [Confidant of a Duke](../items/books/confidant-of-a-duke.md)
+  - [On Psionic Manipulations and Countermeasures](../items/books/on-psionic-manipulations-and-countermeasures.md)
 
 - **Gondians**
-  - [Gond and Gripping Life By The Tongs](https://bg3.wiki/wiki/Gond_and_Gripping_Life_By_The_Tongs)
-  - [Gondian Autoprinter Manual](https://bg3.wiki/wiki/Gondian_Autoprinter_Manual)
-  - [Gondian Research Report](https://bg3.wiki/wiki/Gondian_Research_Report)
-  - [Schematics for Subsurface Vessel](https://bg3.wiki/wiki/Schematics_for_Subsurface_Vessel)
-  - [Shipment Ledger](https://bg3.wiki/wiki/Shipment_Ledger)
-  - [Submersible Maintenance](https://bg3.wiki/wiki/Submersible_Maintenance)
-  - [The House of Wonders](https://bg3.wiki/wiki/The_House_of_Wonders)
-  - [The Many Faces of Gond](https://bg3.wiki/wiki/The_Many_Faces_of_Gond)
+  - [Gond and Gripping Life By The Tongs](../items/books/gond-and-gripping-life-by-the-tongs.md)
+  - [Gondian Autoprinter Manual](../items/books/gondian-autoprinter-manual.md)
+  - [Gondian Research Report](../items/books/gondian-research-report.md)
+  - [Schematics for Subsurface Vessel](../items/books/schematics-for-subsurface-vessel.md)
+  - [Shipment Ledger](../items/books/shipment-ledger.md)
+  - [Submersible Maintenance](../items/books/submersible-maintenance.md)
+  - [The House of Wonders](../items/books/the-house-of-wonders.md)
+  - [The Many Faces of Gond](../items/books/the-many-faces-of-gond.md)
 
-- **Gonner Maude**: [Art Appraisal](https://bg3.wiki/wiki/Art_Appraisal)
+- **Gonner Maude**: [Art Appraisal](../items/books/art-appraisal.md)
 
-- **Grand Matron Tarrae**: [On Educating the Faithful](https://bg3.wiki/wiki/On_Educating_the_Faithful)
+- **Grand Matron Tarrae**: [On Educating the Faithful](../items/books/on-educating-the-faithful.md)
 
-- **Greshnag the Inattentive**: [Tales Of The Hells](https://bg3.wiki/wiki/Tales_Of_The_Hells)
+- **Greshnag the Inattentive**: [Tales Of The Hells](../items/books/tales-of-the-hells.md)
 
 - **Grimlark**
-  - [I Talk to the Bones](https://bg3.wiki/wiki/I_Talk_to_the_Bones)
-  - [Murder, Be My Muse](https://bg3.wiki/wiki/Murder,_Be_My_Muse)
+  - [I Talk to the Bones](../items/books/i-talk-to-the-bones.md)
+  - [Murder, Be My Muse](../items/books/murder-be-my-muse.md)
 
 - **Gyldro Angleiron**
-  - [Into the Feywild](https://bg3.wiki/wiki/Into_the_Feywild)
-  - [Journal of Gyldro Angleiron](https://bg3.wiki/wiki/Journal_of_Gyldro_Angleiron)
+  - [Into the Feywild](../items/books/into-the-feywild.md)
+  - [Journal of Gyldro Angleiron](../items/books/journal-of-gyldro-angleiron.md)
 
 ## H
 
 - **Hahns Rives**
-  - [Control Centre Guards](https://bg3.wiki/wiki/Control_Centre_Guards)
-  - [Iron Throne - Windup and Shutdown](https://bg3.wiki/wiki/Iron_Throne_-_Windup_and_Shutdown)
+  - [Control Centre Guards](../items/books/control-centre-guards.md)
+  - [Iron Throne - Windup and Shutdown](../items/books/iron-throne-windup-and-shutdown.md)
 
-- **Hairy Henry**: [Hairy Henry's Journal](https://bg3.wiki/wiki/Hairy_Henry%27s_Journal)
+- **Hairy Henry**: [Hairy Henry's Journal](../items/books/hairy-henrys-journal.md)
 
 - **Halfred**
-  - [Halfred's Note](https://bg3.wiki/wiki/Halfred%27s_Note)
-  - [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper%27s_Journal)
+  - [Halfred's Note](../items/books/halfreds-note.md)
+  - [Innkeeper's Journal](../items/books/innkeepers-journal.md)
 
 - **Halsin**
-  - [Halsin's Journal, Vol I](https://bg3.wiki/wiki/Halsin%27s_Journal,_Vol_I)
-  - [Halsin's Journal, Vol II](https://bg3.wiki/wiki/Halsin%27s_Journal,_Vol_II)
-  - [Logbook XII: 1371](https://bg3.wiki/wiki/Logbook_XII:_1371)
+  - [Halsin's Journal, Vol I](../items/books/halsins-journal-vol-i.md)
+  - [Halsin's Journal, Vol II](../items/books/halsins-journal-vol-ii.md)
+  - [Logbook XII: 1371](../items/books/logbook-xii-1371.md)
 
-- **Harfang**: [The Rest of My Life](https://bg3.wiki/wiki/The_Rest_of_My_Life)
+- **Harfang**: [The Rest of My Life](../items/books/the-rest-of-my-life.md)
 
 - **Harpers**
-  - [Harper's Notebook](https://bg3.wiki/wiki/Harper%27s_Notebook)
-  - [The Harpers](https://bg3.wiki/wiki/The_Harpers)
+  - [Harper's Notebook](../items/books/harpers-notebook.md)
+  - [The Harpers](../items/books/the-harpers.md)
 
 - **Harrington Nethalin**
-  - [Lessons for Sensible Living IV: Cities and How to Survive Them](https://bg3.wiki/wiki/Lessons_for_Sensible_Living_IV:_Cities_and_How_to_Survive_Them)
-  - [Lessons for Sensible Living XII: Zariel's Fall](https://bg3.wiki/wiki/Lessons_for_Sensible_Living_XII:_Zariel%27s_Fall)
+  - [Lessons for Sensible Living IV: Cities and How to Survive Them](../items/books/lessons-for-sensible-living-iv-cities-and-how-to-survive-them.md)
+  - [Lessons for Sensible Living XII: Zariel's Fall](../items/books/lessons-for-sensible-living-xii-zariels-fall.md)
 
 - **Haskinn Xhesilaphin**
-  - [Alchemical Extracts](https://bg3.wiki/wiki/Alchemical_Extracts)
-  - [Avernus Survival Guide](https://bg3.wiki/wiki/Avernus_Survival_Guide)
-  - [Barkskin Recipe](https://bg3.wiki/wiki/Barkskin_Recipe)
-  - [Crawler Mucus Poison Recipe](https://bg3.wiki/wiki/Crawler_Mucus_Poison_Recipe)
-  - [Extracts - The Rule of Three](https://bg3.wiki/wiki/Extracts_-_The_Rule_of_Three)
-  - [Fiendish Alchemy](https://bg3.wiki/wiki/Fiendish_Alchemy)
-  - [Fiendish Bestiary](https://bg3.wiki/wiki/Fiendish_Bestiary)
-  - [Flask of Light](https://bg3.wiki/wiki/Flask_of_Light)
-  - [Lesser Oil of Sharpness Recipe](https://bg3.wiki/wiki/Lesser_Oil_of_Sharpness_Recipe)
-  - [On Antidotes](https://bg3.wiki/wiki/On_Antidotes)
-  - [On Potions and Elixirs](https://bg3.wiki/wiki/On_Potions_and_Elixirs)
-  - [On Serpent Venom Toxin](https://bg3.wiki/wiki/On_Serpent_Venom_Toxin)
-  - [On The Greater Healing Potion](https://bg3.wiki/wiki/On_The_Greater_Healing_Potion)
-  - [On Weapon Coatings](https://bg3.wiki/wiki/On_Weapon_Coatings)
-  - [Potion of Animal Speaking Recipe](https://bg3.wiki/wiki/Potion_of_Animal_Speaking_Recipe)
-  - [Potion of Healing Recipe](https://bg3.wiki/wiki/Potion_of_Healing_Recipe)
-  - [Potion of Mind Reading Recipe](https://bg3.wiki/wiki/Potion_of_Mind_Reading_Recipe)
-  - [Recipe of Drow Poison](https://bg3.wiki/wiki/Recipe_of_Drow_Poison)
-  - [Recipe of Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Recipe_of_Elixir_of_Arcane_Cultivation)
-  - [Recipe of Elixir of Darkvision](https://bg3.wiki/wiki/Recipe_of_Elixir_of_Darkvision)
-  - [Recipe of Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Recipe_of_Elixir_of_Necrotic_Resistance)
-  - [Recipe of Wyvern Toxin](https://bg3.wiki/wiki/Recipe_of_Wyvern_Toxin)
-  - [Simple Poison Recipe](https://bg3.wiki/wiki/Simple_Poison_Recipe)
-  - [Superior Potion of Healing Recipe](https://bg3.wiki/wiki/Superior_Potion_of_Healing_Recipe)
-  - [Wizardsbane Oil Recipe](https://bg3.wiki/wiki/Wizardsbane_Oil_Recipe)
+  - [Alchemical Extracts](../items/books/alchemical-extracts.md)
+  - [Avernus Survival Guide](../items/books/avernus-survival-guide.md)
+  - [Barkskin Recipe](../items/books/barkskin-recipe.md)
+  - [Crawler Mucus Poison Recipe](../items/books/crawler-mucus-poison-recipe.md)
+  - [Extracts - The Rule of Three](../items/books/extracts-the-rule-of-three.md)
+  - [Fiendish Alchemy](../items/books/fiendish-alchemy.md)
+  - [Fiendish Bestiary](../items/books/fiendish-bestiary.md)
+  - [Flask of Light](../items/books/flask-of-light.md)
+  - [Lesser Oil of Sharpness Recipe](../items/books/lesser-oil-of-sharpness-recipe.md)
+  - [On Antidotes](../items/books/on-antidotes.md)
+  - [On Potions and Elixirs](../items/books/on-potions-and-elixirs.md)
+  - [On Serpent Venom Toxin](../items/books/on-serpent-venom-toxin.md)
+  - [On The Greater Healing Potion](../items/books/on-the-greater-healing-potion.md)
+  - [On Weapon Coatings](../items/books/on-weapon-coatings.md)
+  - [Potion of Animal Speaking Recipe](../items/books/potion-of-animal-speaking-recipe.md)
+  - [Potion of Healing Recipe](../items/books/potion-of-healing-recipe.md)
+  - [Potion of Mind Reading Recipe](../items/books/potion-of-mind-reading-recipe.md)
+  - [Recipe of Drow Poison](../items/books/recipe-of-drow-poison.md)
+  - [Recipe of Elixir of Arcane Cultivation](../items/books/recipe-of-elixir-of-arcane-cultivation.md)
+  - [Recipe of Elixir of Darkvision](../items/books/recipe-of-elixir-of-darkvision.md)
+  - [Recipe of Elixir of Necrotic Resistance](../items/books/recipe-of-elixir-of-necrotic-resistance.md)
+  - [Recipe of Wyvern Toxin](../items/books/recipe-of-wyvern-toxin.md)
+  - [Simple Poison Recipe](../items/books/simple-poison-recipe.md)
+  - [Superior Potion of Healing Recipe](../items/books/superior-potion-of-healing-recipe.md)
+  - [Wizardsbane Oil Recipe](../items/books/wizardsbane-oil-recipe.md)
 
 - **Havkelaag**
-  - [Havkelaag's Journal](https://bg3.wiki/wiki/Havkelaag%27s_Journal)
-  - [Havkelaag's Notes](https://bg3.wiki/wiki/Havkelaag%27s_Notes)
-  - [The Ptarian Code](https://bg3.wiki/wiki/The_Ptarian_Code)
+  - [Havkelaag's Journal](../items/books/havkelaags-journal.md)
+  - [Havkelaag's Notes](../items/books/havkelaags-notes.md)
+  - [The Ptarian Code](../items/books/the-ptarian-code.md)
 
 - **Helsik**
-  - [Grimoire Bound in Imp Skin](https://bg3.wiki/wiki/Grimoire_Bound_in_Imp_Skin)
-  - [Helsik's Diary](https://bg3.wiki/wiki/Helsik%27s_Diary)
+  - [Grimoire Bound in Imp Skin](../items/books/grimoire-bound-in-imp-skin.md)
+  - [Helsik's Diary](../items/books/helsiks-diary.md)
 
-- **High Initiate Jarrus**: [Journal of High Initiate Jarrus](https://bg3.wiki/wiki/Journal_of_High_Initiate_Jarrus)
+- **High Initiate Jarrus**: [Journal of High Initiate Jarrus](../items/books/journal-of-high-initiate-jarrus.md)
 
-- **Highcliff**: [Highcliff's Journal](https://bg3.wiki/wiki/Highcliff%27s_Journal)
+- **Highcliff**: [Highcliff's Journal](../items/books/highcliffs-journal.md)
 
-- **Himberloo**: [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil%27s_Fee_Observer%27s_Report)
+- **Himberloo**: [Devil's Fee Observer's Report](../items/books/devils-fee-observers-report.md)
 
-- **Horatius Drackt**: [Basics of Beginner's Dwarvish](https://bg3.wiki/wiki/Basics_of_Beginner%27s_Dwarvish)
+- **Horatius Drackt**: [Basics of Beginner's Dwarvish](../items/books/basics-of-beginners-dwarvish.md)
 
 ## I
 
 - **Ilyn Toth**
-  - [Apothecary's Ledger](https://bg3.wiki/wiki/Apothecary%27s_Ledger)
-  - [Dark Journal](https://bg3.wiki/wiki/Dark_Journal)
-  - [Healer's Log](https://bg3.wiki/wiki/Healer%27s_Log)
-  - [Moonhaven Logbook](https://bg3.wiki/wiki/Moonhaven_Logbook)
-  - [The Collectanea Rubrum](https://bg3.wiki/wiki/The_Collectanea_Rubrum)
+  - [Apothecary's Ledger](../items/books/apothecarys-ledger.md)
+  - [Dark Journal](../items/books/dark-journal.md)
+  - [Healer's Log](../items/books/healers-log.md)
+  - [Moonhaven Logbook](../items/books/moonhaven-logbook.md)
+  - [The Collectanea Rubrum](../items/books/the-collectanea-rubrum.md)
 
-- **Infernal Mason**: [Mason's Log](https://bg3.wiki/wiki/Mason%27s_Log)
+- **Infernal Mason**: [Mason's Log](../items/books/masons-log.md)
 
 - **Iosefa Elgin**
-  - [On Death & Resurrection](https://bg3.wiki/wiki/On_Death_%26_Resurrection)
-  - [On the Origins of the Zhentarim](https://bg3.wiki/wiki/On_the_Origins_of_the_Zhentarim)
-  - [The Leadership of the Zhentarim](https://bg3.wiki/wiki/The_Leadership_of_the_Zhentarim)
+  - [On Death & Resurrection](../items/books/on-death-and-resurrection.md)
+  - [On the Origins of the Zhentarim](../items/books/on-the-origins-of-the-zhentarim.md)
+  - [The Leadership of the Zhentarim](../items/books/the-leadership-of-the-zhentarim.md)
 
-- **Iphigen Mohgros**: [Judge of the Damned](https://bg3.wiki/wiki/Judge_of_the_Damned)
+- **Iphigen Mohgros**: [Judge of the Damned](../items/books/judge-of-the-damned.md)
 
-- **Isobel**: [Isobel's Diary](https://bg3.wiki/wiki/Isobel%27s_Diary)
+- **Isobel**: [Isobel's Diary](../items/books/isobels-diary.md)
 
 ## J
 
-- **Jake**: [Jake's Encyclopaedia of Eels](https://bg3.wiki/wiki/Jake%27s_Encyclopaedia_of_Eels)
+- **Jake**: [Jake's Encyclopaedia of Eels](../items/books/jakes-encyclopaedia-of-eels.md)
 
-- **Jeraldine Haverlowe**: [Notes from a Soothsayer](https://bg3.wiki/wiki/Notes_from_a_Soothsayer)
+- **Jeraldine Haverlowe**: [Notes from a Soothsayer](../items/books/notes-from-a-soothsayer.md)
 
-- **Jhessem**: [Jhessem's Journal](https://bg3.wiki/wiki/Jhessem%27s_Journal)
+- **Jhessem**: [Jhessem's Journal](../items/books/jhessems-journal.md)
 
-- **John Meadowlin**: [Selûne's Devotee](https://bg3.wiki/wiki/Sel%C3%BBne%27s_Devotee)
+- **John Meadowlin**: [Selûne's Devotee](../items/books/selunes-devotee.md)
 
-- **Jon Irenicus**: [Regarding the Slayer](https://bg3.wiki/wiki/Regarding_the_Slayer)
+- **Jon Irenicus**: [Regarding the Slayer](../items/books/regarding-the-slayer.md)
 
-- **Jorkens**: [My Own Deal](https://bg3.wiki/wiki/My_Own_Deal)
+- **Jorkens**: [My Own Deal](../items/books/my-own-deal.md)
 
-- **Joyce Ringwarble**: [Tusky Grins](https://bg3.wiki/wiki/Tusky_Grins)
+- **Joyce Ringwarble**: [Tusky Grins](../items/books/tusky-grins.md)
 
 ## K
 
-- **Karsus**: [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus)
+- **Karsus**: [The Annals of Karsus](../items/books/the-annals-of-karsus.md)
 
-- **Katie Lowlochden**: [Unpublished Portents](https://bg3.wiki/wiki/Unpublished_Portents)
+- **Katie Lowlochden**: [Unpublished Portents](../items/books/unpublished-portents.md)
 
 - **Ketheric Thorm**
-  - [Attracting Drow Exiles](https://bg3.wiki/wiki/Attracting_Drow_Exiles)
-  - [Charred Prayer Book](https://bg3.wiki/wiki/Charred_Prayer_Book)
-  - [Diary of Ketheric Thorm, Vol 1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1)
-  - [Diary of Ketheric Thorm, Vol 2](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_2)
-  - [Diary of Ketheric Thorm, Vol 3](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_3)
-  - [Elder Brain Domination](https://bg3.wiki/wiki/Elder_Brain_Domination)
-  - [Your Kind of Curiosity](https://bg3.wiki/wiki/Your_Kind_of_Curiosity)
+  - [Attracting Drow Exiles](../items/books/attracting-drow-exiles.md)
+  - [Charred Prayer Book](../items/books/charred-prayer-book.md)
+  - [Diary of Ketheric Thorm, Vol 1](../items/books/diary-of-ketheric-thorm-vol-1.md)
+  - [Diary of Ketheric Thorm, Vol 2](../items/books/diary-of-ketheric-thorm-vol-2.md)
+  - [Diary of Ketheric Thorm, Vol 3](../items/books/diary-of-ketheric-thorm-vol-3.md)
+  - [Elder Brain Domination](../items/books/elder-brain-domination.md)
+  - [Your Kind of Curiosity](../items/books/your-kind-of-curiosity.md)
 
-- **Kingsley Harp**: [A Pleasurable Deal](https://bg3.wiki/wiki/A_Pleasurable_Deal)
+- **Kingsley Harp**: [A Pleasurable Deal](../items/books/a-pleasurable-deal.md)
 
-- **Kled**: [Ink-Spattered Journal](https://bg3.wiki/wiki/Ink-Spattered_Journal)
+- **Kled**: [Ink-Spattered Journal](../items/books/ink-spattered-journal.md)
 
-- **Knights of the Shield**: [Journal](https://bg3.wiki/wiki/Journal)
+- **Knights of the Shield**: [Journal](../items/books/journal.md)
 
-- **Ko Bold**: [The Big Book of Little Drinking Games](https://bg3.wiki/wiki/The_Big_Book_of_Little_Drinking_Games)
+- **Ko Bold**: [The Big Book of Little Drinking Games](../items/books/the-big-book-of-little-drinking-games.md)
 
-- **Korliss**: [Journal Log of True Soul Korliss](https://bg3.wiki/wiki/Journal_Log_of_True_Soul_Korliss)
+- **Korliss**: [Journal Log of True Soul Korliss](../items/books/journal-log-of-true-soul-korliss.md)
 
-- **Kressa Bonedaughter**: [Mistress of Souls' Research Log](https://bg3.wiki/wiki/Mistress_of_Souls%27_Research_Log)
+- **Kressa Bonedaughter**: [Mistress of Souls' Research Log](../items/books/mistress-of-souls-research-log.md)
 
 ## L
 
 - **Lenore De Hurst**
-  - [De Hurst's Diary](https://bg3.wiki/wiki/De_Hurst%27s_Diary)
-  - [Treatise on the Antimagic Properties of Sussur Tree Flowers](https://bg3.wiki/wiki/Treatise_on_the_Antimagic_Properties_of_Sussur_Tree_Flowers)
+  - [De Hurst's Diary](../items/books/de-hursts-diary.md)
+  - [Treatise on the Antimagic Properties of Sussur Tree Flowers](../items/books/treatise-on-the-antimagic-properties-of-sussur-tree-flowers.md)
 
-- **Leon**: [Leon's Diary](https://bg3.wiki/wiki/Leon%27s_Diary)
+- **Leon**: [Leon's Diary](../items/books/leons-diary.md)
 
-- **Lionel (Graveyard)**: [Grave-dusty Diary](https://bg3.wiki/wiki/Grave-dusty_Diary)
+- **Lionel (Graveyard)**: [Grave-dusty Diary](../items/books/grave-dusty-diary.md)
 
-- **Listelia Dryselis**: [Inventory Report](https://bg3.wiki/wiki/Inventory_Report)
+- **Listelia Dryselis**: [Inventory Report](../items/books/inventory-report.md)
 
-- **Lorgan**: [Confessions, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Confessions,_Vol._1,_Father_Lorgan)
+- **Lorgan**: [Confessions, Vol. 1, Father Lorgan](../items/books/confessions-vol-1-father-lorgan.md)
 
-- **Lorroakan**: [A Wizard's Tasklist](https://bg3.wiki/wiki/A_Wizard%27s_Tasklist)
+- **Lorroakan**: [A Wizard's Tasklist](../items/books/a-wizards-tasklist.md)
 
-- **Lu La Forza**: [How to Build a Watcher](https://bg3.wiki/wiki/How_to_Build_a_Watcher)
+- **Lu La Forza**: [How to Build a Watcher](../items/books/how-to-build-a-watcher.md)
 
-- **Lucretious**: [Circus of the Last Days: Employees](https://bg3.wiki/wiki/Circus_of_the_Last_Days:_Employees)
+- **Lucretious**: [Circus of the Last Days: Employees](../items/books/circus-of-the-last-days-employees.md)
 
-- **Lump**: [The Diary of Lump the Enlightened](https://bg3.wiki/wiki/The_Diary_of_Lump_the_Enlightened)
+- **Lump**: [The Diary of Lump the Enlightened](../items/books/the-diary-of-lump-the-enlightened.md)
 
 ## M
 
-- **Madeline**: [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger)
+- **Madeline**: [Madeline's Ledger](../items/books/madelines-ledger.md)
 
-- **Maggie Ni Chuirc**: [Bloodied Journal](https://bg3.wiki/wiki/Bloodied_Journal)
+- **Maggie Ni Chuirc**: [Bloodied Journal](../items/books/bloodied-journal.md)
 
-- **Maggie Tefoco**: [Maggie's Recipe for Perfect Cookies](https://bg3.wiki/wiki/Maggie%27s_Recipe_for_Perfect_Cookies)
+- **Maggie Tefoco**: [Maggie's Recipe for Perfect Cookies](../items/books/maggies-recipe-for-perfect-cookies.md)
 
-- **Maghtew Budj**: [Journal of Magthew Budj](https://bg3.wiki/wiki/Journal_of_Magthew_Budj)
+- **Maghtew Budj**: [Journal of Magthew Budj](../items/books/journal-of-magthew-budj.md)
 
-- **Magmar**: [Magmar's Record](https://bg3.wiki/wiki/Magmar%27s_Record)
+- **Magmar**: [Magmar's Record](../items/books/magmars-record.md)
 
 - **Malus Thorm**
-  - [Blood Bank Log](https://bg3.wiki/wiki/Blood_Bank_Log)
-  - [Surgeon's Research Notes](https://bg3.wiki/wiki/Surgeon%27s_Research_Notes)
-  - [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran%27s_Primer)
+  - [Blood Bank Log](../items/books/blood-bank-log.md)
+  - [Surgeon's Research Notes](../items/books/surgeons-research-notes.md)
+  - [Surgery and Physiology: A Sharran's Primer](../items/books/surgery-and-physiology-a-sharrans-primer.md)
 
-- **Margritt Oji**: [Therapeutics](https://bg3.wiki/wiki/Therapeutics)
+- **Margritt Oji**: [Therapeutics](../items/books/therapeutics.md)
 
-- **Marlono Rhandle**: [Abandoned Journal (Lower City)](https://bg3.wiki/wiki/Abandoned_Journal_(Lower_City))
+- **Marlono Rhandle**: [Abandoned Journal (Lower City)](../items/books/abandoned-journal-lower-city.md)
 
-- **Marten (Dead Toll Collector)**: [Tollhouse Ledger](https://bg3.wiki/wiki/Tollhouse_Ledger)
+- **Marten (Dead Toll Collector)**: [Tollhouse Ledger](../disambiguation/tollhouse-ledger.md)
 
-- **Mingus Etcherly**: [Findings from the Hinterlands - New Edition](https://bg3.wiki/wiki/Findings_from_the_Hinterlands_-_New_Edition)
+- **Mingus Etcherly**: [Findings from the Hinterlands - New Edition](../items/books/findings-from-the-hinterlands-new-edition.md)
 
-- **Minsc**: [The Stone Lord's Sketches](https://bg3.wiki/wiki/The_Stone_Lord%27s_Sketches)
+- **Minsc**: [The Stone Lord's Sketches](../items/books/the-stone-lords-sketches.md)
 
-- **Mother Campestri**: [The Many Tales of Mother Campestri](https://bg3.wiki/wiki/The_Many_Tales_of_Mother_Campestri)
+- **Mother Campestri**: [The Many Tales of Mother Campestri](../items/books/the-many-tales-of-mother-campestri.md)
 
-- **Moxy**: [Moxy's Mixology Manual](https://bg3.wiki/wiki/Moxy%27s_Mixology_Manual)
+- **Moxy**: [Moxy's Mixology Manual](../items/books/moxys-mixology-manual.md)
 
-- **Mystic Carrion**: [A Mummy's Memories](https://bg3.wiki/wiki/A_Mummy%27s_Memories)
+- **Mystic Carrion**: [A Mummy's Memories](../items/books/a-mummys-memories.md)
 
 ## N
 
 - **Nansi Gretta**
-  - [Manuscript](https://bg3.wiki/wiki/Manuscript)
-  - [The Bibliophile Recommends](https://bg3.wiki/wiki/The_Bibliophile_Recommends)
+  - [Manuscript](../items/books/manuscript.md)
+  - [The Bibliophile Recommends](../items/books/the-bibliophile-recommends.md)
 
-- **Nine-Fingers Keene**: [Scouting for Kingpins](https://bg3.wiki/wiki/Scouting_for_Kingpins)
+- **Nine-Fingers Keene**: [Scouting for Kingpins](../items/books/scouting-for-kingpins.md)
 
-- **Nocturne**: [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne%27s_Journal)
+- **Nocturne**: [Nocturne's Journal](../items/books/nocturnes-journal.md)
 
 ## O
 
 - **Olam**
-  - [Olam's Journal](https://bg3.wiki/wiki/Olam%27s_Journal)
-  - [Research Notes](https://bg3.wiki/wiki/Research_Notes)
+  - [Olam's Journal](../items/books/olams-journal.md)
+  - [Research Notes](../disambiguation/research-notes.md)
 
 - **Old Garlow**
-  - [Garlow's Retirement Plan](https://bg3.wiki/wiki/Garlow%27s_Retirement_Plan)
-  - [Inklings](https://bg3.wiki/wiki/Inklings)
+  - [Garlow's Retirement Plan](../items/books/garlows-retirement-plan.md)
+  - [Inklings](../items/books/inklings.md)
 
 - **Olimuncle Shrewsburry**
-  - [Don't Prod the Specimen](https://bg3.wiki/wiki/Don%27t_Prod_the_Specimen)
-  - [Don't Sniff the Specimen](https://bg3.wiki/wiki/Don%27t_Sniff_the_Specimen)
-  - [Don't Swallow the Specimen](https://bg3.wiki/wiki/Don%27t_Swallow_the_Specimen)
+  - [Don't Prod the Specimen](../items/books/dont-prod-the-specimen.md)
+  - [Don't Sniff the Specimen](../items/books/dont-sniff-the-specimen.md)
+  - [Don't Swallow the Specimen](../items/books/dont-swallow-the-specimen.md)
 
-- **Oliver**: [Oliver's Diary](https://bg3.wiki/wiki/Oliver%27s_Diary)
+- **Oliver**: [Oliver's Diary](../items/books/olivers-diary.md)
 
 - **Oliver Tefoco**
-  - [House Rules of the Bee Hive](https://bg3.wiki/wiki/House_Rules_of_the_Bee_Hive)
-  - [Memory Book](https://bg3.wiki/wiki/Memory_Book)
+  - [House Rules of the Bee Hive](../items/books/house-rules-of-the-bee-hive.md)
+  - [Memory Book](../items/books/memory-book.md)
 
-- **Omeluum**: [On Illithids, Volume XXVI](https://bg3.wiki/wiki/On_Illithids,_Volume_XXVI)
+- **Omeluum**: [On Illithids, Volume XXVI](../items/books/on-illithids-volume-xxvi.md)
 
-- **Omotola**: [The Glitter Gala - Glittering Baldur's Gate for over Twenty Years](https://bg3.wiki/wiki/The_Glitter_Gala_-_Glittering_Baldur%27s_Gate_for_over_Twenty_Years)
+- **Omotola**: [The Glitter Gala - Glittering Baldur's Gate for over Twenty Years](../items/books/the-glitter-gala-glittering-baldurs-gate-for-over-twenty-years.md)
 
 - **Orin**
-  - [Blood-Envy for the Unworthy](https://bg3.wiki/wiki/Blood-Envy_for_the_Unworthy)
-  - [Experiment on Cruor](https://bg3.wiki/wiki/Experiment_on_Cruor)
-  - [Manifesto](https://bg3.wiki/wiki/Manifesto)
+  - [Blood-Envy for the Unworthy](../items/books/blood-envy-for-the-unworthy.md)
+  - [Experiment on Cruor](../items/books/experiment-on-cruor.md)
+  - [Manifesto](../items/books/manifesto.md)
 
 ## P
 
 - **Palmer Junisugga**
-  - [Larethian](https://bg3.wiki/wiki/Larethian)
-  - [One-Eye](https://bg3.wiki/wiki/One-Eye)
+  - [Larethian](../items/books/larethian.md)
+  - [One-Eye](../items/books/one-eye.md)
 
-- **Pandirna**: [Pandirna's Diary](https://bg3.wiki/wiki/Pandirna%27s_Diary)
+- **Pandirna**: [Pandirna's Diary](../items/books/pandirnas-diary.md)
 
-- **Paul Amaps**: [Amaps' Memoirs](https://bg3.wiki/wiki/Amaps%27_Memoirs)
+- **Paul Amaps**: [Amaps' Memoirs](../items/books/amaps-memoirs.md)
 
-- **Penelope Ringwarble**: [Adopters of Culture](https://bg3.wiki/wiki/Adopters_of_Culture)
+- **Penelope Ringwarble**: [Adopters of Culture](../items/books/adopters-of-culture.md)
 
-- **Penita**: [The Lustrous Lass](https://bg3.wiki/wiki/The_Lustrous_Lass)
+- **Penita**: [The Lustrous Lass](../items/books/the-lustrous-lass.md)
 
-- **Pid**: [Mason's Journal (Reithwin Tollhouse)](https://bg3.wiki/wiki/Mason%27s_Journal_(Reithwin_Tollhouse))
+- **Pid**: [Mason's Journal (Reithwin Tollhouse)](../items/books/masons-journal-reithwin-tollhouse.md)
 
-- **Pilos Lafrett**: [Labour-Free Fishing!](https://bg3.wiki/wiki/Labour-Free_Fishing!)
+- **Pilos Lafrett**: [Labour-Free Fishing!](../items/books/labour-free-fishing.md)
 
-- **Plamondon**: [The Founding of Baldur's Gate](https://bg3.wiki/wiki/The_Founding_of_Baldur%27s_Gate)
+- **Plamondon**: [The Founding of Baldur's Gate](../items/books/the-founding-of-baldurs-gate.md)
 
 ## Q
 
-- **Qesenya Cestor**: [Ethical Review of the Flaming Fist](https://bg3.wiki/wiki/Ethical_Review_of_the_Flaming_Fist)
+- **Qesenya Cestor**: [Ethical Review of the Flaming Fist](../items/books/ethical-review-of-the-flaming-fist.md)
 
 ## R
 
-- **Rakath Glitterbeard**: [Counting House Family Vault List](https://bg3.wiki/wiki/Counting_House_Family_Vault_List)
+- **Rakath Glitterbeard**: [Counting House Family Vault List](../items/books/counting-house-family-vault-list.md)
 
 - **Raphael**
-  - [A Fall of Netheril](https://bg3.wiki/wiki/A_Fall_of_Netheril)
-  - [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel)
-  - [About Creation of Orphic Hammer](https://bg3.wiki/wiki/About_Creation_of_Orphic_Hammer)
-  - [Guest Book](https://bg3.wiki/wiki/Guest_Book)
-  - [One Becomes Many](https://bg3.wiki/wiki/One_Becomes_Many)
-  - [Raphael's Diary - Chapter 1](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_1)
-  - [Raphael's Diary - Chapter 2](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_2)
-  - [Raphael's Diary - Chapter 3](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_3)
-  - [Supplication Scrapbook](https://bg3.wiki/wiki/Supplication_Scrapbook)
-  - [The Power of the Crown](https://bg3.wiki/wiki/The_Power_of_the_Crown)
+  - [A Fall of Netheril](../items/books/a-fall-of-netheril.md)
+  - [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md)
+  - [About Creation of Orphic Hammer](../items/books/about-creation-of-orphic-hammer.md)
+  - [Guest Book](../items/books/guest-book.md)
+  - [One Becomes Many](../items/books/one-becomes-many.md)
+  - [Raphael's Diary - Chapter 1](../items/books/raphaels-diary-chapter-1.md)
+  - [Raphael's Diary - Chapter 2](../items/books/raphaels-diary-chapter-2.md)
+  - [Raphael's Diary - Chapter 3](../items/books/raphaels-diary-chapter-3.md)
+  - [Supplication Scrapbook](../items/books/supplication-scrapbook.md)
+  - [The Power of the Crown](../items/books/the-power-of-the-crown.md)
 
-- **Redhammer**: [Redhammer's Journal](https://bg3.wiki/wiki/Redhammer%27s_Journal)
+- **Redhammer**: [Redhammer's Journal](../items/books/redhammers-journal.md)
 
-- **Reginald 'Cultural Eavesdropper' Wily**: [Dwarven Taxonomy](https://bg3.wiki/wiki/Dwarven_Taxonomy)
+- **Reginald 'Cultural Eavesdropper' Wily**: [Dwarven Taxonomy](../items/books/dwarven-taxonomy.md)
 
 - **Rian Forbeck**
-  - [The Approachable East, Vol. 1](https://bg3.wiki/wiki/The_Approachable_East,_Vol._1)
-  - [The Approachable East, Vol. 2](https://bg3.wiki/wiki/The_Approachable_East,_Vol._2)
-  - [The Approachable East, Vol. 3](https://bg3.wiki/wiki/The_Approachable_East,_Vol._3)
-  - [The Approachable East, Vol. 4](https://bg3.wiki/wiki/The_Approachable_East,_Vol._4)
-  - [The Approachable East, Vol. 5](https://bg3.wiki/wiki/The_Approachable_East,_Vol._5)
-  - [The Approachable East, Vol. 6](https://bg3.wiki/wiki/The_Approachable_East,_Vol._6)
-  - [The Approachable East, Vol. 7](https://bg3.wiki/wiki/The_Approachable_East,_Vol._7)
+  - [The Approachable East, Vol. 1](../items/books/the-approachable-east-vol-1.md)
+  - [The Approachable East, Vol. 2](../items/books/the-approachable-east-vol-2.md)
+  - [The Approachable East, Vol. 3](../items/books/the-approachable-east-vol-3.md)
+  - [The Approachable East, Vol. 4](../items/books/the-approachable-east-vol-4.md)
+  - [The Approachable East, Vol. 5](../items/books/the-approachable-east-vol-5.md)
+  - [The Approachable East, Vol. 6](../items/books/the-approachable-east-vol-6.md)
+  - [The Approachable East, Vol. 7](../items/books/the-approachable-east-vol-7.md)
 
 - **Roan Featherway**
-  - [Book Draft - Volume I](https://bg3.wiki/wiki/Book_Draft_-_Volume_I)
-  - [Book Draft - Volume II](https://bg3.wiki/wiki/Book_Draft_-_Volume_II)
-  - [Book Draft - Volume III](https://bg3.wiki/wiki/Book_Draft_-_Volume_III)
-  - [Book Draft - Volume IV](https://bg3.wiki/wiki/Book_Draft_-_Volume_IV)
+  - [Book Draft - Volume I](../items/books/book-draft-volume-i.md)
+  - [Book Draft - Volume II](../items/books/book-draft-volume-ii.md)
+  - [Book Draft - Volume III](../items/books/book-draft-volume-iii.md)
+  - [Book Draft - Volume IV](../items/books/book-draft-volume-iv.md)
 
 - **Roger Highberry**
-  - [Merchant's Almanac: The Coast Way](https://bg3.wiki/wiki/Merchant%27s_Almanac:_The_Coast_Way)
-  - [Merchant's Almanac: The Trade Way](https://bg3.wiki/wiki/Merchant%27s_Almanac:_The_Trade_Way)
+  - [Merchant's Almanac: The Coast Way](../items/books/merchants-almanac-the-coast-way.md)
+  - [Merchant's Almanac: The Trade Way](../items/books/merchants-almanac-the-trade-way.md)
 
-- **Rolan**: [Rolan's Journal](https://bg3.wiki/wiki/Rolan%27s_Journal)
+- **Rolan**: [Rolan's Journal](../items/books/rolans-journal.md)
 
 ## S
 
-- **Sana Aeran**: [Stock Display: A Primer, by Sana Aeran](https://bg3.wiki/wiki/Stock_Display:_A_Primer,_by_Sana_Aeran)
+- **Sana Aeran**: [Stock Display: A Primer, by Sana Aeran](../items/books/stock-display-a-primer-by-sana-aeran.md)
 
-- **Sandre Toliar**: [Encyclopaedia Apotheca, by Sandre Toliar](https://bg3.wiki/wiki/Encyclopaedia_Apotheca,_by_Sandre_Toliar)
+- **Sandre Toliar**: [Encyclopaedia Apotheca, by Sandre Toliar](../items/books/encyclopaedia-apotheca-by-sandre-toliar.md)
 
 - **Sarevok Anchev**
-  - [Downfall of the Iron Throne](https://bg3.wiki/wiki/Downfall_of_the_Iron_Throne)
-  - [Memoirs of My Death](https://bg3.wiki/wiki/Memoirs_of_My_Death)
+  - [Downfall of the Iron Throne](../items/books/downfall-of-the-iron-throne.md)
+  - [Memoirs of My Death](../items/books/memoirs-of-my-death.md)
 
-- **Sarin**: [Incomplete Journal](https://bg3.wiki/wiki/Incomplete_Journal)
+- **Sarin**: [Incomplete Journal](../items/books/incomplete-journal.md)
 
-- **Shadow Druids**: [Faldorn's Canticle: The Shadow Druids' Doctrine](https://bg3.wiki/wiki/Faldorn%27s_Canticle:_The_Shadow_Druids%27_Doctrine)
+- **Shadow Druids**: [Faldorn's Canticle: The Shadow Druids' Doctrine](../items/books/faldorns-canticle-the-shadow-druids-doctrine.md)
 
-- **Shallar Koll**: [A Pleasurable Deal: The Shocking Truth](https://bg3.wiki/wiki/A_Pleasurable_Deal:_The_Shocking_Truth)
+- **Shallar Koll**: [A Pleasurable Deal: The Shocking Truth](../items/books/a-pleasurable-deal-the-shocking-truth.md)
 
-- **Shirra Clarwen**: [Memoirs, Vol 1, Sister Clarwen](https://bg3.wiki/wiki/Memoirs,_Vol_1,_Sister_Clarwen)
+- **Shirra Clarwen**: [Memoirs, Vol 1, Sister Clarwen](../items/books/memoirs-vol-1-sister-clarwen.md)
 
-- **Silke Roserna**: [Sword Coast Songbook](https://bg3.wiki/wiki/Sword_Coast_Songbook)
+- **Silke Roserna**: [Sword Coast Songbook](../items/books/sword-coast-songbook.md)
 
-- **Silverhair Knights**: [The Shattered Seldarine](https://bg3.wiki/wiki/The_Shattered_Seldarine)
+- **Silverhair Knights**: [The Shattered Seldarine](../items/books/the-shattered-seldarine.md)
 
 - **Sisters Macabre**
-  - [Lacie and the Modrons](https://bg3.wiki/wiki/Lacie_and_the_Modrons)
-  - [The House on Drench Lane and Other Stories](https://bg3.wiki/wiki/The_House_on_Drench_Lane_and_Other_Stories)
+  - [Lacie and the Modrons](../items/books/lacie-and-the-modrons.md)
+  - [The House on Drench Lane and Other Stories](../items/books/the-house-on-drench-lane-and-other-stories.md)
 
 - **Society of Brilliance**
-  - [A Study of Ores](https://bg3.wiki/wiki/A_Study_of_Ores)
-  - [A Study of Spores and their Supraterranean Effects](https://bg3.wiki/wiki/A_Study_of_Spores_and_their_Supraterranean_Effects)
-  - [An History of the Society of Brilliance as Told by Its Members](https://bg3.wiki/wiki/An_History_of_the_Society_of_Brilliance_as_Told_by_Its_Members)
-  - [Peer Review](https://bg3.wiki/wiki/Peer_Review)
-  - [The Lost Tomb of Khaem](https://bg3.wiki/wiki/The_Lost_Tomb_of_Khaem)
-  - [The Pilgrimage to Gravenhollow](https://bg3.wiki/wiki/The_Pilgrimage_to_Gravenhollow)
+  - [A Study of Ores](../items/books/a-study-of-ores.md)
+  - [A Study of Spores and their Supraterranean Effects](../items/books/a-study-of-spores-and-their-supraterranean-effects.md)
+  - [An History of the Society of Brilliance as Told by Its Members](../items/books/an-history-of-the-society-of-brilliance-as-told-by-its-members.md)
+  - [Peer Review](../items/books/peer-review.md)
+  - [The Lost Tomb of Khaem](../items/books/the-lost-tomb-of-khaem.md)
+  - [The Pilgrimage to Gravenhollow](../items/books/the-pilgrimage-to-gravenhollow.md)
 
-- **Stivvo**: [Accounting Book - I](https://bg3.wiki/wiki/Accounting_Book_-_I)
+- **Stivvo**: [Accounting Book - I](../items/books/accounting-book-i.md)
 
 - **Stornugoss**
-  - [Ghustil Stornugoss' Research Notes](https://bg3.wiki/wiki/Ghustil_Stornugoss%27_Research_Notes)
-  - [Infirmary Records](https://bg3.wiki/wiki/Infirmary_Records)
+  - [Ghustil Stornugoss' Research Notes](../items/books/ghustil-stornugoss-research-notes.md)
+  - [Infirmary Records](../items/books/infirmary-records.md)
 
-- **Stylin' Horst**: [Potion Catalogue](https://bg3.wiki/wiki/Potion_Catalogue)
+- **Stylin' Horst**: [Potion Catalogue](../items/books/potion-catalogue.md)
 
 ## T
 
-- **T.C.**: [Lute String Tests](https://bg3.wiki/wiki/Lute_String_Tests)
+- **T.C.**: [Lute String Tests](../items/books/lute-string-tests.md)
 
-- **Tamia Holzt**: [Tamia Domina](https://bg3.wiki/wiki/Tamia_Domina)
+- **Tamia Holzt**: [Tamia Domina](../items/books/tamia-domina.md)
 
-- **Tarbell**: [Tarbell's Guide to Distractions](https://bg3.wiki/wiki/Tarbell%27s_Guide_to_Distractions)
+- **Tarbell**: [Tarbell's Guide to Distractions](../items/books/tarbells-guide-to-distractions.md)
 
-- **Taura Brinn**: [Fringe Philosophy, Vol. V](https://bg3.wiki/wiki/Fringe_Philosophy,_Vol._V)
+- **Taura Brinn**: [Fringe Philosophy, Vol. V](../items/books/fringe-philosophy-vol-v.md)
 
-- **Telshum Ver Condle**: [Vampiric Duality](https://bg3.wiki/wiki/Vampiric_Duality)
+- **Telshum Ver Condle**: [Vampiric Duality](../items/books/vampiric-duality.md)
 
-- **The Guild**: [Register of Goods Received](https://bg3.wiki/wiki/Register_of_Goods_Received)
+- **The Guild**: [Register of Goods Received](../items/books/register-of-goods-received.md)
 
-- **The Red Knight**: [The Red Knight's Final Strategem](https://bg3.wiki/wiki/The_Red_Knight%27s_Final_Strategem)
+- **The Red Knight**: [The Red Knight's Final Strategem](../items/books/the-red-knights-final-strategem.md)
 
 - **Thisobald Thorm**
-  - [Research Notes](https://bg3.wiki/wiki/Research_Notes)
-  - [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments)
+  - [Research Notes](../disambiguation/research-notes.md)
+  - [The Waning Moon: Consignments](../items/books/the-waning-moon-consignments.md)
 
-- **Thou Shalt Not Suffer The Doom Herring To Live O'Reilly**: [Lessons of Helm](https://bg3.wiki/wiki/Lessons_of_Helm)
+- **Thou Shalt Not Suffer The Doom Herring To Live O'Reilly**: [Lessons of Helm](../items/books/lessons-of-helm.md)
 
-- **Thrumbo**: [Writin Exorcises](https://bg3.wiki/wiki/Writin_Exorcises)
+- **Thrumbo**: [Writin Exorcises](../items/books/writin-exorcises.md)
 
-- **Torwyn Basse**: [The Five Year War: A Diplomat's Record](https://bg3.wiki/wiki/The_Five_Year_War:_A_Diplomat%27s_Record)
+- **Torwyn Basse**: [The Five Year War: A Diplomat's Record](../items/books/the-five-year-war-a-diplomats-record.md)
 
-- **Trystan P. Shale**: [Missives of Candlekeep](https://bg3.wiki/wiki/Missives_of_Candlekeep)
+- **Trystan P. Shale**: [Missives of Candlekeep](../items/books/missives-of-candlekeep.md)
 
 - **Tym Armbrust**
-  - [Armbrust's Ledger](https://bg3.wiki/wiki/Armbrust%27s_Ledger)
-  - [Tym's Notebook](https://bg3.wiki/wiki/Tym%27s_Notebook)
+  - [Armbrust's Ledger](../items/books/armbrusts-ledger.md)
+  - [Tym's Notebook](../items/books/tyms-notebook.md)
 
 ## U
 
 - **Uktar**
-  - [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
-  - [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
+  - [Inroads by Arms Dealer Gortash](../items/books/inroads-by-arms-dealer-gortash.md)
+  - [Skeletons in Patriar Closets](../items/books/skeletons-in-patriar-closets.md)
 
 - **Ulder Ravengard**
-  - [A Father's Diary](https://bg3.wiki/wiki/A_Father%27s_Diary)
-  - [Flaming Fist History](https://bg3.wiki/wiki/Flaming_Fist_History)
-  - [U. R.: For the Absolute's Glory](https://bg3.wiki/wiki/U._R._:_For_the_Absolute%27s_Glory)
+  - [A Father's Diary](../items/books/a-fathers-diary.md)
+  - [Flaming Fist History](../items/books/flaming-fist-history.md)
+  - [U. R.: For the Absolute's Glory](../items/books/u-r-for-the-absolutes-glory.md)
 
 - **unknown**
-  - [A Guide to Avernus - One Hellish Holiday](https://bg3.wiki/wiki/A_Guide_to_Avernus_-_One_Hellish_Holiday)
-  - [A is for Azuth, and other Gods I](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_I)
-  - [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-  - [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-  - [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
-  - [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-  - [A is for Azuth, and other Gods VII](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VII)
-  - [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
-  - [A Modest Guide To Sword Coast Wine](https://bg3.wiki/wiki/A_Modest_Guide_To_Sword_Coast_Wine)
-  - [ABC, the Liches and Me](https://bg3.wiki/wiki/ABC,_the_Liches_and_Me)
-  - [Address Book](https://bg3.wiki/wiki/Address_Book)
-  - [Adventures on the Sea of Fallen Stars](https://bg3.wiki/wiki/Adventures_on_the_Sea_of_Fallen_Stars)
-  - [After the Interdeium](https://bg3.wiki/wiki/After_the_Interdeium)
-  - [Always Hungry](https://bg3.wiki/wiki/Always_Hungry)
-  - [An Archduke's Leadership: Decorum](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Decorum)
-  - [An Archduke's Leadership: Discipline](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Discipline)
-  - [An Archduke's Leadership: Protection](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Protection)
-  - [An Archduke's Leadership: Public Works](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Public_Works)
-  - [An Archduke's Leadership: Surveillance](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Surveillance)
-  - [An Archduke's Leadership: Verification](https://bg3.wiki/wiki/An_Archduke%27s_Leadership:_Verification)
-  - [Apprentice's Journal](https://bg3.wiki/wiki/Apprentice%27s_Journal)
-  - [Baldur's Bones](https://bg3.wiki/wiki/Baldur%27s_Bones)
-  - [Baldur's Gate and the Dialectics of Plunder](https://bg3.wiki/wiki/Baldur%27s_Gate_and_the_Dialectics_of_Plunder)
-  - [BAN LIST](https://bg3.wiki/wiki/BAN_LIST)
-  - [Beating the House: Divination and Gambling](https://bg3.wiki/wiki/Beating_the_House:_Divination_and_Gambling)
-  - [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife%27s_Diary)
-  - [Book of Dead Gods](https://bg3.wiki/wiki/Book_of_Dead_Gods)
-  - [Book of Final Breath](https://bg3.wiki/wiki/Book_of_Final_Breath)
-  - [Broom and Bucket](https://bg3.wiki/wiki/Broom_and_Bucket)
-  - [Chronicles of the Gur People](https://bg3.wiki/wiki/Chronicles_of_the_Gur_People)
-  - [Colfax's Compendium of Consecrated Creatures](https://bg3.wiki/wiki/Colfax%27s_Compendium_of_Consecrated_Creatures)
-  - [Court Register](https://bg3.wiki/wiki/Court_Register)
-  - [Damaged Journal](https://bg3.wiki/wiki/Damaged_Journal)
-  - [Dead Druid's Journal](https://bg3.wiki/wiki/Dead_Druid%27s_Journal)
-  - [Discarded Journal](https://bg3.wiki/wiki/Discarded_Journal)
-  - [Disintegrating Journal](https://bg3.wiki/wiki/Disintegrating_Journal)
-  - [Easy Furnitures DIY](https://bg3.wiki/wiki/Easy_Furnitures_DIY)
-  - [Excavation of the Enclave of Nhalloth](https://bg3.wiki/wiki/Excavation_of_the_Enclave_of_Nhalloth)
-  - [Exile](https://bg3.wiki/wiki/Exile)
-  - [Exploits of the Order of Keen Strike](https://bg3.wiki/wiki/Exploits_of_the_Order_of_Keen_Strike)
-  - [Fables of Faerûn I: The Dimwitted Drow](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_I:_The_Dimwitted_Drow)
-  - [Fables of Faerûn II: The Daring Duergar](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_II:_The_Daring_Duergar)
-  - [Fables of Faerûn III: The Enticing Elder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_III:_The_Enticing_Elder)
-  - [Fables of Faerûn IV: The Magnanimous Miner](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_IV:_The_Magnanimous_Miner)
-  - [Fables of Faerûn V: The Boy and the Beholder](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_V:_The_Boy_and_the_Beholder)
-  - [Fables of Faerûn VI: The Cheerful Deep Gnome](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_VI:_The_Cheerful_Deep_Gnome)
-  - [Fine at Home: A Cookery Book](https://bg3.wiki/wiki/Fine_at_Home:_A_Cookery_Book)
-  - [Five (Or Six) Heroes](https://bg3.wiki/wiki/Five_(Or_Six)_Heroes)
-  - [Flophouse Issues](https://bg3.wiki/wiki/Flophouse_Issues)
-  - [Flophouse Rules](https://bg3.wiki/wiki/Flophouse_Rules)
-  - [Flophouse Tenants Logs](https://bg3.wiki/wiki/Flophouse_Tenants_Logs)
-  - [Flora of the Dalelands](https://bg3.wiki/wiki/Flora_of_the_Dalelands)
-  - [Flow of the Chionthar](https://bg3.wiki/wiki/Flow_of_the_Chionthar)
-  - [Front and Centre: A Thespian's Memoir](https://bg3.wiki/wiki/Front_and_Centre:_A_Thespian%27s_Memoir)
-  - [Gnomefather](https://bg3.wiki/wiki/Gnomefather)
-  - [Grey Scout's Journal](https://bg3.wiki/wiki/Grey_Scout%27s_Journal)
-  - [Guide to Taming Worgs](https://bg3.wiki/wiki/Guide_to_Taming_Worgs)
-  - [Her Love For it Was Like A Plum](https://bg3.wiki/wiki/Her_Love_For_it_Was_Like_A_Plum)
-  - [Hymns for the Gone](https://bg3.wiki/wiki/Hymns_for_the_Gone)
-  - [Keepings of the Vaults](https://bg3.wiki/wiki/Keepings_of_the_Vaults)
-  - [Kobold Journal](https://bg3.wiki/wiki/Kobold_Journal)
-  - [Legal Notes](https://bg3.wiki/wiki/Legal_Notes)
-  - [Legal Notice on Import Restrictions](https://bg3.wiki/wiki/Legal_Notice_on_Import_Restrictions)
-  - [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
-  - [Magical Histories, Volume 2: The Spellplague](https://bg3.wiki/wiki/Magical_Histories,_Volume_2:_The_Spellplague)
-  - [Magical Histories, Volume 3: The Second Sundering](https://bg3.wiki/wiki/Magical_Histories,_Volume_3:_The_Second_Sundering)
-  - [Magical Histories, Volume 4: The Chosen of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_4:_The_Chosen_of_Mystra)
-  - [Mason's Journal (Murder Tribunal)](https://bg3.wiki/wiki/Mason%27s_Journal_(Murder_Tribunal))
-  - [Mother of Halflings](https://bg3.wiki/wiki/Mother_of_Halflings)
-  - [Necromantic Codexes, Their Enigmas](https://bg3.wiki/wiki/Necromantic_Codexes,_Their_Enigmas)
-  - [Notes on Mind Flayer Anatomy](https://bg3.wiki/wiki/Notes_on_Mind_Flayer_Anatomy)
-  - [Old Schoolbook](https://bg3.wiki/wiki/Old_Schoolbook)
-  - [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace)
-  - [On the Inevitability of Moral Decay and its Benefits](https://bg3.wiki/wiki/On_the_Inevitability_of_Moral_Decay_and_its_Benefits)
-  - [On the Origins of Evil](https://bg3.wiki/wiki/On_the_Origins_of_Evil)
-  - [One Night in Nashkel](https://bg3.wiki/wiki/One_Night_in_Nashkel)
-  - [Ongoing Murder Investigations](https://bg3.wiki/wiki/Ongoing_Murder_Investigations)
-  - [Oral Histories of Faerûn: Gith and Mind Flayers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Gith_and_Mind_Flayers)
-  - [Oral Histories of Faerûn: Paladin Oathbreakers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Paladin_Oathbreakers)
-  - [Oral Histories of Faerûn: The Spellplague](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_The_Spellplague)
-  - [Overlapping Lines](https://bg3.wiki/wiki/Overlapping_Lines)
-  - [Paladin Oaths and their Tenets](https://bg3.wiki/wiki/Paladin_Oaths_and_their_Tenets)
-  - [Patients' Registry](https://bg3.wiki/wiki/Patients%27_Registry)
-  - [Patriars Journal](https://bg3.wiki/wiki/Patriars_Journal)
-  - [Patriars, A Homegrown Aristocracy](https://bg3.wiki/wiki/Patriars,_A_Homegrown_Aristocracy)
-  - [Patrons of our Hero](https://bg3.wiki/wiki/Patrons_of_our_Hero)
-  - [Post House Delivery Complaints](https://bg3.wiki/wiki/Post_House_Delivery_Complaints)
-  - [Post-House Dog's log](https://bg3.wiki/wiki/Post-House_Dog%27s_log)
-  - [Primer on Calimshan](https://bg3.wiki/wiki/Primer_on_Calimshan)
-  - [Prisoner's Journal](https://bg3.wiki/wiki/Prisoner%27s_Journal)
-  - [Provender Ledger](https://bg3.wiki/wiki/Provender_Ledger)
-  - [Queen of Kingpins](https://bg3.wiki/wiki/Queen_of_Kingpins)
-  - [Record of the Honoured](https://bg3.wiki/wiki/Record_of_the_Honoured)
-  - [Scrappy Order Book](https://bg3.wiki/wiki/Scrappy_Order_Book)
-  - [Secret Societies of the Sword Coast: Exposed](https://bg3.wiki/wiki/Secret_Societies_of_the_Sword_Coast:_Exposed)
-  - [Shipments Registry](https://bg3.wiki/wiki/Shipments_Registry)
-  - [Soul Coins: A Treatise](https://bg3.wiki/wiki/Soul_Coins:_A_Treatise)
-  - [Speak your Loss](https://bg3.wiki/wiki/Speak_your_Loss)
-  - [Stained Book (Night Orchid Cave)](https://bg3.wiki/wiki/Stained_Book_(Night_Orchid_Cave))
-  - [Talis](https://bg3.wiki/wiki/Talis)
-  - [Talis Tactics - Ultimate Trick Book](https://bg3.wiki/wiki/Talis_Tactics_-_Ultimate_Trick_Book)
-  - [The Annals of Baldur's Gate](https://bg3.wiki/wiki/The_Annals_of_Baldur%27s_Gate)
-  - [The Apprentice's Companion, Book the Fifth](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Fifth)
-  - [The Apprentice's Companion, Book the First](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_First)
-  - [The Apprentice's Companion, Book the Fourth](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Fourth)
-  - [The Apprentice's Companion, Book the Second](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Second)
-  - [The Apprentice's Companion, Book the Third](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Third)
-  - [The Bhaalspawn Saga: Part I](https://bg3.wiki/wiki/The_Bhaalspawn_Saga:_Part_I)
-  - [The Bhaalspawn Saga: Part II](https://bg3.wiki/wiki/The_Bhaalspawn_Saga:_Part_II)
-  - [The Blood War](https://bg3.wiki/wiki/The_Blood_War)
-  - [The Butler's Cane Has A Knob On The End](https://bg3.wiki/wiki/The_Butler%27s_Cane_Has_A_Knob_On_The_End)
-  - [The Curse of the Vampyr](https://bg3.wiki/wiki/The_Curse_of_the_Vampyr)
-  - [The Demonic Crisis](https://bg3.wiki/wiki/The_Demonic_Crisis)
-  - [The Devil You Know: An Autobiography](https://bg3.wiki/wiki/The_Devil_You_Know:_An_Autobiography)
-  - [The Dukes of Baldur's Gate](https://bg3.wiki/wiki/The_Dukes_of_Baldur%27s_Gate)
-  - [The Egg-Duty Clan-Call](https://bg3.wiki/wiki/The_Egg-Duty_Clan-Call)
-  - [The Elf Song](https://bg3.wiki/wiki/The_Elf_Song)
-  - [The Enigmatic Art of Hemomancy](https://bg3.wiki/wiki/The_Enigmatic_Art_of_Hemomancy)
-  - [The Forgotten Forest](https://bg3.wiki/wiki/The_Forgotten_Forest)
-  - [The Gate's Pub Crawl Guide](https://bg3.wiki/wiki/The_Gate%27s_Pub_Crawl_Guide)
-  - [The Genesis of Selûne and Shar](https://bg3.wiki/wiki/The_Genesis_of_Sel%C3%BBne_and_Shar)
-  - [The Guild: Hidden Rulers of Baldur's Gate](https://bg3.wiki/wiki/The_Guild:_Hidden_Rulers_of_Baldur%27s_Gate)
-  - [The Hells Unleashed](https://bg3.wiki/wiki/The_Hells_Unleashed)
-  - [The Hound and the Hand](https://bg3.wiki/wiki/The_Hound_and_the_Hand)
-  - [The Hunter's Piercing Gaze](https://bg3.wiki/wiki/The_Hunter%27s_Piercing_Gaze)
-  - [The Illustrated Adventures of Balduran](https://bg3.wiki/wiki/The_Illustrated_Adventures_of_Balduran)
-  - [The Landed Families of Tethyr](https://bg3.wiki/wiki/The_Landed_Families_of_Tethyr)
-  - [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur)
-  - [The Lords of Madness, Vol 4: Yeenoghu](https://bg3.wiki/wiki/The_Lords_of_Madness,_Vol_4:_Yeenoghu)
-  - [The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis](https://bg3.wiki/wiki/The_Mortal_View:_Eyewitness_Accounts_of_the_Bhaalspawn_Crisis)
-  - [The Mountain Is You](https://bg3.wiki/wiki/The_Mountain_Is_You)
-  - [The Needled Book](https://bg3.wiki/wiki/The_Needled_Book)
-  - [The One that Got A Thay](https://bg3.wiki/wiki/The_One_that_Got_A_Thay)
-  - [The Pronunciation of Common for Monstrous Species: A Guide for Pedagogues](https://bg3.wiki/wiki/The_Pronunciation_of_Common_for_Monstrous_Species:_A_Guide_for_Pedagogues)
-  - [The Purged Palate, Midwinter Edition](https://bg3.wiki/wiki/The_Purged_Palate,_Midwinter_Edition)
-  - [The Quarta Sune](https://bg3.wiki/wiki/The_Quarta_Sune)
-  - [The Roads to Darkness](https://bg3.wiki/wiki/The_Roads_to_Darkness)
-  - [The Rumour of Reithwin](https://bg3.wiki/wiki/The_Rumour_of_Reithwin)
-  - [The Screed of the Willing](https://bg3.wiki/wiki/The_Screed_of_the_Willing)
-  - [The Shadow Weave](https://bg3.wiki/wiki/The_Shadow_Weave)
-  - [The Soul Forger](https://bg3.wiki/wiki/The_Soul_Forger)
-  - [The Stone Lord: A New Threat](https://bg3.wiki/wiki/The_Stone_Lord:_A_New_Threat)
-  - [The Surprising Habits of Kara-Turian Warlords](https://bg3.wiki/wiki/The_Surprising_Habits_of_Kara-Turian_Warlords)
-  - [The Tharchiate Codex](https://bg3.wiki/wiki/The_Tharchiate_Codex)
-  - [The Triad for Children](https://bg3.wiki/wiki/The_Triad_for_Children)
-  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 1](https://bg3.wiki/wiki/The_True_and_Impossible_Adventures_of_Tenebrux_Morrow,_Vol._1)
-  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 2](https://bg3.wiki/wiki/The_True_and_Impossible_Adventures_of_Tenebrux_Morrow,_Vol._2)
-  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 3](https://bg3.wiki/wiki/The_True_and_Impossible_Adventures_of_Tenebrux_Morrow,_Vol._3)
-  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 4](https://bg3.wiki/wiki/The_True_and_Impossible_Adventures_of_Tenebrux_Morrow,_Vol._4)
-  - [The War between Selûne and Shar](https://bg3.wiki/wiki/The_War_between_Sel%C3%BBne_and_Shar)
-  - [The Warrior of Love](https://bg3.wiki/wiki/The_Warrior_of_Love)
-  - [The Watch and the Steel Watch](https://bg3.wiki/wiki/The_Watch_and_the_Steel_Watch)
-  - [The Way of the Wanderer](https://bg3.wiki/wiki/The_Way_of_the_Wanderer)
-  - [The Well-Tended Garden](https://bg3.wiki/wiki/The_Well-Tended_Garden)
-  - [Threadbare Book](https://bg3.wiki/wiki/Threadbare_Book)
-  - [Traveller's Guide to the Sword Coast Vol IX: Inns and Guesthouses](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol_IX:_Inns_and_Guesthouses)
-  - [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol._IV:_The_Risen_Road)
-  - [Traveller's Guide to the Sword Coast Vol. VIII: The Outer City](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol._VIII:_The_Outer_City)
-  - [Tymora, Lady Luck](https://bg3.wiki/wiki/Tymora,_Lady_Luck)
-  - [Urban Exploration - The Undercity!](https://bg3.wiki/wiki/Urban_Exploration_-_The_Undercity!)
-  - [Valarken's Failed Coup](https://bg3.wiki/wiki/Valarken%27s_Failed_Coup)
-  - [Vault Pass Ledger](https://bg3.wiki/wiki/Vault_Pass_Ledger)
-  - [Vault Visitor Log](https://bg3.wiki/wiki/Vault_Visitor_Log)
-  - [Veronica Hamperclips and her Adventures Beyond The Washbasin](https://bg3.wiki/wiki/Veronica_Hamperclips_and_her_Adventures_Beyond_The_Washbasin)
-  - [Veterinary Log](https://bg3.wiki/wiki/Veterinary_Log)
-  - [Wall of the Faithless](https://bg3.wiki/wiki/Wall_of_the_Faithless)
-  - [Waukeen's Guide to Commerce](https://bg3.wiki/wiki/Waukeen%27s_Guide_to_Commerce)
-  - [Waukeen's Imprisonment](https://bg3.wiki/wiki/Waukeen%27s_Imprisonment)
-  - [What Abides Below](https://bg3.wiki/wiki/What_Abides_Below)
-  - [When Love Fumbles](https://bg3.wiki/wiki/When_Love_Fumbles)
-  - [Whipping Up Booms](https://bg3.wiki/wiki/Whipping_Up_Booms)
-  - [Ye Follye of Karsus](https://bg3.wiki/wiki/Ye_Follye_of_Karsus)
-  - [Yoshimo is Willing](https://bg3.wiki/wiki/Yoshimo_is_Willing)
-  - [You've Got Friends in the Guild](https://bg3.wiki/wiki/You%27ve_Got_Friends_in_the_Guild)
+  - [A Guide to Avernus - One Hellish Holiday](../items/books/a-guide-to-avernus-one-hellish-holiday.md)
+  - [A is for Azuth, and other Gods I](../items/books/a-is-for-azuth-and-other-gods-i.md)
+  - [A is for Azuth, and other Gods II](../items/books/a-is-for-azuth-and-other-gods-ii.md)
+  - [A is for Azuth, and other Gods III](../items/books/a-is-for-azuth-and-other-gods-iii.md)
+  - [A is for Azuth, and other Gods IX](../items/books/a-is-for-azuth-and-other-gods-ix.md)
+  - [A is for Azuth, and other Gods VI](../items/books/a-is-for-azuth-and-other-gods-vi.md)
+  - [A is for Azuth, and other Gods VII](../items/books/a-is-for-azuth-and-other-gods-vii.md)
+  - [A is for Azuth, and other Gods XI](../items/books/a-is-for-azuth-and-other-gods-xi.md)
+  - [A Modest Guide To Sword Coast Wine](../items/books/a-modest-guide-to-sword-coast-wine.md)
+  - [ABC, the Liches and Me](../items/books/abc-the-liches-and-me.md)
+  - [Address Book](../items/books/address-book.md)
+  - [Adventures on the Sea of Fallen Stars](../items/books/adventures-on-the-sea-of-fallen-stars.md)
+  - [After the Interdeium](../items/books/after-the-interdeium.md)
+  - [Always Hungry](../items/books/always-hungry.md)
+  - [An Archduke's Leadership: Decorum](../items/books/an-archdukes-leadership-decorum.md)
+  - [An Archduke's Leadership: Discipline](../items/books/an-archdukes-leadership-discipline.md)
+  - [An Archduke's Leadership: Protection](../items/books/an-archdukes-leadership-protection.md)
+  - [An Archduke's Leadership: Public Works](../items/books/an-archdukes-leadership-public-works.md)
+  - [An Archduke's Leadership: Surveillance](../items/books/an-archdukes-leadership-surveillance.md)
+  - [An Archduke's Leadership: Verification](../items/books/an-archdukes-leadership-verification.md)
+  - [Apprentice's Journal](../items/books/apprentices-journal.md)
+  - [Baldur's Bones](../items/books/baldurs-bones.md)
+  - [Baldur's Gate and the Dialectics of Plunder](../items/books/baldurs-gate-and-the-dialectics-of-plunder.md)
+  - [BAN LIST](../items/books/ban-list.md)
+  - [Beating the House: Divination and Gambling](../items/books/beating-the-house-divination-and-gambling.md)
+  - [Bonded By Love - Wife's Diary](../items/books/bonded-by-love-wifes-diary.md)
+  - [Book of Dead Gods](../items/books/book-of-dead-gods.md)
+  - [Book of Final Breath](../items/books/book-of-final-breath.md)
+  - [Broom and Bucket](../items/books/broom-and-bucket.md)
+  - [Chronicles of the Gur People](../items/books/chronicles-of-the-gur-people.md)
+  - [Colfax's Compendium of Consecrated Creatures](../items/books/colfaxs-compendium-of-consecrated-creatures.md)
+  - [Court Register](../items/books/court-register.md)
+  - [Damaged Journal](../items/books/damaged-journal.md)
+  - [Dead Druid's Journal](../items/books/dead-druids-journal.md)
+  - [Discarded Journal](../items/books/discarded-journal.md)
+  - [Disintegrating Journal](../items/books/disintegrating-journal.md)
+  - [Easy Furnitures DIY](../items/books/easy-furnitures-diy.md)
+  - [Excavation of the Enclave of Nhalloth](../items/books/excavation-of-the-enclave-of-nhalloth.md)
+  - [Exile](../items/books/exile.md)
+  - [Exploits of the Order of Keen Strike](../items/books/exploits-of-the-order-of-keen-strike.md)
+  - [Fables of Faerûn I: The Dimwitted Drow](../items/books/fables-of-faerun-i-the-dimwitted-drow.md)
+  - [Fables of Faerûn II: The Daring Duergar](../items/books/fables-of-faerun-ii-the-daring-duergar.md)
+  - [Fables of Faerûn III: The Enticing Elder](../items/books/fables-of-faerun-iii-the-enticing-elder.md)
+  - [Fables of Faerûn IV: The Magnanimous Miner](../items/books/fables-of-faerun-iv-the-magnanimous-miner.md)
+  - [Fables of Faerûn V: The Boy and the Beholder](../items/books/fables-of-faerun-v-the-boy-and-the-beholder.md)
+  - [Fables of Faerûn VI: The Cheerful Deep Gnome](../items/books/fables-of-faerun-vi-the-cheerful-deep-gnome.md)
+  - [Fine at Home: A Cookery Book](../items/books/fine-at-home-a-cookery-book.md)
+  - [Five (Or Six) Heroes](../items/books/five-or-six-heroes.md)
+  - [Flophouse Issues](../items/books/flophouse-issues.md)
+  - [Flophouse Rules](../items/books/flophouse-rules.md)
+  - [Flophouse Tenants Logs](../items/books/flophouse-tenants-logs.md)
+  - [Flora of the Dalelands](../items/books/flora-of-the-dalelands.md)
+  - [Flow of the Chionthar](../items/books/flow-of-the-chionthar.md)
+  - [Front and Centre: A Thespian's Memoir](../items/books/front-and-centre-a-thespians-memoir.md)
+  - [Gnomefather](../items/books/gnomefather.md)
+  - [Grey Scout's Journal](../items/books/grey-scouts-journal.md)
+  - [Guide to Taming Worgs](../items/books/guide-to-taming-worgs.md)
+  - [Her Love For it Was Like A Plum](../items/books/her-love-for-it-was-like-a-plum.md)
+  - [Hymns for the Gone](../items/books/hymns-for-the-gone.md)
+  - [Keepings of the Vaults](../items/books/keepings-of-the-vaults.md)
+  - [Kobold Journal](../items/books/kobold-journal.md)
+  - [Legal Notes](../items/books/legal-notes.md)
+  - [Legal Notice on Import Restrictions](../items/books/legal-notice-on-import-restrictions.md)
+  - [Magical Histories, Volume 1: The Origins of Mystra](../items/books/magical-histories-volume-1-the-origins-of-mystra.md)
+  - [Magical Histories, Volume 2: The Spellplague](../items/books/magical-histories-volume-2-the-spellplague.md)
+  - [Magical Histories, Volume 3: The Second Sundering](../items/books/magical-histories-volume-3-the-second-sundering.md)
+  - [Magical Histories, Volume 4: The Chosen of Mystra](../items/books/magical-histories-volume-4-the-chosen-of-mystra.md)
+  - [Mason's Journal (Murder Tribunal)](../items/books/masons-journal-murder-tribunal.md)
+  - [Mother of Halflings](../items/books/mother-of-halflings.md)
+  - [Necromantic Codexes, Their Enigmas](../items/books/necromantic-codexes-their-enigmas.md)
+  - [Notes on Mind Flayer Anatomy](../items/books/notes-on-mind-flayer-anatomy.md)
+  - [Old Schoolbook](../items/books/old-schoolbook.md)
+  - [On Receiving Her Grace](../items/books/on-receiving-her-grace.md)
+  - [On the Inevitability of Moral Decay and its Benefits](../items/books/on-the-inevitability-of-moral-decay-and-its-benefits.md)
+  - [On the Origins of Evil](../items/books/on-the-origins-of-evil.md)
+  - [One Night in Nashkel](../items/books/one-night-in-nashkel.md)
+  - [Ongoing Murder Investigations](../items/books/ongoing-murder-investigations.md)
+  - [Oral Histories of Faerûn: Gith and Mind Flayers](../items/books/oral-histories-of-faerun-gith-and-mind-flayers.md)
+  - [Oral Histories of Faerûn: Paladin Oathbreakers](../items/books/oral-histories-of-faerun-paladin-oathbreakers.md)
+  - [Oral Histories of Faerûn: The Spellplague](../items/books/oral-histories-of-faerun-the-spellplague.md)
+  - [Overlapping Lines](../items/books/overlapping-lines.md)
+  - [Paladin Oaths and their Tenets](../items/books/paladin-oaths-and-their-tenets.md)
+  - [Patients' Registry](../items/books/patients-registry.md)
+  - [Patriars Journal](../items/books/patriars-journal.md)
+  - [Patriars, A Homegrown Aristocracy](../items/books/patriars-a-homegrown-aristocracy.md)
+  - [Patrons of our Hero](../items/books/patrons-of-our-hero.md)
+  - [Post House Delivery Complaints](../items/books/post-house-delivery-complaints.md)
+  - [Post-House Dog's log](https://bg3.wiki/wiki/Post-House_Dog's_log)
+  - [Primer on Calimshan](../items/books/primer-on-calimshan.md)
+  - [Prisoner's Journal](../items/books/prisoners-journal.md)
+  - [Provender Ledger](../items/books/provender-ledger.md)
+  - [Queen of Kingpins](../items/books/queen-of-kingpins.md)
+  - [Record of the Honoured](../items/books/record-of-the-honoured.md)
+  - [Scrappy Order Book](../items/books/scrappy-order-book.md)
+  - [Secret Societies of the Sword Coast: Exposed](../items/books/secret-societies-of-the-sword-coast-exposed.md)
+  - [Shipments Registry](../items/books/shipments-registry.md)
+  - [Soul Coins: A Treatise](../items/books/soul-coins-a-treatise.md)
+  - [Speak your Loss](../items/books/speak-your-loss.md)
+  - [Stained Book (Night Orchid Cave)](../items/books/stained-book-night-orchid-cave.md)
+  - [Talis](../items/books/talis.md)
+  - [Talis Tactics - Ultimate Trick Book](../items/books/talis-tactics-ultimate-trick-book.md)
+  - [The Annals of Baldur's Gate](../items/books/the-annals-of-baldurs-gate.md)
+  - [The Apprentice's Companion, Book the Fifth](../items/books/the-apprentices-companion-book-the-fifth.md)
+  - [The Apprentice's Companion, Book the First](../items/books/the-apprentices-companion-book-the-first.md)
+  - [The Apprentice's Companion, Book the Fourth](../items/books/the-apprentices-companion-book-the-fourth.md)
+  - [The Apprentice's Companion, Book the Second](../items/books/the-apprentices-companion-book-the-second.md)
+  - [The Apprentice's Companion, Book the Third](../items/books/the-apprentices-companion-book-the-third.md)
+  - [The Bhaalspawn Saga: Part I](../items/books/the-bhaalspawn-saga-part-i.md)
+  - [The Bhaalspawn Saga: Part II](../items/books/the-bhaalspawn-saga-part-ii.md)
+  - [The Blood War](../items/books/the-blood-war.md)
+  - [The Butler's Cane Has A Knob On The End](../items/books/the-butlers-cane-has-a-knob-on-the-end.md)
+  - [The Curse of the Vampyr](../items/books/the-curse-of-the-vampyr.md)
+  - [The Demonic Crisis](../items/books/the-demonic-crisis.md)
+  - [The Devil You Know: An Autobiography](../items/books/the-devil-you-know-an-autobiography.md)
+  - [The Dukes of Baldur's Gate](../items/books/the-dukes-of-baldurs-gate.md)
+  - [The Egg-Duty Clan-Call](../items/books/the-egg-duty-clan-call.md)
+  - [The Elf Song](../items/books/the-elf-song.md)
+  - [The Enigmatic Art of Hemomancy](../items/books/the-enigmatic-art-of-hemomancy.md)
+  - [The Forgotten Forest](../items/books/the-forgotten-forest.md)
+  - [The Gate's Pub Crawl Guide](../items/books/the-gates-pub-crawl-guide.md)
+  - [The Genesis of Selûne and Shar](../items/books/the-genesis-of-selune-and-shar.md)
+  - [The Guild: Hidden Rulers of Baldur's Gate](../items/books/the-guild-hidden-rulers-of-baldurs-gate.md)
+  - [The Hells Unleashed](../items/books/the-hells-unleashed.md)
+  - [The Hound and the Hand](../items/books/the-hound-and-the-hand.md)
+  - [The Hunter's Piercing Gaze](../items/books/the-hunters-piercing-gaze.md)
+  - [The Illustrated Adventures of Balduran](../items/books/the-illustrated-adventures-of-balduran.md)
+  - [The Landed Families of Tethyr](../items/books/the-landed-families-of-tethyr.md)
+  - [The Legend of Ansur](../items/books/the-legend-of-ansur.md)
+  - [The Lords of Madness, Vol 4: Yeenoghu](../items/books/the-lords-of-madness-vol-4-yeenoghu.md)
+  - [The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis](../items/books/the-mortal-view-eyewitness-accounts-of-the-bhaalspawn-crisis.md)
+  - [The Mountain Is You](../items/books/the-mountain-is-you.md)
+  - [The Needled Book](../items/books/the-needled-book.md)
+  - [The One that Got A Thay](../items/books/the-one-that-got-a-thay.md)
+  - [The Pronunciation of Common for Monstrous Species: A Guide for Pedagogues](../items/books/the-pronunciation-of-common-for-monstrous-species-a-guide-for-pedagogues.md)
+  - [The Purged Palate, Midwinter Edition](../items/books/the-purged-palate-midwinter-edition.md)
+  - [The Quarta Sune](../items/books/the-quarta-sune.md)
+  - [The Roads to Darkness](../items/books/the-roads-to-darkness.md)
+  - [The Rumour of Reithwin](../items/books/the-rumour-of-reithwin.md)
+  - [The Screed of the Willing](../items/books/the-screed-of-the-willing.md)
+  - [The Shadow Weave](../items/books/the-shadow-weave.md)
+  - [The Soul Forger](../items/books/the-soul-forger.md)
+  - [The Stone Lord: A New Threat](../items/books/the-stone-lord-a-new-threat.md)
+  - [The Surprising Habits of Kara-Turian Warlords](../items/books/the-surprising-habits-of-kara-turian-warlords.md)
+  - [The Tharchiate Codex](../items/books/the-tharchiate-codex.md)
+  - [The Triad for Children](../items/books/the-triad-for-children.md)
+  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 1](../items/books/the-true-and-impossible-adventures-of-tenebrux-morrow-vol-1.md)
+  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 2](../items/books/the-true-and-impossible-adventures-of-tenebrux-morrow-vol-2.md)
+  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 3](../items/books/the-true-and-impossible-adventures-of-tenebrux-morrow-vol-3.md)
+  - [The True and Impossible Adventures of Tenebrux Morrow, Vol. 4](../items/books/the-true-and-impossible-adventures-of-tenebrux-morrow-vol-4.md)
+  - [The War between Selûne and Shar](../items/books/the-war-between-selune-and-shar.md)
+  - [The Warrior of Love](../items/books/the-warrior-of-love.md)
+  - [The Watch and the Steel Watch](../items/books/the-watch-and-the-steel-watch.md)
+  - [The Way of the Wanderer](../items/books/the-way-of-the-wanderer.md)
+  - [The Well-Tended Garden](../items/books/the-well-tended-garden.md)
+  - [Threadbare Book](../items/books/threadbare-book.md)
+  - [Traveller's Guide to the Sword Coast Vol IX: Inns and Guesthouses](../items/books/travellers-guide-to-the-sword-coast-vol-ix-inns-and-guesthouses.md)
+  - [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](../items/books/travellers-guide-to-the-sword-coast-vol-iv-the-risen-road.md)
+  - [Traveller's Guide to the Sword Coast Vol. VIII: The Outer City](../items/books/travellers-guide-to-the-sword-coast-vol-viii-the-outer-city.md)
+  - [Tymora, Lady Luck](../items/books/tymora-lady-luck.md)
+  - [Urban Exploration - The Undercity!](../items/books/urban-exploration-the-undercity.md)
+  - [Valarken's Failed Coup](../items/books/valarkens-failed-coup.md)
+  - [Vault Pass Ledger](../items/books/vault-pass-ledger.md)
+  - [Vault Visitor Log](../items/books/vault-visitor-log.md)
+  - [Veronica Hamperclips and her Adventures Beyond The Washbasin](../items/books/veronica-hamperclips-and-her-adventures-beyond-the-washbasin.md)
+  - [Veterinary Log](../items/books/veterinary-log.md)
+  - [Wall of the Faithless](../items/books/wall-of-the-faithless.md)
+  - [Waukeen's Guide to Commerce](../items/books/waukeens-guide-to-commerce.md)
+  - [Waukeen's Imprisonment](../items/books/waukeens-imprisonment.md)
+  - [What Abides Below](../items/books/what-abides-below.md)
+  - [When Love Fumbles](../items/books/when-love-fumbles.md)
+  - [Whipping Up Booms](../items/books/whipping-up-booms.md)
+  - [Ye Follye of Karsus](../items/books/ye-follye-of-karsus.md)
+  - [Yoshimo is Willing](../items/books/yoshimo-is-willing.md)
+  - [You've Got Friends in the Guild](../items/books/youve-got-friends-in-the-guild.md)
 
-- **unkown**: [Crumbling File](https://bg3.wiki/wiki/Crumbling_File)
+- **unkown**: [Crumbling File](../items/books/crumbling-file.md)
 
 ## V
 
-- **Valeria**: [Mastodonian Memoirs, Vol. 1, Investigator Valeria](https://bg3.wiki/wiki/Mastodonian_Memoirs,_Vol._1,_Investigator_Valeria)
+- **Valeria**: [Mastodonian Memoirs, Vol. 1, Investigator Valeria](../items/books/mastodonian-memoirs-vol-1-investigator-valeria.md)
 
 - **Valmorba**
-  - [Flower Preservation Notes](https://bg3.wiki/wiki/Flower_Preservation_Notes)
-  - [Gravekeeper's Journal](https://bg3.wiki/wiki/Gravekeeper%27s_Journal)
-  - [Records of the Deceased](https://bg3.wiki/wiki/Records_of_the_Deceased)
-  - [Valmorba's Notebook](https://bg3.wiki/wiki/Valmorba%27s_Notebook)
+  - [Flower Preservation Notes](../items/books/flower-preservation-notes.md)
+  - [Gravekeeper's Journal](../items/books/gravekeepers-journal.md)
+  - [Records of the Deceased](../items/books/records-of-the-deceased.md)
+  - [Valmorba's Notebook](../items/books/valmorbas-notebook.md)
 
-- **Valros**: [The Superior Durability of Hardwood](https://bg3.wiki/wiki/The_Superior_Durability_of_Hardwood)
+- **Valros**: [The Superior Durability of Hardwood](../items/books/the-superior-durability-of-hardwood.md)
 
-- **Verzen Wranlock**: [Investigation Notes](https://bg3.wiki/wiki/Investigation_Notes)
+- **Verzen Wranlock**: [Investigation Notes](../items/books/investigation-notes.md)
 
 - **Viconia DeVir**
-  - [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High)
-  - [Security Guidelines](https://bg3.wiki/wiki/Security_Guidelines)
+  - [No Price Too High](../items/books/no-price-too-high.md)
+  - [Security Guidelines](../items/books/security-guidelines.md)
 
-- **Violet**: [Violet's Diary](https://bg3.wiki/wiki/Violet%27s_Diary)
+- **Violet**: [Violet's Diary](../items/books/violets-diary.md)
 
 - **Volo**
-  - [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host)
-  - [Volo's Complete Guide to the Behaviour of Nymphs](https://bg3.wiki/wiki/Volo%27s_Complete_Guide_to_the_Behaviour_of_Nymphs)
-  - [Volo's Guide to Baldur's Gate](https://bg3.wiki/wiki/Volo%27s_Guide_to_Baldur%27s_Gate)
-  - [Volo's Guide to Baldur's Gate (Signed)](https://bg3.wiki/wiki/Volo%27s_Guide_to_Baldur%27s_Gate_(Signed))
-  - [Volo's Guide to Spirits and Spectres](https://bg3.wiki/wiki/Volo%27s_Guide_to_Spirits_and_Spectres)
+  - [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md)
+  - [Volo's Complete Guide to the Behaviour of Nymphs](../items/books/volos-complete-guide-to-the-behaviour-of-nymphs.md)
+  - [Volo's Guide to Baldur's Gate](../items/books/volos-guide-to-baldurs-gate.md)
+  - [Volo's Guide to Baldur's Gate (Signed)](../items/books/volos-guide-to-baldurs-gate-signed.md)
+  - [Volo's Guide to Spirits and Spectres](../items/books/volos-guide-to-spirits-and-spectres.md)
 
 ## W
 
-- **Wisteria Jannath**: [Perfumed Days, Passionate Nights](https://bg3.wiki/wiki/Perfumed_Days,_Passionate_Nights)
+- **Wisteria Jannath**: [Perfumed Days, Passionate Nights](../items/books/perfumed-days-passionate-nights.md)
 
-- **Withers**: [The Book of Willing Souls](https://bg3.wiki/wiki/The_Book_of_Willing_Souls)
+- **Withers**: [The Book of Willing Souls](../items/books/the-book-of-willing-souls.md)
 
-- **Wulbren Bongle**: [Spattered Diary](https://bg3.wiki/wiki/Spattered_Diary)
+- **Wulbren Bongle**: [Spattered Diary](../items/books/spattered-diary.md)
 
 ## X
 
@@ -999,24 +999,24 @@ Other forms of written material can be found at:
 
 ## Y
 
-- **Yafeu**: [A Little Djinni Ditty](https://bg3.wiki/wiki/A_Little_Djinni_Ditty)
+- **Yafeu**: [A Little Djinni Ditty](../items/books/a-little-djinni-ditty.md)
 
 - **Yanthus**
-  - [Baldur's Gate Temple Of Bhaal](https://bg3.wiki/wiki/Baldur%27s_Gate_Temple_Of_Bhaal)
-  - [Studies of the Elder Brains](https://bg3.wiki/wiki/Studies_of_the_Elder_Brains)
+  - [Baldur's Gate Temple Of Bhaal](../items/books/baldurs-gate-temple-of-bhaal.md)
+  - [Studies of the Elder Brains](../items/books/studies-of-the-elder-brains.md)
 
-- **Yoonce**: [Rives' Failures as a Banite](https://bg3.wiki/wiki/Rives%27_Failures_as_a_Banite)
+- **Yoonce**: [Rives' Failures as a Banite](../items/books/rives-failures-as-a-banite.md)
 
 ## Z
 
 - **Z'rell**
-  - [Beheading the Bitterroots](https://bg3.wiki/wiki/Beheading_the_Bitterroots)
-  - [Recruiting Gnolls](https://bg3.wiki/wiki/Recruiting_Gnolls)
+  - [Beheading the Bitterroots](../items/books/beheading-the-bitterroots.md)
+  - [Recruiting Gnolls](../items/books/recruiting-gnolls.md)
 
 - **Zanner Toobin**
-  - [Gondian Automaton Conversion](https://bg3.wiki/wiki/Gondian_Automaton_Conversion)
-  - [Property of Zanner Toobin](https://bg3.wiki/wiki/Property_of_Zanner_Toobin)
+  - [Gondian Automaton Conversion](../items/books/gondian-automaton-conversion.md)
+  - [Property of Zanner Toobin](../items/books/property-of-zanner-toobin.md)
 
-- **Zeinzifel**: [Balduran the Sailor](https://bg3.wiki/wiki/Balduran_the_Sailor)
+- **Zeinzifel**: [Balduran the Sailor](../items/books/balduran-the-sailor.md)
 
 *Return to Top*

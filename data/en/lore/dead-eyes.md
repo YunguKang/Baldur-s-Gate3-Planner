@@ -13,25 +13,25 @@ wiki_categories:
 
 # Dead Eyes
 
-The **Dead Eyes** are a group of mercenaries who reside in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+The **Dead Eyes** are a group of mercenaries who reside in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-The Dead Eyes are only encountered in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) if the party does not complete [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina) during [Act One](https://bg3.wiki/wiki/Act_One). As a result, Mayrina does not establish the [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group), and the Dead Eyes take their place instead.
+The Dead Eyes are only encountered in [Old Garlow's Place](../locations/old-garlows-place.md) if the party does not complete [Save Mayrina](../quests/save-mayrina.md) during [Act One](../quests/acts/act-one.md). As a result, Mayrina does not establish the [Anti-Hag Support Group](anti-hag-support-group.md), and the Dead Eyes take their place instead.
 
 ## Members
 
-- [Aideen Ni Chuirc](https://bg3.wiki/wiki/Aideen_Ni_Chuirc) - leader
-- [Hiero Lue](https://bg3.wiki/wiki/Hiero_Lue)
-- [Inku Neza](https://bg3.wiki/wiki/Inku_Neza)
-- [Jivin Mizzrym](https://bg3.wiki/wiki/Jivin_Mizzrym)
-- [Maggie Ni Chuirc](https://bg3.wiki/wiki/Maggie_Ni_Chuirc)
-- [Ulumpha](https://bg3.wiki/wiki/Ulumpha)
+- [Aideen Ni Chuirc](../creatures/aideen-ni-chuirc.md) - leader
+- [Hiero Lue](../creatures/hiero-lue.md)
+- [Inku Neza](../creatures/inku-neza.md)
+- [Jivin Mizzrym](../creatures/jivin-mizzrym.md)
+- [Maggie Ni Chuirc](../creatures/maggie-ni-chuirc.md)
+- [Ulumpha](../creatures/ulumpha.md)
 
 ## Related literature
 
-- [Bloodied Journal](https://bg3.wiki/wiki/Bloodied_Journal)
-- [Hastily-Written Note (Dead Eyes)](https://bg3.wiki/wiki/Hastily-Written_Note_(Dead_Eyes))
-- [Pristine Letter](https://bg3.wiki/wiki/Pristine_Letter)
+- [Bloodied Journal](../items/books/bloodied-journal.md)
+- [Hastily-Written Note (Dead Eyes)](../items/books/hastily-written-note-dead-eyes.md)
+- [Pristine Letter](../items/books/pristine-letter.md)

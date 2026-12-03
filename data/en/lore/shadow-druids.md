@@ -13,32 +13,32 @@ wiki_categories:
 
 # Shadow Druids
 
-The **Shadow Druids** are an isolationist faction of [Druids](https://bg3.wiki/wiki/Druid) operating out of [Cloakwood](https://forgottenrealms.fandom.com/wiki/Cloakwood), a forest south of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+The **Shadow Druids** are an isolationist faction of [Druids](../classes/druid.md) operating out of [Cloakwood](https://forgottenrealms.fandom.com/wiki/Cloakwood), a forest south of [Baldur's Gate](../locations/baldurs-gate.md).
 
 |  | “ | Balance is a myth. Where any clan treads, nature struggles. Unity is a fiction. Men of mere flesh seek only to tame beast and raze flora. We are the thunder, and we are the rain. We shatter mankind, and grow new life in its place. | „ |
 |---|---|---|---|
-|  |  | — **[Faldorn's Canticle: The Shadow Druids' Doctrine](https://bg3.wiki/wiki/Faldorn%27s_Canticle:_The_Shadow_Druids%27_Doctrine)** |  |
+|  |  | — **[Faldorn's Canticle: The Shadow Druids' Doctrine](../items/books/faldorns-canticle-the-shadow-druids-doctrine.md)** |  |
 
 ## Members
 
-- [Kagha](https://bg3.wiki/wiki/Kagha) - Potentially
-- [Loic](https://bg3.wiki/wiki/Loic) - Potentially
-- [Marcoryl](https://bg3.wiki/wiki/Marcoryl) - Potentially
-- [Olodan](https://bg3.wiki/wiki/Olodan)
-- [Pinta](https://bg3.wiki/wiki/Pinta)
-- [Wren](https://bg3.wiki/wiki/Wren)
+- [Kagha](../creatures/kagha.md) - Potentially
+- [Loic](../creatures/loic.md) - Potentially
+- [Marcoryl](../creatures/marcoryl.md) - Potentially
+- [Olodan](../creatures/olodan.md)
+- [Pinta](../creatures/pinta.md)
+- [Wren](../creatures/wren.md)
 - [Archdruid Aelis](https://forgottenrealms.fandom.com/wiki/Aelis)[1]
 
 ## Related literature
 
-- [Faldorn's Canticle: The Shadow Druids' Doctrine](https://bg3.wiki/wiki/Faldorn%27s_Canticle:_The_Shadow_Druids%27_Doctrine)
-- [Letter to Kagha](https://bg3.wiki/wiki/Letter_to_Kagha)
-- [Secret Societies of the Sword Coast: Exposed](https://bg3.wiki/wiki/Secret_Societies_of_the_Sword_Coast:_Exposed)
-- [Taking the Groves Off the Table](https://bg3.wiki/wiki/Taking_the_Groves_Off_the_Table)
+- [Faldorn's Canticle: The Shadow Druids' Doctrine](../items/books/faldorns-canticle-the-shadow-druids-doctrine.md)
+- [Letter to Kagha](../items/books/letter-to-kagha.md)
+- [Secret Societies of the Sword Coast: Exposed](../items/books/secret-societies-of-the-sword-coast-exposed.md)
+- [Taking the Groves Off the Table](../items/books/taking-the-groves-off-the-table.md)
 
 ## Related quests
 
-- [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha)
+- [Investigate Kagha](../quests/investigate-kagha.md)
 
 ## Notes and references
 

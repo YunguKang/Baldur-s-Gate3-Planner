@@ -17,11 +17,11 @@ The **Weave** is a way through which raw magic can be accessed and used by caste
 
 | “ | What is the Weave? It is an essential element of the universe. It runs through everything in unseen threads. It is what makes magic possible. | „ |
 |---|---|---|
-|  | — **[Magic of the Weave - An Introduction](https://bg3.wiki/wiki/Magic_of_the_Weave_-_An_Introduction)** |  |
+|  | — **[Magic of the Weave - An Introduction](../items/books/magic-of-the-weave-an-introduction.md)** |  |
 
 ## Overview
 
-The Weave is overseen and embodied by [Mystra](https://bg3.wiki/wiki/Mystra) and her predecessors.
+The Weave is overseen and embodied by [Mystra](../creatures/mystra.md) and her predecessors.
 
 ## Related items
 

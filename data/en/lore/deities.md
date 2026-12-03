@@ -17,7 +17,7 @@ In Forgotten Realms, deities are worshiped by almost everyone, from regular char
 
 > “ There's more than one?! Shit. „
 
-— [Naaber](https://bg3.wiki/wiki/Naaber), discovering polytheism
+— [Naaber](../creatures/naaber.md), discovering polytheism
 
 ## Overview
 
@@ -25,7 +25,7 @@ In Forgotten Realms, deities are worshiped by almost everyone, from regular char
 
 — [Ketheric Thorm](../creatures/ketheric-thorm.md), on his disillusionment with the gods
 
-Deity choice can impact [cleric](../classes/cleric.md) dialogue options. Shar has the most unique interactions, though she cannot be selected by a custom player character. Deities with many unique interactions, who can be selected by any player character, include Mystra – mainly from interactions with [Gale](https://bg3.wiki/wiki/Gale) when romancing him; and Selûne – partly from interactions with [Shadowheart](../creatures/shadowheart.md) and her companion quest.
+Deity choice can impact [cleric](../classes/cleric.md) dialogue options. Shar has the most unique interactions, though she cannot be selected by a custom player character. Deities with many unique interactions, who can be selected by any player character, include Mystra – mainly from interactions with [Gale](../creatures/gale.md) when romancing him; and Selûne – partly from interactions with [Shadowheart](../creatures/shadowheart.md) and her companion quest.
 
 Although the option for [paladins](../classes/paladin.md) to select a deity was removed in the final release of the game, dialogue options for this still exist, although they are tagged to only be available to Paladins with specific deities. These dialogue options can still be accessed by multiclassed characters who have levels in both Paladin and Cleric and also select the appropriate deity upon leveling up with their first Cleric level.
 
@@ -43,7 +43,7 @@ The dragon god of justice, lawful good, Associated domain(s): [Life](../classes/
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Bane (deity)](https://bg3.wiki/wiki/Bane_(deity))
+> Main article: [Bane (deity)](../creatures/bane-deity.md)
 
 The god of tyranny, terror and hate, lawful evil. Associated domain(s): Order, [War](../classes/subclasses/war-domain.md).
 
@@ -57,7 +57,7 @@ Cannot be selected by player character [Clerics](../classes/cleric.md).
 
 The god of murder, neutral evil. Associated domain(s): [Death](../classes/subclasses/death-domain.md).
 
-[Bhaal](https://forgottenrealms.fandom.com/wiki/Bhaal) is the notorious god of murder, reborn after each of his descendants were viciously slain. He has a tenuous alliance with Myrkul and Bane, the three having attained divinity in a bargain with [Jergal](https://bg3.wiki/wiki/Jergal).
+[Bhaal](https://forgottenrealms.fandom.com/wiki/Bhaal) is the notorious god of murder, reborn after each of his descendants were viciously slain. He has a tenuous alliance with Myrkul and Bane, the three having attained divinity in a bargain with [Jergal](../creatures/jergal.md).
 
 ## Corellon Larethian
 
@@ -127,15 +127,15 @@ The [Crying God](https://forgottenrealms.fandom.com/wiki/Ilmater) protects the o
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Jergal](https://bg3.wiki/wiki/Jergal)
+> Main article: [Jergal](../creatures/jergal.md)
 
 The [Final Scribe](https://forgottenrealms.fandom.com/wiki/Jergal), formerly Lord of Bones, Judge of the Damned. Lawful neutral. Associated domain(s): [Death](../classes/subclasses/death-domain.md), [Knowledge](../classes/subclasses/knowledge-domain.md).
 
-The original god of death before he willingly ceded his position to [Bhaal](../creatures/bhaal.md), [Bane](https://bg3.wiki/wiki/Bane_(deity)), and [Myrkul](https://bg3.wiki/wiki/Myrkul) who usurped some of his portfolios. After stepping down he became the seneschal of first Myrkul, then Cyric (after Myrkul perished during the Times of Troubles), and eventually [Kelemvor](deities.md) (after Cyric was overthrown by [Mystra](../creatures/mystra.md) and Kelemvor).
+The original god of death before he willingly ceded his position to [Bhaal](../creatures/bhaal.md), [Bane](../creatures/bane-deity.md), and [Myrkul](../creatures/myrkul.md) who usurped some of his portfolios. After stepping down he became the seneschal of first Myrkul, then Cyric (after Myrkul perished during the Times of Troubles), and eventually [Kelemvor](deities.md) (after Cyric was overthrown by [Mystra](../creatures/mystra.md) and Kelemvor).
 
 Caring for little besides an orderly accounting of the fate of the world, Jergal became known as the Final Scribe who kept the records of the ultimate fate of all the dead.
 
-It is implied that [Withers](../creatures/withers.md) is [Jergal](https://bg3.wiki/wiki/Jergal) and he is being implored by Helm to aid the party against [The Absolute](../unsorted/absolute.md).
+It is implied that [Withers](../creatures/withers.md) is [Jergal](../creatures/jergal.md) and he is being implored by Helm to aid the party against [The Absolute](../unsorted/absolute.md).
 
 ## Kelemvor
 
@@ -191,7 +191,7 @@ Cannot be selected by player character [Clerics](../classes/cleric.md).
 
 [Maglubiyet](https://forgottenrealms.fandom.com/wiki/Maglubiyet) is the god of the goblins, lawful evil. Associated domain(s): Order, [War](../classes/subclasses/war-domain.md).
 
-Sidelined by [the Cult of the Absolute](../unsorted/absolute.md) in the Sword Coast, Maglubiyet is mentioned by exactly two characters in the [first act of the game](../quests/acts/act-one.md); these are [Volo](../creatures/volo.md), who notes the Goblins' abandonment of their "primitive god", and [Brakkal](https://bg3.wiki/wiki/Brakkal), a single faithful goblin held in a cage in the [Shattered Sanctum](../locations/shattered-sanctum.md). Little of him is described, except that he is "a real god".
+Sidelined by [the Cult of the Absolute](../unsorted/absolute.md) in the Sword Coast, Maglubiyet is mentioned by exactly two characters in the [first act of the game](../quests/acts/act-one.md); these are [Volo](../creatures/volo.md), who notes the Goblins' abandonment of their "primitive god", and [Brakkal](../creatures/brakkal.md), a single faithful goblin held in a cage in the [Shattered Sanctum](../locations/shattered-sanctum.md). Little of him is described, except that he is "a real god".
 
 ## Mielikki
 
@@ -203,7 +203,7 @@ The goddess of forests, neutral good. Associated domain(s): [Nature](../classes/
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Milil](https://bg3.wiki/wiki/Milil)
+> Main article: [Milil](../creatures/milil.md)
 
 The lesser deity of song and creativity, neutral good. Associated domain(s): [Light](../classes/subclasses/light-domain.md).
 
@@ -219,7 +219,7 @@ The [All-Hammer](https://forgottenrealms.fandom.com/wiki/Moradin) is a dwarven g
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Myrkul](https://bg3.wiki/wiki/Myrkul)
+> Main article: [Myrkul](../creatures/myrkul.md)
 
 The god of death and decay, neutral evil. Associated domain(s): [Death](../classes/subclasses/death-domain.md).
 
@@ -261,7 +261,7 @@ As the greater deity of darkness, [Shar](https://forgottenrealms.fandom.com/wiki
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Silvanus](https://bg3.wiki/wiki/Silvanus)
+> Main article: [Silvanus](../creatures/silvanus.md)
 
 The god of nature and wilderness, neutral. Associated domain(s): [Nature](../classes/subclasses/nature-domain.md).
 
@@ -283,7 +283,7 @@ The god of war, neutral. Associated domain(s): [War](../classes/subclasses/war-d
 
 The dragon goddess of greed, lawful evil and chaotic evil. Associated domain(s): [Death](../classes/subclasses/death-domain.md)[1], [Trickery](../classes/subclasses/trickery-domain.md).
 
-[Tiamat](https://forgottenrealms.fandom.com/wiki/Tiamat) the Many-Mawed is a roiling mass of avarice and hate currently trapped within the Nine Hells. The dragon god of greed eternally plots her escape, as do her many fanatics in the world of [Toril](https://bg3.wiki/wiki/Toril).
+[Tiamat](https://forgottenrealms.fandom.com/wiki/Tiamat) the Many-Mawed is a roiling mass of avarice and hate currently trapped within the Nine Hells. The dragon god of greed eternally plots her escape, as do her many fanatics in the world of [Toril](../locations/toril.md).
 
 ## Tymora
 
@@ -303,7 +303,7 @@ The [Blind God](https://forgottenrealms.fandom.com/wiki/Tyr) rules over law and 
 
 Cannot be selected by player character [Clerics](../classes/cleric.md).
 
-> Main article: [Umberlee](https://bg3.wiki/wiki/Umberlee)
+> Main article: [Umberlee](../creatures/umberlee.md)
 
 The [Bitch Queen](https://forgottenrealms.fandom.com/wiki/Umberlee), Umberlee, is the sea goddess, chaotic evil. Associated domain(s): [Tempest](../classes/subclasses/tempest-domain.md).
 
@@ -323,13 +323,13 @@ Cannot be selected by player character [Clerics](../classes/cleric.md).
 
 Formerly a lesser deity of wealth and trade, Waukeen disappeared during the Time of Troubles. Associated domain(s): [Knowledge](../classes/subclasses/knowledge-domain.md), [Trickery](../classes/subclasses/trickery-domain.md).
 
-Although not available as a patron deity, [Waukeen](https://forgottenrealms.fandom.com/wiki/Waukeen) is mentioned by several books and characters in-game. [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) is also named after her.
+Although not available as a patron deity, [Waukeen](https://forgottenrealms.fandom.com/wiki/Waukeen) is mentioned by several books and characters in-game. [Waukeen's Rest](../locations/waukeens-rest.md) is also named after her.
 
 ## Yondalla
 
 The halfling goddess of fertility and protection. Lawful good. Associated domain(s): [Life](../classes/subclasses/life-domain.md), Twilight.
 
-As the [Matriarch Protector and Sovereign Creator of the Halfling species](https://bg3.wiki/wiki/Mother_of_Halflings), [Yondalla](https://forgottenrealms.fandom.com/wiki/Yondalla) is known for her kindness and open mind, encouraging her followers to protect the home, hearth, and nature.
+As the [Matriarch Protector and Sovereign Creator of the Halfling species](../items/books/mother-of-halflings.md), [Yondalla](https://forgottenrealms.fandom.com/wiki/Yondalla) is known for her kindness and open mind, encouraging her followers to protect the home, hearth, and nature.
 
 ## Quotes
 
@@ -340,4 +340,4 @@ As the [Matriarch Protector and Sovereign Creator of the Halfling species](https
 ## References
 
 1. ↑ See: Baldur's Gate: Descent into Avernus, p. 110-111
-2. ↑ According to established Forgotten Realms lore, Tymora is good aligned. However, at the [Statue of the Gods](https://bg3.wiki/wiki/Statue_of_the_Gods) she is listed under the neutral gods, and her in-game symbol (see Gallery) is colored accordingly as well.
+2. ↑ According to established Forgotten Realms lore, Tymora is good aligned. However, at the [Statue of the Gods](../world/statue-of-the-gods.md) she is listed under the neutral gods, and her in-game symbol (see Gallery) is colored accordingly as well.

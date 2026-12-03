@@ -31,7 +31,7 @@ words and phrases that appear in the game.
 
 - **Chk**: Tsk (Interjection)[8]
 - **Ch'k'l ghaik Vlaakith m' zath'ak**: Mind flayer - abomination to Vlaakith[9]
-- **Ch'mar, zal'a Vlaakith**: [Vlaakith's](https://bg3.wiki/wiki/Vlaakith) will above all[10]
+- **Ch'mar, zal'a Vlaakith**: [Vlaakith's](../creatures/vlaakith.md) will above all[10]
 - **Ch'r'ai**: Inquisitor[11]
 - **chraith**: Enemy[12]
 - **chraith'kan zharn**
@@ -47,12 +47,12 @@ words and phrases that appear in the game.
 
 - **gh'ath**: Ship or nautiloid
 - **gha'g shkath zai**: For the honour of[16][17][18]
-- **ghaik**: A [mind flayer](https://bg3.wiki/wiki/Mind_flayer)[19]
+- **ghaik**: A [mind flayer](../races/mind-flayer.md)[19]
 - **ghustil**: Healer
 - **gish**: A military title, a warrior who mixes martial combat with arcane magic, literally translates to "skilled"[20]
 - **Gith'ka tavki krash'ht**: Gith's light guides us[17]
 - **Gith'ka tavkim har'ak**: Gith's blessing upon you[21]
-- **githzerai**: Those who spurn Gith; a [separate culture](https://bg3.wiki/wiki/Githzerai) split from the Githyanki long ago due to philosophical differences
+- **githzerai**: Those who spurn Gith; a [separate culture](../races/githzerai.md) split from the Githyanki long ago due to philosophical differences
 - **g'lathk**: Lowest social class, social caste responsible for farming and labour, tasked with channeling their psionic abilities to induce growth on the Astral Plane
 - **g'lyck**: Githyanki version of a sigh (Interjection)[6]
 
@@ -102,7 +102,7 @@ words and phrases that appear in the game.
 
 - **Mha stil'na forjun inyeri**: May the Comet blaze my path forward [39]
 - **mla'ghir**: Liberator
-- **mlar**: A Gith term for crafter or artisan, they're able to use their psionics to replicate the effects of some spells, including [Wall of Stone](https://bg3.wiki/wiki/Wall_of_Stone)
+- **mlar**: A Gith term for crafter or artisan, they're able to use their psionics to replicate the effects of some spells, including [Wall of Stone](../spells/level-5/wall-of-stone.md)
 
 ### O
 
@@ -119,7 +119,7 @@ words and phrases that appear in the game.
 
 ### S
 
-- **Sarevok'cha tsk'in'va**: [Sarevok](https://bg3.wiki/wiki/Sarevok) can eat shit[43]
+- **Sarevok'cha tsk'in'va**: [Sarevok](../creatures/sarevok-anchev.md) can eat shit[43]
 - **sarth**: Sergeant[20] in charge of ten men[44]
 - **sa'varsh**
   - Teacher
@@ -173,7 +173,7 @@ words and phrases that appear in the game.
 ### Z
 
 - **Zai, zai, zai**: Battle cry of sorts, used to hype oneself up[61][62]
-- **[zaith'isk](https://bg3.wiki/wiki/Zaith%27isk)**: Purifier, or more specifically, a device used to remove mind flayer parasites from infected Gith
+- **[zaith'isk](../world/zaithisk.md)**: Purifier, or more specifically, a device used to remove mind flayer parasites from infected Gith
 - **zech**: Wait (imperative)[23]
 - **zhak vo'n'ash duj**: Source of my bruises, term of affection
 - **zhak vo'n'fynh duj**: Source of my joy
@@ -221,7 +221,7 @@ words and phrases that appear in the game.
 39. ↑ CAMP_Laezel_WRD_AfterVlaakithVisit
 40. ↑ PB_Laezel_Astarion_MasonsGuild
 41. ↑ HAG_Hag_AD_ControlledByMask
-42. ↑ [Letter from Voss](https://bg3.wiki/wiki/Letter_from_Voss)
+42. ↑ [Letter from Voss](../items/other/letter-from-voss.md)
 43. ↑ It is unclear which parts of the phrase have which functions. "Sarevok" is obvious. tsk'in'va is particularly interesting as tsk'va on its own means "shit" making 'in' an infix, presumably a verb equivalent to either "eat," the auxiliary "can," or a compound of both (in which case 'cha modifies only Sarevok as some form of declension or simple derision of the subject). The suffix 'cha bears resemblance to k'chakhi meaning idiot, lending some credence to the notion that it modifies Sarevok to convey a negative opinion of him. Unfortunately the only other example of the k' prefix is in Crèche K'liir and there are no other examples of the suffix khi, leaving little clue to what role 'cha plays in k'chakhi, or if it is even an independent morpheme in the first place.
 44. ↑ SCL_GithCreche_GithExplorer_Dead
 45. ↑ CRE_CrecheGuard05

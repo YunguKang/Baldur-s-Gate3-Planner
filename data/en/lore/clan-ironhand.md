@@ -13,51 +13,51 @@ wiki_categories:
 
 # Clan Ironhand
 
-**Clan Ironhand** is a faction of [Deep Gnomes](https://bg3.wiki/wiki/Gnome) from the [Underdark](https://bg3.wiki/wiki/Underdark). They follow the god **Gaerdal Ironhand**, a lawful good deity in the gnome pantheon, patron of warriors and protectors of gnomish communities.
+**Clan Ironhand** is a faction of [Deep Gnomes](../races/gnome.md) from the [Underdark](../locations/underdark.md). They follow the god **Gaerdal Ironhand**, a lawful good deity in the gnome pantheon, patron of warriors and protectors of gnomish communities.
 
 ## Background
 
-Clan Ironhand once assisted [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) and were consequently exiled from [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Their clan is known for its [Runepowder](https://bg3.wiki/wiki/Runepowder), believed to be invented originally by [Gaerdal Ironhand](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand). The method of its creation is currently known only by their leader, [Wulbren](https://bg3.wiki/wiki/Wulbren_Bongle).
+Clan Ironhand once assisted [Sarevok Anchev](../creatures/sarevok-anchev.md) and were consequently exiled from [Baldur's Gate](../locations/baldurs-gate.md). Their clan is known for its [Runepowder](../items/consumables/runepowder.md), believed to be invented originally by [Gaerdal Ironhand](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand). The method of its creation is currently known only by their leader, [Wulbren](../creatures/wulbren-bongle.md).
 
-The Ironhands are working to destroy the [Gondians](https://bg3.wiki/wiki/Gond) and [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) within the city. Wulbren believes that the gondians stole their technology and are allied with [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+The Ironhands are working to destroy the [Gondians](../creatures/gond.md) and [Steel Watchers](../races/steel-watcher.md) within the city. Wulbren believes that the gondians stole their technology and are allied with [Enver Gortash](../creatures/enver-gortash.md).
 
 ## Members
 
-- [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot)
-- [Beldron](https://bg3.wiki/wiki/Beldron)
-- [Brounce](https://bg3.wiki/wiki/Brounce)
-- [Bumpnagel](https://bg3.wiki/wiki/Bumpnagel)
-- [Dulbers Frint](https://bg3.wiki/wiki/Dulbers_Frint)
-- [Fuffi Fuffers](https://bg3.wiki/wiki/Fuffi_Fuffers)
-- [Fulguro](https://bg3.wiki/wiki/Fulguro)
-- [Gipkins Jared](https://bg3.wiki/wiki/Gipkins_Jared)
-- [Hogi Nuners](https://bg3.wiki/wiki/Hogi_Nuners)
-- [Laridda](https://bg3.wiki/wiki/Laridda)
-- [Lunkbug](https://bg3.wiki/wiki/Lunkbug)
-- [Meerna](https://bg3.wiki/wiki/Meerna)
-- [Nickels](https://bg3.wiki/wiki/Nickels)
-- [Nimble](https://bg3.wiki/wiki/Nimble)
-- [Philomeen](https://bg3.wiki/wiki/Philomeen)
-- [Skickpit](https://bg3.wiki/wiki/Skickpit)
-- [Thulla](https://bg3.wiki/wiki/Thulla)
-- [Welso](https://bg3.wiki/wiki/Welso)
-- [Wicky](https://bg3.wiki/wiki/Wicky)
-- [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle)
+- [Barcus Wroot](../creatures/barcus-wroot.md)
+- [Beldron](../creatures/beldron.md)
+- [Brounce](../creatures/brounce.md)
+- [Bumpnagel](../creatures/bumpnagel.md)
+- [Dulbers Frint](../creatures/dulbers-frint.md)
+- [Fuffi Fuffers](../creatures/fuffi-fuffers.md)
+- [Fulguro](../creatures/fulguro.md)
+- [Gipkins Jared](../creatures/gipkins-jared.md)
+- [Hogi Nuners](../creatures/hogi-nuners.md)
+- [Laridda](../creatures/laridda.md)
+- [Lunkbug](../creatures/lunkbug.md)
+- [Meerna](../creatures/meerna.md)
+- [Nickels](../creatures/nickels.md)
+- [Nimble](../creatures/nimble.md)
+- [Philomeen](../creatures/philomeen.md)
+- [Skickpit](../creatures/skickpit.md)
+- [Thulla](../creatures/thulla.md)
+- [Welso](../creatures/welso.md)
+- [Wicky](../creatures/wicky.md)
+- [Wulbren Bongle](../creatures/wulbren-bongle.md)
 
 ## Related literature
 
-- [Ironhand Gnomes: Our Grievances](https://bg3.wiki/wiki/Ironhand_Gnomes:_Our_Grievances)
-- [SPECIAL ORDER](https://bg3.wiki/wiki/SPECIAL_ORDER)
+- [Ironhand Gnomes: Our Grievances](../items/books/ironhand-gnomes-our-grievances.md)
+- [SPECIAL ORDER](../items/books/special-order.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
 - [Find the Explosives](https://bg3.wiki/wiki/Find_the_Explosives)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Rescue Wulbren](../quests/rescue-wulbren.md)
+- [Save the Gondians](../quests/save-the-gondians.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)

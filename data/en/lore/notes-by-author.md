@@ -13,783 +13,783 @@ wiki_categories:
 
 # Notes by Author
 
-A list of [Notes](https://bg3.wiki/wiki/Notes) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) organized by author.
+A list of [Notes](notes.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md) organized by author.
 
 Other forms of written material can be found at:
 
-- [Books](https://bg3.wiki/wiki/Books) - long form written material such as journals, ledgers, and published books
-- [Slates](https://bg3.wiki/wiki/Slates) - readable slates, stone tablets, and other carved material
+- [Books](books.md) - long form written material such as journals, ledgers, and published books
+- [Slates](slates.md) - readable slates, stone tablets, and other carved material
 
 ## A
 
-- **Abigail**: [On the Subject of Gond and Progress](https://bg3.wiki/wiki/On_the_Subject_of_Gond_and_Progress)
+- **Abigail**: [On the Subject of Gond and Progress](../items/books/on-the-subject-of-gond-and-progress.md)
 
-- **Aggamid**: [Crumpled Letter](https://bg3.wiki/wiki/Crumpled_Letter)
+- **Aggamid**: [Crumpled Letter](../items/books/crumpled-letter.md)
 
-- **Aideen Ni Chuirc**: [Pristine Letter](https://bg3.wiki/wiki/Pristine_Letter)
+- **Aideen Ni Chuirc**: [Pristine Letter](../items/books/pristine-letter.md)
 
-- **Alexander Rainforest**: [Record of Ownership](https://bg3.wiki/wiki/Record_of_Ownership)
+- **Alexander Rainforest**: [Record of Ownership](../items/books/record-of-ownership.md)
 
-- **Alfira**: [Letter from Alfira](https://bg3.wiki/wiki/Letter_from_Alfira)
+- **Alfira**: [Letter from Alfira](../items/books/letter-from-alfira.md)
 
-- **Allice Bormul**: [Baron Bormul's Will](https://bg3.wiki/wiki/Baron_Bormul%27s_Will)
+- **Allice Bormul**: [Baron Bormul's Will](../items/books/baron-bormuls-will.md)
 
-- **Aly**: [Aly's Last Wishes](https://bg3.wiki/wiki/Aly%27s_Last_Wishes)
+- **Aly**: [Aly's Last Wishes](../items/books/alys-last-wishes.md)
 
-- **Amanda**: [Handwritten Note](https://bg3.wiki/wiki/Handwritten_Note)
+- **Amanda**: [Handwritten Note](../items/books/handwritten-note.md)
 
 - **Amanita Szarr**
-  - [Flamerule 1477](https://bg3.wiki/wiki/Flamerule_1477)
-  - [Kythorn 1477](https://bg3.wiki/wiki/Kythorn_1477)
-  - [Mirtul 1477](https://bg3.wiki/wiki/Mirtul_1477)
-  - [Tarsakh 1477](https://bg3.wiki/wiki/Tarsakh_1477)
-  - [Vampires before Vellioth](https://bg3.wiki/wiki/Vampires_before_Vellioth)
+  - [Flamerule 1477](../items/books/flamerule-1477.md)
+  - [Kythorn 1477](../items/books/kythorn-1477.md)
+  - [Mirtul 1477](../items/books/mirtul-1477.md)
+  - [Tarsakh 1477](../items/books/tarsakh-1477.md)
+  - [Vampires before Vellioth](../items/books/vampires-before-vellioth.md)
 
-- **Amarith**: [Letter from Amarith](https://bg3.wiki/wiki/Letter_from_Amarith)
+- **Amarith**: [Letter from Amarith](../items/books/letter-from-amarith.md)
 
-- **Amber Layman**: [Posted Scroll](https://bg3.wiki/wiki/Posted_Scroll)
+- **Amber Layman**: [Posted Scroll](../items/books/posted-scroll.md)
 
-- **Ammon Day**: [Appointment Request](https://bg3.wiki/wiki/Appointment_Request)
+- **Ammon Day**: [Appointment Request](../items/books/appointment-request.md)
 
-- **Anna**: [Perfumed Letter](https://bg3.wiki/wiki/Perfumed_Letter)
+- **Anna**: [Perfumed Letter](../items/books/perfumed-letter.md)
 
-- **Anna Lidwin**: [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies)
+- **Anna Lidwin**: [URGENT: Request for Supplies](../items/books/urgent-request-for-supplies.md)
 
 - **Anon**
-  - [A PARDON](https://bg3.wiki/wiki/A_PARDON)
-  - [Seeking help](https://bg3.wiki/wiki/Seeking_help)
+  - [A PARDON](../items/books/a-pardon.md)
+  - [Seeking help](../items/books/seeking-help.md)
 
-- **Anti-Hag Support Group**: [Anti-Hag Support Group Poster](https://bg3.wiki/wiki/Anti-Hag_Support_Group_Poster)
+- **Anti-Hag Support Group**: [Anti-Hag Support Group Poster](../items/books/anti-hag-support-group-poster.md)
 
 - **Antwun Dufay**
-  - [Ballroom Invitation](https://bg3.wiki/wiki/Ballroom_Invitation)
-  - [Szarr Guard Tower Orders](https://bg3.wiki/wiki/Szarr_Guard_Tower_Orders)
-  - [Szarr Palace Servant Etiquette](https://bg3.wiki/wiki/Szarr_Palace_Servant_Etiquette)
+  - [Ballroom Invitation](../items/books/ballroom-invitation.md)
+  - [Szarr Guard Tower Orders](../items/books/szarr-guard-tower-orders.md)
+  - [Szarr Palace Servant Etiquette](../items/books/szarr-palace-servant-etiquette.md)
 
 - **Arabella**
-  - [Letter from Arabella](https://bg3.wiki/wiki/Letter_from_Arabella)
-  - [Letter from Arabella (Camp)](https://bg3.wiki/wiki/Letter_from_Arabella_(Camp))
+  - [Letter from Arabella](../disambiguation/letter-from-arabella.md)
+  - [Letter from Arabella (Camp)](../items/books/letter-from-arabella-camp.md)
 
-- **Araj Oblodra**: [Letter from Araj](https://bg3.wiki/wiki/Letter_from_Araj)
+- **Araj Oblodra**: [Letter from Araj](../items/books/letter-from-araj.md)
 
-- **Archdruid Aelis**: [Letter to Kagha](https://bg3.wiki/wiki/Letter_to_Kagha)
+- **Archdruid Aelis**: [Letter to Kagha](../items/books/letter-to-kagha.md)
 
-- **Archivist**: [Security Breach](https://bg3.wiki/wiki/Security_Breach)
+- **Archivist**: [Security Breach](../items/books/security-breach.md)
 
-- **Ardent Low**: [Notice of Condemnation](https://bg3.wiki/wiki/Notice_of_Condemnation)
+- **Ardent Low**: [Notice of Condemnation](../items/books/notice-of-condemnation.md)
 
 - **Arfur Gregorio**
-  - [Letter to Mamzell Amira (draft)](https://bg3.wiki/wiki/Letter_to_Mamzell_Amira_(draft))
-  - [Teddybears Ready for Collection](https://bg3.wiki/wiki/Teddybears_Ready_for_Collection)
+  - [Letter to Mamzell Amira (draft)](../items/books/letter-to-mamzell-amira-draft.md)
+  - [Teddybears Ready for Collection](../items/books/teddybears-ready-for-collection.md)
 
-- **Arnell Hallowleaf**: [Letter from Arnell Hallowleaf](https://bg3.wiki/wiki/Letter_from_Arnell_Hallowleaf)
+- **Arnell Hallowleaf**: [Letter from Arnell Hallowleaf](../items/books/letter-from-arnell-hallowleaf.md)
 
-- **Art Cullagh**: [Letter from Art](https://bg3.wiki/wiki/Letter_from_Art)
+- **Art Cullagh**: [Letter from Art](../items/books/letter-from-art.md)
 
 - **Auntie Ethel**
-  - [Hag Spy's Note](https://bg3.wiki/wiki/Hag_Spy%27s_Note)
-  - [Hag Spy's Note (Mayrina dead)](https://bg3.wiki/wiki/Hag_Spy%27s_Note_(Mayrina_dead))
-  - [I Can Save Your Child](https://bg3.wiki/wiki/I_Can_Save_Your_Child)
-  - [Letter from Auntie Ethel](https://bg3.wiki/wiki/Letter_from_Auntie_Ethel)
-  - [Letter from Ethel](https://bg3.wiki/wiki/Letter_from_Ethel)
-  - [Loving Note](https://bg3.wiki/wiki/Loving_Note)
-  - [Ransom Note](https://bg3.wiki/wiki/Ransom_Note)
-  - [You Deserve To Feel Beautiful](https://bg3.wiki/wiki/You_Deserve_To_Feel_Beautiful)
+  - [Hag Spy's Note](../items/books/hag-spys-note.md)
+  - [Hag Spy's Note (Mayrina dead)](../items/books/hag-spys-note-mayrina-dead.md)
+  - [I Can Save Your Child](../items/books/i-can-save-your-child.md)
+  - [Letter from Auntie Ethel](../items/books/letter-from-auntie-ethel.md)
+  - [Letter from Ethel](../items/books/letter-from-ethel.md)
+  - [Loving Note](../items/books/loving-note.md)
+  - [Ransom Note](../items/books/ransom-note.md)
+  - [You Deserve To Feel Beautiful](../items/books/you-deserve-to-feel-beautiful.md)
 
-- **Avery Koltz**: [Direct Complaint to Fist Koltz](https://bg3.wiki/wiki/Direct_Complaint_to_Fist_Koltz)
+- **Avery Koltz**: [Direct Complaint to Fist Koltz](../items/books/direct-complaint-to-fist-koltz.md)
 
 - **Avery Sonshal**
-  - [Boom, Bang, Blast: The joy of fireworks](https://bg3.wiki/wiki/Boom,_Bang,_Blast:_The_joy_of_fireworks)
-  - [Scribbled Note (Lower City)](https://bg3.wiki/wiki/Scribbled_Note_(Lower_City))
+  - [Boom, Bang, Blast: The joy of fireworks](../items/books/boom-bang-blast-the-joy-of-fireworks.md)
+  - [Scribbled Note (Lower City)](../items/books/scribbled-note-lower-city.md)
 
-- **Aylin**: [Letter from Dame Aylin](https://bg3.wiki/wiki/Letter_from_Dame_Aylin)
+- **Aylin**: [Letter from Dame Aylin](../items/books/letter-from-dame-aylin.md)
 
 ## B
 
-- **B**: [Scrawled Note](https://bg3.wiki/wiki/Scrawled_Note)
+- **B**: [Scrawled Note](../disambiguation/scrawled-note.md)
 
-- **Baelen Bonecloak**: [Pinned-up Note](https://bg3.wiki/wiki/Pinned-up_Note)
+- **Baelen Bonecloak**: [Pinned-up Note](../items/books/pinned-up-note.md)
 
 - **Bakshi**
-  - [List of Missing Goods](https://bg3.wiki/wiki/List_of_Missing_Goods)
-  - [Note](https://bg3.wiki/wiki/Note)
+  - [List of Missing Goods](../lists/list-of-missing-goods.md)
+  - [Note](../disambiguation/note.md)
 
 - **Balthazar**
-  - [A Little Gift](https://bg3.wiki/wiki/A_Little_Gift)
-  - [Goblins: The Maglubiyet Gambit](https://bg3.wiki/wiki/Goblins:_The_Maglubiyet_Gambit)
-  - [Instructions from B](https://bg3.wiki/wiki/Instructions_from_B)
-  - [Orders from B](https://bg3.wiki/wiki/Orders_from_B)
-  - [Temple Map](https://bg3.wiki/wiki/Temple_Map)
+  - [A Little Gift](../items/books/a-little-gift.md)
+  - [Goblins: The Maglubiyet Gambit](../items/books/goblins-the-maglubiyet-gambit.md)
+  - [Instructions from B](../items/books/instructions-from-b.md)
+  - [Orders from B](../items/books/orders-from-b.md)
+  - [Temple Map](../items/books/temple-map.md)
 
-- **Barcus Wroot**: [Letter from Barcus](https://bg3.wiki/wiki/Letter_from_Barcus)
+- **Barcus Wroot**: [Letter from Barcus](../items/books/letter-from-barcus.md)
 
-- **Barnie Pins**: [Hear My Prayer. Please?](https://bg3.wiki/wiki/Hear_My_Prayer._Please%3F)
+- **Barnie Pins**: [Hear My Prayer. Please?](../items/books/hear-my-prayer-please.md)
 
-- **Beldina Boneknuckles**: [Kelemvor's Mercy](https://bg3.wiki/wiki/Kelemvor%27s_Mercy)
+- **Beldina Boneknuckles**: [Kelemvor's Mercy](../items/books/kelemvors-mercy.md)
 
-- **Bilvoy Reede**: [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash)
+- **Bilvoy Reede**: [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md)
 
 - **Black Hand of Loyalty**
-  - [Knights of the Shield Report](https://bg3.wiki/wiki/Knights_of_the_Shield_Report)
-  - [Populism and Propaganda](https://bg3.wiki/wiki/Populism_and_Propaganda)
-  - [Shield Steward Interrogation Log](https://bg3.wiki/wiki/Shield_Steward_Interrogation_Log)
-  - [The Stelmane Connection](https://bg3.wiki/wiki/The_Stelmane_Connection)
-  - [Vulnerable Patriars](https://bg3.wiki/wiki/Vulnerable_Patriars)
-  - [Wyrm's Rock Security Audit](https://bg3.wiki/wiki/Wyrm%27s_Rock_Security_Audit)
+  - [Knights of the Shield Report](../items/books/knights-of-the-shield-report.md)
+  - [Populism and Propaganda](../items/books/populism-and-propaganda.md)
+  - [Shield Steward Interrogation Log](../items/books/shield-steward-interrogation-log.md)
+  - [The Stelmane Connection](../items/books/the-stelmane-connection.md)
+  - [Vulnerable Patriars](../items/books/vulnerable-patriars.md)
+  - [Wyrm's Rock Security Audit](../items/books/wyrms-rock-security-audit.md)
 
-- **Bloris Meadhoney**: [Cleaning Staff Note](https://bg3.wiki/wiki/Cleaning_Staff_Note)
+- **Bloris Meadhoney**: [Cleaning Staff Note](../items/books/cleaning-staff-note.md)
 
-- **Bluenail**: [Dear Mam](https://bg3.wiki/wiki/Dear_Mam)
+- **Bluenail**: [Dear Mam](../items/books/dear-mam.md)
 
-- **Blurg**: [A Note of Thanks](https://bg3.wiki/wiki/A_Note_of_Thanks)
+- **Blurg**: [A Note of Thanks](../items/books/a-note-of-thanks.md)
 
-- **Bosun Gannet**: [Unpaid Debts](https://bg3.wiki/wiki/Unpaid_Debts)
+- **Bosun Gannet**: [Unpaid Debts](../items/books/unpaid-debts.md)
 
-- **Brem**: [Toxin Recipe](https://bg3.wiki/wiki/Toxin_Recipe)
+- **Brem**: [Toxin Recipe](../items/books/toxin-recipe.md)
 
-- **Brevek Faenor**: [To the Good Godly Folk of Faerûn](https://bg3.wiki/wiki/To_the_Good_Godly_Folk_of_Faer%C3%BBn)
+- **Brevek Faenor**: [To the Good Godly Folk of Faerûn](../items/books/to-the-good-godly-folk-of-faerun.md)
 
-- **Brian**: [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf%27s_Poem)
+- **Brian**: [Dwarf's Poem](../items/books/dwarfs-poem.md)
 
 - **Bugs Stillwater**
-  - [End of My Rope](https://bg3.wiki/wiki/End_of_My_Rope)
-  - [Night Shift Report](https://bg3.wiki/wiki/Night_Shift_Report)
+  - [End of My Rope](../items/books/end-of-my-rope.md)
+  - [Night Shift Report](../items/books/night-shift-report.md)
 
 ## C
 
-- **Caïros**: [Caïros' Warning](https://bg3.wiki/wiki/Ca%C3%AFros%27_Warning)
+- **Caïros**: [Caïros' Warning](../items/books/cairos-warning.md)
 
-- **Callira**: [I'll Get You In](https://bg3.wiki/wiki/I%27ll_Get_You_In)
+- **Callira**: [I'll Get You In](../items/books/ill-get-you-in.md)
 
-- **Carrotts**: [Big Delivery](https://bg3.wiki/wiki/Big_Delivery)
+- **Carrotts**: [Big Delivery](../items/books/big-delivery.md)
 
-- **Cate**: [I Miss You!](https://bg3.wiki/wiki/I_Miss_You!)
+- **Cate**: [I Miss You!](../items/books/i-miss-you.md)
 
-- **Cazador**: [Favoured Spawn Ledger](https://bg3.wiki/wiki/Favoured_Spawn_Ledger)
+- **Cazador**: [Favoured Spawn Ledger](../items/books/favoured-spawn-ledger.md)
 
-- **Cazador Szarr**: [Letter to Mrel Alkam](https://bg3.wiki/wiki/Letter_to_Mrel_Alkam)
+- **Cazador Szarr**: [Letter to Mrel Alkam](../items/books/letter-to-mrel-alkam.md)
 
-- **Chairwoman of the Docker's Guild**: [Letter from the Docker's Guild](https://bg3.wiki/wiki/Letter_from_the_Docker%27s_Guild)
+- **Chairwoman of the Docker's Guild**: [Letter from the Docker's Guild](../items/books/letter-from-the-dockers-guild.md)
 
-- **Church of Ilmater**: ['Miracles' of the Outer City](https://bg3.wiki/wiki/%27Miracles%27_of_the_Outer_City)
+- **Church of Ilmater**: ['Miracles' of the Outer City](../items/books/miracles-of-the-outer-city.md)
 
-- **Church of Lathander**: [Bloodied Note](https://bg3.wiki/wiki/Bloodied_Note)
+- **Church of Lathander**: [Bloodied Note](../items/books/bloodied-note.md)
 
 - **Church of Selûne**
-  - [Selûnite Prayer Sheet](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Sheet)
+  - [Selûnite Prayer Sheet](../items/books/selunite-prayer-sheet.md)
   - [Selunite Rite](https://bg3.wiki/wiki/Selunite_Rite)
 
 - **Church of Shar**
-  - [Become Our Friend](https://bg3.wiki/wiki/Become_Our_Friend)
-  - [Closed Library Section](https://bg3.wiki/wiki/Closed_Library_Section)
-  - [Consolation of the Dark](https://bg3.wiki/wiki/Consolation_of_the_Dark)
-  - [Martial Catechism](https://bg3.wiki/wiki/Martial_Catechism)
-  - [Scribbled Note](https://bg3.wiki/wiki/Scribbled_Note)
-  - [Scuffed Manifest](https://bg3.wiki/wiki/Scuffed_Manifest)
-  - [Sharran Initiate's Notes](https://bg3.wiki/wiki/Sharran_Initiate%27s_Notes)
-  - [Sharran's Psalm](https://bg3.wiki/wiki/Sharran%27s_Psalm)
-  - [Subject Mapping Results: Githyanki No. 7](https://bg3.wiki/wiki/Subject_Mapping_Results:_Githyanki_No._7)
-  - [Surrender your Burdens](https://bg3.wiki/wiki/Surrender_your_Burdens)
-  - [The Final Sacrifice of the Moon Daughter](https://bg3.wiki/wiki/The_Final_Sacrifice_of_the_Moon_Daughter)
+  - [Become Our Friend](../items/books/become-our-friend.md)
+  - [Closed Library Section](../items/books/closed-library-section.md)
+  - [Consolation of the Dark](../items/books/consolation-of-the-dark.md)
+  - [Martial Catechism](../items/books/martial-catechism.md)
+  - [Scribbled Note](../disambiguation/scribbled-note.md)
+  - [Scuffed Manifest](../items/books/scuffed-manifest.md)
+  - [Sharran Initiate's Notes](../items/books/sharran-initiates-notes.md)
+  - [Sharran's Psalm](../items/books/sharrans-psalm.md)
+  - [Subject Mapping Results: Githyanki No. 7](../items/books/subject-mapping-results-githyanki-no-7.md)
+  - [Surrender your Burdens](../items/books/surrender-your-burdens.md)
+  - [The Final Sacrifice of the Moon Daughter](../items/books/the-final-sacrifice-of-the-moon-daughter.md)
 
 - **Churg Elvek**
-  - [For the Attention of Volothamp Geddarm](https://bg3.wiki/wiki/For_the_Attention_of_Volothamp_Geddarm)
-  - [To Malek Stones](https://bg3.wiki/wiki/To_Malek_Stones)
+  - [For the Attention of Volothamp Geddarm](../items/books/for-the-attention-of-volothamp-geddarm.md)
+  - [To Malek Stones](../items/books/to-malek-stones.md)
 
-- **Circus of the Last Days**: [Circus Poster](https://bg3.wiki/wiki/Circus_Poster)
+- **Circus of the Last Days**: [Circus Poster](../items/books/circus-poster.md)
 
-- **Clawridge**: [Banished (note)](https://bg3.wiki/wiki/Banished_(note))
+- **Clawridge**: [Banished (note)](../items/books/banished-note.md)
 
 - **Clovia Throaks**
-  - [Congratulations, Son!](https://bg3.wiki/wiki/Congratulations,_Son!)
-  - [Got the Shivering Fantods](https://bg3.wiki/wiki/Got_the_Shivering_Fantods)
+  - [Congratulations, Son!](../items/books/congratulations-son.md)
+  - [Got the Shivering Fantods](../items/books/got-the-shivering-fantods.md)
 
-- **Controller Chapmin Glude**: [Steel Watch Deliveries](https://bg3.wiki/wiki/Steel_Watch_Deliveries)
+- **Controller Chapmin Glude**: [Steel Watch Deliveries](../items/books/steel-watch-deliveries.md)
 
 - **Cult of Bane**
-  - [Banite Request Form](https://bg3.wiki/wiki/Banite_Request_Form)
-  - [Manipulations and Motivations: Amputation](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Amputation)
-  - [Manipulations and Motivations: Illusion](https://bg3.wiki/wiki/Manipulations_and_Motivations:_Illusion)
+  - [Banite Request Form](../items/books/banite-request-form.md)
+  - [Manipulations and Motivations: Amputation](../items/books/manipulations-and-motivations-amputation.md)
+  - [Manipulations and Motivations: Illusion](../items/books/manipulations-and-motivations-illusion.md)
 
 - **Cult of Bhaal**
-  - [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment)
-  - [Capture Orders](https://bg3.wiki/wiki/Capture_Orders)
-  - [Dinner Planning](https://bg3.wiki/wiki/Dinner_Planning)
-  - [Parchment](https://bg3.wiki/wiki/Parchment)
-  - [Seekers](https://bg3.wiki/wiki/Seekers)
-  - [The Ecstasy of Murder](https://bg3.wiki/wiki/The_Ecstasy_of_Murder)
-  - [Word from the Tribunal](https://bg3.wiki/wiki/Word_from_the_Tribunal)
+  - [Bloodstained Parchment](../items/books/bloodstained-parchment.md)
+  - [Capture Orders](../items/books/capture-orders.md)
+  - [Dinner Planning](../items/books/dinner-planning.md)
+  - [Parchment](../disambiguation/parchment.md)
+  - [Seekers](../items/books/seekers.md)
+  - [The Ecstasy of Murder](../items/books/the-ecstasy-of-murder.md)
+  - [Word from the Tribunal](../items/books/word-from-the-tribunal.md)
 
-- **Cult of the Absolute**: [The Scroll of Her Glory](https://bg3.wiki/wiki/The_Scroll_of_Her_Glory)
+- **Cult of the Absolute**: [The Scroll of Her Glory](../items/books/the-scroll-of-her-glory.md)
 
-- **Custen Meen**: [Pleading Letter](https://bg3.wiki/wiki/Pleading_Letter)
+- **Custen Meen**: [Pleading Letter](../items/books/pleading-letter.md)
 
 ## D
 
-- **Dammon**: [Letter from Dammon](https://bg3.wiki/wiki/Letter_from_Dammon)
+- **Dammon**: [Letter from Dammon](../items/books/letter-from-dammon.md)
 
-- **Damon Briska**: [Regarding Strange Riders in These Parts](https://bg3.wiki/wiki/Regarding_Strange_Riders_in_These_Parts)
+- **Damon Briska**: [Regarding Strange Riders in These Parts](../items/books/regarding-strange-riders-in-these-parts.md)
 
 - **Danzo Arkwright**
-  - [Personal Note (Gomwick)](https://bg3.wiki/wiki/Personal_Note_(Gomwick))
-  - [Post-House Pigeon Poster](https://bg3.wiki/wiki/Post-House_Pigeon_Poster)
-  - [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
+  - [Personal Note (Gomwick)](../items/books/personal-note-gomwick.md)
+  - [Post-House Pigeon Poster](../items/books/post-house-pigeon-poster.md)
+  - [Postmaster Shipment Enquiry](../items/books/postmaster-shipment-enquiry.md)
 
-- **Dariel**: [Letter from the Field](https://bg3.wiki/wiki/Letter_from_the_Field)
+- **Dariel**: [Letter from the Field](../items/books/letter-from-the-field.md)
 
-- **Dark Urge**: [Prayer for Forgiveness](https://bg3.wiki/wiki/Prayer_for_Forgiveness)
+- **Dark Urge**: [Prayer for Forgiveness](../items/books/prayer-for-forgiveness.md)
 
-- **Dashkent Moliver**: [Request to the Landlord](https://bg3.wiki/wiki/Request_to_the_Landlord)
+- **Dashkent Moliver**: [Request to the Landlord](../items/books/request-to-the-landlord.md)
 
-- **Dawnbringing Huang**: [Letter of Apology](https://bg3.wiki/wiki/Letter_of_Apology)
+- **Dawnbringing Huang**: [Letter of Apology](../items/books/letter-of-apology.md)
 
-- **Dengo Tootlehood**: [Got the Itch to Wander?](https://bg3.wiki/wiki/Got_the_Itch_to_Wander%3F)
+- **Dengo Tootlehood**: [Got the Itch to Wander?](../items/books/got-the-itch-to-wander.md)
 
-- **Derque Rillyn**: [My Dear Madame Nortale](https://bg3.wiki/wiki/My_Dear_Madame_Nortale)
+- **Derque Rillyn**: [My Dear Madame Nortale](../items/books/my-dear-madame-nortale.md)
 
-- **Derryth Bonecloak**: [To Glumbor from Derryth](https://bg3.wiki/wiki/To_Glumbor_from_Derryth)
+- **Derryth Bonecloak**: [To Glumbor from Derryth](../items/books/to-glumbor-from-derryth.md)
 
-- **Dersu's Vintage Tipple**: [Receipt](https://bg3.wiki/wiki/Receipt)
+- **Dersu's Vintage Tipple**: [Receipt](../items/books/receipt.md)
 
 - **Devella Fountainhead**
-  - [CONFIDENTIAL: REPORT RECORD](https://bg3.wiki/wiki/CONFIDENTIAL:_REPORT_RECORD)
-  - [Letter from Devella](https://bg3.wiki/wiki/Letter_from_Devella)
-  - [Notes on Stelmane's Murder](https://bg3.wiki/wiki/Notes_on_Stelmane%27s_Murder)
-  - [Regards Missing Painters](https://bg3.wiki/wiki/Regards_Missing_Painters)
-  - [URGENT - Bhaalist Resurgence](https://bg3.wiki/wiki/URGENT_-_Bhaalist_Resurgence)
+  - [CONFIDENTIAL: REPORT RECORD](../items/books/confidential-report-record.md)
+  - [Letter from Devella](../items/books/letter-from-devella.md)
+  - [Notes on Stelmane's Murder](../items/books/notes-on-stelmanes-murder.md)
+  - [Regards Missing Painters](../items/books/regards-missing-painters.md)
+  - [URGENT - Bhaalist Resurgence](../items/books/urgent-bhaalist-resurgence.md)
 
-- **Doctor Hagerty**: [A letter from the Healer](https://bg3.wiki/wiki/A_letter_from_the_Healer)
+- **Doctor Hagerty**: [A letter from the Healer](../items/books/a-letter-from-the-healer.md)
 
-- **Dolor**: [Bloodstained Note](https://bg3.wiki/wiki/Bloodstained_Note)
+- **Dolor**: [Bloodstained Note](../items/books/bloodstained-note.md)
 
-- **Doni**: [Curled Paper](https://bg3.wiki/wiki/Curled_Paper)
+- **Doni**: [Curled Paper](../items/books/curled-paper.md)
 
-- **Droralias Dryselis**: [Hastily Written Note (Morphic Pool)](https://bg3.wiki/wiki/Hastily_Written_Note_(Morphic_Pool))
+- **Droralias Dryselis**: [Hastily Written Note (Morphic Pool)](../items/books/hastily-written-note-morphic-pool.md)
 
-- **Durinbold**: [Commission for Formalwear](https://bg3.wiki/wiki/Commission_for_Formalwear)
+- **Durinbold**: [Commission for Formalwear](../items/books/commission-for-formalwear.md)
 
 ## E
 
-- **Edmund**: [I'm Sorry](https://bg3.wiki/wiki/I%27m_Sorry)
+- **Edmund**: [I'm Sorry](../items/books/im-sorry.md)
 
-- **Edwin**: [Rare book request](https://bg3.wiki/wiki/Rare_book_request)
+- **Edwin**: [Rare book request](../items/books/rare-book-request.md)
 
 - **Elenna Thrinn**
-  - [Battered Note](https://bg3.wiki/wiki/Battered_Note)
-  - [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+  - [Battered Note](../items/books/battered-note.md)
+  - [Slaver's Inventory](../items/books/slavers-inventory.md)
 
-- **Eliette**: [Ritual Diagram](https://bg3.wiki/wiki/Ritual_Diagram)
+- **Eliette**: [Ritual Diagram](../items/books/ritual-diagram.md)
 
-- **Ellswin Glimrock**: [Opportunity to work with a master artisan](https://bg3.wiki/wiki/Opportunity_to_work_with_a_master_artisan)
+- **Ellswin Glimrock**: [Opportunity to work with a master artisan](../items/books/opportunity-to-work-with-a-master-artisan.md)
 
 - **Elminster**
-  - [Letter from Elminster](https://bg3.wiki/wiki/Letter_from_Elminster)
-  - [Letter from Elminster (Epilogue)](https://bg3.wiki/wiki/Letter_from_Elminster_(Epilogue))
+  - [Letter from Elminster](../items/books/letter-from-elminster.md)
+  - [Letter from Elminster (Epilogue)](../items/books/letter-from-elminster-epilogue.md)
 
-- **Emmeline Hallowleaf**: [Letter from Emmeline Hallowleaf](https://bg3.wiki/wiki/Letter_from_Emmeline_Hallowleaf)
+- **Emmeline Hallowleaf**: [Letter from Emmeline Hallowleaf](../items/books/letter-from-emmeline-hallowleaf.md)
 
-- **Enry 'Tongs' Buxter**: [To Hiring Manager, Steel Watch Foundry](https://bg3.wiki/wiki/To_Hiring_Manager,_Steel_Watch_Foundry)
+- **Enry 'Tongs' Buxter**: [To Hiring Manager, Steel Watch Foundry](../items/books/to-hiring-manager-steel-watch-foundry.md)
 
 - **Enver Gortash**
-  - [A Negotiation](https://bg3.wiki/wiki/A_Negotiation)
-  - [An Offer](https://bg3.wiki/wiki/An_Offer)
-  - [Aquatic Labour](https://bg3.wiki/wiki/Aquatic_Labour)
-  - [Gortash Black List](https://bg3.wiki/wiki/Gortash_Black_List)
-  - [Missive from Gortash](https://bg3.wiki/wiki/Missive_from_Gortash)
-  - [Missive to Prinski](https://bg3.wiki/wiki/Missive_to_Prinski)
-  - [My Good Friend Ettvard](https://bg3.wiki/wiki/My_Good_Friend_Ettvard)
-  - [My Gratitude](https://bg3.wiki/wiki/My_Gratitude)
-  - [Next Steps](https://bg3.wiki/wiki/Next_Steps)
-  - [Note from Director Gortash](https://bg3.wiki/wiki/Note_from_Director_Gortash)
+  - [A Negotiation](../items/books/a-negotiation.md)
+  - [An Offer](../items/books/an-offer.md)
+  - [Aquatic Labour](../items/books/aquatic-labour.md)
+  - [Gortash Black List](../items/books/gortash-black-list.md)
+  - [Missive from Gortash](../items/books/missive-from-gortash.md)
+  - [Missive to Prinski](../items/books/missive-to-prinski.md)
+  - [My Good Friend Ettvard](../items/books/my-good-friend-ettvard.md)
+  - [My Gratitude](../items/books/my-gratitude.md)
+  - [Next Steps](../items/books/next-steps.md)
+  - [Note from Director Gortash](../items/books/note-from-director-gortash.md)
   - [Note from Gortash](https://bg3.wiki/wiki/Note_from_Gortash)
   - [Note from Gortash](https://bg3.wiki/wiki/Note_from_Gortash)
-  - [Orders to Black Gauntlet Rives](https://bg3.wiki/wiki/Orders_to_Black_Gauntlet_Rives)
-  - [Political Influence Plan](https://bg3.wiki/wiki/Political_Influence_Plan)
-  - [Receipt for Painting](https://bg3.wiki/wiki/Receipt_for_Painting)
-  - [Regarding the Gondian Gnomes](https://bg3.wiki/wiki/Regarding_the_Gondian_Gnomes)
-  - [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter)
+  - [Orders to Black Gauntlet Rives](../items/books/orders-to-black-gauntlet-rives.md)
+  - [Political Influence Plan](../items/books/political-influence-plan.md)
+  - [Receipt for Painting](../items/books/receipt-for-painting.md)
+  - [Regarding the Gondian Gnomes](../items/books/regarding-the-gondian-gnomes.md)
+  - [Soot-Stained Letter](../items/books/soot-stained-letter.md)
 
-- **Ephren**: [Tear-stained letter](https://bg3.wiki/wiki/Tear-stained_letter)
+- **Ephren**: [Tear-stained letter](../items/books/tear-stained-letter.md)
 
-- **Eryk**: [You need to hear this](https://bg3.wiki/wiki/You_need_to_hear_this)
+- **Eryk**: [You need to hear this](../items/books/you-need-to-hear-this.md)
 
-- **Esther**: [Correspondence from Lady Esther](https://bg3.wiki/wiki/Correspondence_from_Lady_Esther)
+- **Esther**: [Correspondence from Lady Esther](../items/books/correspondence-from-lady-esther.md)
 
-- **Estra Stir**: [Note from Estra](https://bg3.wiki/wiki/Note_from_Estra)
+- **Estra Stir**: [Note from Estra](../items/books/note-from-estra.md)
 
 - **Ettvard Needle**
-  - [Embrace Modernity](https://bg3.wiki/wiki/Embrace_Modernity)
-  - [It's NOT Funny](https://bg3.wiki/wiki/It%27s_NOT_Funny)
-  - [KEEP OUT](https://bg3.wiki/wiki/KEEP_OUT)
-  - [Letter from Ettvard](https://bg3.wiki/wiki/Letter_from_Ettvard)
-  - [News Hawker Float](https://bg3.wiki/wiki/News_Hawker_Float)
-  - [Note to Self (Baldur's Mouth)](https://bg3.wiki/wiki/Note_to_Self_(Baldur%27s_Mouth))
-  - [Notice of Termination](https://bg3.wiki/wiki/Notice_of_Termination)
-  - [Pivot to New Target](https://bg3.wiki/wiki/Pivot_to_New_Target)
-  - [Regarding Portrait Production](https://bg3.wiki/wiki/Regarding_Portrait_Production)
-  - [Reminder to fire Malek](https://bg3.wiki/wiki/Reminder_to_fire_Malek)
+  - [Embrace Modernity](../items/books/embrace-modernity.md)
+  - [It's NOT Funny](../items/books/its-not-funny.md)
+  - [KEEP OUT](../items/books/keep-out.md)
+  - [Letter from Ettvard](../items/books/letter-from-ettvard.md)
+  - [News Hawker Float](../items/books/news-hawker-float.md)
+  - [Note to Self (Baldur's Mouth)](../items/books/note-to-self-baldurs-mouth.md)
+  - [Notice of Termination](../items/books/notice-of-termination.md)
+  - [Pivot to New Target](../items/books/pivot-to-new-target.md)
+  - [Regarding Portrait Production](../items/books/regarding-portrait-production.md)
+  - [Reminder to fire Malek](../items/books/reminder-to-fire-malek.md)
 
 ## F
 
-- **Falmor Duguir**: [To the Puzzle Editor](https://bg3.wiki/wiki/To_the_Puzzle_Editor)
+- **Falmor Duguir**: [To the Puzzle Editor](../items/books/to-the-puzzle-editor.md)
 
-- **Farthingale**: [Newly Condemned Criminals](https://bg3.wiki/wiki/Newly_Condemned_Criminals)
+- **Farthingale**: [Newly Condemned Criminals](../items/books/newly-condemned-criminals.md)
 
-- **Ffion Goldgrind**: [Rules of the Reading Room](https://bg3.wiki/wiki/Rules_of_the_Reading_Room)
+- **Ffion Goldgrind**: [Rules of the Reading Room](../items/books/rules-of-the-reading-room.md)
 
 - **Figaro Pennygood**
-  - [Blue-stained Research](https://bg3.wiki/wiki/Blue-stained_Research)
-  - [Current Orders](https://bg3.wiki/wiki/Current_Orders)
-  - [Letter from Figaro](https://bg3.wiki/wiki/Letter_from_Figaro)
+  - [Blue-stained Research](../items/books/blue-stained-research.md)
+  - [Current Orders](../items/books/current-orders.md)
+  - [Letter from Figaro](../items/books/letter-from-figaro.md)
 
 - **Filro**
-  - [Scribbled Notes](https://bg3.wiki/wiki/Scribbled_Notes)
-  - [Tattered Scroll](https://bg3.wiki/wiki/Tattered_Scroll)
+  - [Scribbled Notes](../items/books/scribbled-notes.md)
+  - [Tattered Scroll](../items/books/tattered-scroll.md)
 
-- **Fiona**: [Ayana's Last Wishes](https://bg3.wiki/wiki/Ayana%27s_Last_Wishes)
+- **Fiona**: [Ayana's Last Wishes](../items/books/ayanas-last-wishes.md)
 
 - **Fireliia Jannath**
-  - [Letter from Lady Jannath](https://bg3.wiki/wiki/Letter_from_Lady_Jannath)
-  - [To Oskar Fevras](https://bg3.wiki/wiki/To_Oskar_Fevras)
+  - [Letter from Lady Jannath](../items/books/letter-from-lady-jannath.md)
+  - [To Oskar Fevras](../items/books/to-oskar-fevras.md)
 
 - **Fireliia Jannath's mother**
-  - [Fancy Letter](https://bg3.wiki/wiki/Fancy_Letter)
-  - [Letter from Mother](https://bg3.wiki/wiki/Letter_from_Mother)
+  - [Fancy Letter](../items/books/fancy-letter.md)
+  - [Letter from Mother](../items/books/letter-from-mother.md)
 
 - **Flaming Fist**
-  - [Bounty List - Current Tenday](https://bg3.wiki/wiki/Bounty_List_-_Current_Tenday)
-  - [Eyewitness Account](https://bg3.wiki/wiki/Eyewitness_Account)
-  - [Form H, Refusal of Admittance](https://bg3.wiki/wiki/Form_H,_Refusal_of_Admittance)
-  - [Open Investigation](https://bg3.wiki/wiki/Open_Investigation)
-  - [Recruitment Poster](https://bg3.wiki/wiki/Recruitment_Poster)
-  - [Transfer Request](https://bg3.wiki/wiki/Transfer_Request)
-  - [Upper City Access Orders](https://bg3.wiki/wiki/Upper_City_Access_Orders)
-  - [Urgent - Rapid Increase in Reported Disappearances](https://bg3.wiki/wiki/Urgent_-_Rapid_Increase_in_Reported_Disappearances)
-  - [Wanted Poster](https://bg3.wiki/wiki/Wanted_Poster)
+  - [Bounty List - Current Tenday](../items/books/bounty-list-current-tenday.md)
+  - [Eyewitness Account](../items/books/eyewitness-account.md)
+  - [Form H, Refusal of Admittance](../items/books/form-h-refusal-of-admittance.md)
+  - [Open Investigation](../items/books/open-investigation.md)
+  - [Recruitment Poster](../items/books/recruitment-poster.md)
+  - [Transfer Request](../items/books/transfer-request.md)
+  - [Upper City Access Orders](../items/books/upper-city-access-orders.md)
+  - [Urgent - Rapid Increase in Reported Disappearances](../items/books/urgent-rapid-increase-in-reported-disappearances.md)
+  - [Wanted Poster](../items/books/wanted-poster.md)
 
-- **Flora**: [Soft Letter](https://bg3.wiki/wiki/Soft_Letter)
+- **Flora**: [Soft Letter](../items/books/soft-letter.md)
 
-- **Florenta**: [Sulphurous Note](https://bg3.wiki/wiki/Sulphurous_Note)
+- **Florenta**: [Sulphurous Note](../items/books/sulphurous-note.md)
 
 - **Florrick**
-  - [Letter from Counsellor Florrick](https://bg3.wiki/wiki/Letter_from_Counsellor_Florrick)
-  - [Letter from Florrick](https://bg3.wiki/wiki/Letter_from_Florrick)
+  - [Letter from Counsellor Florrick](../items/books/letter-from-counsellor-florrick.md)
+  - [Letter from Florrick](../items/books/letter-from-florrick.md)
 
-- **Flytebon**: [Admit Two - Oasis Theatre](https://bg3.wiki/wiki/Admit_Two_-_Oasis_Theatre)
+- **Flytebon**: [Admit Two - Oasis Theatre](../items/books/admit-two-oasis-theatre.md)
 
-- **Fortuno Dibbs**: [On the Matter of Soups and Starvation](https://bg3.wiki/wiki/On_the_Matter_of_Soups_and_Starvation)
+- **Fortuno Dibbs**: [On the Matter of Soups and Starvation](../items/books/on-the-matter-of-soups-and-starvation.md)
 
-- **Francesca**: [Letter from Francesca](https://bg3.wiki/wiki/Letter_from_Francesca)
+- **Francesca**: [Letter from Francesca](../items/books/letter-from-francesca.md)
 
-- **Fruward the Nail**: [Nail: Status Report](https://bg3.wiki/wiki/Nail:_Status_Report)
+- **Fruward the Nail**: [Nail: Status Report](../items/books/nail-status-report.md)
 
 ## G
 
 - **Gale**
-  - [A Wizard's Farewell](https://bg3.wiki/wiki/A_Wizard%27s_Farewell)
-  - [Improvised Letter](https://bg3.wiki/wiki/Improvised_Letter)
-  - [Scroll](https://bg3.wiki/wiki/Scroll)
+  - [A Wizard's Farewell](../items/books/a-wizards-farewell.md)
+  - [Improvised Letter](../items/books/improvised-letter.md)
+  - [Scroll](../disambiguation/scroll.md)
 
-- **Gallaher Brym**: [To Lord Haverford Gist](https://bg3.wiki/wiki/To_Lord_Haverford_Gist)
+- **Gallaher Brym**: [To Lord Haverford Gist](../items/books/to-lord-haverford-gist.md)
 
-- **Geraldus**: [Harp-stamped Letter](https://bg3.wiki/wiki/Harp-stamped_Letter)
+- **Geraldus**: [Harp-stamped Letter](../items/books/harp-stamped-letter.md)
 
-- **Gerard Densim**: [Seeking Letter of Credit](https://bg3.wiki/wiki/Seeking_Letter_of_Credit)
+- **Gerard Densim**: [Seeking Letter of Credit](../items/books/seeking-letter-of-credit.md)
 
-- **Gerringothe Thorm**: [Unsigned Trade Visa](https://bg3.wiki/wiki/Unsigned_Trade_Visa)
+- **Gerringothe Thorm**: [Unsigned Trade Visa](../items/books/unsigned-trade-visa.md)
 
-- **Godey**: [The Ballroom Door](https://bg3.wiki/wiki/The_Ballroom_Door)
+- **Godey**: [The Ballroom Door](../items/books/the-ballroom-door.md)
 
 - **Gondians**
-  - [A Tenday's Prayers to Gond](https://bg3.wiki/wiki/A_Tenday%27s_Prayers_to_Gond)
-  - [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint)
+  - [A Tenday's Prayers to Gond](../items/books/a-tendays-prayers-to-gond.md)
+  - [Watcher Crossbow Blueprint](../items/books/watcher-crossbow-blueprint.md)
 
-- **Goxxoon**: [Stained Letter (Lower City)](https://bg3.wiki/wiki/Stained_Letter_(Lower_City))
+- **Goxxoon**: [Stained Letter (Lower City)](../items/books/stained-letter-lower-city.md)
 
-- **Grand Duke Eltan**: [Flaming Fist Writ of Command](https://bg3.wiki/wiki/Flaming_Fist_Writ_of_Command)
+- **Grand Duke Eltan**: [Flaming Fist Writ of Command](../items/books/flaming-fist-writ-of-command.md)
 
-- **Grenna Dooboble-Pamperling**: [Squatters at Old Garlow's Place](https://bg3.wiki/wiki/Squatters_at_Old_Garlow%27s_Place)
+- **Grenna Dooboble-Pamperling**: [Squatters at Old Garlow's Place](../items/books/squatters-at-old-garlows-place.md)
 
 - **Grimlark**
-  - [Grimlark Verse 1](https://bg3.wiki/wiki/Grimlark_Verse_1)
-  - [Grimlark Verse 2](https://bg3.wiki/wiki/Grimlark_Verse_2)
-  - [Grimlark Verse 3](https://bg3.wiki/wiki/Grimlark_Verse_3)
-  - [Grimlark Verse 4](https://bg3.wiki/wiki/Grimlark_Verse_4)
-  - [Grimlark Verse 5](https://bg3.wiki/wiki/Grimlark_Verse_5)
-  - [Grimlark Verse 6](https://bg3.wiki/wiki/Grimlark_Verse_6)
+  - [Grimlark Verse 1](../items/books/grimlark-verse-1.md)
+  - [Grimlark Verse 2](../items/books/grimlark-verse-2.md)
+  - [Grimlark Verse 3](../items/books/grimlark-verse-3.md)
+  - [Grimlark Verse 4](../items/books/grimlark-verse-4.md)
+  - [Grimlark Verse 5](../items/books/grimlark-verse-5.md)
+  - [Grimlark Verse 6](../items/books/grimlark-verse-6.md)
 
-- **Grotpoll**: [Letter of complaint](https://bg3.wiki/wiki/Letter_of_complaint)
+- **Grotpoll**: [Letter of complaint](../items/books/letter-of-complaint.md)
 
-- **Gujj**: [A Murderous Masterpiece](https://bg3.wiki/wiki/A_Murderous_Masterpiece)
+- **Gujj**: [A Murderous Masterpiece](../items/books/a-murderous-masterpiece.md)
 
 - **Gur**
-  - [Creased Missing Poster](https://bg3.wiki/wiki/Creased_Missing_Poster)
-  - [Curled Missing Poster](https://bg3.wiki/wiki/Curled_Missing_Poster)
-  - [Damp Missing Poster](https://bg3.wiki/wiki/Damp_Missing_Poster)
-  - [Faded Missing Poster](https://bg3.wiki/wiki/Faded_Missing_Poster)
-  - [Letter from the Gur](https://bg3.wiki/wiki/Letter_from_the_Gur)
+  - [Creased Missing Poster](../items/books/creased-missing-poster.md)
+  - [Curled Missing Poster](../items/books/curled-missing-poster.md)
+  - [Damp Missing Poster](../items/books/damp-missing-poster.md)
+  - [Faded Missing Poster](../items/books/faded-missing-poster.md)
+  - [Letter from the Gur](../items/books/letter-from-the-gur.md)
 
-- **Gut**: [Rancid Note](https://bg3.wiki/wiki/Rancid_Note)
+- **Gut**: [Rancid Note](../items/books/rancid-note.md)
 
-- **Gyldro Angleiron's mother**: [Dearest Gyldro](https://bg3.wiki/wiki/Dearest_Gyldro)
+- **Gyldro Angleiron's mother**: [Dearest Gyldro](../items/books/dearest-gyldro.md)
 
 ## H
 
-- **Haarlep**: [Letter from Haarlep](https://bg3.wiki/wiki/Letter_from_Haarlep)
+- **Haarlep**: [Letter from Haarlep](../items/books/letter-from-haarlep.md)
 
-- **Hadley**: [Scout's Note](https://bg3.wiki/wiki/Scout%27s_Note)
+- **Hadley**: [Scout's Note](../items/books/scouts-note.md)
 
 - **Hahns Rives**
-  - [STOP - Do Not Open](https://bg3.wiki/wiki/STOP_-_Do_Not_Open)
-  - [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified)
+  - [STOP - Do Not Open](../items/books/stop-do-not-open.md)
+  - [Vessel Identified](../items/books/vessel-identified.md)
 
 - **Halsin**
-  - [Druid Note](https://bg3.wiki/wiki/Druid_Note)
-  - [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note)
-  - [Letter from Halsin](https://bg3.wiki/wiki/Letter_from_Halsin)
-  - [Notes on Drow Parasite](https://bg3.wiki/wiki/Notes_on_Drow_Parasite)
-  - [Scribbled Note](https://bg3.wiki/wiki/Scribbled_Note)
+  - [Druid Note](../items/books/druid-note.md)
+  - [Hastily Written Note](../disambiguation/hastily-written-note.md)
+  - [Letter from Halsin](../items/books/letter-from-halsin.md)
+  - [Notes on Drow Parasite](../items/books/notes-on-drow-parasite.md)
+  - [Scribbled Note](../disambiguation/scribbled-note.md)
 
 - **Harpers**
-  - [Decoded Field Report](https://bg3.wiki/wiki/Decoded_Field_Report)
-  - [Disappearances in the City](https://bg3.wiki/wiki/Disappearances_in_the_City)
-  - [Harper Report: No Leads](https://bg3.wiki/wiki/Harper_Report:_No_Leads)
-  - [Harper's Map](https://bg3.wiki/wiki/Harper%27s_Map)
-  - [Harper's Testimonial](https://bg3.wiki/wiki/Harper%27s_Testimonial)
-  - [Map of the Shadowlands](https://bg3.wiki/wiki/Map_of_the_Shadowlands)
-  - [Scroll of Evidence](https://bg3.wiki/wiki/Scroll_of_Evidence)
+  - [Decoded Field Report](../items/books/decoded-field-report.md)
+  - [Disappearances in the City](../items/books/disappearances-in-the-city.md)
+  - [Harper Report: No Leads](../items/books/harper-report-no-leads.md)
+  - [Harper's Map](../items/books/harpers-map.md)
+  - [Harper's Testimonial](../items/books/harpers-testimonial.md)
+  - [Map of the Shadowlands](../items/books/map-of-the-shadowlands.md)
+  - [Scroll of Evidence](../items/books/scroll-of-evidence.md)
 
-- **Harrison Fields**: [Pilgrim's Prayer (Harrison)](https://bg3.wiki/wiki/Pilgrim%27s_Prayer_(Harrison))
+- **Harrison Fields**: [Pilgrim's Prayer (Harrison)](../items/books/pilgrims-prayer-harrison.md)
 
 - **Helsik**
-  - [Note from Helsik](https://bg3.wiki/wiki/Note_from_Helsik)
-  - [Opening a Hell Gate](https://bg3.wiki/wiki/Opening_a_Hell_Gate)
+  - [Note from Helsik](../items/books/note-from-helsik.md)
+  - [Opening a Hell Gate](../items/books/opening-a-hell-gate.md)
 
 - **Henk**
-  - [Employment Opportunities](https://bg3.wiki/wiki/Employment_Opportunities)
-  - [Lyrical Draft](https://bg3.wiki/wiki/Lyrical_Draft)
+  - [Employment Opportunities](../items/books/employment-opportunities.md)
+  - [Lyrical Draft](../items/books/lyrical-draft.md)
 
-- **Hiero Lue**: [Hastily-Written Note (Dead Eyes)](https://bg3.wiki/wiki/Hastily-Written_Note_(Dead_Eyes))
+- **Hiero Lue**: [Hastily-Written Note (Dead Eyes)](../items/books/hastily-written-note-dead-eyes.md)
 
 - **Highcliff**
-  - [Faded Blueprints](https://bg3.wiki/wiki/Faded_Blueprints)
-  - [Faded Instructions](https://bg3.wiki/wiki/Faded_Instructions)
-  - [Highcliff's Blueprints](https://bg3.wiki/wiki/Highcliff%27s_Blueprints)
+  - [Faded Blueprints](../items/books/faded-blueprints.md)
+  - [Faded Instructions](../items/books/faded-instructions.md)
+  - [Highcliff's Blueprints](../items/books/highcliffs-blueprints.md)
 
-- **Holly Fowes**: [The Duke's Mouth?](https://bg3.wiki/wiki/The_Duke%27s_Mouth%3F)
+- **Holly Fowes**: [The Duke's Mouth?](../items/books/the-dukes-mouth.md)
 
-- **Honk**: [READ HENK](https://bg3.wiki/wiki/READ_HENK)
+- **Honk**: [READ HENK](../items/books/read-henk.md)
 
-- **Hoops**: [Gift Note](https://bg3.wiki/wiki/Gift_Note)
+- **Hoops**: [Gift Note](../items/books/gift-note.md)
 
-- **Hoots Hooligan**: [Pending Tab: Investigator Valeria](https://bg3.wiki/wiki/Pending_Tab:_Investigator_Valeria)
+- **Hoots Hooligan**: [Pending Tab: Investigator Valeria](../items/books/pending-tab-investigator-valeria.md)
 
-- **Hope**: [Letter from Hope](https://bg3.wiki/wiki/Letter_from_Hope)
+- **Hope**: [Letter from Hope](../items/books/letter-from-hope.md)
 
-- **Hydrangea Wubb**: [Sign Me Up](https://bg3.wiki/wiki/Sign_Me_Up)
+- **Hydrangea Wubb**: [Sign Me Up](../items/books/sign-me-up.md)
 
 ## I
 
-- **Ilyn Toth**: [Research Notes](https://bg3.wiki/wiki/Research_Notes)
+- **Ilyn Toth**: [Research Notes](../disambiguation/research-notes.md)
 
-- **Imwise**: [Note to Self (Bloodstains)](https://bg3.wiki/wiki/Note_to_Self_(Bloodstains))
+- **Imwise**: [Note to Self (Bloodstains)](../items/books/note-to-self-bloodstains.md)
 
 - **Infernal Mason**
-  - [Mason's Letter](https://bg3.wiki/wiki/Mason%27s_Letter)
-  - [Note](https://bg3.wiki/wiki/Note)
-  - [Note from the Mason](https://bg3.wiki/wiki/Note_from_the_Mason)
-  - [Wrinkled Note](https://bg3.wiki/wiki/Wrinkled_Note)
+  - [Mason's Letter](../items/books/masons-letter.md)
+  - [Note](../disambiguation/note.md)
+  - [Note from the Mason](../items/books/note-from-the-mason.md)
+  - [Wrinkled Note](../items/books/wrinkled-note.md)
 
-- **Interviewer of Kingsley Harp**: [A Pleasurable Deal: The Shocking Truth](https://bg3.wiki/wiki/A_Pleasurable_Deal:_The_Shocking_Truth)
+- **Interviewer of Kingsley Harp**: [A Pleasurable Deal: The Shocking Truth](../items/books/a-pleasurable-deal-the-shocking-truth.md)
 
-- **Ironfinger**: [Letter from Ironfinger](https://bg3.wiki/wiki/Letter_from_Ironfinger)
+- **Ironfinger**: [Letter from Ironfinger](../items/books/letter-from-ironfinger.md)
 
 - **Isobel**
-  - [Crumpled Note](https://bg3.wiki/wiki/Crumpled_Note)
-  - [Letter from Isobel](https://bg3.wiki/wiki/Letter_from_Isobel)
-  - [Note from Isobel](https://bg3.wiki/wiki/Note_from_Isobel)
+  - [Crumpled Note](../items/books/crumpled-note.md)
+  - [Letter from Isobel](../items/books/letter-from-isobel.md)
+  - [Note from Isobel](../items/books/note-from-isobel.md)
 
 ## J
 
-- **J.**: [Inspector's Memo](https://bg3.wiki/wiki/Inspector%27s_Memo)
+- **J.**: [Inspector's Memo](../items/books/inspectors-memo.md)
 
-- **Jacek**: [My Thanks, Cora](https://bg3.wiki/wiki/My_Thanks,_Cora)
+- **Jacek**: [My Thanks, Cora](../items/books/my-thanks-cora.md)
 
 - **Jaheira**
-  - [Creased Letter](https://bg3.wiki/wiki/Creased_Letter)
-  - [Orders from Jaheira](https://bg3.wiki/wiki/Orders_from_Jaheira)
-  - [Parchment (Jaheira)](https://bg3.wiki/wiki/Parchment_(Jaheira))
-  - [Parchment (Last Light Inn)](https://bg3.wiki/wiki/Parchment_(Last_Light_Inn))
-  - [Transcribed Sending](https://bg3.wiki/wiki/Transcribed_Sending)
+  - [Creased Letter](../items/books/creased-letter.md)
+  - [Orders from Jaheira](../items/books/orders-from-jaheira.md)
+  - [Parchment (Jaheira)](../items/books/parchment-jaheira.md)
+  - [Parchment (Last Light Inn)](../items/books/parchment-last-light-inn.md)
+  - [Transcribed Sending](../items/books/transcribed-sending.md)
 
-- **Janina**: [Diary](https://bg3.wiki/wiki/Diary)
+- **Janina**: [Diary](../items/books/diary.md)
 
 - **Jatlo**
-  - [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow%27s)
-  - [Request to Join the Hag Survivors](https://bg3.wiki/wiki/Request_to_Join_the_Hag_Survivors)
+  - [Report on Old Garlow's](../items/books/report-on-old-garlows.md)
+  - [Request to Join the Hag Survivors](../items/books/request-to-join-the-hag-survivors.md)
 
-- **Julio Facemaker**: [The Last Will and Testament of Julio Facemaker](https://bg3.wiki/wiki/The_Last_Will_and_Testament_of_Julio_Facemaker)
+- **Julio Facemaker**: [The Last Will and Testament of Julio Facemaker](../items/books/the-last-will-and-testament-of-julio-facemaker.md)
 
 ## K
 
-- **K.C.**: [Request for further Consultation](https://bg3.wiki/wiki/Request_for_further_Consultation)
+- **K.C.**: [Request for further Consultation](../items/books/request-for-further-consultation.md)
 
-- **Kagha**: [Letter from Kagha](https://bg3.wiki/wiki/Letter_from_Kagha)
+- **Kagha**: [Letter from Kagha](../items/books/letter-from-kagha.md)
 
 - **Ketheric Thorm**
-  - [Cargo Shipment](https://bg3.wiki/wiki/Cargo_Shipment)
-  - [Invasion Plans for Baldur's Gate (Moonrise Towers)](https://bg3.wiki/wiki/Invasion_Plans_for_Baldur%27s_Gate_(Moonrise_Towers))
-  - [Invasion Plans for Elturgard (Moonrise Towers)](https://bg3.wiki/wiki/Invasion_Plans_for_Elturgard_(Moonrise_Towers))
-  - [Invasion Plans for the Sword Coast (Moonrise Towers)](https://bg3.wiki/wiki/Invasion_Plans_for_the_Sword_Coast_(Moonrise_Towers))
-  - [Missive from Ketheric](https://bg3.wiki/wiki/Missive_from_Ketheric)
-  - [Missive From Moonrise](https://bg3.wiki/wiki/Missive_From_Moonrise)
-  - [Old Letter](https://bg3.wiki/wiki/Old_Letter)
-  - [Ornate Letter](https://bg3.wiki/wiki/Ornate_Letter)
-  - [Taking the Groves Off the Table](https://bg3.wiki/wiki/Taking_the_Groves_Off_the_Table)
-  - [The Price of Pride](https://bg3.wiki/wiki/The_Price_of_Pride)
-  - [Unsent Letter (Ketheric Thorm)](https://bg3.wiki/wiki/Unsent_Letter_(Ketheric_Thorm))
+  - [Cargo Shipment](../items/books/cargo-shipment.md)
+  - [Invasion Plans for Baldur's Gate (Moonrise Towers)](../items/books/invasion-plans-for-baldurs-gate-moonrise-towers.md)
+  - [Invasion Plans for Elturgard (Moonrise Towers)](../items/books/invasion-plans-for-elturgard-moonrise-towers.md)
+  - [Invasion Plans for the Sword Coast (Moonrise Towers)](../items/books/invasion-plans-for-the-sword-coast-moonrise-towers.md)
+  - [Missive from Ketheric](../items/books/missive-from-ketheric.md)
+  - [Missive From Moonrise](../items/books/missive-from-moonrise.md)
+  - [Old Letter](../items/books/old-letter.md)
+  - [Ornate Letter](../items/books/ornate-letter.md)
+  - [Taking the Groves Off the Table](../items/books/taking-the-groves-off-the-table.md)
+  - [The Price of Pride](../items/books/the-price-of-pride.md)
+  - [Unsent Letter (Ketheric Thorm)](../items/books/unsent-letter-ketheric-thorm.md)
 
-- **Khalid**: [My Dearest Wife](https://bg3.wiki/wiki/My_Dearest_Wife)
+- **Khalid**: [My Dearest Wife](../items/books/my-dearest-wife.md)
 
-- **Khelben Arunsun**: [Letter of Surrender](https://bg3.wiki/wiki/Letter_of_Surrender)
+- **Khelben Arunsun**: [Letter of Surrender](../items/books/letter-of-surrender.md)
 
 - **Klagga**
-  - [Love Letter Notes](https://bg3.wiki/wiki/Love_Letter_Notes)
-  - [Parchment (Goblin Camp)](https://bg3.wiki/wiki/Parchment_(Goblin_Camp))
-  - [Unfinished Love Letter](https://bg3.wiki/wiki/Unfinished_Love_Letter)
+  - [Love Letter Notes](../items/books/love-letter-notes.md)
+  - [Parchment (Goblin Camp)](../items/books/parchment-goblin-camp.md)
+  - [Unfinished Love Letter](../items/books/unfinished-love-letter.md)
 
-- **Kled**: [Barely-Legible Letter](https://bg3.wiki/wiki/Barely-Legible_Letter)
+- **Kled**: [Barely-Legible Letter](../items/books/barely-legible-letter.md)
 
 - **Knights of the Shield**
-  - [Note to All Knights of the Shield members](https://bg3.wiki/wiki/Note_to_All_Knights_of_the_Shield_members)
-  - [Old Ledger](https://bg3.wiki/wiki/Old_Ledger)
-  - [Order 251: Tethyr](https://bg3.wiki/wiki/Order_251:_Tethyr)
-  - [Record of Operations in Neverwinter](https://bg3.wiki/wiki/Record_of_Operations_in_Neverwinter)
+  - [Note to All Knights of the Shield members](../items/books/note-to-all-knights-of-the-shield-members.md)
+  - [Old Ledger](../items/books/old-ledger.md)
+  - [Order 251: Tethyr](../items/books/order-251-tethyr.md)
+  - [Record of Operations in Neverwinter](../items/books/record-of-operations-in-neverwinter.md)
 
 - **Korrilla**
-  - [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
-  - [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-  - [Taming Hope: Part Three](https://bg3.wiki/wiki/Taming_Hope:_Part_Three)
-  - [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)
-  - [The Nautiloid Adventurers](https://bg3.wiki/wiki/The_Nautiloid_Adventurers)
+  - [Report for Raphael](../items/books/report-for-raphael.md)
+  - [Taming Hope: Part One](../items/books/taming-hope-part-one.md)
+  - [Taming Hope: Part Three](../items/books/taming-hope-part-three.md)
+  - [Taming Hope: Part Two](../items/books/taming-hope-part-two.md)
+  - [The Nautiloid Adventurers](../items/books/the-nautiloid-adventurers.md)
 
-- **Kressa Bonedaughter**: [Kressa's Notes](https://bg3.wiki/wiki/Kressa%27s_Notes)
+- **Kressa Bonedaughter**: [Kressa's Notes](../items/books/kressas-notes.md)
 
-- **Krill**: [Home Post Dispatch: Fist Krill](https://bg3.wiki/wiki/Home_Post_Dispatch:_Fist_Krill)
+- **Krill**: [Home Post Dispatch: Fist Krill](../items/books/home-post-dispatch-fist-krill.md)
 
-- **Kroyce Tefoco**: [To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate](https://bg3.wiki/wiki/To_Oliver_Tefoco,_The_Bee_Hive,_Stormshore_Street,_Baldur%27s_Gate)
+- **Kroyce Tefoco**: [To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate](../items/books/to-oliver-tefoco-the-bee-hive-stormshore-street-baldurs-gate.md)
 
 ## L
 
-- **Landlord of Barren's Coop**: [Eviction Notice](https://bg3.wiki/wiki/Eviction_Notice)
+- **Landlord of Barren's Coop**: [Eviction Notice](../items/books/eviction-notice.md)
 
-- **Lanpos Biggs**: [Parchment (Steel Watch Foundry)](https://bg3.wiki/wiki/Parchment_(Steel_Watch_Foundry))
+- **Lanpos Biggs**: [Parchment (Steel Watch Foundry)](../items/books/parchment-steel-watch-foundry.md)
 
 - **Lenore De Hurst**
-  - [A Query from DeHurst](https://bg3.wiki/wiki/A_Query_from_DeHurst)
-  - [Letter to Yrre](https://bg3.wiki/wiki/Letter_to_Yrre)
+  - [A Query from DeHurst](../items/books/a-query-from-dehurst.md)
+  - [Letter to Yrre](../items/books/letter-to-yrre.md)
 
-- **Leon**: [Victoria's Note](https://bg3.wiki/wiki/Victoria%27s_Note)
+- **Leon**: [Victoria's Note](../items/books/victorias-note.md)
 
-- **Lia**: [Lia's To-Do List](https://bg3.wiki/wiki/Lia%27s_To-Do_List)
+- **Lia**: [Lia's To-Do List](../items/books/lias-to-do-list.md)
 
 - **Liara Portyr**
-  - [Investigation Priorities](https://bg3.wiki/wiki/Investigation_Priorities)
-  - [Steel Watcher Maintenance](https://bg3.wiki/wiki/Steel_Watcher_Maintenance)
+  - [Investigation Priorities](../items/books/investigation-priorities.md)
+  - [Steel Watcher Maintenance](../items/books/steel-watcher-maintenance.md)
 
-- **Listelia Dryselis**: [Personal Note (L)](https://bg3.wiki/wiki/Personal_Note_(L))
+- **Listelia Dryselis**: [Personal Note (L)](../items/books/personal-note-l.md)
 
-- **Lora Bergauz**: [Treasured Map](https://bg3.wiki/wiki/Treasured_Map)
+- **Lora Bergauz**: [Treasured Map](../items/books/treasured-map.md)
 
-- **Lord Hir Rillyn**: [Invitation to Lord Gortash](https://bg3.wiki/wiki/Invitation_to_Lord_Gortash)
+- **Lord Hir Rillyn**: [Invitation to Lord Gortash](../items/books/invitation-to-lord-gortash.md)
 
 - **Lorroakan**
-  - [Diary of a Mage](https://bg3.wiki/wiki/Diary_of_a_Mage)
-  - [FOR THE STOUT AND STURDY](https://bg3.wiki/wiki/FOR_THE_STOUT_AND_STURDY)
-  - [Letter from Lorroakan (Epilogue)](https://bg3.wiki/wiki/Letter_from_Lorroakan_(Epilogue))
-  - [Letter from Lorroakan (Rolan)](https://bg3.wiki/wiki/Letter_from_Lorroakan_(Rolan))
-  - [Lorroakan's Contract](https://bg3.wiki/wiki/Lorroakan%27s_Contract)
-  - [REQUIREMENTS](https://bg3.wiki/wiki/REQUIREMENTS)
+  - [Diary of a Mage](../items/books/diary-of-a-mage.md)
+  - [FOR THE STOUT AND STURDY](../items/books/for-the-stout-and-sturdy.md)
+  - [Letter from Lorroakan (Epilogue)](../items/books/letter-from-lorroakan-epilogue.md)
+  - [Letter from Lorroakan (Rolan)](../items/books/letter-from-lorroakan-rolan.md)
+  - [Lorroakan's Contract](../items/books/lorroakans-contract.md)
+  - [REQUIREMENTS](../items/books/requirements.md)
 
 - **Lu La Forza**
-  - [Immiscibility of Fluids](https://bg3.wiki/wiki/Immiscibility_of_Fluids)
-  - [To Bendobrus](https://bg3.wiki/wiki/To_Bendobrus)
+  - [Immiscibility of Fluids](../items/books/immiscibility-of-fluids.md)
+  - [To Bendobrus](../items/books/to-bendobrus.md)
 
-- **Luna Shorn**: [Harper Interrogation Transcript](https://bg3.wiki/wiki/Harper_Interrogation_Transcript)
+- **Luna Shorn**: [Harper Interrogation Transcript](../items/books/harper-interrogation-transcript.md)
 
-- **Lurianna Sauvage**: [My Darling Dufay](https://bg3.wiki/wiki/My_Darling_Dufay)
+- **Lurianna Sauvage**: [My Darling Dufay](../items/books/my-darling-dufay.md)
 
 ## M
 
 - **M.**
-  - [Letter from 'M'](https://bg3.wiki/wiki/Letter_from_%27M%27)
-  - [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel)
+  - [Letter from 'M'](../items/books/letter-from-m.md)
+  - [Letter to Ethel](../items/books/letter-to-ethel.md)
 
-- **Madeline Whitburn**: [I Have a Serious Complaint!](https://bg3.wiki/wiki/I_Have_a_Serious_Complaint!)
+- **Madeline Whitburn**: [I Have a Serious Complaint!](../items/books/i-have-a-serious-complaint.md)
 
-- **Maestro Hartstrum**: [Letter from 'The Fulfilled Heart'](https://bg3.wiki/wiki/Letter_from_%27The_Fulfilled_Heart%27)
+- **Maestro Hartstrum**: [Letter from 'The Fulfilled Heart'](../items/books/letter-from-the-fulfilled-heart.md)
 
 - **Malus Thorm**
-  - [Notice (Malus Thorm)](https://bg3.wiki/wiki/Notice_(Malus_Thorm))
-  - [Reithwin Necrology](https://bg3.wiki/wiki/Reithwin_Necrology)
-  - [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon%27s_Memorandum)
-  - [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register)
+  - [Notice (Malus Thorm)](../items/books/notice-malus-thorm.md)
+  - [Reithwin Necrology](../items/books/reithwin-necrology.md)
+  - [Surgeon's Memorandum](../items/books/surgeons-memorandum.md)
+  - [Tissue and Organ Register](../items/books/tissue-and-organ-register.md)
 
 - **Mama Bubbins**: [Happy Birthday Homer](https://bg3.wiki/wiki/Happy_Birthday_Homer)
 
-- **Manser Biggs**: [Poem for Lanpos](https://bg3.wiki/wiki/Poem_for_Lanpos)
+- **Manser Biggs**: [Poem for Lanpos](../items/books/poem-for-lanpos.md)
 
-- **Maria**: [Simple Letter](https://bg3.wiki/wiki/Simple_Letter)
+- **Maria**: [Simple Letter](../items/books/simple-letter.md)
 
 - **Martnev Oathoon**
-  - [Final Delivery](https://bg3.wiki/wiki/Final_Delivery)
-  - [Past Due Invoice](https://bg3.wiki/wiki/Past_Due_Invoice)
+  - [Final Delivery](../items/books/final-delivery.md)
+  - [Past Due Invoice](../items/books/past-due-invoice.md)
 
-- **Masha**: [Masha's Wedding Vows](https://bg3.wiki/wiki/Masha%27s_Wedding_Vows)
+- **Masha**: [Masha's Wedding Vows](../items/books/mashas-wedding-vows.md)
 
-- **Mask of Servitude**: [Faded Note](https://bg3.wiki/wiki/Faded_Note)
+- **Mask of Servitude**: [Faded Note](../items/books/faded-note.md)
 
-- **Mask of Terror (The Blushing Mermaid)**: [It's A Deal](https://bg3.wiki/wiki/It%27s_A_Deal)
+- **Mask of Terror (The Blushing Mermaid)**: [It's A Deal](../items/books/its-a-deal.md)
 
 - **Mayrina**
-  - [Hoof-Trodden Diary](https://bg3.wiki/wiki/Hoof-Trodden_Diary)
-  - [How to Kill a Hag](https://bg3.wiki/wiki/How_to_Kill_a_Hag)
-  - [Letter from Mayrina](https://bg3.wiki/wiki/Letter_from_Mayrina)
-  - [Letter from Mayrina (Epilogue)](https://bg3.wiki/wiki/Letter_from_Mayrina_(Epilogue))
+  - [Hoof-Trodden Diary](../items/books/hoof-trodden-diary.md)
+  - [How to Kill a Hag](../items/books/how-to-kill-a-hag.md)
+  - [Letter from Mayrina](../items/books/letter-from-mayrina.md)
+  - [Letter from Mayrina (Epilogue)](../items/books/letter-from-mayrina-epilogue.md)
 
-- **Meerna**: [Warden's Workbook](https://bg3.wiki/wiki/Warden%27s_Workbook)
+- **Meerna**: [Warden's Workbook](../items/books/wardens-workbook.md)
 
 - **Melodia Thorm**
-  - [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric)
-  - [Stained Letter](https://bg3.wiki/wiki/Stained_Letter)
+  - [Letter to Ketheric](../items/books/letter-to-ketheric.md)
+  - [Stained Letter](../items/books/stained-letter.md)
 
-- **Mercer**: [Dismissal of Staff](https://bg3.wiki/wiki/Dismissal_of_Staff)
+- **Mercer**: [Dismissal of Staff](../items/books/dismissal-of-staff.md)
 
 - **Miklaur**
-  - [BE WARNED](https://bg3.wiki/wiki/BE_WARNED)
-  - [Miklaur's Ledger](https://bg3.wiki/wiki/Miklaur%27s_Ledger)
+  - [BE WARNED](../items/books/be-warned.md)
+  - [Miklaur's Ledger](../items/books/miklaurs-ledger.md)
 
-- **Mindi**: [Shimmer the AMAZING](https://bg3.wiki/wiki/Shimmer_the_AMAZING)
+- **Mindi**: [Shimmer the AMAZING](../items/books/shimmer-the-amazing.md)
 
-- **Minsc**: [Domovoi Invocation](https://bg3.wiki/wiki/Domovoi_Invocation)
+- **Minsc**: [Domovoi Invocation](../items/books/domovoi-invocation.md)
 
 - **Minthara**
-  - [Drow's Letter](https://bg3.wiki/wiki/Drow%27s_Letter)
-  - [War Map](https://bg3.wiki/wiki/War_Map)
+  - [Drow's Letter](../items/books/drows-letter.md)
+  - [War Map](../items/books/war-map.md)
 
-- **Mirkon**: [Mirkon's Story](https://bg3.wiki/wiki/Mirkon%27s_Story)
+- **Mirkon**: [Mirkon's Story](../items/books/mirkons-story.md)
 
-- **Mistress Seamlock**: [Scented Letter](https://bg3.wiki/wiki/Scented_Letter)
+- **Mistress Seamlock**: [Scented Letter](../items/books/scented-letter.md)
 
-- **Mizora**: [Letter from Mizora](https://bg3.wiki/wiki/Letter_from_Mizora)
+- **Mizora**: [Letter from Mizora](../items/books/letter-from-mizora.md)
 
 - **Mol**
-  - [Letter from Mol](https://bg3.wiki/wiki/Letter_from_Mol)
-  - [Note from Mol](https://bg3.wiki/wiki/Note_from_Mol)
+  - [Letter from Mol](../items/books/letter-from-mol.md)
+  - [Note from Mol](../items/books/note-from-mol.md)
 
-- **Mommers**: [To Lily Chazman, Provoss Academy](https://bg3.wiki/wiki/To_Lily_Chazman,_Provoss_Academy)
+- **Mommers**: [To Lily Chazman, Provoss Academy](../items/books/to-lily-chazman-provoss-academy.md)
 
-- **Morgan**: [Letter from Morgan](https://bg3.wiki/wiki/Letter_from_Morgan)
+- **Morgan**: [Letter from Morgan](../items/books/letter-from-morgan.md)
 
 - **Mystic Carrion**
-  - [Acquisitions Record](https://bg3.wiki/wiki/Acquisitions_Record)
-  - [Blood-Stained Warning](https://bg3.wiki/wiki/Blood-Stained_Warning)
-  - [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras)
-  - [Parchment (Jannath's Estate)](https://bg3.wiki/wiki/Parchment_(Jannath%27s_Estate))
-  - [Parchment (Lower City)](https://bg3.wiki/wiki/Parchment_(Lower_City))
-  - [Threat from Mystic Carrion](https://bg3.wiki/wiki/Threat_from_Mystic_Carrion)
+  - [Acquisitions Record](../items/books/acquisitions-record.md)
+  - [Blood-Stained Warning](../items/books/blood-stained-warning.md)
+  - [Letter to Oskar Fevras](../items/books/letter-to-oskar-fevras.md)
+  - [Parchment (Jannath's Estate)](../items/books/parchment-jannaths-estate.md)
+  - [Parchment (Lower City)](../items/books/parchment-lower-city.md)
+  - [Threat from Mystic Carrion](../items/books/threat-from-mystic-carrion.md)
 
 ## N
 
-- **Naaber**: [Letter from Naaber](https://bg3.wiki/wiki/Letter_from_Naaber)
+- **Naaber**: [Letter from Naaber](../items/books/letter-from-naaber.md)
 
-- **Nansi Gretta**: [To Baldur's Gate Book Club, with apologies](https://bg3.wiki/wiki/To_Baldur%27s_Gate_Book_Club,_with_apologies)
+- **Nansi Gretta**: [To Baldur's Gate Book Club, with apologies](../items/books/to-baldurs-gate-book-club-with-apologies.md)
 
-- **Nashkellan**: [Urgent Report for Duke Ravengard](https://bg3.wiki/wiki/Urgent_Report_for_Duke_Ravengard)
+- **Nashkellan**: [Urgent Report for Duke Ravengard](../items/books/urgent-report-for-duke-ravengard.md)
 
-- **Nestor**: [Nestor's Warning](https://bg3.wiki/wiki/Nestor%27s_Warning)
+- **Nestor**: [Nestor's Warning](../items/books/nestors-warning.md)
 
-- **Nightmist**: [Exciting News!](https://bg3.wiki/wiki/Exciting_News!)
+- **Nightmist**: [Exciting News!](../items/books/exciting-news.md)
 
 - **Nine-Fingers Keene**
-  - [Dead or Alive](https://bg3.wiki/wiki/Dead_or_Alive)
-  - [Letter from Nine-Fingers](https://bg3.wiki/wiki/Letter_from_Nine-Fingers)
-  - [Missed Payment](https://bg3.wiki/wiki/Missed_Payment)
-  - [Our Offer Remains Open](https://bg3.wiki/wiki/Our_Offer_Remains_Open)
-  - [Shipment Orders](https://bg3.wiki/wiki/Shipment_Orders)
+  - [Dead or Alive](../items/books/dead-or-alive.md)
+  - [Letter from Nine-Fingers](../items/books/letter-from-nine-fingers.md)
+  - [Missed Payment](../items/books/missed-payment.md)
+  - [Our Offer Remains Open](../items/books/our-offer-remains-open.md)
+  - [Shipment Orders](../items/books/shipment-orders.md)
 
-- **Nocturne**: [Letter from Nocturne](https://bg3.wiki/wiki/Letter_from_Nocturne)
+- **Nocturne**: [Letter from Nocturne](../items/books/letter-from-nocturne.md)
 
 - **Norya Baker**
-  - [A Future (To Vilmina)](https://bg3.wiki/wiki/A_Future_(To_Vilmina))
-  - [A Memory (To Vilmina)](https://bg3.wiki/wiki/A_Memory_(To_Vilmina))
+  - [A Future (To Vilmina)](../items/books/a-future-to-vilmina.md)
+  - [A Memory (To Vilmina)](../items/books/a-memory-to-vilmina.md)
 
-- **Nov Shmoz**: [Kibbles for Snicker](https://bg3.wiki/wiki/Kibbles_for_Snicker)
+- **Nov Shmoz**: [Kibbles for Snicker](../items/books/kibbles-for-snicker.md)
 
 ## O
 
-- **Of Thine Will**: [Return at Once](https://bg3.wiki/wiki/Return_at_Once)
+- **Of Thine Will**: [Return at Once](../items/books/return-at-once.md)
 
-- **Old Garlow**: [A Greeting to this Home's New Occupants](https://bg3.wiki/wiki/A_Greeting_to_this_Home%27s_New_Occupants)
+- **Old Garlow**: [A Greeting to this Home's New Occupants](../items/books/a-greeting-to-this-homes-new-occupants.md)
 
-- **Oliver Tefoco**: [Congratulations (And a Surprise!)](https://bg3.wiki/wiki/Congratulations_(And_a_Surprise!))
+- **Oliver Tefoco**: [Congratulations (And a Surprise!)](../items/books/congratulations-and-a-surprise.md)
 
-- **Olodan**: [Half-Torn Note](https://bg3.wiki/wiki/Half-Torn_Note)
+- **Olodan**: [Half-Torn Note](../items/books/half-torn-note.md)
 
 - **Omotola**
-  - [Precious delivery](https://bg3.wiki/wiki/Precious_delivery)
-  - [Your New Ring](https://bg3.wiki/wiki/Your_New_Ring)
+  - [Precious delivery](../items/books/precious-delivery.md)
+  - [Your New Ring](../items/books/your-new-ring.md)
 
-- **Ontur**: [Preperations - prepared!](https://bg3.wiki/wiki/Preperations_-_prepared!)
+- **Ontur**: [Preperations - prepared!](../items/books/preperations-prepared.md)
 
 - **Orin**
-  - [A Plan for Chaos](https://bg3.wiki/wiki/A_Plan_for_Chaos)
-  - [Abazigal, the Fourth](https://bg3.wiki/wiki/Abazigal,_the_Fourth)
-  - [Amelyssan, the Sixth](https://bg3.wiki/wiki/Amelyssan,_the_Sixth)
-  - [Assassin's Instructions](https://bg3.wiki/wiki/Assassin%27s_Instructions)
-  - [Balthazar, the Fifth](https://bg3.wiki/wiki/Balthazar,_the_Fifth)
-  - [Bloodied Note (Lower City)](https://bg3.wiki/wiki/Bloodied_Note_(Lower_City))
-  - [Bloody Message](https://bg3.wiki/wiki/Bloody_Message)
-  - [Crumpled Note Scrawled in Blood](https://bg3.wiki/wiki/Crumpled_Note_Scrawled_in_Blood)
-  - [Illasera, the First](https://bg3.wiki/wiki/Illasera,_the_First)
-  - [Kill Order](https://bg3.wiki/wiki/Kill_Order)
-  - [Kudos on the Murder of Gortash!](https://bg3.wiki/wiki/Kudos_on_the_Murder_of_Gortash!)
-  - [Kudos on the Murder of Gortash! (no tribunal)](https://bg3.wiki/wiki/Kudos_on_the_Murder_of_Gortash!_(no_tribunal))
-  - [Letter from Orin](https://bg3.wiki/wiki/Letter_from_Orin)
-  - [Letter with Sticky Red Blots](https://bg3.wiki/wiki/Letter_with_Sticky_Red_Blots)
-  - [Sendai, the Third](https://bg3.wiki/wiki/Sendai,_the_Third)
-  - [Strangely Scented Note](https://bg3.wiki/wiki/Strangely_Scented_Note)
-  - [Strike in Bhaal's Name!](https://bg3.wiki/wiki/Strike_in_Bhaal%27s_Name!)
-  - [Yaga-Shura, the Second](https://bg3.wiki/wiki/Yaga-Shura,_the_Second)
+  - [A Plan for Chaos](../items/books/a-plan-for-chaos.md)
+  - [Abazigal, the Fourth](../items/books/abazigal-the-fourth.md)
+  - [Amelyssan, the Sixth](../items/books/amelyssan-the-sixth.md)
+  - [Assassin's Instructions](../items/books/assassins-instructions.md)
+  - [Balthazar, the Fifth](../items/books/balthazar-the-fifth.md)
+  - [Bloodied Note (Lower City)](../items/books/bloodied-note-lower-city.md)
+  - [Bloody Message](../items/books/bloody-message.md)
+  - [Crumpled Note Scrawled in Blood](../items/books/crumpled-note-scrawled-in-blood.md)
+  - [Illasera, the First](../items/books/illasera-the-first.md)
+  - [Kill Order](../items/books/kill-order.md)
+  - [Kudos on the Murder of Gortash!](../items/books/kudos-on-the-murder-of-gortash.md)
+  - [Kudos on the Murder of Gortash! (no tribunal)](../items/books/kudos-on-the-murder-of-gortash-no-tribunal.md)
+  - [Letter from Orin](../items/books/letter-from-orin.md)
+  - [Letter with Sticky Red Blots](../items/books/letter-with-sticky-red-blots.md)
+  - [Sendai, the Third](../items/books/sendai-the-third.md)
+  - [Strangely Scented Note](../items/books/strangely-scented-note.md)
+  - [Strike in Bhaal's Name!](../items/books/strike-in-bhaals-name.md)
+  - [Yaga-Shura, the Second](../items/books/yaga-shura-the-second.md)
 
-- **Orvil**: [Dear Quil](https://bg3.wiki/wiki/Dear_Quil)
+- **Orvil**: [Dear Quil](../items/books/dear-quil.md)
 
 - **Oskar Fevras**
-  - [For The Discerning Eyes of Oskar Fevras ONLY](https://bg3.wiki/wiki/For_The_Discerning_Eyes_of_Oskar_Fevras_ONLY)
-  - [For the Eyes Of Lady Jannath ONLY](https://bg3.wiki/wiki/For_the_Eyes_Of_Lady_Jannath_ONLY)
-  - [Unsent Letter (Oskar Fevras)](https://bg3.wiki/wiki/Unsent_Letter_(Oskar_Fevras))
+  - [For The Discerning Eyes of Oskar Fevras ONLY](../items/books/for-the-discerning-eyes-of-oskar-fevras-only.md)
+  - [For the Eyes Of Lady Jannath ONLY](../items/books/for-the-eyes-of-lady-jannath-only.md)
+  - [Unsent Letter (Oskar Fevras)](../items/books/unsent-letter-oskar-fevras.md)
 
 ## P
 
-- **Pagis Rhee, High Harper of Cloakwood Chapter**: [Letter to Rion](https://bg3.wiki/wiki/Letter_to_Rion)
+- **Pagis Rhee, High Harper of Cloakwood Chapter**: [Letter to Rion](../items/books/letter-to-rion.md)
 
 - **Pammella Nortale**
-  - [Draft Letter to Lord Whitburn](https://bg3.wiki/wiki/Draft_Letter_to_Lord_Whitburn)
-  - [Nortale's Hostel - House Rules](https://bg3.wiki/wiki/Nortale%27s_Hostel_-_House_Rules)
+  - [Draft Letter to Lord Whitburn](../items/books/draft-letter-to-lord-whitburn.md)
+  - [Nortale's Hostel - House Rules](../items/books/nortales-hostel-house-rules.md)
 
-- **Papa Fins**: [Map to Buried Treasure](https://bg3.wiki/wiki/Map_to_Buried_Treasure)
+- **Papa Fins**: [Map to Buried Treasure](../items/books/map-to-buried-treasure.md)
 
-- **Parents of Casteve**: [Beloved Sons](https://bg3.wiki/wiki/Beloved_Sons)
+- **Parents of Casteve**: [Beloved Sons](../items/books/beloved-sons.md)
 
-- **Philomeen**: [Hand-Drawn Map](https://bg3.wiki/wiki/Hand-Drawn_Map)
+- **Philomeen**: [Hand-Drawn Map](../items/books/hand-drawn-map.md)
 
-- **Phoenix Lubbins**: [A Plea to Gortash](https://bg3.wiki/wiki/A_Plea_to_Gortash)
+- **Phoenix Lubbins**: [A Plea to Gortash](../items/books/a-plea-to-gortash.md)
 
-- **PJ Stubbs**: [Flowery Shite](https://bg3.wiki/wiki/Flowery_Shite)
+- **PJ Stubbs**: [Flowery Shite](../items/books/flowery-shite.md)
 
-- **Polandulus**: [To Clotilda](https://bg3.wiki/wiki/To_Clotilda)
+- **Polandulus**: [To Clotilda](../items/books/to-clotilda.md)
 
-- **Popper**: [Note from BUSINESSLORD POPPER](https://bg3.wiki/wiki/Note_from_BUSINESSLORD_POPPER)
+- **Popper**: [Note from BUSINESSLORD POPPER](../items/books/note-from-businesslord-popper.md)
 
 ## Q
 
@@ -797,389 +797,389 @@ Other forms of written material can be found at:
 
 ## R
 
-- **R. Pickens**: [An Open Letter on Oppression and Peacocks](https://bg3.wiki/wiki/An_Open_Letter_on_Oppression_and_Peacocks)
+- **R. Pickens**: [An Open Letter on Oppression and Peacocks](../items/books/an-open-letter-on-oppression-and-peacocks.md)
 
-- **Racha**: [Note to Self](https://bg3.wiki/wiki/Note_to_Self)
+- **Racha**: [Note to Self](../items/books/note-to-self.md)
 
 - **Rakath Glitterbeard**
-  - [Counting House Accounts - Number 47](https://bg3.wiki/wiki/Counting_House_Accounts_-_Number_47)
-  - [From the Desk of Rakath Glitterbeard, Head Banker](https://bg3.wiki/wiki/From_the_Desk_of_Rakath_Glitterbeard,_Head_Banker)
-  - [Instructions for Receipt of Chest](https://bg3.wiki/wiki/Instructions_for_Receipt_of_Chest)
-  - [To Orkan Toadbreath](https://bg3.wiki/wiki/To_Orkan_Toadbreath)
+  - [Counting House Accounts - Number 47](../items/books/counting-house-accounts-number-47.md)
+  - [From the Desk of Rakath Glitterbeard, Head Banker](../items/books/from-the-desk-of-rakath-glitterbeard-head-banker.md)
+  - [Instructions for Receipt of Chest](../items/books/instructions-for-receipt-of-chest.md)
+  - [To Orkan Toadbreath](../items/books/to-orkan-toadbreath.md)
 
-- **Ramazith**: [The Path to Elminster](https://bg3.wiki/wiki/The_Path_to_Elminster)
+- **Ramazith**: [The Path to Elminster](../items/books/the-path-to-elminster.md)
 
 - **Raphael**
-  - [Contract: Mol](https://bg3.wiki/wiki/Contract:_Mol)
-  - [Debt Consolidation](https://bg3.wiki/wiki/Debt_Consolidation)
-  - [Letter to Voss](https://bg3.wiki/wiki/Letter_to_Voss)
-  - [List of Debtors](https://bg3.wiki/wiki/List_of_Debtors)
-  - [Orders for Archivist](https://bg3.wiki/wiki/Orders_for_Archivist)
-  - [Raphael's Notes](https://bg3.wiki/wiki/Raphael%27s_Notes)
-  - [Raphael's Notes (deal made)](https://bg3.wiki/wiki/Raphael%27s_Notes_(deal_made))
-  - [White Bishop - Orders](https://bg3.wiki/wiki/White_Bishop_-_Orders)
-  - [White Knight - Orders](https://bg3.wiki/wiki/White_Knight_-_Orders)
-  - [White Pawn - Orders](https://bg3.wiki/wiki/White_Pawn_-_Orders)
+  - [Contract: Mol](../items/books/contract-mol.md)
+  - [Debt Consolidation](../items/books/debt-consolidation.md)
+  - [Letter to Voss](../items/books/letter-to-voss.md)
+  - [List of Debtors](../lists/list-of-debtors.md)
+  - [Orders for Archivist](../items/books/orders-for-archivist.md)
+  - [Raphael's Notes](../items/books/raphaels-notes.md)
+  - [Raphael's Notes (deal made)](../items/books/raphaels-notes-deal-made.md)
+  - [White Bishop - Orders](../items/books/white-bishop-orders.md)
+  - [White Knight - Orders](../items/books/white-knight-orders.md)
+  - [White Pawn - Orders](../items/books/white-pawn-orders.md)
 
 - **Redhammer**
-  - [Letter of Resignation](https://bg3.wiki/wiki/Letter_of_Resignation)
-  - [Reminder to Self](https://bg3.wiki/wiki/Reminder_to_Self)
-  - [Scribbled Scrap](https://bg3.wiki/wiki/Scribbled_Scrap)
+  - [Letter of Resignation](../items/books/letter-of-resignation.md)
+  - [Reminder to Self](../items/books/reminder-to-self.md)
+  - [Scribbled Scrap](../items/books/scribbled-scrap.md)
 
 - **Regis**: [Final Warning](https://bg3.wiki/wiki/Final_Warning)
 
-- **Reithwin Town Crier**: [Town Crier's Announcements](https://bg3.wiki/wiki/Town_Crier%27s_Announcements)
+- **Reithwin Town Crier**: [Town Crier's Announcements](../items/books/town-criers-announcements.md)
 
-- **Rhea**: [Letter](https://bg3.wiki/wiki/Letter)
+- **Rhea**: [Letter](../items/books/letter.md)
 
-- **Rilsa Rael**: [Note from Kingpin Rilsa](https://bg3.wiki/wiki/Note_from_Kingpin_Rilsa)
+- **Rilsa Rael**: [Note from Kingpin Rilsa](../items/books/note-from-kingpin-rilsa.md)
 
-- **Rion**: [Unsent Sending](https://bg3.wiki/wiki/Unsent_Sending)
+- **Rion**: [Unsent Sending](../items/books/unsent-sending.md)
 
 - **Roah Moonglow**
-  - [Keep an Eye on Rugan](https://bg3.wiki/wiki/Keep_an_Eye_on_Rugan)
-  - [Observation Notes](https://bg3.wiki/wiki/Observation_Notes)
+  - [Keep an Eye on Rugan](../items/books/keep-an-eye-on-rugan.md)
+  - [Observation Notes](../items/books/observation-notes.md)
 
 ## S
 
-- **S.**: [Tough Letter](https://bg3.wiki/wiki/Tough_Letter)
+- **S.**: [Tough Letter](../items/books/tough-letter.md)
 
-- **Sabine, Freddie, and the kids x**: [Thank You for Dinner](https://bg3.wiki/wiki/Thank_You_for_Dinner)
+- **Sabine, Freddie, and the kids x**: [Thank You for Dinner](../items/books/thank-you-for-dinner.md)
 
 - **Sarevok Anchev**
-  - [A page from Sarevok's book](https://bg3.wiki/wiki/A_page_from_Sarevok%27s_book)
-  - [Keeping Up Appearances](https://bg3.wiki/wiki/Keeping_Up_Appearances)
-  - [Letter from Sarevok](https://bg3.wiki/wiki/Letter_from_Sarevok)
+  - [A page from Sarevok's book](../items/books/a-page-from-sarevoks-book.md)
+  - [Keeping Up Appearances](../items/books/keeping-up-appearances.md)
+  - [Letter from Sarevok](../items/books/letter-from-sarevok.md)
 
 - **Sarin**
-  - [Stained Journal Fragment](https://bg3.wiki/wiki/Stained_Journal_Fragment)
-  - [Torn Journal Fragment](https://bg3.wiki/wiki/Torn_Journal_Fragment)
+  - [Stained Journal Fragment](../items/books/stained-journal-fragment.md)
+  - [Torn Journal Fragment](../items/books/torn-journal-fragment.md)
 
-- **Sazza**: [Parchment from Sazza](https://bg3.wiki/wiki/Parchment_from_Sazza)
+- **Sazza**: [Parchment from Sazza](../items/books/parchment-from-sazza.md)
 
-- **Sceleritas Fel**: [Bhaal Butler's Checklist – Morning](https://bg3.wiki/wiki/Bhaal_Butler%27s_Checklist_%E2%80%93_Morning)
+- **Sceleritas Fel**: [Bhaal Butler's Checklist – Morning](../items/books/bhaal-butlers-checklist-morning.md)
 
-- **Sebastian**: [Letter from Sebastian](https://bg3.wiki/wiki/Letter_from_Sebastian)
+- **Sebastian**: [Letter from Sebastian](../items/books/letter-from-sebastian.md)
 
-- **Sevrin Bask**: [Rejection Letter](https://bg3.wiki/wiki/Rejection_Letter)
+- **Sevrin Bask**: [Rejection Letter](../items/books/rejection-letter.md)
 
-- **Seyama**: [Flaming Fist Company Applications Approved](https://bg3.wiki/wiki/Flaming_Fist_Company_Applications_Approved)
+- **Seyama**: [Flaming Fist Company Applications Approved](../items/books/flaming-fist-company-applications-approved.md)
 
-- **Shadowheart**: [Hastily Written Note (Night Orchid Cave)](https://bg3.wiki/wiki/Hastily_Written_Note_(Night_Orchid_Cave))
+- **Shadowheart**: [Hastily Written Note (Night Orchid Cave)](../items/books/hastily-written-note-night-orchid-cave.md)
 
-- **Shallar Overseer**: [An Unexpected Talent](https://bg3.wiki/wiki/An_Unexpected_Talent)
+- **Shallar Overseer**: [An Unexpected Talent](../items/books/an-unexpected-talent.md)
 
-- **Sir Grousel**: [For Duke Stelmane](https://bg3.wiki/wiki/For_Duke_Stelmane)
+- **Sir Grousel**: [For Duke Stelmane](../items/books/for-duke-stelmane.md)
 
-- **Skalgarrad**: [Tin Mine Report](https://bg3.wiki/wiki/Tin_Mine_Report)
+- **Skalgarrad**: [Tin Mine Report](../items/books/tin-mine-report.md)
 
-- **Skarai**: [Note from Skarai](https://bg3.wiki/wiki/Note_from_Skarai)
+- **Skarai**: [Note from Skarai](../items/books/note-from-skarai.md)
 
-- **Sneggers**: [Smuggler's Note](https://bg3.wiki/wiki/Smuggler%27s_Note)
+- **Sneggers**: [Smuggler's Note](../items/books/smugglers-note.md)
 
 - **Society of Brilliance**
-  - [An Opportunity from the Society of Brilliance](https://bg3.wiki/wiki/An_Opportunity_from_the_Society_of_Brilliance)
-  - [Cautionary Note](https://bg3.wiki/wiki/Cautionary_Note)
-  - [Concerning the Future of Baldur's Gate](https://bg3.wiki/wiki/Concerning_the_Future_of_Baldur%27s_Gate)
-  - [Open Call for Adventurers on Behalf of the Society](https://bg3.wiki/wiki/Open_Call_for_Adventurers_on_Behalf_of_the_Society)
+  - [An Opportunity from the Society of Brilliance](../items/books/an-opportunity-from-the-society-of-brilliance.md)
+  - [Cautionary Note](../items/books/cautionary-note.md)
+  - [Concerning the Future of Baldur's Gate](../items/books/concerning-the-future-of-baldurs-gate.md)
+  - [Open Call for Adventurers on Behalf of the Society](../items/books/open-call-for-adventurers-on-behalf-of-the-society.md)
 
-- **Son of Sir Gorran Penghyst**: [A Letter For Home](https://bg3.wiki/wiki/A_Letter_For_Home)
+- **Son of Sir Gorran Penghyst**: [A Letter For Home](../items/books/a-letter-for-home.md)
 
-- **Stiv**: [Stiv's Wedding Vows](https://bg3.wiki/wiki/Stiv%27s_Wedding_Vows)
+- **Stiv**: [Stiv's Wedding Vows](../items/books/stivs-wedding-vows.md)
 
-- **Stivvo**: [Clerk's Letter](https://bg3.wiki/wiki/Clerk%27s_Letter)
+- **Stivvo**: [Clerk's Letter](../items/books/clerks-letter.md)
 
-- **Stompinn' Borzz the Ratcatcher**: [Rat Trouble?](https://bg3.wiki/wiki/Rat_Trouble%3F)
+- **Stompinn' Borzz the Ratcatcher**: [Rat Trouble?](../items/books/rat-trouble.md)
 
-- **Strange Ox**: [Slightly Slimy Note](https://bg3.wiki/wiki/Slightly_Slimy_Note)
+- **Strange Ox**: [Slightly Slimy Note](../items/books/slightly-slimy-note.md)
 
-- **Strangler Luke**: [Strangledeath Manifesto](https://bg3.wiki/wiki/Strangledeath_Manifesto)
+- **Strangler Luke**: [Strangledeath Manifesto](../items/books/strangledeath-manifesto.md)
 
-- **Sybil**: [Undelivered Letter](https://bg3.wiki/wiki/Undelivered_Letter)
+- **Sybil**: [Undelivered Letter](../items/books/undelivered-letter.md)
 
-- **Sylai**: [Letter from Sylai](https://bg3.wiki/wiki/Letter_from_Sylai)
+- **Sylai**: [Letter from Sylai](../items/books/letter-from-sylai.md)
 
-- **Sylvira Savikas**: [As Per My Last Letter](https://bg3.wiki/wiki/As_Per_My_Last_Letter)
+- **Sylvira Savikas**: [As Per My Last Letter](../items/books/as-per-my-last-letter.md)
 
 ## T
 
 - **Tamia Holzt**
-  - [Guard Rotation](https://bg3.wiki/wiki/Guard_Rotation)
-  - [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
+  - [Guard Rotation](../items/books/guard-rotation.md)
+  - [Submersible Memorandum](../items/books/submersible-memorandum.md)
 
 - **Tarhun Mnemonis**
-  - [Neatly-Written Note](https://bg3.wiki/wiki/Neatly-Written_Note)
-  - [Orders for Staff](https://bg3.wiki/wiki/Orders_for_Staff)
+  - [Neatly-Written Note](../items/books/neatly-written-note.md)
+  - [Orders for Staff](../items/books/orders-for-staff.md)
 
-- **Thamberg**: [Our Little Secret](https://bg3.wiki/wiki/Our_Little_Secret)
+- **Thamberg**: [Our Little Secret](../items/books/our-little-secret.md)
 
-- **The Anti-Lunar League**: [Crimes of the Moonmaiden](https://bg3.wiki/wiki/Crimes_of_the_Moonmaiden)
+- **The Anti-Lunar League**: [Crimes of the Moonmaiden](../items/books/crimes-of-the-moonmaiden.md)
 
-- **The Apothecary**: [Letter from 'The Apothecary'](https://bg3.wiki/wiki/Letter_from_%27The_Apothecary%27)
+- **The Apothecary**: [Letter from 'The Apothecary'](../items/books/letter-from-the-apothecary.md)
 
-- **The Cowled Wizards of Amn**: [Correspondence](https://bg3.wiki/wiki/Correspondence)
+- **The Cowled Wizards of Amn**: [Correspondence](../items/books/correspondence.md)
 
 - **The Emperor**
-  - [Dear Ansur](https://bg3.wiki/wiki/Dear_Ansur)
-  - [Missive from the Emperor](https://bg3.wiki/wiki/Missive_from_the_Emperor)
+  - [Dear Ansur](../items/books/dear-ansur.md)
+  - [Missive from the Emperor](../items/books/missive-from-the-emperor.md)
 
-- **The Good Wife Sutton**: [A Plea](https://bg3.wiki/wiki/A_Plea)
+- **The Good Wife Sutton**: [A Plea](../items/books/a-plea.md)
 
 - **The Guild**
-  - [Eyes and Ears Report](https://bg3.wiki/wiki/Eyes_and_Ears_Report)
-  - [Guildmaster's Orders](https://bg3.wiki/wiki/Guildmaster%27s_Orders)
-  - [Old notes](https://bg3.wiki/wiki/Old_notes)
-  - [Scroll (Amphol dossier)](https://bg3.wiki/wiki/Scroll_(Amphol_dossier))
-  - [Scroll (dossier)](https://bg3.wiki/wiki/Scroll_(dossier))
-  - [Scroll (Edwynna dossier)](https://bg3.wiki/wiki/Scroll_(Edwynna_dossier))
-  - [Scroll (Hoots Hooligan dossier)](https://bg3.wiki/wiki/Scroll_(Hoots_Hooligan_dossier))
-  - [Scroll (Lady Durinbold dossier)](https://bg3.wiki/wiki/Scroll_(Lady_Durinbold_dossier))
+  - [Eyes and Ears Report](../items/books/eyes-and-ears-report.md)
+  - [Guildmaster's Orders](../items/books/guildmasters-orders.md)
+  - [Old notes](../items/books/old-notes.md)
+  - [Scroll (Amphol dossier)](../items/books/scroll-amphol-dossier.md)
+  - [Scroll (dossier)](../items/books/scroll-dossier.md)
+  - [Scroll (Edwynna dossier)](../items/books/scroll-edwynna-dossier.md)
+  - [Scroll (Hoots Hooligan dossier)](../items/books/scroll-hoots-hooligan-dossier.md)
+  - [Scroll (Lady Durinbold dossier)](../items/books/scroll-lady-durinbold-dossier.md)
 
-- **The Guild of Blacksmiths**: [Gyldro's Meister Certificate](https://bg3.wiki/wiki/Gyldro%27s_Meister_Certificate)
+- **The Guild of Blacksmiths**: [Gyldro's Meister Certificate](../items/books/gyldros-meister-certificate.md)
 
-- **The Guild of Great Genius**: [Official Guild Letter](https://bg3.wiki/wiki/Official_Guild_Letter)
+- **The Guild of Great Genius**: [Official Guild Letter](../items/books/official-guild-letter.md)
 
-- **The Warden**: [Moonrise Towers Prisoner Log](https://bg3.wiki/wiki/Moonrise_Towers_Prisoner_Log)
+- **The Warden**: [Moonrise Towers Prisoner Log](../items/books/moonrise-towers-prisoner-log.md)
 
-- **Thegglis Tefoco**: [Hi from Boareskyr Bridge! (We're alright)](https://bg3.wiki/wiki/Hi_from_Boareskyr_Bridge!_(We%27re_alright))
+- **Thegglis Tefoco**: [Hi from Boareskyr Bridge! (We're alright)](../items/books/hi-from-boareskyr-bridge-were-alright.md)
 
-- **Theodore Thistlewhistle**: [Correspondence from Theodore Thistlewhistle](https://bg3.wiki/wiki/Correspondence_from_Theodore_Thistlewhistle)
+- **Theodore Thistlewhistle**: [Correspondence from Theodore Thistlewhistle](../items/books/correspondence-from-theodore-thistlewhistle.md)
 
-- **Therezzyn**: [Notice to Varsh Ko'kuu](https://bg3.wiki/wiki/Notice_to_Varsh_Ko%27kuu)
+- **Therezzyn**: [Notice to Varsh Ko'kuu](../items/books/notice-to-varsh-kokuu.md)
 
-- **Three-Piece**: [Hey Dez](https://bg3.wiki/wiki/Hey_Dez)
+- **Three-Piece**: [Hey Dez](../items/books/hey-dez.md)
 
-- **Thrumbo**: [Thrumbo's Note](https://bg3.wiki/wiki/Thrumbo%27s_Note)
+- **Thrumbo**: [Thrumbo's Note](../items/books/thrumbos-note.md)
 
-- **Thuldra Thuldrin**: [Request for Alms](https://bg3.wiki/wiki/Request_for_Alms)
+- **Thuldra Thuldrin**: [Request for Alms](../items/books/request-for-alms.md)
 
-- **Tim Twofingers**: [An Overdue Reunion](https://bg3.wiki/wiki/An_Overdue_Reunion)
+- **Tim Twofingers**: [An Overdue Reunion](../items/books/an-overdue-reunion.md)
 
-- **Tobia**: [Offering My Services](https://bg3.wiki/wiki/Offering_My_Services)
+- **Tobia**: [Offering My Services](../items/books/offering-my-services.md)
 
-- **Tricia**: [Dear Sis...](https://bg3.wiki/wiki/Dear_Sis...)
+- **Tricia**: [Dear Sis...](../items/books/dear-sis.md)
 
-- **Ty Willowbrook**: [Headline Brainstorming](https://bg3.wiki/wiki/Headline_Brainstorming)
+- **Ty Willowbrook**: [Headline Brainstorming](../items/books/headline-brainstorming.md)
 
 ## U
 
-- **Uktar**: [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
+- **Uktar**: [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md)
 
 - **Ulder Ravengard**
-  - [Florrick's Demotion Notice](https://bg3.wiki/wiki/Florrick%27s_Demotion_Notice)
-  - [Letter from Ravengard](https://bg3.wiki/wiki/Letter_from_Ravengard)
-  - [Letter from Ulder Ravengard](https://bg3.wiki/wiki/Letter_from_Ulder_Ravengard)
-  - [Orders from Duke Ravengard](https://bg3.wiki/wiki/Orders_from_Duke_Ravengard)
-  - [SPECIAL ORDER](https://bg3.wiki/wiki/SPECIAL_ORDER)
+  - [Florrick's Demotion Notice](../items/books/florricks-demotion-notice.md)
+  - [Letter from Ravengard](../items/books/letter-from-ravengard.md)
+  - [Letter from Ulder Ravengard](../items/books/letter-from-ulder-ravengard.md)
+  - [Orders from Duke Ravengard](../items/books/orders-from-duke-ravengard.md)
+  - [SPECIAL ORDER](../items/books/special-order.md)
 
-- **Ulova**: [Official Print Job](https://bg3.wiki/wiki/Official_Print_Job)
+- **Ulova**: [Official Print Job](../items/books/official-print-job.md)
 
 - **unknown**
-  - ['Let's meet'](https://bg3.wiki/wiki/%27Let%27s_meet%27)
-  - ['Missing' Poster](https://bg3.wiki/wiki/%27Missing%27_Poster)
-  - ['One last chance'](https://bg3.wiki/wiki/%27One_last_chance%27)
-  - ['To silence'](https://bg3.wiki/wiki/%27To_silence%27)
-  - [A Heartfelt Confession](https://bg3.wiki/wiki/A_Heartfelt_Confession)
-  - [A Home for Every Working Baldurian!](https://bg3.wiki/wiki/A_Home_for_Every_Working_Baldurian!)
-  - [A Plea for Freedom](https://bg3.wiki/wiki/A_Plea_for_Freedom)
-  - [A Plea for Protection](https://bg3.wiki/wiki/A_Plea_for_Protection)
-  - [A Plea to the Gods](https://bg3.wiki/wiki/A_Plea_to_the_Gods)
-  - [A Rich and Fertile Land](https://bg3.wiki/wiki/A_Rich_and_Fertile_Land)
-  - [A sheep butchered with creative zeal.](https://bg3.wiki/wiki/A_sheep_butchered_with_creative_zeal.)
-  - [A Warning to the Sword Coast](https://bg3.wiki/wiki/A_Warning_to_the_Sword_Coast)
-  - [Absolute Orders: Newborn](https://bg3.wiki/wiki/Absolute_Orders:_Newborn)
-  - [An Assurance](https://bg3.wiki/wiki/An_Assurance)
-  - [An Open Heresy](https://bg3.wiki/wiki/An_Open_Heresy)
-  - [Ancient Scroll](https://bg3.wiki/wiki/Ancient_Scroll)
-  - [Anonymous letter (Lady Jannath's Estate)](https://bg3.wiki/wiki/Anonymous_letter_(Lady_Jannath%27s_Estate))
-  - [Anonymous letter (Sword Coast Couriers)](https://bg3.wiki/wiki/Anonymous_letter_(Sword_Coast_Couriers))
-  - [Ansur's Finest Recruitment Poster](https://bg3.wiki/wiki/Ansur%27s_Finest_Recruitment_Poster)
-  - [Anything Spare?](https://bg3.wiki/wiki/Anything_Spare%3F)
-  - [Apostle Diary](https://bg3.wiki/wiki/Apostle_Diary)
-  - [Archducal Coronation - Admission Pass](https://bg3.wiki/wiki/Archducal_Coronation_-_Admission_Pass)
-  - [Bail Report](https://bg3.wiki/wiki/Bail_Report)
-  - [Baldur's Mouth 1492 DR Issue 83](https://bg3.wiki/wiki/Baldur%27s_Mouth_1492_DR_Issue_83)
-  - [Balduran Founds a City](https://bg3.wiki/wiki/Balduran_Founds_a_City)
-  - [Be Wary of Foreigners!](https://bg3.wiki/wiki/Be_Wary_of_Foreigners!)
-  - [Behold Protection's Future: The Steel Watch!](https://bg3.wiki/wiki/Behold_Protection%27s_Future:_The_Steel_Watch!)
-  - [Black Mass Scroll](https://bg3.wiki/wiki/Black_Mass_Scroll)
-  - [Blackmail Letter](https://bg3.wiki/wiki/Blackmail_Letter)
-  - [Blacksmith's Note](https://bg3.wiki/wiki/Blacksmith%27s_Note)
-  - [Blessings for the Refugees](https://bg3.wiki/wiki/Blessings_for_the_Refugees)
-  - [Blood-stained Note](https://bg3.wiki/wiki/Blood-stained_Note)
-  - [Boudoir Invitation](https://bg3.wiki/wiki/Boudoir_Invitation)
-  - [Brave](https://bg3.wiki/wiki/Brave)
-  - [Bundle of Letters (envelope)](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope))
-  - [Business Proposal](https://bg3.wiki/wiki/Business_Proposal)
-  - [Campaign Report](https://bg3.wiki/wiki/Campaign_Report)
-  - [Case File 846](https://bg3.wiki/wiki/Case_File_846)
-  - [Charter of Tabernacle Donations](https://bg3.wiki/wiki/Charter_of_Tabernacle_Donations)
-  - [Child's Diary](https://bg3.wiki/wiki/Child%27s_Diary)
-  - [Child's Drawing](https://bg3.wiki/wiki/Child%27s_Drawing)
-  - [Clipping: Baldur's Mouth](https://bg3.wiki/wiki/Clipping:_Baldur%27s_Mouth)
-  - [Collection Records](https://bg3.wiki/wiki/Collection_Records)
-  - [Concerning My Debt](https://bg3.wiki/wiki/Concerning_My_Debt)
-  - [Contractor's Record](https://bg3.wiki/wiki/Contractor%27s_Record)
-  - [Coronation Behavourial Missive](https://bg3.wiki/wiki/Coronation_Behavourial_Missive)
-  - [Correspondence Report](https://bg3.wiki/wiki/Correspondence_Report)
-  - [Counsellor Florrick's Sentence](https://bg3.wiki/wiki/Counsellor_Florrick%27s_Sentence)
-  - [Counting House Vault Rules](https://bg3.wiki/wiki/Counting_House_Vault_Rules)
-  - [Creased Page](https://bg3.wiki/wiki/Creased_Page)
-  - [Daralyne Nikley](https://bg3.wiki/wiki/Daralyne_Nikley)
-  - [Dawnmaster Stockhold, Master of his Craft](https://bg3.wiki/wiki/Dawnmaster_Stockhold,_Master_of_his_Craft)
-  - [Dear Missus Priest](https://bg3.wiki/wiki/Dear_Missus_Priest)
-  - [Dearest Fireliia](https://bg3.wiki/wiki/Dearest_Fireliia)
-  - [Dedications to the Pantheon](https://bg3.wiki/wiki/Dedications_to_the_Pantheon)
-  - [Detailed Ledger](https://bg3.wiki/wiki/Detailed_Ledger)
-  - [Detailed Report](https://bg3.wiki/wiki/Detailed_Report)
-  - [Dinner at Candlekeep?](https://bg3.wiki/wiki/Dinner_at_Candlekeep%3F)
-  - [Dirge of the Unholy Assassin](https://bg3.wiki/wiki/Dirge_of_the_Unholy_Assassin)
-  - [Do Not Fail](https://bg3.wiki/wiki/Do_Not_Fail)
-  - [Don't Mess With Djinnies](https://bg3.wiki/wiki/Don%27t_Mess_With_Djinnies)
-  - [Dormitory Roster](https://bg3.wiki/wiki/Dormitory_Roster)
-  - [Everything Must Be Perfect](https://bg3.wiki/wiki/Everything_Must_Be_Perfect)
-  - [Evil evil evil](https://bg3.wiki/wiki/Evil_evil_evil)
-  - [Execution Notice](https://bg3.wiki/wiki/Execution_Notice)
-  - [Faded Scroll of Reversal](https://bg3.wiki/wiki/Faded_Scroll_of_Reversal)
-  - [File Under Diabolist](https://bg3.wiki/wiki/File_Under_Diabolist)
+  - ['Let's meet'](../items/books/lets-meet.md)
+  - ['Missing' Poster](../items/books/missing-poster.md)
+  - ['One last chance'](../items/books/one-last-chance.md)
+  - ['To silence'](../items/books/to-silence.md)
+  - [A Heartfelt Confession](../items/books/a-heartfelt-confession.md)
+  - [A Home for Every Working Baldurian!](../items/books/a-home-for-every-working-baldurian.md)
+  - [A Plea for Freedom](../items/books/a-plea-for-freedom.md)
+  - [A Plea for Protection](../items/books/a-plea-for-protection.md)
+  - [A Plea to the Gods](../items/books/a-plea-to-the-gods.md)
+  - [A Rich and Fertile Land](../items/books/a-rich-and-fertile-land.md)
+  - [A sheep butchered with creative zeal.](../items/books/a-sheep-butchered-with-creative-zeal.md)
+  - [A Warning to the Sword Coast](../items/books/a-warning-to-the-sword-coast.md)
+  - [Absolute Orders: Newborn](../items/books/absolute-orders-newborn.md)
+  - [An Assurance](../items/books/an-assurance.md)
+  - [An Open Heresy](../items/books/an-open-heresy.md)
+  - [Ancient Scroll](../items/books/ancient-scroll.md)
+  - [Anonymous letter (Lady Jannath's Estate)](../items/books/anonymous-letter-lady-jannaths-estate.md)
+  - [Anonymous letter (Sword Coast Couriers)](../items/books/anonymous-letter-sword-coast-couriers.md)
+  - [Ansur's Finest Recruitment Poster](../items/books/ansurs-finest-recruitment-poster.md)
+  - [Anything Spare?](../items/books/anything-spare.md)
+  - [Apostle Diary](../items/books/apostle-diary.md)
+  - [Archducal Coronation - Admission Pass](../items/books/archducal-coronation-admission-pass.md)
+  - [Bail Report](../items/books/bail-report.md)
+  - [Baldur's Mouth 1492 DR Issue 83](../items/books/baldurs-mouth-1492-dr-issue-83.md)
+  - [Balduran Founds a City](../items/books/balduran-founds-a-city.md)
+  - [Be Wary of Foreigners!](../items/books/be-wary-of-foreigners.md)
+  - [Behold Protection's Future: The Steel Watch!](../items/books/behold-protections-future-the-steel-watch.md)
+  - [Black Mass Scroll](../items/books/black-mass-scroll.md)
+  - [Blackmail Letter](../items/books/blackmail-letter.md)
+  - [Blacksmith's Note](../items/books/blacksmiths-note.md)
+  - [Blessings for the Refugees](../items/books/blessings-for-the-refugees.md)
+  - [Blood-stained Note](../items/books/blood-stained-note.md)
+  - [Boudoir Invitation](../items/books/boudoir-invitation.md)
+  - [Brave](../features/passive/brave.md)
+  - [Bundle of Letters (envelope)](../items/books/bundle-of-letters-envelope.md)
+  - [Business Proposal](../items/books/business-proposal.md)
+  - [Campaign Report](../items/books/campaign-report.md)
+  - [Case File 846](../items/books/case-file-846.md)
+  - [Charter of Tabernacle Donations](../items/books/charter-of-tabernacle-donations.md)
+  - [Child's Diary](../items/books/childs-diary.md)
+  - [Child's Drawing](../items/books/childs-drawing.md)
+  - [Clipping: Baldur's Mouth](../items/books/clipping-baldurs-mouth.md)
+  - [Collection Records](../items/books/collection-records.md)
+  - [Concerning My Debt](../items/books/concerning-my-debt.md)
+  - [Contractor's Record](../items/books/contractors-record.md)
+  - [Coronation Behavourial Missive](../items/books/coronation-behavourial-missive.md)
+  - [Correspondence Report](../items/books/correspondence-report.md)
+  - [Counsellor Florrick's Sentence](../items/books/counsellor-florricks-sentence.md)
+  - [Counting House Vault Rules](../items/books/counting-house-vault-rules.md)
+  - [Creased Page](../items/books/creased-page.md)
+  - [Daralyne Nikley](../items/books/daralyne-nikley.md)
+  - [Dawnmaster Stockhold, Master of his Craft](../items/books/dawnmaster-stockhold-master-of-his-craft.md)
+  - [Dear Missus Priest](../items/books/dear-missus-priest.md)
+  - [Dearest Fireliia](../items/books/dearest-fireliia.md)
+  - [Dedications to the Pantheon](../items/books/dedications-to-the-pantheon.md)
+  - [Detailed Ledger](../items/books/detailed-ledger.md)
+  - [Detailed Report](../items/books/detailed-report.md)
+  - [Dinner at Candlekeep?](../items/books/dinner-at-candlekeep.md)
+  - [Dirge of the Unholy Assassin](../items/books/dirge-of-the-unholy-assassin.md)
+  - [Do Not Fail](../items/books/do-not-fail.md)
+  - [Don't Mess With Djinnies](../items/books/dont-mess-with-djinnies.md)
+  - [Dormitory Roster](../items/books/dormitory-roster.md)
+  - [Everything Must Be Perfect](../items/books/everything-must-be-perfect.md)
+  - [Evil evil evil](../items/books/evil-evil-evil.md)
+  - [Execution Notice](../items/books/execution-notice.md)
+  - [Faded Scroll of Reversal](../items/books/faded-scroll-of-reversal.md)
+  - [File Under Diabolist](../items/books/file-under-diabolist.md)
   - [Final Warning](https://bg3.wiki/wiki/Final_Warning)
-  - [Fine Reports](https://bg3.wiki/wiki/Fine_Reports)
-  - [First Draft - Characters](https://bg3.wiki/wiki/First_Draft_-_Characters)
-  - [First Draft - Story](https://bg3.wiki/wiki/First_Draft_-_Story)
-  - [First Draft - World](https://bg3.wiki/wiki/First_Draft_-_World)
-  - [Flyer advertising The Rivington General](https://bg3.wiki/wiki/Flyer_advertising_The_Rivington_General)
-  - [Get to Baldur's Gate](https://bg3.wiki/wiki/Get_to_Baldur%27s_Gate)
-  - [Goblin's Drawing](https://bg3.wiki/wiki/Goblin%27s_Drawing)
-  - [Gortash Coronation Poster](https://bg3.wiki/wiki/Gortash_Coronation_Poster)
-  - [Grimy Report](https://bg3.wiki/wiki/Grimy_Report)
-  - [Grubby Map](https://bg3.wiki/wiki/Grubby_Map)
-  - [Happy Birthday](https://bg3.wiki/wiki/Happy_Birthday)
-  - [HELP](https://bg3.wiki/wiki/HELP)
-  - [HELP!](https://bg3.wiki/wiki/HELP!)
-  - [Household Prayer](https://bg3.wiki/wiki/Household_Prayer)
-  - [In-progress Essay](https://bg3.wiki/wiki/In-progress_Essay)
-  - [Installation Report](https://bg3.wiki/wiki/Installation_Report)
-  - [Just So You Don't Forget](https://bg3.wiki/wiki/Just_So_You_Don%27t_Forget)
-  - [Last Warning](https://bg3.wiki/wiki/Last_Warning)
-  - [Ledger of Production: Motivators](https://bg3.wiki/wiki/Ledger_of_Production:_Motivators)
-  - [Letter about Taxes](https://bg3.wiki/wiki/Letter_about_Taxes)
-  - [Letter of Thanks](https://bg3.wiki/wiki/Letter_of_Thanks)
-  - [Letter to 'Mister Sonsal'](https://bg3.wiki/wiki/Letter_to_%27Mister_Sonsal%27)
-  - [Letter to the Absolute](https://bg3.wiki/wiki/Letter_to_the_Absolute)
-  - [List of Rules](https://bg3.wiki/wiki/List_of_Rules)
-  - [Magus, Be Warned](https://bg3.wiki/wiki/Magus,_Be_Warned)
-  - [More food please!](https://bg3.wiki/wiki/More_food_please!)
-  - [Music and Lyrics: 'Bard Dance'](https://bg3.wiki/wiki/Music_and_Lyrics:_%27Bard_Dance%27)
-  - [Music and Lyrics: 'Old Time Battles'](https://bg3.wiki/wiki/Music_and_Lyrics:_%27Old_Time_Battles%27)
-  - [Music and Lyrics: 'The Power'](https://bg3.wiki/wiki/Music_and_Lyrics:_%27The_Power%27)
-  - [Mutiny Loves Company](https://bg3.wiki/wiki/Mutiny_Loves_Company)
-  - [No one will publish me!](https://bg3.wiki/wiki/No_one_will_publish_me!)
-  - [No Word from Balthazar](https://bg3.wiki/wiki/No_Word_from_Balthazar)
-  - [Non-Demoninational Prayer of Peace](https://bg3.wiki/wiki/Non-Demoninational_Prayer_of_Peace)
-  - [Note to Caïros](https://bg3.wiki/wiki/Note_to_Ca%C3%AFros)
-  - [Notice (Bonecloak)](https://bg3.wiki/wiki/Notice_(Bonecloak))
-  - [Old Baldur's Mouth Letters Page](https://bg3.wiki/wiki/Old_Baldur%27s_Mouth_Letters_Page)
-  - [Parchment (Lower City Sewers)](https://bg3.wiki/wiki/Parchment_(Lower_City_Sewers))
-  - [Patriar's Letter](https://bg3.wiki/wiki/Patriar%27s_Letter)
-  - [Pigeon Available for Collection](https://bg3.wiki/wiki/Pigeon_Available_for_Collection)
-  - [PLEASE READ!](https://bg3.wiki/wiki/PLEASE_READ!)
-  - [Private Shipment](https://bg3.wiki/wiki/Private_Shipment)
-  - [Repairs Payment](https://bg3.wiki/wiki/Repairs_Payment)
-  - [Reports from the Battlefield](https://bg3.wiki/wiki/Reports_from_the_Battlefield)
-  - [Rite of the Timeless Body](https://bg3.wiki/wiki/Rite_of_the_Timeless_Body)
-  - [Rite of Thorns (scroll)](https://bg3.wiki/wiki/Rite_of_Thorns_(scroll))
-  - [Rites for the Passing](https://bg3.wiki/wiki/Rites_for_the_Passing)
-  - [Safe and Sound: a Guide to our Vaults](https://bg3.wiki/wiki/Safe_and_Sound:_a_Guide_to_our_Vaults)
-  - [Scribbled Note](https://bg3.wiki/wiki/Scribbled_Note)
-  - [Scroll of Names](https://bg3.wiki/wiki/Scroll_of_Names)
-  - [Sheet Music (Open Hand Temple Cellar)](https://bg3.wiki/wiki/Sheet_Music_(Open_Hand_Temple_Cellar))
-  - [Sheet Music (The Singing Lute)](https://bg3.wiki/wiki/Sheet_Music_(The_Singing_Lute))
-  - [Shift Log](https://bg3.wiki/wiki/Shift_Log)
-  - [Shipment Loss Notice](https://bg3.wiki/wiki/Shipment_Loss_Notice)
-  - [Shipment Notice](https://bg3.wiki/wiki/Shipment_Notice)
-  - [Some Comfort](https://bg3.wiki/wiki/Some_Comfort)
-  - [Speak your Loss (Note)](https://bg3.wiki/wiki/Speak_your_Loss_(Note))
-  - [Special Operation - Infernal Arms](https://bg3.wiki/wiki/Special_Operation_-_Infernal_Arms)
-  - [Staff Betting Pool](https://bg3.wiki/wiki/Staff_Betting_Pool)
-  - [Starborn Auction Receipt](https://bg3.wiki/wiki/Starborn_Auction_Receipt)
-  - [Sweat-Stained Note](https://bg3.wiki/wiki/Sweat-Stained_Note)
-  - [Temple Plans](https://bg3.wiki/wiki/Temple_Plans)
-  - [The Layperson's Guide To Holy Exorcism](https://bg3.wiki/wiki/The_Layperson%27s_Guide_To_Holy_Exorcism)
-  - [The Path to Karsus](https://bg3.wiki/wiki/The_Path_to_Karsus)
-  - [The Patriar Blackmail Files](https://bg3.wiki/wiki/The_Patriar_Blackmail_Files)
-  - [The Rivington General Flyer](https://bg3.wiki/wiki/The_Rivington_General_Flyer)
-  - [Theskan Anthology of Goblin Poetry](https://bg3.wiki/wiki/Theskan_Anthology_of_Goblin_Poetry)
-  - [Threatening Letter](https://bg3.wiki/wiki/Threatening_Letter)
-  - [To the Grey](https://bg3.wiki/wiki/To_the_Grey)
-  - [Tonight!](https://bg3.wiki/wiki/Tonight!)
-  - [Torn Orders](https://bg3.wiki/wiki/Torn_Orders)
-  - [Unfinished Sending](https://bg3.wiki/wiki/Unfinished_Sending)
-  - [Up at the Sky](https://bg3.wiki/wiki/Up_at_the_Sky)
-  - [Wrong, Wrong, Wrong](https://bg3.wiki/wiki/Wrong,_Wrong,_Wrong)
+  - [Fine Reports](../items/books/fine-reports.md)
+  - [First Draft - Characters](../items/books/first-draft-characters.md)
+  - [First Draft - Story](../items/books/first-draft-story.md)
+  - [First Draft - World](../items/books/first-draft-world.md)
+  - [Flyer advertising The Rivington General](../items/books/flyer-advertising-the-rivington-general.md)
+  - [Get to Baldur's Gate](../items/books/get-to-baldurs-gate.md)
+  - [Goblin's Drawing](../items/books/goblins-drawing.md)
+  - [Gortash Coronation Poster](../items/books/gortash-coronation-poster.md)
+  - [Grimy Report](../items/books/grimy-report.md)
+  - [Grubby Map](../items/books/grubby-map.md)
+  - [Happy Birthday](../items/books/happy-birthday.md)
+  - [HELP](../items/books/help-2.md)
+  - [HELP!](../items/books/help.md)
+  - [Household Prayer](../items/books/household-prayer.md)
+  - [In-progress Essay](../items/books/in-progress-essay.md)
+  - [Installation Report](../items/books/installation-report.md)
+  - [Just So You Don't Forget](../items/books/just-so-you-dont-forget.md)
+  - [Last Warning](../items/books/last-warning.md)
+  - [Ledger of Production: Motivators](../items/books/ledger-of-production-motivators.md)
+  - [Letter about Taxes](../items/books/letter-about-taxes.md)
+  - [Letter of Thanks](../items/books/letter-of-thanks.md)
+  - [Letter to 'Mister Sonsal'](../items/books/letter-to-mister-sonsal.md)
+  - [Letter to the Absolute](../items/books/letter-to-the-absolute.md)
+  - [List of Rules](../lists/list-of-rules.md)
+  - [Magus, Be Warned](../items/books/magus-be-warned.md)
+  - [More food please!](../items/books/more-food-please.md)
+  - [Music and Lyrics: 'Bard Dance'](../items/books/music-and-lyrics-bard-dance.md)
+  - [Music and Lyrics: 'Old Time Battles'](../items/books/music-and-lyrics-old-time-battles.md)
+  - [Music and Lyrics: 'The Power'](../items/books/music-and-lyrics-the-power.md)
+  - [Mutiny Loves Company](../items/books/mutiny-loves-company.md)
+  - [No one will publish me!](../items/books/no-one-will-publish-me.md)
+  - [No Word from Balthazar](../items/books/no-word-from-balthazar.md)
+  - [Non-Demoninational Prayer of Peace](../items/books/non-demoninational-prayer-of-peace.md)
+  - [Note to Caïros](../items/books/note-to-cairos.md)
+  - [Notice (Bonecloak)](../items/books/notice-bonecloak.md)
+  - [Old Baldur's Mouth Letters Page](../items/books/old-baldurs-mouth-letters-page.md)
+  - [Parchment (Lower City Sewers)](../items/books/parchment-lower-city-sewers.md)
+  - [Patriar's Letter](../items/books/patriars-letter.md)
+  - [Pigeon Available for Collection](../items/books/pigeon-available-for-collection.md)
+  - [PLEASE READ!](../items/books/please-read.md)
+  - [Private Shipment](../items/books/private-shipment.md)
+  - [Repairs Payment](../items/books/repairs-payment.md)
+  - [Reports from the Battlefield](../items/books/reports-from-the-battlefield.md)
+  - [Rite of the Timeless Body](../items/books/rite-of-the-timeless-body.md)
+  - [Rite of Thorns (scroll)](../items/books/rite-of-thorns-scroll.md)
+  - [Rites for the Passing](../items/books/rites-for-the-passing.md)
+  - [Safe and Sound: a Guide to our Vaults](../items/books/safe-and-sound-a-guide-to-our-vaults.md)
+  - [Scribbled Note](../disambiguation/scribbled-note.md)
+  - [Scroll of Names](../items/books/scroll-of-names.md)
+  - [Sheet Music (Open Hand Temple Cellar)](../items/books/sheet-music-open-hand-temple-cellar.md)
+  - [Sheet Music (The Singing Lute)](../items/books/sheet-music-the-singing-lute.md)
+  - [Shift Log](../items/books/shift-log.md)
+  - [Shipment Loss Notice](../items/books/shipment-loss-notice.md)
+  - [Shipment Notice](../items/books/shipment-notice.md)
+  - [Some Comfort](../items/books/some-comfort.md)
+  - [Speak your Loss (Note)](../items/books/speak-your-loss-note.md)
+  - [Special Operation - Infernal Arms](../items/books/special-operation-infernal-arms.md)
+  - [Staff Betting Pool](../items/books/staff-betting-pool.md)
+  - [Starborn Auction Receipt](../items/books/starborn-auction-receipt.md)
+  - [Sweat-Stained Note](../items/books/sweat-stained-note.md)
+  - [Temple Plans](../items/books/temple-plans.md)
+  - [The Layperson's Guide To Holy Exorcism](../items/books/the-laypersons-guide-to-holy-exorcism.md)
+  - [The Path to Karsus](../items/books/the-path-to-karsus.md)
+  - [The Patriar Blackmail Files](../items/books/the-patriar-blackmail-files.md)
+  - [The Rivington General Flyer](../items/books/the-rivington-general-flyer.md)
+  - [Theskan Anthology of Goblin Poetry](../items/books/theskan-anthology-of-goblin-poetry.md)
+  - [Threatening Letter](../items/books/threatening-letter.md)
+  - [To the Grey](../items/books/to-the-grey.md)
+  - [Tonight!](../items/books/tonight.md)
+  - [Torn Orders](../items/books/torn-orders.md)
+  - [Unfinished Sending](../items/books/unfinished-sending.md)
+  - [Up at the Sky](../items/books/up-at-the-sky.md)
+  - [Wrong, Wrong, Wrong](../items/books/wrong-wrong-wrong.md)
 
-- **Unnamed Adept of the Absolute**: [Orders (Shadow-Cursed Lands)](https://bg3.wiki/wiki/Orders_(Shadow-Cursed_Lands))
+- **Unnamed Adept of the Absolute**: [Orders (Shadow-Cursed Lands)](../items/books/orders-shadow-cursed-lands.md)
 
 ## V
 
 - **Valeria**
-  - [Letter from Valeria](https://bg3.wiki/wiki/Letter_from_Valeria)
-  - [Lower City Pass](https://bg3.wiki/wiki/Lower_City_Pass)
+  - [Letter from Valeria](../items/books/letter-from-valeria.md)
+  - [Lower City Pass](../items/books/lower-city-pass.md)
 
-- **Vellioth**: [Eternal Cruelty](https://bg3.wiki/wiki/Eternal_Cruelty)
+- **Vellioth**: [Eternal Cruelty](../items/books/eternal-cruelty.md)
 
-- **Vicar Humbletoes**: [Regarding Prayer Monitoring](https://bg3.wiki/wiki/Regarding_Prayer_Monitoring)
+- **Vicar Humbletoes**: [Regarding Prayer Monitoring](../items/books/regarding-prayer-monitoring.md)
 
 - **Viconia DeVir**
-  - [Cloister Budget](https://bg3.wiki/wiki/Cloister_Budget)
-  - [In Service of the Night](https://bg3.wiki/wiki/In_Service_of_the_Night)
-  - [Letter from Viconia](https://bg3.wiki/wiki/Letter_from_Viconia)
+  - [Cloister Budget](../items/books/cloister-budget.md)
+  - [In Service of the Night](../items/books/in-service-of-the-night.md)
+  - [Letter from Viconia](../items/books/letter-from-viconia.md)
 
-- **Victoria**: [Victoria's List](https://bg3.wiki/wiki/Victoria%27s_List)
+- **Victoria**: [Victoria's List](../items/books/victorias-list.md)
 
-- **Vildo**: [Wish Me Luck, Old Man](https://bg3.wiki/wiki/Wish_Me_Luck,_Old_Man)
+- **Vildo**: [Wish Me Luck, Old Man](../items/books/wish-me-luck-old-man.md)
 
 - **Volo**
-  - [Dearest Elminster](https://bg3.wiki/wiki/Dearest_Elminster)
-  - [Volo's Note](https://bg3.wiki/wiki/Volo%27s_Note)
+  - [Dearest Elminster](../items/books/dearest-elminster.md)
+  - [Volo's Note](../items/books/volos-note.md)
 
 - **Vompter**
-  - [A Note from Vompter](https://bg3.wiki/wiki/A_Note_from_Vompter)
-  - [Officious Note](https://bg3.wiki/wiki/Officious_Note)
+  - [A Note from Vompter](../items/books/a-note-from-vompter.md)
+  - [Officious Note](../items/books/officious-note.md)
 
-- **Vutt**: [Really, Gozz?](https://bg3.wiki/wiki/Really,_Gozz%3F)
+- **Vutt**: [Really, Gozz?](../items/books/really-gozz.md)
 
 ## W
 
-- **Withers**: [Scroll (Withers)](https://bg3.wiki/wiki/Scroll_(Withers))
+- **Withers**: [Scroll (Withers)](../items/books/scroll-withers.md)
 
-- **Wulbren Bongle**: [Deed of Ownership](https://bg3.wiki/wiki/Deed_of_Ownership)
+- **Wulbren Bongle**: [Deed of Ownership](../items/books/deed-of-ownership.md)
 
 ## X
 
-- **X. Scuttermoore**: [My Safe Deposit Box](https://bg3.wiki/wiki/My_Safe_Deposit_Box)
+- **X. Scuttermoore**: [My Safe Deposit Box](../items/books/my-safe-deposit-box.md)
 
 ## Y
 
-- **Yimuir**: [Yim's Running Tab](https://bg3.wiki/wiki/Yim%27s_Running_Tab)
+- **Yimuir**: [Yim's Running Tab](../items/books/yims-running-tab.md)
 
-- **Yoru Nightshade**: [Patriar Correspondence](https://bg3.wiki/wiki/Patriar_Correspondence)
+- **Yoru Nightshade**: [Patriar Correspondence](../items/books/patriar-correspondence.md)
 
 ## Z
 
 - **Z'rell**
-  - [Orcs of the Trielta Hills](https://bg3.wiki/wiki/Orcs_of_the_Trielta_Hills)
-  - [Z'rell's Personal Reminder](https://bg3.wiki/wiki/Z%27rell%27s_Personal_Reminder)
+  - [Orcs of the Trielta Hills](../items/books/orcs-of-the-trielta-hills.md)
+  - [Z'rell's Personal Reminder](../items/books/zrells-personal-reminder.md)
 
-- **Zanner Toobin**: [Mechanical Diagrams](https://bg3.wiki/wiki/Mechanical_Diagrams)
+- **Zanner Toobin**: [Mechanical Diagrams](../items/books/mechanical-diagrams.md)
 
-- **Zevlor**: [Letter from Zevlor](https://bg3.wiki/wiki/Letter_from_Zevlor)
+- **Zevlor**: [Letter from Zevlor](../items/books/letter-from-zevlor.md)
 
 - **Zhentarim**
-  - [Parchment (Serpent)](https://bg3.wiki/wiki/Parchment_(Serpent))
-  - [Zhentarim Note](https://bg3.wiki/wiki/Zhentarim_Note)
+  - [Parchment (Serpent)](../items/books/parchment-serpent.md)
+  - [Zhentarim Note](../items/books/zhentarim-note.md)
 
-- **Zollerix**: [From Zollerix, Counting House - To Tefoco, Bee Hive](https://bg3.wiki/wiki/From_Zollerix,_Counting_House_-_To_Tefoco,_Bee_Hive)
+- **Zollerix**: [From Zollerix, Counting House - To Tefoco, Bee Hive](../items/books/from-zollerix-counting-house-to-tefoco-bee-hive.md)
 
-- **Zumm**: [Field Report - Deathstalker Zumm](https://bg3.wiki/wiki/Field_Report_-_Deathstalker_Zumm)
+- **Zumm**: [Field Report - Deathstalker Zumm](../items/books/field-report-deathstalker-zumm.md)
 
 *Return to Top*

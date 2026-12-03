@@ -14,27 +14,27 @@ wiki_categories:
 
 # Candlekeep
 
-The fortress of **Candlekeep** is referenced, but does not appear in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+The fortress of **Candlekeep** is referenced, but does not appear in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Quotes
 
 > “ My stall's no Candlekeep Library, I'll admit. But I've got a few nice finds tucked away. „
 
-— [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+— [Nansi Gretta](../creatures/nansi-gretta.md)
 
 > “ We should request aid from Candlekeep while there's still time. „
 
-— [Beatrice Provoss](https://bg3.wiki/wiki/Beatrice_Provoss)
+— [Beatrice Provoss](../creatures/beatrice-provoss.md)
 
 > “ As luck would have it, we'll soon find ourselves near one of the finest book collections this side of Candlekeep - Sorcerous Sundries. <...> Their collection of rare tomes is unparallelled. „
 
-— [Gale](https://bg3.wiki/wiki/Gale)
+— [Gale](../creatures/gale.md)
 
 > “ This leads to Waterdeep. Second only to Candlekeep as a scholar's paradise... „
 
-— [Halsin](https://bg3.wiki/wiki/Halsin)
+— [Halsin](../creatures/halsin.md)
 
 ## Related literature
 
-- [Dinner at Candlekeep?](https://bg3.wiki/wiki/Dinner_at_Candlekeep%3F)
-- [Missives of Candlekeep](https://bg3.wiki/wiki/Missives_of_Candlekeep)
+- [Dinner at Candlekeep?](../items/books/dinner-at-candlekeep.md)
+- [Missives of Candlekeep](../items/books/missives-of-candlekeep.md)

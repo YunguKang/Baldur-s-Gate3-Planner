@@ -21,12 +21,12 @@ wiki_categories:
 
 - [Spell categories](../spells/spells.md) – every spell belongs to one of eight schools of magic
 - [Wizard subclasses](../classes/wizard.md) – there exists a wizard subclass for every school of magic
-- Each school of magic has a related book. Copies of each can be sold by [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) in [Sorcerous Sundries](../locations/sorcerous-sundries.md).
-  - [Schools of Magic: Abjuration](https://bg3.wiki/wiki/Schools_of_Magic:_Abjuration)
-  - [Schools of Magic: Conjuration](https://bg3.wiki/wiki/Schools_of_Magic:_Conjuration)
-  - [Schools of Magic: Divination](https://bg3.wiki/wiki/Schools_of_Magic:_Divination)
-  - [Schools of Magic: Enchantment](https://bg3.wiki/wiki/Schools_of_Magic:_Enchantment)
-  - [Schools of Magic: Evocation](https://bg3.wiki/wiki/Schools_of_Magic:_Evocation)
-  - [Schools of Magic: Illusion](https://bg3.wiki/wiki/Schools_of_Magic:_Illusion)
-  - [Schools of Magic: Necromancy](https://bg3.wiki/wiki/Schools_of_Magic:_Necromancy)
-  - [Schools of Magic: Transmutation](https://bg3.wiki/wiki/Schools_of_Magic:_Transmutation)
+- Each school of magic has a related book. Copies of each can be sold by [Tolna Tome-Monger](../creatures/tolna-tome-monger.md) in [Sorcerous Sundries](../locations/sorcerous-sundries.md).
+  - [Schools of Magic: Abjuration](../items/books/schools-of-magic-abjuration.md)
+  - [Schools of Magic: Conjuration](../items/books/schools-of-magic-conjuration.md)
+  - [Schools of Magic: Divination](../items/books/schools-of-magic-divination.md)
+  - [Schools of Magic: Enchantment](../items/books/schools-of-magic-enchantment.md)
+  - [Schools of Magic: Evocation](../items/books/schools-of-magic-evocation.md)
+  - [Schools of Magic: Illusion](../items/books/schools-of-magic-illusion.md)
+  - [Schools of Magic: Necromancy](../items/books/schools-of-magic-necromancy.md)
+  - [Schools of Magic: Transmutation](../items/books/schools-of-magic-transmutation.md)

@@ -18,4 +18,4 @@ wiki_categories:
 
 ## Overview
 
-Abeir originally was combined with [Toril](https://bg3.wiki/wiki/Toril) as the planet Abeir-Toril. It was sundered in two by the Overgod [Ao](https://bg3.wiki/wiki/Ao). It is the original home planet of the [Dragonborn](https://bg3.wiki/wiki/Dragonborn).
+Abeir originally was combined with [Toril](../locations/toril.md) as the planet Abeir-Toril. It was sundered in two by the Overgod [Ao](deities/ao.md). It is the original home planet of the [Dragonborn](../races/dragonborn.md).

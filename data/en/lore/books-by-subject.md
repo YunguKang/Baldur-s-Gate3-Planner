@@ -13,75 +13,75 @@ wiki_categories:
 
 # Books by Subject
 
-A partial list of [Books](https://bg3.wiki/wiki/Books) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) organized by subject.
+A partial list of [Books](books.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md) organized by subject.
 
 Other forms of written material can be found at:
 
-- [Slates](https://bg3.wiki/wiki/Slates) - readable slates, stone tablets, and other carved material
-- [Notes](https://bg3.wiki/wiki/Notes) - letters, notes, maps, and other short written material
+- [Slates](slates.md) - readable slates, stone tablets, and other carved material
+- [Notes](notes.md) - letters, notes, maps, and other short written material
 
 ## Biographies and Memoirs
 
-- [Front and Centre: A Thespian's Memoir](https://bg3.wiki/wiki/Front_and_Centre:_A_Thespian%27s_Memoir)
-- [The Devil You Know: An Autobiography](https://bg3.wiki/wiki/The_Devil_You_Know:_An_Autobiography)
+- [Front and Centre: A Thespian's Memoir](../items/books/front-and-centre-a-thespians-memoir.md)
+- [The Devil You Know: An Autobiography](../items/books/the-devil-you-know-an-autobiography.md)
 
 ## Creatures
 
-- [A Brush with Evil: On Hags](https://bg3.wiki/wiki/A_Brush_with_Evil:_On_Hags)
-- [A Primer on Mythical Beasts](https://bg3.wiki/wiki/A_Primer_on_Mythical_Beasts)
-- [Oral Histories of Faerûn: Gith and Mind Flayers](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_Gith_and_Mind_Flayers)
-- [Oral Histories of Faerûn: The Spellplague](https://bg3.wiki/wiki/Oral_Histories_of_Faer%C3%BBn:_The_Spellplague)
-- [The Evil Eye](https://bg3.wiki/wiki/The_Evil_Eye)
-- [The Lords of Madness, Vol 4: Yeenoghu](https://bg3.wiki/wiki/The_Lords_of_Madness,_Vol_4:_Yeenoghu)
+- [A Brush with Evil: On Hags](../items/books/a-brush-with-evil-on-hags.md)
+- [A Primer on Mythical Beasts](../items/books/a-primer-on-mythical-beasts.md)
+- [Oral Histories of Faerûn: Gith and Mind Flayers](../items/books/oral-histories-of-faerun-gith-and-mind-flayers.md)
+- [Oral Histories of Faerûn: The Spellplague](../items/books/oral-histories-of-faerun-the-spellplague.md)
+- [The Evil Eye](../items/books/the-evil-eye.md)
+- [The Lords of Madness, Vol 4: Yeenoghu](../items/books/the-lords-of-madness-vol-4-yeenoghu.md)
 
 ## Journals and Logs
 
-- [Abandoned Journal (Gauntlet of Shar)](https://bg3.wiki/wiki/Abandoned_Journal_(Gauntlet_of_Shar))
-- [Abandoned Journal (Lower City)](https://bg3.wiki/wiki/Abandoned_Journal_(Lower_City))
-- [Ancient Selûnite Journal](https://bg3.wiki/wiki/Ancient_Sel%C3%BBnite_Journal)
-- [Apothecary's Ledger](https://bg3.wiki/wiki/Apothecary%27s_Ledger)
-- [Apprentice's Journal](https://bg3.wiki/wiki/Apprentice%27s_Journal)
-- [Bagida's Diary](https://bg3.wiki/wiki/Bagida%27s_Diary)
-- [Hairy Henry's Journal](https://bg3.wiki/wiki/Hairy_Henry%27s_Journal)
-- [Halsin's Journal, Vol I](https://bg3.wiki/wiki/Halsin%27s_Journal,_Vol_I)
-- [Halsin's Journal, Vol II](https://bg3.wiki/wiki/Halsin%27s_Journal,_Vol_II)
-- [Harper Journal](https://bg3.wiki/wiki/Harper_Journal)
-- [Logbook XII: 1371](https://bg3.wiki/wiki/Logbook_XII:_1371)
+- [Abandoned Journal (Gauntlet of Shar)](../items/books/abandoned-journal-gauntlet-of-shar.md)
+- [Abandoned Journal (Lower City)](../items/books/abandoned-journal-lower-city.md)
+- [Ancient Selûnite Journal](../items/books/ancient-selunite-journal.md)
+- [Apothecary's Ledger](../items/books/apothecarys-ledger.md)
+- [Apprentice's Journal](../items/books/apprentices-journal.md)
+- [Bagida's Diary](../items/books/bagidas-diary.md)
+- [Hairy Henry's Journal](../items/books/hairy-henrys-journal.md)
+- [Halsin's Journal, Vol I](../items/books/halsins-journal-vol-i.md)
+- [Halsin's Journal, Vol II](../items/books/halsins-journal-vol-ii.md)
+- [Harper Journal](../items/books/harper-journal.md)
+- [Logbook XII: 1371](../items/books/logbook-xii-1371.md)
 
 ## Recipes
 
-- [On Antidotes](https://bg3.wiki/wiki/On_Antidotes)
+- [On Antidotes](../items/books/on-antidotes.md)
 
 ## Reference
 
-- [Disorders of the Nerves and Mind: A Treatise](https://bg3.wiki/wiki/Disorders_of_the_Nerves_and_Mind:_A_Treatise)
-- [Fringe Philosophy, Vol. V](https://bg3.wiki/wiki/Fringe_Philosophy,_Vol._V)
-- [Magic of the Weave - An Introduction](https://bg3.wiki/wiki/Magic_of_the_Weave_-_An_Introduction)
-- [On Death & Resurrection](https://bg3.wiki/wiki/On_Death_%26_Resurrection)
-- [On the Origins of the Zhentarim](https://bg3.wiki/wiki/On_the_Origins_of_the_Zhentarim)
-- [Soul Coins: A Treatise](https://bg3.wiki/wiki/Soul_Coins:_A_Treatise)
+- [Disorders of the Nerves and Mind: A Treatise](../items/books/disorders-of-the-nerves-and-mind-a-treatise.md)
+- [Fringe Philosophy, Vol. V](../items/books/fringe-philosophy-vol-v.md)
+- [Magic of the Weave - An Introduction](../items/books/magic-of-the-weave-an-introduction.md)
+- [On Death & Resurrection](../items/books/on-death-and-resurrection.md)
+- [On the Origins of the Zhentarim](../items/books/on-the-origins-of-the-zhentarim.md)
+- [Soul Coins: A Treatise](../items/books/soul-coins-a-treatise.md)
 
 ## Rhymes, Songs, Plays and Poetry
 
-- [A is for Azuth, and other Gods I](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_I)
-- [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A is for Azuth, and other Gods VII](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VII)
-- [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
-- [A Pleasurable Deal](https://bg3.wiki/wiki/A_Pleasurable_Deal)
+- [A is for Azuth, and other Gods I](../items/books/a-is-for-azuth-and-other-gods-i.md)
+- [A is for Azuth, and other Gods II](../items/books/a-is-for-azuth-and-other-gods-ii.md)
+- [A is for Azuth, and other Gods III](../items/books/a-is-for-azuth-and-other-gods-iii.md)
+- [A is for Azuth, and other Gods VI](../items/books/a-is-for-azuth-and-other-gods-vi.md)
+- [A is for Azuth, and other Gods VII](../items/books/a-is-for-azuth-and-other-gods-vii.md)
+- [A is for Azuth, and other Gods IX](../items/books/a-is-for-azuth-and-other-gods-ix.md)
+- [A is for Azuth, and other Gods XI](../items/books/a-is-for-azuth-and-other-gods-xi.md)
+- [A Pleasurable Deal](../items/books/a-pleasurable-deal.md)
 
 ## Self-Help
 
-- [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart)
+- [Absolving the Wayward Heart](../items/books/absolving-the-wayward-heart.md)
 
 ## Travel
 
-- [A Guide to Avernus - One Hellish Holiday](https://bg3.wiki/wiki/A_Guide_to_Avernus_-_One_Hellish_Holiday)
-- [A Traveller's Guide to Baldur's Gate](https://bg3.wiki/wiki/A_Traveller%27s_Guide_to_Baldur%27s_Gate)
-- [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](https://bg3.wiki/wiki/Traveller%27s_Guide_to_the_Sword_Coast_Vol._IV:_The_Risen_Road)
+- [A Guide to Avernus - One Hellish Holiday](../items/books/a-guide-to-avernus-one-hellish-holiday.md)
+- [A Traveller's Guide to Baldur's Gate](../items/books/a-travellers-guide-to-baldurs-gate.md)
+- [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](../items/books/travellers-guide-to-the-sword-coast-vol-iv-the-risen-road.md)
 
 ## Quest-Related
 
-- [Disintegrating Journal](https://bg3.wiki/wiki/Disintegrating_Journal)
+- [Disintegrating Journal](../items/books/disintegrating-journal.md)

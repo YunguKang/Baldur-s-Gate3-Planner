@@ -13,66 +13,66 @@ wiki_categories:
 
 # Slates
 
-**Slates** are readable items in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) including tablets and other carved material. Reading them might start or update [Quests](https://bg3.wiki/wiki/Quest). Most of them provide world or character lore.
+**Slates** are readable items in [Baldur's Gate 3](../meta/baldurs-gate-3.md) including tablets and other carved material. Reading them might start or update [Quests](../quests/quests.md). Most of them provide world or character lore.
 
 Other organizational groupings of books can be found in:
 
 - Category:Slates
-- [Githyanki Slates](https://bg3.wiki/wiki/Githyanki_Slates) - provides a descriptive list of Tir'su Slates
+- [Githyanki Slates](githyanki-slates.md) - provides a descriptive list of Tir'su Slates
 
 In addition, other forms of written material can be found on these pages:
 
-- [Books](https://bg3.wiki/wiki/Books) - includes a list of long form written material such as journals, ledgers, and published books
+- [Books](books.md) - includes a list of long form written material such as journals, ledgers, and published books
   - Category:Books
-  - [Books by Subject](https://bg3.wiki/wiki/Books_by_Subject)
-  - [Books by Author](https://bg3.wiki/wiki/Books_by_Author)
-- [Notes](https://bg3.wiki/wiki/Notes) - includes a list of letters, notes, maps, and other short written material
+  - [Books by Subject](books-by-subject.md)
+  - [Books by Author](books-by-author.md)
+- [Notes](notes.md) - includes a list of letters, notes, maps, and other short written material
   - Category:Notes
-  - [Notes by Author](https://bg3.wiki/wiki/Notes_by_Author)
+  - [Notes by Author](notes-by-author.md)
 
 ## Story
 
-- [Elaborate Slate](https://bg3.wiki/wiki/Elaborate_Slate)
+- [Elaborate Slate](../items/other/elaborate-slate.md)
 
 ## Common
 
-- ['Hshar'lak Voss'](https://bg3.wiki/wiki/%27Hshar%27lak_Voss%27)
-- [Account of the Establishment of Crèche Y'llek](https://bg3.wiki/wiki/Account_of_the_Establishment_of_Cr%C3%A8che_Y%27llek)
-- [Funerary Jar Form and Function](https://bg3.wiki/wiki/Funerary_Jar_Form_and_Function)
-- [Githyanki Orders](https://bg3.wiki/wiki/Githyanki_Orders)
-- [Githyanki Report](https://bg3.wiki/wiki/Githyanki_Report)
-- [Githyanki Slate (item)](https://bg3.wiki/wiki/Githyanki_Slate_(item))
-- [Grove Annals](https://bg3.wiki/wiki/Grove_Annals)
-- [Grove Artefacts](https://bg3.wiki/wiki/Grove_Artefacts)
-- [I shall ascend with him](https://bg3.wiki/wiki/I_shall_ascend_with_him)
-- [Illithid Manuscript](https://bg3.wiki/wiki/Illithid_Manuscript)
-- [Immortality (Practically)](https://bg3.wiki/wiki/Immortality_(Practically))
-- [Inquisitor's Prerogative - A Reminder](https://bg3.wiki/wiki/Inquisitor%27s_Prerogative_-_A_Reminder)
-- [Inscribed Githyanki Slate (Army)](https://bg3.wiki/wiki/Inscribed_Githyanki_Slate_(Army))
-- [Inscribed Githyanki Slate (Chained)](https://bg3.wiki/wiki/Inscribed_Githyanki_Slate_(Chained))
-- [Inscribed Githyanki Slate (Devil)](https://bg3.wiki/wiki/Inscribed_Githyanki_Slate_(Devil))
-- [Inscribed Githyanki Slate (Dragon)](https://bg3.wiki/wiki/Inscribed_Githyanki_Slate_(Dragon))
-- [Inscribed Githyanki Slate (map)](https://bg3.wiki/wiki/Inscribed_Githyanki_Slate_(map))
-- [Intelligence concerning the weapon](https://bg3.wiki/wiki/Intelligence_concerning_the_weapon)
-- [Interrogation Log](https://bg3.wiki/wiki/Interrogation_Log)
-- [Inventory of Takings](https://bg3.wiki/wiki/Inventory_of_Takings)
-- [Letter from Voss](https://bg3.wiki/wiki/Letter_from_Voss)
-- [Orpheus, Prince of the Comet, Part One: Betrayal](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal)
-- [Orpheus, Prince of the Comet, Part Three: Resurrection](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Three:_Resurrection)
-- [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice)
-- [Personal Account](https://bg3.wiki/wiki/Personal_Account)
-- [Psalms to the Old Oak](https://bg3.wiki/wiki/Psalms_to_the_Old_Oak)
-- [Report on Moonrise Towers](https://bg3.wiki/wiki/Report_on_Moonrise_Towers)
-- [Royal Orders](https://bg3.wiki/wiki/Royal_Orders)
-- [Rune Slate](https://bg3.wiki/wiki/Rune_Slate)
-- [Sightings Record](https://bg3.wiki/wiki/Sightings_Record)
-- [Stone Inscription](https://bg3.wiki/wiki/Stone_Inscription)
-- [Tablet Fragment (1)](https://bg3.wiki/wiki/Tablet_Fragment_(1))
-- [Tablet Fragment (2)](https://bg3.wiki/wiki/Tablet_Fragment_(2))
-- [Tablet Fragment (3)](https://bg3.wiki/wiki/Tablet_Fragment_(3))
-- [The Careful Art of Tir'su Ciphers](https://bg3.wiki/wiki/The_Careful_Art_of_Tir%27su_Ciphers)
-- [The Emerald Enclave: Tenets](https://bg3.wiki/wiki/The_Emerald_Enclave:_Tenets)
-- [The First Protocol](https://bg3.wiki/wiki/The_First_Protocol)
-- [The Folly of Zerthimon](https://bg3.wiki/wiki/The_Folly_of_Zerthimon)
+- ['Hshar'lak Voss'](../items/other/hsharlak-voss.md)
+- [Account of the Establishment of Crèche Y'llek](../items/other/account-of-the-establishment-of-creche-yllek.md)
+- [Funerary Jar Form and Function](../items/other/funerary-jar-form-and-function.md)
+- [Githyanki Orders](../items/other/githyanki-orders.md)
+- [Githyanki Report](../items/other/githyanki-report.md)
+- [Githyanki Slate (item)](../items/other/githyanki-slate-item.md)
+- [Grove Annals](../items/other/grove-annals.md)
+- [Grove Artefacts](../items/other/grove-artefacts.md)
+- [I shall ascend with him](../items/other/i-shall-ascend-with-him.md)
+- [Illithid Manuscript](../items/other/illithid-manuscript.md)
+- [Immortality (Practically)](../items/other/immortality-practically.md)
+- [Inquisitor's Prerogative - A Reminder](../items/other/inquisitors-prerogative-a-reminder.md)
+- [Inscribed Githyanki Slate (Army)](../items/other/inscribed-githyanki-slate-army.md)
+- [Inscribed Githyanki Slate (Chained)](../items/other/inscribed-githyanki-slate-chained.md)
+- [Inscribed Githyanki Slate (Devil)](../items/other/inscribed-githyanki-slate-devil.md)
+- [Inscribed Githyanki Slate (Dragon)](../items/other/inscribed-githyanki-slate-dragon.md)
+- [Inscribed Githyanki Slate (map)](../items/other/inscribed-githyanki-slate-map.md)
+- [Intelligence concerning the weapon](../items/other/intelligence-concerning-the-weapon.md)
+- [Interrogation Log](../items/other/interrogation-log.md)
+- [Inventory of Takings](../items/other/inventory-of-takings.md)
+- [Letter from Voss](../items/other/letter-from-voss.md)
+- [Orpheus, Prince of the Comet, Part One: Betrayal](../items/other/orpheus-prince-of-the-comet-part-one-betrayal.md)
+- [Orpheus, Prince of the Comet, Part Three: Resurrection](../items/other/orpheus-prince-of-the-comet-part-three-resurrection.md)
+- [Orpheus, Prince of the Comet, Part Two: Sacrifice](../items/other/orpheus-prince-of-the-comet-part-two-sacrifice.md)
+- [Personal Account](../items/other/personal-account.md)
+- [Psalms to the Old Oak](../items/other/psalms-to-the-old-oak.md)
+- [Report on Moonrise Towers](../items/other/report-on-moonrise-towers.md)
+- [Royal Orders](../items/other/royal-orders.md)
+- [Rune Slate](../items/other/rune-slate.md)
+- [Sightings Record](../items/other/sightings-record.md)
+- [Stone Inscription](../items/other/stone-inscription.md)
+- [Tablet Fragment (1)](../items/other/tablet-fragment-1.md)
+- [Tablet Fragment (2)](../items/other/tablet-fragment-2.md)
+- [Tablet Fragment (3)](../items/other/tablet-fragment-3.md)
+- [The Careful Art of Tir'su Ciphers](../items/other/the-careful-art-of-tirsu-ciphers.md)
+- [The Emerald Enclave: Tenets](../items/other/the-emerald-enclave-tenets.md)
+- [The First Protocol](../items/other/the-first-protocol.md)
+- [The Folly of Zerthimon](../items/other/the-folly-of-zerthimon.md)
 
 ￪ Back to top
