@@ -188,8 +188,14 @@ def _replace_text(text: str, pat: re.Pattern, new: str) -> tuple[str, int]:
     def protected(i: int) -> bool:
         return any(a <= i < b for a, b in spans)
 
+    # when the new term contains the old one (까마귀 -> 큰까마귀), skip hits
+    # that are already part of the new term
+    old_s = pat.pattern.replace("\\", "")
+    idx = new.find(old_s) if old_s and old_s in new else -1
     for m in pat.finditer(text):
         if protected(m.start()) or m.start() < pos:
+            continue
+        if idx >= 0 and text[m.start() - idx:m.start() - idx + len(new)] == new:
             continue
         out.append(text[pos:m.start()])
         out.append(new)
@@ -210,6 +216,13 @@ def cmd_replace(old, new, args, apply):
     for ko in files(args):
         head, body = body_split(ko.read_text(encoding="utf-8"))
         new_body, n = _replace_text(body, pat, new)
+        # the Korean title in the frontmatter follows the same rename
+        m_t = re.search(r"^title_ko: .*$", head, re.M)
+        if m_t and old in m_t.group(0):
+            t_new, k = _replace_text(m_t.group(0), pat, new)
+            if k:
+                head = head.replace(m_t.group(0), t_new, 1)
+                n += k
         if not n:
             continue
         total += n

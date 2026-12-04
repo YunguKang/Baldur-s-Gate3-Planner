@@ -1,7 +1,7 @@
 ---
 id: coated-in-brewed-up-bellyglummer
 title_en: Coated in Brewed-Up Bellyglummer
-title_ko: 우려낸 벨리글러머 도포
+title_ko: 양조된 벨리글러머 도포
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Coated_in_Brewed-Up_Bellyglummer
