@@ -184,6 +184,7 @@ Aegis of the Absolute	절대자의 보호막	draft	low	spell
 Aegis Palms	보호막 손바닥	draft	low	feature
 Aelis (Fist Recruit)	아엘리스 (주먹단 신병)	draft	low	character
 Aelis Siryasius	아엘리스 시리아시우스	draft	low	character
+After Death Do Us Part	죽음이 우리를 갈라놓은 뒤에도	draft	low	item
 Against All Odds	온갖 역경을 딛고	draft	low	inspiration
 Aggressive Crag Spider	공격적인 바위 거미	draft	low	creature
 Agile Chassis	민첩한 차체	draft	low	feature
@@ -397,6 +398,7 @@ Arrow of Ilmater	일메이터의 화살	draft	low	item
 Arrow of Lightning	번개의 화살	draft	low	item; distinct from spell Lightning Arrow (번개 화살)
 Arrow of Many Targets	다중 표적 화살	draft	low	item
 Arrow of Roaring Thunder	포효하는 천둥의 화살	draft	low	item
+Arrow of Salving	치유의 화살	draft	low	item
 Arrow of Transposition	위치 전환의 화살	draft	low	item
 Arrow of Undead Slaying	언데드 처치의 화살	draft	low	item
 arrows	화살	draft	high	item
@@ -748,6 +750,7 @@ Blind	실명	draft	medium	condition
 Blind Immunity	실명 면역	draft	medium	feature
 Blinded	실명	draft	medium	condition
 Blinded (Blinding Smite)	실명 (실명의 강타)	draft	medium	condition
+Blinded (condition)	실명 (상태)	draft	medium	condition
 Blinded (status group)	실명 (상태 그룹)	draft	medium	rule
 Blinded (Sunbeam)	실명 (태양 광선)	draft	medium	condition
 Blinding Ambush	눈부신 매복	draft	low	feature
@@ -3330,6 +3333,7 @@ IgnorePreviouslyPickedEntities	IgnorePreviouslyPickedEntities	draft	low	other
 IgnoreResting	IgnoreResting	draft	high	other
 IgnoreSilence	IgnoreSilence	draft	low	other
 IgnoreVisionBlock	IgnoreVisionBlock	draft	high	other
+Illasera	일라세라	draft	medium	character
 Illithid	일리시드	draft	high	creature
 Illithid Arcanist	일리시드 비전술사	draft	low	creature
 Illithid Expertise	일리시드 전문화	draft	low	feature
@@ -3440,6 +3444,7 @@ InitiateCombat	InitiateCombat	draft	high	other
 initiative	우선권	draft	high	rule
 Initiative Roll	우선권 굴림	draft	medium	rule
 Inkblot	먹물 얼룩	draft	low	spell
+Innate Invisibility	선천적 투명	draft	low	feature
 Inner Sanctum	내부 성소	draft	low	location
 Innocence Lost	잃어버린 순수	draft	low	inspiration
 Innovations in Volatility	불안정성의 혁신	draft	low	feature
@@ -3491,6 +3496,7 @@ Invisibility (spell)	투명 (주문)	draft	medium	spell
 Invisible	투명	draft	medium	condition
 Invisible (Misty Escape)	투명 (안개 탈출)	draft	low	condition
 Invisible (status group)	투명 (상태 그룹)	draft	medium	rule
+Invisible Passage	투명 통과	draft	low	feature
 Invisible Weapon (condition)	투명 무기 (상태)	draft	low	condition
 Invocation	영창	draft	medium	feature
 Invocation of Eternal Debt	영원한 빚의 영창	draft	low	spell
@@ -3706,6 +3712,7 @@ Last Light	최후의 빛	draft	medium	location
 Last Light Inn	최후의 빛 여관	draft	medium	location
 Last Rites of the Dark Dancer	어둠의 무희의 마지막 의식	draft	low	inspiration
 Lathander	라센더	draft	high	character
+Lathander's Blessing	라센더의 축복	draft	medium	feature
 Lathander's Light	라센더의 빛	draft	low	condition
 Lathander's Light (condition)	라센더의 빛 (상태)	draft	low	condition
 Lava	용암	draft	high	rule
@@ -3943,6 +3950,7 @@ Lunar Bestial Vitality	달빛 야수의 활력	draft	low	feature
 Lunar Bulwark	달의 보루	draft	low	spell
 Lunar Eclipse	월식	draft	low	background goal
 Lunar Flare	달빛 섬광	draft	low	spell
+Lunar Legionary	달의 군단병	draft	low	condition
 Lunar Mend	달빛 치유	draft	low	feature
 Lunar Radiance	달의 광휘	draft	low	condition
 Lunar Smite	달의 강타	draft	low	spell
@@ -4939,6 +4947,7 @@ prepared spellcaster	준비형 주문시전자	draft	low	rule
 prepared spells	준비된 주문	draft	medium	rule
 Preserve Life	생명 보존	draft	medium	feature
 Press Release	보도 자료	draft	low	inspiration
+Prevention	방지	draft	low	rule
 Prey Decelerator	먹잇감 감속기	draft	low	feature
 Prey Essence	먹잇감의 정수	draft	low	condition
 Prey's Scent	사냥감의 냄새	draft	low	feature
@@ -5238,6 +5247,7 @@ Remarkable Athlete: Proficiency	뛰어난 운동선수: 숙련	draft	low	feature
 Remedial Potion	치료 물약	draft	low	item
 Remedial Rhymes	치유의 운율	draft	low	feature
 Remira	레미라	draft	low	character
+Removal	제거	draft	medium	rule
 Remove Curse	저주 해제	draft	medium	spell
 RemoveOnLongRest	RemoveOnLongRest	draft	high	other
 Removing Chaotic Actors	혼란 분자 제거	draft	low	feature
@@ -5832,6 +5842,7 @@ Shadow-Cursed Vine Blight	그림자 저주에 걸린 덩굴 블라이트	draft	l
 Shadow-Cursed Vines	그림자 저주에 걸린 덩굴	draft	low	other
 Shadow-Cursed Vines (condition)	그림자 저주에 걸린 덩굴 (상태)	draft	low	condition
 Shadow-Whiskers	그림자 수염	draft	low	character
+Shadowblend	그림자 융화	draft	low	feature
 Shadowdark Ale	섀도다크 에일	draft	low	item
 Shadowfell	섀도펠	draft	medium	location
 Shadowheart	섀도하트	draft	high	character
@@ -5857,6 +5868,7 @@ Shar's Aegis	샤의 보호막	draft	low	spell
 Shar's Blessing: Barrier of Darkness	샤의 축복: 어둠의 방벽	draft	low	condition
 Shar's Darkness	샤의 어둠	draft	medium	spell
 Shar's Protection	샤의 보호	draft	low	feature
+Shar's Sight	샤의 시야	draft	low	feature
 Shar's Spear of Evening	샤의 저녁의 창	draft	low	item
 Shar's Sting	샤의 침	draft	low	item
 Shar's Temptation	샤의 유혹	draft	low	item
@@ -5875,10 +5887,12 @@ Sharpshooter: All In	명사수: 전력	draft	low	feature
 Sharpshooter: Low Ground	명사수: 저지대	draft	low	feature
 Sharran	샤의 추종자	draft	low	other
 Sharran Cloister	샤의 추종자 수도원	draft	low	location
+Sharran Fidelian	샤의 추종자 충신	draft	low	creature
 Sharran gems	샤 추종자의 보석	draft	low	item
 Sharran Novice	샤의 추종자 수련자	draft	low	character
 Sharran Retribution	샤 신도의 응보	draft	low	condition
 Sharran Sanctuary	샤의 추종자 성소	draft	low	location
+Sharran Sentry	샤의 추종자 보초	draft	low	creature
 Sharran Spider	샤의 추종자 거미	draft	low	creature
 Sharran Veil	샤의 장막	draft	low	feature
 Sharran Wolf	샤의 추종자 늑대	draft	low	character
@@ -5947,7 +5961,9 @@ Shred Armour	갑옷 찢기	draft	low	feature
 Shredded Armour	찢어진 갑옷	draft	low	condition
 Shrev	슈레브	draft	low	character
 Shriek	비명	draft	low	feature
+Shroud Self	자기 은폐	draft	low	feature
 Shrouded	장막에 덮임	draft	low	condition
+Shrouded in Shadow	그림자에 덮임	draft	low	feature
 Shrouded Sentence	장막에 덮인 판결	draft	low	condition
 Shuffling the Board	판 뒤섞기	draft	low	background goal
 Sickened	메스꺼움	draft	low	condition
@@ -6054,6 +6070,7 @@ Slimy Doom: Stunned	끈적이는 파멸: 기절	draft	medium	condition
 Slinging Shoes	투척의 신발	draft	low	item
 Slings	슬링	draft	low	item
 Slippery Chain Shirt	미끄러운 사슬 셔츠	draft	low	item
+Sliver	파편	draft	low	creature
 slot level	슬롯 레벨	draft	medium	rule
 Slow	감속	draft	medium	spell
 Slow (speed)	느림	draft	low	rule
@@ -6700,6 +6717,7 @@ The Reviving Hands	소생의 손	draft	low	item
 The Riddle of the Night	밤의 수수께끼	draft	low	item
 The Right Oil for Any Situation	어떤 상황에나 맞는 기름칠	draft	low	inspiration
 The Sacred Star	신성한 별	draft	low	item
+The Shadow Itself	그림자 그 자체	draft	low	feature
 The Shattered Seldarine	산산조각 난 셀다린	draft	low	item
 The Sparkswall	스파크스월	draft	low	item
 The Spectator Eyes	스펙테이터의 눈	draft	low	item
@@ -7141,6 +7159,7 @@ Violent Heart	난폭한 심장	draft	low	condition
 Violet	바이올렛	draft	medium	character
 Viridian Crystal	청록색 수정	draft	low	item
 Virulent Venom	치명적인 맹독	draft	low	condition
+Virulent Venom (condition)	치명적인 맹독 (상태)	draft	low	condition
 Visage of Cowardice	비겁의 형상	draft	low	creature
 Visage of Greed	탐욕의 형상	draft	low	creature
 Visage of Guilt	죄책감의 형상	draft	low	creature
