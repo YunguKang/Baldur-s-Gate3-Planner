@@ -779,6 +779,7 @@ Bloodmarrow Skeleton	피골수 스켈레톤	draft	low	creature
 Bloodrender	피 찢기	draft	low	condition
 Bloodrender (condition)	피 찢기 (상태)	draft	low	condition
 Bloodthirst	피의 갈증	draft	low	feature
+Bloody Bonesaw	피투성이 뼈톱	draft	low	item
 Bloody Journal	피 묻은 일지	draft	low	item
 Blooming Dead	피어나는 망자	draft	low	condition
 Bludgeon the Weak	약자 후려치기	draft	low	spell
@@ -908,6 +909,7 @@ Broodmother's Revenge	무리어미의 복수	draft	low	item
 Brother Donnick	도닉 형제	draft	low	character
 Brutal Critical	잔혹한 치명타	draft	medium	feature
 Brutal Leap	잔혹한 도약	draft	low	feature
+Brutal Servitude	잔혹한 예속	draft	low	feature
 Brute	난폭함	draft	low	feature
 Brynna	브리나	draft	low	character
 Bubbling Cauldron	끓어오르는 가마솥	draft	low	item
@@ -1106,6 +1108,7 @@ Chill of the Mountain	산의 냉기	draft	low	spell
 Chill Touch	냉기의 손길	draft	low	spell
 Chilled	오한	draft	medium	condition
 Chilling Counter	오한의 반격	draft	low	feature
+Chilling Overflow	냉기 범람	draft	low	feature
 Chimpanzee	침팬지	draft	high	feature
 Chionthar	치온타르	draft	high	location
 Chock	초크	draft	low	character
@@ -1526,6 +1529,7 @@ damage type	피해 유형	draft	high	rule
 Damays	다메이스	draft	low	character
 Dame Aylin	데임 에일린	draft	medium	character
 Dammon	대먼	draft	medium	character
+Dammon's Special Brew	대먼의 특제 양조주	draft	low	condition
 Dampen Elements	원소 약화	draft	low	feature
 Damsel No More	더는 곤경에 빠진 여인이 아니다	draft	low	background goal
 Dancing Lights	춤추는 빛	draft	medium	spell
@@ -1851,6 +1855,7 @@ Djinni Ring	진니 반지	draft	low	item
 Djinni Scimitar	진니 시미터	draft	low	item
 Dodge	회피	draft	medium	rule
 dog	개	draft	high	creature
+Dolly	돌리	draft	low	character
 Dolly Dolly Dolly	돌리 돌리 돌리	draft	medium	character
 Dolly Thrice	돌리 스라이스	draft	low	character
 Dolor	돌로르	draft	low	character
@@ -3115,6 +3120,7 @@ Hexed: Intelligence	주술: 지능	draft	medium	condition
 Hexed: Strength	주술: 근력	draft	medium	condition
 Hexed: Wisdom	주술: 지혜	draft	medium	condition
 Hexes	주술	draft	high	spell
+HHonour	H명예	draft	low	rule
 hidden	숨음	draft	low	condition; hidden
 Hidden Vault	숨겨진 금고	draft	low	location
 Hide	숨기 [행동] | 생가죽 [Hide Armour]	draft	medium	homonym
@@ -3291,6 +3297,7 @@ Immoral Ingenuity	부도덕한 독창성	draft	low	feature
 Immune	면역	draft	high	rule
 Immunities	면역	draft	high	rule
 immunity	면역	draft	high	rule
+Immutable Existence	불변의 존재	draft	low	feature
 Immutable Form	불변의 형상	draft	low	feature
 Imp	임프	draft	medium	creature
 Imp Patagium	임프 날개막	draft	low	item
@@ -3325,6 +3332,7 @@ Incapacitating Condition	행동 불능 상태	draft	medium	rule
 Incapacitating Conditions	행동 불능 상태	draft	low	rule
 Incinerate	소각	draft	low	action
 Incineration Caster	소각 발사기	draft	low	item
+Incise Ligaments	인대 절개	draft	low	feature
 Incite	고무	draft	low	feature
 Inciting Howl	선동의 울부짖음	draft	low	feature
 Incongruent Splash	어울리지 않는 물보라	draft	low	spell
@@ -4140,6 +4148,7 @@ Minor Conjuration	하급 소환술	draft	low	feature
 Minor Conjuration: Create Water	하급 소환술: 물 생성	draft	low	feature
 Minor Elemental	하급 원소	draft	medium	creature
 Minor Illusion	하급 환영	draft	medium	spell
+Minotaur	미노타우로스	draft	medium	creature
 Minsc	민스크	draft	high	character
 Minthara	민타라	draft	high	character
 Mire the Mind	정신의 수렁	draft	low	feature
@@ -4856,6 +4865,7 @@ prepared spellcaster	준비형 주문시전자	draft	low	rule
 prepared spells	준비된 주문	draft	medium	rule
 Preserve Life	생명 보존	draft	medium	feature
 Press Release	보도 자료	draft	low	inspiration
+Prey Decelerator	먹잇감 감속기	draft	low	feature
 Prey Essence	먹잇감의 정수	draft	low	condition
 Prey's Scent	사냥감의 냄새	draft	low	feature
 Prey's Scent (Swarmkeeper)	사냥감의 냄새 (무리지기)	draft	low	feature
@@ -5707,6 +5717,7 @@ Shadow Druids	그림자 드루이드	draft	medium	other
 Shadow Friend	그림자 친구	draft	low	creature
 Shadow Lantern	그림자 등불	draft	medium	item
 Shadow Magic	그림자 마법	draft	medium	subclass
+Shadow Mastiff	그림자 마스티프	draft	low	creature
 Shadow of Menzoberranzan	멘조베란잔의 그림자	draft	medium	feature
 Shadow Plush	그림자 인형	draft	low	creature
 Shadow Possession	그림자 빙의	draft	low	condition
@@ -6902,6 +6913,7 @@ Until short rest	짧은 휴식 전까지	draft	medium	table phrase
 Unwanted Masterwork Gauntlets	원치 않는 걸작 건틀릿	draft	low	item
 Unwanted Masterwork Greaves	원치 않는 걸작 각반	draft	low	item
 Unwanted Masterwork Scalemail	원치 않는 걸작 미늘 갑옷	draft	low	item
+Unwavering Bull	흔들림 없는 황소	draft	low	feature
 Unyielding	불굴	draft	low	condition
 upcast	상위 시전	draft	low	rule
 Upcastable spells	상위 시전 가능 주문	draft	low	rule
@@ -7190,6 +7202,7 @@ Wild Magic: Cats and Dogs	야생 마법: 고양이와 개	draft	low	feature
 Wild Magic: Dog Form	야생 마법: 개 형상	draft	low	condition
 Wild Magic: Enchant Weapons	야생 마법: 무기 마법 부여	draft	low	feature
 Wild Magic: Polymorph	야생 마법: 변이	draft	low	feature
+Wild Magic: Slow	야생 마법: 감속	draft	medium	condition
 Wild Magic: Speak with Animals	야생 마법: 동물과 대화	draft	medium	feature
 Wild Magic: Vine Growth	야생 마법: 덩굴 성장	draft	low	condition
 Wild Magic: Vine Growth (condition)	야생 마법: 덩굴 성장 (상태)	draft	low	condition
