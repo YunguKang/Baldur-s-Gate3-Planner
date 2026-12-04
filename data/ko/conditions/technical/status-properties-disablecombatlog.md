@@ -99,7 +99,7 @@ wiki_categories:
 | [카라바산의 선물 섭취](https://bg3.wiki/wiki/Ingested_Karabasan's_Gift) | • 1턴 후 영향받는 개체는 [마비](../paralysed.md) 상태가 된다 |
 | [철목의 조화](../ironwood-harmony.md) | • [실레일리](https://bg3.wiki/wiki/Shillelagh_(condition))의 드루이드 마법이 깃들어 있는 동안 추가로 1d4 [타격](../../core-rules/damage-types/bludgeoning.md) 피해를 준다. |
 | [저 광대뼈 좀 봐!](https://bg3.wiki/wiki/Just_Look_At_Those_Cheekbones!) | • 자신을 묘사한 이 조각상을 바라보면 조각상의 주인은 [긴 휴식](../../core-rules/resting.md)마다 한 번 [축복](https://bg3.wiki/wiki/Sweet_Stone_Features_(condition))을 받는다. |
-| [라샌더의 빛](https://bg3.wiki/wiki/Lathander's_Light_(condition)) | • 6 m (20 ft) 반경에 신성한 빛을 발한다. 전투 중 빛 안에 서 있는 [악마](../../races/fiend.md)와 [언데드](../../races/undead.md)는 [건강](../../core-rules/abilities/constitution.md) [내성 굴림](../../core-rules/saving-throws.md)에 성공하지 못하면 [실명](../blinded.md) 상태가 된다. |
+| [라센더의 빛](https://bg3.wiki/wiki/Lathander's_Light_(condition)) | • 6 m (20 ft) 반경에 신성한 빛을 발한다. 전투 중 빛 안에 서 있는 [악마](../../races/fiend.md)와 [언데드](../../races/undead.md)는 [건강](../../core-rules/abilities/constitution.md) [내성 굴림](../../core-rules/saving-throws.md)에 성공하지 못하면 [실명](../blinded.md) 상태가 된다. |
 | [치명적 은폐](https://bg3.wiki/wiki/Lethal_Concealment) | • [숨음](../hiding.md) 상태에서 추가로 1d6 [사령](../../core-rules/damage-types/necrotic.md) 피해를 준다. |
 | [약간 가려짐](../lightly-obscured.md) | • 약간 [가려짐](../../core-rules/obscurity.md) 상태인 구역에 숨어 있다. 발각되면 [은신](../../core-rules/skills/stealth.md) 판정을 해야 한다. |
 | [달의 광휘](https://bg3.wiki/wiki/Lunar_Radiance) | • 영향받는 개체는 [명중 굴림](../../core-rules/attacks.md)에 -2를 받는다. 또한 주변 범위에 밝은 빛을 발한다. |
