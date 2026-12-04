@@ -194,7 +194,10 @@ class MD:
         if name == "hr":
             self.out.append("---")
             return
-        # generic container: mixed inline + block children
+        self.container(node, depth)
+
+    def container(self, node, depth: int = 0):
+        """Mixed inline + block children: runs of inline nodes form one paragraph."""
         buf: list[str] = []
         for c in node.children:
             if isinstance(c, Tag) and (c.name in ("p", "ul", "ol", "dl", "table", "div",
@@ -347,8 +350,7 @@ def convert(html: str) -> dict:
     uids = [c.get_text(strip=True) for c in root.select("code.bg3wiki-uid-box")]
 
     md = MD()
-    for child in list(root.children):
-        md.block(child)
+    md.container(root)
 
     # drop unwanted / empty sections
     blocks = md.out
