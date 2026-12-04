@@ -1082,6 +1082,7 @@ Charm	매혹	draft	high	feature
 Charm Animals and Plants	동식물 매혹	draft	low	feature
 Charm Person	인간형 매혹	draft	medium	spell
 Charmed	매혹	draft	medium	condition
+Charmed (condition)	매혹 (상태)	draft	medium	condition
 Charmed (status group)	매혹 (상태 그룹)	draft	medium	rule
 Charming Latham	매력적인 레이섬	draft	low	character
 Chasm Creeper	협곡 덩굴	draft	low	item
@@ -1962,6 +1963,7 @@ Dual Wielder: Bonus Armour Class	쌍수 전문가: 방어력 보너스	draft	low
 dual wielding	쌍수 무기 사용	draft	low	rule
 Duel: Murder's Chosen	결투: 살인의 선택받은 자	draft	low	condition
 Duelist's Prerogative	결투가의 특권	draft	low	item
+Dueller	결투자	draft	low	character
 Duelling	결투술	draft	medium	feature
 Duellist's Prerogative	결투가의 특권	draft	low	item
 Duergar	두에르가	draft	high	race
@@ -2103,6 +2105,7 @@ Elixir of The Colossus	거상의 영약	draft	medium	item
 Elixir of The Colossus (condition)	거상의 영약 (상태)	draft	low	condition
 Elixir of Tiefling Vice	티플링의 악덕 영약	draft	low	item
 Elixir of Viciousness	흉포함의 영약	draft	low	item
+Elixir of Viciousness (condition)	흉포함의 영약 (상태)	draft	low	condition
 Elixir of Vigilance	경계의 영약	draft	medium	item
 Elixir of Vigilance (condition)	경계의 영약 (상태)	draft	low	condition
 elixirs	영약	draft	high	item
@@ -2135,6 +2138,7 @@ Encouraging Local Artists	지역 예술가 후원	draft	low	feature
 Encrusted with Frost	서리로 뒤덮임	draft	low	condition
 Encumbered	과적	draft	low	condition
 End of the Tribunal	재판소의 종말	draft	low	background goal
+end of turn	턴 종료 시	draft	medium	rule
 End Rage	격노 종료	draft	low	feature
 Endless Rage	끝없는 격노	draft	low	condition
 Enemy of Justice	정의의 적	draft	low	condition
@@ -2302,6 +2306,7 @@ Falling damage	낙하 피해	draft	medium	rule
 False	거짓됨	draft	low	condition
 False Heart	거짓된 심장	draft	low	condition
 False Life	거짓 생명	draft	medium	spell
+False Life (condition)	거짓 생명 (상태)	draft	medium	condition
 Faltering Will	흔들리는 의지	draft	low	condition
 Faltering Will (condition)	흔들리는 의지 (상태)	draft	medium	condition
 familiar	패밀리어	draft	medium	rule
@@ -2826,6 +2831,7 @@ Grand Mausoleum	대영묘	draft	low	location
 Grand Slam	그랜드 슬램	draft	low	action
 Grant Flight	비행 부여	draft	medium	spell
 Granted spell	부여된 주문	draft	low	rule
+Grants	부여	draft	medium	rule
 Grappled	붙잡힘	draft	low	condition
 Grasp of the Forest	숲의 손아귀	draft	low	feature
 Grasping Arrow	붙잡는 화살	draft	low	feature
@@ -2919,6 +2925,8 @@ Guilders	길드원	draft	low	other
 Guildhall	길드홀	draft	low	location
 Gujj	구즈	draft	low	character
 Gur	구르족	draft	medium	other
+Gur Hunter Sharpshooter	구르족 사냥꾼 명사수	draft	low	creature
+Gur Hunter Warrior	구르족 사냥꾼 전사	draft	low	creature
 Gurgon	거곤	draft	low	character
 Gurk	거크	draft	low	character
 Gushing Air	분출하는 공기	draft	low	action
@@ -3019,6 +3027,7 @@ Healing spells	치유 주문	draft	medium	rule
 Healing Vapours	치유의 증기	draft	low	feature
 Healing Word	치유의 단어	draft	medium	spell
 Heart	심장	draft	medium	item
+Heart Ablaze	불타오르는 심장	draft	low	feature
 Heart of Stone	돌의 심장	draft	medium	item
 Heart of Stone (condition)	돌의 심장 (상태)	draft	low	condition
 Heart of the Creator	창조자의 심장	draft	low	inspiration
@@ -3198,6 +3207,7 @@ Honing the Darkness	어둠 연마	draft	low	feature
 Honour	명예	draft	medium	other; Honour Mode (명예 모드)
 Honour Among Thieves	도둑들 사이의 명예	draft	low	background goal
 Honour Mode	명예 모드	draft	high	other; 난이도
+Honour mode only	명예 모드 전용	draft	medium	rule
 Hood of the Weave	위브의 두건	draft	medium	item
 Hook horror	후크 호러	draft	medium	creature
 Hoots	후츠	draft	low	character
@@ -4280,6 +4290,7 @@ Mud Fling	진흙 던지기	draft	low	spell
 Mud Mephit	진흙 메핏	draft	medium	creature
 Mud-Drenched	진흙에 흠뻑 젖음	draft	low	condition
 Muddy	진흙투성이	draft	low	condition
+Muddy (condition)	진흙투성이 (상태)	draft	low	condition
 Muddy Claws	진흙투성이 발톱	draft	low	spell
 Mugwort	쑥	draft	low	item
 Multiattack	다중 공격	draft	medium	feature
@@ -6996,6 +7007,7 @@ Valiant Defence	용맹한 방어	draft	low	feature
 Valued Customer	소중한 고객	draft	low	feature
 Vampire	뱀파이어	draft	high	race
 Vampire Ascendant	승천한 뱀파이어	draft	medium	feature
+Vampire Bat	흡혈박쥐	draft	medium	creature
 Vampire Bat Form	흡혈박쥐 형상	draft	low	condition
 Vampire Bite	흡혈귀의 물기	draft	medium	feature
 Vampire Regeneration	뱀파이어 재생	draft	low	feature
@@ -7145,6 +7157,7 @@ Warlock Spells	워락 주문	draft	medium	other
 Warlocks	워락	draft	high	class
 Warmonger	전쟁광	draft	low	background goal
 Warped Headband of Intellect	뒤틀린 지능의 머리띠	draft	low	item
+Warrior	전사	draft	medium	creature
 Warrior of the Hells	지옥의 전사	draft	low	feature
 Warrior Trinzas	전사 트린자스	draft	low	character
 Warryn	워린	draft	low	character
