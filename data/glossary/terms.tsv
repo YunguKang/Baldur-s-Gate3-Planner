@@ -2103,6 +2103,8 @@ Elixir of Halfling Luck	하플링의 행운 영약	draft	low	item
 Elixir of Heroism	영웅심의 영약	draft	low	item
 Elixir of Hill Giant Strength	언덕 거인의 힘 영약	draft	medium	item
 Elixir of Human Versatility	인간의 다재다능 영약	draft	low	item
+Elixir of Lightning Resistance	번개 저항의 영약	draft	low	item
+Elixir of Necrotic Resistance	사령 저항의 영약	draft	low	item
 Elixir of Peerless Focus	비할 데 없는 집중의 영약	draft	low	item
 Elixir of Poison Resistance	독 저항의 영약	draft	medium	item
 Elixir of See Invisibility	투명체 감지의 영약	draft	medium	item
@@ -5746,6 +5748,7 @@ SG_Polymorph_BeastShape	SG_Polymorph_BeastShape	draft	high	other
 SG_Rage	SG_Rage	draft	high	other
 SG_RemoveOnRespec	SG_RemoveOnRespec	draft	high	other
 SG_Restrained	SG_Restrained	draft	high	other
+SG_ScriptedPeaceBehaviour	SG_ScriptedPeaceBehaviour	draft	high	rule
 SG_Sleeping	SG_Sleeping	draft	low	other
 SG_Stunned	SG_Stunned	draft	high	other
 SG_Surface	SG_Surface	draft	high	other
