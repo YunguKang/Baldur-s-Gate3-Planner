@@ -235,7 +235,7 @@ wiki_categories:
 
 #### 획득 방법
 
-*타르키아트 고문서*(라마지스의 탑의 금고 퍼즐 끝에서 발견)를 읽은 다음, (1막에서 얻은) *[세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)*의 마지막 페이지를 읽고 난이도 20 지혜 내성 굴림을 통과한다.
+*타르키에이트 고문서*(라마지스의 탑의 금고 퍼즐 끝에서 발견)를 읽은 다음, (1막에서 얻은) *[세이의 사령술](https://bg3.wiki/wiki/Necromancy_of_Thay)*의 마지막 페이지를 읽고 난이도 20 지혜 내성 굴림을 통과한다.
 
 ### 타샤의 끔찍한 웃음/몽크의 끔찍한 웃음
 
@@ -287,13 +287,13 @@ wiki_categories:
 
 석상의 모델이 아스타리온이라면, 달콤한 석상의 용모 상태가 그가 [자르 궁전](https://bg3.wiki/wiki/Szarr_Palace)에서 얻게 되는 [권속의 저주](https://bg3.wiki/wiki/Curse_of_the_Sired) 상태보다 우선한다. 권속의 저주 상태는 아스타리온이 트라우마의 장소에 있는 동안 모든 내성 굴림에 불리점을 준다. 야영지에 자신의 석상이 있으면 아스타리온은 그 페널티를 받지 않고, 궁전 안에서도 달콤한 석상의 용모 상태의 효과를 유지한다.
 
-### 타르키아트 고문서: 축복
+### 타르키에이트 고문서: 축복
 
-[타르키아트 고문서: 축복](https://bg3.wiki/wiki/The_Tharchiate_Codex:_Blessing) - 긴 휴식 후 임시 생명력 20을 얻는다. *[타르키아트 고문서](https://bg3.wiki/wiki/The_Tharchiate_Codex)*로 죽음의 무도까지 얻어도 계속 활성화된 상태로 남는다.
+[타르키에이트 고문서: 축복](https://bg3.wiki/wiki/The_Tharchiate_Codex:_Blessing) - 긴 휴식 후 임시 생명력 20을 얻는다. *[타르키에이트 고문서](https://bg3.wiki/wiki/The_Tharchiate_Codex)*로 죽음의 무도까지 얻어도 계속 활성화된 상태로 남는다.
 
 #### 획득 방법
 
-*타르키아트 고문서*([라마지스의 탑](https://bg3.wiki/wiki/Ramazith's_Tower)의 금고 퍼즐 끝에서 발견)를 읽는다. 고문서를 처음 읽은 캐릭터만 얻을 수 있다.
+*타르키에이트 고문서*([라마지스의 탑](https://bg3.wiki/wiki/Ramazith's_Tower)의 금고 퍼즐 끝에서 발견)를 읽는다. 고문서를 처음 읽은 캐릭터만 얻을 수 있다.
 
 ### 불안정한 피
 
