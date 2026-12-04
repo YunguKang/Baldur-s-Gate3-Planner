@@ -104,7 +104,9 @@ Absolute's Talisman: Aid	절대자의 부적: 원조	draft	low	spell
 Absolute's Warboard	절대자의 전투판	draft	low	item
 Absorb Elements	원소 흡수	draft	medium	spell
 Absorb Intellect	지능 흡수	draft	low	feature
+Absorbed Essence	흡수한 정수	draft	low	family base (align)
 Absorbed Essence: Illasera	흡수한 정수: 일라세라	draft	low	condition
+Absorbed Essence: Sendai	흡수한 정수: 센다이	draft	medium	condition
 Absorbed Intellect	흡수한 지능	draft	low	condition
 Absorbed Intellect (stage 1)	흡수한 지능 (1단계)	draft	low	condition
 Absorbed Intellect (stage 2)	흡수한 지능 (2단계)	draft	low	condition
@@ -147,6 +149,7 @@ Action Surge (condition)	행동 연쇄 (상태)	draft	medium	condition
 Actions	행동	draft	high	rule
 Activate Call Lightning	번개 소환 발동	draft	low	spell
 Activate Witch Bolt	마녀의 화살 발동	draft	low	spell
+active party	활동 중인 파티	draft	low	rule
 Actor	배우	draft	medium	feature; 재주
 adamantine	아다만틴	draft	high	other
 Adamantine Forge	아다만틴 대장간	draft	medium	location
@@ -411,7 +414,9 @@ Aspect of the Beast: Bear	야수의 형상: 곰	draft	low	feature
 Aspect of the Beast: Chimpanzee	야수의 형상: 침팬지	draft	low	feature
 Aspect of the Beast: Eagle	야수의 형상: 독수리	draft	low	feature
 Aspect of the Beast: Tiger	야수의 형상: 호랑이	draft	low	feature
+Aspect of the Elk	엘크의 상	draft	low	condition
 Aspect of the Elk Aura	엘크의 상 오라	draft	low	condition
+Aspect of the Stallion	종마의 상	draft	low	condition
 Aspect of the Wolf	늑대의 면모	draft	low	feature
 Aspect of the Wolf Aura	늑대의 상 오라	draft	low	condition
 Assassin	암살자	draft	medium	subclass
@@ -485,6 +490,7 @@ Aura of Warding	수호의 오라	draft	medium	feature
 Aurelia	아우렐리아	draft	low	character
 Automaton	자동인형	draft	low	creature
 avatar	아바타	draft	medium	rule
+Avatar of Tyranny	폭정의 아바타	draft	low	condition
 Avenge the Hag Survivors	해그 생존자들의 복수하기	draft	low	quest
 Avenge the Ironhands	아이언핸드의 복수	draft	low	quest
 Avernus	아베르누스	draft	high	location
@@ -512,6 +518,7 @@ Balanced	균형	draft	medium	other; 난이도
 Baldur's Gate	발더스 게이트	draft	high	location
 Baldur's Gate 3	발더스 게이트 3	draft	high	title
 Baldur's Mouth	발더스 마우스	draft	low	location
+Balduran	발두란	draft	high	character
 Balduran's Favour	발두란의 총애	draft	medium	feature
 Balduran's Giantslayer	발두란의 거인 학살자	draft	medium	item
 Balduran's Vitality	발두란의 활력	draft	medium	feature
@@ -524,7 +531,7 @@ Balthazar's	발타자르의	draft	medium	character
 Balthazar's chambers	발타자르의 방	draft	low	location
 Balthazar's Experiment	발타자르의 실험	draft	low	condition
 Band of the Mystic Scoundrel	신비한 악당의 반지	draft	low	item
-Bane	억압	draft	low	spell
+Bane	억압 [주문] | 베인 [신]	draft	low	spell; deity (homonym)
 Bane (condition)	억압 (상태)	draft	medium	condition
 Bane (deity)	베인	draft	medium	character
 Bane (spell)	억압 (주문)	draft	low	spell
@@ -645,6 +652,7 @@ Bhaal Temple	바알 신전	draft	medium	location
 Bhaal's Boon	바알의 은혜	draft	low	condition
 Bhaal's Edict	바알의 칙령	draft	low	feature
 Bhaal's Murderous Mark	바알의 살인 표식	draft	low	condition
+Bhaal's Power Word Kill	바알의 권능어: 죽음	draft	medium	spell
 Bhaal's Power Word Kill Ritual	바알의 권능어: 죽음 의식	draft	medium	feature
 Bhaalist	바알 신도	draft	medium	other
 Bhaalist Ritual Target	바알 신도 의식 대상	draft	low	condition
@@ -743,6 +751,7 @@ Blinked to the Ethereal Plane	에테르계로 점멸함	draft	low	condition
 Bliss Spores	환희의 포자	draft	low	condition
 Bloated	부풀어 오름	draft	low	condition
 Bloated Hyena	부풀어 오른 하이에나	draft	low	creature
+Blocked Warrens	막힌 굴	draft	low	condition
 Blood	피	draft	medium	other
 Blood Frenzy	피의 광분	draft	low	feature
 Blood Moon	핏빛 달	draft	low	background goal
@@ -1361,6 +1370,7 @@ Cost	비용	draft	high	rule
 Cost on hit	명중 시 비용	draft	medium	rule
 Counsellor Florrick	플로릭 고문	draft	medium	character
 Countercharm	대항 매혹	draft	low	feature
+Countercharm Aura	대항 매혹 오라	draft	medium	condition
 Countermeasure	대응책	draft	low	character
 Counterspell	주문 반격	draft	medium	spell
 Counting House	회계소	draft	low	location
@@ -1789,6 +1799,7 @@ Divination spells	예지술 주문	draft	medium	rule
 Divine Allegiance	신성한 충성	draft	low	feature
 Divine Favour	신성한 은총	draft	medium	spell
 Divine Favour (condition)	신성한 은총 (상태)	draft	medium	condition
+Divine Guardian	신성한 수호자	draft	low	condition
 Divine Health	신성한 건강	draft	medium	feature
 Divine Intervention	신의 개입	draft	medium	feature
 Divine Intervention: Opulent Revival	신의 개입: 풍성한 부활	draft	low	feature
@@ -1997,7 +2008,12 @@ Elemental Adept	원소 숙련자	draft	medium	feat
 Elemental Adept: Fire	원소 숙련자: 화염	draft	medium	feature
 Elemental Adept: Thunder	원소 숙련자: 천둥	draft	medium	feature
 Elemental Affinity	원소 친화	draft	medium	feature
+Elemental Affinity: Acid Resistance	원소 친화: 산성 저항	draft	medium	condition
+Elemental Affinity: Cold Resistance	원소 친화: 냉기 저항	draft	medium	condition
 Elemental Affinity: Damage	원소 친화: 피해	draft	medium	feature
+Elemental Affinity: Fire Resistance	원소 친화: 화염 저항	draft	medium	condition
+Elemental Affinity: Lightning Resistance	원소 친화: 번개 저항	draft	medium	condition
+Elemental Affinity: Poison Resistance	원소 친화: 독 저항	draft	medium	condition
 Elemental Affinity: Resistance	원소 친화: 저항	draft	medium	feature
 Elemental Age	원소의 시대	draft	low	spell
 Elemental Chaos	원소 혼돈	draft	low	location
@@ -2203,6 +2219,7 @@ Exsanguinated Boar	피가 빨린 멧돼지	draft	low	creature
 Exsanguinated Ecstacy	피를 뽑히는 황홀경	draft	low	background goal
 Extended Spell	연장 주문	draft	medium	feature
 Exterminator's Axe	박멸자의 도끼	draft	low	item
+Extinguished	꺼짐	draft	low	condition
 Extra Attack	추가 공격	draft	high	feature
 Extra Reach	추가 긴 간격	draft	low	rule
 Extract Brain	뇌 적출	draft	medium	feature
@@ -2256,6 +2273,7 @@ Fangs of the Fire Snake (condition)	불뱀의 송곳니 (상태)	draft	medium	co
 Fank	팽크	draft	low	character
 Far'aag	파라그	draft	low	character
 Farlin	팔린	draft	low	character
+Farslayer	원거리 학살자	draft	low	character
 Farslayer of Bhaal Ghislev	바알의 원거리 학살자 기슬레프	draft	low	character
 Fast (speed)	빠름	draft	low	rule
 Fast Hands	빠른 손놀림	draft	low	feature
@@ -2565,6 +2583,7 @@ Furek	퓨렉	draft	low	character
 Fury of the Small	작은 자의 분노	draft	medium	feature
 Fyodor	표도르	draft	low	character
 Gale	게일	draft	high	character
+Gale Dekarios	게일 데카리오스	draft	high	character
 Gale's	게일의	draft	high	other
 Galerian Revelry	갈레리안의 향연	draft	low	condition
 Galerian Weave	게일의 위브	draft	low	rule
@@ -2660,6 +2679,7 @@ Githyanki Parry	기스양키 쳐내기	draft	low	feature
 Githyanki Psionics	기스양키 초능력	draft	medium	feature
 Githyanki Psionics: Jump	기스양키 초능력: 도약	draft	medium	spell
 Githyanki Psionics: Mage Hand	기스양키 초능력: 마법사의 손	draft	medium	spell
+Githyanki War Magic	기스양키 전쟁 마법	draft	medium	condition
 Githzerai	기스제라이	draft	high	race
 Githzerai Mind Barrier	기스제라이 정신 방벽	draft	low	feature
 Give Nothing Back	아무것도 돌려주지 마라	draft	low	feature
@@ -2858,6 +2878,7 @@ Gyordi	교르디	draft	low	character
 Haarlep	하를렙	draft	medium	character
 Haemorrhaged	대출혈	draft	low	condition
 Hag	해그	draft	medium	race
+Hag Pregnancy	해그 임신	draft	low	condition
 Hag Research Notes	해그 연구 노트	draft	low	item
 Hag's Bane	해그의 파멸	draft	low	item
 Hag's Pawn	해그의 졸	draft	low	condition
@@ -4465,6 +4486,7 @@ Open for a Surprise	열면 놀랄 물건	draft	low	feature
 Open Hand Technique: Staggered	열린 손 기술: 비틀거림	draft	low	condition
 Open Hand Temple	열린 손 사원	draft	medium	location
 Open Hand Temple Underground Area	열린 손 사원 지하 구역	draft	low	location
+Open Warrens	열린 굴	draft	low	condition
 Open Wound	벌어진 상처	draft	low	condition
 opportunity attack	기회 공격	draft	high	rule
 Opportunity Attacks	기회 공격	draft	high	rule
@@ -4794,6 +4816,7 @@ Primary Needs	기본 욕구	draft	low	feature
 primordial	프라이모디얼	draft	medium	creature
 Primordial Gales	태초의 돌풍	draft	low	action
 Primordial Spectre	원초의 유령	draft	low	creature
+Prince Orpheus	오르페우스 왕자	draft	high	character
 Pritt Yellowbreath	프릿 옐로브레스	draft	low	character
 Procedures be Damned	절차 따위는 집어치워	draft	low	background goal
 Produce Flame	불꽃 생성	draft	medium	spell
@@ -5102,6 +5125,7 @@ Resisted the Song	노래에 저항함	draft	low	condition
 Resonance Stone	공명석	draft	low	item
 Resonate	공명	draft	low	feature
 Resources	자원	draft	medium	rule
+Respec	재설정	draft	low	rule
 respeccing	능력치 재분배	draft	low	rule
 Resting	휴식	draft	medium	rule
 Restless Myconid	안식 없는 마이코니드	draft	low	creature
@@ -5165,6 +5189,7 @@ Rites of Loss	상실의 의례	draft	low	inspiration
 ritual	의식	draft	medium	rule
 Ritual Caster	의식 시전자	draft	medium	feat
 Ritual Caster: Free Spells	의식 시전자: 무료 주문	draft	low	feature
+Ritual Chant: Bhaal's Power Word Kill	의식 영창: 바알의 권능어: 죽음	draft	low	condition
 Ritual Component	의식 구성요소	draft	low	rule
 Ritual Dagger	의식 단검	draft	low	item
 Ritual Dagger of Shar	샤의 의식 단검	draft	low	item
@@ -5766,6 +5791,7 @@ Silent Library	침묵의 도서관	draft	medium	location
 Silfy	실피	draft	low	character
 Silkroot Euphoria	비단뿌리 도취	draft	low	condition
 Silvanus	실바너스	draft	high	character
+Silvanus' Blessing	실바너스의 축복	draft	medium	condition
 Silvanus' Solitude	실바너스의 고독	draft	low	inspiration
 Silver	실버	draft	low	other
 Silver Blades, Silver Tongue	은빛 검, 은빛 혀	draft	low	background goal
@@ -5907,6 +5933,7 @@ Sorrowful Lash	슬픔의 채찍	draft	low	spell
 Soul	영혼	draft	medium	rule
 Soul Ascension	영혼 승천	draft	low	feature
 Soul Branding	영혼 낙인	draft	low	feature
+Soul Cage	영혼 우리	draft	low	rule
 Soul Caged	영혼이 갇힘	draft	low	condition
 Soul Catching Boon	영혼 포획의 은혜	draft	low	feature
 Soul Catching Prowess	영혼 포획의 기량	draft	low	feature
@@ -6779,6 +6806,7 @@ Unnerved	불안함	draft	low	condition
 Unpetrification Ray	석화 해제 광선	draft	low	action
 Unrelenting Ferocity	끈질긴 흉포함	draft	low	feature
 Unseen Menace	보이지 않는 위협	draft	low	item
+Unshackling Strike	속박 해제 일격	draft	low	feature
 Unstable Backlash	불안정한 역류	draft	low	feature
 Unstable Blood	불안정한 피	draft	low	condition
 Untenable Secret	감당할 수 없는 비밀	draft	low	spell
