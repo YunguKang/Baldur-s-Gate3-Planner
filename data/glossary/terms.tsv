@@ -1462,6 +1462,7 @@ Curse	저주	draft	medium	condition
 Curse of Regret	후회의 저주	draft	low	spell
 Curse of Strahd	스트라드의 저주	draft	medium	rule
 Curse of Terror	공포의 저주	draft	low	spell
+Curse of the Dire Raven	다이어 레이븐의 저주	draft	low	condition
 Curse of the Sired	권속의 저주	draft	low	condition
 Cursebreaker	저주 파괴자	draft	low	feature
 Cursed	저주	draft	medium	condition
@@ -2235,6 +2236,7 @@ Extract Brain	뇌 적출	draft	medium	feature
 Extraplanar Summons	이계 소환	draft	low	action
 Extravagance Required	사치는 필수	draft	low	feature
 Exxvikyap	엑스비키압	draft	low	character
+Eye Rays	눈 광선	draft	low	feature
 Eyebite	눈길 물기	draft	low	spell
 Eyebite: Asleep	눈길 물기: 수면	draft	low	spell
 Eyebite: Panicked	눈길 물기: 공황	draft	low	spell
@@ -2703,6 +2705,7 @@ Gleamdance Dagger	빛춤 단검	draft	low	item
 Gleamdance Dagger: Glowing	빛춤 단검: 빛남	draft	low	feature
 Gleamdancer	빛춤꾼	draft	low	feature
 Gleeful Clong	신난 클롱	draft	low	character
+Glimpse of Freedom	자유의 일별	draft	low	condition
 Globe of Invulnerability	무적의 구체	draft	medium	spell
 Gloom Stalker	어둠 추적자	draft	medium	subclass
 Gloomstrand Shield	어둠가닥 방패	draft	low	item
@@ -3062,6 +3065,7 @@ Her Voice	그녀의 목소리	draft	low	family base (align)
 Her Voice: Commanding	그녀의 목소리: 명령	draft	low	feature
 Her Voice: the End of All	그녀의 목소리: 모든 것의 종말	draft	low	feature
 Her Voice: Transforming	그녀의 목소리: 변신	draft	low	feature
+Herbalist's Gloves	약초사의 장갑	draft	low	item
 Herdmaster Skarjall	목축장 스카르얄	draft	low	character
 Heretic	이단자	draft	low	feature
 Hermit	은둔자	draft	medium	background
@@ -3155,6 +3159,7 @@ Honour Among Thieves	도둑들 사이의 명예	draft	low	background goal
 Honour Mode	명예 모드	draft	high	other; 난이도
 Hood of the Weave	위브의 두건	draft	medium	item
 Hook horror	후크 호러	draft	medium	creature
+Hoots	후츠	draft	low	character
 Hoots Hooligan	후츠 훌리건	draft	low	character
 Hoots' Hooch	후츠의 밀주	draft	low	family base (align)
 Hoots' Hooch: Beast Tongue	후츠의 밀주: 야수의 언어	draft	low	condition
@@ -3587,6 +3592,7 @@ Lady Croup	레이디 크루프	draft	low	character
 Lady Esther	레이디 에스더	draft	low	character
 Lady Flux	레이디 플럭스	draft	low	character
 Lady Jannath's Estate	재나스 부인의 저택	draft	low	location
+Lady of Loss	상실의 여인	draft	medium	character
 Lae'zel	레이젤	draft	high	character
 Lakrissa	라크리사	draft	medium	character
 Lanceboard	랜스보드	draft	low	rule
@@ -4748,6 +4754,7 @@ Poison Spray	독 분사	draft	medium	spell
 Poison Vent	독 환기구	draft	low	surface
 Poisoned	중독	draft	medium	condition
 Poisoned (Basic Poison)	중독 (기본 독)	draft	low	condition
+Poisoned (condition)	중독 (상태)	draft	medium	condition
 Poisoned (disambiguation)	중독 (동음이의)	draft	high	other
 Poisoned (status group)	중독 (상태 그룹)	draft	medium	rule
 Poisoned Apple	독사과	draft	low	item
@@ -4834,6 +4841,7 @@ Primal Stampede	원초의 쇄도	draft	low	feature
 Primal Strike	원시의 일격	draft	low	feature
 primary ability	주 능력치	draft	medium	rule
 Primary Needs	기본 욕구	draft	low	feature
+Prime Target	주요 표적	draft	low	condition
 primordial	프라이모디얼	draft	medium	creature
 Primordial Gales	태초의 돌풍	draft	low	action
 Primordial Spectre	원초의 유령	draft	low	creature
@@ -5798,6 +5806,7 @@ Shovel	셔블	draft	low	character
 Show Sneak Cones	시야 원뿔 표시	draft	low	ui
 Show Them How It's Done	이렇게 하는 거란다	draft	low	feature
 Shred Armour	갑옷 찢기	draft	low	feature
+Shredded Armour	찢어진 갑옷	draft	low	condition
 Shrev	슈레브	draft	low	character
 Shriek	비명	draft	low	feature
 Shuffling the Board	판 뒤섞기	draft	low	background goal
@@ -5839,7 +5848,9 @@ Simultaneous turns	동시 턴	draft	low	rule
 Sina'zith	시나지스	draft	low	character
 Sinda	신다	draft	low	character
 Singing	노래	draft	low	feature
+Singing Sword	노래하는 검	draft	low	family base (align)
 Singing Sword: Shriek	노래하는 검: 비명	draft	low	spell
+Singing Sword: Shrieking	노래하는 검: 비명 지르는 중	draft	low	condition
 Sinister Howl	불길한 울부짖음	draft	low	feature
 Sinister Lord	사악한 군주	draft	low	character
 Siphoned	흡수됨	draft	low	condition
@@ -6147,6 +6158,7 @@ Starting Proficiencies	시작 숙련	draft	low	rule
 Static Discharge Aura	정전기 방출 오라	draft	low	condition
 status group	상태 그룹	draft	medium	rule
 Status groups	상태 그룹	draft	medium	rule
+Status properties	상태 속성	draft	medium	rule
 Status properties/AllowLeaveCombat	상태 속성/AllowLeaveCombat	draft	low	other
 Status properties/AllowLeaveDisallowJoinCombat	상태 속성/AllowLeaveDisallowJoinCombat	draft	low	other
 Status properties/ApplyToDead	상태 속성/ApplyToDead	draft	low	other
@@ -6264,9 +6276,12 @@ Strengthened Shillelagh	강화된 실레일리	draft	low	condition
 Stricken With Blinding Sickness	실명병에 걸림	draft	low	condition
 Stricken with Crawler Mucus	크롤러 점액에 중독됨	draft	low	condition
 Stricken with Drow Poison	드로우 독에 중독됨	draft	low	condition
+Stricken with Eldritch Inertia	섬뜩한 관성에 걸림	draft	low	condition
 Stricken With Filth Fever	오물열에 걸림	draft	medium	condition
 Stricken With Flesh Rot	살점 부패에 걸림	draft	low	condition
 Stricken with Malice	악의에 중독됨	draft	low	condition
+Stricken With Mindfire	정신 화염에 걸림	draft	low	condition
+Stricken With Seizures	발작에 걸림	draft	low	condition
 Stricken With Slimy Doom	끈적이는 파멸에 걸림	draft	low	condition; disease
 Strike of the Guardian	수호자의 일격	draft	low	action
 Strings of Fate	운명의 현	draft	low	inspiration
@@ -6310,6 +6325,7 @@ Summoned	소환됨	draft	low	rule
 Summoned (area type)	소환됨	draft	low	rule
 Summoned (area)	소환됨	draft	low	rule
 summoned creature	소환된 크리처	draft	medium	rule
+Summoned Zombie	소환된 좀비	draft	low	creature
 summons	소환수	draft	medium	rule
 Sumptuous Blood Bath	호화로운 피의 목욕	draft	low	condition
 Sunbeam	태양 광선	draft	medium	spell
@@ -6658,6 +6674,7 @@ Tough Letter	거친 편지	draft	low	item
 Toughness	강인함	draft	low	rule
 Touring the Sights	명소 둘러보기	draft	low	feature
 Town of Shadows	그림자의 마을	draft	low	inspiration
+Toxic Infection	독성 감염	draft	low	condition
 toxin	독소	draft	low	item
 trade inventory	거래 목록	draft	low	rule
 Trader	상인	draft	medium	rule
