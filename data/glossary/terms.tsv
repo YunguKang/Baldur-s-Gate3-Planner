@@ -1417,6 +1417,7 @@ Create Undead	언데드 생성	draft	medium	spell
 Create Water	물 생성	draft	medium	spell
 Create Water (variant)	물 생성 (변형)	draft	low	spell
 Creates Area	범위 생성	draft	low	rule
+Creation's Echo	창조의 메아리	draft	low	feature
 creature	크리처	draft	medium	rule
 Creature size	크리처 크기	draft	low	rule
 creature type	크리처 유형	draft	medium	rule
@@ -2058,6 +2059,7 @@ Elemental Cleaver	원소의 도끼	draft	low	feature
 Elemental damage	원소 피해	draft	medium	rule
 Elemental Disciplines	원소 수련	draft	low	feature
 Elemental Planes	원소계	draft	medium	location
+Elemental Resonance	원소 공명	draft	low	feature
 Elemental Retort	원소 반격	draft	low	feature
 Elemental Siphon	원소 흡수	draft	low	feature
 Elemental Warp	원소 순간이동	draft	low	feature
@@ -2076,6 +2078,7 @@ Elin	엘린	draft	low	character
 elite illithid powers	정예 일리시드 능력	draft	low	feature
 Elixir of Arcane Cultivation	비전 수련의 영약	draft	low	item
 Elixir of Barkskin	나무껍질 피부의 영약	draft	low	condition
+Elixir of Barkskin (condition)	나무껍질 피부의 영약 (상태)	draft	low	condition
 Elixir of Battlemage's Power	전투마법사의 힘의 영약	draft	low	item
 Elixir of Bloodlust	피의 갈망 영약	draft	medium	item
 Elixir of Cloud Giant Strength	구름 거인의 힘 영약	draft	medium	item
@@ -2854,6 +2857,7 @@ Greataxes	대형 도끼	draft	medium	align plural with greataxe
 Greatclubs	대형 곤봉	draft	medium	item
 Greater Arcane Hunger	상급 비전의 굶주림	draft	low	condition
 Greater Elixir of Arcane Cultivation	상급 비전 수련의 영약	draft	low	item
+Greater Elixir of Arcane Cultivation (condition)	상급 비전 수련의 영약 (상태)	draft	low	condition
 Greater Invisibility	상급 투명	draft	medium	spell
 Greater Invisibility (condition)	상급 투명 (상태)	draft	medium	condition
 Greater Kushigo Counter	상급 쿠시고 반격	draft	low	feature
@@ -5189,6 +5193,7 @@ Rennaissant Ingenuity	르네상스적 창의성	draft	low	inspiration
 Repair Matrix	수리 매트릭스	draft	low	feature
 Repelling Blast	격퇴의 파동	draft	medium	feature
 Repelling Protocol	격퇴 프로토콜	draft	low	spell
+replace current	현재 효과를 대체	draft	low	rule
 Replacement Spell	주문 교체	draft	low	rule
 Replacement Spell Feature	주문 교체 특성	draft	low	feature
 Reporting for Duty	임무 보고	draft	low	feature
@@ -5208,9 +5213,12 @@ Resistance (condition)	저항 (상태)	draft	medium	condition
 Resistances	저항	draft	high	rule
 Resistant	저항	draft	medium	rule
 Resistant to Acid Damage	산성 피해 저항	draft	low	condition
+Resistant to Acid Damage (Creation's Echo)	산성 피해 저항 (창조의 메아리)	draft	low	condition
 Resistant to Cold Damage	냉기 피해 저항	draft	low	condition
 Resistant to Fire Damage	화염 피해 저항	draft	low	condition
+Resistant to Fire Damage (Creation's Echo)	화염 피해 저항 (창조의 메아리)	draft	low	condition
 Resistant to Lightning Damage	번개 피해 저항	draft	low	condition
+Resistant to Lightning Damage (Creation's Echo)	번개 피해 저항 (창조의 메아리)	draft	low	condition
 Resistant to Necrotic Damage	사령 피해 저항	draft	low	condition
 Resistant to Poison Damage	독 피해 저항	draft	low	condition
 Resistant to Radiant Damage	광휘 피해 저항	draft	low	condition
@@ -6225,6 +6233,7 @@ Starry Form: Chalice	별 형상: 성배	draft	low	align compound parts (was 별�
 Starry Form: Chalice (condition)	별 형상: 성배 (상태)	draft	low	condition
 Starry Form: Dragon	별 형상: 드래곤	draft	low	align compound parts (was 별의 형상: 용)
 Starry Form: Dragon (condition)	별 형상: 드래곤 (상태)	draft	low	condition
+start of turn	턴 시작 시	draft	medium	rule
 Start Them Young	어릴 때부터 가르쳐라	draft	low	feature
 Starting class	시작 클래스	draft	medium	rule
 Starting Equipment	시작 장비	draft	medium	rule
@@ -6412,10 +6421,12 @@ Sunlit Wetlands	햇빛 드는 습지	draft	low	location
 Sunwalker's Gift	태양을 걷는 자의 선물	draft	low	feature
 Superior Darkvision	상급 암시야	draft	medium	feature
 Superior Elixir of Arcane Cultivation	고급 비전 수련의 영약	draft	low	item
+Superior Elixir of Arcane Cultivation (condition)	고급 비전 수련의 영약 (상태)	draft	low	condition
 Superiority Dice	전투 우위 주사위	draft	medium	align plural with Superiority Die
 Superiority Die	전투 우위 주사위	draft	low	feature
 Supply and Demand	수요와 공급	draft	low	feature
 Supreme Elixir of Arcane Cultivation	최상급 비전 수련의 영약	draft	low	item
+Supreme Elixir of Arcane Cultivation (condition)	최상급 비전 수련의 영약 (상태)	draft	low	condition
 Supreme Githyanki Parry	최상급 기스양키 쳐내기	draft	low	feature
 Supreme Sneak	최상의 잠행	draft	low	feature
 surface	지면 효과	draft	low	rule
