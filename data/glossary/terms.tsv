@@ -515,6 +515,7 @@ backgrounds	출신	draft	high	background
 Backing the Established Players	기존 강자 밀어주기	draft	low	background goal
 Bad Omen	흉조	draft	low	feature
 Bad Twin Bubbins	나쁜 쌍둥이 버빈스	draft	low	character
+Badger	오소리	draft	high	creature
 Baelen	바엘렌	draft	low	character
 Baelen Bonecloak	바엘렌 본클로크	draft	low	character
 Baff Elkhorn	배프 엘크혼	draft	low	character
@@ -803,6 +804,7 @@ Body type	체형	draft	medium	rule
 Body Type 4	체형 4	draft	medium	rule
 Bodyguards for Hire	고용 경호원	draft	low	inspiration
 Boiled Beholder Eyestalks	삶은 비홀더 눈자루	draft	low	item
+Bolstering Critical	강화의 치명타	draft	low	feature
 Bolstering Magic	마법 강화	draft	low	family base (align)
 Bolstering Magic: Boon	마법 강화: 은총	draft	low	feature
 Bolstering Magic: Level 1 Spell Slot	마법 강화: 1레벨 주문 슬롯	draft	low	feature
@@ -1612,6 +1614,7 @@ Death	죽음	draft	medium	other
 Death Burst	죽음의 폭발	draft	low	action
 Death Burst (Cold)	죽음의 폭발 (냉기)	draft	low	spell
 Death Domain	죽음 권역	draft	medium	subclass
+Death Drinker	죽음을 마시는 자	draft	low	feature
 Death knight	데스 나이트	draft	low	creature
 Death of Innocence	순수의 죽음	draft	low	background goal
 death saves	죽음 내성	draft	medium	rule
@@ -1800,6 +1803,7 @@ Dislocated Shoulder	어깨 탈구	draft	low	condition
 Dismiss Arcane Lock	비전 자물쇠 해제	draft	medium	spell
 Dismiss Gaseous Form	기체 형상 해제	draft	low	spell
 Dismiss Wild Shape	야생 변신 해제	draft	medium	feature
+Dismiss: Slayer	학살자 해제	draft	low	feature
 Dispel Disguise	변장 해제	draft	low	spell
 Dispel Evil and Good	선악 퇴치	draft	medium	spell
 Dispel Evil And Good: Break Enchantment	선악 퇴치: 환혹 해제	draft	low	spell
@@ -2207,6 +2211,7 @@ Evasive Footwork (condition)	회피의 발놀림 (상태)	draft	low	condition
 Evasive Instinct	회피 본능	draft	low	feature
 Evasive Shoes	회피의 신발	draft	low	item
 Ever Radiant	영원한 광휘	draft	low	condition
+Ever Vigilant	항시 경계	draft	low	feature
 Everburn Blade	영원히 타는 검	draft	low	item
 Evereska	에버레스카	draft	medium	location
 Eversight Ring	영원한 시야의 반지	draft	low	item
@@ -2694,6 +2699,7 @@ Giant Killer	거인 살해자	draft	low	feature
 Giant Rat	거대 쥐	draft	low	creature
 Giant Shadow Creeper	거대 섀도 크리퍼	draft	low	creature
 Giant Skeleton	거인 스켈레톤	draft	low	creature
+Giant Spider	거대 거미	draft	medium	creature
 Giant's Rage	거인의 격노	draft	low	feature
 Giant's Rage (condition)	거인의 격노 (상태)	draft	low	condition
 Gibus of the Worshipful Servant	경건한 하인의 모자	draft	low	item
@@ -2985,6 +2991,7 @@ Haste	가속	draft	medium	spell
 Haste Spores	가속 포자	draft	medium	item
 Haste Spores (condition)	가속 포자 (상태)	draft	low	condition
 Hasted	가속	draft	medium	condition
+Hasten	가속	draft	high	condition
 Hastened	신속	draft	low	condition
 Hastened (condition)	신속 (상태)	draft	medium	condition
 HasVerbalComponent	HasVerbalComponent	draft	low	other
@@ -3404,6 +3411,7 @@ Insect Plague (aura)	곤충 떼 (오라)	draft	low	condition
 Insight	통찰	draft	high	skill
 Inspiration	고양감	draft	medium	rule; 영감 표기 가능성
 Inspiration Point	고양감 점수	draft	medium	rule
+Inspiring Leader	고무적인 지도자	draft	low	feature
 Inspiring Resolve	고무적인 결의	draft	low	condition
 Instinctive Charm	본능적 매혹	draft	low	feature
 Instrument	악기	draft	high	item
@@ -3432,6 +3440,7 @@ Invigorating Flame	활력의 불꽃	draft	low	spell
 Invisibility	투명	draft	medium	condition
 Invisibility (disambiguation)	투명 (동음이의)	draft	medium	rule
 Invisibility (duergar)	투명 (두에르가)	draft	low	spell
+Invisibility (He Who Was)	투명 (과거의 그)	draft	low	feature
 Invisibility (spell)	투명 (주문)	draft	medium	spell
 Invisible	투명	draft	medium	condition
 Invisible (Misty Escape)	투명 (안개 탈출)	draft	low	condition
@@ -4170,6 +4179,7 @@ Missing Pets (condition)	쓰다듬기를 그리워함 (상태)	draft	low	conditi
 Mist Form	안개 형상	draft	low	condition
 Mist Stance	안개 자세	draft	low	feature
 Misty Escape	안개 탈출	draft	medium	feature
+Misty Presence	안개의 존재	draft	low	feature
 Misty Step	안개 걸음	draft	high	spell
 Mithral	미스릴	draft	high	item
 Mithral Ore	미스릴 광석	draft	medium	item
@@ -4639,6 +4649,7 @@ Pandirna	판디르나	draft	low	character
 Panicked	공황	draft	low	condition
 Panicked Sentinel	공황에 빠진 파수꾼	draft	low	condition
 Panoply of Agony	고통의 총집합	draft	low	background goal
+Panther	표범	draft	high	creature
 Paralyse	마비	draft	medium	condition
 Paralysed	마비	draft	medium	condition
 Paralysing Critical	마비 치명타	draft	low	feature
@@ -5041,6 +5052,7 @@ Rakish Sneak Attack	난봉꾼의 암습	draft	low	feature
 Rakish Sneak Attack (Melee)	난봉꾼의 암습 (근접)	draft	low	feature
 Rakish Sneak Attack (Ranged)	난봉꾼의 암습 (원거리)	draft	low	feature
 Rallied	집결	draft	low	condition
+Rallied (endgame)	집결 (최종장)	draft	low	condition
 Rally	결집	draft	low	feature
 Raloric Windbane	랄로릭 윈드베인	draft	low	character
 Ram	들이받기	draft	low	feature
@@ -5142,6 +5154,7 @@ Refined Vaulting	세련된 뜀뛰기	draft	low	feature
 Reflective Shell	반사의 껍질	draft	low	condition
 Reflectoguard Active	반사 방호 작동 중	draft	low	condition
 Refreshed	상쾌함	draft	low	condition
+Refreshed (Succulent Pear) (condition)	상쾌함 (즙 많은 배) (상태)	draft	low	condition
 Regain Hit Points	생명력 회복	draft	low	feature
 Regarding the Slayer	학살자에 관하여	draft	low	item
 Regeneration	재생	draft	low	feature
@@ -5181,6 +5194,7 @@ Repulsion Mine	척력 지뢰	draft	low	item
 Repulsor	반발	draft	low	feature
 reputation	평판	draft	low	rule
 Requisitioned Barn	징발된 헛간	draft	low	location
+Rescue the Grand Duke	대공 구출	draft	low	quest
 Rescue Wulbren	울브렌 구출	draft	low	quest
 Rescued from the Flames	불길에서 구출된 자	draft	low	inspiration
 Resilient	회복력	draft	low	feature; 재주
@@ -5945,6 +5959,7 @@ Slay	학살	draft	low	feature
 Slayer	학살자	draft	low	feature
 Slayer (Class Action)	학살자 (클래스 행동)	draft	low	feature
 Slayer Form	학살자 형상	draft	medium	feature
+Slayer Form (Orin) (condition)	학살자 형상 (오린) (상태)	draft	medium	condition
 Slayer Knowledge	학살자 지식	draft	low	feature
 Slayer's Extra Attack	학살자의 추가 공격	draft	low	feature
 Slayer's Improved Extra Attack	학살자의 향상된 추가 공격	draft	medium	feature
@@ -6369,6 +6384,7 @@ Subrace features	하위 종족 특성	draft	medium	rule
 Subtle Spell	은밀한 주문	draft	medium	feature
 Succubus	서큐버스	draft	high	race
 Succubus & Incubus	서큐버스 & 인큐버스	draft	medium	creature
+Succulent Pear	즙 많은 배	draft	low	item
 Sumera	수메라	draft	low	character
 Summon Companion	동료 소환	draft	low	feature
 Summon Eternal Debtor	영원한 채무자 소환	draft	low	spell
@@ -6702,6 +6718,7 @@ To Arms!	무기를 들어라!	draft	low	feature
 To Have Loved and Lost	사랑했고 잃었으니	draft	low	inspiration
 To Sleep, Perchance To Dream Tentacled Dreams	잠들면, 어쩌면 촉수 달린 꿈을 꾸겠지	draft	low	background goal
 Toad Mode	두꺼비 모드	draft	low	condition
+Toggleable	켜고 끌 수 있음	draft	low	rule
 Toll Collector	통행료 징수원	draft	low	character
 Toll the Dead	망자의 종소리	draft	low	spell
 Tomboldt the Pallid	창백한 톰볼트	draft	low	character
