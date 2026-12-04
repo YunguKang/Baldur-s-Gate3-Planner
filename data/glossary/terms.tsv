@@ -2316,6 +2316,7 @@ Faithwarden	신앙의 수호자	draft	low	feature
 Faithwarden's Vines	신앙수호자의 덩굴	draft	low	spell
 Falcäo	팔카오	draft	low	character
 Faldorn's Canticle	팔도른의 성가	draft	low	item
+Fall damage	낙하 피해	draft	medium	rule
 Fallen Champion	타락한 챔피언	draft	low	creature
 Fallen Fighter	타락한 파이터	draft	low	creature
 Fallen Gur Hunter	타락한 거르 사냥꾼	draft	low	creature
@@ -7405,7 +7406,8 @@ Wizard	위저드	draft	high	class
 Wizard spell list	위저드 주문 목록	draft	medium	other
 wizards	위저드	draft	high	class
 Wizards of the Coast	위저드 오브 더 코스트	draft	high	character
-Wizardsbane Oil (condition)	마법사 파멸의 기름 (상태)	draft	low	condition
+Wizardsbane Oil	마법사의 파멸 기름	draft	medium	item
+Wizardsbane Oil (condition)	마법사의 파멸 기름 (상태)	draft	low	condition
 Woad's Ensnaring Strike	워드의 올가미 타격	draft	low	spell
 Wobb	워브	draft	low	character
 Woe	비통	draft	low	item
