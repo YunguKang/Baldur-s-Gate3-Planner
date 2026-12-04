@@ -73,7 +73,7 @@ ALCH_ELIXIR
 | [화염 저항](fire-resistance.md) | • [화염](../core-rules/damage-types/fire.md) 피해에 [저항](../core-rules/resistances.md)을 얻고, 더 이상 [화상](burning.md)을 입지 않는다. |
 | [역장 저항](force-resistance.md) | • [역장](../core-rules/damage-types/force.md) 피해에 [저항](../core-rules/resistances.md)한다. |
 | 상급 비전 수련의 영약 | • [2레벨 주문 슬롯](../spells/spells.md)을 하나 더 얻는다. 마셨을 때 다른 영약의 효과를 대체한다. |
-| [번개 저항](lightning-resistance.md) | • [번개](../core-rules/damage-types/lightning.md) 피해에 [저항](../core-rules/resistances.md)한다. 더 이상 [감전](shocked.md), [감전](electrocuted.md), [감전됨](jolted.md) 상태가 되지 않으며 그 밖의 번개 효과에도 영향받지 않는다. |
+| [번개 저항](lightning-resistance.md) | • [번개](../core-rules/damage-types/lightning.md) 피해에 [저항](../core-rules/resistances.md)한다. 더 이상 [전격](shocked.md), [감전](electrocuted.md), [감전됨](jolted.md) 상태가 되지 않으며 그 밖의 번개 효과에도 영향받지 않는다. |
 | [사령 저항](necrotic-resistance.md) | • [사령](../core-rules/damage-types/necrotic.md) 피해에 [저항](../core-rules/resistances.md)한다. |
 | [독 저항](poison-resistance.md) | • [독](../core-rules/damage-types/poison.md) 피해에 [저항](../core-rules/resistances.md)한다. 더 이상 [중독](technical/poisoned-status-group.md) 상태가 되지 않는다. |
 | [초능력 약화](psionic-weakening.md) | • 영향받은 개체는 건강, 지혜, 지능 [내성 굴림](../core-rules/saving-throws.md)에 [불리점](../core-rules/advantage.md)을 받는다. 마셨을 때 다른 영약의 효과를 대체한다. |

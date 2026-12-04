@@ -1,7 +1,7 @@
 ---
 id: daylight-enchant-item
 title_en: 'Daylight: Enchant Item'
-title_ko: '태양광: 아이템 강화'
+title_ko: '태양광: 아이템 마법 부여'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: spells/level-3
 source_url: https://bg3.wiki/wiki/Daylight:_Enchant_Item

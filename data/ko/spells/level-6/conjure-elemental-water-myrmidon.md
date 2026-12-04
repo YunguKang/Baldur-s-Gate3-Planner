@@ -1,7 +1,7 @@
 ---
 id: conjure-elemental-water-myrmidon
 title_en: 'Conjure Elemental: Water Myrmidon'
-title_ko: '원소 소환: 물의 미르미돈'
+title_ko: '원소 소환: 물 미르미돈'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: spells/level-6
 source_url: https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon

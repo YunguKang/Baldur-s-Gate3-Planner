@@ -1,7 +1,7 @@
 ---
 id: rolans-fireball
 title_en: Rolan's Fireball
-title_ko: 롤런의 화염구
+title_ko: 롤란의 화염구
 translation: {status: draft, translator: fable, glossary: 0.4-draft}
 section: spells/level-4
 source_url: https://bg3.wiki/wiki/Rolan's_Fireball

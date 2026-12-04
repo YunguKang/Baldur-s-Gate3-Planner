@@ -1,7 +1,7 @@
 ---
 id: acid-surface
 title_en: Acid (surface)
-title_ko: 산성 (지면 효과)
+title_ko: 산성
 translation: {status: draft, translator: fable, glossary: 0.3-draft}
 section: core-rules/surfaces
 source_url: https://bg3.wiki/wiki/Acid_(surface)
@@ -14,7 +14,7 @@ wiki_categories:
 - Areas
 ---
 
-# 산성 (지면 효과) (Acid (surface))
+# 산성 (Acid (surface))
 
 **산성**은 밟으면 방어력을 2 낮추는 [지면 효과](surfaces.md)다.
 

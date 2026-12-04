@@ -76,7 +76,7 @@ UID
 ## 비고
 
 - 물 생성은 [젖음](../../conditions/wet.md) 상태를 부여한다. [냉기](../../core-rules/damage-types/cold.md)와 [번개](../../core-rules/damage-types/lightning.md) 피해에 취약해진다 (피해 두 배).
-- 물에 번개 주문을 시전하면 [감전](../../conditions/shocked.md) 상태가 된다. 반응을 잃고 일정 확률로 기절한다.
+- 물에 번개 주문을 시전하면 [전격](../../conditions/shocked.md) 상태가 된다. 반응을 잃고 일정 확률로 기절한다.
 - 전기가 흐르는 물 + 화염 주문은 [감전된 증기](https://bg3.wiki/wiki/Electrified_Steam)를 만들며, 이는 감전과 젖음 상태를 초기화한다.
 - 냉기 주문은 물/안개를 얼려 [얼음](../../core-rules/surfaces/ice.md) 지면 효과를 만든다. 이는 험지(이동 속도 절반)가 되며, 범위 안의 크리처는 민첩 내성 굴림에 성공하지 못하면 [넘어짐](../../conditions/prone.md) 상태가 될 수 있다. (예: 물 생성 + [수호의 문양](../level-3/glyph-of-warding.md)).
 - [소환술 학파](../../classes/subclasses/conjuration-school.md) [위저드](../../classes/wizard.md)는 이 주문의 [물 생성](create-water.md) 변형만 얻는다. 이 변형은 [짧은 휴식](../../core-rules/resting.md)당 한 번만 시전할 수 있고 주문 슬롯을 소모하지 않는다.

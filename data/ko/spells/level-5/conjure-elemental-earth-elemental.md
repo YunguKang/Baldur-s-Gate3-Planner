@@ -1,7 +1,7 @@
 ---
 id: conjure-elemental-earth-elemental
 title_en: 'Conjure Elemental: Earth Elemental'
-title_ko: '원소 소환: 대지 원소'
+title_ko: '원소 소환: 대지 정령'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: spells/level-5
 source_url: https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Elemental

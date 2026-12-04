@@ -230,11 +230,15 @@ def cmd_titles(apply):
             continue
         en_t = m_en.group(1).strip().strip("'\"")
         want = g.get(en_t.lower())
+        # titles must contain Hangul (verify.py); keep e.g. "SG Rage 상태 그룹"
+        if want and not re.search(r"[\uac00-\ud7a3]", want):
+            continue
         if want and m_ko.group(1).strip().strip("'\"") != want:
             n += 1
             print(f"{ko.relative_to(ROOT)}: {m_ko.group(1)} -> {want}")
             if apply:
-                text = text.replace(m_ko.group(0), f"title_ko: {want}", 1)
+                val = f"'{want}'" if re.search(r": |^[\[{'\"&*!|>%@`#-]| #", want) else want
+                text = text.replace(m_ko.group(0), f"title_ko: {val}", 1)
                 old = m_ko.group(1).strip().strip("'\"")
                 text = re.sub(rf"^# {re.escape(old)} \(", f"# {want} (", text, count=1, flags=re.M)
                 ko.write_text(text, encoding="utf-8")

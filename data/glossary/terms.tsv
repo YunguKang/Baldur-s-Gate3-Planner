@@ -1207,7 +1207,7 @@ Clubs	곤봉	draft	medium	item
 Coast	해안	draft	low	other
 Coated in Arsonist's Oil	방화범의 기름 도포	draft	low	condition
 Coated in Basic Poison	기본 독 도포	draft	low	condition
-Coated in Brewed-Up Bellyglummer	우려낸 벨리글러머 도포	draft	low	condition
+Coated in Brewed-Up Bellyglummer	양조된 벨리글러머 도포	draft	low	condition
 Coated in Crawler Mucus	크롤러 점액 도포	draft	low	condition
 Coated in Diluted Oil of Sharpness	희석된 예리함의 기름 도포	draft	low	condition
 Coated in Drow Poison	드로우 독 도포	draft	low	condition
@@ -2133,7 +2133,7 @@ Empowered Evocation	강화된 방출술	draft	low	feature
 Enchant Item	아이템 마법 부여	draft	low	spell
 Enchant Weapons	무기 마법 부여	draft	low	feature
 enchanted	마법 부여	draft	low	other
-Enchantment	환혹술	draft	medium	other; 마법 학파
+Enchantment	환혹술 [마법 학파] | 강화 [무기·방어구 +1~+5]	draft	medium	other; 마법 학파
 Enchantment (item property)	강화	draft	low	rule
 Enchantment (school)	환혹술 (학파)	draft	medium	rule
 Enchantment (weapon bonus)	마법 부여	draft	low	rule
@@ -5887,8 +5887,8 @@ Shining Staver-of-Skulls	빛나는 두개골 분쇄기	draft	low	item
 Shiny Trinkets and Baubles	반짝이는 장신구와 잡동사니	draft	low	feature
 Shirra	시라	draft	low	character
 Shirra Clarwen	시라 클라웬	draft	low	character
-Shock	감전	draft	medium	condition
-Shocked	감전	draft	medium	condition
+Shock	전격	draft	medium	condition
+Shocked	전격	draft	medium	condition
 Shocking Grasp	전격의 손아귀	draft	medium	spell
 Shocking Grasp (condition)	전격의 손아귀 (상태)	draft	medium	condition
 Shocking Sting	감전 침	draft	low	feature

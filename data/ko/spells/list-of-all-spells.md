@@ -343,5 +343,5 @@ wiki_categories:
 
 ## 참고
 
-- [모든 주문 목록 (정렬 가능)](../lists/list-of-all-spells-sortable.md)
+- [전체 주문 목록 (정렬 가능)](../lists/list-of-all-spells-sortable.md)
 - [미구현 주문](../meta/spells-cut-content.md)

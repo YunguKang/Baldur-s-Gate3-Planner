@@ -1,7 +1,7 @@
 ---
 id: summon-quothe-the-raven
 title_en: Summon Quothe the Raven
-title_ko: 까마귀 쿼스 소환
+title_ko: 큰까마귀 쿼스 소환
 translation: {status: draft, translator: fable, glossary: 0.4-draft}
 section: spells/level-3
 source_url: https://bg3.wiki/wiki/Summon_Quothe_the_Raven
