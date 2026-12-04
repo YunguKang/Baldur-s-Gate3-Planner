@@ -400,6 +400,7 @@ Arrow of Roaring Thunder	포효하는 천둥의 화살	draft	low	item
 Arrow of Transposition	위치 전환의 화살	draft	low	item
 Arrow of Undead Slaying	언데드 처치의 화살	draft	low	item
 arrows	화살	draft	high	item
+Arsonist's Oil	방화범의 기름	draft	low	item
 Arsonist's Oil (condition)	방화범의 기름 (상태)	draft	low	condition
 Art	아트	draft	medium	character
 Art Cullagh	아트 컬라	draft	medium	character
@@ -1812,6 +1813,7 @@ Disintegrating Night Walkers	분해의 밤길 장화	draft	low	item
 Dislocated Shoulder	어깨 탈구	draft	low	condition
 Dismiss Arcane Lock	비전 자물쇠 해제	draft	medium	spell
 Dismiss Gaseous Form	기체 형상 해제	draft	low	spell
+Dismiss Vampire Bat Form	흡혈박쥐 형상 해제	draft	low	feature
 Dismiss Wild Shape	야생 변신 해제	draft	medium	feature
 Dismiss: Slayer	학살자 해제	draft	low	feature
 Dispel Disguise	변장 해제	draft	low	spell
@@ -5880,6 +5882,7 @@ Sharran Sanctuary	샤의 추종자 성소	draft	low	location
 Sharran Spider	샤의 추종자 거미	draft	low	creature
 Sharran Veil	샤의 장막	draft	low	feature
 Sharran Wolf	샤의 추종자 늑대	draft	low	character
+Sharran Wolf (Viconia)	샤의 추종자 늑대 (비코니아)	draft	low	character
 Sharran's Journal	샤 신도의 일지	draft	low	item
 Shatter	분쇄	draft	medium	spell
 Shatter Psionic Visage	사이오닉 환영 분쇄	draft	low	feature
