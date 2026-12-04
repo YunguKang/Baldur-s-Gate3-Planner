@@ -3430,6 +3430,7 @@ Infernal Salve	지옥의 연고	draft	low	spell
 Infernal Spear	지옥의 창	draft	low	item
 Infernal Stun	지옥의 기절	draft	low	condition
 Infernal Warhammer	지옥의 전쟁 망치	draft	low	item
+Infernal Weapon	지옥의 무기	draft	low	feature
 Infernally Stunned	지옥의 기절	draft	low	condition
 Infested	기생충 감염	draft	low	condition
 Infested (Ettercap)	기생충 감염 (에터캡)	draft	low	condition
@@ -4888,6 +4889,7 @@ Poltergeist	폴터가이스트	draft	medium	creature
 Polymorph	변이	draft	low	spell
 Polymorph Beast Shape (status group)	변이 야수 형상 (상태 그룹)	draft	low	rule
 Polymorph Self	자기 변이	draft	low	spell
+Polymorph: Dire Raven	변이: 다이어 레이븐	draft	medium	feature
 Polymorphed	변이	draft	low	condition
 Polymorphed (status group)	변이 (상태 그룹)	draft	medium	rule
 Polymorphed (Tressym)	변이 (트레심)	draft	medium	condition
@@ -5089,6 +5091,7 @@ Radiating Shockwave	광휘 충격파	draft	low	feature
 Radius	반경	draft	high	rule
 rafters	서까래	draft	low	location
 Rage	격노	draft	medium	feature
+Rage (Boar)	격노 (멧돼지)	draft	medium	condition
 Rage (condition)	격노 (상태)	draft	medium	condition
 Rage Becomes Frenzy	격노가 광분으로	draft	low	feature
 Rage Charge	격노 충전	draft	medium	feature
@@ -5107,6 +5110,7 @@ Rage: Tiger Heart (condition)	격노: 호랑이의 심장 (상태)	draft	low	con
 Rage: Wild Magic	격노: 야생 마법	draft	medium	feature
 Rage: Wolf Heart	격노: 늑대의 심장	draft	medium	feature
 Rage: Wolf Heart (condition)	격노: 늑대의 심장 (상태)	draft	low	condition
+Rage: Wolf Heart's Prey	격노: 늑대의 심장의 먹잇감	draft	low	condition
 Raging	격노 중	draft	low	condition
 Raging Vortex	격노의 소용돌이	draft	low	feature
 Raging Vortex Aura	격노하는 소용돌이 오라	draft	low	condition
