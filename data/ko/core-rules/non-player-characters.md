@@ -13,7 +13,7 @@ wiki_categories:
 - Gameplay mechanics
 ---
 
-# 비플레이어 캐릭터(비플레이어 캐릭터) (Non-player characters)
+# NPC(비플레이어 캐릭터) (Non-player characters)
 
 > 이 문서는 개념을 다룬다. 모든 캐릭터의 목록은 [캐릭터 목록](https://bg3.wiki/wiki/List_of_characters)과 분류:캐릭터 참고.
 
