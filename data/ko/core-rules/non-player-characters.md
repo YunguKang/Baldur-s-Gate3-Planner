@@ -1,7 +1,7 @@
 ---
 id: non-player-characters
 title_en: Non-player characters
-title_ko: NPC
+title_ko: NPC(비플레이어 캐릭터)
 translation: {status: draft, translator: fable, glossary: 0.2-draft}
 section: core-rules
 source_url: https://bg3.wiki/wiki/Non-player_characters
