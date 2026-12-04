@@ -885,6 +885,7 @@ Breaching Pikestaff	돌파의 장창	draft	low	item
 Break the Unbroken	온전한 자 꺾기	draft	low	feature
 Break Yurgir's Contract	유르기르의 계약 파기	draft	low	quest
 Breaker of Chains	사슬을 끊는 자	draft	low	inspiration
+Breaker of War	전쟁의 파괴자	draft	low	character
 Breakout!	탈옥!	draft	low	inspiration
 Breastplate	흉갑	draft	medium	item
 Breastplate +2	흉갑 +2	draft	low	item
@@ -894,6 +895,7 @@ Breathless Lungs	숨 없는 폐	draft	low	condition
 Brem	브렘	draft	low	character
 Brewed-Up Bellyglummer	양조된 벨리글러머	draft	low	character
 brewer's	양조업자의	draft	low	other
+Brief preview	간단 미리보기	draft	low	rule
 Brilgor	브릴고르	draft	low	character
 Brilliant Retort	번뜩이는 레토르트	draft	low	item
 Brine Barrel	소금물 통	draft	low	item
@@ -2443,6 +2445,8 @@ First of Many	수많은 것 중 첫 번째	draft	low	background goal
 Firzu's Ring of Trading	피르주의 거래 반지	draft	low	item
 Fishbait Arno	물고기 미끼 아르노	draft	low	character
 Fishfolk Faithful	어인 신도	draft	low	feature
+Fist Attacker	주먹단 공격병	draft	low	character
+Fist Defender	주먹단 방어병	draft	low	character
 Fist Jara	주먹단원 자라	draft	low	character
 Fist of Four Thunders	네 천둥의 주먹	draft	low	spell
 Fist of Unbroken Air	끊기지 않는 대기의 주먹	draft	low	spell
@@ -3134,6 +3138,7 @@ Hiding	숨기	draft	medium	rule
 Hiding Check	숨기 판정	draft	low	rule
 Hiemal Strike	겨울의 일격	draft	low	action
 High	높음	draft	low	rule
+High Aspirant	고귀한 열망자	draft	low	character
 High Elf	하이 엘프	draft	high	race
 High Elf Cantrip	하이 엘프 소마법	draft	medium	feature
 high ground	고지대	draft	medium	rule
@@ -4406,6 +4411,7 @@ Nightbringer	밤을 부르는 자	draft	low	character
 Nightbringer's Beloved	밤을 부르는 자의 총애	draft	low	condition
 Nightlight	야광버섯	draft	low	item
 Nightlight Fronds	밤빛 엽상체	draft	low	item
+Nightsinger	밤의 가수	draft	low	character
 Nightsinger's Favour	밤의 가수의 호의	draft	low	condition
 Nightsong	나이트송	draft	high	character
 Nightsong's Prison	나이트송의 감옥	draft	medium	location
@@ -5935,11 +5941,13 @@ Slashing Flourish	참격 곡예	draft	low	feature
 Slashing Flourish (Melee)	참격 곡예 (근접)	draft	low	feature
 Slashing Flourish (Ranged)	참격 곡예 (원거리)	draft	low	feature
 Slaughter's Prize	학살의 전리품	draft	low	background goal
+Slay	학살	draft	low	feature
 Slayer	학살자	draft	low	feature
 Slayer (Class Action)	학살자 (클래스 행동)	draft	low	feature
 Slayer Form	학살자 형상	draft	medium	feature
 Slayer Knowledge	학살자 지식	draft	low	feature
 Slayer's Extra Attack	학살자의 추가 공격	draft	low	feature
+Slayer's Improved Extra Attack	학살자의 향상된 추가 공격	draft	medium	feature
 Slaying the Piper	피리 부는 자 처치	draft	low	feature
 Sledge Pettifeet	슬레지 페티피트	draft	low	character
 Sleep	수면	draft	medium	spell
@@ -6031,6 +6039,7 @@ Soul Oath	영혼의 맹세	draft	low	condition
 Soul Offering	영혼 봉헌	draft	low	spell
 Soul Overcharge	영혼 과충전	draft	low	condition
 Soul Pillar	영혼 기둥	draft	low	item
+Soul Pillar Proximity	영혼 기둥 근접	draft	low	condition
 Soul Warden	영혼의 수호자	draft	low	inspiration
 Soulbreaker	영혼파괴자	draft	low	feature
 Soulbreaker Greatsword	영혼파괴자 대검	draft	low	item
@@ -6158,6 +6167,7 @@ Sponge Tray	스펀지 쟁반	draft	low	item
 spore servant	포자 하인	draft	low	creature
 Spreading Spores	포자 확산	draft	low	feature
 Springstep Boots	도약의 장화	draft	low	item
+Sprouting Necrosis	싹트는 괴사	draft	low	condition
 squatters	무단 거주자	draft	low	other
 Squire	스콰이어	draft	low	character
 Stable	안정	draft	low	condition
@@ -6570,11 +6580,13 @@ The Judge	재판관	draft	low	character
 The Karsus of Our Times	우리 시대의 카서스	draft	low	background goal
 The Lodge	더 로지	draft	low	location
 The Long Arm of the Gur	거르의 긴 팔	draft	low	item
+The Lord of Zeal	열의의 군주	draft	low	character
 The Means of Coercion	강압의 수단	draft	low	inspiration
 The Mighty Cloth	강력한 옷	draft	low	Cloth = clothing; align with The Graceful Cloth / Drunken Cloth (옷)
 The Most Unfortunate Gnome	가장 불운한 노움	draft	low	inspiration
 The News of My Deeds Was Greatly Exaggerated	내 행적에 대한 소식은 크게 과장되었다	draft	low	background goal
 The Oak Father's Embrace	참나무 아버지의 포옹	draft	low	item
+The Once-Wizard	한때 위저드였던 자	draft	low	character
 the orthon	오르손	draft	low	creature
 The Pain Maiden's Blessing	고통의 여인의 축복	draft	low	condition
 The Phases Unfold	펼쳐지는 달의 위상	draft	low	inspiration
@@ -6760,6 +6772,7 @@ traps	함정	draft	high	other
 Trash & Treasure	쓰레기와 보물	draft	low	feature
 Traveler's Chest	여행자의 상자	draft	medium	item
 Traveller Griska	여행자 그리스카	draft	low	character
+Treacly Tummy	끈적한 배	draft	low	condition
 Treader by Twilight	황혼을 걷는 자	draft	low	item
 Treasure Table	보물 표	draft	low	rule
 Treefather's Sorrow	나무 아버지의 슬픔	draft	low	inspiration
@@ -6849,6 +6862,7 @@ Umbral Influx	그림자 유입	draft	low	condition
 Umbral Shroud	그림자 장막	draft	low	feature
 Umbral Shroud (condition)	그림자 장막 (상태)	draft	low	condition
 Umbral Tangle	암영의 얽힘	draft	low	action
+Umbral Tremor	그림자 진동	draft	low	condition
 unarmed attack	비무장 공격	draft	high	rule
 unarmed strike	비무장 타격	draft	low	rule
 Unarmoured Defence	비무장 방어	draft	medium	feature
@@ -6898,6 +6912,7 @@ UNKNOWN SHAPE	알 수 없는 형태	draft	low	rule
 Unlock the Ancient Tome	고대의 책 해독	draft	low	quest
 Unlucky Thief's Gloves	불운한 도둑의 장갑	draft	low	item
 Unmasking the Truth	진실의 가면을 벗기다	draft	low	inspiration
+Unmovable	부동	draft	low	condition
 Unnerved	불안함	draft	low	condition
 Unpetrification Ray	석화 해제 광선	draft	low	action
 Unrelenting Ferocity	끈질긴 흉포함	draft	low	feature
