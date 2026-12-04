@@ -1937,6 +1937,7 @@ Drow	드로우	draft	high	race
 Drow Half-Elf	드로우 하프엘프	draft	high	race
 Drow Magic	드로우 마법	draft	medium	feature
 Drow Magic: Faerie Fire	드로우 마법: 요정불	draft	medium	feature
+Drow Poison	드로우 독	draft	medium	item
 Drow Poison Cloud	드로우 독 구름	draft	low	rule
 Drow Studded Leather Armour	드로우 징 박힌 가죽 갑옷	draft	low	item
 drow twins	드로우 쌍둥이	draft	low	character
@@ -2082,12 +2083,14 @@ Elfsong Tavern	엘프송 주점	draft	medium	location
 Elifer	엘리퍼	draft	low	character
 Elin	엘린	draft	low	character
 elite illithid powers	정예 일리시드 능력	draft	low	feature
+Elixir of Acid Resistance	산성 저항의 영약	draft	medium	item
 Elixir of Arcane Cultivation	비전 수련의 영약	draft	low	item
 Elixir of Barkskin	나무껍질 피부의 영약	draft	low	condition
 Elixir of Barkskin (condition)	나무껍질 피부의 영약 (상태)	draft	low	condition
 Elixir of Battlemage's Power	전투마법사의 힘의 영약	draft	low	item
 Elixir of Bloodlust	피의 갈망 영약	draft	medium	item
 Elixir of Cloud Giant Strength	구름 거인의 힘 영약	draft	medium	item
+Elixir of Cold Resistance	냉기 저항의 영약	draft	medium	item
 Elixir of Darkvision	암시야의 영약	draft	medium	item
 Elixir of Dragonborn Prowess	드래곤본의 기량 영약	draft	low	family base (align)
 Elixir of Dragonborn Prowess: Acid	드래곤본의 기량 영약: 산성	draft	low	item
@@ -2097,6 +2100,7 @@ Elixir of Dragonborn Prowess: Lightning	드래곤본의 기량 영약: 번개	dr
 Elixir of Dragonborn Prowess: Poison	드래곤본의 기량 영약: 독	draft	low	item
 Elixir of Dwarven Resilience	드워프의 회복력 영약	draft	low	item
 Elixir of Fire Resistance	화염 저항의 영약	draft	medium	item
+Elixir of Force Resistance	역장 저항의 영약	draft	medium	item
 Elixir of Gnomish Ingenuity	노움의 독창성 영약	draft	low	item
 Elixir of Guileful Movement	교활한 이동의 영약	draft	low	item
 Elixir of Half-Elven Healing	하프엘프의 치유 영약	draft	low	item
@@ -2108,10 +2112,13 @@ Elixir of Lightning Resistance	번개 저항의 영약	draft	low	item
 Elixir of Necrotic Resistance	사령 저항의 영약	draft	low	item
 Elixir of Peerless Focus	비할 데 없는 집중의 영약	draft	low	item
 Elixir of Poison Resistance	독 저항의 영약	draft	medium	item
+Elixir of Psychic Resistance	정신 저항의 영약	draft	medium	item
+Elixir of Radiant Resistance	광휘 저항의 영약	draft	medium	item
 Elixir of See Invisibility	투명체 감지의 영약	draft	medium	item
 Elixir of Silvanus	실바너스의 영약	draft	low	item
 Elixir of The Colossus	거상의 영약	draft	medium	item
 Elixir of The Colossus (condition)	거상의 영약 (상태)	draft	low	condition
+Elixir of Thunder Resistance	천둥 저항의 영약	draft	medium	item
 Elixir of Tiefling Vice	티플링의 악덕 영약	draft	low	item
 Elixir of Viciousness	흉포함의 영약	draft	low	item
 Elixir of Viciousness (condition)	흉포함의 영약 (상태)	draft	low	condition
@@ -3555,6 +3562,7 @@ Kaldani	칼다니	draft	low	character
 Kanon	카논	draft	low	character
 Kansif	칸시프	draft	low	character
 Kar'niss	카르니스	draft	medium	character
+Karabasan's Poison	카라바산의 독	draft	low	item
 Karad	카라드	draft	low	character
 Karlach	카를라크	draft	high	character
 Karmic Debt	업보 부채	draft	low	rule
@@ -4856,6 +4864,7 @@ Polma	폴마	draft	low	character
 Polma's Wrath	폴마의 분노	draft	low	condition
 Poltergeist	폴터가이스트	draft	medium	creature
 Polymorph	변이	draft	low	spell
+Polymorph Beast Shape (status group)	변이 야수 형상 (상태 그룹)	draft	low	rule
 Polymorph Self	자기 변이	draft	low	spell
 Polymorphed	변이	draft	low	condition
 Polymorphed (status group)	변이 (상태 그룹)	draft	medium	rule
@@ -5079,6 +5088,7 @@ Raging Vortex	격노의 소용돌이	draft	low	feature
 Raging Vortex Aura	격노하는 소용돌이 오라	draft	low	condition
 Ragzlin	라즐린	draft	medium	character
 Rahir	라히르	draft	low	character
+Raid the Emerald Grove	에메랄드 숲 습격	draft	medium	quest
 Rain Dancer	비의 춤꾼	draft	low	item
 Rainforest's Home	레인포레스트의 집	draft	low	location
 Rakath Glitterbeard	라카스 글리터비어드	draft	low	character
