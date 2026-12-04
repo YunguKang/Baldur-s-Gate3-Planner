@@ -21,6 +21,7 @@ REMOVE_SELECTORS = [
     ".navbox-styles", ".mw-empty-elt", "style", "script", ".printfooter",
     ".embedvideo", ".embedvideo-wrapper", ".mw-default-size", ".thumb",
     ".catlinks", "#catlinks", ".mw-kartographer-maplink", "map", ".noprint",
+    ".mobileonly",  # duplicates of desktop content (e.g. the "Honour" label next to <abbr>H</abbr>)
 ]
 
 DROP_SECTIONS = {"gallery", "visuals", "images", "screenshots", "video", "videos",
@@ -106,6 +107,10 @@ class MD:
             return f"*{s}*" if s else ""
         if name == "abbr" and not inner.strip():
             return node.get("title", "")
+        if name == "abbr" and "bg3wiki-damage-rider-source" in node.get("class", []) \
+                and node.get("title", "").endswith("mode only"):
+            # difficulty marker icon ("H" = Honour mode only, "T" = Tactician and Honour)
+            return f" ({node['title']})"
         if name == "code":
             if node.find("a"):
                 return inner

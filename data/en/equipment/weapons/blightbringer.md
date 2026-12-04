@@ -30,7 +30,7 @@ properties:
   - Dippable
   - 'Range: 18 m (60 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 480 gp / 960 gp H Honour'
+  - 'Price: 480 gp / 960 gp H'
   - UID MAG_BG_BlightBringer_Shortbow UUID 9eed107f-ff11-4f50-ac7a-6a8b8344e148 Stats MAG_BG_BlightBringer_Shortbow
 ---
 
@@ -53,7 +53,7 @@ Conducting a series of increasingly sick rituals - involving the ashes of a gnom
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 480 gp / 960 gpHHonour
+  - Price: 480 gp / 960 gp (Honour mode only)
   - UID `MAG_BG_BlightBringer_Shortbow` UUID `9eed107f-ff11-4f50-ac7a-6a8b8344e148` Stats `MAG_BG_BlightBringer_Shortbow`
 
 ### Special

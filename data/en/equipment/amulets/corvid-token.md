@@ -28,7 +28,7 @@ Corvid Token is a very rare [Amulet](amulets.md). It increases the wearer's [jum
 - [Amulets](amulets.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
-- Price: 230 gp / 360 gpHHonour
+- Price: 230 gp / 360 gp (Honour mode only)
 - UID `MAG_LuckySeven_Amulet` UUID `95f850c6-ccaf-4f37-8c7a-33f740765ec0` Stats `MAG_LuckySeven_Amulet`
 
 ### Special

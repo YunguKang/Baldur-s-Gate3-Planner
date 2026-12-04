@@ -58,5 +58,5 @@ HOBGOBLIN_LEADERSHIP
 | Condition | Effects |
 |---|---|
 | [Leadership](leadership-condition.md) | • Bolstered with supernatural resolve. Attacks deal an additional 1d4 [Force](../core-rules/damage-types/force.md). |
-| [Leadership Aura](leadership-aura-tactician.md) | • Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](../core-rules/damage-types/force.md) on their attacks.<br>• Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](absolutes-enemy.md).TTactician<br>• These effects end if [Dror Ragzlin](../creatures/dror-ragzlin.md) is incapacitated. |
+| [Leadership Aura](leadership-aura-tactician.md) | • Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](../core-rules/damage-types/force.md) on their attacks.<br>• Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](absolutes-enemy.md). (Tactician and Honour mode only)<br>• These effects end if [Dror Ragzlin](../creatures/dror-ragzlin.md) is incapacitated. |
 | Leadership Aura | • Nearby allies deal an additional 1d4 [Force](../core-rules/damage-types/force.md), as long as the hobgoblin isn't incapacitated. |

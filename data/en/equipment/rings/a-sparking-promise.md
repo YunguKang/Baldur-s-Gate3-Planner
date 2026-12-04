@@ -31,7 +31,7 @@ A year into their union, [Lenore](../../characters/lenore-de-hurst.md), [cleric]
 - [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
-- Price: 190 gp / 580 gpHHonour
+- Price: 190 gp / 580 gp (Honour mode only)
 - UID `MAG_ChargedLightning_EnsnaringShock_Ring` UUID `5c8235c3-1aad-4b6d-bd0c-9753c77da5d2` Stats `MAG_ChargedLightning_EnsnaringShock_Ring`
 
 ### Special

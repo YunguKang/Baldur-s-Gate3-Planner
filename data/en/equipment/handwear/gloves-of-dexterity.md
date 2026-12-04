@@ -31,7 +31,7 @@ The point at which the gloves meet the wrist is form-fitting and very snug; almo
 - [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 300 gp / 860 gpHHonour
+- Price: 300 gp / 860 gp (Honour mode only)
 - UID `MAG_BG_OfDexterity_Gloves` UUID `f3775096-0055-4d35-8cc0-f5765284bc7d` Stats `MAG_BG_OfDexterity_Gloves` File `ARM_Gloves_Leather_C`
 
 ### Special

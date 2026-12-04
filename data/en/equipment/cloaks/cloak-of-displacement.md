@@ -29,7 +29,7 @@ The fur is so blue as to be almost black. When mantled across your shoulders, th
 - [Cloaks](cloaks.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 190 gp / 300 gpHHonour
+- Price: 190 gp / 300 gp (Honour mode only)
 - UID `MAG_PHB_CloakOfDisplacement_Cloak` UUID `257aed3e-370d-40b3-b464-de10257dd82b` Stats `MAG_PHB_CloakOfDisplacement_Cloak`
 
 ### Special

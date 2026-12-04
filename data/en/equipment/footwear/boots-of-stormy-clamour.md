@@ -32,7 +32,7 @@ Peals of thunder rumble at the back of your skull with every step taken in these
 - [Boots](../other/footwear.md)
 - Rarity: Uncommon
 - Weight: 0.55 kg (1.1 lb)
-- Price: 70 gp / 145 gpHHonour
+- Price: 70 gp / 145 gp (Honour mode only)
 - UID `MAG_Thunder_ReverberationOnStatusApply_Boots` UUID `3908725d-29d1-4c9a-be46-4e03c8c65238` Stats `MAG_Thunder_ReverberationOnStatusApply_Boots` File `ARM_Footwear_Leather_B`
 
 ### Special

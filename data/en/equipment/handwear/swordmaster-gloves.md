@@ -30,7 +30,7 @@ The famous drow with his heart of gold, [Drizzt Do'Urden](../../characters/drizz
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 460 gpHHonour
+- Price: 160 gp / 460 gp (Honour mode only)
 - UID `MAG_OfSwordmaster_Gloves` UUID `66e20a58-4bc3-4e17-a13e-510a19b23c33` Stats `MAG_OfSwordmaster_Gloves` File `ARM_Gloves_Leather_G`
 
 ### Special

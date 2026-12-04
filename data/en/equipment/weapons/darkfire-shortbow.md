@@ -30,7 +30,7 @@ properties:
   - Dippable
   - 'Range: 18 m (60 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 480 gp / 1550 gp H Honour'
+  - 'Price: 480 gp / 1550 gp H'
   - UID MAG_BG_Darkfire_Shortbow UUID 9b5d79a8-98ad-4d67-9730-ba0453eee488 Stats MAG_BG_Darkfire_Shortbow
 ---
 
@@ -51,7 +51,7 @@ This length of yew was polished in a lacquer made from the mingled, cooled, and 
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 480 gp / 1550 gpHHonour
+  - Price: 480 gp / 1550 gp (Honour mode only)
   - UID `MAG_BG_Darkfire_Shortbow` UUID `9b5d79a8-98ad-4d67-9730-ba0453eee488` Stats `MAG_BG_Darkfire_Shortbow`
 
 ### Special

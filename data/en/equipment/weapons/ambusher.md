@@ -32,7 +32,7 @@ properties:
   - Light
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 190 gp / 920 gp H Honour'
+  - 'Price: 190 gp / 920 gp H'
   - UID MAG_Generic_01_Shortsword_1 UUID 7a96f6cc-c6bb-4caf-a1ab-a86af3fa21a5 Stats MAG_Ambusher_Shortsword
 ---
 
@@ -54,7 +54,7 @@ This blade is one of a few rare swords wielded by the Eucalyptus League, a group
   - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 190 gp / 920 gpHHonour
+  - Price: 190 gp / 920 gp (Honour mode only)
   - UID `MAG_Generic_01_Shortsword_1` UUID `7a96f6cc-c6bb-4caf-a1ab-a86af3fa21a5` Stats `MAG_Ambusher_Shortsword`
 
 ### Special

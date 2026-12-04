@@ -31,7 +31,7 @@ Sorcerers operate on a first-come, first-blasted basis.
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 710 gpHHonour
+- Price: 160 gp / 710 gp (Honour mode only)
 - UID `MAG_MM_Sorcery_SeekingSpell_Gloves` UUID `98c60a0f-a58b-4dc1-99ca-06b9db0cd42f` Stats `MAG_MM_Sorcery_SeekingSpell_Gloves` File `ARM_Gloves_Leather_A`
 
 ### Special

@@ -31,7 +31,7 @@ properties:
   - Dippable
   - 'Range: 15 m (50 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 310 gp / 800 gp H Honour'
+  - 'Price: 310 gp / 800 gp H'
   - UID MAG_MagicMissile_HandCrossbow UUID c9dcf78e-a46c-4959-aade-707d9dd2c51a Stats MAG_MagicMissile_HandCrossbow
 ---
 
@@ -53,7 +53,7 @@ On the stock, the crafter of this crossbow etched in tiny print: 'Ifn yer gonna 
   - [Dippable](../../features/actions/dip.md)
   - Range: 15 m (50 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 310 gp / 800 gpHHonour
+  - Price: 310 gp / 800 gp (Honour mode only)
   - UID `MAG_MagicMissile_HandCrossbow` UUID `c9dcf78e-a46c-4959-aade-707d9dd2c51a` Stats `MAG_MagicMissile_HandCrossbow`
 
 ### Special

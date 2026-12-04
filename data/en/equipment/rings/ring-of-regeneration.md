@@ -29,7 +29,7 @@ This ring is, in effect, a tiny field medic that won't charge you 70 gold pieces
 - [Rings](../other/rings.md)
 - Rarity: Very rare
 - Weight: 0.05 kg (0.1 lb)
-- Price: 360 gp / 580 gpHHonour
+- Price: 360 gp / 580 gp (Honour mode only)
 - UID `MAG_PHB_OfRegeneration_Ring` UUID `d6ee2594-7373-4fed-a167-f9d95cb4ecfd` Stats `MAG_PHB_OfRegeneration_Ring`
 
 ### Special

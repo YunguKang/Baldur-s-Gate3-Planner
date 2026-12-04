@@ -29,7 +29,7 @@ Through a gap in the long snarls of thread, you are sure you can glimpse a great
 - [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 75 gp / 290 gpHHonour
+- Price: 75 gp / 290 gp (Honour mode only)
 - UID `MAG_Thunder_InflictDazeOnReverberatedCreature_Cloak` UUID `c4c5150c-0931-4d9e-b7b2-36f40d56c290` Stats `MAG_Thunder_InflictDazeOnReverberatedCreature_Cloak`
 
 ### Special

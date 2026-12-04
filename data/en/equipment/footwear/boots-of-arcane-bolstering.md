@@ -29,7 +29,7 @@ Fizzling barbs of enchantment magic crackle from the laces of these boots.
 - [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
-- Price: 190 gp / 500 gpHHonour
+- Price: 190 gp / 500 gp (Honour mode only)
 - UID `MAG_CQCaster_ArcaneChargeAfterDash_Boots` UUID `400b3aca-fc9e-44c7-b5a7-a183693d3a75` Stats `MAG_CQCaster_ArcaneChargeAfterDash_Boots` File `ARM_Footwear_Leather_C`
 
 ### Special

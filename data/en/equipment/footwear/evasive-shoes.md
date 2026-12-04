@@ -29,7 +29,7 @@ Rogues in [Waterdeep](https://forgottenrealms.fandom.com/wiki/Waterdeep) prefer 
 - [Boots](../other/footwear.md)
 - Rarity: Rare
 - Weight: 0.55 kg (1.1 lb)
-- Price: 95 gp / 1050 gpHHonour
+- Price: 95 gp / 1050 gp (Honour mode only)
 - UID `MAG_Evasive_Shoes` UUID `119f753a-8b06-44d8-bb9a-8a307f6032da` Stats `MAG_Evasive_Shoes` File `ARM_Footwear_Cloth_G`
 
 ### Special

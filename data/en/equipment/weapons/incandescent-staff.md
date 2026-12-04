@@ -32,7 +32,7 @@ properties:
   - Versatile
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 1.8 kg (3.6 lb)'
-  - 'Price: 770 gp / 1450 gp H Honour'
+  - 'Price: 770 gp / 1450 gp H'
   - UID MAG_FlamingFist_StaffOfFire UUID b2758975-82c2-4405-ad2d-99cfa21059ff Stats MAG_FlamingFist_StaffOfFire
 ---
 
@@ -53,7 +53,7 @@ Etchings course red-hot through the length of this staff, the script of primordi
   - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
-  - Price: 770 gp / 1450 gpHHonour
+  - Price: 770 gp / 1450 gp (Honour mode only)
   - UID `MAG_FlamingFist_StaffOfFire` UUID `b2758975-82c2-4405-ad2d-99cfa21059ff` Stats `MAG_FlamingFist_StaffOfFire`
 
 ### Special

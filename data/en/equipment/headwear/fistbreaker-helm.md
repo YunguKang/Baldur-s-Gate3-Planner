@@ -27,7 +27,7 @@ Fistbreaker Helm is a rare [Helmet](../other/headwear.md) that grants a +1 bonus
 - [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 60 gp / 420 gpHHonour
+- Price: 60 gp / 420 gp (Honour mode only)
 - UID `MAG_BarbMonk_Cloth_Hat_A_1_Late` UUID `8eece655-bd99-4451-8ce0-f763edec09a4` Stats `MAG_BarbMonk_Cloth_Hat_A_1_Late`
 
 ### Special

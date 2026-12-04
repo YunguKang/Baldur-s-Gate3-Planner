@@ -31,7 +31,7 @@ properties:
   - Dippable
   - 'Range: 18 m (60 ft)'
   - 'Weight: 1.1 kg (2.2 lb)'
-  - 'Price: 310 gp / 400 gp H Honour'
+  - 'Price: 310 gp / 400 gp H'
   - UID MAG_StrongString_Longbow UUID 13236988-83df-4bf2-8005-b4ac31f21ff4 Stats MAG_StrongString_Longbow
 ---
 
@@ -52,7 +52,7 @@ The commonly held belief that archers are rangey, thin-wristed people is complet
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
-  - Price: 310 gp / 400 gpHHonour
+  - Price: 310 gp / 400 gp (Honour mode only)
   - UID `MAG_StrongString_Longbow` UUID `13236988-83df-4bf2-8005-b4ac31f21ff4` Stats `MAG_StrongString_Longbow`
 
 ### Special

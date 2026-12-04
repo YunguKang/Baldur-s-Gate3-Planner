@@ -53,7 +53,7 @@ Spell flags
 Duration: 5 turns
 
 - Allied creatures within 6 m (20 ft) deal an additional 1d4 [Force](../../core-rules/damage-types/force.md) on their attacks.
-- Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](../../conditions/absolutes-enemy.md).TTactician
+- Non-branded creatures within 6 m (20 ft) are marked as the [Absolute's Enemies](../../conditions/absolutes-enemy.md). (Tactician and Honour mode only)
 - These effects end if [Dror Ragzlin](../../creatures/dror-ragzlin.md) is incapacitated.
 
 ## How to learn

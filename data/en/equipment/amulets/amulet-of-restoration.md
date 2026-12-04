@@ -29,7 +29,7 @@ The gemstone centrepiece of the amulet was long ago mottled and dyed by the tear
 - [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
-- Price: 160 gp / 210 gpHHonour
+- Price: 160 gp / 210 gp (Honour mode only)
 - UID `MAG_Healer_HPRestoration_Amulet` UUID `b648ee98-f648-411b-be7e-6c50ca9b463c` Stats `MAG_Healer_HPRestoration_Amulet`
 
 ### Special

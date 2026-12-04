@@ -28,9 +28,9 @@ One of the relics of [Deep Duerra's](../../lore/deep-duerra.md) rebellious child
 ## Properties
 
 - [Helmets](../other/headwear.md)
-- Rarity: Uncommon / RareHHonour
+- Rarity: Uncommon / Rare (Honour mode only)
 - Weight: 0.5 kg (1 lb)
-- Price: 90 gp / 310 gpHHonour
+- Price: 90 gp / 310 gp (Honour mode only)
 - UID `MAG_Shadow_SpellDCBonusWhileObscured_Circlet` UUID `f0e42b7e-4d6b-46fb-85d6-d577afc72040` Stats `MAG_Shadow_SpellDCBonusWhileObscured_Circlet`
 
 ### Special

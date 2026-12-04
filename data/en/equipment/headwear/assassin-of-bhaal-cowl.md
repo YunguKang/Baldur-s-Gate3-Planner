@@ -34,7 +34,7 @@ When he was killed, Bhaal's blight upon the world was not destroyed. For the man
 - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
-- Price: 450 gp / 590 gpHHonour
+- Price: 450 gp / 590 gp (Honour mode only)
 - UID `MAG_Bhaalist_Hat` UUID `d5d22dfc-bba4-4e2c-ba71-c804d3b47919` Stats `MAG_Bhaalist_Hat`
 
 ### Special

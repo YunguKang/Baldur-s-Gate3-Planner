@@ -29,7 +29,7 @@ Every adventuring party has at least one 'chaotic element'. In the case of one s
 - [Helmets](../other/headwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 120 gp / 500 gpHHonour
+- Price: 120 gp / 500 gp (Honour mode only)
 - UID `MAG_BarbMonk_Leather_Circlet` UUID `48920bf4-85b0-44a1-9f6a-0ad8b493fa47` Stats `MAG_BarbMonk_Leather_Circlet`
 
 ### Special

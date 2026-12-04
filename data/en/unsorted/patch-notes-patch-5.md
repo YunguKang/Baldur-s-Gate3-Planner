@@ -53,19 +53,19 @@ In particular, the changes are:
 
 Several items have had their rarities changed for Honour mode. These are:
 
-- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md): Rarity: Rare / Very rareHHonour
-- [Caustic Band](../equipment/rings/caustic-band.md): Rarity: Uncommon / Very rareHHonour
-- [Returning Pike](../equipment/weapons/returning-pike.md): Rarity: Uncommon / RareHHonour
-- [Ring of Flinging](../equipment/rings/ring-of-flinging.md): Rarity: Uncommon / RareHHonour
+- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md): Rarity: Rare / Very rare (Honour mode only)
+- [Caustic Band](../equipment/rings/caustic-band.md): Rarity: Uncommon / Very rare (Honour mode only)
+- [Returning Pike](../equipment/weapons/returning-pike.md): Rarity: Uncommon / Rare (Honour mode only)
+- [Ring of Flinging](../equipment/rings/ring-of-flinging.md): Rarity: Uncommon / Rare (Honour mode only)
   - Previously it was always Rare, but now it is Uncommon outside of Honour mode.
-- [Pearl of Power Amulet](../equipment/amulets/pearl-of-power-amulet.md): Rarity: Uncommon / RareHHonour
-- [The Shadespell Circlet](../equipment/headwear/the-shadespell-circlet.md): Rarity: Uncommon / RareHHonour
+- [Pearl of Power Amulet](../equipment/amulets/pearl-of-power-amulet.md): Rarity: Uncommon / Rare (Honour mode only)
+- [The Shadespell Circlet](../equipment/headwear/the-shadespell-circlet.md): Rarity: Uncommon / Rare (Honour mode only)
 
 Additionally, around 100 items have had their prices adjusted, sometimes significantly. Some examples include:
 
-- [Evasive Shoes](../equipment/footwear/evasive-shoes.md): Price: 95 gp / 1050 gpHHonour
-- [Fistbreaker Helm](../equipment/headwear/fistbreaker-helm.md): Price: 60 gp / 420 gpHHonour
-- [The Whispering Promise](../equipment/rings/the-whispering-promise.md): Price: 40 gp / 85 gpHHonour
+- [Evasive Shoes](../equipment/footwear/evasive-shoes.md): Price: 95 gp / 1050 gp (Honour mode only)
+- [Fistbreaker Helm](../equipment/headwear/fistbreaker-helm.md): Price: 60 gp / 420 gp (Honour mode only)
+- [The Whispering Promise](../equipment/rings/the-whispering-promise.md): Price: 40 gp / 85 gp (Honour mode only)
 
 ### Miscellaneous balance changes
 

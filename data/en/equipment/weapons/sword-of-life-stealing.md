@@ -38,7 +38,7 @@ properties:
   - Dippable
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 480 gp / 1550 gp H Honour'
+  - 'Price: 480 gp / 1550 gp H'
   - UID MAG_PHB_OfLifestealing_Shortsword UUID 2b5243b8-658e-4ff2-bccf-0f39e5c53f3e Stats MAG_PHB_OfLifestealing_Shortsword
 ---
 
@@ -61,7 +61,7 @@ Folded into the steel of this menacing weapon is an alloy of enchanted metal. It
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 480 gp / 1550 gpHHonour
+  - Price: 480 gp / 1550 gp (Honour mode only)
   - UID `MAG_PHB_OfLifestealing_Shortsword` UUID `2b5243b8-658e-4ff2-bccf-0f39e5c53f3e` Stats `MAG_PHB_OfLifestealing_Shortsword`
 
 ### Special

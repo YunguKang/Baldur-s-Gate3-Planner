@@ -42,7 +42,7 @@ According to one story, this armour was enriched by the cascading spores of a my
 - Required Proficiency: [Light Armour](armour.md)
 - Rarity: Very rare
 - Weight: 4.5 kg (9 lb)
-- Price: 1050 gp / 1450 gpHHonour
+- Price: 1050 gp / 1450 gp (Honour mode only)
 - UID `MAG_Druid_Spore_Magic_Leather_Armor` UUID `eb3a4744-26e4-404a-be65-c72bb17f5cfc` Stats `MAG_Druid_Spore_Magic_Leather_Armor` File `ARM_Druid_A_Body_Leaves`
 - File `ARM_Druid_B_2_Pants`
 - File `ARM_Druid_C_2_Body`

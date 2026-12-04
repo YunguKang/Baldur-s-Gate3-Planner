@@ -31,7 +31,7 @@ For the right wearer, these supple doeskin gloves offer both comfort and protect
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 500 gpHHonour
+- Price: 160 gp / 500 gp (Honour mode only)
 - UID `MAG_BG_Nimblefinger_Gloves` UUID `fbc9b0ad-f31e-4cdc-a1cc-1e2204cb46c5` Stats `MAG_BG_Nimblefinger_Gloves` File `ARM_Gloves_Leather_G`
 
 ### Special

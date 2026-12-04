@@ -84,15 +84,6 @@ Proficiencies do not stack – there is no benefit to having proficiency in the 
 | [Strength](../core-rules/abilities/strength.md) [Athletics](../core-rules/skills/athletics.md) | [Dexterity](../core-rules/abilities/dexterity.md) [Acrobatics](../core-rules/skills/acrobatics.md) <br>[Sleight of Hand](../core-rules/skills/sleight-of-hand.md) <br>[Stealth](../core-rules/skills/stealth.md) | [Constitution](../core-rules/abilities/constitution.md) None | [Intelligence](../core-rules/abilities/intelligence.md) [Arcana](../core-rules/skills/arcana.md) <br>[History](../core-rules/skills/history.md) <br>[Investigation](../core-rules/skills/investigation.md) <br>[Nature](../core-rules/skills/nature.md) <br>[Religion](../core-rules/skills/religion.md) | [Wisdom](../core-rules/abilities/wisdom.md) [Animal Handling](../core-rules/skills/animal-handling.md) <br>[Insight](../core-rules/skills/insight.md) <br>[Medicine](../core-rules/skills/medicine.md) <br>[Perception](../core-rules/skills/perception.md) <br>[Survival](../core-rules/skills/survival.md) | [Charisma](../core-rules/abilities/charisma.md) [Deception](../core-rules/skills/deception.md) <br>[Intimidation](../core-rules/skills/intimidation.md) <br>[Performance](../core-rules/skills/performance.md) <br>[Persuasion](../core-rules/skills/persuasion.md) |
 |---|---|---|---|---|---|
 
-| Ability Score | Skills |
-|---|---|
-| **[Charisma](../core-rules/abilities/charisma.md)** | • [Deception](../core-rules/skills/deception.md)<br>• [Intimidation](../core-rules/skills/intimidation.md)<br>• [Performance](../core-rules/skills/performance.md)<br>• [Persuasion](../core-rules/skills/persuasion.md) |
-| **[Constitution](../core-rules/abilities/constitution.md)** | • None |
-| **[Dexterity](../core-rules/abilities/dexterity.md)** | • [Acrobatics](../core-rules/skills/acrobatics.md)<br>• [Sleight of Hand](../core-rules/skills/sleight-of-hand.md)<br>• [Stealth](../core-rules/skills/stealth.md) |
-| **[Intelligence](../core-rules/abilities/intelligence.md)** | • [Arcana](../core-rules/skills/arcana.md)<br>• [History](../core-rules/skills/history.md)<br>• [Investigation](../core-rules/skills/investigation.md)<br>• [Nature](../core-rules/skills/nature.md)<br>• [Religion](../core-rules/skills/religion.md) |
-| **[Strength](../core-rules/abilities/strength.md)** | • [Athletics](../core-rules/skills/athletics.md) |
-| **[Wisdom](../core-rules/abilities/wisdom.md)** | • [Animal Handling](../core-rules/skills/animal-handling.md)<br>• [Insight](../core-rules/skills/insight.md)<br>• [Medicine](../core-rules/skills/medicine.md)<br>• [Perception](../core-rules/skills/perception.md)<br>• [Survival](../core-rules/skills/survival.md) |
-
 ## Appearance
 
 A customisable appearance is available to custom and Dark Urge origins. Custom, Dark Urge, and [Hirelings](../core-rules/hirelings.md) can change their appearance and character name at camp by using the [Magic Mirror](../world/magic-mirror.md).

@@ -261,7 +261,7 @@ Explode in a burst of raging hellfire - eliminate all nearby wrongdoers.
 - [Roiling Hellfire](../conditions/roiling-hellfire.md)
 - [Surprised](../conditions/surprised.md)
 - [Unconscious](../conditions/technical/unconscious-status-group.md) conditions, such as [Sleeping](../conditions/sleeping.md) and [Prone](../conditions/prone.md)
-- TTactician Effects that cause [Lightning](../core-rules/damage-types/lightning.md) vulnerability [3]
+- (Tactician and Honour mode only) Effects that cause [Lightning](../core-rules/damage-types/lightning.md) vulnerability [3]
 
 ### Loot
 

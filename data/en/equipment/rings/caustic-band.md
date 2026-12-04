@@ -27,9 +27,9 @@ Adjusting this unassuming ring on your finger, you hear a faint sizzle, as of pr
 ## Properties
 
 - [Rings](../other/rings.md)
-- Rarity: Uncommon / Very rareHHonour
+- Rarity: Uncommon / Very rare (Honour mode only)
 - Weight: 0.05 kg (0.1 lb)
-- Price: 40 gp / 590 gpHHonour
+- Price: 40 gp / 590 gp (Honour mode only)
 - UID `MAG_Acid_AcidDamageOnWeaponAttack_Ring` UUID `463b0a81-1fc3-4db1-bafe-a915f9a8e028` Stats `MAG_Acid_AcidDamageOnWeaponAttack_Ring`
 
 ### Special

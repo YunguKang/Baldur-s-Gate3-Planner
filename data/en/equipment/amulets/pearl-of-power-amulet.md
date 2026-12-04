@@ -25,9 +25,9 @@ There are no molluscs of power, alas.
 ## Properties
 
 - [Amulets](amulets.md)
-- Rarity: Uncommon / RareHHonour
+- Rarity: Uncommon / Rare (Honour mode only)
 - Weight: 0.05 kg (0.1 lb)
-- Price: 45 gp / 155 gpHHonour
+- Price: 45 gp / 155 gp (Honour mode only)
 - UID `MAG_PHB_ofPower_Pearl_Amulet` UUID `6b8fcc06-fa6a-4a11-8318-075d90d8e909` Stats `MAG_PHB_ofPower_Pearl_Amulet`
 
 ### Special

@@ -25,9 +25,9 @@ Organisations like the [Harpers](../../lore/harpers.md) do not relegate their ac
 ## Properties
 
 - [Rings](../other/rings.md)
-- Rarity: Uncommon / RareHHonour
+- Rarity: Uncommon / Rare (Honour mode only)
 - Weight: 0.05 kg (0.1 lb)
-- Price: 40 gp / 90 gpHHonour
+- Price: 40 gp / 90 gp (Honour mode only)
 - UID `MAG_Harpers_RingOfProjection` UUID `4aba2198-98f9-4ec8-8a1b-bbd9ed864856` Stats `MAG_Harpers_RingOfProjection`
 
 ### Special

@@ -29,7 +29,7 @@ Rudimentary teleportation sigils mark the palms of these gloves, like coiled sna
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 500 gpHHonour
+- Price: 160 gp / 500 gp (Honour mode only)
 - UID `MAG_Zhentarim_Swap_Gloves` UUID `48c5fe1f-c058-4b47-9a36-024f89a5b0f7` Stats `MAG_Zhentarim_Swap_Gloves` File `ARM_Gloves_Leather_H`
 
 ### Special

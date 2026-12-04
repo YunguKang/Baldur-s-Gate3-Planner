@@ -30,7 +30,7 @@ Birthright is a very rare [Headwear](../other/headwear.md) that gives the wearer
 - [Helmets](../other/headwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 410 gp / 810 gpHHonour
+- Price: 410 gp / 810 gp (Honour mode only)
 - UID `MAG_GleamingSorcery_Hat` UUID `76ce9b38-9203-437f-9962-4be4c4ad1193` Stats `MAG_GleamingSorcery_Hat`
 
 ### Special

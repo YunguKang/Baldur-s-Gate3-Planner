@@ -33,7 +33,7 @@ More and more that life distances itself like some other world. A dream world ma
 - [Cloaks](cloaks.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 190 gp / 460 gpHHonour
+- Price: 190 gp / 460 gp (Honour mode only)
 - UID `MAG_Psychic_MentalFatigue_Cape` UUID `1b4d85b9-eefd-4629-9985-db3cb5365e8f` Stats `MAG_Psychic_MentalFatigue_Cape`
 
 ### Special

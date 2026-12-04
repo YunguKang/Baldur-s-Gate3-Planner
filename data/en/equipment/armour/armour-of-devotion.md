@@ -35,7 +35,7 @@ The soft hum of a fervent prayer reverberates throughout the armoured plates.
 - Required Proficiency: [Heavy Armour](armour.md)
 - Rarity: Rare
 - Weight: 20 kg (40 lb)
-- Price: 3200 gp / 3800 gpHHonour
+- Price: 3200 gp / 3800 gp (Honour mode only)
 - UID `MAG_Paladin_RestoreChannelDivinity_Armor` UUID `c4af39d8-628d-4791-9dc4-4446ee31e160` Stats `MAG_Paladin_RestoreChannelDivinity_Armor`
 
 ### Special

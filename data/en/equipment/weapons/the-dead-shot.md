@@ -30,7 +30,7 @@ properties:
   - Dippable
   - 'Range: 18 m (60 ft)'
   - 'Weight: 1.1 kg (2.2 lb)'
-  - 'Price: 770 gp / 1800 gp H Honour'
+  - 'Price: 770 gp / 1800 gp H'
   - UID MAG_DeadShot_Longbow UUID 269b2b03-aaaf-4635-98e2-e9b32dab5ffa Stats MAG_DeadShot_Longbow
 ---
 
@@ -51,7 +51,7 @@ When the archer Frederik Durlusk died, his only request was to be buried with hi
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
-  - Price: 770 gp / 1800 gpHHonour
+  - Price: 770 gp / 1800 gp (Honour mode only)
   - UID `MAG_DeadShot_Longbow` UUID `269b2b03-aaaf-4635-98e2-e9b32dab5ffa` Stats `MAG_DeadShot_Longbow`
 
 ### Special

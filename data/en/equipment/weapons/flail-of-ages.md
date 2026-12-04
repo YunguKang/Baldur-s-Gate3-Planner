@@ -34,7 +34,7 @@ properties:
   - One-Handed
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 320 gp / 480 gp H Honour'
+  - 'Price: 320 gp / 480 gp H'
   - UID MAG_BG_OfAges_Flail UUID 01338cbe-9ff6-485e-9052-838c82a2a753 Stats MAG_BG_OfAges_Flail
 ---
 
@@ -54,7 +54,7 @@ Created by a warmongering [rakshasa](https://forgottenrealms.fandom.com/wiki/Rak
   - One-Handed
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 320 gp / 480 gpHHonour
+  - Price: 320 gp / 480 gp (Honour mode only)
   - UID `MAG_BG_OfAges_Flail` UUID `01338cbe-9ff6-485e-9052-838c82a2a753` Stats `MAG_BG_OfAges_Flail`
 
 ### Special

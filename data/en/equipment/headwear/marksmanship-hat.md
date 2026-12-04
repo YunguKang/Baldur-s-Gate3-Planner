@@ -29,7 +29,7 @@ Silvery wings spread over the stiff unyielding leather.
 - [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 24 gp / 220 gpHHonour
+- Price: 24 gp / 220 gp (Honour mode only)
 - UID `MAG_Generic_01_Wizard_Hat_E` UUID `f67b0733-ad73-4d1b-94fd-e3e0236623ca` Stats `MAG_ofMarksmanship_Hat`
 
 ### Special

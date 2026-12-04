@@ -30,7 +30,7 @@ Two sigils glow white where the hat brushes your temples - something is being ta
 - [Helmets](../other/headwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 90 gp / 330 gpHHonour
+- Price: 90 gp / 330 gp (Honour mode only)
 - UID `MAG_Thunder_ArcaneAcuityOnThunderDamage_Hat` UUID `fa68c8ad-67d7-4680-88bc-f0b066e71761` Stats `MAG_Thunder_ArcaneAcuityOnThunderDamage_Hat`
 
 ### Special

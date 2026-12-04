@@ -32,7 +32,7 @@ Stitched into the fabric of these gloves are the words: Largest and Largesse, Fo
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 380 gpHHonour
+- Price: 160 gp / 380 gp (Honour mode only)
 - UID `MAG_BG_OfCrushing_Gloves` UUID `a8d15838-5721-4a3f-bfbd-f51c58c2fde3` Stats `MAG_BG_OfCrushing_Gloves` File `ARM_Gloves_Cloth_A`
 
 ### Special

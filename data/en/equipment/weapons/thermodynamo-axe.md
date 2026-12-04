@@ -31,7 +31,7 @@ properties:
   - Versatile
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 1.8 kg (3.6 lb)'
-  - 'Price: 310 gp / 460 gp H Honour'
+  - 'Price: 310 gp / 460 gp H'
   - UID MAG_Fire_HeatOnWeaponDamage_Battleaxe UUID b8f28da8-f8f5-4679-8c5f-ecc505811208 Stats MAG_Fire_HeatOnWeaponDamage_Battleaxe
 ---
 
@@ -52,7 +52,7 @@ Designed by gnomish innovation, this weapon has a dynamic core that swivels and 
   - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
-  - Price: 310 gp / 460 gpHHonour
+  - Price: 310 gp / 460 gp (Honour mode only)
   - UID `MAG_Fire_HeatOnWeaponDamage_Battleaxe` UUID `b8f28da8-f8f5-4679-8c5f-ecc505811208` Stats `MAG_Fire_HeatOnWeaponDamage_Battleaxe`
 
 ### Special

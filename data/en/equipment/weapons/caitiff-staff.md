@@ -30,7 +30,7 @@ properties:
   - Versatile
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 1.8 kg (3.6 lb)'
-  - 'Price: 190 gp / 530 gp H Honour'
+  - 'Price: 190 gp / 530 gp H'
   - UID MAG_PHB_PactKeeper_Quarterstaff UUID 518d1630-d2bf-4dca-8c24-9d7ba9d529f3 Stats MAG_PHB_PactKeeper_Quarterstaff
 ---
 
@@ -51,7 +51,7 @@ The texture of magic granted by a warlock's patron is largely dependent upon the
   - [Versatile](../weapon-properties/versatile.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
-  - Price: 190 gp / 530 gpHHonour
+  - Price: 190 gp / 530 gp (Honour mode only)
   - UID `MAG_PHB_PactKeeper_Quarterstaff` UUID `518d1630-d2bf-4dca-8c24-9d7ba9d529f3` Stats `MAG_PHB_PactKeeper_Quarterstaff`
 
 ### Special

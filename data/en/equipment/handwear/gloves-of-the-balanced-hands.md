@@ -30,7 +30,7 @@ Formerly worn by Doubleway Douglas Fairbanks, who was so ambidextrous his tears 
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 460 gpHHonour
+- Price: 160 gp / 460 gp (Honour mode only)
 - UID `MAG_OfTheBalancedHands_Gloves` UUID `7ffce863-d530-4492-a455-a8f11c53d6c3` Stats `MAG_OfTheBalancedHands_Gloves` File `ARM_Gloves_Leather_H`
 
 ### Special

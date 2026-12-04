@@ -30,7 +30,7 @@ Llena the Many-Times-Married would use these gloves to blend in with the statues
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 290 gp / 400 gpHHonour
+- Price: 290 gp / 400 gp (Honour mode only)
 - UID `MAG_OfAutomaton_Gloves` UUID `d10ec0b7-5868-4563-9a34-e1ab72d50269` Stats `MAG_OfAutomaton_Gloves` File `ARM_Gloves_Metal_A`
 
 ### Special

@@ -30,7 +30,7 @@ properties:
   - Dippable
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 1.8 kg (3.6 lb)'
-  - 'Price: 100 gp / 155 gp H Honour'
+  - 'Price: 100 gp / 155 gp H'
   - UID UNI_DEN_StaffOfRain UUID 28b38ae1-8d66-4d8e-a4f0-5d4c6c342c59 Stats UNI_StaffOfRain
 ---
 
@@ -52,7 +52,7 @@ A pale staff inlaid with a droplet-shaped topaz. It is cool to the touch.
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
-  - Price: 100 gp / 155 gpHHonour
+  - Price: 100 gp / 155 gp (Honour mode only)
   - UID `UNI_DEN_StaffOfRain` UUID `28b38ae1-8d66-4d8e-a4f0-5d4c6c342c59` Stats `UNI_StaffOfRain`
 
 ### Special

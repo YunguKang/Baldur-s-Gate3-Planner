@@ -31,7 +31,7 @@ Made from steel hammered thin, these gauntlets are a fine investment for any war
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 300 gp / 380 gpHHonour
+- Price: 300 gp / 380 gp (Honour mode only)
 - UID `MAG_Fighter_ActionSurge_AttackBonus_Gloves` UUID `7529f6ba-6fff-4224-bdd9-e10538a96528` Stats `MAG_Fighter_ActionSurge_AttackBonus_Gloves` File `ARM_Gloves_Scalemail_A`
 
 ### Special

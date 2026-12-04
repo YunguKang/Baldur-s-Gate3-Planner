@@ -31,7 +31,7 @@ Toughened metal boots, highly insulated with heavy leather and padding for use i
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Uncommon
 - Weight: 2 kg (4 lb)
-- Price: 90 gp / 125 gpHHonour
+- Price: 90 gp / 125 gp (Honour mode only)
 - UID `MAG_ElementalGish_MomentumOnElementalDamage_Boots` UUID `cf8e6826-9133-425a-be21-79a41e1f7add` Stats `MAG_ElementalGish_MomentumOnElementalDamage_Boots` File `ARM_Footwear_Metal_E`
 
 ### Special

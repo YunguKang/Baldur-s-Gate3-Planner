@@ -31,7 +31,7 @@ Clothing doesn't tend to have much personality. That comes down to how it's worn
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 1600 gp / 1900 gpHHonour
+- Price: 1600 gp / 1900 gp (Honour mode only)
 - UID `MAG_OfWarMaster_Gloves` UUID `85865321-5feb-447f-92e7-5c04359fe3af` Stats `MAG_OfWarMaster_Gloves` File `ARM_Gloves_Metal_E`
 
 ### Special

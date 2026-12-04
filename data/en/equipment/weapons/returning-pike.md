@@ -25,7 +25,7 @@ properties:
   Damage: 1d10 + 1 (2~11) + Strength modifier Piercing
   Details:
   - Pikes
-  - 'Rarity: Uncommon / Rare H Honour'
+  - 'Rarity: Uncommon / Rare H'
   - 'Enchantment: + 1'
   - Two-Handed
   - Extra Reach
@@ -33,7 +33,7 @@ properties:
   - Dippable
   - 'Range: 2.5 m (8 ft)'
   - 'Weight: 8.1 kg (16.2 lb)'
-  - 'Price: 65 gp / 250 gp H Honour'
+  - 'Price: 65 gp / 250 gp H'
   - UID MAG_Throwable_Pike UUID 1047ac9f-7860-44fd-9154-0f06fe64936c Stats MAG_Throwable_Pike
 ---
 
@@ -48,7 +48,7 @@ A 'Crazy Wilbur' is a technique invented by the dwarvish Ticklebeard Clan. It in
 - **Damage**: 1d10 + 1 (2~11) + [Strength modifier](../../core-rules/damage.md) [Piercing](../../core-rules/damage-types/piercing.md)
 - **Details**
   - [Pikes](../other/pikes.md)
-  - Rarity: Uncommon / RareHHonour
+  - Rarity: Uncommon / Rare (Honour mode only)
   - Enchantment: **+ 1**
   - [Two-Handed](../weapon-properties/two-handed.md)
   - [Extra Reach](../weapon-properties/extra-reach.md)
@@ -56,7 +56,7 @@ A 'Crazy Wilbur' is a technique invented by the dwarvish Ticklebeard Clan. It in
   - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 8.1 kg (16.2 lb)
-  - Price: 65 gp / 250 gpHHonour
+  - Price: 65 gp / 250 gp (Honour mode only)
   - UID `MAG_Throwable_Pike` UUID `1047ac9f-7860-44fd-9154-0f06fe64936c` Stats `MAG_Throwable_Pike`
 
 ### Special

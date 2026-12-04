@@ -30,7 +30,7 @@ Designed by an arcane smith with half-vision. He made these gloves to make sure 
 - [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 450 gp / 860 gpHHonour
+- Price: 450 gp / 860 gp (Honour mode only)
 - UID `MAG_Warlock_Twinned_Gloves` UUID `fc4fd633-bc45-4ff4-90e6-2e454f7ceaa0` Stats `MAG_Warlock_Twinned_Gloves` File `ARM_Gloves_Leather_E`
 
 ### Special

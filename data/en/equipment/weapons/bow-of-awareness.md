@@ -29,7 +29,7 @@ properties:
   - Dippable
   - 'Range: 18 m (60 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 65 gp / 130 gp H Honour'
+  - 'Price: 65 gp / 130 gp H'
   - UID MAG_Generic_01_Shortbow_1 UUID c57ba806-b340-4307-9c37-170792052b8d Stats MAG_OfAwareness_Bow
 ---
 
@@ -50,7 +50,7 @@ This halfling bow requires a full draw for smaller folk, but serves as a quick o
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 65 gp / 130 gpHHonour
+  - Price: 65 gp / 130 gp (Honour mode only)
   - UID `MAG_Generic_01_Shortbow_1` UUID `c57ba806-b340-4307-9c37-170792052b8d` Stats `MAG_OfAwareness_Bow`
 
 ### Special

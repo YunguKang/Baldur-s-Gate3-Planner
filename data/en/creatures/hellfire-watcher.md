@@ -269,7 +269,7 @@ Hellfire Watchers are immune to:
 - [Polymorphed](../conditions/polymorphed.md)
 - [Roiling Hellfire](../conditions/roiling-hellfire.md)
 - [Unconscious](../conditions/technical/unconscious-status-group.md) conditions, such as [Sleeping](../conditions/sleeping.md) and [Prone](../conditions/prone.md)
-- TTactician Effects that cause [Lightning](../core-rules/damage-types/lightning.md) vulnerability[1]
+- (Tactician and Honour mode only) Effects that cause [Lightning](../core-rules/damage-types/lightning.md) vulnerability[1]
 
 ## Loot
 

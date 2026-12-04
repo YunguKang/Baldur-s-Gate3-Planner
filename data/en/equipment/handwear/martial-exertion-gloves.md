@@ -28,9 +28,9 @@ Martial Exertion Gloves are a rare pair of [Gloves](../other/handwear.md) that a
 ## Properties
 
 - [Gloves](../other/handwear.md)
-- Rarity: Rare / Very rareHHonour
+- Rarity: Rare / Very rare (Honour mode only)
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 580 gpHHonour
+- Price: 160 gp / 580 gp (Honour mode only)
 - UID `MAG_Martial_Exertion_Gloves` UUID `2c6da257-8ca8-4e7c-847d-3e03bb32f260` Stats `MAG_Martial_Exertion_Gloves` File `ARM_Gloves_Leather_F`
 
 ### Special

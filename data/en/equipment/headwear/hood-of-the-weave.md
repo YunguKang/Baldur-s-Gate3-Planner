@@ -34,7 +34,7 @@ Worn by the [Tenser](https://forgottenrealms.fandom.com/wiki/Tenser) when he was
 - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
-- Price: 1450 gp / 1800 gpHHonour
+- Price: 1450 gp / 1800 gp (Honour mode only)
 - UID `MAG_EndGameCaster_Hood_A` UUID `c5a627ff-7fc5-4cde-81ca-e4fb57cb38d6` Stats `MAG_EndGameCaster_Hood`
 
 ### Special

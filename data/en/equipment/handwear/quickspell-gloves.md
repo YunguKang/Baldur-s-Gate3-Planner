@@ -30,7 +30,7 @@ These gloves were worn by the wizard Bucknard, who always maintained that speed 
 - [Gloves](../other/handwear.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 300 gp / 1000 gpHHonour
+- Price: 300 gp / 1000 gp (Honour mode only)
 - UID `MAG_Warlock_Quickened_Gloves` UUID `4b1b3dcd-dcbc-4a93-a848-f16510d76d82` Stats `MAG_Warlock_Quickened_Gloves` File `ARM_Gloves_Leather_D`
 
 ### Special

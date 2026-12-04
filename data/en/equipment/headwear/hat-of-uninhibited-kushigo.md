@@ -35,7 +35,7 @@ Coming upon a wise woman, Kushigo got drunk and grew maudlin, and told her about
 - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
-- Price: 240 gp / 400 gpHHonour
+- Price: 240 gp / 400 gp (Honour mode only)
 - UID `MAG_Monk_Magic_Hat` UUID `4d444e63-152c-48b7-a198-7027fb5904f0` Stats `MAG_Monk_Magic_Hat`
 
 ### Special

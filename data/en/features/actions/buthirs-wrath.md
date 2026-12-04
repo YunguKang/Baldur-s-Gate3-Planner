@@ -60,7 +60,7 @@ Spell flags
 Duration: Until [long rest](../../core-rules/resting.md)
 
 - Buthir is enraged! [Strength](../../core-rules/abilities/strength.md) increased by 4, [Armour Class](../../core-rules/armour-class.md) reduced by 2.
-- Buthir has [Resistance](../../core-rules/resistances.md) to all physical damage.TTactician
+- Buthir has [Resistance](../../core-rules/resistances.md) to all physical damage. (Tactician and Honour mode only)
 
 ## How to learn
 

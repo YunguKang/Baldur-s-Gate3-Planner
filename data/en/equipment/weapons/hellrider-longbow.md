@@ -30,7 +30,7 @@ properties:
   - Dippable
   - 'Range: 18 m (60 ft)'
   - 'Weight: 1.1 kg (2.2 lb)'
-  - 'Price: 770 gp / 1550 gp H Honour'
+  - 'Price: 770 gp / 1550 gp H'
   - UID MAG_WYR_Hellrider_Longbow UUID 75c90d55-c262-446d-937c-8adbef1e3e93 Stats MAG_WYR_Hellrider_Longbow
 ---
 
@@ -51,7 +51,7 @@ This longbow was forged from the remnants of Stanislav the Silver's shield, foun
   - [Dippable](../../features/actions/dip.md)
   - Range: 18 m (60 ft)
   - Weight: 1.1 kg (2.2 lb)
-  - Price: 770 gp / 1550 gpHHonour
+  - Price: 770 gp / 1550 gp (Honour mode only)
   - UID `MAG_WYR_Hellrider_Longbow` UUID `75c90d55-c262-446d-937c-8adbef1e3e93` Stats `MAG_WYR_Hellrider_Longbow`
 
 ### Special

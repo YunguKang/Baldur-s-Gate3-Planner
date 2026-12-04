@@ -34,7 +34,7 @@ It's a difficult life being a modern rogue - everyone expects the surprise attac
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 400 gp / 580 gpHHonour
+- Price: 400 gp / 580 gp (Honour mode only)
 - UID `MAG_Stalker_Gloves` UUID `dd99248c-fe42-4d07-9861-853e9291ea51` Stats `MAG_Stalker_Gloves` File `ARM_Gloves_Leather_F`
 
 ### Special

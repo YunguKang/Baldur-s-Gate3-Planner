@@ -33,7 +33,7 @@ Likely these originated in [Icewind Dale](https://forgottenrealms.fandom.com/wik
 - [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 90 gp / 170 gpHHonour
+- Price: 90 gp / 170 gp (Honour mode only)
 - UID `MAG_Frost_GenerateFrostOnDamage_Gloves` UUID `e6bb26ab-2987-4061-9c5c-764b377f91b8` Stats `MAG_Frost_GenerateFrostOnDamage_Gloves` File `ARM_Gloves_Leather_F`
 
 ### Special

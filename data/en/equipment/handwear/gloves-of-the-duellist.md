@@ -29,7 +29,7 @@ Ways of beginning a duel have varied over the years. Perhaps the most famous is 
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 380 gpHHonour
+- Price: 160 gp / 380 gp (Honour mode only)
 - UID `MAG_OfTheDuelist_Gloves` UUID `97e362b2-e2aa-4703-9840-6824d7068334` Stats `MAG_OfTheDuelist_Gloves` File `ARM_Gloves_Leather_F`
 
 ### Special

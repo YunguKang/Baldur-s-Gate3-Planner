@@ -34,7 +34,7 @@ A garment worn by one of three monks who fought together against [Headless Serpe
 - [Clothing](clothing.md)
 - Rarity: Rare
 - Weight: 1.8 kg (3.6 lb)
-- Price: 800 gp / 1050 gpHHonour
+- Price: 800 gp / 1050 gp (Honour mode only)
 - UID `MAG_BarbMonk_Cloth_A_1_Late` UUID `48215bcb-b4a2-48cb-bfbe-8b601e678032` Stats `MAG_BarbMonk_Offensive_Cloth`
 
 ### Special

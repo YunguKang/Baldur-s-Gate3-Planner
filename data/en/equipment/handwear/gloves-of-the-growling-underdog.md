@@ -30,7 +30,7 @@ Crowded taprooms. Packed feast halls. Bustling market bazaars. Chances to be soc
 - [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 110 gp / 230 gpHHonour
+- Price: 110 gp / 230 gp (Honour mode only)
 - UID `MAG_ZOC_AdvantageOnMeleeAttackWhileSurounded_Gloves` UUID `1001f28b-5ea3-4257-864c-f60c812aecf0` Stats `MAG_ZOC_AdvantageOnMeleeAttackWhileSurounded_Gloves` File `ARM_Gloves_Metal_F`
 
 ### Special

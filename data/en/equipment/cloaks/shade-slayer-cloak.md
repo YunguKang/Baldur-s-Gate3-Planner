@@ -29,7 +29,7 @@ Rough and coarse, the cloak's materials soften to silk when immersed in shadow.
 - [Cloaks](cloaks.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 360 gp / 570 gpHHonour
+- Price: 360 gp / 570 gp (Honour mode only)
 - UID `MAG_Long_Critical_HidingCritical_Cloak` UUID `aff94826-0ea4-42e3-8855-aa2002c01b76` Stats `MAG_Critical_HidingCritical_Cloak`
 
 ### Special

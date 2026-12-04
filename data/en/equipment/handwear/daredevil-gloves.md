@@ -31,7 +31,7 @@ The sting of fear at the encroachment of some hulking brute is lessened by these
 - [Gloves](../other/handwear.md)
 - Rarity: Rare
 - Weight: 0.5 kg (1 lb)
-- Price: 240 gp / 310 gpHHonour
+- Price: 240 gp / 310 gp (Honour mode only)
 - UID `MAG_CQCaster_CloseRangedSpellMastery_Gloves` UUID `c9f03464-488c-4f3f-aa2f-6d4c8e48a106` Stats `MAG_CQCaster_CloseRangedSpellMastery_Gloves` File `ARM_Gloves_Leather_D`
 
 ### Special

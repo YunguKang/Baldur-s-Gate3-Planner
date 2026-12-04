@@ -29,7 +29,7 @@ Bigby won.
 - [Cloaks](cloaks.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 200 gp / 310 gpHHonour
+- Price: 200 gp / 310 gp (Honour mode only)
 - UID `MAG_PHB_CloakOfProtection_Cloak` UUID `602f62dd-0fba-4438-ad68-b846f17ac538`
 
 ### Special

@@ -317,7 +317,7 @@ If [Deathbringer's Legacy](../conditions/deathbringers-legacy-condition-sarevok.
 
 ## Conditions
 
-[Legendary Resistance: Incapacitation](../conditions/legendary-resistance-incapacitation.md)TTactician
+[Legendary Resistance: Incapacitation](../conditions/legendary-resistance-incapacitation.md) (Tactician and Honour mode only)
 
 [Murderous Strikes](../conditions/murderous-strikes-sarevok.md)
 

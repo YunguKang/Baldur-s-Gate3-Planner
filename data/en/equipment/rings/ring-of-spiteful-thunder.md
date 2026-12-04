@@ -29,7 +29,7 @@ When you slip this ring on your hand and flex your fingers, a boom of discontent
 - [Rings](../other/rings.md)
 - Rarity: Uncommon
 - Weight: 0.05 kg (0.1 lb)
-- Price: 40 gp / 210 gpHHonour
+- Price: 40 gp / 210 gp (Honour mode only)
 - UID `MAG_Thunder_InflictDazeOnThunderDamage_Ring` UUID `5c05ff73-9d0d-4d58-b93a-e4b448a1e388` Stats `MAG_Thunder_InflictDazeOnThunderDamage_Ring`
 
 ### Special

@@ -31,7 +31,7 @@ properties:
   - Thrown
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.45 kg (0.9 lb)'
-  - 'Price: 480 gp / 1550 gp H Honour'
+  - 'Price: 480 gp / 1550 gp H'
   - UID MAG_ArcaneAbsorption_Dagger UUID cf89e4d8-485c-4cef-8098-959834cc8ac1 Stats MAG_ArcaneAbsorption_Dagger
 ---
 
@@ -59,7 +59,7 @@ It's only when you reach the final image that you can see a man's severed head o
   - [Thrown](../weapon-properties/thrown.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.45 kg (0.9 lb)
-  - Price: 480 gp / 1550 gpHHonour
+  - Price: 480 gp / 1550 gp (Honour mode only)
   - UID `MAG_ArcaneAbsorption_Dagger` UUID `cf89e4d8-485c-4cef-8098-959834cc8ac1` Stats `MAG_ArcaneAbsorption_Dagger`
 
 ### Special

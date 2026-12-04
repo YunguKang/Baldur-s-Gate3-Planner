@@ -31,7 +31,7 @@ Formerly the property of the royalty of [Threskel](https://forgottenrealms.fando
 - Required Proficiency: [Medium Armour](../armour/armour.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 570 gp / 2100 gpHHonour
+- Price: 570 gp / 2100 gp (Honour mode only)
 - UID `MAG_BG_OfTheMasters_Legacy_Gauntlet` UUID `c9ea7679-d30a-481f-b45b-c0427d569ec7` Stats `MAG_BG_OfTheMasters_Legacy_Gauntlet` File `ARM_Gloves_Metal_C`
 
 ### Special

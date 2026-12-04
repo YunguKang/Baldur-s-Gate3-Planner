@@ -37,7 +37,7 @@ The Snakefolk of Chult are not known for waste, so often forge lightweight and r
 - Required Proficiency: [Medium Armour](armour.md)
 - Rarity: Rare
 - Weight: 12 kg (24 lb)
-- Price: 640 gp / 960 gpHHonour
+- Price: 640 gp / 960 gp (Honour mode only)
 - UID `MAG_CKM_SerpenScale_Armor` UUID `14ebeea8-7d0a-47a9-ba79-b1168c21f8d4` Stats `MAG_CKM_SerpenScale_Armor` File `ARM_Scalemail_A_2_Body`
 - File `ARM_Scalemail_A_2_Shoulderpads`
 - File `ARM_Scalemail_A_Pants_B`

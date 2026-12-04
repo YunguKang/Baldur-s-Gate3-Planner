@@ -32,7 +32,7 @@ properties:
   - Light
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 65 gp / 310 gp H Honour'
+  - 'Price: 65 gp / 310 gp H'
   - UID MAG_Blindside_Shortsword UUID f06c0554-bba8-4036-ac92-1b225a578f57 Stats MAG_Blindside_Shortsword
 ---
 
@@ -54,7 +54,7 @@ The best offence is a struck cognisance.
   - [Light](../weapon-properties/light-weapon-property.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 65 gp / 310 gpHHonour
+  - Price: 65 gp / 310 gp (Honour mode only)
   - UID `MAG_Blindside_Shortsword` UUID `f06c0554-bba8-4036-ac92-1b225a578f57` Stats `MAG_Blindside_Shortsword`
 
 ### Special

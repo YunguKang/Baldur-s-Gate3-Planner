@@ -33,7 +33,7 @@ properties:
   - Dippable
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 190 gp / 250 gp H Honour'
+  - 'Price: 190 gp / 250 gp H'
   - UID MAG_Bonded_Baneful_Shortsword UUID 3b578a43-222e-480b-8a22-2c424471099f Stats MAG_Bonded_Baneful_Shortsword
 ---
 
@@ -56,7 +56,7 @@ The wizard [Otiluke](https://forgottenrealms.fandom.com/wiki/Otiluke) wrote abou
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 190 gp / 250 gpHHonour
+  - Price: 190 gp / 250 gp (Honour mode only)
   - UID `MAG_Bonded_Baneful_Shortsword` UUID `3b578a43-222e-480b-8a22-2c424471099f` Stats `MAG_Bonded_Baneful_Shortsword`
 
 ### Special

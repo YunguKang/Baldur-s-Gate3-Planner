@@ -33,7 +33,7 @@ A soft, soothing voice floats from this ring, reciting a prayer over and over.
 - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.05 kg (0.1 lb)
-- Price: 40 gp / 85 gpHHonour
+- Price: 40 gp / 85 gp (Honour mode only)
 - UID `UNI_MassHealRing` UUID `4aef9bb0-38a8-428e-8b87-6e462d612dd6` Stats `UNI_MassHealRing`
 
 ### Special

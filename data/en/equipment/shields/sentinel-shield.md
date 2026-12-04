@@ -31,7 +31,7 @@ Clever enchantments dance between the grooves of this shield, which emanates a m
 - [Shields](../other/shields-equipment.md)
 - Rarity: Rare
 - Weight: 2.7 kg (5.4 lb)
-- Price: 580 gp / 790 gpHHonour
+- Price: 580 gp / 790 gp (Honour mode only)
 - UID `MAG_PHB_Sentinel_Shield` UUID `2baa835f-1422-43f0-9d2a-11e601fbb25e` Stats `MAG_PHB_Sentinel_Shield`
 
 ### Special

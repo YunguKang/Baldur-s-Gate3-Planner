@@ -30,7 +30,7 @@ properties:
   - Dippable
   - 'Range: 2.5 m (8 ft)'
   - 'Weight: 8.1 kg (16.2 lb)'
-  - 'Price: 190 gp / 310 gp H Honour'
+  - 'Price: 190 gp / 310 gp H'
   - UID MAG_Invisible_Pike UUID cd6c6adc-8792-4378-8c63-8169cfad6c55 Stats MAG_Invisible_Pike
 ---
 
@@ -52,7 +52,7 @@ Yes, but what exactly is hitting you?
   - [Dippable](../../features/actions/dip.md)
   - Range: 2.5 m (8 ft)
   - Weight: 8.1 kg (16.2 lb)
-  - Price: 190 gp / 310 gpHHonour
+  - Price: 190 gp / 310 gp (Honour mode only)
   - UID `MAG_Invisible_Pike` UUID `cd6c6adc-8792-4378-8c63-8169cfad6c55` Stats `MAG_Invisible_Pike`
 
 ### Special

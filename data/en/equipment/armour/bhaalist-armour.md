@@ -38,7 +38,7 @@ Bhaal, Lord of Murder, was forced to walk the world as a mortal man during a per
 - Required Proficiency: [Light Armour](armour.md)
 - Rarity: Very rare
 - Weight: 5.85 kg (11.7 lb)
-- Price: 2000 gp / 2700 gpHHonour
+- Price: 2000 gp / 2700 gp (Honour mode only)
 - UID `MAG_Bhaalist_Armor` UUID `443b2caf-8d36-42cf-b389-d774229ed18c` Stats `MAG_Bhaalist_Armor` File `ARM_StuddedLeather_A_2_Body`
 - File `ARM_StuddedLeather_A_2_Pants`
 - File `ARM_StuddedLeather_A_Sleeves_C`

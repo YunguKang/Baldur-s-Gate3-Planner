@@ -34,7 +34,7 @@ Banded in dark iron, these gloves are embossed with the brass likeness of an [el
 - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
-- Price: 60 gp / 170 gpHHonour
+- Price: 60 gp / 170 gp (Honour mode only)
 - UID `UNI_ARM_OfArchery_Gloves` UUID `6d84b9e5-e9e4-477c-8d5b-a3f232a4415a` Stats `UNI_ARM_OfArchery_Gloves` File `ARM_Gloves_Of_Archery`
 
 ### Special

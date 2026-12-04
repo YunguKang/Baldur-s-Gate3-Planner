@@ -31,7 +31,7 @@ The slightest movement of leather makes a dark energy seep out of the gloves.
 - [Gloves](../other/handwear.md)
 - Rarity: Uncommon
 - Weight: 0.5 kg (1 lb)
-- Price: 90 gp / 150 gpHHonour
+- Price: 90 gp / 150 gp (Honour mode only)
 - UID `MAG_ElementalGish_BaneOnElementalWeaponDamage_Gloves` UUID `9e259ea7-291f-41bd-b275-cc49edba3bb6` Stats `MAG_ElementalGish_BaneOnElementalWeaponDamage_Gloves` File `ARM_Gloves_Leather_B`
 
 ### Special

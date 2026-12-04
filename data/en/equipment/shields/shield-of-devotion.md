@@ -34,7 +34,7 @@ Any tales about the [Paladins of Velen](https://forgottenrealms.fandom.com/wiki/
 - Required Proficiency: [Shields](../other/shields-equipment.md)
 - Rarity: Very rare
 - Weight: 2.7 kg (5.4 lb)
-- Price: 570 gp / 740 gpHHonour
+- Price: 570 gp / 740 gp (Honour mode only)
 - UID `MAG_BG_OfDevotion_Shield` UUID `a0bc3295-c01d-405e-8396-e0fa7e1e5340` Stats `MAG_BG_OfDevotion_Shield`
 
 ### Special

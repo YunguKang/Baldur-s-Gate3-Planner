@@ -60,15 +60,6 @@ Characters add their proficiency bonus to any ability checks they make using ski
 | [Strength](abilities/strength.md) [Athletics](skills/athletics.md) | [Dexterity](abilities/dexterity.md) [Acrobatics](skills/acrobatics.md) <br>[Sleight of Hand](skills/sleight-of-hand.md) <br>[Stealth](skills/stealth.md) | [Constitution](abilities/constitution.md) None | [Intelligence](abilities/intelligence.md) [Arcana](skills/arcana.md) <br>[History](skills/history.md) <br>[Investigation](skills/investigation.md) <br>[Nature](skills/nature.md) <br>[Religion](skills/religion.md) | [Wisdom](abilities/wisdom.md) [Animal Handling](skills/animal-handling.md) <br>[Insight](skills/insight.md) <br>[Medicine](skills/medicine.md) <br>[Perception](skills/perception.md) <br>[Survival](skills/survival.md) | [Charisma](abilities/charisma.md) [Deception](skills/deception.md) <br>[Intimidation](skills/intimidation.md) <br>[Performance](skills/performance.md) <br>[Persuasion](skills/persuasion.md) |
 |---|---|---|---|---|---|
 
-| Ability Score | Skills |
-|---|---|
-| **[Charisma](abilities/charisma.md)** | • [Deception](skills/deception.md)<br>• [Intimidation](skills/intimidation.md)<br>• [Performance](skills/performance.md)<br>• [Persuasion](skills/persuasion.md) |
-| **[Constitution](abilities/constitution.md)** | • None |
-| **[Dexterity](abilities/dexterity.md)** | • [Acrobatics](skills/acrobatics.md)<br>• [Sleight of Hand](skills/sleight-of-hand.md)<br>• [Stealth](skills/stealth.md) |
-| **[Intelligence](abilities/intelligence.md)** | • [Arcana](skills/arcana.md)<br>• [History](skills/history.md)<br>• [Investigation](skills/investigation.md)<br>• [Nature](skills/nature.md)<br>• [Religion](skills/religion.md) |
-| **[Strength](abilities/strength.md)** | • [Athletics](skills/athletics.md) |
-| **[Wisdom](abilities/wisdom.md)** | • [Animal Handling](skills/animal-handling.md)<br>• [Insight](skills/insight.md)<br>• [Medicine](skills/medicine.md)<br>• [Perception](skills/perception.md)<br>• [Survival](skills/survival.md) |
-
 Custom characters gain proficiency in two skills based on their chosen [background](../backgrounds/backgrounds.md) during character creation, with [origin](../character-creation/origins.md) characters having predetermined backgrounds. All characters can choose 2 more skills to be proficient in from a list of skills determined by their [class](../classes/classes.md) ([bards](../classes/bard.md) and [rangers](../classes/ranger.md) choose 3, while [rogues](../classes/rogue.md) choose 4).
 
 Additionally, some [races](../races/races.md), subclasses, and [feats](../feats/feats.md) also grant proficiency in specific skills, and [bards](../classes/bard.md) receive the class feature [Jack of All Trades](../features/passive/jack-of-all-trades.md) at level 2, allowing them to add half their proficiency bonus (rounded down) to ability checks they make using skills they *are not* proficient in.

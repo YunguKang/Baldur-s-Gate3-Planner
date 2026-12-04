@@ -31,7 +31,7 @@ Part of an outfit worn by the wizard [Tenser](https://forgottenrealms.fandom.com
 - [Cloaks](cloaks.md)
 - Rarity: Very rare
 - Weight: 0.5 kg (1 lb)
-- Price: 300 gp / 940 gpHHonour
+- Price: 300 gp / 940 gp (Honour mode only)
 - UID `MAG_EndGameCaster_Cape_A` UUID `58c9bc94-b0ac-4ab9-a005-28cc445186f8` Stats `MAG_EndGameCaster_Cloak`
 
 ### Special

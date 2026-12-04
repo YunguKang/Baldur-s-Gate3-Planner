@@ -27,7 +27,7 @@ Life is just a series of risks taken while blindfolded.
 - [Rings](../other/rings.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
-- Price: 190 gp / 580 gpHHonour
+- Price: 190 gp / 580 gp (Honour mode only)
 - UID `MAG_RiskyAttack_Ring` UUID `6fa51fb6-0c99-4e2e-bf3c-f4fe18fd64a7` Stats `MAG_RiskyAttack_Ring`
 
 ### Special

@@ -33,7 +33,7 @@ properties:
   - Dippable
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 0.9 kg (1.8 lb)'
-  - 'Price: 480 gp / 1200 gp H Honour'
+  - 'Price: 480 gp / 1200 gp H'
   - UID MAG_Duergar_Sword_KingsKnife UUID 025e162a-45ec-4f4c-89da-04d8e8dfe606 Stats MAG_Duergar_Sword_KingsKnife
 ---
 
@@ -56,7 +56,7 @@ Snatched from the realm of the mad wizard [Halaster Blackcloak](https://forgotte
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 0.9 kg (1.8 lb)
-  - Price: 480 gp / 1200 gpHHonour
+  - Price: 480 gp / 1200 gp (Honour mode only)
   - UID `MAG_Duergar_Sword_KingsKnife` UUID `025e162a-45ec-4f4c-89da-04d8e8dfe606` Stats `MAG_Duergar_Sword_KingsKnife`
 
 ### Special

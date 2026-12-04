@@ -29,7 +29,7 @@ Sometimes the best thing you can do for your friends is to stop bleeding and giv
 - [Amulets](amulets.md)
 - Rarity: Rare
 - Weight: 0.05 kg (0.1 lb)
-- Price: 125 gp / 410 gpHHonour
+- Price: 125 gp / 410 gp (Honour mode only)
 - UID `MAG_PHB_PeriaptofWoundClosure_Amulet` UUID `716e94de-130b-4f54-84d9-a14fc60adcfb` Stats `MAG_PHB_PeriaptofWoundClosure_Amulet`
 
 ### Special

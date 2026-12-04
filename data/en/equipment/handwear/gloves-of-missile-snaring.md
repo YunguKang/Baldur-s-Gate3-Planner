@@ -36,7 +36,7 @@ These gloves seem to meld to your skin - supple, snug and dextrous as one could 
 - [Consumable](../../lists/list-of-items-consumable-by-gale.md) by [Gale](../../creatures/gale.md)
 
 - Weight: 0.5 kg (1 lb)
-- Price: 160 gp / 210 gpHHonour
+- Price: 160 gp / 210 gp (Honour mode only)
 - UID `UNI_ARM_OfMissileSnaring_Gloves` UUID `687cc55b-77a3-4893-a7d7-cfbafdc2737c` Stats `UNI_ARM_OfMissileSnaring_Gloves` File `ARM_Gloves_Of_Missile_Snaring`
 
 ### Special

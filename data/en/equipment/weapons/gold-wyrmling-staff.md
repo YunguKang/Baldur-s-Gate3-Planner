@@ -35,7 +35,7 @@ properties:
   - Dippable
   - 'Melee: 1.5 m (5 ft)'
   - 'Weight: 1.8 kg (3.6 lb)'
-  - 'Price: 320 gp / 400 gp H Honour'
+  - 'Price: 320 gp / 400 gp H'
   - UID MAG_Fire_FireDamage_Quarterstaff UUID 8aaf86a8-c884-4368-bcc5-1f91fd210624 Stats MAG_Fire_FireDamage_Quarterstaff
 ---
 
@@ -58,7 +58,7 @@ The fire engulfing this staff seems to feed off thin air, never once burning the
   - [Dippable](../../features/actions/dip.md)
   - Melee: 1.5 m (5 ft)
   - Weight: 1.8 kg (3.6 lb)
-  - Price: 320 gp / 400 gpHHonour
+  - Price: 320 gp / 400 gp (Honour mode only)
   - UID `MAG_Fire_FireDamage_Quarterstaff` UUID `8aaf86a8-c884-4368-bcc5-1f91fd210624` Stats `MAG_Fire_FireDamage_Quarterstaff`
 
 ### Special

@@ -365,7 +365,7 @@ Attacking or starting combat:
 
 Increase [Strength](../core-rules/abilities/strength.md) by 2 and gain the ability to perform [Multiattacks](../features/actions/multiattack-owlbear.md).
 
-Gain [resistance](../core-rules/resistances.md) to all physical damage.TTactician
+Gain [resistance](../core-rules/resistances.md) to all physical damage. (Tactician and Honour mode only)
 
 - Recharge: Once per combat
 
