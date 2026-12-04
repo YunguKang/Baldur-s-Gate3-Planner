@@ -348,6 +348,7 @@ Arcane Trickster	비전 괴도	draft	high	subclass
 Arcane Trickster spell list	비전 괴도 주문 목록	draft	low	other
 Arcane Tricksters	비전 괴도	draft	medium	subclass
 Arcane Turret	비전 포탑	draft	medium	item
+Arcane Vivaciousness	비전 활기	draft	low	feature
 Arcane Ward	비전 보호막	draft	medium	feature
 Arcane Ward (condition)	비전 보호막 (상태)	draft	low	condition
 Arcanely Honed	비전으로 벼려짐	draft	low	condition
@@ -3888,6 +3889,7 @@ Lover's Avarice (condition)	연인의 탐욕 (상태)	draft	medium	condition
 Loviatar	로비아타	draft	medium	character
 Loviatar's Love	로비아타의 사랑	draft	medium	feature
 Loviatar's Scourge	로비아타의 채찍	draft	low	item
+Loving Protection	사랑의 보호	draft	low	feature
 Low	낮음	draft	low	rule
 low ground	저지대	draft	medium	rule
 Lowa	로와	draft	low	character
@@ -7169,6 +7171,7 @@ Warden of Vitality	활력의 수호자	draft	low	spell
 Warden of Vitality (aura)	활력의 수호자 (오라)	draft	medium	condition
 Warding Bond	수호의 유대	draft	medium	spell
 Warding Flare	수호의 섬광	draft	low	feature
+Warding Hands	보호의 손길	draft	low	feature
 Warhammer	전쟁망치	draft	medium	item
 Warhammers	전쟁망치	draft	medium	item
 Warlock	워락	draft	high	class
