@@ -2096,6 +2096,7 @@ Elixir of Dragonborn Prowess: Frost	드래곤본의 기량 영약: 서리	draft	
 Elixir of Dragonborn Prowess: Lightning	드래곤본의 기량 영약: 번개	draft	low	item
 Elixir of Dragonborn Prowess: Poison	드래곤본의 기량 영약: 독	draft	low	item
 Elixir of Dwarven Resilience	드워프의 회복력 영약	draft	low	item
+Elixir of Fire Resistance	화염 저항의 영약	draft	medium	item
 Elixir of Gnomish Ingenuity	노움의 독창성 영약	draft	low	item
 Elixir of Guileful Movement	교활한 이동의 영약	draft	low	item
 Elixir of Half-Elven Healing	하프엘프의 치유 영약	draft	low	item
@@ -4563,6 +4564,7 @@ Oil of Bane	억압의 기름	draft	low	item
 Oil of Combustion	연소의 기름	draft	low	item
 Oil of Combustion (condition)	연소의 기름 (상태)	draft	low	condition
 Oil of Diminution	축소의 기름	draft	low	item
+Oil of Freezing	빙결의 기름	draft	low	item
 Oily Sup	기름진 한 모금	draft	low	condition
 Okta	옥타	draft	low	character
 Olam	올람	draft	low	character
@@ -5715,6 +5717,7 @@ SG Condition	SG Condition	draft	low	other
 SG Disguise	SG Disguise	draft	low	other
 SG DropForNonMutingDialog	SG DropForNonMutingDialog	draft	low	other
 SG Helpable Condition	SG Helpable Condition	draft	low	other
+SG Helpable Condition (page title)	SG Helpable Condition 상태 그룹	draft	low	rule
 SG Light	SG Light	draft	low	other
 SG Rage	SG Rage	draft	low	other
 SG RemoveOnRespec	SG RemoveOnRespec	draft	low	other
