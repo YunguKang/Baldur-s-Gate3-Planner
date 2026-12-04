@@ -172,6 +172,7 @@ Additional Damage	추가 피해	draft	low	rule
 Addled Frog	혼란스러운 개구리	draft	low	creature
 Adept Bel	숙련자 벨	draft	low	character
 Adept of the Absolute	절대자의 숙련자	draft	low	character
+Adhesive Whip	접착 채찍	draft	low	feature
 Adjust Seeming	외견 변화 조정	draft	low	spell
 Adopters of Culture	문화의 수용자	draft	low	feature
 Adrielle	아드리엘	draft	low	character
@@ -883,6 +884,7 @@ Brass Dragonborn	브래스 드래곤본	draft	medium	race
 Brathwen	브라스웬	draft	low	character
 Brave	용감함	draft	medium	feature
 Breaching Pikestaff	돌파의 장창	draft	low	item
+Break of Dawn	동틀 녘	draft	low	feature
 Break the Unbroken	온전한 자 꺾기	draft	low	feature
 Break Yurgir's Contract	유르기르의 계약 파기	draft	low	quest
 Breaker of Chains	사슬을 끊는 자	draft	low	inspiration
@@ -895,6 +897,7 @@ breath weapon	브레스 무기	draft	low	rule
 Breathless Lungs	숨 없는 폐	draft	low	condition
 Brem	브렘	draft	low	character
 Brewed-Up Bellyglummer	양조된 벨리글러머	draft	low	character
+Brewer Zombie	양조업자 좀비	draft	low	character
 brewer's	양조업자의	draft	low	other
 Brief preview	간단 미리보기	draft	low	rule
 Brilgor	브릴고르	draft	low	character
@@ -1610,6 +1613,7 @@ Dead Myconid Sprout	죽은 마이코니드 새싹	draft	low	character
 Dead Pixie	죽은 픽시	draft	low	item
 Deadlier than Arsenic	비소보다 치명적인	draft	low	spell
 Deadly Channeller Gloves	치명적인 전달자의 장갑	draft	low	item
+Deadly Leap	치명적인 도약	draft	low	feature
 Deadly Orders	치명적인 명령	draft	low	spell
 Deafened	귀먹음	draft	medium	condition
 Death	죽음	draft	medium	other
@@ -2100,6 +2104,7 @@ Elixir of Hill Giant Strength	언덕 거인의 힘 영약	draft	medium	item
 Elixir of Human Versatility	인간의 다재다능 영약	draft	low	item
 Elixir of Peerless Focus	비할 데 없는 집중의 영약	draft	low	item
 Elixir of Poison Resistance	독 저항의 영약	draft	medium	item
+Elixir of See Invisibility	투명체 감지의 영약	draft	medium	item
 Elixir of Silvanus	실바너스의 영약	draft	low	item
 Elixir of The Colossus	거상의 영약	draft	medium	item
 Elixir of The Colossus (condition)	거상의 영약 (상태)	draft	low	condition
@@ -2447,6 +2452,7 @@ Fire Resistance Aura	화염 저항 오라	draft	low	condition
 Fire Shield	화염 방패	draft	medium	spell
 Fire Shield: Chill	화염 방패: 냉기	draft	low	spell
 Fire Shield: Warm	화염 방패: 온기	draft	low	spell
+Fire Wave	화염 파도	draft	low	feature
 Fireball	화염구	draft	high	spell
 Fireball (Cazador)	화염구 (카사도르)	draft	medium	spell
 Firebolt?	화염살?	draft	low	spell
@@ -2558,6 +2564,7 @@ Force Tunnel	역장 터널	draft	low	feature
 Forced Manoeuvre	강제 기동	draft	low	feature
 Forced Retirement	강제 은퇴	draft	low	background goal
 Forced Teleportation	강제 순간이동	draft	low	spell
+Forceful Throw	강력한 던지기	draft	low	feature
 ForceOverhead	ForceOverhead	draft	high	other
 Forcing Responsibility	책임 떠넘기기	draft	low	background goal
 Forest	숲	draft	medium	other
@@ -2851,6 +2858,7 @@ Grease Elemental	기름칠 정령	draft	low	creature
 Grease Mephit	기름 메핏	draft	low	creature
 Grease Vent	기름칠 환기구	draft	low	surface
 Greaseball	기름덩이	draft	low	creature
+Greasy Discharge	기름 방출	draft	low	feature
 Great Helm of Legends	전설의 대투구	draft	low	feature
 Great Weapon Fighting	대형 무기 전투	draft	medium	feature
 Great Weapon Master	대형 무기의 달인	draft	low	family base (align)
@@ -3343,6 +3351,7 @@ Improved Warding Flare	향상된 수호의 섬광	draft	low	feature
 Improved Wild Strike	향상된 야생의 일격	draft	low	feature
 Improvised Melee Weapon	임기응변 근접 무기	draft	low	feature
 improvised weapon	즉석 무기	draft	medium	rule
+Impulse Blast	충격 폭발	draft	low	feature
 In Her Footsteps	그녀의 발자취를 따라	draft	low	inspiration
 In Need of a Hero	영웅이 필요할 때	draft	low	inspiration
 In Surgery	수술 중	draft	low	condition
@@ -3367,6 +3376,7 @@ Incubating	부화 중	draft	low	condition
 Incubus	인큐버스	draft	high	race
 Incubus Charm	인큐버스의 매혹	draft	low	feature
 Incubus Charmed	인큐버스 매혹	draft	low	condition
+Indefinite duration	무기한 지속	draft	low	rule
 Indomitable	불굴	draft	medium	feature
 Indra	인드라	draft	low	character
 Induced Rage	유도된 격노	draft	low	condition
@@ -3472,6 +3482,7 @@ Iron Consul of Bane	베인의 강철 집정관	draft	medium	character
 Iron Flask	강철 플라스크	draft	low	item
 Iron Mind	강철 정신	draft	low	feature
 Iron Throne	강철 왕좌	draft	low	location
+Ironbound Pursuit	강철 결속 추격	draft	low	feature
 Ironfinger	아이언핑거	draft	low	character
 Ironhand gnomes	강철손 노움	draft	low	other
 Ironvine Shield	철덩굴 방패	draft	low	item
@@ -4112,6 +4123,7 @@ Mephistopheles Tiefling	메피스토펠레스 티플링	draft	high	race
 Mephistopheles tieflings	메피스토펠레스 티플링	draft	medium	race
 Mephit	메핏	draft	medium	creature
 merchant	상인	draft	medium	other
+Merciless Crush	무자비한 분쇄	draft	low	feature
 Mergrass	인어풀	draft	low	item
 Merim	메림	draft	low	character
 Merregon	메레곤	draft	medium	creature
@@ -5006,6 +5018,7 @@ Putting the Past to Rest	과거를 잠재우다	draft	low	feature
 Putting the Pen to Paper	펜을 종이에 대다	draft	low	feature
 Pyramid Scheme	피라미드 사기	draft	low	feature
 Pyroquickness Hat	화염신속 모자	draft	low	item
+Quake	지진	draft	low	feature
 Quarterstaff	육척봉	draft	high	item
 Quarterstaves	육척봉	draft	low	item
 Quasit	쿼짓	draft	medium	creature
@@ -5191,6 +5204,7 @@ Remarkable Athlete	뛰어난 운동선수	draft	low	family base (align)
 Remarkable Athlete: Jump	뛰어난 운동선수: 도약	draft	low	feature
 Remarkable Athlete: Proficiency	뛰어난 운동선수: 숙련	draft	low	feature
 Remedial Potion	치료 물약	draft	low	item
+Remedial Rhymes	치유의 운율	draft	low	feature
 Remira	레미라	draft	low	character
 Remove Curse	저주 해제	draft	medium	spell
 RemoveOnLongRest	RemoveOnLongRest	draft	high	other
@@ -5207,6 +5221,7 @@ replace current	현재 효과를 대체	draft	low	rule
 Replacement Spell	주문 교체	draft	low	rule
 Replacement Spell Feature	주문 교체 특성	draft	low	feature
 Reporting for Duty	임무 보고	draft	low	feature
+Reprimand	질책	draft	low	feature
 Repulsion Mine	척력 지뢰	draft	low	item
 Repulsor	반발	draft	low	feature
 reputation	평판	draft	low	rule
@@ -5435,6 +5450,7 @@ Scale Mail of the Ancients	선조의 미늘 갑옷	draft	low	item
 Scale Mail of the Crown	왕관의 미늘 갑옷	draft	low	item
 Scale Mail of Vengeance	복수의 미늘 갑옷	draft	low	item
 Scaled Scions of Abeir	아비어의 비늘 달린 후예	draft	low	other
+Scar of the Sirocco	시로코의 상흔	draft	low	feature
 Scarab of Protection	보호의 스카라베	draft	low	item
 Scare	겁주기	draft	low	spell
 Scared Boar	겁먹은 멧돼지	draft	low	character
@@ -5783,6 +5799,7 @@ Shadow-Whiskers	그림자 수염	draft	low	character
 Shadowdark Ale	섀도다크 에일	draft	low	item
 Shadowfell	섀도펠	draft	medium	location
 Shadowheart	섀도하트	draft	high	character
+Shadowjaw Bite	그림자턱 물기	draft	low	feature
 Shadowroot Sac	그림자뿌리 주머니	draft	low	item
 shadows	그림자	draft	medium	creature
 Shadowslip	그림자 미끄러짐	draft	low	condition
@@ -6758,6 +6775,7 @@ Tools of the Trade	직업 도구	draft	low	feature
 tooltip	툴팁	draft	medium	rule
 Top of the Ladder	사다리의 꼭대기	draft	low	inspiration
 Topaz	토파즈	draft	medium	character
+Topple	넘어뜨리기	draft	medium	feature
 Topple the Big Folk	큰 놈 쓰러뜨리기	draft	low	feature
 Torch	횃불	draft	high	item
 Torch of Revocation	철회의 횃불	draft	low	item
@@ -6800,6 +6818,7 @@ Transmutation School	변환술 학파	draft	medium	subclass
 Transmutation spells	변환술 주문	draft	medium	rule
 Transmuter's Stone	변환술사의 돌	draft	low	feature
 Transmuter's Stone (Constitution)	변환술사의 돌 (건강)	draft	low	feature
+Transmuter's Stone (Darkvision)	변환술사의 돌 (암시야)	draft	low	item
 Transmuter's Stone: Acid Resistance	변환술사의 돌: 산성 저항	draft	medium	feature
 Transmuter's Stone: Cold Resistance	변환술사의 돌: 냉기 저항	draft	medium	feature
 Transmuter's Stone: Constitution	변환술사의 돌: 건강	draft	medium	feature
@@ -6822,6 +6841,7 @@ Treasure Table	보물 표	draft	low	rule
 Treefather's Sorrow	나무 아버지의 슬픔	draft	low	inspiration
 Trembling Legs	떨리는 다리	draft	low	condition
 Trepan	천공기	draft	low	item
+Trephination	천두술	draft	low	feature
 Tressym	트레심	draft	high	creature
 Tressym Collar	트레심 목걸이	draft	low	item
 Tribunal Ghost	재판소 유령	draft	low	creature
@@ -6848,6 +6868,7 @@ True Soul	참된 영혼	draft	high	feature
 True Strike	정밀 타격	draft	medium	spell
 True Strike (condition)	정밀 타격 (상태)	draft	medium	condition
 True Strike Riposte	정밀 타격 반격	draft	low	feature; align with True Strike
+Trumpet of Blasting	폭음의 나팔	draft	low	feature
 Trust and a Little Pixie Dust	믿음과 약간의 픽시 가루	draft	low	feature
 Trusting Your Instincts	직감을 믿어라	draft	low	inspiration
 Truth Shines Through	진실은 빛난다	draft	low	inspiration
@@ -7100,6 +7121,7 @@ Voice of the Circle	회합의 목소리	draft	low	feature
 Void	공허	draft	low	rule
 Void Bulb	공허 구근	draft	low	item
 Volatile Blood	불안정한 피	draft	low	condition
+Volatile Cluster	불안정한 군집	draft	low	feature
 Volatile Shield	불안정한 방패	draft	low	condition
 Volley	일제 사격	draft	medium	feature
 Volo	볼로	draft	medium	character
@@ -7181,6 +7203,7 @@ Water Queen	물의 여왕	draft	low	character
 Water Queen's House	물의 여왕의 집	draft	low	location
 Water surface	물 지면 효과	draft	medium	rule
 Water Whip	물 채찍	draft	low	spell
+Water Whip: Knock Prone	물 채찍: 넘어뜨리기	draft	low	feature
 Waterdeep	워터딥	draft	high	location
 Waukeen's Rest	워킨의 쉼터	draft	low	location
 Wavemother's Robe	파도어머니의 로브	draft	low	item
