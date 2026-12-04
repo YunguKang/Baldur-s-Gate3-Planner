@@ -86,15 +86,6 @@ wiki_categories:
 | [근력](../core-rules/abilities/strength.md) [운동](../core-rules/skills/athletics.md) | [민첩](../core-rules/abilities/dexterity.md) [곡예](../core-rules/skills/acrobatics.md) <br>[손재주](../core-rules/skills/sleight-of-hand.md) <br>[은신](../core-rules/skills/stealth.md) | [건강](../core-rules/abilities/constitution.md) 없음 | [지능](../core-rules/abilities/intelligence.md) [비전](../core-rules/skills/arcana.md) <br>[역사](../core-rules/skills/history.md) <br>[조사](../core-rules/skills/investigation.md) <br>[자연](../core-rules/skills/nature.md) <br>[종교](../core-rules/skills/religion.md) | [지혜](../core-rules/abilities/wisdom.md) [동물 조련](../core-rules/skills/animal-handling.md) <br>[통찰](../core-rules/skills/insight.md) <br>[의학](../core-rules/skills/medicine.md) <br>[포착](../core-rules/skills/perception.md) <br>[생존](../core-rules/skills/survival.md) | [매력](../core-rules/abilities/charisma.md) [기만](../core-rules/skills/deception.md) <br>[협박](../core-rules/skills/intimidation.md) <br>[공연](../core-rules/skills/performance.md) <br>[설득](../core-rules/skills/persuasion.md) |
 |---|---|---|---|---|---|
 
-| 능력치 | 기술 |
-|---|---|
-| **[매력](../core-rules/abilities/charisma.md)** | • [기만](../core-rules/skills/deception.md)<br>• [협박](../core-rules/skills/intimidation.md)<br>• [공연](../core-rules/skills/performance.md)<br>• [설득](../core-rules/skills/persuasion.md) |
-| **[건강](../core-rules/abilities/constitution.md)** | • 없음 |
-| **[민첩](../core-rules/abilities/dexterity.md)** | • [곡예](../core-rules/skills/acrobatics.md)<br>• [손재주](../core-rules/skills/sleight-of-hand.md)<br>• [은신](../core-rules/skills/stealth.md) |
-| **[지능](../core-rules/abilities/intelligence.md)** | • [비전](../core-rules/skills/arcana.md)<br>• [역사](../core-rules/skills/history.md)<br>• [조사](../core-rules/skills/investigation.md)<br>• [자연](../core-rules/skills/nature.md)<br>• [종교](../core-rules/skills/religion.md) |
-| **[근력](../core-rules/abilities/strength.md)** | • [운동](../core-rules/skills/athletics.md) |
-| **[지혜](../core-rules/abilities/wisdom.md)** | • [동물 조련](../core-rules/skills/animal-handling.md)<br>• [통찰](../core-rules/skills/insight.md)<br>• [의학](../core-rules/skills/medicine.md)<br>• [포착](../core-rules/skills/perception.md)<br>• [생존](../core-rules/skills/survival.md) |
-
 ## 외모
 
 사용자 지정 오리진과 어둠의 충동 오리진은 외모를 꾸밀 수 있다. 사용자 지정, 어둠의 충동, [용병](../core-rules/hirelings.md)은 야영지에서 [마법 거울](../world/magic-mirror.md)을 사용해 외모와 캐릭터 이름을 바꿀 수 있다.

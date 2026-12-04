@@ -62,15 +62,6 @@ wiki_categories:
 | [근력](abilities/strength.md) [운동](skills/athletics.md) | [민첩](abilities/dexterity.md) [곡예](skills/acrobatics.md) <br>[손재주](skills/sleight-of-hand.md) <br>[은신](skills/stealth.md) | [건강](abilities/constitution.md) 없음 | [지능](abilities/intelligence.md) [비전](skills/arcana.md) <br>[역사](skills/history.md) <br>[조사](skills/investigation.md) <br>[자연](skills/nature.md) <br>[종교](skills/religion.md) | [지혜](abilities/wisdom.md) [동물 조련](skills/animal-handling.md) <br>[통찰](skills/insight.md) <br>[의학](skills/medicine.md) <br>[포착](skills/perception.md) <br>[생존](skills/survival.md) | [매력](abilities/charisma.md) [기만](skills/deception.md) <br>[협박](skills/intimidation.md) <br>[공연](skills/performance.md) <br>[설득](skills/persuasion.md) |
 |---|---|---|---|---|---|
 
-| 능력치 | 기술 |
-|---|---|
-| **[매력](abilities/charisma.md)** | • [기만](skills/deception.md)<br>• [협박](skills/intimidation.md)<br>• [공연](skills/performance.md)<br>• [설득](skills/persuasion.md) |
-| **[건강](abilities/constitution.md)** | • 없음 |
-| **[민첩](abilities/dexterity.md)** | • [곡예](skills/acrobatics.md)<br>• [손재주](skills/sleight-of-hand.md)<br>• [은신](skills/stealth.md) |
-| **[지능](abilities/intelligence.md)** | • [비전](skills/arcana.md)<br>• [역사](skills/history.md)<br>• [조사](skills/investigation.md)<br>• [자연](skills/nature.md)<br>• [종교](skills/religion.md) |
-| **[근력](abilities/strength.md)** | • [운동](skills/athletics.md) |
-| **[지혜](abilities/wisdom.md)** | • [동물 조련](skills/animal-handling.md)<br>• [통찰](skills/insight.md)<br>• [의학](skills/medicine.md)<br>• [포착](skills/perception.md)<br>• [생존](skills/survival.md) |
-
 사용자 지정 캐릭터는 캐릭터 생성 때 고른 [출신](https://bg3.wiki/wiki/Backgrounds)에 따라 기술 두 개에 숙련을 얻으며, [오리진](https://bg3.wiki/wiki/Origins) 캐릭터는 출신이 미리 정해져 있다. 모든 캐릭터는 [클래스](https://bg3.wiki/wiki/Classes)에 따라 정해진 기술 목록에서 숙련을 가질 기술을 2개 더 고를 수 있다([바드](https://bg3.wiki/wiki/Bard)와 [레인저](https://bg3.wiki/wiki/Ranger)는 3개, [로그](https://bg3.wiki/wiki/Rogue)는 4개를 고른다).
 
 또한 일부 [종족](https://bg3.wiki/wiki/Races), 하위 클래스, [재주](https://bg3.wiki/wiki/Feats)도 특정 기술에 숙련을 부여한다. [바드](https://bg3.wiki/wiki/Bard)는 레벨 2에 클래스 특성 [다재다능](https://bg3.wiki/wiki/Jack_of_All_Trades)을 얻어, 숙련되지 *않은* 기술을 사용하는 능력 판정에 숙련 보너스의 절반(내림)을 더할 수 있다.
