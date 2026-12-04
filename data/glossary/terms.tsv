@@ -1569,6 +1569,7 @@ Dark Lady's Reckoning	어둠의 여인의 심판	draft	low	condition
 Dark Machinations	어둠의 책략	draft	low	feature
 Dark Maiden	어둠의 처녀	draft	low	character
 Dark One's Blessing	어둠의 존재의 축복	draft	low	feature
+Dark One's Blessing (condition)	어둠의 존재의 축복 (상태)	draft	low	condition
 Dark One's Own Luck	어둠의 존재의 행운	draft	medium	feature
 Dark Tendrils	어둠의 촉수	draft	low	feature
 Dark Urge	어둠의 충동	draft	medium	official name of the origin character
@@ -3763,6 +3764,7 @@ Life Drain (Dark Justiciar)	생명력 흡수 (어둠의 심판관)	draft	medium	
 Life Essence	생명 정수	draft	low	condition
 Life of the Party	파티의 생명	draft	low	feature
 Life Stealing Critical	생명력 강탈 치명타	draft	low	feature
+Lifecharger	생명 충전기	draft	low	feature
 Lifedrinker	생명 흡수자	draft	low	feature
 Light	가벼움 [무기 속성] | 빛 [소마법 Light]	draft	medium	homonym
 Light (condition)	빛 (상태)	draft	low	condition
@@ -5356,6 +5358,7 @@ Ruthless Craftsmanship	무자비한 장인 정신	draft	low	feature
 Ryland	라일런드	draft	low	character
 Sa'varsh Kethk	사바쉬 케스크	draft	low	character
 Sabotage	파괴 공작	draft	low	other
+Sabre-Tooth Tiger	검치호	draft	medium	creature
 Sabre-Toothed Tiger	검치호	draft	medium	creature
 Sacred Defiance Aura	신성한 저항의 오라	draft	low	feature
 Sacred Flame	신성한 불길	draft	medium	spell
@@ -5946,6 +5949,7 @@ Skittle	스키틀	draft	low	character
 Skoan	스코안	draft	low	character
 Skullduggery Attack	속임수 공격	draft	low	feature
 Skybreaker	하늘파괴자	draft	low	item
+Slabjaw Determination	슬래브조의 결의	draft	low	feature
 Slack-Skinned Head	피부가 늘어진 머리	draft	low	character
 Slam	후려치기	draft	low	action
 Slam (Zombie)	후려치기 (좀비)	draft	low	feature
@@ -6531,6 +6535,7 @@ Temporary	Temporary	draft	low	other
 Temporary bonuses	임시 보너스	draft	low	rule
 Temporary Companions	임시 동료	draft	low	character
 temporary hit points	임시 생명력	draft	medium	rule
+Temporary Hit Points (Drunken Cloth)	임시 생명력 (취권의 옷)	draft	low	condition
 Tempus	템퍼스	draft	medium	character
 Tenacity	끈기	draft	low	feature
 Tender Henk	관리인 헹크	draft	low	character
@@ -6568,6 +6573,7 @@ The Blood of Lathander	라센더의 피	draft	high	item
 The Blushing Mermaid	얼굴 붉힌 인어	draft	low	location
 The Blushing Mermaid Basement	수줍은 인어 지하실	draft	low	location
 The Closed Fist of Bane	베인의 움켜쥔 주먹	draft	low	spell
+The Comeback	재기	draft	low	feature
 The Counting House	회계소	draft	low	location
 The Dark Urge	어둠의 충동	draft	medium	character; align with Dark Urge
 The Dead Shot	명사수	draft	low	item
