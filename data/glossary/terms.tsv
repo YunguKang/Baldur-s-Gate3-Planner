@@ -752,7 +752,6 @@ Blinding Smite	실명의 강타	draft	medium	spell
 Blinding Swarm	실명의 무리	draft	low	feature
 Blindness	실명	draft	medium	spell
 Blindness (condition)	실명 (상태)	draft	low	condition
-Blinds	실명	draft	medium	align plural
 Blindsight	맹안시	draft	low	feature
 Blink	점멸	draft	medium	spell
 Blinked to the Ethereal Plane	에테르계로 점멸함	draft	low	condition
@@ -6986,7 +6985,6 @@ Us	어스	draft	medium	character
 Use an Object	물체 사용	draft	low	rule
 Use Inspiration	고양감 사용	draft	low	rule
 Used by creatures	사용하는 크리처	draft	medium	rule
-Uses	어스	draft	medium	align plural
 Using the Proper Means	올바른 수단 사용하기	draft	low	inspiration
 utility spells	유틸리티 주문	draft	low	rule
 Vagga	바가	draft	low	character

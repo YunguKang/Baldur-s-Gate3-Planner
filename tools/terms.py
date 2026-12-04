@@ -225,6 +225,8 @@ def align(apply: bool):
         for sing in {re.sub(r"(?<=\w)s$", "", k), re.sub(r"(?<=\w)es$", "", k),
                      k.replace("dice", "die")}:
             sr = g.get(sing)
+            if len(sing) < 4:  # "us" -> "uses", "blind" verbs etc. are not plurals
+                continue
             if sing != k and sr and sr["ko"] and "|" not in sr["ko"] and "|" not in r["ko"] \
                     and sr["ko"] != r["ko"] and r.get("status") != "verified":
                 pairs.append((r["ko"], sr["ko"]))
