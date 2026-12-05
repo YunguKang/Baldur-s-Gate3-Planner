@@ -46,7 +46,7 @@ UID
 
 [상태 그룹](../core-rules/status-groups.md): [SG_Blinded](technical/blinded-status-group.md), [SG_Condition](technical/sg-condition.md)
 
-[추가 속성](../core-rules/conditions.md): [실명](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
+[추가 속성](../core-rules/conditions.md): [Blind](technical/status-properties-blind.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## 비고
 

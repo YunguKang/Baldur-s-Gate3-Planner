@@ -43,7 +43,7 @@ UID
 
 [지속 시간 감소](../core-rules/conditions.md): 턴 시작 시
 
-[추가 속성](../core-rules/conditions.md): [연소](technical/status-properties-burning.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
+[추가 속성](../core-rules/conditions.md): [Burning](technical/status-properties-burning.md), [DisableOverhead](technical/status-properties-disableoverhead.md), [IgnoreResting](technical/status-properties-ignoreresting.md), [InitiateCombat](technical/status-properties-initiatecombat.md)
 
 ## 비고
 
