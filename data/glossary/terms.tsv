@@ -425,6 +425,7 @@ Aspect of the Beast	야수의 형상	draft	low	feature
 Aspect of the Beast: Bear	야수의 형상: 곰	draft	low	feature
 Aspect of the Beast: Chimpanzee	야수의 형상: 침팬지	draft	low	feature
 Aspect of the Beast: Eagle	야수의 형상: 독수리	draft	low	feature
+Aspect of the Beast: Honey Badger	야수의 형상: 벌꿀오소리	draft	medium	feature
 Aspect of the Beast: Tiger	야수의 형상: 호랑이	draft	low	feature
 Aspect of the Elk	엘크의 상	draft	low	condition
 Aspect of the Elk Aura	엘크의 상 오라	draft	low	condition
@@ -1231,6 +1232,7 @@ Coated in Serpent Venom Toxin	뱀 독 독소 도포	draft	low	condition
 Coated in Toxin	독소 도포	draft	low	condition
 Coated in Wizardsbane Oil	마법사의 파멸 기름 도포	draft	low	condition
 Coated in Wyvern Toxin	와이번 독소 도포	draft	low	condition
+coating	도포제	draft	low	item
 coatings	도포제	draft	low	item
 Cocoon	고치	draft	low	feature
 Cocooned	고치에 갇힘	draft	low	condition
@@ -1348,7 +1350,9 @@ Consumed Shadow Weave	흡수한 그림자 위브	draft	low	feature
 Contagion	전염	draft	medium	spell
 Contagion Poisoned	전염 중독	draft	low	family base (align)
 Contagion Poisoned: Stage 1	전염 중독: 1단계	draft	medium	condition
+Contagion Poisoned: Stage 1 (Flesh Rot)	전염 중독: 1단계 (살점 부패)	draft	low	condition
 Contagion Poisoned: Stage 2	전염 중독: 2단계	draft	medium	condition
+Contagion Poisoned: Stage 2 (Slimy Doom)	전염 중독: 2단계 (끈적이는 파멸)	draft	low	condition
 Contagion Poisoned: Stage 3	전염 중독: 3단계	draft	low	condition
 Contagion: Blinding Sickness	전염: 실명병	draft	low	spell
 Contagion: Filth Fever	전염: 오물열	draft	low	spell
@@ -1485,6 +1489,7 @@ Cunning Action: Hide	교활한 행동: 숨기	draft	medium	feature
 Cunning Code Crackers	교활한 암호 해독가	draft	low	feature
 Cunning Combo	교활한 연계	draft	low	feature
 Cup of Endless Water	끝없는 물의 잔	draft	low	item
+Cup of Oil	기름 컵	draft	low	item
 Cup of Water	물 한 컵	draft	low	item
 Curative Antidote	치료용 해독제	draft	low	condition
 Curdled Liver	응고된 간	draft	low	condition
@@ -1875,6 +1880,7 @@ Divine Strike: Thunder	신성한 일격: 천둥	draft	low	feature
 Divine Strike: Weapon	신성한 일격: 무기	draft	low	feature
 Diving Strike	급강하 타격	draft	low	feature
 Divinity Undone	무너진 신성	draft	low	inspiration
+Djinn	진니	draft	low	creature
 Djinni	진니	draft	low	character
 Djinni Ring	진니 반지	draft	low	item
 Djinni Scimitar	진니 시미터	draft	low	item
@@ -2182,6 +2188,7 @@ Enlarge (duergar)	확대 (두에르가)	draft	low	spell
 Enlarge/Reduce	확대/축소	draft	medium	spell
 Enlarged	확대	draft	medium	condition
 Enlarged (duergar)	확대 (두에르가)	draft	medium	condition
+Enlarged (Size Instability)	확대 (크기 불안정)	draft	low	condition
 Enlisted Avian	입대한 새	draft	low	feature
 Enrage	분노	draft	low	feature
 Enraged	격분	draft	low	condition
@@ -2212,6 +2219,7 @@ entity	개체	draft	medium	rule
 Entombed Scribe	매장된 필경사	draft	low	creature
 Entombed Warrior	매장된 전사	draft	low	creature
 Entropic Ward	엔트로피 보호막	draft	low	feature
+Envenom	독 주입	draft	low	feature
 Enver Gortash	엔버 고타쉬	draft	medium	character
 Environment	환경	draft	low	other
 Environmental Object	환경 오브젝트	draft	low	rule
@@ -2585,6 +2593,7 @@ Fonmara	폰마라	draft	low	character
 Font of Inspiration	고양감의 샘	draft	medium	feature
 Food	음식	draft	medium	item
 Food for the Soul	영혼의 양식	draft	low	inspiration
+Footnotes and references	각주 및 참고 자료	draft	low	rule
 Footwear	신발	draft	medium	item
 For Once, a Warm Meal	모처럼 따뜻한 식사	draft	low	feature
 Forbidden Knowledge	금지된 지식	draft	medium	feature
@@ -3258,6 +3267,7 @@ Hoots Hooligan	후츠 훌리건	draft	low	character
 Hoots' Hooch	후츠의 밀주	draft	low	family base (align)
 Hoots' Hooch: Beast Tongue	후츠의 밀주: 야수의 언어	draft	low	condition
 Hoots' Hooch: Blackout	후츠의 밀주: 필름 끊김	draft	low	condition
+Hoots' Hooch: Size Instability	후츠의 밀주: 크기 불안정	draft	low	condition
 Hoots' Hooch: Stoned	후츠의 밀주: 몽롱함	draft	low	condition
 Hoots'' Hooch	후츠의 밀주	draft	low	family base (align)
 Hoots'' Hooch: Beast Tongue	후츠의 밀주: 야수의 언어	draft	medium	condition
@@ -3426,6 +3436,7 @@ Infectious Bite (Wolf Companion)	감염성 물기 (늑대 동료)	draft	low	spel
 Infectious Greed	전염성 탐욕	draft	low	spell
 Infectious Madness	전염성 광기	draft	low	feature
 Infernal Burning	지옥의 연소	draft	low	condition
+Infernal Dagger	지옥의 단검	draft	low	feature
 Infernal Fury	지옥의 분노	draft	medium	condition
 Infernal Iron	지옥불 강철	draft	low	item
 Infernal Legacy	지옥의 유산	draft	medium	feature
@@ -3455,6 +3466,7 @@ Inhumane Trials	비인도적 시험	draft	low	feature
 InitiateCombat	InitiateCombat	draft	high	other
 initiative	우선권	draft	high	rule
 Initiative Roll	우선권 굴림	draft	medium	rule
+Inject Nostrum	비약 주사	draft	low	feature
 Inkblot	먹물 얼룩	draft	low	spell
 Innate Invisibility	선천적 투명	draft	low	feature
 Inner Sanctum	내부 성소	draft	low	location
@@ -3509,6 +3521,7 @@ Invisible	투명	draft	medium	condition
 Invisible (Misty Escape)	투명 (안개 탈출)	draft	low	condition
 Invisible (status group)	투명 (상태 그룹)	draft	medium	rule
 Invisible Passage	투명 통과	draft	low	feature
+Invisible Weapon	투명 무기	draft	low	condition
 Invisible Weapon (condition)	투명 무기 (상태)	draft	low	condition
 Invocation	영창	draft	medium	feature
 Invocation of Eternal Debt	영원한 빚의 영창	draft	low	spell
@@ -4354,6 +4367,7 @@ Muddy Claws	진흙투성이 발톱	draft	low	spell
 Mugwort	쑥	draft	low	item
 Multiattack	다중 공격	draft	medium	feature
 Multiattack (Cloaker)	다중 공격 (클로커)	draft	low	spell
+Multiattack (Ettercap)	다중 공격 (에터캡)	draft	medium	feature
 Multiattack (Flind)	다중 공격 (플린드)	draft	low	spell
 Multiattack (Steel Watcher Titan)	다중 공격 (강철 감시자 타이탄)	draft	low	spell
 Multiattack Defence	다중 공격 방어	draft	low	feature
@@ -5235,6 +5249,7 @@ Reduce	축소	draft	medium	spell
 Reduce (duergar)	축소 (두에르가)	draft	low	spell
 Reduced	축소	draft	medium	condition
 Reduced (Duergar)	축소 (두에르가)	draft	medium	condition
+Reduced (Size Instability)	축소 (크기 불안정)	draft	low	condition
 Redvein Savagery	붉은 핏줄의 야만	draft	low	feature
 Reeling	비틀거림	draft	low	condition
 Refectory	식당	draft	low	location
@@ -5331,6 +5346,7 @@ Reuniting Friends	친구들의 재회	draft	low	background goal
 Revealed	드러남	draft	low	condition
 Revenant's Ire	망령의 분노	draft	low	feature
 Reverberation	반향	draft	low	condition
+Reverse Rain Cloak	거꾸로 내리는 비의 망토	draft	low	item
 Revitalising Gore	활력을 되찾는 유혈	draft	low	condition
 Revitalising Strike	활력의 일격	draft	low	feature
 Revivify	소생	draft	medium	spell
@@ -5423,7 +5439,17 @@ Roots of the Grove	숲의 뿌리	draft	low	inspiration
 Rossina	로시나	draft	low	character
 Rosymorn Monastery	로지몬 수도원	draft	medium	location
 Rosymorn Monastery Trail	로지몬 수도원 길	draft	medium	location
+Rotten Banana	썩은 바나나	draft	medium	item
+Rotten Beregost Blue Wedge	썩은 베레고스트 블루 조각	draft	low	item
+Rotten Beregost Blue Wheel	썩은 베레고스트 블루 덩어리	draft	low	item
+Rotten Carrot	썩은 당근	draft	medium	item
+Rotten Chicken Eggs	썩은 달걀	draft	low	item
+Rotten Durinbold Cheese Wedge	썩은 듀린볼드 치즈 조각	draft	low	item
+Rotten Lemon	썩은 레몬	draft	medium	item
 Rotten Reflux	부패 역류증	draft	low	condition
+Rotten Tomato	썩은 토마토	draft	medium	item
+Rotten Waterdhavian Cheese Wedge	썩은 워터딥 치즈 조각	draft	low	item
+Rotten Waterdhavian Cheese Wheel	썩은 워터딥 치즈 덩어리	draft	low	item
 Rotting	부패	draft	low	condition
 Rotting Fist	부패의 주먹	draft	low	action
 Rotting Regurgitation	부패 역류	draft	low	feature
@@ -5775,6 +5801,7 @@ SG DropForNonMutingDialog	SG DropForNonMutingDialog	draft	low	other
 SG Helpable Condition	SG Helpable Condition	draft	low	other
 SG Helpable Condition (page title)	SG Helpable Condition 상태 그룹	draft	low	rule
 SG Light	SG Light	draft	low	other
+SG Light (title)	SG Light 상태 그룹	draft	low	condition
 SG Rage	SG Rage	draft	low	other
 SG RemoveOnRespec	SG RemoveOnRespec	draft	low	other
 SG Sleeping	SG Sleeping	draft	low	other
@@ -6042,6 +6069,7 @@ Sister Yannis	야니스 수녀	draft	low	character
 Situational actions	상황 행동	draft	low	rule
 Size	크기	draft	medium	rule
 size category	크기 등급	draft	medium	rule
+Size Instability	크기 불안정	draft	low	condition
 Sizzling Cataclysm	지글거리는 대재앙	draft	low	spell
 Skald's Song	스칼드의 노래	draft	low	inspiration
 Skeletal involucre	해골 포낭	draft	low	creature
@@ -6086,6 +6114,7 @@ Sleet Storm	진눈깨비 폭풍	draft	medium	spell
 Sleight of Hand	손재주	draft	high	skill
 Slick Inatra	슬릭 이나트라	draft	low	character
 Slightly Drunk	약간 취함	draft	low	condition
+Slimy Doom	끈적이는 파멸	draft	low	condition; disease
 Slimy Doom: Stunned	끈적이는 파멸: 기절	draft	medium	condition
 Slinging Shoes	투척의 신발	draft	low	item
 Slings	슬링	draft	low	item
@@ -6757,6 +6786,7 @@ The Verge of Shadows	그림자의 경계	draft	low	location
 The Warden	교도소장	draft	low	character
 The Wasting Quiet	쇠약의 정적	draft	low	condition
 The Wasting Quiet (condition)	쇠약의 정적 (상태)	draft	medium	condition
+The Water Caller	물을 부르는 자	draft	low	feature
 The Watersparkers	물불꽃 장화	draft	low	item
 The Wealth of Morality	도덕의 값어치	draft	low	inspiration
 The Whispering Promise	속삭이는 약속	draft	low	item
@@ -6779,6 +6809,7 @@ Third Eye: See Invisibility	제3의 눈: 투명체 감지	draft	low	feature
 Third Mirror Image	세 번째 거울 분신	draft	medium	condition
 third party tools	서드파티 도구	draft	medium	rule
 Thirsty ward	목마른 결계	draft	low	item
+This Won't Hurt A Bit	하나도 안 아플 거야	draft	low	feature
 Thisobald	티소볼드	draft	low	character
 Thisobald Thorm	티소볼드 쏜	draft	low	character
 Thisobald's Brewed-Up Bellyglummer	티소볼드의 양조된 벨리글러머	draft	low	item
@@ -7152,6 +7183,7 @@ Vent	환기구	draft	low	other
 Vents	환기구	draft	low	other
 Ver'yll Wenkiir	베릴 웬키어	draft	low	character
 verbal component	음성 구성요소	draft	medium	rule
+verify	확인 필요	draft	medium	rule
 Verres	베레스	draft	low	creature
 Verres Calamitosus	베레스 칼라미토수스	draft	low	creature
 Verres Major	베레스 마요르	draft	low	creature
@@ -7509,6 +7541,7 @@ Wyvern Toxin (condition)	와이번 독소 (상태)	draft	low	condition
 Xargrim	자그림	draft	low	character
 Xeph	제프	draft	low	character
 Xorn Scales	조른 비늘	draft	low	item
+XP	경험치	draft	high	rule
 Xyanyde	시아나이드	draft	low	item
 Xyanyde's Fire	시아나이드의 불	draft	low	feature
 Yannis	야니스	draft	low	character
