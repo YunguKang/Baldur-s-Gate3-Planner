@@ -1,7 +1,7 @@
 ---
 id: drunken-technique-condition
 title_en: Drunken Technique (condition)
-title_ko: '취권 기알코올 (상태)'
+title_ko: 취권 기술 (상태)
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Drunken_Technique_(condition)
@@ -22,7 +22,7 @@ uids:
 - DRUNKEN_TECHNIQUE
 ---
 
-# 취권 기알코올 (상태) (Drunken Technique (condition))
+# 취권 기술 (상태) (Drunken Technique (condition))
 
 **취권 기술**
 

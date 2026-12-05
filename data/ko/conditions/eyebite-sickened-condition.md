@@ -1,7 +1,7 @@
 ---
 id: eyebite-sickened-condition
 title_en: 'Eyebite: Sickened (condition)'
-title_ko: '눈길 물기: 메스꺼움 (상태)'
+title_ko: '눈길 물기: 구역질 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Eyebite:_Sickened_(condition)
@@ -22,7 +22,7 @@ uids:
 - EYEBITE_SICKENED
 ---
 
-# 눈길 물기: 메스꺼움 (상태) (Eyebite: Sickened (condition))
+# 눈길 물기: 구역질 (상태) (Eyebite: Sickened (condition))
 
 **눈길 물기: 메스꺼움**
 

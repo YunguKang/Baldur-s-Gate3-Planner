@@ -70,7 +70,7 @@ aberration	기괴체	draft	low	race
 Aberration Hunters' Amulet	기형체 사냥꾼의 목걸이	draft	low	item
 aberrations	기괴체	draft	medium	creature
 Abilities	능력치	draft	medium	rule
-Ability	능력	draft	medium	rule
+Ability	능력치	draft	medium	rule
 ability block	능력치 블록	draft	low	rule
 ability check	능력 판정	draft	medium	rule
 Ability Checks	능력 판정	draft	high	rule
@@ -277,6 +277,7 @@ Ambushing	매복	draft	medium	condition
 Ambushing Bite	매복 물기	draft	low	condition
 Amek	아멕	draft	low	character
 Amelyssan	아멜리산	draft	low	character
+Ammunition	탄약	draft	medium	item
 Amnian Dessert Wine	암니안 디저트 포도주	draft	low	item
 Amphol	암폴	draft	low	character
 Amulet of Bhaal	바알의 목걸이	draft	low	item
@@ -751,6 +752,7 @@ Beast Master	야수 조련사	draft	medium	subclass
 Beast Sense	야수 감각	draft	low	spell
 Beast Speech	야수의 말	draft	low	feature
 Beast Tamer	야수 길들이기	draft	low	feature
+Beast's Theme	비스트의 테마	draft	low	feature
 Beastmaster's Chain	야수 조련사의 사슬	draft	low	item
 Beasts	야수	draft	high	other; creature type
 Beckoning Darkness	손짓하는 어둠	draft	low	spell
@@ -1046,6 +1048,7 @@ Boon of the Hag	해그의 은혜	draft	low	item
 Boon of the Raven Queen	레이븐 퀸의 은혜	draft	low	feature
 Boon of the Unstoppable	저지 불가의 은혜	draft	low	action
 BOOOAL	부우알	draft	low	character
+BOOOAL's Arms	부우알의 무기	draft	low	item
 BOOOAL's Benediction	부우알의 은총	draft	low	feature
 BOOOAL's Blessing	부우알의 축복	draft	low	condition
 BOOOAL's Faithful	부우알의 신도	draft	low	condition
@@ -1071,6 +1074,7 @@ Booyahg Piddle	부야그 피들	draft	low	character
 Booze Tub	술통	draft	low	item
 Bored Ox	지루한 황소	draft	low	character
 Boris	보리스	draft	low	character
+Borislav Slavov	보리슬라프 슬라보프	draft	medium	character
 Born Innocent	죄 없이 태어나	draft	low	feature
 Born into Darkness	어둠 속에서 태어남	draft	low	feature
 Bortun	보르툰	draft	low	character
@@ -2015,6 +2019,7 @@ Death Burst (Fire)	죽음의 폭발 (화염)	draft	low	feature
 Death Burst (Ghoul)	죽음의 폭발 (구울)	draft	low	feature
 Death Burst (Mud)	죽음의 폭발 (진흙)	draft	low	feature
 Death Burst: Cold	죽음의 폭발: 냉기	draft	low	feature
+Death Burst: Fire	죽음의 폭발: 화염	draft	low	feature
 Death Domain	죽음 권역	draft	medium	subclass
 Death Drinker	죽음을 마시는 자	draft	low	feature
 Death knight	데스 나이트	draft	low	creature
@@ -2126,7 +2131,7 @@ Devil's Fee	악마의 수수료	draft	low	location
 Devil's Sight	악마의 시야	draft	medium	feature; eldritch invocation
 Devilfoil Mask	악마 저지 가면	draft	low	item
 Devilishly Strong	악마처럼 강함	draft	low	condition
-Devoted Galvanism	헌신적인 고무	draft	low	feature
+Devoted Galvanism	헌신의 전류	draft	low	feature
 Devotee of Mahkloompah	마클룸파의 신봉자	draft	low	character
 Devotee's Mace	신봉자의 철퇴	draft	low	item
 Devour	포식	draft	low	feature
@@ -2169,6 +2174,7 @@ Dig	파기	draft	low	feature
 Dig Deep	깊이 파기	draft	low	feature
 Digestive Juices	소화액	draft	low	condition
 Digestive Sap	소화 수액	draft	low	feature
+Digital Deluxe Edition	디지털 디럭스 에디션	draft	medium	meta
 Dilgar Sneese	딜가 스니즈	draft	low	character
 Dilophosaurus	딜로포사우루스	draft	medium	creature
 Diluted Oil of Sharpness	희석된 예리함의 기름	draft	low	item
@@ -2291,6 +2297,7 @@ Divination Savant	예지술 전문가	draft	low	feature
 Divination School	예지술 학파	draft	medium	subclass
 Divination spells	예지술 주문	draft	medium	rule
 Divine Allegiance	신성한 충성	draft	low	feature
+Divine Divinity	디바인 디비니티	draft	medium	meta
 Divine Eminence	신성한 위엄	draft	low	condition
 Divine Favour	신성한 은총	draft	medium	spell
 Divine Favour (condition)	신성한 은총 (상태)	draft	medium	condition
@@ -2325,7 +2332,10 @@ Divine Strike: Radiant	신성한 일격: 광휘	draft	low	feature
 Divine Strike: Thunder	신성한 일격: 천둥	draft	low	feature
 Divine Strike: Weapon	신성한 일격: 무기	draft	low	feature
 Diving Strike	급강하 타격	draft	low	feature
+Divinity	디비니티	draft	medium	meta
 Divinity Undone	무너진 신성	draft	low	inspiration
+Divinity: Original Sin	디비니티: 오리지널 신	draft	medium	meta
+Divinity: Original Sin 2	디비니티: 오리지널 신 2	draft	medium	meta
 Djinn	진니	draft	low	creature
 Djinni	진니	draft	low	character
 Djinni Ring	진니 반지	draft	low	item
@@ -2440,6 +2450,7 @@ DRS	DRS	draft	low	other; wiki-only abbreviation (Damage Rider Source), keep as i
 Druid	드루이드	draft	high	class
 Druid Grove	드루이드 숲	draft	medium	location
 Druid Leather Armour	드루이드 가죽 갑옷	draft	low	item
+Druid of the Land	땅의 드루이드	draft	low	class
 Druid Quarterstaff	드루이드 육척봉	draft	low	item
 Druid Spell List	드루이드 주문 목록	draft	medium	other
 Druidcraft	드루이드술	draft	low	spell
@@ -2450,6 +2461,7 @@ Drunk	취함	draft	low	condition
 Drunk (condition)	취함 (상태)	draft	low	condition
 Drunk (Drunken Master)	취함 (취권의 길)	draft	low	condition
 Drunk set	취함 세트	draft	low	item
+Drunk with Dwarven Mirth	드워프의 흥에 취해	draft	low	feature
 Drunk-Purple Torch	취한 보랏빛 횃불	draft	low	item
 Drunkard's Luck	주정뱅이의 행운	draft	low	feature
 Drunken Cloth	취권의 옷	draft	low	item
@@ -4546,6 +4558,7 @@ Killing Spree	연쇄 살육	draft	low	background goal
 King's Knife	왕의 칼	draft	low	item
 Kira the Cat	고양이 키라	draft	low	character
 Kirgrath	커그라스	draft	low	character
+Kirill Pokrovsky	키릴 포크롭스키	draft	medium	character
 Kirz	커즈	draft	low	character
 Kith	키스	draft	low	character
 Kith'rak Voss	키스락 보스	draft	medium	character
@@ -4701,8 +4714,8 @@ Legendary Action: Blinding Ambush	전설적 행동: 눈부신 매복	draft	low	f
 Legendary Action: Blinding Ambush (condition)	전설적 행동: 눈부신 매복 (상태)	draft	low	condition
 Legendary Action: Call Consort	전설적 행동: 배우자 소환	draft	low	feature
 Legendary Action: Call Consort (condition)	전설적 행동: 배우자 소환 (상태)	draft	low	condition
-Legendary Action: Devoted Galvanism	전설적 행동: 헌신적인 고무	draft	low	feature
-Legendary Action: Devoted Galvanism (condition)	전설적 행동: 헌신적인 고무 (상태)	draft	low	condition
+Legendary Action: Devoted Galvanism	전설적 행동: 헌신의 전류	draft	low	feature
+Legendary Action: Devoted Galvanism (condition)	전설적 행동: 헌신의 전류 (상태)	draft	low	condition
 Legendary Action: Draconic Fury	전설적 행동: 용의 분노	draft	low	spell
 Legendary Action: Draconic Wrath	전설적 행동: 용의 진노	draft	low	condition (Wrath=진노, distinct from Fury=분노)
 Legendary Action: Fanatic Retaliation	전설적 행동: 광신도의 응징	draft	medium	feature
@@ -5919,6 +5932,7 @@ Owlbear	아울베어	draft	high	creature
 Owlbear Cave	아울베어 동굴	draft	medium	location
 Owlbear Cub	아울베어 새끼	draft	medium	character
 Owlbear Egg	아울베어 알	draft	medium	item
+Owlbear from the top ropes tactic	탑 로프 아울베어 전술	draft	low	rule
 Owlbear Mate	아울베어 짝	draft	low	feature
 Owlbear Nest	아울베어 둥지	draft	medium	location
 Owlbear Wild Shape	아울베어 야생 변신	draft	low	feature
@@ -7823,6 +7837,7 @@ spell save DC	주문 내성 난이도	draft	medium	rule
 Spell scroll	주문 두루마리	draft	medium	Scroll family
 spell slot	주문 슬롯	draft	high	rule
 Spell Slot Level	주문 슬롯 레벨	draft	medium	rule
+Spell slot resources	주문 슬롯 자원	draft	low	rule
 Spell Slots	주문 슬롯	draft	high	rule
 Spell Sniper	주문 저격수	draft	medium	feat
 spellbook	주문책	draft	medium	rule
@@ -8432,6 +8447,7 @@ The Phases Unfold	펼쳐지는 달의 위상	draft	low	inspiration
 The Pointy Hat	뾰족 모자	draft	low	item
 The Price of Ink	잉크의 값	draft	low	inspiration
 The Professor	교수	draft	low	character
+The Queen's High Seas	여왕의 드넓은 바다	draft	low	feature
 The Real Sparky Sparkswall	진짜 스파키 스파크스월	draft	low	item
 the Realms	렐름	draft	low	location
 The Red Knight's Final Strategem	붉은 기사의 마지막 전략	draft	low	item
@@ -9237,6 +9253,7 @@ Wild Shape Charges	야생 변신 충전	draft	low	rule
 Wild Shape Dilophosaurus	야생 변신 딜로포사우루스	draft	low	feature
 Wild Shape Improvement	야생 변신 향상	draft	low	feature
 Wild Shape Owlbear	야생 변신 아울베어	draft	low	feature
+Wild Shape table (Druid)	야생 변신 표 (드루이드)	draft	low	rule
 Wild Shape: Air Myrmidon	야생 변신: 공기 미르미돈	draft	low	condition
 Wild Shape: Air Myrmidon (condition)	야생 변신: 공기 미르미돈 (상태)	draft	medium	condition
 Wild Shape: Badger	야생 변신: 오소리	draft	medium	condition

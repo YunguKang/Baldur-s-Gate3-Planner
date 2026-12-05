@@ -1,7 +1,7 @@
 ---
 id: legendary-action-devoted-galvanism-condition
 title_en: 'Legendary Action: Devoted Galvanism (condition)'
-title_ko: '전설적 행동: 헌신적인 고무 (상태)'
+title_ko: '전설적 행동: 헌신의 전류 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism_(condition)
@@ -24,7 +24,7 @@ uids:
 - Interrupt_GOB_Dror_Galvanise
 ---
 
-# 전설적 행동: 헌신적인 고무 (상태) (Legendary Action: Devoted Galvanism (condition))
+# 전설적 행동: 헌신의 전류 (상태) (Legendary Action: Devoted Galvanism (condition))
 
 이 문서는 [명예 모드](../core-rules/difficulty.md) 전용 콘텐츠를 다룬다.
 

@@ -1,7 +1,7 @@
 ---
 id: thaumaturgy-condition
 title_en: Thaumaturgy (condition)
-title_ko: 단순 마알코올 (상태)
+title_ko: 단순 마술 (상태)
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Thaumaturgy_(condition)
@@ -22,7 +22,7 @@ uids:
 - THAUMATURGY
 ---
 
-# 단순 마알코올 (상태) (Thaumaturgy (condition))
+# 단순 마술 (상태) (Thaumaturgy (condition))
 
 **단순 마술**
 

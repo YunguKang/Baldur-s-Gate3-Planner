@@ -1,7 +1,7 @@
 ---
 id: otherworldly-miasma-non-githyanki
 title_en: Otherworldly Miasma (non-githyanki)
-title_ko: 이계의 독기 (비기스양키)
+title_ko: 이계의 독기 (기스양키가 아닌 경우)
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Otherworldly_Miasma_(non-githyanki)
@@ -23,7 +23,7 @@ uids:
 - STRANGE GAS
 ---
 
-# 이계의 독기 (비기스양키) (Otherworldly Miasma (non-githyanki))
+# 이계의 독기 (기스양키가 아닌 경우) (Otherworldly Miasma (non-githyanki))
 
 > 이 상태의 기스양키 버전은 [이계의 독기](otherworldly-miasma-githyanki.md) 참고
 
