@@ -1,0 +1,76 @@
+---
+id: spell-rot-necrosis
+title_en: Spell Rot Necrosis
+title_ko: 주문 부패 괴사
+translation: {status: draft, translator: fable, glossary: 0.5-draft}
+section: conditions
+source_url: https://bg3.wiki/wiki/Spell_Rot_Necrosis
+source_revision: 447894
+source_lastmod: '2026-11-28T13:57:18Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Has stack ID
+- No status groups (temp)
+- No tick type (temp)
+- No stack priority (temp)
+- No status properties (temp)
+- Has stack type
+- Conditions
+uids:
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6_HARDCORE
+- LOW_ANCIENTLAIR_CURSE_DAMAGE
+---
+
+# 주문 부패 괴사 (Spell Rot Necrosis)
+
+**주문 부패 괴사**
+
+- [주문 부패](spell-rot.md) 상태에서 주문을 시전해 레벨당 2d6 [사령](../core-rules/damage-types/necrotic.md) ([전술가](../core-rules/difficulty.md) 이상에서는 2d6 [사령](../core-rules/damage-types/necrotic.md)) 피해를 받았다.
+
+## 기술 정보
+
+UID
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL1_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL2_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL3_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL4_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL5_HARDCORE`
+
+`LOW_ANCIENTLAIR_CURSE_DAMAGE_SPELLLEVEL6_HARDCORE`
+
+[중첩 ID](../core-rules/conditions.md): `LOW_ANCIENTLAIR_CURSE_DAMAGE`
+
+[이미 적용된 경우](../core-rules/conditions.md): 현재 효과를 대체
+
+## 주문 부패 괴사의 출처
+
+- [주문 부패](spell-rot.md)

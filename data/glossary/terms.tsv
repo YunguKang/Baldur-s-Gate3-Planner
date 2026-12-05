@@ -101,6 +101,7 @@ Absolute Power	절대적인 힘	draft	low	action
 Absolute Questioner	절대자 심문관	draft	low	character
 Absolute''s Talisman: Aid	절대자의 부적: 원조	draft	low	spell
 Absolute's Aegis	절대자의 보호	draft	low	spell
+Absolute's Bane	절대자의 억압	draft	low	feature
 Absolute's Enemies	절대자의 적	draft	medium	condition
 Absolute's Enemy	절대자의 적	draft	low	condition
 Absolute's Protector	절대자의 수호자	draft	low	item
@@ -499,6 +500,7 @@ Assassinate: Ambush	암살: 매복	draft	medium	feature
 Assassinate: Initiative	암살: 우선권	draft	low	feature
 Assistant to the Extra-Planar Agent	이계 요원의 조수	draft	low	inspiration
 Astarion	아스타리온	draft	high	character
+Astral Clarity	아스트랄 명료함	draft	low	condition
 Astral Conduit	아스트랄 도관	draft	low	condition
 Astral Gravity	아스트랄 중력	draft	low	condition
 Astral Knowledge	아스트랄 지식	draft	medium	feature
@@ -564,6 +566,7 @@ Aura of Murder (Bhaalist Armour, debuff)	살인의 오라 (바알 신도의 갑�
 Aura of Murder (disambiguation)	살인의 오라 (동음이의)	draft	medium	rule
 Aura of Murder (NPC)	살인의 오라 (NPC)	draft	low	condition
 Aura of Murder (NPC, debuff)	살인의 오라 (NPC, 디버프)	draft	medium	condition
+Aura of Penance	참회의 오라	draft	low	feature
 Aura of Possibility	가능성의 오라	draft	low	feature
 Aura of Possibility (aura)	가능성의 오라 (오라)	draft	high	condition
 Aura of Possibility (condition)	가능성의 오라 (상태)	draft	low	condition
@@ -579,6 +582,7 @@ Aura of Warding (aura)	수호의 오라 (오라)	draft	medium	condition
 Aurelia	아우렐리아	draft	low	character
 Automaton	자동인형	draft	low	creature
 avatar	아바타	draft	medium	rule
+Avatar of BOOOAL	부우알의 아바타	draft	low	condition
 Avatar of Tyranny	폭정의 아바타	draft	low	condition
 Avenge the Hag Survivors	해그 생존자들의 복수하기	draft	low	quest
 Avenge the Ironhands	아이언핸드의 복수	draft	low	quest
@@ -634,6 +638,8 @@ Bane's Brutality	베인의 잔혹함	draft	low	condition
 Bane's Command	베인의 명령	draft	low	condition
 Bane's Wrath	베인의 분노	draft	low	spell
 Baned	억압	draft	low	condition
+Baneful Bond	억압의 결속	draft	low	feature
+Baneful Strike	억압의 일격	draft	low	feature
 Banished	추방	draft	medium	condition
 Banished (note)	추방 (쪽지)	draft	low	item
 Banishing Smite	추방의 강타	draft	medium	spell
@@ -975,6 +981,7 @@ Book of Shadows	그림자의 서	draft	low	feature
 Booming Blade	굉음의 칼날	draft	low	spell
 Boon of Bhaal	바알의 은혜	draft	low	creature
 Boon of Servitude	예속의 은혜	draft	low	spell
+Boon of the Hag	해그의 은혜	draft	low	item
 Boon of the Raven Queen	레이븐 퀸의 은혜	draft	low	feature
 Boon of the Unstoppable	저지 불가의 은혜	draft	low	action
 BOOOAL	부우알	draft	low	character
@@ -1308,6 +1315,7 @@ Chilling Counter	오한의 반격	draft	low	feature
 Chilling Grace	서늘한 은총	draft	low	feature
 Chilling Overflow	냉기 범람	draft	low	feature
 Chilling Strike	오한의 일격	draft	low	feature
+Chilling Strikes	오한의 일격	draft	low	feature
 Chimpanzee	침팬지	draft	high	feature
 Chionthar	치온타르	draft	high	location
 Chock	초크	draft	low	character
@@ -1567,6 +1575,8 @@ Construct	구조물	draft	medium	race; creature type
 constructs	구조물	draft	medium	creature
 Consumables	소모품	draft	high	item
 Consume Life Essence	생명 정수 소모	draft	low	feature
+Consume Souls	영혼 흡수	draft	low	feature
+Consume the Faithful	신도 삼키기	draft	low	feature
 Consumed Shadow Weave	흡수한 그림자 위브	draft	low	feature
 Contagion	전염	draft	medium	spell
 Contagion Poisoned	전염 중독	draft	low	family base (align)
@@ -1940,6 +1950,7 @@ Deflect Missiles: Redirect	투사체 쳐내기: 되받아치기	draft	low	featur
 Defy Villainy	악행 거부	draft	low	feature
 deities	신	draft	medium	rule
 Deity	신	draft	high	rule
+Delivering Alms	자선 베풀기	draft	low	condition
 Dellinjah Dax	델린자 닥스	draft	low	character
 Delverdenn	델버덴	draft	low	character
 Delving into the Deep	깊은 곳으로 파고들기	draft	low	feature
@@ -2344,6 +2355,7 @@ Dwarven Thrower	드워프 투척 망치	draft	low	item
 Dwarven Toughness	드워프의 강인함	draft	medium	feature
 dwarves	드워프	draft	high	race
 Dyes	염료	draft	medium	item
+Dying	죽어감	draft	low	condition
 Dying Stone Lord Thug	죽어가는 스톤 로드 폭력배	draft	low	character
 Eagle Heart	독수리의 심장	draft	medium	feature
 Eagle's Splendour	독수리의 위엄	draft	medium	spell
@@ -2365,6 +2377,7 @@ Echoes in the Dark	어둠 속의 메아리	draft	low	feature
 Eclipse of the Heart	마음의 일식	draft	low	inspiration
 Edenosa	에데노사	draft	low	character
 Edge of Darkness	어둠의 경계	draft	low	spell
+Edge of Terror	공포의 칼날	draft	low	feature
 Edict of the Old Lord Skull	늙은 해골 군주의 칙령	draft	low	condition
 Edowin	에도윈	draft	low	character
 Edvidge	에드비지	draft	low	character
@@ -2465,6 +2478,7 @@ Elixir of Githyanki Providence	기스양키의 섭리 영약	draft	low	item
 Elixir of Gnomish Ingenuity	노움의 독창성 영약	draft	low	item
 Elixir of Guileful Movement	교활한 이동의 영약	draft	low	item
 Elixir of Half-Elven Healing	하프엘프의 치유 영약	draft	low	item
+Elixir of Half-Orcish Fury	하프오크의 분노 영약	draft	low	item
 Elixir of Halfling Luck	하플링의 행운 영약	draft	low	item
 Elixir of Health	건강의 영약	draft	medium	item
 Elixir of Heroism	영웅심의 영약	draft	low	item
@@ -2891,6 +2905,7 @@ First of Many	수많은 것 중 첫 번째	draft	low	background goal
 Firzu's Ring of Trading	피르주의 거래 반지	draft	low	item
 Fishbait Arno	물고기 미끼 아르노	draft	low	character
 Fishfolk Faithful	어인 신도	draft	low	feature
+Fist	피스트 대원	draft	low	character
 Fist Attacker	주먹단 공격병	draft	low	character
 Fist Defender	주먹단 방어병	draft	low	character
 Fist Jara	주먹단원 자라	draft	low	character
@@ -3133,6 +3148,7 @@ Garrotte (Meazel, tactician)	교살 (미젤, 전술가)	draft	low	feature
 Garrotte (Sorn Orlith)	교살 (소른 올리스)	draft	low	feature
 Garrotted	목 졸림	draft	low	condition
 Garrotted: Restrained	목 졸림: 포박	draft	low	condition
+Garrotting	교살 중	draft	low	condition
 Gas Pit	가스 구덩이	draft	low	item
 Gas Vent	가스 환기구	draft	low	item
 Gaseous Form	기체 형상	draft	medium	spell
@@ -3274,6 +3290,7 @@ Gnoll Hunter	놀 사냥꾼	draft	medium	creature
 Gnome	노움	draft	high	race
 Gnome Cunning	노움의 교활함	draft	medium	feature
 gnomes	노움	draft	high	race
+Gnomish Ingenuity	노움의 독창성	draft	low	condition
 Goad	도발	draft	medium	feature
 Goaded	도발당함	draft	low	condition
 Goaded (Goading Attack)	도발당함 (도발 공격)	draft	low	condition
@@ -3393,6 +3410,7 @@ Grey Harbour Docks	그레이 하버 부두	draft	low	location
 Greymask	그레이마스크	draft	low	character
 Gribbo	그리보	draft	low	character
 Grice	그라이스	draft	low	character
+Grieving	비탄	draft	low	condition
 Grievous Retribution	가혹한 응징	draft	low	feature
 Griff	그리프	draft	low	character
 Grikka	그리카	draft	low	character
@@ -3439,6 +3457,7 @@ Guild Ring	길드 반지	draft	low	item
 Guilders	길드원	draft	low	other
 Guildhall	길드홀	draft	low	location
 Gujj	구즈	draft	low	character
+Gulster Boyes	걸스터 보이스	draft	low	character
 Gulthmeran Reserve	굴스미어 리저브	draft	low	item
 Gur	구르족	draft	medium	other
 Gur Hunter Sharpshooter	구르족 사냥꾼 명사수	draft	low	creature
@@ -3510,6 +3529,7 @@ Harmonic Dueller	조화로운 결투가	draft	low	feature
 Harmonised	조화됨	draft	low	condition
 Harmonium Halberd	하모니움 미늘창	draft	low	item
 Harmony of Fire and Water	불과 물의 조화	draft	low	feature
+Haroldish Doom	해럴드식 파멸	draft	low	feature
 Harp-Shaped Pin	하프 모양 핀	draft	low	item
 Harper	하퍼	draft	high	faction
 Harper Chelvin	하퍼 첼빈	draft	low	character
@@ -3752,6 +3772,7 @@ Hold Monster	괴물 포박	draft	medium	spell
 Hold Monster (condition)	괴물 포박 (상태)	draft	medium	condition
 Hold Person	인간형 포박	draft	medium	spell
 Hold Person (condition)	인간형 포박 (상태)	draft	medium	condition
+Hole in the Wall	벽의 구멍	draft	low	location
 Holli Dylford	홀리 딜퍼드	draft	low	character
 Hollow Armour	텅 빈 갑옷	draft	low	creature
 Hollow's Staff	공허의 지팡이	draft	low	item
@@ -4341,6 +4362,7 @@ Lathander's Light (condition)	라센더의 빛 (상태)	draft	low	condition
 Launch Protocol: Bola	발사 프로토콜: 볼라	draft	low	feature
 Lava	용암	draft	high	rule
 Lava Elemental	용암 원소	draft	low	creature
+Lava Elemental (creature)	용암 원소 (크리처)	draft	low	creature
 Lavernica's Home	라베르니카의 집	draft	low	location
 Lay Bare Their Weakness	약점 드러내기	draft	low	feature
 Lay on Hands	치유의 손길	draft	medium	feature
@@ -4398,7 +4420,9 @@ Legendary Action: Heartwrench (condition)	전설적 행동: 심장 비틀기 (�
 Legendary Action: Hordestrike (condition)	전설적 행동: 무리의 일격 (상태)	draft	low	condition
 Legendary Action: Leaping Static	전설적 행동: 도약하는 정전기	draft	medium	feature
 Legendary Action: Leaping Static (condition)	전설적 행동: 도약하는 정전기 (상태)	draft	low	condition
+Legendary Action: Ocular Nightmare	전설적 행동: 눈알 악몽	draft	low	condition
 Legendary Action: Ocular Nightmare (condition)	전설적 행동: 눈알 악몽 (상태)	draft	low	condition
+Legendary Action: Overflowing Brew	전설적 행동: 넘치는 양조주	draft	low	condition
 Legendary Action: Psionic Visage (condition)	전설적 행동: 사이오닉 환영 (상태)	draft	low	condition
 Legendary Action: Ptarian Dogma	전설적 행동: 프타리스의 교리	draft	low	feature
 Legendary Action: Sanctuary of Loss (condition)	전설적 행동: 상실의 성역 (상태)	draft	low	condition
@@ -4424,6 +4448,7 @@ legendary actions	전설적 행동	draft	low	rule
 Legendary Actions Available	사용 가능한 전설적 행동	draft	low	condition
 legendary reaction	전설적 반응	draft	medium	rule
 Legendary Resistance	전설적 저항	draft	medium	feature
+Legendary Resistance: Crowd Control	전설적 저항: 군중 제어	draft	low	condition
 Legendary Resistance: Incapacitation	전설적 저항: 행동 불능	draft	low	feature
 Legion of Bees	벌 군단	draft	low	feature
 Legion of Bees: Attack	벌 군단: 공격	draft	low	feature
@@ -4632,6 +4657,7 @@ Lunar Eclipse	월식	draft	low	background goal
 Lunar Flare	달빛 섬광	draft	low	spell
 Lunar Legionary	달의 군단병	draft	low	condition
 Lunar Mend	달빛 치유	draft	low	feature
+Lunar Protection	달의 보호	draft	low	condition
 Lunar Radiance	달의 광휘	draft	low	condition
 Lunar Smite	달의 강타	draft	low	spell
 Lunar Vitality	달의 활력	draft	low	condition
@@ -4712,6 +4738,7 @@ Magical Plate	마법 판금	draft	low	feature
 Magical Secrets	마법의 비밀	draft	medium	feature
 Maglubiyet	마글루비예트	draft	low	character
 Magma Mephit	마그마 메핏	draft	medium	creature
+Magmatic Disturbance	마그마 교란	draft	low	condition
 Magmatic Regeneration	마그마 재생	draft	low	condition
 Magron	마그론	draft	low	character
 Mahkloompah	마클룸파	draft	low	other
@@ -4989,6 +5016,7 @@ Mobile Flourish (Melee)	기동 검무 (근접)	draft	low	feature
 Mobile Flourish (Ranged)	기동 검무 (원거리)	draft	low	feature
 Mobile Flourish Target	기동 기교 대상	draft	low	condition
 Mobile Flourish Target (condition)	기동 기교 대상 (상태)	draft	low	condition
+Mobile Flourish: Teleport	기동 검무: 순간이동	draft	low	feature
 Mobile: Evade Difficult Terrain	기동성: 험지 회피	draft	low	feature
 Mobile: Evade Opportunity Attack	기동성: 기회 공격 회피	draft	low	feature
 Moderately Armoured	평갑 숙련	draft	low	feature; 재주
@@ -5166,6 +5194,7 @@ Myrnath	미르나스	draft	medium	character
 Myshka	미슈카	draft	low	character
 Mysterious Artefact	수수께끼의 유물	draft	medium	item
 Mysterious Artifact	수수께끼의 유물	draft	medium	item
+Mysterious Elixir	수수께끼의 영약	draft	low	item
 Mysterious Liquid	수상한 액체	draft	low	rule
 Mysterious Potion	수상한 물약	draft	low	item
 Mysterious Sharran Wound	샤의 추종자의 불가사의한 상처	draft	low	condition
@@ -5488,6 +5517,7 @@ Outer Planes	외부 차원	draft	low	location
 Outlander	이방인	draft	medium	background
 Outsourcing	외주	draft	low	achievement
 Overcharge	과충전	draft	low	feature
+Overflowing Brew	넘치는 양조주	draft	low	feature
 Overgrown Foliage	무성한 수풀	draft	low	condition
 Overgrown Ruins	수풀이 우거진 폐허	draft	low	location
 Overgrown Tunnel	수풀이 우거진 터널	draft	low	location
@@ -5879,6 +5909,7 @@ Prophecy: Burn After Reading	예언: 읽은 뒤 태울 것	draft	low	condition
 Prophecy: Changes	예언: 변화	draft	medium	condition/feature
 Prophecy: Cutting Edge	예언: 날카로운 칼날	draft	low	feature
 Prophecy: Dead Right	예언: 죽도록 옳음	draft	low	condition
+Prophecy: Delivering Alms	예언: 자선 베풀기	draft	low	condition
 Prophecy: Evocative	예언: 방출	draft	medium	condition/feature
 Prophecy: Feign Surprise	예언: 놀란 척	draft	low	condition
 Prophecy: Forceful Insistence	예언: 강압적인 고집	draft	low	condition
@@ -5889,6 +5920,7 @@ Prophecy: Headache	예언: 두통	draft	medium	condition/feature
 Prophecy: Holy Epiphany	예언: 거룩한 깨달음	draft	low	condition
 Prophecy: Melting Pot	예언: 용광로	draft	low	condition
 Prophecy: Predictable	예언: 예측 가능	draft	medium	condition/feature
+Prophecy: Reap Rewards	예언: 보상 수확	draft	low	condition
 Prophecy: Shocking Revelation	예언: 충격적인 계시	draft	low	condition
 Prophecy: Spellbinding	예언: 주문 속박	draft	low	condition/feature
 Prophecy: Thunderous Applause	예언: 우레 같은 박수	draft	low	feature
@@ -6110,6 +6142,7 @@ Realms	렐름	draft	medium	location
 realmspace	렐름스페이스	draft	low	location
 Reanimated Corpse	되살아난 시체	draft	low	creature
 Reanimator	소생술사	draft	low	inspiration
+Reap Rewards	보상 수확	draft	low	condition
 Reaper	사신	draft	low	feature
 Reaper of Bhaal	바알의 사신	draft	low	character
 Reaper of Bhaal Clotilde	바알의 사신 클로틸드	draft	low	character
@@ -6459,6 +6492,8 @@ Santoria	산토리아	draft	low	character
 Sapped	기력 소진	draft	low	condition
 Sapped (condition)	기력 소진 (상태)	draft	medium	condition
 Sapping Curse	기력 흡수의 저주	draft	low	condition
+Sapping Images	기력 흡수 환영	draft	low	feature
+Sapping Strike	기력 흡수 일격	draft	low	feature
 Sarevok	사레복	draft	medium	character
 Sarevok Anchev	사레복 안체프	draft	medium	character
 Sarevok's Horned Helmet	사레복의 뿔 투구	draft	low	item
@@ -6863,6 +6898,7 @@ Shadow Visage	그림자 형상	draft	low	condition
 Shadow Visage (condition)	그림자 형상 (상태)	draft	low	condition
 Shadow Walk	그림자 걷기	draft	low	feature
 Shadow Weave	그림자 위브	draft	high	rule
+Shadow-Animated	그림자로 움직임	draft	low	condition
 Shadow-Blinding	그림자 실명	draft	low	feature
 Shadow-Cursed Flaming Fist	그림자 저주에 걸린 불주먹	draft	low	creature
 Shadow-Cursed Githyanki Warrior	그림자 저주에 걸린 기스양키 전사	draft	low	creature
@@ -7855,6 +7891,7 @@ The Hollow	우묵한 곳	draft	low	location
 The Importance of Networking	인맥의 중요성	draft	low	background goal
 The Judge	재판관	draft	low	character
 The Karsus of Our Times	우리 시대의 카서스	draft	low	background goal
+The Librarian	사서	draft	low	character
 The Lodge	더 로지	draft	low	location
 The Long Arm of the Gur	거르의 긴 팔	draft	low	item
 The Lord of Zeal	열의의 군주	draft	low	character
@@ -7878,6 +7915,7 @@ The Reviving Hands	소생의 손	draft	low	item
 The Riddle of the Night	밤의 수수께끼	draft	low	item
 The Right Oil for Any Situation	어떤 상황에나 맞는 기름칠	draft	low	inspiration
 The Sacred Star	신성한 별	draft	low	item
+The Scourge Mistress' Bane	징벌의 여주인의 억압	draft	low	feature
 The Shadow Itself	그림자 그 자체	draft	low	feature
 The Shattered Seldarine	산산조각 난 셀다린	draft	low	item
 The Sovereign's Key	군주의 열쇠	draft	low	item
