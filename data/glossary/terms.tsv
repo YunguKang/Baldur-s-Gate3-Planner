@@ -967,6 +967,7 @@ Bloodbank Bottle	혈액 은행 병	draft	low	item
 Blooded Greataxe	피 묻은 대도끼	draft	low	item
 Bloodfang	피송곳니	draft	low	character
 Bloodfest	피의 축제	draft	low	feature
+Bloodguzzler Garb	피 탐식자의 의복	draft	low	item
 Bloodless	무혈	draft	low	condition
 Bloodletting	방혈	draft	low	feature
 Bloodlust	피의 갈망	draft	low	condition
@@ -1049,6 +1050,7 @@ BOOOAL's Benediction	부우알의 은총	draft	low	feature
 BOOOAL's Blessing	부우알의 축복	draft	low	condition
 BOOOAL's Faithful	부우알의 신도	draft	low	condition
 BOOOAL's Faithful (condition)	부우알의 신도 (상태)	draft	medium	condition
+Boost context	부스트 컨텍스트	draft	low	rule
 Boot of the Giants	거인의 장화	draft	low	item
 Boots	장화	draft	high	item
 Boots of Aid and Comfort	원조와 위안의 장화	draft	low	item
@@ -1288,6 +1290,7 @@ Caustic Brine (condition)	부식성 소금물 (상태)	draft	low	condition
 Caustic Bulb	부식성 구근	draft	low	item
 Caustic Claws	부식성 발톱	draft	low	feature
 Caustic Overflow	부식성 범람	draft	low	feature
+Caustic Reprisal	부식성 보복	draft	low	feature
 Caustic Retort	부식성 응수	draft	low	condition/feature
 Caustic Strikes	부식성 타격	draft	low	feature
 Cauteriser	소작기	draft	low	feature
@@ -1335,6 +1338,7 @@ Champion of Mahkloompah	마클룸파의 챔피언	draft	low	character
 Champion's Chain	용사의 사슬	draft	low	item
 Changeling	체인질링	draft	medium	race
 Channel Divinity	신성 변환	draft	low	feature
+Channel Divinity Action	신성 변환 행동	draft	low	feature
 Channel Divinity Charge	신성 변환 충전	draft	medium	feature
 Channel Divinity Charges	신성 변환 충전	draft	medium	feature
 Channel Divinity: Cloak of Shadows	신성 변환: 그림자 망토	draft	medium	feature
@@ -1457,6 +1461,7 @@ Class changes	클래스 변경점	draft	medium	rule
 class feature	클래스 특성	draft	medium	rule
 Class level	클래스 레벨	draft	high	rule
 Class Progression	클래스 성장	draft	low	rule
+Class specific	클래스 전용	draft	low	rule
 Classes	클래스	draft	high	class
 Claws	발톱	draft	medium	feature
 Claws (Animate Dead Ghoul)	발톱 (망자 조종 구울)	draft	medium	feature
@@ -1495,6 +1500,7 @@ Cloaking Mist	은폐의 안개	draft	low	feature
 Cloaks	망토	draft	high	item
 Clockwork Soul	시계태엽 영혼	draft	low	class
 Cloister of Sombre Embrace	침울한 포옹의 회랑	draft	low	location
+Cloth Armour	천 갑옷	draft	low	item
 Cloth of Authority	권위의 옷	draft	low	Cloth = clothing; align with The Graceful Cloth / Drunken Cloth (옷)
 Clothing	의복	draft	medium	item
 Clothing Chest	의복 상자	draft	low	item
@@ -3254,6 +3260,7 @@ Fredrichk	프레드릭	draft	low	character
 free action	자유 행동	draft	medium	rule
 Free Advertisement	무료 광고	draft	low	feature
 Free Attack	자유 공격	draft	low	rule
+Free Counsellor Florrick	플로릭 고문 구출	draft	low	quest
 Free True Soul Nere	참된 영혼 네레 구출하기	draft	low	quest
 Freecast	자유 시전	draft	medium	feature
 Freedom of Movement	이동의 자유	draft	medium	spell
@@ -3471,6 +3478,7 @@ Gloves of Archery	궁술 장갑	draft	medium	item
 Gloves of Battlemage's Power	전투마법사의 힘 장갑	draft	low	item
 Gloves of Belligerent Skies	호전적인 하늘의 장갑	draft	low	item
 Gloves of Cinder and Sizzle	불씨와 지글거림의 장갑	draft	low	item
+Gloves of Crushing	분쇄의 장갑	draft	low	item
 Gloves of Dexterity	민첩의 장갑	draft	medium	item
 Gloves of Hail of Thorns	가시 우박 장갑	draft	low	item
 Gloves of Heroism	영웅심의 장갑	draft	low	item
@@ -3579,6 +3587,7 @@ Grat	그랫	draft	low	character
 Grave Prospector	무덤 채굴꾼	draft	low	background goal
 Grave Repulsion	무덤의 반발	draft	low	spell
 Grave Shot	무덤의 사격	draft	low	feature
+Gravedigger Karcen	무덤지기 카르센	draft	low	character
 Gravely Wounded	중상	draft	low	condition
 Graveyard	묘지	draft	low	location
 Gray Dwarves	회색 드워프	draft	medium	race
@@ -4903,6 +4912,7 @@ Lolth-Sworn	롤스의 맹신자	draft	low	race
 Lolth-Sworn Drow	롤스의 맹신자 드로우	draft	low	align with Lolth-Sworn
 long rest	긴 휴식	draft	high	rule
 Long-Awaited Reunion	오래 기다린 재회	draft	low	background goal
+Longbow +1	장궁 +1	draft	medium	item
 Longbows	장궁	draft	medium	item
 Longstrider	성큼걸음	draft	low	spell
 Longstrider (condition)	성큼걸음 (상태)	draft	medium	condition
@@ -5246,6 +5256,7 @@ Merregon	메레곤	draft	medium	creature
 Merregon Legionnaire	메레곤 군단병	draft	low	creature
 Merregon Potion	메레곤 물약	draft	low	item
 Messenger Rat	전령 쥐	draft	low	character
+Metal Shield	금속 방패	draft	low	item
 Metallic Boots	금속성 장화	draft	low	item
 Metallic dragon	금속 드래곤	draft	medium	race
 Metallic Gloves	금속성 장갑	draft	low	item
@@ -5769,6 +5780,7 @@ Off Balance	균형 상실	draft	low	condition
 Off Balance (Gargantuan Cleave)	균형 상실 (초대형 가르기)	draft	low	condition
 off hand	보조 무기 손	draft	low	rule
 off-hand	보조 손	draft	medium	other
+Off-hand Attack	보조 손 공격	draft	medium	rule
 Off-Hand Attack (Melee)	보조 손 공격 (근접)	draft	medium	rule
 Off-Hand Attack (Ranged)	보조 손 공격 (원거리)	draft	medium	rule
 Off-Hand Melee	보조 손 근접	draft	low	rule
@@ -5797,6 +5809,7 @@ Olam	올람	draft	low	character
 Old Flake-Eyes	늙은 플레이크아이즈	draft	low	character
 Old Garlow's Place	늙은 갈로우의 집	draft	low	location
 Old Schoolbook	낡은 교과서	draft	low	item
+Old Time Battles	옛 시절의 전투	draft	low	other
 Old Troutman	늙은 트라우트먼	draft	low	character
 Olfaith Olumssdottir	올페이스 올룸스도티르	draft	low	character
 Oliver	올리버	draft	medium	character
@@ -6069,6 +6082,7 @@ Petrified (condition)	석화 (상태)	draft	medium	condition
 Petrified (status group)	석화 (상태 그룹)	draft	medium	rule
 Petrified Battlefield	석화된 전장	draft	low	location
 Petrifying Sting	석화 쏘기	draft	medium	condition/feature
+Phalanx Formation	밀집 대형	draft	low	feature
 Phalar Aluve	팔라 알루브	draft	low	item
 Phalar Aluve: Shriek	팔라 알루브: 비명	draft	low	feature
 Phalar Aluve: Sing	팔라 알루브: 노래	draft	medium	feature
@@ -6488,8 +6502,10 @@ Raise Dead	망자 소생	draft	low	spell
 Rakath Glitterbeard	라카스 글리터비어드	draft	low	character
 Rakish Audacity	방탕한 대담함	draft	low	feature
 Rakish Sneak Attack	난봉꾼의 암습	draft	low	feature
+Rakish Sneak Attack (Critical Hit)	난봉꾼의 암습 (치명타)	draft	low	feature
 Rakish Sneak Attack (Melee)	난봉꾼의 암습 (근접)	draft	low	feature
 Rakish Sneak Attack (Ranged)	난봉꾼의 암습 (원거리)	draft	low	feature
+Rakish Sneak Attack (reaction)	난봉꾼의 암습 (반응)	draft	low	feature
 Rallied	집결	draft	low	condition
 Rallied (endgame)	집결 (최종장)	draft	low	condition
 Rally	결집	draft	low	feature
@@ -6515,6 +6531,7 @@ Ranger's Companion	레인저의 동료	draft	medium	feature
 Rangers	레인저	draft	high	class
 Raphael	라파엘	draft	high	character
 Rapid Caster	신속 시전자	draft	low	feature
+Rapier +1	레이피어 +1	draft	medium	item
 Rapiers	레이피어	draft	medium	item
 Rapport Spores	교감 포자	draft	low	condition
 Rapture	황홀경	draft	low	condition
@@ -6629,6 +6646,7 @@ Reithwin Town	레이스윈 마을	draft	medium	location
 Rejuvenating Miasma	회복의 독기	draft	low	condition
 Rejuvenating Miasma (condition)	회복의 독기 (상태)	draft	low	condition
 Reklan	레클란	draft	low	character
+Related Items	관련 아이템	draft	low	rule
 Related literature	관련 문헌	draft	medium	rule
 Relentless Avenger	끈질긴 복수자	draft	low	feature
 Relentless Endurance	끈질긴 인내	draft	medium	feature
@@ -7347,6 +7365,7 @@ Shadow Walk	그림자 걷기	draft	low	feature
 Shadow Weave	그림자 위브	draft	high	rule
 Shadow-Animated	그림자로 움직임	draft	low	condition
 Shadow-Blinding	그림자 실명	draft	low	feature
+Shadow-Cloaked Ring	그림자 망토 반지	draft	low	item
 Shadow-Cursed Flaming Fist	그림자 저주에 걸린 불주먹	draft	low	creature
 Shadow-Cursed Githyanki Warrior	그림자 저주에 걸린 기스양키 전사	draft	low	creature
 Shadow-Cursed Harper	그림자 저주에 걸린 하퍼	draft	low	creature
@@ -8394,6 +8413,7 @@ The High Harper	하이 하퍼	draft	low	quest
 The Hollow	우묵한 곳	draft	low	location
 The Impaler	꿰뚫는 자	draft	low	item
 The Importance of Networking	인맥의 중요성	draft	low	background goal
+The Jolty Vest	찌릿찌릿 조끼	draft	low	item
 The Judge	재판관	draft	low	character
 The Karsus of Our Times	우리 시대의 카서스	draft	low	background goal
 The Librarian	사서	draft	low	character
@@ -8424,6 +8444,7 @@ The Scourge Mistress' Bane	징벌의 여주인의 억압	draft	low	feature
 The Shadow Itself	그림자 그 자체	draft	low	feature
 The Shattered Seldarine	산산조각 난 셀다린	draft	low	item
 The Sovereign's Key	군주의 열쇠	draft	low	item
+The Sparkle Hands	반짝이는 손	draft	low	item
 The Sparkswall	스파크스월	draft	low	item
 The Spectator Eyes	스펙테이터의 눈	draft	low	item
 The Speedy Lightfeet	날랜 가벼운 발	draft	low	item
@@ -8825,6 +8846,7 @@ Untenable Secret	감당할 수 없는 비밀	draft	low	spell
 Untenable Secret (condition)	감당할 수 없는 비밀 (상태)	draft	medium	condition
 Untenable Secret: Effect	감당할 수 없는 비밀: 효과	draft	medium	condition
 Until combat end	전투 종료 시까지	draft	medium	rule
+Until end of combat	전투 종료까지	draft	low	rule
 Until long rest	긴 휴식 전까지	draft	medium	table phrase
 Until short rest	짧은 휴식 전까지	draft	medium	table phrase
 Unwanted Masterwork Gauntlets	원치 않는 걸작 건틀릿	draft	low	item
