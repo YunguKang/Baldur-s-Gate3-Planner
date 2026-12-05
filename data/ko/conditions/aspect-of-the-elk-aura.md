@@ -1,7 +1,7 @@
 ---
 id: aspect-of-the-elk-aura
 title_en: Aspect of the Elk Aura
-title_ko: 엘크의 상 오라
+title_ko: 엘크의 형상 오라
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Aspect_of_the_Elk_Aura
@@ -23,9 +23,9 @@ uids:
 - ASPECT_OF_THE_ELK
 ---
 
-# 엘크의 상 오라 (Aspect of the Elk Aura)
+# 엘크의 형상 오라 (Aspect of the Elk Aura)
 
-**엘크의 상 오라**
+**엘크의 형상 오라**
 
 - 영향받은 개체와 주변 아군은 [이동 속도](../core-rules/resources.md)에 +1.5 m (5 ft) 보너스를 받는다.
 
@@ -41,17 +41,17 @@ UID
 
 [추가 속성](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
-## 상태: 엘크의 상
+## 상태: 엘크의 형상
 
-**[엘크의 상](aspect-of-the-elk-condition.md)**
+**[엘크의 형상](aspect-of-the-elk-condition.md)**
 
 반경: 18 m (60 ft)
 
 - 영향받은 개체가 바바리안 근처에 있는 동안 [이동 속도](../core-rules/resources.md)가 +1.5 m (5 ft) 증가한다.
 
-## 엘크의 상 오라의 출처
+## 엘크의 형상 오라의 출처
 
-- [엘크의 상](../features/actions/aspect-of-the-elk.md)
+- [엘크의 형상](../features/actions/aspect-of-the-elk.md)
 
 ## 중첩 ID가 같은 상태
 
@@ -59,5 +59,5 @@ UID
 
 | 상태 | 효과 |
 |---|---|
-| [엘크의 상](aspect-of-the-elk-condition.md) | • 영향받은 개체가 바바리안 근처에 있는 동안 [이동 속도](../core-rules/resources.md)가 +1.5 m (5 ft) 증가한다. |
-| 엘크의 상 오라 | • 영향받은 개체와 주변 아군은 [이동 속도](../core-rules/resources.md)에 +1.5 m (5 ft) 보너스를 받는다. |
+| [엘크의 형상](aspect-of-the-elk-condition.md) | • 영향받은 개체가 바바리안 근처에 있는 동안 [이동 속도](../core-rules/resources.md)가 +1.5 m (5 ft) 증가한다. |
+| 엘크의 형상 오라 | • 영향받은 개체와 주변 아군은 [이동 속도](../core-rules/resources.md)에 +1.5 m (5 ft) 보너스를 받는다. |

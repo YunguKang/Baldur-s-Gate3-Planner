@@ -1,7 +1,7 @@
 ---
 id: aspect-of-the-wolf-aura
 title_en: Aspect of the Wolf Aura
-title_ko: 늑대의 상 오라
+title_ko: 늑대의 형상 오라
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Aspect_of_the_Wolf_Aura
@@ -23,9 +23,9 @@ uids:
 - ASPECT_OF_THE_WOLF
 ---
 
-# 늑대의 상 오라 (Aspect of the Wolf Aura)
+# 늑대의 형상 오라 (Aspect of the Wolf Aura)
 
-**늑대의 상 오라**
+**늑대의 형상 오라**
 
 - 영향받은 개체와 주변 아군은 [은신](../core-rules/skills/stealth.md) 판정에 +[민첩 수정치](../core-rules/abilities.md) 보너스를 받는다.
 
@@ -41,17 +41,17 @@ UID
 
 [추가 속성](../core-rules/conditions.md): [IgnoreResting](technical/status-properties-ignoreresting.md)
 
-## 상태: 늑대의 면모
+## 상태: 늑대의 형상
 
-**[늑대의 면모](aspect-of-the-wolf-condition.md)**
+**[늑대의 형상](aspect-of-the-wolf-condition.md)**
 
 반경: 18 m (60 ft)
 
 - 영향받은 개체는 바바리안 근처에 있는 동안 은신 [판정](../core-rules/skills/stealth.md)에 +[민첩 수정치](../core-rules/abilities.md) 보너스를 받는다.
 
-## 늑대의 상 오라의 출처
+## 늑대의 형상 오라의 출처
 
-- [늑대의 면모](../features/actions/aspect-of-the-wolf.md)
+- [늑대의 형상](../features/actions/aspect-of-the-wolf.md)
 
 ## 중첩 ID가 같은 상태
 
@@ -59,5 +59,5 @@ UID
 
 | 상태 | 효과 |
 |---|---|
-| [늑대의 면모](aspect-of-the-wolf-condition.md) | • 영향받은 개체는 바바리안 근처에 있는 동안 은신 [판정](../core-rules/skills/stealth.md)에 +[민첩 수정치](../core-rules/abilities.md) 보너스를 받는다. |
-| 늑대의 상 오라 | • 영향받은 개체와 주변 아군은 [은신](../core-rules/skills/stealth.md) 판정에 +[민첩 수정치](../core-rules/abilities.md) 보너스를 받는다. |
+| [늑대의 형상](aspect-of-the-wolf-condition.md) | • 영향받은 개체는 바바리안 근처에 있는 동안 은신 [판정](../core-rules/skills/stealth.md)에 +[민첩 수정치](../core-rules/abilities.md) 보너스를 받는다. |
+| 늑대의 형상 오라 | • 영향받은 개체와 주변 아군은 [은신](../core-rules/skills/stealth.md) 판정에 +[민첩 수정치](../core-rules/abilities.md) 보너스를 받는다. |

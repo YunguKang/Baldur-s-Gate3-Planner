@@ -26,11 +26,11 @@ wiki_categories:
 | [원조](https://bg3.wiki/wiki/Aid_(condition)) | • 최대 생명력이 5 [생명력](https://bg3.wiki/wiki/Hit_points)만큼 증가한다.<br>• 2를 초과해 사용한 [주문 슬롯 레벨](https://bg3.wiki/wiki/Spells#Spell_Slot_Levels)마다 최대 생명력이 추가로 5 [생명력](https://bg3.wiki/wiki/Hit_points)만큼 증가한다. |
 | [비전 보호막](https://bg3.wiki/wiki/Arcane_Ward_(condition)) | • 비전 보호막이 충전 수만큼 피해를 막고 충전 1을 잃는다. [방호술 주문](https://bg3.wiki/wiki/Abjuration_spells)을 시전하면 주문 레벨만큼 충전이 추가된다. |
 | [아가시스의 갑옷](https://bg3.wiki/wiki/Armour_of_Agathys_(condition)) | • 5 × 주문 레벨만큼 [임시 생명력](https://bg3.wiki/wiki/Temporary_Hit_Points)을 얻었다. 근접 공격에 맞으면 공격자는 5 × 주문 레벨만큼 [냉기](https://bg3.wiki/wiki/Cold) 피해를 받는다. 이 효과는 임시 생명력을 잃으면 종료된다. |
-| [엘크의 상](https://bg3.wiki/wiki/Aspect_of_the_Elk_(condition)) | • 영향받는 개체가 바바리안 근처에 머무는 한 [이동 속도](https://bg3.wiki/wiki/Movement_Speed)가 +1.5 m (5 ft) 증가한다. |
-| [엘크의 상 오라](https://bg3.wiki/wiki/Aspect_of_the_Elk_Aura) | • 영향받는 개체와 주변 아군은 [이동 속도](https://bg3.wiki/wiki/Movement_Speed)에 +1.5 m (5 ft) 보너스를 받는다. |
-| [종마의 상](https://bg3.wiki/wiki/Aspect_of_the_Stallion) | • `Barbarian Level` * 2만큼 [임시 생명력](https://bg3.wiki/wiki/Temporary_Hit_Points)을 얻었다. |
-| [늑대의 면모](https://bg3.wiki/wiki/Aspect_of_the_Wolf_(condition)) | • 영향받는 개체는 바바리안 근처에 머무는 한 은신 [판정](https://bg3.wiki/wiki/Stealth)에 +[민첩 수정치](https://bg3.wiki/wiki/Dexterity_Modifier) 보너스를 받는다. |
-| [늑대의 상 오라](https://bg3.wiki/wiki/Aspect_of_the_Wolf_Aura) | • 영향받는 개체와 주변 아군은 [은신](https://bg3.wiki/wiki/Stealth) 판정에 +[민첩 수정치](https://bg3.wiki/wiki/Dexterity_Modifier) 보너스를 받는다. |
+| [엘크의 형상](https://bg3.wiki/wiki/Aspect_of_the_Elk_(condition)) | • 영향받는 개체가 바바리안 근처에 머무는 한 [이동 속도](https://bg3.wiki/wiki/Movement_Speed)가 +1.5 m (5 ft) 증가한다. |
+| [엘크의 형상 오라](https://bg3.wiki/wiki/Aspect_of_the_Elk_Aura) | • 영향받는 개체와 주변 아군은 [이동 속도](https://bg3.wiki/wiki/Movement_Speed)에 +1.5 m (5 ft) 보너스를 받는다. |
+| [종마의 형상](https://bg3.wiki/wiki/Aspect_of_the_Stallion) | • `Barbarian Level` * 2만큼 [임시 생명력](https://bg3.wiki/wiki/Temporary_Hit_Points)을 얻었다. |
+| [늑대의 형상](https://bg3.wiki/wiki/Aspect_of_the_Wolf_(condition)) | • 영향받는 개체는 바바리안 근처에 머무는 한 은신 [판정](https://bg3.wiki/wiki/Stealth)에 +[민첩 수정치](https://bg3.wiki/wiki/Dexterity_Modifier) 보너스를 받는다. |
+| [늑대의 형상 오라](https://bg3.wiki/wiki/Aspect_of_the_Wolf_Aura) | • 영향받는 개체와 주변 아군은 [은신](https://bg3.wiki/wiki/Stealth) 판정에 +[민첩 수정치](https://bg3.wiki/wiki/Dexterity_Modifier) 보너스를 받는다. |
 | [정복의 오라](https://bg3.wiki/wiki/Aura_of_Conquest) | • 3 m (10 ft) 이내의 [공포](https://bg3.wiki/wiki/Frightened) 상태인 적은 턴마다 5 [정신](https://bg3.wiki/wiki/Psychic) 피해를 받는다. |
 | [용기의 오라](https://bg3.wiki/wiki/Aura_of_Courage_(aura)) | • 팔라딘과 주변의 모든 아군은 [공포](https://bg3.wiki/wiki/Frightened_(status_group)) 상태가 되지 않는다. |
 | [용기의 오라](https://bg3.wiki/wiki/Aura_of_Courage_(condition)) | • 주문시전자로부터 3 m (10 ft) 이내에서는 [공포](https://bg3.wiki/wiki/Frightened_(status_group)) 상태가 되지 않는다. |

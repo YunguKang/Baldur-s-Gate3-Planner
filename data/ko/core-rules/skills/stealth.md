@@ -147,7 +147,7 @@ wiki_categories:
 | 이름 | 보너스 또는<br> 페널티 | 비고 |
 |---|---|---|
 | [승천자의 물기](https://bg3.wiki/wiki/Ascendant_Bite) | -1 (대상)<br>+1 (사용자) | 모든 능력 판정 |
-| [늑대의 면모](https://bg3.wiki/wiki/Aspect_of_the_Wolf) | +민첩 수정치 | 사용자의 민첩 수정치 |
+| [늑대의 형상](https://bg3.wiki/wiki/Aspect_of_the_Wolf) | +민첩 수정치 | 사용자의 민첩 수정치 |
 | [아스트랄 지식: 민첩](https://bg3.wiki/wiki/Astral_Knowledge:_Dexterity) | 숙련 | 모든 민첩 기술 |
 | [바드의 고양감](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action))<br> [전투 고양감](https://bg3.wiki/wiki/Combat_Inspiration) | +1d6<br>+1d8<br>+1d10 | 다음 능력 판정 |
 | [행운 비틀기: 능력 판정 보너스](https://bg3.wiki/wiki/Bend_Luck:_Ability_Check_Bonus) | +1d4 | 모든 능력 판정 |

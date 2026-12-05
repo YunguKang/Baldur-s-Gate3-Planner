@@ -27,8 +27,8 @@ wiki_categories:
 | [찬란한 축성](../anointed-in-splendour.md) | • 모든 [내성 굴림](../../core-rules/saving-throws.md)에 +2 보너스를 받는다. |
 | [비전의 굶주림](https://bg3.wiki/wiki/Arcane_Hunger) | • 게일의 정기가 빨려 나가고 있다. [건강](../../core-rules/abilities/constitution.md) [내성 굴림](../../core-rules/saving-throws.md)에 [불리점](../../core-rules/advantage.md)을 받는다. |
 | [비전으로 벼려짐](https://bg3.wiki/wiki/Arcanely_Honed) | • [숙련 보너스](../../core-rules/proficiency.md)만큼 추가 피해를 준다. |
-| [엘크의 상 오라](https://bg3.wiki/wiki/Aspect_of_the_Elk_Aura) | • 영향을 받는 개체와 주변 아군은 [이동 속도](../../core-rules/resources.md)에 +1.5 m (5 ft) 보너스를 받는다. |
-| [늑대의 상 오라](https://bg3.wiki/wiki/Aspect_of_the_Wolf_Aura) | • 영향을 받는 개체와 주변 아군은 [은신](../../core-rules/skills/stealth.md) 판정에 +[민첩 수정치](../../core-rules/abilities.md) 보너스를 받는다. |
+| [엘크의 형상 오라](https://bg3.wiki/wiki/Aspect_of_the_Elk_Aura) | • 영향을 받는 개체와 주변 아군은 [이동 속도](../../core-rules/resources.md)에 +1.5 m (5 ft) 보너스를 받는다. |
+| [늑대의 형상 오라](https://bg3.wiki/wiki/Aspect_of_the_Wolf_Aura) | • 영향을 받는 개체와 주변 아군은 [은신](../../core-rules/skills/stealth.md) 판정에 +[민첩 수정치](../../core-rules/abilities.md) 보너스를 받는다. |
 | [아스트랄 중력](https://bg3.wiki/wiki/Astral_Gravity) | • 아스트랄계의 중력은 페이룬과 다르다.<br>• 영향을 받는 개체는 [낙하 피해](../../core-rules/falling-damage.md)에 [면역](../../core-rules/resistances.md)이며 [도약](../../features/actions/jump.md) 거리가 세 배가 된다.<br>• [운반 한도](../../core-rules/carrying-capacity.md)가 세 배가 된다. |
 | [아스트랄 투사됨](https://bg3.wiki/wiki/Astrally_Projected) | • 몸은 아스트랄 해의 차가운 공간에 머무르고 있지만, 오늘 저녁 동안 자신의 모습을 이곳에 투사했다. |
 | [죽음의 문턱](../at-deaths-door-stage-1.md) | • 초기 독성 감염. [근력](../../core-rules/abilities/strength.md), [민첩](../../core-rules/abilities/dexterity.md), [건강](../../core-rules/abilities/constitution.md), [지능](../../core-rules/abilities/intelligence.md), [매력](../../core-rules/abilities/charisma.md), [지혜](../../core-rules/abilities/wisdom.md)가 2 감소한다. 크리처는 휴식할수록 상태가 나빠진다. |
