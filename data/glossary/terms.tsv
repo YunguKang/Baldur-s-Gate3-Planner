@@ -950,6 +950,7 @@ Burning Age	불타는 시대	draft	low	spell
 Burning Fiercely	맹렬한 연소	draft	low	condition
 Burning Hands	불타는 손길	draft	medium	spell
 burning inn	불타는 여관	draft	low	location
+Burning Overflow	연소 범람	draft	low	feature
 Burning Reflux	타오르는 역류증	draft	low	condition
 Burnished Ring	윤이 나는 반지	draft	low	item
 Burnt Journal	불에 탄 일지	draft	low	item
@@ -1027,6 +1028,7 @@ Caustic Brine	부식성 소금물	draft	low	other
 Caustic Brine (condition)	부식성 소금물 (상태)	draft	low	condition
 Caustic Bulb	부식성 구근	draft	low	item
 Caustic Strikes	부식성 타격	draft	low	feature
+Cauteriser	소작기	draft	low	feature
 Caution Before the Seelie	시리를 경계하라	draft	low	item
 Cave Bear	동굴곰	draft	medium	character
 Cazador	카사도르	draft	medium	character
@@ -1077,6 +1079,7 @@ Chapel Entrance	예배당 입구	draft	low	location
 character creation	캐릭터 생성	draft	high	rule
 Character level	캐릭터 레벨	draft	medium	rule
 Character Summary	캐릭터 요약	draft	low	rule
+Charge	돌진	draft	medium	feature
 Charge (Deep Rothé)	돌진	draft	medium	feature
 Charge-Bound Warhammer	전하 결속 전쟁 망치	draft	low	item
 Charged Lightning: Tempest Steps	충전된 번개: 폭풍의 발걸음	draft	low	condition
@@ -1189,6 +1192,7 @@ Cloak of Protection	보호의 망토	draft	medium	item
 Cloak of Shadows	그림자 망토	draft	low	feature
 Cloak of Shadows (condition)	그림자 망토 (상태)	draft	low	condition
 Cloaker	클로커	draft	medium	creature
+Cloaking Mist	은폐의 안개	draft	low	feature
 Cloaks	망토	draft	high	item
 Cloister of Sombre Embrace	침울한 포옹의 회랑	draft	low	location
 Cloth of Authority	권위의 옷	draft	low	Cloth = clothing; align with The Graceful Cloth / Drunken Cloth (옷)
@@ -2086,6 +2090,7 @@ Elemental Weapon: Fire	원소 무기: 화염	draft	low	spell
 Elemental Weapon: Lightning	원소 무기: 번개	draft	low	spell
 Elemental Weapon: Thunder	원소 무기: 천둥	draft	low	spell
 elementals	원소	draft	medium	creature
+Elements of an Epoch	시대의 원소	draft	low	feature
 Elerrathin's Home	엘레라신의 집	draft	low	location
 Elf	엘프	draft	high	race
 Elfsong Tavern	엘프송 주점	draft	medium	location
@@ -2403,6 +2408,7 @@ Fickle Allegiances	변덕스러운 충성	draft	low	feature
 fiend	악마	draft	low	race
 Fiendish Blessing	악마의 축복	draft	medium	feature
 Fiendish Charm	악마의 매혹	draft	low	spell
+Fiendish Fire	악마의 불	draft	low	feature
 Fiendish Flameblast	악마의 화염 폭발	draft	low	feature
 Fiendish Obeisance	악마의 복종	draft	low	condition
 Fiendish Obeisance: Kneel	악마의 복종: 무릎 꿇기	draft	low	condition
@@ -2425,6 +2431,7 @@ fiends	악마	draft	medium	creature
 Fierce Perilous Stakes	맹렬한 위험한 내기	draft	low	feature
 Fiery Bolt	불타는 화살	draft	low	spell
 Fiery Regurgitation	불타는 역류	draft	low	action
+Fiery Return	화염 되갚기	draft	low	feature
 Figaro Pennygood	피가로 페니굿	draft	medium	character
 Figaro's	피가로의	draft	low	character
 Fighter	파이터	draft	high	class
@@ -2515,6 +2522,7 @@ Flaming Fist Helmet	불주먹 용병단 투구	draft	low	item
 Flaming Fists	불주먹	draft	medium	faction
 Flaming Pete	불타는 피트	draft	low	character
 Flaming Revenge	화염의 복수	draft	low	feature
+Flaming Shroud	불타는 장막	draft	low	feature
 Flaming Sphere	화염 구체	draft	medium	spell
 Flammable Slime Bomb	가연성 점액 폭탄	draft	low	item
 Flashblinder	섬광실명탄	draft	low	item
@@ -3053,6 +3061,7 @@ Headwear	머리 장비	draft	medium	item
 Heal	치유	draft	medium	spell
 Healing	치유	draft	medium	rule
 Healing Incense Aura	치유의 향 오라	draft	low	feature
+Healing Potion	치유 물약	draft	medium	item
 Healing Potion Table	치유 물약 표	draft	low	other
 Healing Radiance	치유의 광휘	draft	medium	feature
 Healing spells	치유 주문	draft	medium	rule
@@ -3122,6 +3131,7 @@ Hellrider Longbow	헬라이더 장궁	draft	low	item
 Hellrider's Pride	헬라이더의 긍지	draft	low	item
 Hells	지옥	draft	medium	location
 Hellsboar	지옥멧돼지	draft	low	creature
+Hellstalker	지옥 추적자	draft	low	feature
 Helm	헬름	draft	high	character
 Helm of Balduran	발두란의 투구	draft	medium	item
 Helmet	투구	draft	high	item
@@ -3263,6 +3273,7 @@ Horns of the Berserker	광전사의 뿔	draft	low	item
 Horrific Visage	끔찍한 형상	draft	low	action
 Hostile	적대적	draft	medium	rule
 Hot Exit	뜨거운 탈출	draft	low	feature
+Hot Little Hands	뜨거운 작은 손	draft	low	feature
 hotbar	단축바	draft	medium	rule
 hotfix	핫픽스	draft	high	rule
 Hound of Ill Omen	흉조의 사냥개	draft	low	feature
@@ -3648,6 +3659,7 @@ Knives in the Dark	어둠 속의 칼날	draft	low	feature
 Knock	문 열기	draft	low	spell
 Knock Knuckle Gloves	노크 너클 장갑	draft	low	item
 Knockback	밀쳐내기	draft	low	feature
+Knockdown Jaws	넘어뜨리는 턱	draft	low	feature
 Knocked Out	의식 불명	draft	low	condition
 Knocked Out (Temporary)	의식 불명 (임시)	draft	low	condition
 Know Thine Enemy	네 적을 알라	draft	low	feature
@@ -4371,6 +4383,7 @@ Murderous Retort	살의의 반격	draft	low	feature
 Murderous Sight	살의의 시선	draft	low	feature
 Murderous Strikes	살인적인 타격	draft	low	condition
 Murmath	머매스	draft	low	character
+Muscular	근육질	draft	low	feature
 Mushroom Circle	버섯 고리	draft	low	location
 Mushroom Enthusiast	버섯 애호가	draft	low	feature
 Music Box	오르골	draft	medium	item
@@ -4425,6 +4438,7 @@ Nature Domain	자연 권역	draft	medium	subclass
 Nature of the Beast	야수의 본성	draft	low	inspiration
 Nature's Snare	자연의 올가미	draft	low	item
 Nature's Step	자연의 걸음	draft	low	item
+Nature's Vengeance	자연의 복수	draft	low	feature
 Nature's Ward	자연의 수호	draft	low	feature
 Nature's Wrath	자연의 분노	draft	medium	feature
 Nauseated	메스꺼움	draft	low	condition
@@ -5198,6 +5212,7 @@ Recast Speak with Dead	망자와 대화 재시전	draft	medium	spell
 Recast Sunbeam	태양 광선 재시전	draft	low	spell
 Recharge	재충전	draft	medium	rule
 Reckless Attack	무모한 공격	draft	medium	feature
+Reckless Roar	무모한 포효	draft	low	feature
 Recognised by Shadows	그림자의 인정	draft	low	inspiration
 Reconfigured: Undead	재구성: 언데드	draft	low	condition
 Reconstituted Arcanist	재구성된 비전술사	draft	low	creature
@@ -5832,6 +5847,7 @@ Shadow Spell Slot	그림자 주문 슬롯	draft	low	feature
 Shadow Step	그림자 걸음	draft	low	feature
 Shadow Strike	그림자 일격	draft	low	feature
 Shadow Strike: Unarmed	그림자 일격: 비무장	draft	low	feature
+Shadow Veil	그림자 베일	draft	low	feature
 Shadow Vestige	그림자 흔적	draft	low	item
 Shadow Visage	그림자 형상	draft	low	condition
 Shadow Walk	그림자 걷기	draft	low	feature
@@ -6310,6 +6326,7 @@ Stallion	종마	draft	medium	feature
 Stalwart Heart	굳센 마음	draft	low	feature
 Stand Like Stone	바위처럼 버티기	draft	low	spell
 Standard (speed)	표준	draft	low	rule
+Standing Torch	세워진 횃불	draft	low	item
 Star Map	별 지도	draft	low	feature
 Star Map: Guiding Bolt	별 지도: 유도 화살	draft	low	align compound parts (was 별자리 지도: 인도의 화살)
 Star Maps	별 지도	draft	medium	align plural
@@ -6504,6 +6521,7 @@ Sunbeam (condition)	태양 광선 (상태)	draft	medium	condition
 Sunder the Heretical	이단 분쇄	draft	low	action
 Sunlight Hypersensitivity	햇빛 과민증	draft	low	feature
 Sunlight Sensitivity	햇빛 민감성	draft	medium	feature
+Sunlight Weakness	햇빛 약점	draft	low	feature
 Sunlit Wetlands	햇빛 드는 습지	draft	low	location
 Sunwalker's Gift	태양을 걷는 자의 선물	draft	low	feature
 Superior Darkvision	상급 암시야	draft	medium	feature
@@ -7026,6 +7044,7 @@ Undying Cruelty	불멸의 잔혹함	draft	low	condition
 Unearthly	초자연적	draft	low	feature
 Unexpected Parenting	뜻밖의 육아	draft	low	background goal
 Unfamiliar Familiarity	낯선 친숙함	draft	low	background goal
+Unfettered Fire	속박 없는 불	draft	low	feature
 Unflinching Protection	굳건한 보호	draft	low	feature
 Unfriendly Fire	비우호적 사격	draft	low	background goal
 Unholy Assassin	부정한 암살자	draft	low	feature
@@ -7086,6 +7105,7 @@ Valeria's	발레리아의	draft	low	character
 Valiant Attack	용맹한 공격	draft	low	feature
 Valiant Damage	용맹한 피해	draft	low	feature
 Valiant Defence	용맹한 방어	draft	low	feature
+Valiant Roll	용맹한 굴림	draft	low	feature
 Valued Customer	소중한 고객	draft	low	feature
 Vampire	뱀파이어	draft	high	race
 Vampire Ascendant	승천한 뱀파이어	draft	medium	feature
@@ -7490,6 +7510,7 @@ Xargrim	자그림	draft	low	character
 Xeph	제프	draft	low	character
 Xorn Scales	조른 비늘	draft	low	item
 Xyanyde	시아나이드	draft	low	item
+Xyanyde's Fire	시아나이드의 불	draft	low	feature
 Yannis	야니스	draft	low	character
 Yawning Portal	야닝 포털	draft	low	location
 Yeenoghu	예노그후	draft	medium	character
