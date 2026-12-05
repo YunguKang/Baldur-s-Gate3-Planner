@@ -487,6 +487,7 @@ Artificial Leech	인공 거머리	draft	low	item
 Artificial Sight	인공 시야	draft	low	feature
 Ascendant Bite	승천자의 물기	draft	low	feature
 Ascended Fiend	승천한 악마	draft	low	condition
+Ascended Vampire	승천한 뱀파이어	draft	medium	character
 Ascension	승천	draft	medium	rule
 Ascension Ritual	승천 의식	draft	medium	rule
 Ash	재	draft	low	rule
@@ -1059,6 +1060,7 @@ Boots of Elemental Momentum	원소 추진력의 장화	draft	low	item
 Boots of Genial Striding	온화한 걸음의 장화	draft	low	item
 Boots of Persistence	끈기의 장화	draft	low	item
 Boots of Psionic Movement	초능력 이동의 장화	draft	low	align Psionic with majority of rows (초능력)
+Boots of Speed	신속의 장화	draft	medium	item
 Boots of Stormy Clamour	폭풍의 소란 장화	draft	low	item
 Boots of Striding	활보의 장화	draft	low	item
 Boots of Uninhibited Kushigo	거침없는 쿠시고의 장화	draft	low	item
@@ -2096,6 +2098,7 @@ Destructive Wave	파괴의 파도	draft	medium	spell
 Destructive Wave: Necrotic	파괴의 파도: 사령	draft	low	spell
 Destructive Wave: Radiant	파괴의 파도: 광휘	draft	low	spell
 Destructive Wrath	파괴의 분노	draft	medium	feature
+Detailed Info	상세 정보	draft	low	rule
 Detailed View	상세 보기	draft	low	rule
 Details	세부 정보	draft	medium	rule
 Detect Evil and Good	선악 탐지	draft	medium	spell
@@ -2922,6 +2925,7 @@ Farslayer of Bhaal Ghislev	바알의 원거리 학살자 기슬레프	draft	low	
 Fast (speed)	빠름	draft	low	rule
 Fast Hands	빠른 손놀림	draft	low	feature
 Fast Movement	빠른 이동	draft	low	feature
+fast travel	빠른 이동	draft	medium	rule
 Fate Must Wait	운명은 기다려야 한다	draft	low	inspiration
 Fate Worse Than Death	죽음보다 못한 운명	draft	low	inspiration
 Father Logan	로건 신부	draft	low	character
@@ -3782,6 +3786,7 @@ Hastened (condition)	신속 (상태)	draft	medium	condition
 HasVerbalComponent	HasVerbalComponent	draft	low	other
 Hat of Fire Acuity	화염 예리함의 모자	draft	low	item
 Hat of Storm Scion's Power	폭풍 후예의 힘의 모자	draft	low	item
+Hat of the Sharp Caster	예리한 시전자의 모자	draft	low	item
 Hatchery	부화장	draft	medium	location
 Hats	모자	draft	medium	item
 Haunted Approach	귀신 들린 접근	draft	low	condition
@@ -3882,9 +3887,11 @@ Hellish Resistance	지옥의 저항	draft	medium	feature
 Hellish Sphere	지옥의 구체	draft	low	condition
 Hellish Sphere (aura)	지옥의 구체 (오라)	draft	low	condition
 Hellish Sphere (condition)	지옥의 구체 (상태)	draft	low	condition
+Hellrider	헬라이더	draft	medium	character
 Hellrider Cleric	헬라이더 클레릭	draft	low	creature
 Hellrider Longbow	헬라이더 장궁	draft	low	item
 Hellrider Paladin	헬라이더 팔라딘	draft	low	character
+Hellrider Platoon	헬라이더 소대	draft	low	feature
 Hellrider's Pride	헬라이더의 긍지	draft	low	item
 Hells	지옥	draft	medium	location
 Hellsboar	지옥멧돼지	draft	low	creature
@@ -5260,6 +5267,7 @@ Milil	밀릴	draft	medium	character
 Milk bowl	우유 그릇	draft	low	item
 Miller	밀러	draft	low	character
 Mimic	미믹	draft	high	creature
+Min Level	최소 레벨	draft	medium	rule
 Mind Blast	정신 폭발	draft	medium	feature
 mind flayer	마인드 플레이어	draft	high	race
 Mind Flayer (windmill)	마인드 플레이어 (풍차)	draft	medium	creature
@@ -5568,6 +5576,7 @@ Nature's Step	자연의 걸음	draft	low	item
 Nature's Vengeance	자연의 복수	draft	low	feature
 Nature's Ward	자연의 수호	draft	low	feature
 Nature's Wrath	자연의 분노	draft	medium	feature
+Nauseate	구역질	draft	low	condition
 Nauseated	메스꺼움	draft	low	condition
 Nauseous	메스꺼움	draft	low	condition
 Nautiloid	노틸로이드	draft	high	location
@@ -6005,6 +6014,7 @@ Penalty	페널티	draft	medium	rule
 Penchant for Diplomacy	외교적 기질	draft	low	inspiration
 Pentacrush	펜타크러시	draft	low	feature
 Penumbral Armour	반그림자 갑옷	draft	low	item
+Per attack	공격마다	draft	low	rule
 Per Battle	전투마다	draft	low	rule
 Per combat	전투마다	draft	medium	rule
 Per turn	턴마다	draft	low	rule
@@ -6690,6 +6700,7 @@ Restrained (chair)	포박 (의자)	draft	medium	condition
 Restrained (status group)	포박 (상태 그룹)	draft	medium	rule
 Restraining	포박 중	draft	low	condition
 Retaliate	응징	draft	low	spell
+Retinue of the Vampire Lord	뱀파이어 군주의 수행단	draft	low	feature
 Retributive Brainquake	응보의 뇌진동	draft	low	spell
 Retributive Justice	응보의 정의	draft	low	condition
 Retributive Justice (Amelyssan)	응보의 정의 (아멜리산)	draft	low	condition
@@ -7435,6 +7446,7 @@ Shield of Devotion: Aid	헌신의 방패: 원조	draft	low	spell
 Shield of Faith	신앙의 방패	draft	medium	spell
 Shield of Faith (condition)	신앙의 방패 (상태)	draft	medium	condition
 Shield of Returning	귀환의 방패	draft	low	item
+Shield of Scorching Reprisal	타오르는 응징의 방패	draft	low	item
 Shield of Screams	비명의 방패	draft	low	spell
 Shield of Shielding	방어의 방패	draft	low	item
 Shield of the Moon	달의 방패	draft	low	feature
@@ -7475,6 +7487,7 @@ Shove distance	밀치기 거리	draft	medium	rule
 Shove Off	밀어 떨어뜨리기	draft	low	achievement
 Shoved	밀쳐짐	draft	low	condition
 Shovel	셔블 [쿼짓 이름] | 삽 [도구]	draft	low	character
+Show code	코드 보기	draft	low	rule
 Show Sneak Cones	시야 원뿔 표시	draft	low	ui
 Show Them How It's Done	이렇게 하는 거란다	draft	low	feature
 Shred Armour	갑옷 찢기	draft	low	feature
@@ -8795,6 +8808,7 @@ Unstoppable	저지 불가	draft	low	condition
 Untenable Secret	감당할 수 없는 비밀	draft	low	spell
 Untenable Secret (condition)	감당할 수 없는 비밀 (상태)	draft	medium	condition
 Untenable Secret: Effect	감당할 수 없는 비밀: 효과	draft	medium	condition
+Until combat end	전투 종료 시까지	draft	medium	rule
 Until long rest	긴 휴식 전까지	draft	medium	table phrase
 Until short rest	짧은 휴식 전까지	draft	medium	table phrase
 Unwanted Masterwork Gauntlets	원치 않는 걸작 건틀릿	draft	low	item
@@ -9138,6 +9152,7 @@ Wicker Chest	고리버들 상자	draft	low	item
 Wilbur	윌버	draft	low	character
 Wild Magic	야생 마법	draft	high	subclass
 Wild Magic (barbarian subclass)	야생 마법 (바바리안 하위 클래스)	draft	medium	subclass
+Wild Magic (passive feature)	야생 마법 (지속 효과 특성)	draft	low	feature
 Wild Magic (sorcerer subclass)	야생 마법 (소서러 하위 클래스)	draft	medium	subclass
 Wild Magic barbarian	야생 마법 바바리안	draft	medium	class
 Wild Magic effect	야생 마법 효과	draft	medium	feature
