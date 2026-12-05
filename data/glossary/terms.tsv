@@ -1748,6 +1748,7 @@ Corvus	코르부스	draft	low	character
 Corvus Celer	코르부스 켈레르	draft	low	character
 Corvus Major	코르부스 마요르	draft	low	character
 Cosmic Omen	우주의 징조	draft	low	feature
+Cosmic Omen (resource)	우주의 징조 (자원)	draft	medium	feature
 Cosmic Omen of Weal	길한 우주의 징조	draft	low	feature
 Cosmic Omen of Weal: Attack Roll	길한 우주의 징조: 명중 굴림	draft	medium	feature
 Cosmic Omen of Weal: Saving Throw	길한 우주의 징조: 내성 굴림	draft	medium	feature
@@ -3497,6 +3498,7 @@ Gleamdance Dagger	빛춤 단검	draft	low	item
 Gleamdance Dagger: Glowing	빛춤 단검: 빛남	draft	low	feature
 Gleamdancer	빛춤꾼	draft	low	feature
 Gleeful Clong	신난 클롱	draft	low	character
+Glimmergad's Selgaunt Fiddle	글리머가드의 셀가운트 피들	draft	low	item
 Glimpse of Freedom	자유의 일별	draft	low	condition
 Globe of Invulnerability	무적의 구체	draft	medium	spell
 Gloom Stalker	어둠 추적자	draft	medium	subclass
@@ -3799,6 +3801,7 @@ Harmonic Dueller	조화로운 결투가	draft	low	feature
 Harmonised	조화됨	draft	low	condition
 Harmonium Halberd	하모니움 미늘창	draft	low	item
 Harmony of Fire and Water	불과 물의 조화	draft	low	feature
+Harold	해럴드	draft	medium	item
 Haroldish Doom	해럴드식 파멸	draft	low	feature
 Harp-Shaped Pin	하프 모양 핀	draft	low	item
 Harper	하퍼	draft	high	faction
@@ -4571,6 +4574,7 @@ Ki Restoration (greater)	기 회복 (상급)	draft	low	feature
 Ki Restoration (lesser)	기 회복 (하급)	draft	low	feature
 Ki-Empowered Strikes	기가 실린 일격	draft	low	feature
 Ki-Rin Hair	기린 털	draft	low	item
+Kiam Goda's Kilat Drum	키암 고다의 킬라트 드럼	draft	low	item
 Kick Up Muck	진흙 차올리기	draft	low	feature
 Kicking the Rust Bucket	깡통 걷어차기	draft	low	feature
 Kill 'Em While They're Young	어릴 때 죽여라	draft	low	background goal
@@ -5394,6 +5398,8 @@ Mist Form	안개 형상	draft	low	condition
 Mist Stance	안개 자세	draft	low	feature
 Mistress of Souls	영혼의 여주인	draft	low	character
 Misty Escape	안개 탈출	draft	medium	feature
+Misty Escape (Cazador Szarr)	안개 탈출 (카사도르 자르)	draft	medium	feature
+Misty Escape (disambiguation)	안개 탈출 (동음이의)	draft	medium	feature
 Misty Escape (Vampire Ascendant)	안개 탈출 (승천한 뱀파이어)	draft	low	feature
 Misty Presence	안개의 존재	draft	low	feature
 Misty Step	안개 걸음	draft	high	spell
@@ -5931,6 +5937,7 @@ Oskar Fevras	오스카 페브라스	draft	medium	character
 Oskar Fevras (Painting)	오스카 페브라스 (그림)	draft	low	item
 Oskar's	오스카의	draft	medium	character
 Oskar's Atelier	오스카의 화실	draft	low	location
+Other ways to learn	기타 습득 방법	draft	medium	rule
 Otherworldly Leap	이계의 도약	draft	low	feature
 Otherworldly Miasma	이계의 독기	draft	low	condition
 Otherworldly Miasma (non-githyanki)	이계의 독기 (기스양키가 아닌 경우)	draft	low	condition
@@ -6099,7 +6106,11 @@ Perform 'Old Time Battles'	공연 '옛 시절의 전투'	draft	low	feature
 Perform 'Sing for Me'	공연 '나를 위해 노래해 줘'	draft	low	feature
 Perform 'The Power'	공연 '힘'	draft	low	feature
 Perform 'The Queen's High Seas'	공연 '여왕의 드넓은 바다'	draft	low	feature
+Perform (disambiguation)	공연 (동음이의)	draft	medium	feature
+Perform (drum)	공연 (드럼)	draft	medium	feature
+Perform (flute)	공연 (플루트)	draft	medium	feature
 Perform (lute)	공연 (류트)	draft	low	feature
+Perform (violin)	공연 (바이올린)	draft	medium	feature
 Perform (whistle)	공연 (휘파람)	draft	low	feature
 Performance	공연	draft	medium	skill
 Performer	공연가	draft	low	feature; 재주
@@ -6823,6 +6834,7 @@ Ring of Colour Spray	색 분사의 반지	draft	low	item
 Ring of Elemental Infusion	원소 주입의 반지	draft	medium	item
 Ring of Evasion	회피의 반지	draft	low	item
 Ring of Exalted Marrow	고귀한 골수의 반지	draft	low	item
+Ring of Feywild Sparks	페이와일드 불꽃의 반지	draft	medium	item
 Ring of Flinging	투척의 반지	draft	low	item
 Ring of Free Action	자유 행동의 반지	draft	medium	item
 Ring of Geniality	상냥함의 반지	draft	low	item
@@ -9188,6 +9200,7 @@ Weakened Constitution	건강 약화	draft	low	condition
 Weakened Intelligence	지능 약화	draft	low	condition
 Weakened Wisdom	지혜 약화	draft	low	condition
 Weakening Strike	약화의 일격	draft	medium	condition/feature
+Weal	길한 [우주의 징조]	draft	low	feature
 weapon	무기	draft	high	item
 weapon action	무기 행동	draft	medium	rule
 Weapon Action DC	무기 행동 난이도	draft	medium	rule
