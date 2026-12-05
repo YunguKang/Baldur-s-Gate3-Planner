@@ -285,6 +285,7 @@ Amulets	목걸이	draft	high	item
 An Absolute Douceur	절대자의 뇌물	draft	low	feature
 An Acquired Taste	익숙해져야 아는 맛	draft	low	feature
 An Apocalyptic Deal	종말적인 거래	draft	low	background goal
+An Apple a Day	하루에 사과 하나	draft	low	feature
 An Apple a Day Keeps the Scalpel Away	하루 사과 한 알이면 메스가 필요 없다	draft	low	feature
 An Artist in Need	곤경에 처한 예술가	draft	low	feature
 An Exotic Charter	이국적인 허가장	draft	low	inspiration
@@ -349,6 +350,7 @@ Arabella	아라벨라	draft	high	character
 Arabella's	아라벨라의	draft	low	other
 Arabella's Shadow Entangle	아라벨라의 그림자 얽힘	draft	low	feature
 Arabellan Dry	아라벨 드라이	draft	low	item
+Arachnid Compulsion	거미류 강제	draft	low	feature
 Arachnid Jump	거미류 도약	draft	low	feature
 Aradin	아라딘	draft	medium	character
 Araj	아라즈	draft	low	character
@@ -520,6 +522,7 @@ Astral Plane	아스트랄계	draft	medium	location
 Astral Prism	아스트랄 프리즘	draft	medium	item
 Astral Rift	아스트랄 균열	draft	low	spell
 Astral Sea	아스트랄 해	draft	medium	location
+Astral Step	아스트랄 걸음	draft	low	feature
 Astral-Touched Tadpole	아스트랄에 닿은 올챙이	draft	low	item
 Astrally Projected	아스트랄 투사됨	draft	low	condition
 At Death's Door	죽음의 문턱	draft	low	condition
@@ -684,6 +687,7 @@ Barrelstalk	통버섯	draft	low	item
 Barsik	바르시크	draft	low	character
 Barter	물물교환	draft	medium	rule
 Barth	바스	draft	low	character
+Base	기본	draft	low	rule
 Base racial speed	종족 기본 속도	draft	low	rule
 Base Speed	기본 속도	draft	low	rule
 Basic Poison	기본 독	draft	medium	item
@@ -697,6 +701,7 @@ Battered Lute	낡은 류트	draft	low	item
 Battle Acuity	전투 예리함	draft	low	feature
 Battle Manoeuvres	전투 기법	draft	medium	feature
 Battle Master	전투의 대가	draft	medium	class
+Battle-Ready Owlbear	전투 태세 아울베어	draft	low	creature
 Battleaxes	전투 도끼	draft	medium	item
 Battlemage's Power	전투마법사의 힘	draft	low	feature
 Beacon of Hope	희망의 등불	draft	medium	spell
@@ -705,6 +710,7 @@ Beak Attack	부리 공격	draft	low	feature
 Bear	곰	draft	high	race
 Bear Companion	곰 동료	draft	low	creature
 Bear Heart	곰의 심장	draft	medium	feature
+Bear Wild Shape	곰 야생 변신	draft	low	feature
 Bear's Endurance	곰의 인내력	draft	medium	spell
 Bearclaw	베어클로	draft	low	character
 beast	야수	draft	high	other; creature type
@@ -808,6 +814,7 @@ Bitter Divorce	쓰라린 이혼	draft	low	item
 Blabbermouth	수다쟁이	draft	low	inspiration
 Black	블랙	draft	low	other
 Black Dragonborn	블랙 드래곤본	draft	medium	race
+Black Fist Enforcers	검은 주먹 집행자	draft	low	creature
 Black Gauntlet	블랙 건틀릿	draft	low	character
 Black Hand	검은 손	draft	medium	character
 Black Hole	블랙홀	draft	medium	feature
@@ -891,6 +898,7 @@ Blindsight	맹안시	draft	low	feature
 Blingdenstone Blush	블링덴스톤 블러시	draft	low	item
 Blink	점멸	draft	medium	spell
 Blink (condition)	점멸 (상태)	draft	high	condition
+Blink-of-an-eye Bolt	눈 깜짝할 사이의 볼트	draft	low	feature
 Blink: Teleport	점멸: 순간이동	draft	low	feature
 Blinked to the Ethereal Plane	에테르계로 점멸함	draft	low	condition
 Bliss Spores	환희의 포자	draft	low	condition
@@ -1119,6 +1127,7 @@ Burning	연소	draft	medium	condition; 화상 표기 가능성
 Burning (Orthonic)	연소 (오르손)	draft	low	condition
 Burning Acid	타오르는 산	draft	low	condition
 Burning Age	불타는 시대	draft	low	spell
+Burning Claws	불타는 발톱	draft	low	feature
 Burning Fiercely	맹렬한 연소	draft	low	condition
 Burning Hands	불타는 손길	draft	medium	spell
 burning inn	불타는 여관	draft	low	location
@@ -1209,6 +1218,7 @@ Caustic Brew	부식성 양조주	draft	low	condition
 Caustic Brine	부식성 소금물	draft	low	other
 Caustic Brine (condition)	부식성 소금물 (상태)	draft	low	condition
 Caustic Bulb	부식성 구근	draft	low	item
+Caustic Claws	부식성 발톱	draft	low	feature
 Caustic Overflow	부식성 범람	draft	low	feature
 Caustic Retort	부식성 응수	draft	low	condition/feature
 Caustic Strikes	부식성 타격	draft	low	feature
@@ -4147,6 +4157,7 @@ Ironvine Shield	철덩굴 방패	draft	low	item
 Ironwood Club	철목 곤봉	draft	low	item
 Ironwood Harmony	철목의 조화	draft	low	condition
 Irresistible Dance	참을 수 없는 춤	draft	medium	condition
+IsAttack	IsAttack	draft	high	rule
 Isbeth	이스베스	draft	low	character
 IsConcentration	IsConcentration	draft	low	other
 IsEnemySpell	IsEnemySpell	draft	low	other
@@ -6130,6 +6141,7 @@ Rare	희귀	draft	high	other; 희귀도
 Raspberry	산딸기	draft	low	item
 Rat	쥐	draft	high	creature
 Rat Bat	쥐 방망이	draft	low	item
+Rat Combatant	쥐 전투원	draft	low	creature
 Rat King	쥐의 왕	draft	low	inspiration
 Rath	라스	draft	medium	character
 Ratin Sesescor	라틴 세세스코르	draft	low	character
@@ -8057,6 +8069,7 @@ Tingmiaq	팅미악	draft	low	character
 Tinker	땜장이	draft	low	feature
 Tiny	초소형	draft	medium	rule
 Tiny (Goblin)	초소형 (고블린)	draft	low	character
+Tiny Spider	초소형 거미	draft	low	creature
 Tipping the Scales	저울 기울이기	draft	low	inspiration
 Tippler's Rage	술꾼의 격노	draft	low	feature
 Titanstring Bow	타이탄 시위 활	draft	low	item
@@ -8103,6 +8116,7 @@ Toxic Infection	독성 감염	draft	low	condition
 Toxic Reflux	독성 역류증	draft	low	condition
 Toxic Secretions	독성 분비물	draft	low	feature
 toxin	독소	draft	low	item
+Toxin Vent	독소 환기구	draft	low	location
 trade inventory	거래 목록	draft	low	rule
 Trader	상인	draft	medium	rule
 Trader gold tables	상인 금화 표	draft	low	rule
