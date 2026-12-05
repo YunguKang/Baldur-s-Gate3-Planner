@@ -16,7 +16,7 @@ wiki_categories:
 # 눈자루 행동 (Eyestalk Action)
 
 - [자원](resources.md)
-- 핵심 행동
+- 기본 행동
 - • [행동](resources.md)<br>• [추가 행동](resources.md)<br>• [이동 속도](resources.md)<br>• [반응](resources.md)
 - 주문 슬롯 자원
 - • [그림자 주문 슬롯](https://bg3.wiki/wiki/Spells#Shadow_Spell_Slot)<br>• [주문 슬롯](https://bg3.wiki/wiki/Spells#Spell_slots)<br>• [워락 주문 슬롯](https://bg3.wiki/wiki/Spells#Pact_Magic)
