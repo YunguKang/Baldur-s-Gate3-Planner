@@ -1,7 +1,7 @@
 ---
 id: sg-sleeping
 title_en: SG Sleeping
-title_ko: 'SG Sleeping (상태 그룹)'
+title_ko: 'SG Sleeping 상태 그룹'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions/technical
 source_url: https://bg3.wiki/wiki/SG_Sleeping
@@ -13,7 +13,7 @@ wiki_categories:
 - Status groups
 ---
 
-# SG Sleeping (상태 그룹) (SG Sleeping)
+# SG Sleeping 상태 그룹 (SG Sleeping)
 
 **SG_Sleeping**은 [상태 그룹](https://bg3.wiki/wiki/Status_group)이다.
 

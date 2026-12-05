@@ -1,7 +1,7 @@
 ---
 id: sg-weaponcoating
 title_en: SG WeaponCoating
-title_ko: SG WeaponCoating (상태 그룹)
+title_ko: SG WeaponCoating 상태 그룹
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions/technical
 source_url: https://bg3.wiki/wiki/SG_WeaponCoating
@@ -13,7 +13,7 @@ wiki_categories:
 - Status groups
 ---
 
-# SG WeaponCoating (상태 그룹) (SG WeaponCoating)
+# SG WeaponCoating 상태 그룹 (SG WeaponCoating)
 
 **SG_WeaponCoating**은 [상태 그룹](https://bg3.wiki/wiki/Status_group)이다.
 

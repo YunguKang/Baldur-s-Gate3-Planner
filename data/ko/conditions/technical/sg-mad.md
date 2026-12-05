@@ -1,7 +1,7 @@
 ---
 id: sg-mad
 title_en: SG Mad
-title_ko: SG Mad (상태 그룹)
+title_ko: SG Mad 상태 그룹
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions/technical
 source_url: https://bg3.wiki/wiki/SG_Mad
@@ -13,7 +13,7 @@ wiki_categories:
 - Status groups
 ---
 
-# SG Mad (상태 그룹) (SG Mad)
+# SG Mad 상태 그룹 (SG Mad)
 
 **SG_Mad**는 [상태 그룹](https://bg3.wiki/wiki/Status_group)이다.
 

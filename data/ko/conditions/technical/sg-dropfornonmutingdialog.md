@@ -1,7 +1,7 @@
 ---
 id: sg-dropfornonmutingdialog
 title_en: SG DropForNonMutingDialog
-title_ko: SG DropForNonMutingDialog (상태 그룹)
+title_ko: SG DropForNonMutingDialog 상태 그룹
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions/technical
 source_url: https://bg3.wiki/wiki/SG_DropForNonMutingDialog
@@ -13,7 +13,7 @@ wiki_categories:
 - Status groups
 ---
 
-# SG DropForNonMutingDialog (상태 그룹) (SG DropForNonMutingDialog)
+# SG DropForNonMutingDialog 상태 그룹 (SG DropForNonMutingDialog)
 
 **SG_DropForNonMutingDialog**는 [상태 그룹](https://bg3.wiki/wiki/Status_group)이다. 이 상태 그룹에 속한 상태는 해당 상태를 가진 캐릭터가 대화에 들어가면 일시적으로 비활성화된다.
 

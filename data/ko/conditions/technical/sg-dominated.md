@@ -1,7 +1,7 @@
 ---
 id: sg-dominated
 title_en: SG Dominated
-title_ko: SG Dominated (상태 그룹)
+title_ko: SG Dominated 상태 그룹
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions/technical
 source_url: https://bg3.wiki/wiki/SG_Dominated
@@ -13,7 +13,7 @@ wiki_categories:
 - Status groups
 ---
 
-# SG Dominated (상태 그룹) (SG Dominated)
+# SG Dominated 상태 그룹 (SG Dominated)
 
 **SG_Dominated**는 [상태 그룹](https://bg3.wiki/wiki/Status_group)이다. 이 상태 그룹에 속한 상태는 대체로 영향받은 개체의 조종권을 그 상태를 적용한 쪽에 부여한다.
 
