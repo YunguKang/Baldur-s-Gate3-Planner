@@ -51,7 +51,7 @@ wiki_categories:
 
 ### 저항을 주는 것
 
-- [이층 작업: 낙하](https://bg3.wiki/wiki/Second-Story_Work:_Falling): 로그가 레벨 3에서 [시프](https://bg3.wiki/wiki/Thief) 하위 클래스를 선택하면 얻는 클래스 특성.[4]
+- [이층 침입술: 낙하](https://bg3.wiki/wiki/Second-Story_Work:_Falling): 로그가 레벨 3에서 [시프](https://bg3.wiki/wiki/Thief) 하위 클래스를 선택하면 얻는 클래스 특성.[4]
 - [느린 낙하](https://bg3.wiki/wiki/Slow_Fall): 몽크가 레벨 4에서 얻는 반응.
 - [야수의 형상: 침팬지](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Chimpanzee): [야생의 심장](https://bg3.wiki/wiki/Wildheart) 하위 클래스를 선택한 바바리안이 레벨 6 또는 10에서 고를 수 있는 클래스 특성.
 - [고양이의 우아함](https://bg3.wiki/wiki/Cat's_Grace): [능력 강화](https://bg3.wiki/wiki/Enhance_Ability)의 변형으로, 바드, 클레릭, 드루이드, 소서러가 레벨 3에서 쓸 수 있으며 [우아한 옷](https://bg3.wiki/wiki/The_Graceful_Cloth)으로도 얻을 수 있다.

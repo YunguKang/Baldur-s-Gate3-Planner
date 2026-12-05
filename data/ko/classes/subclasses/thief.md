@@ -29,7 +29,7 @@ wiki_categories:
 
 - **[빠른 손놀림](../../features/passive/fast-hands.md)**: [추가 행동](../../core-rules/resources.md)을 하나 더 얻으며, 기존의 어떤 추가 행동에든 사용할 수 있다.
 
-- **[이층 작업: 낙하](../../features/passive/second-story-work-falling.md)**: 떨어지는 기술을 통달해 [낙하 피해](../../core-rules/falling-damage.md)에 [저항](../../core-rules/resistances.md)을 얻는다.
+- **[이층 침입술: 낙하](../../features/passive/second-story-work-falling.md)**: 떨어지는 기술을 통달해 [낙하 피해](../../core-rules/falling-damage.md)에 [저항](../../core-rules/resistances.md)을 얻는다.
 
 ### 9레벨
 
