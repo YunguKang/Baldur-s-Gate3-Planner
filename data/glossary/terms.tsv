@@ -294,6 +294,7 @@ An Iron Fist	철권	draft	low	background goal
 An Overdue Slaughter	때늦은 도살	draft	low	background goal
 Ancestry	선조	draft	low	feature
 Ancient Altar	고대 제단	draft	low	item
+Ancient Forge	고대 대장간	draft	low	location
 Ancient Grudges	오랜 원한	draft	low	feature
 Ancient Lair	고대의 은신처	draft	low	location
 Ancient Mud Mephit	고대 진흙 메핏	draft	low	character
@@ -694,6 +695,7 @@ Base	기본	draft	low	rule
 Base racial speed	종족 기본 속도	draft	low	rule
 Base Speed	기본 속도	draft	low	rule
 Basic Poison	기본 독	draft	medium	item
+Basilisk Gate	바실리스크 관문	draft	low	location
 Basilisk Gate Barracks	바실리스크 관문 병영	draft	low	location
 Basilisk Oil	바실리스크 기름	draft	medium	item
 Basket	바스켓	draft	low	character
@@ -1035,6 +1037,7 @@ Boulder Trap	바위 함정	draft	low	item
 bound	결속	draft	low	feature
 Bound Weapon	결속된 무기	draft	low	condition
 Bounty Hunter	현상금 사냥꾼	draft	medium	feature; ranger favoured enemy
+Bout of Storms	폭풍의 발작	draft	low	feature
 Bow of the Banshee	밴시의 활	draft	low	item
 Box of Fireworks	폭죽 상자	draft	low	item
 Box of Oddfire Fireworks	기묘한 불꽃 폭죽 상자	draft	low	item
@@ -1379,6 +1382,7 @@ circus	서커스	draft	medium	location
 Circus of the Last Days	최후의 날 서커스	draft	low	location
 Cirian	시리안	draft	low	character
 Cirrus	시러스	draft	low	character
+City Sewers	도시 하수도	draft	low	location
 Civil Militia	시민 민병대	draft	medium	feature
 class	클래스	draft	high	rule
 class action	클래스 행동	draft	medium	rule
@@ -1914,6 +1918,9 @@ Deafened	귀먹음	draft	medium	condition
 Death	죽음	draft	medium	other
 Death Burst	죽음의 폭발	draft	low	action
 Death Burst (Cold)	죽음의 폭발 (냉기)	draft	low	spell
+Death Burst (Fire)	죽음의 폭발 (화염)	draft	low	feature
+Death Burst (Ghoul)	죽음의 폭발 (구울)	draft	low	feature
+Death Burst (Mud)	죽음의 폭발 (진흙)	draft	low	feature
 Death Burst: Cold	죽음의 폭발: 냉기	draft	low	feature
 Death Domain	죽음 권역	draft	medium	subclass
 Death Drinker	죽음을 마시는 자	draft	low	feature
@@ -2077,6 +2084,7 @@ Dipped in Poison	독에 담금	draft	low	condition
 Dire Raven	다이어 레이븐	draft	low	creature
 Dire Raven Companion	다이어 레이븐 동료	draft	low	creature
 Dire Wolf	다이어 울프	draft	medium	creature
+Direct Connections	직접 연결	draft	low	rule
 Dirt Mound	흙더미	draft	medium	item
 Dirty Advantage	더러운 이점	draft	low	condition
 Dirty Trick	더러운 속임수	draft	low	feature
@@ -2547,6 +2555,7 @@ Embrace of the Inferno	지옥불의 포옹	draft	low	spell
 Embrace Your Potential	잠재력을 받아들여라	draft	low	quest
 Embracing the Environment	환경 받아들이기	draft	low	feature
 Emerald Grove	에메랄드 숲	draft	medium	location
+Emerald Grove Environs	에메랄드 숲 주변	draft	low	location
 Empathy for the Fallen	쓰러진 이를 향한 공감	draft	low	inspiration
 Emperor	황제	draft	medium	character
 Empowered Evocation	강화된 방출술	draft	low	feature
@@ -3116,6 +3125,7 @@ Friend of the Family	가족의 친구	draft	low	feature
 Friends	친구	draft	medium	spell
 Friends (condition)	친구 (상태)	draft	medium	condition
 Friends in Low Places	낮은 곳의 친구들	draft	low	background goal
+Friends Only	친구만	draft	low	rule
 Frighten	공포 유발	draft	low	feature
 Frightened	공포	draft	medium	condition
 Frightened (Mortal Reminder)	공포 (필멸의 암시)	draft	low	condition
@@ -3638,6 +3648,7 @@ Healing spells	치유 주문	draft	medium	rule
 Healing Vapours	치유의 증기	draft	low	feature
 Healing Word	치유의 단어	draft	medium	spell
 Heapside Prison	힙사이드 감옥	draft	low	location
+Heapside Strand	힙사이드 해안	draft	low	location
 Heart	심장	draft	medium	item
 Heart Ablaze	불타오르는 심장	draft	low	feature
 Heart of Ice	얼음의 심장	draft	low	feature
@@ -4034,6 +4045,7 @@ Incapacitating Condition	행동 불능 상태	draft	medium	rule
 Incapacitating Conditions	행동 불능 상태	draft	low	rule
 Incinerate	소각	draft	low	action
 Incineration Caster	소각 발사기	draft	low	item
+Incineration Caster: Overheat	소각 발사기: 과열	draft	low	feature
 Incise Ligaments	인대 절개	draft	low	feature
 Incite	고무	draft	low	feature
 Inciting Howl	선동의 울부짖음	draft	low	feature
@@ -4689,6 +4701,7 @@ Low	낮음	draft	low	rule
 low ground	저지대	draft	medium	rule
 Lowa	로와	draft	low	character
 Lower City	하부 도시	draft	medium	location
+Lower City Central Wall	하부 도시 중앙 성벽	draft	low	location
 Lower City Graveyard	하부 도시 묘지	draft	low	location
 Lower City Pass	하부 도시 통행증	draft	low	item
 Lower City Sewers	하부 도시 하수도	draft	low	align with Lower City
@@ -5158,6 +5171,7 @@ Morningstars	모닝스타	draft	low	item
 Morphic Ambush	변형 매복	draft	low	feature
 Morphic Brine Explosion	변형 염수 폭발	draft	low	feature
 Morphic Pool	변형의 웅덩이	draft	low	location
+Morphic Pool Dock	변형의 웅덩이 선착장	draft	low	location
 Mortal Reminder	필멸의 경고	draft	low	feature
 Mortal Uncoiling	필멸의 풀림	draft	low	feature
 Mortally Wounded	치명상	draft	low	condition
@@ -5216,6 +5230,7 @@ Multiclass	멀티클래스	draft	high	rule
 Multiclass Proficiencies	멀티클래스 숙련	draft	low	rule
 multiclassing	멀티클래스	draft	high	rule
 Multipass	멀티패스	draft	low	feature
+Multiplayer	멀티플레이	draft	high	rule
 MultiplyEffectsByDuration	MultiplyEffectsByDuration	draft	high	other
 mummy	미라	draft	high	race
 Mummy (Create Undead)	미라 (언데드 생성)	draft	medium	creature
@@ -5537,6 +5552,7 @@ One-Eyed	외눈	draft	low	feature
 One-handed	한손	draft	medium	rule
 one-third caster	3분의 1 시전자	draft	low	rule
 Onilla	오닐라	draft	low	character
+Online Visibility	온라인 공개 범위	draft	low	rule
 Onus of Battle	전투의 책무	draft	low	condition
 ooze	점액	draft	low	race
 Open for a Surprise	열면 놀랄 물건	draft	low	feature
@@ -5557,6 +5573,7 @@ Orcus	오르쿠스	draft	medium	character
 Ordinary Practises in Extraordinary Times	비상한 시기의 평범한 관행	draft	low	inspiration
 Organ Rearranger	장기 재배치자	draft	low	feature
 Origin	오리진	draft	medium	other; 오리진 캐릭터
+Origin Character	오리진 캐릭터	draft	medium	rule
 Origin Companions	오리진 동료	draft	medium	character
 Origins	오리진	draft	medium	other
 Orin	오린	draft	high	character
@@ -5920,6 +5937,7 @@ Potion of Vitality	활력의 물약	draft	low	item
 Potions of Greater Healing	상급 치유 물약	draft	medium	item
 Potions of Healing	치유 물약	draft	high	item
 Pounce	덮치기	draft	low	spell
+Pounce (Hook Horror)	덮치기 (후크 호러)	draft	low	feature
 Power Corrupts	권력은 부패한다	draft	low	inspiration
 Power Corrupts... Absolutely	권력은 부패한다... 절대적으로	draft	low	inspiration
 Power Word Kill	권능어: 죽음	draft	medium	spell
@@ -6331,6 +6349,7 @@ Reporting for Duty	임무 보고	draft	low	feature
 Reposition Malefactor	악인 재배치	draft	low	feature
 Reprimand	질책	draft	low	feature
 Repulsion Mine	척력 지뢰	draft	low	item
+Repulsion Mine (action)	척력 지뢰 (행동)	draft	low	feature
 Repulsor	반발	draft	low	feature
 reputation	평판	draft	low	rule
 Request Surgical Instrument	수술 도구 요청	draft	low	feature
@@ -6456,6 +6475,7 @@ Ritual spells	의식 주문	draft	medium	rule
 Riverside Teahouse	강변 찻집	draft	low	location
 Rivington	리빙턴	draft	medium	location
 Rivington Rats	리빙턴 쥐떼	draft	low	other
+Road to Baldur's Gate	발더스 게이트로 가는 길	draft	low	location
 Roadside Cliffs	길가 절벽	draft	low	location
 Roah	로아	draft	medium	character
 Roah Moonglow	로아 문글로우	draft	medium	character
@@ -7007,6 +7027,7 @@ Shadow-Cursed Zealot	그림자 저주에 걸린 광신도	draft	low	creature
 Shadow-Whiskers	그림자 수염	draft	low	character
 Shadowblend	그림자 융화	draft	low	feature
 Shadowdark Ale	섀도다크 에일	draft	low	item
+Shadowed Battlefield	그림자 드리운 전장	draft	low	location
 Shadowed Spirit of the Land	그림자에 물든 대지의 정령	draft	low	creature
 Shadowfell	섀도펠	draft	medium	location
 Shadowheart	섀도하트	draft	high	character
@@ -7155,6 +7176,7 @@ Sickly	병약함	draft	low	condition
 Siggy	시기	draft	low	character
 Sight mechanics	시야 메커니즘	draft	low	rule
 Sights of the Seelie: Summon Deva	시리의 시야: 데바 소환	draft	low	spell
+Sigil Circle	인장 원	draft	low	location
 Sign of Ill Omen	흉조의 징표	draft	low	feature
 Signalling Cry	신호 울음	draft	low	feature
 Signed Trade Visa	서명된 무역 허가증	draft	low	item
@@ -7372,6 +7394,7 @@ Souls Sacrificed: 2	희생한 영혼: 2	draft	low	condition
 Source	출처	draft	medium	rule
 Soured Taste	시큼해진 맛	draft	low	feature
 South Span Checkpoint	남쪽 교각 검문소	draft	low	location
+South Span of Wyrm's Crossing	웜 교차로 남쪽 교각	draft	low	location
 Sovereign	군주	draft	medium	character
 Sovereign Glut	군주 글럿	draft	medium	character
 Sovereign Spaw	군주 스포	draft	medium	character
@@ -7797,6 +7820,7 @@ Sussur Dagger	서서 단검	draft	medium	item
 Sussur Flower Antimagic Field	서서 꽃 반마법장	draft	low	condition
 Sussur Greatsword	서서 대검	draft	medium	item
 Sussur Sickle	서서 낫	draft	medium	item
+Sussur Tree	서서 나무	draft	medium	location
 Sussur Tree Bark	서서 나무 껍질	draft	medium	item
 Sussur weapons	서서 무기	draft	low	item
 Suttida Attana	수티다 아타나	draft	low	character
@@ -8242,6 +8266,7 @@ Trident of the Waves	파도의 삼지창	draft	low	item
 Trident Thrust	삼지창 찌르기	draft	low	feature
 Tridents	삼지창	draft	medium	item
 Triel	트리엘	draft	medium	location
+Trielta Crags	트리엘타 바위산	draft	low	location
 Triggered effect	발동 효과	draft	low	rule
 Trip Attack	넘어뜨리기 공격	draft	medium	feature
 Tripwires	인계철선	draft	low	other
@@ -8483,6 +8508,7 @@ Vent	환기구	draft	low	other
 Vents	환기구	draft	low	other
 Ver'yll Wenkiir	베릴 웬키어	draft	low	character
 verbal component	음성 구성요소	draft	medium	rule
+Verge of the Shadows	그림자의 가장자리	draft	low	location
 verify	확인 필요	draft	medium	rule
 Verik	베릭	draft	low	character
 Verres	베레스	draft	low	creature
@@ -8815,6 +8841,7 @@ Withering Life Force	시드는 생명력	draft	low	condition
 Withering Theft	시듦의 강탈	draft	low	spell
 Withering Touch	시듦의 손길	draft	low	spell
 Withers	위더스	draft	high	character
+Withers' Wardrobe of Wayward Friends	위더스의 제멋대로인 친구들의 옷장	draft	low	item
 Within the Mind Sanctuary	정신 성역 내부	draft	low	condition
 Witness	목격자	draft	low	condition
 Wizard	위저드	draft	high	class
