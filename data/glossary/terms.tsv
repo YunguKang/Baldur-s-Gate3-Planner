@@ -2702,6 +2702,7 @@ Experimental Alchemy	실험적 연금술	draft	low	feature
 Expert Divination	숙련된 예지술	draft	low	feature
 Expert Opinion	전문가의 견해	draft	low	feature
 Expertise	전문화	draft	medium	rule
+Explode	폭발	draft	low	feature
 Exploding Flumph	폭발하는 플럼프	draft	low	condition
 Exploit Weakness	약점 공략	draft	low	feature
 Explorer	탐험가	draft	medium	other; 난이도
@@ -3495,6 +3496,7 @@ Grym	그림	draft	medium	character
 Grymforge	그림포지	draft	medium	location
 Grymskull Helm	그림스컬 투구	draft	low	item
 guaranteed critical hit	확정 치명타	draft	low	rule
+guard	경비병	draft	medium	character
 Guardian of Faith	신앙의 수호자	draft	medium	spell
 Guardian of the Forgotten	잊힌 자들의 수호자	draft	low	background goal
 Guardian Wraiths	수호 망령	draft	low	feature
@@ -4763,6 +4765,7 @@ Macabre Hunt	섬뜩한 사냥	draft	low	feature
 Mace	철퇴	draft	medium	item
 Mace Mould	철퇴 거푸집	draft	low	item
 Maces	철퇴	draft	medium	item
+Mad	광기	draft	medium	condition
 Maddala Deadeye	마달라 데드아이	draft	low	character
 Made of Shadows	그림자로 빚은 것	draft	low	feature
 Made You Look	한눈팔게 만들기	draft	low	feature
@@ -8483,6 +8486,7 @@ Varone	바론	draft	low	character
 Varrl	바를	draft	low	character
 Varsh Ko'kuu	바쉬 코쿠	draft	low	character
 Varsh Ko'kuu's Boots	바쉬 코쿠의 장화	draft	low	item
+Veil of Shar	샤의 장막	draft	low	condition
 Veil of the Morning	아침의 장막	draft	low	item
 Veil of the Weird	기묘함의 장막	draft	low	spell
 Veil of the Wind	바람의 장막	draft	low	feature
@@ -8569,8 +8573,10 @@ Voice of the Absolute	절대자의 목소리	draft	low	rule
 Voice of the Circle	회합의 목소리	draft	low	feature
 Void	공허	draft	low	rule
 Void Bulb	공허 구근	draft	low	item
+Void Cloud	공허 구름	draft	low	condition
 Volatile Blood	불안정한 피	draft	low	condition
 Volatile Cluster	불안정한 군집	draft	low	feature
+Volatile Fungus	불안정한 균류	draft	low	condition
 Volatile Shield	불안정한 방패	draft	low	condition
 Volley	일제 사격	draft	medium	feature
 Volo	볼로	draft	medium	character
@@ -8678,6 +8684,7 @@ Way of the Open Hand	열린 손의 길	draft	medium	subclass
 Waypoints	순간이동 지점	draft	low	rule
 Wayward	제멋대로임	draft	low	condition
 Wayward Heart	제멋대로인 심장	draft	low	condition
+Wayward Undead	제멋대로인 언데드	draft	low	condition
 Weak Gifts for Weak Beings	약한 존재를 위한 약한 선물	draft	low	background goal
 Weak Grip	약한 악력	draft	low	condition
 Weakened Constitution	건강 약화	draft	low	condition
@@ -8753,14 +8760,19 @@ Wild Magic: Burning	야생 마법: 연소	draft	medium	condition
 Wild Magic: Burning (condition)	야생 마법: 연소 (상태)	draft	medium	condition
 Wild Magic: Cat Form	야생 마법: 고양이 형상	draft	low	condition
 Wild Magic: Cats and Dogs	야생 마법: 고양이와 개	draft	low	feature
+Wild Magic: Dark Tendrils	야생 마법: 어둠의 촉수	draft	low	feature
 Wild Magic: Dog Form	야생 마법: 개 형상	draft	low	condition
 Wild Magic: Enchant Weapons	야생 마법: 무기 마법 부여	draft	low	feature
 Wild Magic: Flight	야생 마법: 비행	draft	low	feature
 Wild Magic: Polymorph	야생 마법: 변이	draft	low	feature
+Wild Magic: Protective Lights	야생 마법: 보호의 빛	draft	low	feature
 Wild Magic: Resilient Sphere	야생 마법: 탄성 구체	draft	low	feature
 Wild Magic: Shield	야생 마법: 방패	draft	medium	feature
 Wild Magic: Slow	야생 마법: 감속	draft	medium	condition
+Wild Magic: Sorcery Points	야생 마법: 마술 점수	draft	low	feature
 Wild Magic: Speak with Animals	야생 마법: 동물과 대화	draft	medium	feature
+Wild Magic: Swap	야생 마법: 위치 교환	draft	low	feature
+Wild Magic: Turn Magic	야생 마법: 턴 마법	draft	low	feature
 Wild Magic: Vine Growth	야생 마법: 덩굴 성장	draft	low	condition
 Wild Magic: Vine Growth (condition)	야생 마법: 덩굴 성장 (상태)	draft	low	condition
 Wild Shape	야생 변신	draft	medium	feature
@@ -8921,6 +8933,7 @@ Xyanyde's Fire	시아나이드의 불	draft	low	feature
 Yannis	야니스	draft	low	character
 Yawning Portal	야닝 포털	draft	low	location
 Yeenoghu	예노그후	draft	medium	character
+Yeenoghu's Blessing	예노그후의 축복	draft	medium	condition
 Yeenoghu's Gift	예노그후의 선물	draft	medium	condition
 Yonas	요나스	draft	low	character
 Yondalla	욘달라	draft	medium	character
