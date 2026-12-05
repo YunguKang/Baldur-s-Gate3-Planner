@@ -45,13 +45,7 @@ UID
 
 ## 같은 중첩 ID를 가진 상태
 
-다음은
-
-중첩 ID
-
-EPI_DIVINE_BARD_PERFORM
-
-을 가진 상태이며, 이 중 하나만 동시에 적용될 수 있다:
+다음은 [중첩 ID](../core-rules/conditions.md) `EPI_DIVINE_BARD_PERFORM`을 가진 상태이며, 이 중 하나만 동시에 적용될 수 있다:
 
 | 상태 | 효과 |
 |---|---|

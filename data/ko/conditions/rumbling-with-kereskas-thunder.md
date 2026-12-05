@@ -73,13 +73,7 @@ UID
 
 ## 같은 중첩 ID를 가진 상태
 
-다음 상태는
-
-중첩 ID
-
-MAG_LEGENDARY_CHROMATIC_ATTUNEMENT_FIRE
-
-를 공유하며, 이 중 하나만 동시에 적용될 수 있다:
+다음 상태는 [중첩 ID](../core-rules/conditions.md) `MAG_LEGENDARY_CHROMATIC_ATTUNEMENT_FIRE`를 공유하며, 이 중 하나만 동시에 적용될 수 있다:
 
 | 상태 | 효과 |
 |---|---|

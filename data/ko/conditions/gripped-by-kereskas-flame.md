@@ -75,13 +75,7 @@ UID
 
 ## 중첩 ID가 같은 상태
 
-다음은
-
-중첩 ID가
-
-MAG_LEGENDARY_CHROMATIC_ATTUNEMENT_FIRE
-
-인 상태로, 이 중 하나만 동시에 적용될 수 있다:
+다음은 [중첩 ID가](../core-rules/conditions.md) `MAG_LEGENDARY_CHROMATIC_ATTUNEMENT_FIRE`인 상태로, 이 중 하나만 동시에 적용될 수 있다:
 
 | 상태 | 효과 |
 |---|---|

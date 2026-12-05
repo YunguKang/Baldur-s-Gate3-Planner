@@ -54,13 +54,7 @@ UID
 
 ## 같은 중첩 ID를 가진 상태
 
-다음 상태의
-
-중첩 ID는
-
-TEMPORARY_HP
-
-이며, 이 중 하나만 동시에 적용될 수 있다:
+다음 상태의 [중첩 ID는](../core-rules/conditions.md) `TEMPORARY_HP`이며, 이 중 하나만 동시에 적용될 수 있다:
 
 | 상태 | 효과 |
 |---|---|

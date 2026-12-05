@@ -83,13 +83,7 @@ UID
 
 ## 중첩 ID가 같은 상태
 
-다음은
-
-중첩 ID
-
-INVISIBILITY
-
-를 공유하는 상태로, 이 중 하나만 동시에 적용될 수 있다:
+다음은 [중첩 ID](../core-rules/conditions.md) `INVISIBILITY`를 공유하는 상태로, 이 중 하나만 동시에 적용될 수 있다:
 
 | 상태 | 효과 |
 |---|---|

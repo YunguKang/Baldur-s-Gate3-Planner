@@ -42,25 +42,7 @@ uids:
 |  | 이 주제에는 [커뮤니티 가이드](https://bg3.wiki/wiki/Guide:Experience)가 있다. |
 |---|---|
 
-경험치
-
-(흔히
-
-exp.
-
-또는
-
-xp
-
-로 줄여 씀)는
-
-플레이어 캐릭터
-
-와
-
-동료
-
-가 게임을 진행한 정도를 수치로 나타내는 단위다.
+경험치 (흔히 exp. 또는 xp로 줄여 씀)는 [플레이어 캐릭터](../character-creation/origins.md)와 [동료](../characters/companions.md)가 게임을 진행한 정도를 수치로 나타내는 단위다.
 
 ## 개요
 
