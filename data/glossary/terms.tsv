@@ -246,6 +246,7 @@ Alcohol (condition)	알코올 (상태)	draft	low	condition
 Alcohol (surface)	알코올 (지면 효과)	draft	medium	rule
 Alert	경계	draft	medium	feat
 Alfira	알피라	draft	medium	character
+Alfira's Lute	알피라의 류트	draft	medium	item
 alien fumes	외계 연기	draft	low	condition
 Alien in the Big City	대도시의 이방인	draft	low	inspiration
 alignment	성향	draft	high	rule
@@ -2195,6 +2196,7 @@ Dipped in Poison	독에 담금	draft	low	condition
 Dire Raven	다이어 레이븐	draft	low	creature
 Dire Raven Companion	다이어 레이븐 동료	draft	low	creature
 Dire Wolf	다이어 울프	draft	medium	creature
+Dire Wolf (wild shape)	다이어 울프 (야생 변신)	draft	low	creature
 Direct Connections	직접 연결	draft	low	rule
 Dirt Mound	흙더미	draft	medium	item
 Dirty Advantage	더러운 이점	draft	low	condition
@@ -2381,6 +2383,7 @@ Dorikel	도리켈	draft	low	character
 Dorrich Manne	도리치 맨	draft	low	character
 Dostrealt's Piccolo	도스트릴트의 피콜로	draft	low	item
 Double-Tap	확인 사살	draft	low	feature
+Down By The River	Down By The River	draft	low	other; 곡 제목, 원문 유지
 Down to the Depths Below	저 아래 심해로	draft	low	feature
 Down with the Steel Oppressors!	강철 압제자를 타도하라!	draft	low	feature
 Downed	쓰러짐	draft	medium	condition
@@ -4387,6 +4390,7 @@ Intransigent Warhammer	완고한 전쟁 망치	draft	low	item
 Inured to Undeath	언데드에 단련됨	draft	low	feature
 inventory (trader)	재고	draft	low	rule
 Investigate Kagha	카가 조사하기	draft	low	quest
+Investigate the House of Grief	비탄의 집 조사	draft	low	quest
 Investigation	조사	draft	high	skill
 Invigorated Thrall	활력을 얻은 노예	draft	low	condition
 Invigorating Fanaticism	활력의 광신	draft	low	condition
@@ -4890,6 +4894,7 @@ Lightning Jabber	번개 찌르개	draft	low	item
 Lightning Resistance	번개 저항	draft	medium	rule
 Lightning Resistance Aura	번개 저항 오라	draft	low	condition
 Ligus	리구스	draft	low	character
+Lihala's Lute	리할라의 류트	draft	low	item
 Limbo	림보	draft	high	location
 Limeleech	라임리치	draft	low	character
 Line	직선	draft	low	rule
@@ -5040,6 +5045,7 @@ Luring Song	유인의 노래	draft	low	condition
 Luring Song (condition)	유인의 노래 (상태)	draft	low	condition
 Lustrous Lass	빛나는 아가씨	draft	low	condition
 Lute	류트	draft	high	item
+Lute of the Merryweather Bard	메리웨더 바드의 류트	draft	low	item
 Lycanthropic Fury	수인의 분노	draft	low	condition
 Lyre	리라	draft	high	item
 Lyrthindor	리르신도르	draft	low	character
@@ -5705,6 +5711,7 @@ Night Hag	나이트 해그	draft	medium	race
 Night Orchid	밤난초	draft	low	item
 Nightbringer	밤을 부르는 자	draft	low	character
 Nightbringer's Beloved	밤을 부르는 자의 총애	draft	low	condition
+Nightbringer's Shadow Adepts	밤을 부르는 자의 그림자 숙련자	draft	low	feature
 Nightlight	야광버섯	draft	low	item
 Nightlight Fronds	밤빛 엽상체	draft	low	item
 Nightsinger	밤의 가수	draft	low	character
@@ -6092,6 +6099,8 @@ Perform 'Old Time Battles'	공연 '옛 시절의 전투'	draft	low	feature
 Perform 'Sing for Me'	공연 '나를 위해 노래해 줘'	draft	low	feature
 Perform 'The Power'	공연 '힘'	draft	low	feature
 Perform 'The Queen's High Seas'	공연 '여왕의 드넓은 바다'	draft	low	feature
+Perform (lute)	공연 (류트)	draft	low	feature
+Perform (whistle)	공연 (휘파람)	draft	low	feature
 Performance	공연	draft	medium	skill
 Performer	공연가	draft	low	feature; 재주
 Performing	공연 중	draft	low	condition; performing
@@ -6606,6 +6615,7 @@ Reach	긴 간격	draft	low	other; 무기 속성
 Reach from Beyond	저 너머의 손길	draft	low	spell
 reaction	반응	draft	high	rule
 Reactions	반응	draft	high	rule
+Reactions tab	반응 탭	draft	low	rule
 Reactive Restoration	반응형 회복	draft	low	condition
 Read Thoughts	생각 읽기	draft	low	feature
 Ready to Parry	받아넘기기 준비	draft	low	condition
@@ -7735,6 +7745,7 @@ Sneak Attack	암습	draft	medium	feature
 Sneak Attack (Critical Hit)	암습 (치명타)	draft	medium	feature
 Sneak Attack (Melee)	암습 (근접)	draft	medium	feature
 Sneak Attack (Ranged)	암습 (원거리)	draft	medium	feature
+Sneak Attack (reaction)	암습 (반응)	draft	medium	feature
 Sneak Cones	잠행 원뿔	draft	low	rule
 Sneaking	은신 중	draft	low	condition
 Snicker	스니커	draft	low	character
@@ -8105,6 +8116,7 @@ Stolen Vigour (Dexterity)	훔친 활력 (민첩)	draft	medium	condition
 Stolen Vigour (Intelligence)	훔친 활력 (지능)	draft	medium	condition
 Stolen Vigour (Strength)	훔친 활력 (근력)	draft	medium	condition
 Stolen Vigour (Wisdom)	훔친 활력 (지혜)	draft	medium	condition
+Stolyarof's Table Lute	스톨랴로프의 테이블 류트	draft	low	item
 Stone Camouflage	바위 위장	draft	medium	feature
 Stone Guard Kur	석조 경비병 쿠르	draft	low	character
 Stone Pillar	돌기둥	draft	low	rule
