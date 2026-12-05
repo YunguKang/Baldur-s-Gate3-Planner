@@ -3089,6 +3089,7 @@ full caster	완전 시전자	draft	low	rule
 full cover	완전 엄폐	draft	medium	rule
 Full-illithid	완전한 일리시드	draft	low	condition
 Fumm	품	draft	low	character
+functor	펑터	draft	low	rule
 Funerary Jar Form and Function	장례용 단지의 형태와 기능	draft	low	item
 Fungal Bamboozler	균류 현혹탄	draft	low	item
 Fungal Infestation	균류 감염	draft	low	feature
@@ -3813,6 +3814,7 @@ hotfix	핫픽스	draft	high	rule
 Hotfix #27	핫픽스 #27	draft	high	rule
 Hotfix 15	핫픽스 15	draft	medium	rule
 Hotfix 16	핫픽스 16	draft	medium	rule
+Hotfix 33	핫픽스 33	draft	medium	rule
 Hound of Ill Omen	흉조의 사냥개	draft	low	feature
 Hound's Omen	사냥개의 징조	draft	low	condition
 Houndmaster	사냥개 조련사	draft	low	character
@@ -4530,6 +4532,7 @@ List of all spells	전체 주문 목록	draft	low	other
 List of all spells (sortable)	전체 주문 목록 (정렬 가능)	draft	low	rule
 List of Arcane Trickster spells	비전 괴도 주문 목록	draft	low	other
 List of Bard spells	바드 주문 목록	draft	low	other
+List of bugged spells	버그가 있는 주문 목록	draft	medium	rule
 List of cantrips	소마법 목록	draft	low	other
 List of Cleric spells	클레릭 주문 목록	draft	low	other
 List of conditions with	~가 있는 상태 목록	draft	low	rule
@@ -8466,6 +8469,7 @@ Warlock Spell Slot	워락 주문 슬롯	draft	medium	feature
 Warlock Spells	워락 주문	draft	medium	other
 Warlocks	워락	draft	high	class
 Warmonger	전쟁광	draft	low	background goal
+Warp	워프	draft	low	feature
 Warped Headband of Intellect	뒤틀린 지능의 머리띠	draft	low	item
 Warrior	전사	draft	medium	creature
 Warrior of the Hells	지옥의 전사	draft	low	feature
