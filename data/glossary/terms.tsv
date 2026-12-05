@@ -67,6 +67,7 @@ Aberration Hunters' Amulet	기형체 사냥꾼의 목걸이	draft	low	item
 aberrations	기괴체	draft	medium	creature
 Abilities	능력치	draft	medium	rule
 Ability	능력	draft	medium	rule
+ability block	능력치 블록	draft	low	rule
 ability check	능력 판정	draft	medium	rule
 Ability Checks	능력 판정	draft	high	rule
 Ability Drain	능력치 흡수	draft	medium	feature
@@ -912,6 +913,7 @@ Bloated Hyena	부풀어 오른 하이에나	draft	low	creature
 Blocked by Bhaalist Mischief	바알 신도의 장난으로 막힘	draft	low	condition
 Blocked Warrens	막힌 굴	draft	low	condition
 Blood	피	draft	medium	other
+Blood (disambiguation)	피 (동음이의)	draft	medium	rule
 Blood Frenzy	피의 광분	draft	low	feature
 Blood Moon	핏빛 달	draft	low	background goal
 Blood of Lathander	라센더의 피	draft	medium	item
@@ -2100,6 +2102,7 @@ Disadvantage	불리점	draft	high	rule
 disambiguation	동음이의	draft	medium	rule
 Disarm	무장 해제	draft	medium	feature
 Disarmed	무장 해제	draft	medium	condition
+Disarming	무장 해제	draft	medium	rule
 Disarming Attack	무장 해제 공격	draft	medium	feature
 Disarming Attack (Melee)	무장 해제 공격 (근접)	draft	medium	feature
 Disarming Attack (Ranged)	무장 해제 공격 (원거리)	draft	medium	feature
@@ -3668,6 +3671,7 @@ Heartform Terror: Ceremorphosis (condition)	심장형체 공포: 세레모포시
 Heartform Terror: Spider	심장형체 공포: 거미	draft	low	condition
 Heartform Terror: Wolf	심장형체 공포: 늑대	draft	low	condition
 Heartform Terror: Wolf (Viconia)	심장형체 공포: 늑대 (비코니아)	draft	low	condition
+Hearthlight Bomb	화롯불 폭탄	draft	low	item
 Heartstopper	심장 정지	draft	low	feature
 Heartwrench	심장 비틀기	draft	low	feature
 Heat	열기	draft	medium	condition
@@ -4346,6 +4350,7 @@ Kith'raki Inferno	키스라키 지옥불	draft	low	feature
 Klank	클랭크	draft	low	character
 Klarv	클라브	draft	low	character
 Klaus	클라우스	draft	low	character
+Klaw	클로	draft	low	character
 Kled	클레드	draft	low	character
 Klen	클렌	draft	low	character
 Knife of the Undermountain King	언더마운틴 왕의 칼	draft	low	item
@@ -5328,6 +5333,7 @@ Nauseated	메스꺼움	draft	low	condition
 Nauseous	메스꺼움	draft	low	condition
 Nautiloid	노틸로이드	draft	high	location
 Nautiloid Airstrike	노틸로이드 공습	draft	low	feature
+Nautiloid Tank	노틸로이드 수조	draft	low	item
 Nautiloid Wreck	노틸로이드 잔해	draft	low	location
 Ne'er Misser	네어 미서	draft	low	item
 Nebulous Black Hole	성운 블랙홀	draft	low	action
@@ -6920,9 +6926,11 @@ Severed Soul	끊어진 영혼	draft	low	condition
 Severn	세번	draft	low	character
 Sewage	하수	draft	low	rule
 SG Condition	SG Condition	draft	low	other
+SG Confused	SG Confused 상태 그룹	draft	medium	rule
 SG Disguise	SG Disguise	draft	low	other
 SG DropForNonMutingDialog	SG DropForNonMutingDialog	draft	low	other
 SG Drunk	SG Drunk 상태 그룹	draft	low	rule
+SG Exhausted	SG Exhausted 상태 그룹	draft	medium	rule
 SG Helpable Condition	SG Helpable Condition	draft	low	other
 SG Helpable Condition (page title)	SG Helpable Condition 상태 그룹	draft	low	rule
 SG Light	SG Light	draft	low	other
@@ -8569,6 +8577,7 @@ Vlaakith	블라키스	draft	high	character
 Vlaakith's Undying Aspect	블라키스의 불멸의 형상	draft	low	condition
 Voice lines	음성 대사	draft	low	ui
 Voice of Command	명령의 목소리	draft	low	feature
+Voice of Reason	이성의 목소리	draft	medium	condition
 Voice of the Absolute	절대자의 목소리	draft	low	rule
 Voice of the Circle	회합의 목소리	draft	low	feature
 Void	공허	draft	low	rule
@@ -8615,6 +8624,7 @@ War Domain	전쟁 권역	draft	medium	subclass
 War God's Blessing	전쟁 신의 축복	draft	low	feature
 War is No Place for a Child	전쟁터는 아이가 있을 곳이 아니다	draft	low	feature
 War Magic	전쟁 마법	draft	low	feature
+War Paint	전투 분장	draft	low	condition
 War Picks	전쟁 곡괭이	draft	medium	item
 War Priest	전쟁 사제	draft	high	feature
 War Priest Charge	전쟁 사제 충전	draft	medium	feature
@@ -8623,6 +8633,7 @@ War Profiteer	전쟁 모리배	draft	low	feature
 Warden	교도소장	draft	low	character
 Warden of Vitality	활력의 수호자	draft	low	spell
 Warden of Vitality (aura)	활력의 수호자 (오라)	draft	medium	condition
+Warden of Vitality (condition)	활력의 수호자 (상태)	draft	medium	condition
 Warding Bond	수호의 유대	draft	medium	spell
 Warding Bond (condition, source)	수호의 유대 (상태, 출처)	draft	low	condition
 Warding Bond (condition, target)	수호의 유대 (상태, 대상)	draft	medium	condition
@@ -8730,6 +8741,7 @@ What Remains of the Dead	망자가 남긴 것	draft	low	inspiration
 What's Yours is Mine	네 것은 내 것	draft	low	feature
 Whilst on surface	지면 효과 위에 있는 동안	draft	low	rule
 Whirlwind	회오리바람	draft	low	condition
+Whirlwind (condition)	회오리바람 (상태)	draft	medium	condition
 Whirlwind Attack	회오리 공격	draft	medium	feature
 Whispering Depths	속삭이는 심연	draft	medium	location
 Whispering Mask	속삭이는 가면	draft	low	item
@@ -8755,6 +8767,7 @@ Wild Magic effect	야생 마법 효과	draft	medium	feature
 Wild Magic Surge	야생 마법 격동	draft	low	feature
 Wild Magic: Action Surge	야생 마법: 행동 연쇄	draft	medium	condition/feature
 Wild Magic: Blur	야생 마법: 흐려짐	draft	medium	feature
+Wild Magic: Bolt of Light	야생 마법: 빛줄기	draft	medium	feature
 Wild Magic: Bolt of Light (Activate)	야생 마법: 빛줄기 (발동)	draft	low	feature
 Wild Magic: Burning	야생 마법: 연소	draft	medium	condition
 Wild Magic: Burning (condition)	야생 마법: 연소 (상태)	draft	medium	condition
@@ -8763,7 +8776,10 @@ Wild Magic: Cats and Dogs	야생 마법: 고양이와 개	draft	low	feature
 Wild Magic: Dark Tendrils	야생 마법: 어둠의 촉수	draft	low	feature
 Wild Magic: Dog Form	야생 마법: 개 형상	draft	low	condition
 Wild Magic: Enchant Weapons	야생 마법: 무기 마법 부여	draft	low	feature
+Wild Magic: Explosive Healing	야생 마법: 폭발적 치유	draft	medium	feature
 Wild Magic: Flight	야생 마법: 비행	draft	low	feature
+Wild Magic: Intangible Spirit	야생 마법: 무형의 영혼	draft	medium	feature
+Wild Magic: Light Bolt	야생 마법: 빛줄기	draft	low	condition
 Wild Magic: Polymorph	야생 마법: 변이	draft	low	feature
 Wild Magic: Protective Lights	야생 마법: 보호의 빛	draft	low	feature
 Wild Magic: Resilient Sphere	야생 마법: 탄성 구체	draft	low	feature
@@ -8772,9 +8788,12 @@ Wild Magic: Slow	야생 마법: 감속	draft	medium	condition
 Wild Magic: Sorcery Points	야생 마법: 마술 점수	draft	low	feature
 Wild Magic: Speak with Animals	야생 마법: 동물과 대화	draft	medium	feature
 Wild Magic: Swap	야생 마법: 위치 교환	draft	low	feature
+Wild Magic: Telekinesis	야생 마법: 염동력	draft	medium	feature
+Wild Magic: Teleport	야생 마법: 순간이동	draft	medium	feature
 Wild Magic: Turn Magic	야생 마법: 턴 마법	draft	low	feature
 Wild Magic: Vine Growth	야생 마법: 덩굴 성장	draft	low	condition
 Wild Magic: Vine Growth (condition)	야생 마법: 덩굴 성장 (상태)	draft	low	condition
+Wild Magic: Weapon Infusion	야생 마법: 무기 주입	draft	medium	feature
 Wild Shape	야생 변신	draft	medium	feature
 Wild Shape Charge	야생 변신 충전	draft	medium	feature
 Wild Shape Charges	야생 변신 충전	draft	low	rule
@@ -8935,6 +8954,7 @@ Yawning Portal	야닝 포털	draft	low	location
 Yeenoghu	예노그후	draft	medium	character
 Yeenoghu's Blessing	예노그후의 축복	draft	medium	condition
 Yeenoghu's Gift	예노그후의 선물	draft	medium	condition
+Yeenoghu's Hunger	예노그후의 굶주림	draft	medium	condition
 Yonas	요나스	draft	low	character
 Yondalla	욘달라	draft	medium	character
 You Can't Take It with You	저승까지 가져갈 순 없지	draft	low	feature
