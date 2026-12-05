@@ -57,7 +57,7 @@ UID
 
 | 상태 | 효과 |
 |---|---|
-| [화염 방패: 냉기](fire-shield-chill-condition.md) | • 얼음처럼 차가운 불꽃에 휩싸여 있다.<br>• 반경 3 m (10 ft)에 빛을 발한다.<br>• [화염](../core-rules/damage-types/fire.md) 피해에 [저항](../core-rules/resistances.md)을 가진다.<br>• 근접 공격을 명중시킨 대상에게 2d8 [냉기](../core-rules/damage-types/cold.md) 피해를 준다. |
+| [화염 방패: 오한](fire-shield-chill-condition.md) | • 얼음처럼 차가운 불꽃에 휩싸여 있다.<br>• 반경 3 m (10 ft)에 빛을 발한다.<br>• [화염](../core-rules/damage-types/fire.md) 피해에 [저항](../core-rules/resistances.md)을 가진다.<br>• 근접 공격을 명중시킨 대상에게 2d8 [냉기](../core-rules/damage-types/cold.md) 피해를 준다. |
 | 화염 방패: 온기 | • 불타는 듯 뜨거운 불꽃에 휩싸여 있다.<br>• 반경 3 m (10 ft)에 빛을 발한다.<br>• [냉기](../core-rules/damage-types/cold.md) 피해에 [저항](../core-rules/resistances.md)을 가진다.<br>• 근접 공격을 명중시킨 대상에게 2d8 [화염](../core-rules/damage-types/fire.md) 피해를 준다. |
 
 ## 간단 미리보기

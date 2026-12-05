@@ -1,7 +1,7 @@
 ---
 id: fire-shield-chill
 title_en: 'Fire Shield: Chill'
-title_ko: '화염 방패: 냉기'
+title_ko: '화염 방패: 오한'
 translation: {status: draft, translator: fable, glossary: 0.4-draft}
 section: spells/level-4
 source_url: https://bg3.wiki/wiki/Fire_Shield:_Chill
@@ -23,9 +23,9 @@ properties:
   Details: 'Melee: 1.5 m (5 ft)'
 ---
 
-# 화염 방패: 냉기 (Fire Shield: Chill)
+# 화염 방패: 오한 (Fire Shield: Chill)
 
-**화염 방패: 냉기**는 [4레벨 방출술 주문](https://bg3.wiki/wiki/Spells)이다. 이 주문은 얼음처럼 차가운 불꽃으로 주문시전자를 보호한다. [화염 방패](https://bg3.wiki/wiki/Fire_Shield)의 변형이다.
+**화염 방패: 오한**는 [4레벨 방출술 주문](https://bg3.wiki/wiki/Spells)이다. 이 주문은 얼음처럼 차가운 불꽃으로 주문시전자를 보호한다. [화염 방패](https://bg3.wiki/wiki/Fire_Shield)의 변형이다.
 
 ## 설명
 
@@ -51,9 +51,9 @@ UID
 
 [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
 
-## 상태: 화염 방패: 냉기
+## 상태: 화염 방패: 오한
 
-**[화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))**
+**[화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))**
 
 지속 시간: 10턴
 
@@ -72,8 +72,8 @@ UID
 
 그 밖의 습득 방법:
 
-- [위저드](https://bg3.wiki/wiki/Wizard)가 주문책에 [필사](https://bg3.wiki/wiki/Transcribing_scrolls)할 수 있는 두루마리는 없다. [화염 방패 두루마리: 냉기 두루마리](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)는 서드파티 도구 없이는 얻을 수 없다.
+- [위저드](https://bg3.wiki/wiki/Wizard)가 주문책에 [필사](https://bg3.wiki/wiki/Transcribing_scrolls)할 수 있는 두루마리는 없다. [화염 방패 두루마리: 오한](https://bg3.wiki/wiki/Scroll_of_Fire_Shield:_Chill)은 서드파티 도구 없이는 얻을 수 없다.
 
 ## 비고
 
-- 공격자가 치명타를 내면 화염 방패: 냉기의 피해는 두 배인 4d8 [냉기](https://bg3.wiki/wiki/Cold)가 된다.
+- 공격자가 치명타를 내면 화염 방패: 오한의 피해는 두 배인 4d8 [냉기](https://bg3.wiki/wiki/Cold)가 된다.

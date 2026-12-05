@@ -116,7 +116,7 @@ wiki_categories:
 | [악마의 회복력: 광휘](https://bg3.wiki/wiki/Fiendish_Resilience:_Radiant_(condition)) | • [광휘](https://bg3.wiki/wiki/Radiant) 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다. |
 | [악마의 회복력: 참격](https://bg3.wiki/wiki/Fiendish_Resilience:_Slashing_(condition)) | • [참격](https://bg3.wiki/wiki/Slashing) 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다. |
 | [악마의 회복력: 천둥](https://bg3.wiki/wiki/Fiendish_Resilience:_Thunder_(condition)) | • [천둥](https://bg3.wiki/wiki/Thunder) 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다. |
-| [화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)) | • 얼음처럼 차가운 불꽃에 휩싸여 있다.<br>• 3 m (10 ft) 반경에 빛을 발한다.<br>• [화염](https://bg3.wiki/wiki/Fire) 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다.<br>• 근접 공격을 명중시킨 대상에게 2d8 [냉기](https://bg3.wiki/wiki/Cold) 피해를 준다. |
+| [화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)) | • 얼음처럼 차가운 불꽃에 휩싸여 있다.<br>• 3 m (10 ft) 반경에 빛을 발한다.<br>• [화염](https://bg3.wiki/wiki/Fire) 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다.<br>• 근접 공격을 명중시킨 대상에게 2d8 [냉기](https://bg3.wiki/wiki/Cold) 피해를 준다. |
 | [화염 방패: 온기](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition)) | • 타는 듯한 불꽃에 휩싸여 있다.<br>• 3 m (10 ft) 반경에 빛을 발한다.<br>• [냉기](https://bg3.wiki/wiki/Cold) 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 얻는다.<br>• 근접 공격을 명중시킨 대상에게 2d8 [화염](https://bg3.wiki/wiki/Fire) 피해를 준다. |
 | [비행](https://bg3.wiki/wiki/Flight) | • [이동 속도](https://bg3.wiki/wiki/Movement_Speed)를 사용해 매 턴 최대 18 m (60 ft)까지 목표 위치로 비행한다. |
 | [여우의 교활함](https://bg3.wiki/wiki/Fox%27s_Cunning_(condition)) | • [지능](https://bg3.wiki/wiki/Intelligence) [판정](https://bg3.wiki/wiki/Ability_Check)에 [이점](https://bg3.wiki/wiki/Advantage)을 받는다. |

@@ -76,7 +76,7 @@ wiki_categories:
 | [원소 소환: 물 미르미돈](../spells/level-6/conjure-elemental-water-myrmidon.md) | 6 | 소환된 원소 행동 표 참조 | 해당 없음 |  |  |  | [원소 소환](../spells/level-5/conjure-elemental.md)으로는 한 번에 하나의 개체만 소환할 수 있다 |  |
 | [하급 원소 소환: 얼음 메핏](../spells/level-4/conjure-minor-elemental-ice-mephits.md) | 4 | 소환된 원소 행동 표 참조 | 해당 없음 |  |  |  | 얼음 메핏 2마리를 소환한다 |  |
 | [원소 무기: 냉기](../spells/level-3/elemental-weapon-cold.md) | 3 | 1d4 (1~4) [냉기](damage-types/cold.md)* | 해당 없음 | ✓ |  |  | 무기 공격 굴림에 피해가 추가된다 무기 공격 굴림에 +1 보너스 |  |
-| [화염 방패: 냉기](../spells/level-4/fire-shield-chill.md) | 4 | 2d8 (2~16) [냉기](damage-types/cold.md)* | 해당 없음 |  |  |  | 근접 공격을 받으면 피해를 준다 지속 시간 10턴 |  |
+| [화염 방패: 오한](../spells/level-4/fire-shield-chill.md) | 4 | 2d8 (2~16) [냉기](damage-types/cold.md)* | 해당 없음 |  |  |  | 근접 공격을 받으면 피해를 준다 지속 시간 10턴 |  |
 | [수호의 문양: 냉기](../spells/level-3/glyph-of-warding-cold.md) | 3 | 5d8 (5~40) [냉기](damage-types/cold.md) | 1d8 (1~8) [냉기](damage-types/cold.md) |  | ✓ | 민첩: 절반 | 적대적 대상과 접촉하면 피해를 준다 |  |
 | [하다르의 굶주림](../spells/level-3/hunger-of-hadar.md) | 3 | 2d6 (2~12) [냉기](damage-types/cold.md) | 해당 없음 | ✓ | ✓ |  | 효과 범위 안에서 턴을 시작하는 대상에게 피해를 준다 지속 시간 10턴 |  |
 | [얼음 칼](../spells/level-1/ice-knife.md) | 1 | 2d6 (2~12) [냉기](damage-types/cold.md) | 1d6 (1~6) [냉기](damage-types/cold.md) |  | ✓ | 민첩: 무효 | 얼음 지면 효과를 생성한다 몽크의 기 주문인 서리의 칼날과 동일하다 |  |

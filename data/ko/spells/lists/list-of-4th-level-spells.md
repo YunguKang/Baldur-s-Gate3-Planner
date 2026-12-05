@@ -52,7 +52,7 @@ wiki_categories:
 | [차원문](../level-4/dimension-door.md) | 4 |  | 행동 + 4레벨 주문 슬롯 | - | 30 m (100 ft) | - | - |
 | [야수 지배](../level-4/dominate-beast.md) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 18 m (60 ft) | [지혜](../../core-rules/abilities/wisdom.md) [내성 굴림](../../core-rules/saving-throws.md) | - |
 | [에바드의 검은 촉수](../level-4/evards-black-tentacles.md) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 18 m (60 ft)<br> 6 m (20 ft) 반경 | [근력](../../core-rules/abilities/strength.md) [내성 굴림](../../core-rules/saving-throws.md) | 3d6 [타격](../../core-rules/damage-types/bludgeoning.md) |
-| [화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 1.5 m (5 ft) | - | 2d8 [냉기](../../core-rules/damage-types/cold.md) |
+| [화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 1.5 m (5 ft) | - | 2d8 [냉기](../../core-rules/damage-types/cold.md) |
 | [화염 방패: 온기](../level-4/fire-shield-warm.md) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 1.5 m (5 ft) | - | 2d8 [화염](../../core-rules/damage-types/fire.md) |
 | [분노의 불꽃](https://bg3.wiki/wiki/Flame_of_Wrath) | 4 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |
 | [이동의 자유](../level-4/freedom-of-movement.md) | 4 |  | 행동 + 4레벨 주문 슬롯 | 긴 휴식 전까지 | 1.5 m (5 ft) | - | - |
@@ -76,7 +76,7 @@ wiki_categories:
 | [파멸의 화살](https://bg3.wiki/wiki/Bolts_of_Doom) | 4 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |
 | [뼈를 뒤흔드는 천둥](https://bg3.wiki/wiki/Bone-shaking_Thunder) | 4 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |
 | [비소보다 치명적인](https://bg3.wiki/wiki/Deadlier_than_Arsenic) | 4 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |
-| [화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 1.5 m (5 ft) | - | 2d8 [냉기](../../core-rules/damage-types/cold.md) |
+| [화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 1.5 m (5 ft) | - | 2d8 [냉기](../../core-rules/damage-types/cold.md) |
 | [화염 방패: 온기](../level-4/fire-shield-warm.md) | 4 |  | 행동 + 4레벨 주문 슬롯 | 10턴 | 1.5 m (5 ft) | - | 2d8 [화염](../../core-rules/damage-types/fire.md) |
 | [분노의 불꽃](https://bg3.wiki/wiki/Flame_of_Wrath) | 4 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |
 | [어두운 겨울의 서리](https://bg3.wiki/wiki/Frost_of_Dark_Winter) | 4 |  | 행동 | 긴 휴식 전까지 | 자신 | - | - |

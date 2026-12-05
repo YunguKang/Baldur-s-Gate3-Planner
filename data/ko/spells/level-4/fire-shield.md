@@ -55,7 +55,7 @@ UID
 ## 변형
 
 - [화염 방패: 온기](fire-shield-warm.md)
-- [화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill)
+- [화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill)
 
 ## 습득 방법
 
@@ -78,4 +78,4 @@ UID
 
 ## 버그
 
-- 설명과 달리, [화염 방패: 온기](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))와 [화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)) 모두 영향을 받은 크리처에게 게임플레이상의 빛 효과를 적용하지 않는다.
+- 설명과 달리, [화염 방패: 온기](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))와 [화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)) 모두 영향을 받은 크리처에게 게임플레이상의 빛 효과를 적용하지 않는다.

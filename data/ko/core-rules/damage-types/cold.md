@@ -35,7 +35,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [아가시스의 갑옷](https://bg3.wiki/wiki/Armour_of_Agathys)
 - [색채 보주: 냉기](https://bg3.wiki/wiki/Chromatic_Orb:_Cold)
 - [냉기 원뿔](https://bg3.wiki/wiki/Cone_of_Cold)
-- [화염 방패: 냉기](https://bg3.wiki/wiki/Fire_Shield:_Chill)
+- [화염 방패: 오한](https://bg3.wiki/wiki/Fire_Shield:_Chill)
 - [수호의 문양: 냉기](https://bg3.wiki/wiki/Glyph_of_Warding:_Cold)
 - [하다르의 굶주림](https://bg3.wiki/wiki/Hunger_of_Hadar)
 - [얼음 칼](https://bg3.wiki/wiki/Ice_Knife)
