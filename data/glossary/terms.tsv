@@ -267,6 +267,7 @@ Amelyssan	아멜리산	draft	low	character
 Amnian Dessert Wine	암니안 디저트 포도주	draft	low	item
 Amulet of Bhaal	바알의 목걸이	draft	low	item
 Amulet of Branding	낙인의 목걸이	draft	medium	item
+Amulet of Elemental Torment	원소 고통의 목걸이	draft	low	item
 Amulet of Greater Health	상급 건강의 목걸이	draft	low	item
 Amulet of Misty Step	안개 걸음 목걸이	draft	medium	item
 Amulet of Restoration	회복의 목걸이	draft	low	item
@@ -469,6 +470,7 @@ Aspect of Athkatla	아스카틀라의 형상	draft	low	item
 Aspect of the Beast	야수의 형상	draft	low	feature
 Aspect of the Beast: Bear	야수의 형상: 곰	draft	low	feature
 Aspect of the Beast: Chimpanzee	야수의 형상: 침팬지	draft	low	feature
+Aspect of the Beast: Crocodile	야수의 형상: 악어	draft	low	feature
 Aspect of the Beast: Eagle	야수의 형상: 독수리	draft	low	feature
 Aspect of the Beast: Honey Badger	야수의 형상: 벌꿀오소리	draft	medium	feature
 Aspect of the Beast: Tiger	야수의 형상: 호랑이	draft	low	feature
@@ -969,6 +971,7 @@ BOOOAL's Blessing	부우알의 축복	draft	low	condition
 BOOOAL's Faithful	부우알의 신도	draft	low	condition
 BOOOAL's Faithful (condition)	부우알의 신도 (상태)	draft	medium	condition
 Boot of the Giants	거인의 장화	draft	low	item
+Boots	장화	draft	high	item
 Boots of Aid and Comfort	원조와 위안의 장화	draft	low	item
 Boots of Apparent Death	가사의 장화	draft	low	item
 Boots of Arcane Bolstering	비전 강화의 장화	draft	low	item
@@ -1287,6 +1290,7 @@ Chilled	오한	draft	medium	condition
 Chilling Counter	오한의 반격	draft	low	feature
 Chilling Grace	서늘한 은총	draft	low	feature
 Chilling Overflow	냉기 범람	draft	low	feature
+Chilling Strike	오한의 일격	draft	low	feature
 Chimpanzee	침팬지	draft	high	feature
 Chionthar	치온타르	draft	high	location
 Chock	초크	draft	low	character
@@ -1363,9 +1367,11 @@ Click Heels (condition)	뒤꿈치 부딪치기 (상태)	draft	low	condition
 Clinging Shadows	달라붙는 그림자	draft	low	condition
 Clive	클라이브	draft	low	character
 Cloak	망토	draft	high	item
+Cloak of Elemental Absorption	원소 흡수의 망토	draft	low	item
 Cloak of Protection	보호의 망토	draft	medium	item
 Cloak of Shadows	그림자 망토	draft	low	feature
 Cloak of Shadows (condition)	그림자 망토 (상태)	draft	low	condition
+Cloak of the Weave	위브의 망토	draft	medium	item
 Cloaker	클로커	draft	medium	creature
 Cloaking Mist	은폐의 안개	draft	low	feature
 Cloaks	망토	draft	high	item
@@ -1420,6 +1426,7 @@ Coin Vambrace (L)	동전 완갑 (왼쪽)	draft	low	condition
 Coin Vambrace (R)	동전 완갑 (오른쪽)	draft	low	condition
 Cold	냉기	draft	high	damage-type
 Cold Brew	냉기 양조주	draft	low	condition
+Cold Damage	냉기 피해	draft	high	rule
 Cold Embrace	차가운 포옹	draft	low	feature
 Cold Hallucination	냉기 환각	draft	low	character
 Cold Infusion	냉기 주입	draft	low	condition
@@ -1428,6 +1435,7 @@ Cold Resistance	냉기 저항	draft	medium	condition
 Cold Resistance Aura	냉기 저항 오라	draft	low	condition
 Cold Snap	한파	draft	low	item
 Coldbrim Chill	냉기 챙의 한기	draft	low	feature
+Coldbrim Hat	냉기 챙 모자	draft	low	item
 College of Glamour	매혹 학파	draft	low	subclass
 College of Lore	전승 학파	draft	medium	class; subclass
 College of Swords	검의 학파	draft	medium	subclass
@@ -1848,6 +1856,7 @@ Deafened	귀먹음	draft	medium	condition
 Death	죽음	draft	medium	other
 Death Burst	죽음의 폭발	draft	low	action
 Death Burst (Cold)	죽음의 폭발 (냉기)	draft	low	spell
+Death Burst: Cold	죽음의 폭발: 냉기	draft	low	feature
 Death Domain	죽음 권역	draft	medium	subclass
 Death Drinker	죽음을 마시는 자	draft	low	feature
 Death knight	데스 나이트	draft	low	creature
@@ -2174,6 +2183,8 @@ Down to the Depths Below	저 아래 심해로	draft	low	feature
 Down with the Steel Oppressors!	강철 압제자를 타도하라!	draft	low	feature
 Downed	쓰러짐	draft	medium	condition
 Draconic Ancestry	용의 선조	draft	low	feature
+Draconic Ancestry: Silver (Cold)	용의 선조: 실버 (냉기)	draft	low	feature
+Draconic Ancestry: White (Cold)	용의 선조: 화이트 (냉기)	draft	low	feature
 Draconic Bloodline	용의 혈통	draft	medium	subclass
 Draconic Elemental Weapon	용의 원소 무기	draft	low	spell
 Draconic Elemental Weapon: Acid	용의 원소 무기: 산성	draft	low	spell
@@ -2358,6 +2369,7 @@ Elegant Duellist	우아한 결투가	draft	low	feature
 Elegant Studded Leather	우아한 징 박힌 가죽 갑옷	draft	low	item
 elemental	원소	draft	medium	race
 Elemental Adept	원소 숙련자	draft	medium	feat
+Elemental Adept: Cold	원소 숙련자: 냉기	draft	medium	feature
 Elemental Adept: Fire	원소 숙련자: 화염	draft	medium	feature
 Elemental Adept: Thunder	원소 숙련자: 천둥	draft	medium	feature
 Elemental Affinity	원소 친화	draft	medium	feature
@@ -2369,6 +2381,7 @@ Elemental Affinity: Lightning Resistance	원소 친화: 번개 저항	draft	medi
 Elemental Affinity: Poison Resistance	원소 친화: 독 저항	draft	medium	condition
 Elemental Affinity: Resistance	원소 친화: 저항	draft	medium	feature
 Elemental Age	원소의 시대	draft	low	spell
+Elemental Augmentation	원소 증강	draft	low	feature
 Elemental Chaos	원소 혼돈	draft	low	location
 Elemental Cleaver	원소의 도끼	draft	low	feature
 Elemental damage	원소 피해	draft	medium	rule
@@ -3409,6 +3422,7 @@ Halfling Nimbleness	하플링의 날렵함	draft	low	feature
 halflings	하플링	draft	high	race
 Halo of Spores	포자의 후광	draft	low	feature
 Halsin	할신	draft	high	character
+Halve	절반	draft	medium	rule
 Hamarhraft	하마르흐라프트	draft	low	item
 Hamate	하메이트	draft	low	character
 Hammer of the Just	정의로운 자의 망치	draft	low	item
@@ -3470,6 +3484,7 @@ Hastened (condition)	신속 (상태)	draft	medium	condition
 HasVerbalComponent	HasVerbalComponent	draft	low	other
 Hat of Fire Acuity	화염 예리함의 모자	draft	low	item
 Hat of Storm Scion's Power	폭풍 후예의 힘의 모자	draft	low	item
+Hats	모자	draft	medium	item
 Haunted Approach	귀신 들린 접근	draft	low	condition
 Haunted One	귀신 들린 자	draft	low	background
 Haunting Aura	괴롭히는 오라	draft	low	condition
@@ -3497,6 +3512,7 @@ Healing Word	치유의 단어	draft	medium	spell
 Heapside Prison	힙사이드 감옥	draft	low	location
 Heart	심장	draft	medium	item
 Heart Ablaze	불타오르는 심장	draft	low	feature
+Heart of Ice	얼음의 심장	draft	low	feature
 Heart of Stone	돌의 심장	draft	medium	item
 Heart of Stone (condition)	돌의 심장 (상태)	draft	low	condition
 Heart of the Creator	창조자의 심장	draft	low	inspiration
@@ -3667,6 +3683,8 @@ Hit the Lights	불을 밝혀라	draft	low	condition/feature
 Hivune	히분	draft	low	character
 Hoarding Energy	에너지 비축 중	draft	low	condition
 Hoarding Merregon	수집광 메레곤	draft	low	creature
+Hoarfrost Balance	흰서리 균형	draft	low	feature
+Hoarfrost Boots	흰서리 장화	draft	low	item
 Hobgoblin	홉고블린	draft	high	creature
 Hold Monster	괴물 포박	draft	medium	spell
 Hold Monster (condition)	괴물 포박 (상태)	draft	medium	condition
@@ -4074,6 +4092,7 @@ Jhannyl's Gloves	자닐의 장갑	draft	low	item
 Jivin Mizzrym	지빈 미즈림	draft	low	character
 Jolted	감전됨	draft	low	condition
 Jord	요르드	draft	low	character
+Jug	물병	draft	low	item
 Jug of Water	물 주전자	draft	low	item
 Jugular Strike	경정맥 타격	draft	low	spell
 Juicy Apple	즙 많은 사과	draft	low	item
@@ -5002,6 +5021,7 @@ Multiattack (Raphael, tactician)	다중 공격 (라파엘, 전술가)	draft	medi
 Multiattack (Steel Watcher Titan)	다중 공격 (강철 감시자 타이탄)	draft	low	spell
 Multiattack Defence	다중 공격 방어	draft	low	feature
 Multiattack Defence (condition)	다중 공격 방어 (상태)	draft	low	condition
+Multiattack: (Water)	다중 공격: (물)	draft	low	feature
 Multiattack: Bloodlust	다중 공격: 피의 갈망	draft	low	feature
 Multiattack: Frightened	다중 공격: 공포	draft	low	feature
 Multiattack: Last Resort	다중 공격: 최후의 수단	draft	low	feature
@@ -5126,6 +5146,7 @@ Necrotic Resistance	사령 저항	draft	medium	condition
 Necrotic Veil	사령의 장막	draft	low	condition
 Needs of the Many	다수의 필요	draft	low	inspiration
 Neem	님	draft	low	character
+Negate	무효	draft	medium	rule
 Nere	네레	draft	medium	character
 Nere's	네레의	draft	medium	character
 Nere's Head	네레의 머리	draft	medium	item
@@ -7036,6 +7057,7 @@ Snicker	스니커	draft	low	character
 Snipping the Chords	현을 끊다	draft	low	background goal
 Snirr	스니르	draft	low	character
 Snow-Dusted Monastery Gloves	눈 덮인 수도원 장갑	draft	low	item
+Snowburst	눈보라	draft	low	feature
 Snowburst Ring	눈보라 반지	draft	low	item
 Snuffed Spark	꺼진 불꽃	draft	low	inspiration
 Soap Bar	비누	draft	low	item
@@ -7614,6 +7636,7 @@ Teleport	순간이동	draft	medium	spell
 Teleport to Submersible	잠수정으로 순간이동	draft	low	spell
 Teleporting Trap	순간이동 함정	draft	low	other
 temp HP	임시 생명력	draft	medium	rule
+Temperature Adjustment	온도 조절	draft	low	feature
 Tempest	폭풍	draft	medium	other
 Tempest cleric	폭풍 클레릭	draft	medium	class
 Tempest Domain	폭풍 권역	draft	medium	subclass
@@ -8338,6 +8361,8 @@ Water Whip: Knock Prone	물 채찍: 넘어뜨리기	draft	low	feature
 Waterdeep	워터딥	draft	high	location
 Watersparks	물불꽃	draft	low	feature
 Watertight Chest	방수 상자	draft	low	item
+Watery Guidance	물의 인도	draft	low	feature
+Watery Rejuvenation	물의 회복	draft	low	feature
 Waukeen's Rest	워킨의 쉼터	draft	low	location
 Wavemother's Cloak	파도어머니의 망토	draft	low	item
 Wavemother's Robe	파도어머니의 로브	draft	low	item
