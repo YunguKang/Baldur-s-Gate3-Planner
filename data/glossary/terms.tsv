@@ -1724,13 +1724,13 @@ Death Shepherd	죽음의 목자	draft	low	creature
 Death Ward	죽음 방비	draft	medium	spell
 Death Ward (condition)	죽음 방비 (상태)	draft	medium	condition
 Death's Head of Bhaal	바알의 해골 머리	draft	low	character
-Deathbringer	죽음의 인도자	draft	low	rule
-Deathbringer Assault	죽음의 인도자의 습격	draft	low	condition
+Deathbringer	죽음을 부르는 자	draft	low	rule
+Deathbringer Assault	죽음을 부르는 자의 습격	draft	low	condition
 Deathbringer's Assault	죽음을 부르는 자의 맹공	draft	low	feature
 Deathbringer's Legacy	죽음을 부르는 자의 유산	draft	low	feature
 Deathbringer's Legacy (condition, Orin)	죽음을 부르는 자의 유산 (상태, 오린)	draft	low	condition
 Deathbringer's Legacy (condition, Sarevok)	죽음을 부르는 자의 유산 (상태, 사레복)	draft	low	condition
-Deathbringer's Sight	죽음의 인도자의 시야	draft	low	feature
+Deathbringer's Sight	죽음을 부르는 자의 시야	draft	low	feature
 Deathly Slumber	죽음 같은 잠	draft	low	feature
 debuff	디버프	draft	low	rule
 Decadent Mastery	퇴폐의 숙달	draft	low	feature

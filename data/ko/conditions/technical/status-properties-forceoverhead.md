@@ -33,8 +33,8 @@ wiki_categories:
 | [강요당함](https://bg3.wiki/wiki/Coerced) | • 네레를 위해 싸우도록 강요당하며 매 턴 1d6 [정신](../../core-rules/damage-types/psychic.md) 피해를 받는다.<br>• 정신 피해가 아닌 피해를 받으면 끝난다. |
 | [냉기 역류증](https://bg3.wiki/wiki/Cold_Reflux) | • 냉기 피해로 티소볼드의 특제 양조주가 차가워져, 그가 [얼음 역류](https://bg3.wiki/wiki/Icy_Regurgitation)를 사용할 수 있게 되었다. |
 | [냉기 저항 오라](https://bg3.wiki/wiki/Cold_Resistance_Aura) | • 이 환각 속 임프의 환상적인 힘이 주변의 모든 크리처에게 [냉기](../../core-rules/damage-types/cold.md) 피해에 대한 [저항](../../core-rules/resistances.md)을 부여한다. |
-| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer's_Legacy_(condition,_Sarevok)) | • 사레복은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok))을 사용할 수 있다. |
-| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer's_Legacy_(condition,_Orin)) | • 오린은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin))을 사용할 수 있다. |
+| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer's_Legacy_(condition,_Sarevok)) | • 사레복은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok))을 사용할 수 있다. |
+| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer's_Legacy_(condition,_Orin)) | • 오린은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin))을 사용할 수 있다. |
 | [알 운반자](https://bg3.wiki/wiki/Eggbearer) | • 아울베어의 알을 지니고 있다. 알의 냄새가 어미를 끌어들일 것이다. |
 | [전기 역류증](https://bg3.wiki/wiki/Electrified_Reflux) | • 번개 피해로 티소볼드의 특제 양조주가 충전되어, 그가 [전기 역류](https://bg3.wiki/wiki/Electrified_Regurgitation)를 사용할 수 있게 되었다. |
 | [화염 저항 오라](https://bg3.wiki/wiki/Fire_Resistance_Aura) | • 이 환각 속 임프의 환상적인 힘이 주변의 모든 크리처에게 [화염](../../core-rules/damage-types/fire.md) 피해에 대한 [저항](../../core-rules/resistances.md)을 부여한다. |
@@ -53,8 +53,8 @@ wiki_categories:
 | [악의적 빙의](https://bg3.wiki/wiki/Malefic_Possession) | • 영향받은 개체는 [빙의 중](../../spells/level-5/possession.md)인 유령의 의지대로 행동하며, 죽거나 [퇴치됨](../turned.md) 상태가 될 때까지 매 턴 4d8 [사령](../../core-rules/damage-types/necrotic.md) 피해를 받는다. |
 | [정신 지배](https://bg3.wiki/wiki/Mind_Mastery_(condition)) | • 두에르가 정신 지배자에 의해 아군 한 명에게 무기 공격을 하도록 강요당한다.<br>• 공격을 한 뒤나 명중당했을 때 끝난다. |
 | [적당히 취함](https://bg3.wiki/wiki/Moderately_Inebriated) | • 티소볼드는 특제 양조주를 한 모금 마실 때마다 더 취한다.<br>• 매력 및 민첩 [판정](../../core-rules/abilities.md)에 [불리점](../../core-rules/advantage.md)을 받으며, 임프의 환각을 보기 시작했다. |
-| [살인적인 타격](https://bg3.wiki/wiki/Murderous_Strikes_(Sarevok)) | • 공격을 네 번 수행하고 나면 사레복은 바알을 충분히 체현하여 [죽음의 인도자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok))을 사용할 수 있게 된다. |
-| [살인적인 타격](https://bg3.wiki/wiki/Murderous_Strikes_(Orin)) | • 공격을 다섯 번 수행하고 나면 오린은 바알을 충분히 체현하여 [죽음의 인도자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin))을 사용할 수 있게 된다 |
+| [살인적인 타격](https://bg3.wiki/wiki/Murderous_Strikes_(Sarevok)) | • 공격을 네 번 수행하고 나면 사레복은 바알을 충분히 체현하여 [죽음을 부르는 자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok))을 사용할 수 있게 된다. |
+| [살인적인 타격](https://bg3.wiki/wiki/Murderous_Strikes_(Orin)) | • 공격을 다섯 번 수행하고 나면 오린은 바알을 충분히 체현하여 [죽음을 부르는 자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin))을 사용할 수 있게 된다 |
 | [아울베어의 격노](../owlbears-rage-tactician.md) | • 아울베어가 격분했다! [근력](../../core-rules/abilities/strength.md)이 2 증가하고 모든 물리 피해에 [저항](../../core-rules/resistances.md)을 가진다. |
 | [아울베어의 격노](https://bg3.wiki/wiki/Owlbear's_Rage) | • 아울베어가 격분했다! [근력](../../core-rules/abilities/strength.md)이 2 증가한다. |
 | [아울베어의 격노](https://bg3.wiki/wiki/Owlbear's_Rage_(Wild_Shape)) | • 아울베어가 격분했다! [근력](../../core-rules/abilities/strength.md)과 [건강](../../core-rules/abilities/constitution.md)이 2 증가한다.<br>• 아울베어는 [임시 생명력](../../core-rules/hit-points.md) 12를 얻는다. |

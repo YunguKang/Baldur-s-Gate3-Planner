@@ -29,7 +29,7 @@ uids:
 
 **죽음을 부르는 자의 유산**
 
-- 사레복은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](../features/actions/deathbringer-assault-sarevok.md)을 사용할 수 있다.
+- 사레복은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](../features/actions/deathbringer-assault-sarevok.md)을 사용할 수 있다.
 
 ## 기술 정보
 
@@ -43,7 +43,7 @@ uids:
 
 ## 부여:
 
-- **[죽음의 인도자의 습격](../features/actions/deathbringer-assault-sarevok.md) (행동)**: 공포의 군주의 분노를 대상에게 쏟아붓는다. 바알 신도는 살인을 숭배하고, 죽음의 인도자는 살인 그 자체가 된다. (재충전: 턴마다.)
+- **[죽음을 부르는 자의 습격](../features/actions/deathbringer-assault-sarevok.md) (행동)**: 공포의 군주의 분노를 대상에게 쏟아붓는다. 바알 신도는 살인을 숭배하고, 죽음을 부르는 자는 살인 그 자체가 된다. (재충전: 턴마다.)
 
 ## 죽음을 부르는 자의 유산의 출처
 
@@ -55,7 +55,7 @@ uids:
 
 | 상태 | 효과 |
 |---|---|
-| 죽음을 부르는 자의 유산 | • 사레복은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](../features/actions/deathbringer-assault-sarevok.md)을 사용할 수 있다. |
-| [죽음을 부르는 자의 유산](deathbringers-legacy-condition-orin.md) | • 오린은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](../features/actions/deathbringer-assault-orin.md)을 사용할 수 있다. |
-| [살인적인 타격](murderous-strikes-sarevok.md) | • 공격을 네 번 하고 나면 사레복은 [죽음의 인도자의 습격](../features/actions/deathbringer-assault-sarevok.md)을 사용할 수 있을 만큼 바알을 체현하게 된다. |
-| [살인적인 타격](murderous-strikes-orin.md) | • 공격을 다섯 번 하고 나면 오린은 [죽음의 인도자의 습격](../features/actions/deathbringer-assault-orin.md)을 사용할 수 있을 만큼 바알을 체현하게 된다 |
+| 죽음을 부르는 자의 유산 | • 사레복은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](../features/actions/deathbringer-assault-sarevok.md)을 사용할 수 있다. |
+| [죽음을 부르는 자의 유산](deathbringers-legacy-condition-orin.md) | • 오린은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](../features/actions/deathbringer-assault-orin.md)을 사용할 수 있다. |
+| [살인적인 타격](murderous-strikes-sarevok.md) | • 공격을 네 번 하고 나면 사레복은 [죽음을 부르는 자의 습격](../features/actions/deathbringer-assault-sarevok.md)을 사용할 수 있을 만큼 바알을 체현하게 된다. |
+| [살인적인 타격](murderous-strikes-orin.md) | • 공격을 다섯 번 하고 나면 오린은 [죽음을 부르는 자의 습격](../features/actions/deathbringer-assault-orin.md)을 사용할 수 있을 만큼 바알을 체현하게 된다 |

@@ -49,7 +49,7 @@ wiki_categories:
 
 - [은밀한 두건](https://bg3.wiki/wiki/Covert_Cowl) → [은밀한 치명타](https://bg3.wiki/wiki/Covert_Critical) *([가려짐](obscurity.md) 상태인 동안)*
 - [어둠의 심판관 투구](https://bg3.wiki/wiki/Dark_Justiciar_Helmet) → [은밀한 치명타](https://bg3.wiki/wiki/Covert_Critical) *([가려짐](obscurity.md) 상태인 동안)*
-- [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) → [죽음의 인도자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)
+- [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet) → [죽음을 부르는 자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)
 
 ### 상태
 

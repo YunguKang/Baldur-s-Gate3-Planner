@@ -34,8 +34,8 @@ wiki_categories:
 | [피의 갈망](https://bg3.wiki/wiki/Bloodlust_(condition)) | • 크리처는 세 번 공격할 수 있다. 결정타를 날리면 [생명력](https://bg3.wiki/wiki/Hit_points)을 3d8 회복한다. |
 | [피 찢기](https://bg3.wiki/wiki/Bloodrender_(condition)) | • 영향받은 개체는 모든 명중에 1d4 [관통](https://bg3.wiki/wiki/Piercing) 피해를 추가로 주는 대신 턴마다 1d4 [관통](https://bg3.wiki/wiki/Piercing) 피해를 받는다. |
 | [부티르의 분노](https://bg3.wiki/wiki/Buthir%27s_Wrath_(condition)) | • 부티르가 격분했다! [근력](https://bg3.wiki/wiki/Strength)이 4 증가하고 [방어력](https://bg3.wiki/wiki/Armour_Class)이 2 감소한다.<br>• 부티르는 모든 물리 피해에 [저항](https://bg3.wiki/wiki/Resistance)을 가진다. (전술가 및 명예 모드 전용) |
-| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Sarevok)) | • 사레복은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok))을 사용할 수 있다. |
-| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Orin)) | • 오린은 자신의 다음 턴이 끝날 때까지 [죽음의 인도자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin))을 사용할 수 있다. |
+| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Sarevok)) | • 사레복은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Sarevok))을 사용할 수 있다. |
+| [죽음을 부르는 자의 유산](https://bg3.wiki/wiki/Deathbringer%27s_Legacy_(condition,_Orin)) | • 오린은 자신의 다음 턴이 끝날 때까지 [죽음을 부르는 자의 습격](https://bg3.wiki/wiki/Deathbringer_Assault_(Orin))을 사용할 수 있다. |
 | [괴로움](https://bg3.wiki/wiki/Distressed) | • 아울베어가 눈에 부상을 입었다. [치명타](https://bg3.wiki/wiki/Critical_Hit)를 낼 수 없고 [포착](https://bg3.wiki/wiki/Perception) [능력 판정](https://bg3.wiki/wiki/Checks)에 [불리점](https://bg3.wiki/wiki/Disadvantage)을 받는다. |
 | [곪아 터지는 광분](https://bg3.wiki/wiki/Festering_Frenzy) | • 이 놀은 자신의 다음 턴이 시작될 때 [광분](https://bg3.wiki/wiki/Frenzied_Fury_(condition)) 상태가 된다. |
 | [광분](https://bg3.wiki/wiki/Frenzied) | • 근접 무기와 즉석 무기로 공격할 때, 그리고 물체를 던질 때 피해를 2(레벨 9에서 3으로 증가) 추가로 준다.<br>• 또한 [물리 피해](https://bg3.wiki/wiki/Damage_Types)에 저항을 가지고, 근력 [판정](https://bg3.wiki/wiki/Ability_Check)과 [내성 굴림](https://bg3.wiki/wiki/Saving_Throw)에 [이점](https://bg3.wiki/wiki/Advantage)을 받는다.<br>• [주문](https://bg3.wiki/wiki/Spells)을 시전하거나 주문에 집중할 수 없다. |

@@ -30,7 +30,7 @@ wiki_categories:
 
 암시야는 크리처마다, 더 정확히는 암시야의 출처마다 사거리가 따로 정해질 수 있다. 그러나 게임 코드가 덮어쓰지 않을 때의 표준 사거리는 [암시야](https://bg3.wiki/wiki/Darkvision)가 12 m (40 ft), [상급 암시야](https://bg3.wiki/wiki/Superior_Darkvision)가 24 m (80 ft)다. 보통 이 값이 `ActiveCharacterLight`와 `DarkvisionRangeMin` 모두에 적용되지만, 일부 비전형적인 암시야 출처는 대상 크리처에게 두 변수 중 하나만 설정하기도 한다.
 
-암시야 출처가 없는 크리처도 2 m (7 ft)의 "최소 탐지 사거리"가 있으며, 이 안에서는 암시야가 있든 없든 전투에 영향이 없다. 이 사거리는 지속 효과 [죽음의 인도자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)와 [살의의 시선](https://bg3.wiki/wiki/Murderous_Sight)으로 5 m (17 ft)까지 늘릴 수 있으며, 이 경우 공격 사거리가 2 m (7 ft)보다 길면 크리처와의 전투에서 암시야 출처로 작용한다.
+암시야 출처가 없는 크리처도 2 m (7 ft)의 "최소 탐지 사거리"가 있으며, 이 안에서는 암시야가 있든 없든 전투에 영향이 없다. 이 사거리는 지속 효과 [죽음을 부르는 자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)와 [살의의 시선](https://bg3.wiki/wiki/Murderous_Sight)으로 5 m (17 ft)까지 늘릴 수 있으며, 이 경우 공격 사거리가 2 m (7 ft)보다 길면 크리처와의 전투에서 암시야 출처로 작용한다.
 
 ## 전투에 미치는 영향
 
@@ -55,7 +55,7 @@ wiki_categories:
 - [암시야의 영약](https://bg3.wiki/wiki/Elixir_of_Darkvision): 다음 긴 휴식까지 12 m (40 ft)의 일반 암시야를 주는 물약.
 - [강철 감시자 투구](https://bg3.wiki/wiki/Steelwatcher_Helmet): 일반 암시야와 같은 효과인 지속 효과 [인공 시야](https://bg3.wiki/wiki/Artificial_Sight)를 준다.
 - [태양을 걷는 자의 선물](https://bg3.wiki/wiki/Sunwalker's_Gift): 일반 암시야와 같은 효과인 지속 효과 [태양을 걷는 자의 선물](https://bg3.wiki/wiki/Sunwalker's_Gift_(passive_feature))을 주지만, `ActiveCharacterLight`는 설정하지 않는다 (위 참고).
-- [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet): 기능상 5 m (17 ft)까지의 암시야를 제공하는 지속 효과 [죽음의 인도자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)를 준다.
+- [사레복의 뿔 투구](https://bg3.wiki/wiki/Sarevok's_Horned_Helmet): 기능상 5 m (17 ft)까지의 암시야를 제공하는 지속 효과 [죽음을 부르는 자의 시야](https://bg3.wiki/wiki/Deathbringer's_Sight)를 준다.
 - [바알의 암살자 두건](https://bg3.wiki/wiki/Assassin_of_Bhaal_Cowl): 기능상 5 m (17 ft)까지의 암시야를 제공하는 지속 효과 [살의의 시선](https://bg3.wiki/wiki/Murderous_Sight)을 준다.
 - [악마의 시야](https://bg3.wiki/wiki/Devil's_Sight): 상급 암시야보다 더 나은 버전이다. [워락](../classes/warlock.md)에게 자연적인 어둠과 마법의 어둠 모두에서 24 m (80 ft)까지의 시야를 준다.
 
