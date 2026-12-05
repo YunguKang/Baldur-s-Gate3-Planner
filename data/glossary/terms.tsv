@@ -237,6 +237,7 @@ Alchemist's Fire	연금술사의 불	draft	medium	item
 Alchemy	연금술	draft	high	rule
 Alcohol	알코올	draft	low	other
 Alcohol (condition)	알코올 (상태)	draft	low	condition
+Alcohol (surface)	알코올 (지면 효과)	draft	medium	rule
 Alert	경계	draft	medium	feat
 Alfira	알피라	draft	medium	character
 alien fumes	외계 연기	draft	low	condition
@@ -904,6 +905,7 @@ Blindsight	맹안시	draft	low	feature
 Blingdenstone Blush	블링덴스톤 블러시	draft	low	item
 Blink	점멸	draft	medium	spell
 Blink (condition)	점멸 (상태)	draft	high	condition
+Blink dog	점멸 개	draft	low	race
 Blink-of-an-eye Bolt	눈 깜짝할 사이의 볼트	draft	low	feature
 Blink: Teleport	점멸: 순간이동	draft	low	feature
 Blinked to the Ethereal Plane	에테르계로 점멸함	draft	low	condition
@@ -914,6 +916,7 @@ Blocked by Bhaalist Mischief	바알 신도의 장난으로 막힘	draft	low	cond
 Blocked Warrens	막힌 굴	draft	low	condition
 Blood	피	draft	medium	other
 Blood (disambiguation)	피 (동음이의)	draft	medium	rule
+Blood (surface)	피 (지면 효과)	draft	medium	rule
 Blood Frenzy	피의 광분	draft	low	feature
 Blood Moon	핏빛 달	draft	low	background goal
 Blood of Lathander	라센더의 피	draft	medium	item
@@ -926,6 +929,7 @@ Blood, Sweat, and the Other Thing	피, 땀, 그리고 그 밖의 것	draft	low	f
 Blood-draw Sickness	흡혈 질환	draft	low	condition
 Blood-Sapped	피 빨림	draft	low	condition/feature
 Blood-Scent Frenzy	피 냄새 광분	draft	low	condition
+Bloodbank Bottle	혈액 은행 병	draft	low	item
 Blooded Greataxe	피 묻은 대도끼	draft	low	item
 Bloodfang	피송곳니	draft	low	character
 Bloodfest	피의 축제	draft	low	feature
@@ -1182,6 +1186,7 @@ camp supplies	야영 물자	draft	medium	rule
 campsite	야영지	draft	high	location
 Can't Bribe 'Em All	모두를 매수할 수는 없다	draft	low	inspiration
 CanAreaDamageEvade	CanAreaDamageEvade	draft	low	other
+Candle	양초	draft	medium	item
 Candulhallow's Tombstones	칸둘할로우의 묘비	draft	low	location
 Cania	카니아	draft	high	location
 cantrip	소마법	draft	high	rule
@@ -3616,7 +3621,10 @@ HasSomaticComponent	HasSomaticComponent	draft	low	other
 Hastar Biggs	하스타 빅스	draft	low	character
 Haste	가속	draft	medium	spell
 Haste Helm	가속 투구	draft	medium	item
+Haste Spore Flask	가속 포자 플라스크	draft	medium	item
+Haste Spore Grenade	가속 포자 수류탄	draft	medium	item
 Haste Spores	가속 포자	draft	medium	item
+Haste Spores (cloud)	가속 포자 (구름)	draft	medium	rule
 Haste Spores (condition)	가속 포자 (상태)	draft	low	condition
 Hasted	가속	draft	medium	condition
 Hasten	가속	draft	high	condition
@@ -3625,6 +3633,7 @@ Hastened (condition)	신속 (상태)	draft	medium	condition
 HasVerbalComponent	HasVerbalComponent	draft	low	other
 Hat of Fire Acuity	화염 예리함의 모자	draft	low	item
 Hat of Storm Scion's Power	폭풍 후예의 힘의 모자	draft	low	item
+Hatchery	부화장	draft	medium	location
 Hats	모자	draft	medium	item
 Haunted Approach	귀신 들린 접근	draft	low	condition
 Haunted One	귀신 들린 자	draft	low	background
@@ -4238,6 +4247,7 @@ Jaheira	자헤이라	draft	high	character
 Jaheira's	자헤이라의	draft	high	character
 Jailbreaker	탈옥 도우미	draft	low	feature
 Jannath's Hat	자나스의 모자	draft	low	item
+Jar of Coagulated Blood	응고된 피가 담긴 단지	draft	low	item
 Jaryd	재리드	draft	low	character
 Jasin	자신	draft	low	character
 Jatlo	자틀로	draft	low	character
@@ -4848,6 +4858,7 @@ Malfunctioning	오작동	draft	low	condition
 Malfunctioning Shell of Resistance	오작동하는 저항의 껍질	draft	low	condition
 Malfunctioning Shell of Resistance (condition)	오작동하는 저항의 껍질 (상태)	draft	medium	condition
 Malice	악의	draft	low	item
+Malice (cloud)	악의 (구름)	draft	medium	rule
 Malik (zealot)	말릭 (광신도)	draft	low	character
 Malta	몰타	draft	low	character
 Malus	말루스	draft	low	character
@@ -5518,6 +5529,7 @@ Ogre's Mark	오우거의 표식	draft	low	feature
 Ogro Nettles	오그로 네틀스	draft	low	character
 Oil	기름	draft	medium	item
 Oil Barrel	기름 통	draft	medium	item
+Oil Flask	기름 플라스크	draft	medium	item
 Oil of Accuracy	정확성의 기름	draft	low	item
 Oil of Bane	억압의 기름	draft	low	item
 Oil of Combustion	연소의 기름	draft	low	item
@@ -5606,6 +5618,7 @@ Oskar's	오스카의	draft	medium	character
 Oskar's Atelier	오스카의 화실	draft	low	location
 Otherworldly Leap	이계의 도약	draft	low	feature
 Otherworldly Miasma	이계의 독기	draft	low	condition
+Otherworldly Miasma (non-githyanki)	이계의 독기 (기스양키가 아닌 경우)	draft	low	condition
 Otiluke's Conveniently Portable Freezing Sphere	오틸루크의 편리한 휴대용 빙결 구체	draft	low	spell
 Otiluke's Freezing Sphere	오틸루크의 빙결 구체	draft	medium	spell
 Otiluke's Freezing Sphere (Launch)	오틸루크의 빙결 구체 (발사)	draft	low	spell
@@ -7105,6 +7118,7 @@ Shatter Psionic Visage	사이오닉 환영 분쇄	draft	low	feature
 Shatter Psyche	정신 분쇄	draft	low	feature
 Shatter the Moon	달을 부숴라	draft	low	inspiration
 Shattered	파쇄	draft	low	condition
+Shattered Flail	파쇄된 도리깨	draft	low	item
 Shattered Psyche	산산조각 난 정신	draft	low	condition
 Shattered Sanctum	무너진 성소	draft	low	location
 Shattering the Black Hand	검은 손 부수기	draft	low	background goal
@@ -7317,6 +7331,7 @@ Smaller Giant Spider	더 작은 거대 거미	draft	low	creature
 Smite	강타	draft	medium	spell
 smites	강타	draft	medium	spell
 Smokepowder	연막가루	draft	low	rule
+Smokepowder (surface)	연막가루 (지면 효과)	draft	low	rule
 Smokepowder Arrow	연막가루 화살	draft	low	item
 Smokepowder Barrel	연기화약 통	draft	low	item
 Smokepowder Bomb	연막가루 폭탄	draft	low	item
@@ -7947,6 +7962,7 @@ Temporary Companions	임시 동료	draft	low	character
 temporary hit points	임시 생명력	draft	medium	rule
 Temporary Hit Points (Drunken Cloth)	임시 생명력 (취권의 옷)	draft	low	condition
 Tempus	템퍼스	draft	medium	character
+Tenacious Boots	끈질긴 장화	draft	low	item
 Tenacity	끈기	draft	low	feature
 Tender Henk	관리인 헹크	draft	low	character
 Tender Honk	관리인 홍크	draft	low	character
@@ -8153,6 +8169,8 @@ Time Thoroughly Bided	충분히 때를 기다림	draft	low	feature
 Timmask	팀마스크	draft	low	item
 Timmask Spores	팀마스크 포자	draft	medium	item
 Timmask Spores (class action)	팀마스크 포자 (클래스 행동)	draft	medium	feature
+Timmask Spores (cloud)	팀마스크 포자 (구름)	draft	medium	rule
+Timmask Spores (ingredient)	팀마스크 포자 (재료)	draft	medium	item
 Tingmiaq	팅미악	draft	low	character
 Tinker	땜장이	draft	low	feature
 Tiny	초소형	draft	medium	rule
@@ -8425,6 +8443,7 @@ Unstable	불안정	draft	low	condition
 Unstable Backlash	불안정한 역류	draft	low	feature
 Unstable Ballistics	불안정한 탄도	draft	low	condition
 Unstable Blood	불안정한 피	draft	low	condition
+Unstable Blood (surface)	불안정한 피 (지면 효과)	draft	medium	rule
 Unstoppable	저지 불가	draft	low	condition
 Untenable Secret	감당할 수 없는 비밀	draft	low	spell
 Untenable Secret (condition)	감당할 수 없는 비밀 (상태)	draft	medium	condition
@@ -8534,6 +8553,7 @@ Very Low	매우 낮음	draft	low	rule
 Very Rare	매우 희귀	draft	high	other; 희귀도
 Vessel for Kereska's Poison	케레스카의 독의 그릇	draft	low	condition
 Veteran's Hotspot	참전 용사의 단골집	draft	low	feature
+Vial of Blood	피가 담긴 약병	draft	low	item
 Vicar Humbletoes	험블토스 주임 사제	draft	low	character
 Vicious Battleaxe	흉포한 전투 도끼	draft	low	item
 Vicious Dragon Breath	흉포한 용의 숨결	draft	low	feature
@@ -8583,6 +8603,7 @@ Voice of the Circle	회합의 목소리	draft	low	feature
 Void	공허	draft	low	rule
 Void Bulb	공허 구근	draft	low	item
 Void Cloud	공허 구름	draft	low	condition
+Void Vent	공허 환기구	draft	medium	location
 Volatile Blood	불안정한 피	draft	low	condition
 Volatile Cluster	불안정한 군집	draft	low	feature
 Volatile Fungus	불안정한 균류	draft	low	condition
@@ -8787,6 +8808,7 @@ Wild Magic: Shield	야생 마법: 방패	draft	medium	feature
 Wild Magic: Slow	야생 마법: 감속	draft	medium	condition
 Wild Magic: Sorcery Points	야생 마법: 마술 점수	draft	low	feature
 Wild Magic: Speak with Animals	야생 마법: 동물과 대화	draft	medium	feature
+Wild Magic: Spike Growth	야생 마법: 가시 성장	draft	medium	feature
 Wild Magic: Swap	야생 마법: 위치 교환	draft	low	feature
 Wild Magic: Telekinesis	야생 마법: 염동력	draft	medium	feature
 Wild Magic: Teleport	야생 마법: 순간이동	draft	medium	feature
@@ -8954,6 +8976,7 @@ Yawning Portal	야닝 포털	draft	low	location
 Yeenoghu	예노그후	draft	medium	character
 Yeenoghu's Blessing	예노그후의 축복	draft	medium	condition
 Yeenoghu's Gift	예노그후의 선물	draft	medium	condition
+Yeenoghu's Gift (condition)	예노그후의 선물 (상태)	draft	medium	condition
 Yeenoghu's Hunger	예노그후의 굶주림	draft	medium	condition
 Yonas	요나스	draft	low	character
 Yondalla	욘달라	draft	medium	character
@@ -8973,6 +8996,7 @@ Zanner Toobin	재너 투빈	draft	low	character
 Zara the Mummy	미라 자라	draft	low	character
 Zariel	자리엘	draft	medium	character
 Zariel Tiefling	자리엘 티플링	draft	high	race
+Zariel's Protection	자리엘의 보호	draft	medium	condition
 Zarys	자리스	draft	medium	character
 Zealot Malik	광신도 말리크	draft	low	character
 Zealot of the Absolute	절대자의 광신도	draft	low	character
