@@ -1232,6 +1232,7 @@ Call of the Dark Lady	어둠의 여인의 부름	draft	medium	condition
 Calling for Help	도움 요청	draft	low	feature
 Calling Reinforcements	증원 요청	draft	low	condition
 Calling Reinforcements (condition)	증원 요청 (상태)	draft	medium	condition
+Callous Glow	냉담한 빛	draft	low	feature
 Callous Glow Ring	냉담한 빛의 반지	draft	low	item
 Calm Emotions	감정 진정	draft	medium	spell
 Calmed	진정됨	draft	low	condition
@@ -2860,6 +2861,7 @@ Exhausted	탈진	draft	medium	condition
 Exhausted Bird	지친 새	draft	low	creature
 Exhaustion	탈진	draft	medium	condition
 Exhort the Risen	되살아난 자 독려	draft	low	spell
+Exoskeletal Endurance	외골격 인내	draft	low	feature
 Exotic Material	특이한 재질	draft	low	feature; item passive
 Expand Your Mind	정신을 확장하라	draft	low	rule
 Expanded Spell List	확장 주문 목록	draft	medium	feature
@@ -3136,6 +3138,7 @@ Fist of Unbroken Air	끊기지 않는 대기의 주먹	draft	low	spell
 Fist Rowan	주먹단원 로완	draft	low	character
 Fixed Save DC	고정 내성 난이도	draft	low	rule
 Fizban's Treasury of Dragons	피즈밴의 드래곤 보고	draft	low	rule
+Flail	도리깨	draft	medium	item
 Flail of Ages	시대의 도리깨	draft	low	item
 Flail of Dread Skulls	공포의 해골 도리깨	draft	low	item
 Flail of Madness	광기의 도리깨	draft	low	item
@@ -4231,6 +4234,7 @@ Immiscibility of Fluids	유체의 비혼화성	draft	low	item
 Immolating Gaze	불사르는 시선	draft	low	feature
 Immoral Ingenuity	부도덕한 독창성	draft	low	feature
 Immune	면역	draft	high	rule
+Immune to Control Undead	언데드 조종 면역	draft	low	feature
 Immunities	면역	draft	high	rule
 immunity	면역	draft	high	rule
 Immutable Existence	불변의 존재	draft	low	feature
@@ -5489,6 +5493,7 @@ Morgue	시체 안치소	draft	low	location
 Morgya	모르기아	draft	low	character
 Morninglord's Bulwark	아침의 군주의 보루	draft	low	condition
 Morninglord's Radiance	아침의 군주의 광휘	draft	low	condition
+Morningstar	모닝스타	draft	medium	item
 Morningstars	모닝스타	draft	low	item
 Morphic Ambush	변형 매복	draft	low	feature
 Morphic Brine Explosion	변형 염수 폭발	draft	low	feature
@@ -5921,6 +5926,7 @@ Orin	오린	draft	high	character
 Orin the Red	붉은 오린	draft	medium	character
 Oriona	오리오나	draft	low	character
 Ormn	오름	draft	low	character
+Ormo	오르모	draft	low	character
 Ornate Mirror	화려한 거울	draft	low	item
 Orphan Camaraderie	고아들의 동지애	draft	low	feature
 Orpheus	오르페우스	draft	high	character
@@ -6246,6 +6252,7 @@ Poisoning	중독	draft	medium	condition
 Poisonous Fumes	독성 연기	draft	low	condition
 Poisonous Slime Bomb	독성 점액 폭탄	draft	low	item
 polar bear	북극곰	draft	high	creature
+Polearm	장병기	draft	medium	item
 Polearm Clout	장병기 강타	draft	low	feature
 Polearm Master	장병기의 대가	draft	medium	feat
 Polearm Master: Bonus Attack	장병기의 대가: 추가 공격	draft	low	feature
@@ -6308,6 +6315,7 @@ Potions of Greater Healing	상급 치유 물약	draft	medium	item
 Potions of Healing	치유 물약	draft	high	item
 Pounce	덮치기	draft	low	spell
 Pounce (Hook Horror)	덮치기 (후크 호러)	draft	low	feature
+Pounce (Panther)	덮치기 (표범)	draft	low	feature
 Power Corrupts	권력은 부패한다	draft	low	inspiration
 Power Corrupts... Absolutely	권력은 부패한다... 절대적으로	draft	low	inspiration
 Power Word Kill	권능어: 죽음	draft	medium	spell
@@ -6484,6 +6492,7 @@ Pyroquickness Hat	화염신속 모자	draft	low	item
 Pythonicus	파이토니쿠스	draft	low	character
 Qen	켄	draft	low	character
 Qirahe	키라헤	draft	low	character
+Qora	코라	draft	low	character
 Qua'nith Psionic Detector	쿠아니스 사이오닉 탐지기	draft	low	item
 Qua'nith: Alert Active	쿠아니스: 경보 활성	draft	low	condition
 Quake	지진	draft	low	feature
@@ -6652,6 +6661,7 @@ Reapply Hex	주술 재적용	draft	low	action
 Reapply Hex (condition)	주술 재적용 (상태)	draft	low	condition
 Reapply Hunter's Mark	사냥꾼의 표식 재적용	draft	low	spell
 Rebellious Phase	반항기	draft	low	inspiration
+Rebuke of the Mighty	강자의 질책	draft	low	feature
 Recast Dazzling Ray	눈부신 광선 재시전	draft	low	action
 Recast Speak with Dead	망자와 대화 재시전	draft	medium	spell
 Recast Sunbeam	태양 광선 재시전	draft	low	spell
@@ -6851,6 +6861,7 @@ Ring of Twilight	황혼의 반지	draft	low	item
 Ringless Gem	반지 없는 보석	draft	low	item
 Rion	리온	draft	low	character
 Riposte	반격	draft	medium	feature
+Riposte (passive feature)	반격 (지속 효과 특성)	draft	medium	feature
 Rippling Force Mail	물결치는 역장 갑옷	draft	low	item
 Risen Road	라이즌 로드	draft	low	location
 Risen Road Toll House	라이즌 로드 통행료 징수소	draft	low	location
@@ -7679,6 +7690,7 @@ Skinburster Force	살갗파열 역장	draft	low	feature
 Skittish	겁 많음	draft	low	feature
 Skittle	스키틀	draft	low	character
 Skoan	스코안	draft	low	character
+Skoona	스쿠나	draft	low	character
 Skullduggery Attack	속임수 공격	draft	low	feature
 Skybreaker	하늘파괴자	draft	low	item
 Slabjaw Determination	슬래브조의 결의	draft	low	feature
@@ -7967,6 +7979,7 @@ Splint Armour	띠판 갑옷	draft	low	item
 Splint Armour +2	판금띠 갑옷 +2	draft	low	item
 Splint Mould	스플린트 거푸집	draft	low	item
 Splinter Shadow	그림자 분열	draft	low	feature
+Splintered Shadow Hound	분열된 그림자 사냥개	draft	low	creature
 Split Enchantment	환혹술 분할	draft	low	feature
 Spoiled Brew	상한 양조주	draft	low	condition
 Spoiled Treacle Tart	상한 당밀 타르트	draft	low	item
@@ -8988,6 +9001,7 @@ Veil of the Weird	기묘함의 장막	draft	low	spell
 Veil of the Wind	바람의 장막	draft	low	feature
 Velki	벨키	draft	low	character
 Vellioth	벨리오스	draft	low	character
+Vendor	상인	draft	medium	rule
 Vengeful Boar	복수심에 찬 멧돼지	draft	low	creature
 Vengeful Cambion	복수심에 찬 캠비온	draft	low	creature
 Vengeful Father	복수심에 찬 아버지	draft	low	feature
