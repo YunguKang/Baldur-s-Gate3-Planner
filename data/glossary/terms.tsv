@@ -513,6 +513,7 @@ Aura of Conquest	정복의 오라	draft	low	feature
 Aura of Courage	용기의 오라	draft	medium	feature
 Aura of Devotion	헌신의 오라	draft	medium	feature
 Aura of Hate	증오의 오라	draft	medium	feature
+Aura of Hate (aura)	증오의 오라 (오라)	draft	medium	condition
 Aura of Murder	살인의 오라	draft	low	condition
 Aura of Murder (action)	살인의 오라 (행동)	draft	low	feature
 Aura of Murder (Bhaalist Armour)	살인의 오라 (바알 신도의 갑옷)	draft	low	condition
@@ -1309,6 +1310,7 @@ Cold Reflux	냉기 역류증	draft	low	condition
 Cold Resistance	냉기 저항	draft	medium	condition
 Cold Resistance Aura	냉기 저항 오라	draft	low	condition
 Cold Snap	한파	draft	low	item
+Coldbrim Chill	냉기 챙의 한기	draft	low	feature
 College of Glamour	매혹 학파	draft	low	subclass
 College of Lore	전승 학파	draft	medium	class; subclass
 College of Swords	검의 학파	draft	medium	subclass
@@ -1411,6 +1413,7 @@ Connor Vinderblad	코너 빈더블라드	draft	low	character
 Conquer the Conquerors	정복자를 정복하라	draft	low	background goal
 Conquering Presence	정복의 존재감	draft	low	feature
 Constitution	건강	draft	high	ability
+Constrict	조이기	draft	low	feature
 Constricted	조여짐	draft	low	condition
 Construct	구조물	draft	medium	race; creature type
 constructs	구조물	draft	medium	creature
@@ -2345,6 +2348,7 @@ Ethereal Escape	에테르 탈출	draft	low	condition
 Ethereal Jaunt	에테르체 도약	draft	low	feature
 Ethereal Plane	에테르 차원	draft	low	location
 Ettercap	에터캡	draft	medium	creature
+Ettercap (creature)	에터캡 (크리처)	draft	medium	creature
 ettercaps	에터캡	draft	low	creature
 Evard's Black Tentacles	에바드의 검은 촉수	draft	medium	spell
 Evasion	회피 기동	draft	low	feature
@@ -3591,6 +3595,7 @@ Infernal Mace	지옥의 철퇴	draft	low	item
 Infernal Mason	지옥 석공	draft	low	creature
 Infernal Rapier	지옥의 레이피어	draft	low	item
 Infernal Resistance	지옥의 저항	draft	low	feature
+Infernal Retribution	지옥의 응보	draft	low	feature
 Infernal Robe	지옥의 로브	draft	low	item
 Infernal Salve	지옥의 연고	draft	low	spell
 Infernal Spear	지옥의 창	draft	low	item
@@ -5813,10 +5818,13 @@ Scar of the Sirocco	시로코의 상흔	draft	low	feature
 Scarab of Protection	보호의 스카라베	draft	low	item
 Scare	겁주기	draft	low	spell
 Scared Boar	겁먹은 멧돼지	draft	low	character
+Scarlet Feast	진홍빛 만찬	draft	low	feature
 Scarlet Leather Armour	진홍색 가죽 갑옷	draft	low	item
+Scarlet Regeneration	진홍빛 재생	draft	low	feature
 Scarlet Remittance	진홍빛 송금	draft	low	condition
 Scarlet Remittance (+3)	진홍빛 송금 (+3)	draft	medium	condition
 Scarlet Saturation	진홍빛 포화	draft	low	feature
+Scarlet Stupor	진홍빛 혼미	draft	low	feature
 School	학파	draft	high	rule
 school of magic	마법 학파	draft	medium	rule
 Schools of magic	마법 학파	draft	medium	rule
@@ -6071,6 +6079,7 @@ Sewage	하수	draft	low	rule
 SG Condition	SG Condition	draft	low	other
 SG Disguise	SG Disguise	draft	low	other
 SG DropForNonMutingDialog	SG DropForNonMutingDialog	draft	low	other
+SG Drunk	SG Drunk 상태 그룹	draft	low	rule
 SG Helpable Condition	SG Helpable Condition	draft	low	other
 SG Helpable Condition (page title)	SG Helpable Condition 상태 그룹	draft	low	rule
 SG Light	SG Light	draft	low	other
@@ -6540,6 +6549,7 @@ Spell Level	주문 레벨	draft	medium	rule
 Spell levels	주문 레벨	draft	high	rule
 spell list	주문 목록	draft	medium	other
 Spell Rot	주문 부패	draft	low	condition
+Spell Rot Necrosis	주문 부패 괴사	draft	low	condition
 spell save DC	주문 내성 난이도	draft	medium	rule
 Spell scroll	주문 두루마리	draft	medium	Scroll family
 spell slot	주문 슬롯	draft	high	rule
