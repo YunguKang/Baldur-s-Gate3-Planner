@@ -1,0 +1,45 @@
+---
+id: serpent-fang-toxin-condition
+title_en: Serpent Fang Toxin (condition)
+title_ko: 뱀 송곳니 독소 (상태)
+translation: {status: draft, translator: fable, glossary: 0.5-draft}
+section: conditions
+source_url: https://bg3.wiki/wiki/Serpent_Fang_Toxin_(condition)
+source_revision: 447806
+source_lastmod: '2026-11-28T13:54:54Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- No stack ID (temp)
+- No stack type (temp)
+- No stack priority (temp)
+- No status properties (temp)
+- Has status groups
+- Has tick type
+- Conditions
+uids:
+- ALCH_TOXIN_SERPENTVENOM_CONDITION
+---
+
+# 뱀 송곳니 독소 (상태) (Serpent Fang Toxin (condition))
+
+**뱀 송곳니 독소**
+
+- 영향을 받은 개체는 다음 턴 종료 시 1d6 [독](../core-rules/damage-types/poison.md) 피해를 받는다.
+
+[중독](technical/poisoned-status-group.md)
+
+## 기술 정보
+
+UID
+
+`ALCH_TOXIN_SERPENTVENOM_CONDITION`
+
+[상태 그룹](../core-rules/status-groups.md): [SG_Condition](technical/sg-condition.md), [SG_Poisoned](https://bg3.wiki/wiki/SG_Poisoned)
+
+[지속 시간 감소](../core-rules/conditions.md): 턴 종료 시
+
+## 뱀 송곳니 독소의 출처
+
+- [뱀 독](../core-rules/surfaces/serpent-venom.md)
+- [뱀 독 독소 도포](coated-in-serpent-venom-toxin.md)

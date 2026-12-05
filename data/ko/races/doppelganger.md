@@ -35,7 +35,7 @@ wiki_categories:
 
 - **[암시야](../features/passive/darkvision.md)**: 어둠 속에서 12 m (40 ft)까지 볼 수 있다.
 
-- **[다중 공격: 변신 매복](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)**: 대상이 [매복당함](https://bg3.wiki/wiki/Ambushed_(condition)) 상태이면 [다중 공격](https://bg3.wiki/wiki/Multiattack_(Doppelganger))을 할 수 있다.
+- **[다중 공격: 변형 매복](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)**: 대상이 [매복당함](https://bg3.wiki/wiki/Ambushed_(condition)) 상태이면 [다중 공격](https://bg3.wiki/wiki/Multiattack_(Doppelganger))을 할 수 있다.
 
 ## 알려진 도플갱어 캐릭터
 
