@@ -212,6 +212,7 @@ Aggressive Crag Spider	공격적인 바위 거미	draft	low	creature
 Aggy	애기	draft	low	character
 Agile Chassis	민첩한 차체	draft	low	feature
 Agile Guardian	민첩한 수호자	draft	low	creature
+Agitated	동요	draft	low	condition
 Agonising Blast	고통의 파동	draft	low	feature
 Aicir Tapol	아이시르 타폴	draft	low	character
 Aid	원조	draft	medium	spell
@@ -777,6 +778,7 @@ Bite	물기	draft	medium	feature
 Bite (Alioramus)	물기 (알리오라무스)	draft	low	spell
 Bite (Bulette)	물기 (뷸렛)	draft	low	feature
 Bite (Cloaker)	물기 (클로커)	draft	low	feature
+Bite (Mimic)	물기 (미믹)	draft	medium	feature
 Bite (Mother's Loathing)	물기 (어머니의 혐오)	draft	low	feature
 Bite (Vampire Spawn)	물기 (뱀파이어 스폰)	draft	low	feature
 Bitey Buddy	깨무는 친구	draft	low	character
@@ -1064,6 +1066,7 @@ Brute	난폭함	draft	low	feature
 Brynna	브리나	draft	low	character
 Bubbling Cauldron	끓어오르는 가마솥	draft	low	item
 Bufotoxin	두꺼비 독	draft	low	action
+Bufotoxin (condition)	두꺼비 독 (상태)	draft	low	condition
 Bugbear	버그베어	draft	high	creature
 Bugbear Assassin	버그베어 암살자	draft	medium	creature
 bugbear merchant	버그베어 상인	draft	low	character
@@ -1272,6 +1275,7 @@ Chest of the Mundane	평범함의 상자	draft	low	item
 Chest Trauma	흉부 외상	draft	low	condition
 Chicken Chase	닭 쫓기	draft	low	feature
 Chicken Chase Extraordinaire	닭 쫓기의 달인	draft	low	inspiration
+Chicken Chaser	닭 쫓는 자	draft	low	condition
 Child at Heart	마음은 아이	draft	low	feature
 Child Protection Agents	아동 보호 요원	draft	low	inspiration
 Child Safety	어린이 안전	draft	low	feature
@@ -1760,6 +1764,7 @@ Dampen Elements	원소 약화	draft	low	feature
 Damsel in Distress	곤경에 빠진 여인	draft	low	feature
 Damsel No More	더는 곤경에 빠진 여인이 아니다	draft	low	background goal
 Dancing Lights	춤추는 빛	draft	medium	spell
+Dancing Lights (condition)	춤추는 빛 (상태)	draft	medium	condition
 Danger Sense	위험 감지	draft	medium	feature
 Danis	다니스	draft	medium	character
 Dank Crypt	축축한 지하 묘지	draft	low	location
@@ -2518,6 +2523,7 @@ entity	개체	draft	medium	rule
 Entomb	매장하다	draft	low	feature
 Entombed Scribe	매장된 필경사	draft	low	creature
 Entombed Warrior	매장된 전사	draft	low	creature
+Entranced Murderer	무아지경에 빠진 살인자	draft	low	condition
 Entropic Ward	엔트로피 보호막	draft	low	feature
 Envenom	독 주입	draft	low	feature
 Enver Gortash	엔버 고타쉬	draft	medium	character
@@ -2850,6 +2856,7 @@ Flame Blade (weapon)	화염 검 (무기)	draft	medium	item
 Flame Enamelled Armour	화염 칠보 갑옷	draft	low	item
 Flame of Wrath	분노의 불꽃	draft	low	spell
 Flame Strike	화염 강타	draft	medium	spell
+Flame-Feeble	화염 허약	draft	low	condition
 Flames of Avernus	아베르누스의 불길	draft	medium	spell
 Flames of Avernus (spell)	아베르누스의 불길 (주문)	draft	low	spell
 Flames of Passion	열정의 불꽃	draft	low	feature
@@ -5048,6 +5055,7 @@ Myrkulite	머큘 신도	draft	low	other
 Myrkulite Scourge	머큘 신도의 채찍	draft	low	item
 Myrmidon	미르미돈	draft	high	creature
 Myrmidon's Immolation	미르미돈의 분신	draft	low	feature
+Myrnath	미르나스	draft	medium	character
 Myshka	미슈카	draft	low	character
 Mysterious Artifact	수수께끼의 유물	draft	medium	item
 Mysterious Liquid	수상한 액체	draft	low	rule
@@ -6239,6 +6247,7 @@ Rosymorn Firewine	로지몬 불포도주	draft	low	item
 Rosymorn Monastery	로지몬 수도원	draft	medium	location
 Rosymorn Monastery Trail	로지몬 수도원 길	draft	medium	location
 Rot	롯	draft	low	character
+rothé	로테	draft	medium	creature
 Rotten Banana	썩은 바나나	draft	medium	item
 Rotten Beregost Blue Wedge	썩은 베레고스트 블루 조각	draft	low	item
 Rotten Beregost Blue Wheel	썩은 베레고스트 블루 덩어리	draft	low	item
@@ -6762,6 +6771,7 @@ Shar's Aegis	샤의 보호막	draft	low	spell
 Shar's Blessing	샤의 축복	draft	medium	condition/feature
 Shar's Blessing: Barrier of Darkness	샤의 축복: 어둠의 방벽	draft	low	condition
 Shar's Darkness	샤의 어둠	draft	medium	spell
+Shar's Embrace	샤의 포옹	draft	medium	condition
 Shar's Protection	샤의 보호	draft	low	feature
 Shar's Rules	샤의 규칙	draft	low	feature
 Shar's Sight	샤의 시야	draft	low	feature
@@ -7342,6 +7352,7 @@ Steeped In Bliss	희열에 잠김	draft	low	condition
 Steeped in Slaughter	학살에 젖음	draft	low	feature
 Stelmane	스텔메인	draft	low	character
 Stench	악취	draft	low	feature
+Stench (condition)	악취 (상태)	draft	low	condition
 Stench of Death	죽음의 악취	draft	low	condition
 Step of the Wind	바람의 걸음	draft	medium	feature
 Step of the Wind: Dash	바람의 걸음: 질주	draft	low	feature
@@ -7641,6 +7652,7 @@ That Which Guards	지키는 것	draft	low	creature
 That Which Lurks	숨어 있는 것	draft	low	creature
 That Which Watches	지켜보는 것	draft	low	creature
 Thaumaturgy	단순 마술	draft	medium	spell
+Thaumaturgy (condition)	단순 마술 (상태)	draft	medium	condition
 Thayan	세이의	draft	medium	lore
 Thayan cellar	테이인의 지하실	draft	low	location
 The Allure of Coin	돈의 유혹	draft	low	feature
@@ -7853,6 +7865,7 @@ Tormented Soul	고통받는 영혼	draft	low	creature
 Torrential Undeath	쏟아지는 언데드의 힘	draft	low	feature
 Tortured	고문당함	draft	low	condition
 Torturer Spike	고문관 스파이크	draft	low	character
+Torturous Edges	고문의 칼날	draft	low	feature
 Total Concealment	완전 엄폐	draft	low	rule
 Touch	접촉	draft	medium	rule
 Touch of Death	죽음의 손길	draft	medium	feature
@@ -8037,6 +8050,7 @@ Undead Thralls: Animate Dead	언데드 노예: 망자 조종	draft	low	feature
 Undead Thralls: Better Summons	언데드 노예: 더 나은 소환수	draft	low	feature
 Undead Ward	언데드 보호	draft	low	condition
 Undead Ward Aura	언데드 보호 오라	draft	low	feature
+Under Operation	수술 중	draft	low	condition
 Under the Knife	칼날 아래	draft	low	background goal
 Underbelly Diplomat	뒷골목의 외교관	draft	low	inspiration
 Undercellar	지하 저장고	draft	low	location
