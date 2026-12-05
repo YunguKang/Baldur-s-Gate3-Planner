@@ -33,6 +33,6 @@ The **Silver Cups Subtable**, also known as `ST_GEN_Valuables_Kitchenware_Cups_S
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Silver Cups Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Silver Cups Subtable|items}}`.*
 
 - [Silver Glass](../other/silver-glass.md)

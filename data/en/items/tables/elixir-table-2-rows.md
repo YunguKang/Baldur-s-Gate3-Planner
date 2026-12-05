@@ -13,26 +13,4 @@ wiki_categories:
 
 # Elixir Table 2/Rows
 
-[Elixir of Battlemage's Power](../consumables/elixir-of-battlemages-power.md)
-
-1 1/8
-
-[Elixir of Guileful Movement](../consumables/elixir-of-guileful-movement.md)
-
-1 1/8
-
-[Elixir of Necrotic Resistance](../consumables/elixir-of-necrotic-resistance.md)
-
-1 2/8
-
-[Elixir of See Invisibility](../consumables/elixir-of-see-invisibility.md)
-
-1 2/8
-
-[Elixir of Viciousness](../consumables/elixir-of-viciousness.md)
-
-1 1/8
-
-[Superior Elixir of Arcane Cultivation](../consumables/superior-elixir-of-arcane-cultivation.md)
-
-1 1/8
+[Elixir of Battlemage's Power](../consumables/elixir-of-battlemages-power.md) 1 1/8 [Elixir of Guileful Movement](../consumables/elixir-of-guileful-movement.md) 1 1/8 [Elixir of Necrotic Resistance](../consumables/elixir-of-necrotic-resistance.md) 1 2/8 [Elixir of See Invisibility](../consumables/elixir-of-see-invisibility.md) 1 2/8 [Elixir of Viciousness](../consumables/elixir-of-viciousness.md) 1 1/8 [Superior Elixir of Arcane Cultivation](../consumables/superior-elixir-of-arcane-cultivation.md) 1 1/8

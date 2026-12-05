@@ -30,7 +30,7 @@ The **Shoes Variation Table**, also known as `Clothes_Variation_Shoes`, is a non
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Shoes Variation Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Shoes Variation Table|items}}`.*
 
 - [Tough Shoes](../../equipment/footwear/tough-shoes.md)
 - [Thin-Soled Shoes](../../equipment/footwear/thin-soled-shoes.md)

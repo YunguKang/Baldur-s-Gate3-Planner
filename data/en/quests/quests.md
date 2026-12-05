@@ -13,13 +13,7 @@ wiki_categories:
 
 # Quests
 
-Quests
-
-are tasks that can be undertaken by the player and their adventuring party in
-
-Baldur's Gate 3
-
-, some of which provide a reward or a choice between multiple rewards. Quests are recorded in the Journal.
+**Quests** are tasks that can be undertaken by the player and their adventuring party in [Baldur's Gate 3](../meta/baldurs-gate-3.md), some of which provide a reward or a choice between multiple rewards. Quests are recorded in the Journal.
 
 ## Prologue
 

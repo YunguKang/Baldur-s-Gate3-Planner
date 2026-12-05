@@ -488,11 +488,7 @@ Finding the *[Necromancy of Thay](../../items/books/necromancy-of-thay.md)*:
 
 > See also: [The Risen Road](../../locations/the-risen-road.md)
 
-Meeting
-
-Karlach
-
-with Wyll:
+Meeting [Karlach](../../creatures/karlach.md) with Wyll:
 
 - Looks like you found your mark, Wyll. Let's send your devil back to the Hells. +10
 - Gods, you're stubborn. Karlach's not a devil, and you know it. +20 +2 +2 +2 +2

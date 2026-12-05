@@ -26,7 +26,7 @@ The **Elixir Table 3**, also known as `Alchemy_Potion_Elixir_3`, is a non-levele
 | [Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md) | [Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md) | 1 | 1/3 |
 | [Supreme Elixir of Arcane Cultivation](../consumables/supreme-elixir-of-arcane-cultivation.md) | [Supreme Elixir of Arcane Cultivation](../consumables/supreme-elixir-of-arcane-cultivation.md) | 1 | 1/3 |
 
-The following section can be transcluded into other pages with `{{#lst:Elixir Table 3|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Elixir Table 3|items}}`.*
 
 - [Elixir of Cloud Giant Strength](../consumables/elixir-of-cloud-giant-strength.md)
 - [Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md)

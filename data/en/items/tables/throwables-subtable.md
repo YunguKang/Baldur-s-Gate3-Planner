@@ -30,7 +30,7 @@ The **Throwables Subtable**, also known as `ST_Throwable`, is a non-leveled [Tre
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Throwables Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Throwables Subtable|items}}`.*
 
 - [Acid Vial](../consumables/acid-vial.md)
 - [Alchemist's Fire](../consumables/alchemists-fire.md)

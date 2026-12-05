@@ -43,13 +43,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-CRUSADERS_MANTLE
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `CRUSADERS_MANTLE`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

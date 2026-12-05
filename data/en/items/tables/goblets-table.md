@@ -43,7 +43,7 @@ The **Goblets Table**, also known as `Valubles_Goblets`, is a leveled [Treasure 
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Goblets Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Goblets Table|items}}`.*
 
 - [Bronze Goblet](../other/bronze-goblet.md)
 - [Bronze Chalice](../other/bronze-chalice.md)

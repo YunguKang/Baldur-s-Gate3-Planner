@@ -42,7 +42,7 @@ Heavy Crossbows are a type of two-handed martial ranged [weapon](../weapons/weap
 
 ### Actions
 
-If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
 - **[Piercing Shot](../../features/actions/piercing-shot.md) (Action)**: Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(Condition)) which cause extra damage on attacks. (Recharge: [Short rest](../../core-rules/resting.md).)
 

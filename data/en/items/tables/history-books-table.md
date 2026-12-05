@@ -46,7 +46,7 @@ wiki_categories:
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:History Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:History Books Table|items}}`.*
 
 - [A Primer on Mythical Beasts](../books/a-primer-on-mythical-beasts.md)
 - [Corsairs of Luskan](../books/corsairs-of-luskan.md)

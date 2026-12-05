@@ -194,15 +194,7 @@ If the Nere situation is resolved before reaching her, she escapes Grymforge, an
 
 `WYR_Ironhand_Worker`
 
-If she escapes, Philomeen journeys to
-
-Angleiron's Cellar
-
-with the rest of the Ironhand Gnome resistance. She shares the same zeal as the rest of the clan in its plans for the city, and confirms that she broke up with
-
-Laridda
-
-for good.
+If she escapes, Philomeen journeys to [Angleiron's Cellar](../locations/rivington-general.md) with the rest of the Ironhand Gnome resistance. She shares the same zeal as the rest of the clan in its plans for the city, and confirms that she broke up with [Laridda](laridda.md) for good.
 
 ## Combat
 

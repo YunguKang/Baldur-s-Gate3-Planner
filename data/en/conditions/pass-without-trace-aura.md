@@ -54,13 +54,7 @@ Radius: 10 m (33 ft)
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-PASS_WITHOUT_TRACE
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `PASS_WITHOUT_TRACE`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

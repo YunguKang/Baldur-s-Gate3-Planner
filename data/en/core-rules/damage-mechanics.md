@@ -16,19 +16,7 @@ wiki_categories:
 |  | This article is in need of copyediting or reformatting in order to better suit the style of the wiki. No reason was specified. |
 |---|---|
 
-A single attack, spell, trap, or other harmful effect can often result in multiple
-
-Damage Rolls
-
-. Determining the resulting damage from these various rolls can be difficult due to hidden mechanics which are commonly referred to by the community as
-
-damage "sources"
-
-and
-
-damage "riders".
-
-The term damage "instances" is sometimes used in place of damage "sources," but for the purpose of this page the only terms to be used are damage source(s) and damage rider(s). The game does not inform players what is a damage source vs. what is a damage rider, or how these two interact with each other. This page describes the mechanical differences between damage sources and damage riders, how they interact, and lists which effects and abilities fall into each category.
+A single attack, spell, trap, or other harmful effect can often result in multiple [Damage Rolls](https://bg3.wiki/wiki/Damage_Rolls). Determining the resulting damage from these various rolls can be difficult due to hidden mechanics which are commonly referred to by the community as **damage "sources"** and **damage "riders".** The term damage "instances" is sometimes used in place of damage "sources," but for the purpose of this page the only terms to be used are damage source(s) and damage rider(s). The game does not inform players what is a damage source vs. what is a damage rider, or how these two interact with each other. This page describes the mechanical differences between damage sources and damage riders, how they interact, and lists which effects and abilities fall into each category.
 
 ## Damage Sources (DS) vs. Damage Riders (DR)
 

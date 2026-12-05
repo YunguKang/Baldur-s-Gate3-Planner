@@ -16,19 +16,7 @@ wiki_categories:
 | [Rule changes](d-and-d-5e-rule-changes.md) | [Race changes](d-and-d-5e-race-changes.md) | [Class changes](../features/other/d-and-d-5e-class-changes.md) | [Spell changes](d-and-d-5e-spell-changes.md) | Feat changes |
 |---|---|---|---|---|
 
-This page describes any changes that have been made to the rules of certain
-
-feats
-
-in
-
-Baldur's Gate 3
-
-(BG3), from their original specifications in
-
-Dungeons and Dragons 5th Edition 2014
-
-(D&D 5e 2014).
+This page describes any changes that have been made to the rules of certain [feats](../feats/feats.md) in *Baldur's Gate 3* (BG3), from their original specifications in **Dungeons and Dragons 5th Edition 2014** (D&D 5e 2014).
 
 The rule changes described on this and related pages are written with the assumption the reader understands the relevant D&D 5e rule. As such, these pages only explain what has changed from the original D&D 5e rules. These pages also include many BG3 features and abilities which are unchanged from D&D 5e, to help a D&D 5e player quickly see which options have changed and which have not, and make decisions without having to do additional research. If the BG3 rule aligns with a rule from the 2024 5e revision or other material from future playtests, it is considered a rule change from D&D 5e.
 

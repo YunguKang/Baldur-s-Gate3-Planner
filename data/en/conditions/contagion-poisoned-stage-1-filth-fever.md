@@ -62,13 +62,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-CONTAGION_POISON_FILTH_FEVER
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `CONTAGION_POISON_FILTH_FEVER`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

@@ -48,7 +48,7 @@ Darts are a type of two-handed simple ranged [weapon](../weapons/weapons.md). Th
 
 ### Actions
 
-If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
 - **[Brace (Ranged)](../../features/actions/brace-ranged.md) (Movement Speed)**: Spend 6 m (20 ft) of your [movement](../../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result. (Recharge: [Short rest](../../core-rules/resting.md).)
 

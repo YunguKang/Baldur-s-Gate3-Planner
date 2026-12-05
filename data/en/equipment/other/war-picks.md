@@ -42,7 +42,7 @@ War Picks are a type of one-handed martial melee [weapon](../weapons/weapons.md)
 
 ### Actions
 
-If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
 - **[Maiming Strike](../../features/actions/maiming-strike.md) (Action)**: Possibly [Maims](https://bg3.wiki/wiki/Maimed_(Condition)) your target. They can't move. (Recharge: [Short rest](../../core-rules/resting.md).)
 

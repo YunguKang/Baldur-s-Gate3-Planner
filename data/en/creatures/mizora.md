@@ -362,23 +362,7 @@ At some point during Act Two, Mizora appears before Wyll and the party, informin
 
 #### Mind Flayer Colony
 
-Zariel's asset cannot be found in Moonrise Towers, but rather in the
-
-Mind Flayer Colony
-
-where it is revealed the powerful devil is none other than Mizora herself. Captured while she was navigating the
-
-Shadowlands
-
-, she was imprisoned in a mind flayer pod, blocking her from any spellcasting and any means of escaping on her own. Now, with Mizora on her back for the first time since meeting her, the party can bargain for Wyll's release from the pact in exchange for freeing her after passing a
-
-DC 5
-
-Perception
-
-Check
-
-.
+Zariel's asset cannot be found in Moonrise Towers, but rather in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) where it is revealed the powerful devil is none other than Mizora herself. Captured while she was navigating the [Shadowlands](https://bg3.wiki/wiki/Shadowlands), she was imprisoned in a mind flayer pod, blocking her from any spellcasting and any means of escaping on her own. Now, with Mizora on her back for the first time since meeting her, the party can bargain for Wyll's release from the pact in exchange for freeing her after passing a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md).
 
 Mizora's (and Wyll's) fate can go two ways from here. Either Mizora is left to her luck or killed outright (which also means damning Wyll to an eternity in Avernus as a Lemure), or is rescued - gracing the party with the devil's gratitude. If saved, and convinced to reward the party through a successful DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), Mizora rewards Wyll with the [Infernal Rapier](../equipment/weapons/infernal-rapier.md) and reveals that an additional clause of the pact allows her to keep him bound for six more months before his release. Mischievous as ever, she also lifts Wyll's restriction on talking about their pact before leaving.
 

@@ -126,29 +126,7 @@ Male
 
 `Human_Commoner`
 
-Bursar Uktar
-
-, or simply
-
-Uktar
-
-, serves the
-
-Guild
-
-as elected bursar.
-
-[1]
-
-He appears during
-
-Act Three
-
-and is located before the entrance to the bar in the
-
-Guildhall
-
-.
+**Bursar Uktar**, or simply **Uktar**, serves the [Guild](../lore/the-guild.md) as elected bursar.[1] He appears during [Act Three](../quests/acts/act-three.md) and is located before the entrance to the bar in the [Guildhall](../locations/guildhall.md).
 
 > “ You are not known to me. For supplies, seek the bugbear. To trade trinkets, the Fetcher's Brats. „
 

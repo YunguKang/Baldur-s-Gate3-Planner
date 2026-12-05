@@ -29,7 +29,7 @@ The **Medium Hat Table**, also known as `Clothes_Medium_Hat`, is a non-leveled [
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Medium Hat Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Medium Hat Table|items}}`.*
 
 - [Frumpy Hat](../../equipment/headwear/frumpy-hat.md)
 - [Old Floppy Hat](../../equipment/headwear/old-floppy-hat.md)

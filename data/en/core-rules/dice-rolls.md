@@ -17,11 +17,7 @@ wiki_categories:
 
 ## Dice notation
 
-Dice are notated with a
-
-d
-
-followed by the number of sides on that specific die:
+Dice are notated with a *d* followed by the number of sides on that specific die:
 
 - d4
 - d6

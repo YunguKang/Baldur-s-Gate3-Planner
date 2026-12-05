@@ -164,11 +164,7 @@ If the last option is chosen, Karlach attempts to run up to Gortash, but is stop
 
 — [Karlach](../creatures/karlach.md), after killing Gortash
 
-As part of
-
-Get Gortash's Netherstone
-
-, the party must eventually confront Gortash. If the party kill him for his Netherstone, Karlach wishes to see his dead body. Upon seeing the death of the man who sold her into servitude, she angrily laments his betrayal of her and the imminent loss of her own life and freedom.
+As part of [Get Gortash's Netherstone](get-gortashs-netherstone.md), the party must eventually confront Gortash. If the party kill him for his Netherstone, Karlach wishes to see his dead body. Upon seeing the death of the man who sold her into servitude, she angrily laments his betrayal of her and the imminent loss of her own life and freedom.
 
 ### Karlach's Fate
 

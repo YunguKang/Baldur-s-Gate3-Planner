@@ -36,7 +36,7 @@ The **Druid Books Table**, also known as `GEN_Book_Druid`, is a non-leveled [Tre
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Druid Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Druid Books Table|items}}`.*
 
 - [Book Draft - Volume I](../books/book-draft-volume-i.md)
 - [Book Draft - Volume II](../books/book-draft-volume-ii.md)

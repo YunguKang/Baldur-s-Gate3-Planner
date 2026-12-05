@@ -49,37 +49,13 @@ Necromancer
 
 ### Baldur's Gate 3
 
-Correspondence between
-
-Lenore De Hurst
-
-and
-
-Lorroakan
-
-describes an encounter with Tarquin, which appears to have been his arrival on Toril:
+Correspondence between [Lenore De Hurst](lenore-de-hurst.md) and [Lorroakan](../creatures/lorroakan.md) describes an encounter with Tarquin, which appears to have been his arrival on Toril:
 
 > “ I swear it to be true, Lorroakan. I was on the very cusp of joining my fellow Mystrans for the ritual, when, CRASH! Right on top of me fell a gangle of tousled hair and magic most strange. Just then, something happened I can hardly describe, so foreign was the Weave - no, not Weave at all! - that ensnared me. This fellow - I didn't quite catch his name (something with a T and Q... Tuqueen?) - created some manner of anomaly that temporarily trapped me twixt our world and who-knows-where. Tell me, have you ever heard of such a thing? „
 
 — [A Query from DeHurst](../items/books/a-query-from-dehurst.md)
 
-He visited the
-
-House of Grief
-
-under the pseudonym
-
-Marco Creenn
-
-,
-
-[1]
-
-and undertook the
-
-Mapping of the Heart
-
-, resulting in the following entry in the Client List:
+He visited the [House of Grief](../locations/house-of-grief.md) under the pseudonym *Marco Creenn*,[1] and undertook the [Mapping of the Heart](../locations/mapping-of-the-heart.md), resulting in the following entry in the Client List:
 
 > “ Marco Creenn (possible false name) - curious sort, not local, by accent. Black hair, pale complexion - prying heart. Paid in full with unknown gold currency and was referred for Unburdening, but fled. Note: [Mother V](../creatures/viconia-devir.md) has ordered we seek out this 'Marco Creenn' if possible; during his Mapping, she detected thoughts and memories of strange lands and unfamiliar people. Fixated on a sword[2] - or possibly *zord(?)* Mother V's interest was piqued - she wants that mind. Update: The trail has gone cold. It is as if he vanished entirely. „
 

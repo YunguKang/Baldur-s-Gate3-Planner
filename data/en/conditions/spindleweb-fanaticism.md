@@ -56,13 +56,7 @@ Radius: 6 m (20 ft)
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-DRIDER_LEADERSHIP_AURA
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `DRIDER_LEADERSHIP_AURA`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

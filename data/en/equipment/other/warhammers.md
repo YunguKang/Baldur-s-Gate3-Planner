@@ -44,7 +44,7 @@ Warhammers are a type of versatile martial melee [weapon](../weapons/weapons.md)
 
 ### Actions
 
-If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
 - **[Backbreaker](../../features/actions/backbreaker.md) (Action)**: Put extra force behind your strike to possibly knock your enemy [Prone](../../conditions/prone.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 

@@ -196,14 +196,27 @@ class MD:
             return
         self.container(node, depth)
 
-    def container(self, node, depth: int = 0):
+    INLINE_TAGS = {"a", "b", "strong", "i", "em", "code", "span", "abbr", "sup", "sub",
+                   "small", "s", "u", "br", "kbd", "var", "q", "cite", "time", "bdi",
+                   "mark", "del", "ins"}
+    BLOCK_TAGS = ["p", "ul", "ol", "dl", "table", "div", "blockquote", "pre", "hr",
+                  "section", "center", "aside", "figure", "h1", "h2", "h3", "h4", "h5", "h6"]
+
+    def _is_block(self, c, root: bool) -> bool:
+        if not isinstance(c, Tag):
+            return False
+        if root:
+            # at the page root only genuinely inline nodes are joined into a
+            # paragraph; everything else (aside infoboxes, ...) stays a block
+            return c.name not in self.INLINE_TAGS or c.find(self.BLOCK_TAGS) is not None
+        return (c.name in ("p", "ul", "ol", "dl", "table", "div", "blockquote", "pre", "hr",
+                           "section", "center") or re.fullmatch(r"h[1-6]", c.name) is not None)
+
+    def container(self, node, depth: int = 0, root: bool = False):
         """Mixed inline + block children: runs of inline nodes form one paragraph."""
         buf: list[str] = []
         for c in node.children:
-            if isinstance(c, Tag) and (c.name in ("p", "ul", "ol", "dl", "table", "div",
-                                                   "blockquote", "pre", "hr", "section",
-                                                   "center")
-                                       or re.fullmatch(r"h[1-6]", c.name)):
+            if self._is_block(c, root):
                 if buf:
                     self.para("".join(buf))
                     buf = []
@@ -350,7 +363,7 @@ def convert(html: str) -> dict:
     uids = [c.get_text(strip=True) for c in root.select("code.bg3wiki-uid-box")]
 
     md = MD()
-    md.container(root)
+    md.container(root, root=True)
 
     # drop unwanted / empty sections
     blocks = md.out

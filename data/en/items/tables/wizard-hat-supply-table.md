@@ -39,7 +39,7 @@ The **Wizard Hat Supply Table**, also known as `Clothes_Wizard_Hat_Supply`, is a
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Wizard Hat Supply Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Wizard Hat Supply Table|items}}`.*
 
 - [Wizard Hat](../../equipment/headwear/wizard-hat.md)
 - [Embroidered Bycocket](../../equipment/headwear/embroidered-bycocket.md)

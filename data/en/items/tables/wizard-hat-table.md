@@ -30,7 +30,7 @@ The **Wizard Hat Table**, also known as `Clothes_Wizard_Hat`, is a non-leveled [
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Wizard Hat Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Wizard Hat Table|items}}`.*
 
 - [Wizard Hat](../../equipment/headwear/wizard-hat.md)
 - [Embroidered Bycocket](../../equipment/headwear/embroidered-bycocket.md)

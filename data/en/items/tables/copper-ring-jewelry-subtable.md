@@ -34,7 +34,7 @@ The **Copper Ring Jewelry Subtable**, also known as `ST_GEN_Valuables_Ring_Coppe
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Copper Ring Jewelry Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Copper Ring Jewelry Subtable|items}}`.*
 
 - [Bronze Ring](../../equipment/rings/bronze-ring.md)
 - [Bronze Ring](../../equipment/rings/bronze-ring.md)

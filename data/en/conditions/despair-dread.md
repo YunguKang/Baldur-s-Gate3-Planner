@@ -51,13 +51,7 @@ Applies **Despair: Apathy** as long as the affected entity is still in [Black Pu
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-DESPAIR
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `DESPAIR`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

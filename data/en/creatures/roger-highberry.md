@@ -235,21 +235,7 @@ Male
 
 `Halfling_Commoner`
 
-Roger Highberry
-
-is a citizen hosting a wine festival at
-
-Highberry's Home
-
-in the
-
-Lower City
-
-during
-
-Act Three
-
-.
+**Roger Highberry** is a citizen hosting a wine festival at [Highberry's Home](../locations/highberrys-home.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The festival was put together to raise funds for the children, you see. Times are a touch tough at the moment. „
 

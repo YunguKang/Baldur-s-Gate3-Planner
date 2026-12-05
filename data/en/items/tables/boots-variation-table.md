@@ -30,7 +30,7 @@ The **Boots Variation Table**, also known as `Clothes_Variation_Boots`, is a non
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Boots Variation Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Boots Variation Table|items}}`.*
 
 - [Appreciably-Cared-For Boots](../../equipment/footwear/appreciably-cared-for-boots.md)
 - [Smarmy Swaggerer Boots](../../equipment/footwear/smarmy-swaggerer-boots.md)

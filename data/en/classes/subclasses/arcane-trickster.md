@@ -19,7 +19,7 @@ wiki_categories:
 
 ## Subclass features
 
-This subclass obtains all the features from its base class, [Rogue](../rogue.md), in addition to its unique features outlined below.
+*This subclass obtains all the features from its base class, [Rogue](../rogue.md), in addition to its unique features outlined below.*
 
 ### Level 3
 

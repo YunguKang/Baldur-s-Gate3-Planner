@@ -41,13 +41,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-KNOWLEDGE_OF_THE_AGES_CHARISMA
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `KNOWLEDGE_OF_THE_AGES_CHARISMA`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

@@ -52,13 +52,7 @@ Imbued with bardic vigour. When a creature hits you with a melee attack, they be
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-TEMPORARY_HP
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `TEMPORARY_HP`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

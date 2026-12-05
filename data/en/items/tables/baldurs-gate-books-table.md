@@ -62,7 +62,7 @@ wiki_categories:
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Baldur's Gate Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Baldur's Gate Books Table|items}}`.*
 
 - [A History of the Flaming Fist](../books/a-history-of-the-flaming-fist.md)
 - [An Open Letter on Oppression and Peacocks](../books/an-open-letter-on-oppression-and-peacocks.md)

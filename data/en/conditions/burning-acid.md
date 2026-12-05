@@ -40,13 +40,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-CAUSTIC_BRINE
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `CAUSTIC_BRINE`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

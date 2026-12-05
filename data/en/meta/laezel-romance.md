@@ -84,19 +84,7 @@ If asked what she intends to do, Lae'zel slowly saunters around the player chara
 
 Regardless of who takes charge, the player character wakes up next morning - aching in various places. Lae'zel insists it was just for pleasure and spends no time on sentimentality, having already begun preparing to leave camp by the time the player character starts to recover. Depending on conversation choices, the engagement may develop in future acts, with more dialogues and scenes.
 
-At camp during an evening, some time after the initial sex scene, an exclamation point may appear above [!] her head. If spoken with, Lae'zel observes she has, on several occasions since their first night together, caught the player character looking at her "with lidded eyes" and perhaps, as she sees it, wants to sleep with her again. If agreeing with her assessment, she reminds them she never promised to be with them more than once. If agreeing but promising to stop, she deflects, answering,
-
-"I did not say it was unwelcome."
-
-With either choice, she playfully challenges the longing player character with an offer:
-
-"Tempt me."
-
-Any response except declining results in
-
-approval
-
-and her approaching them upon a long rest, followed by another implied sex scene which happens off-screen.
+At camp during an evening, some time after the initial sex scene, an exclamation point may appear above [!] her head. If spoken with, Lae'zel observes she has, on several occasions since their first night together, caught the player character looking at her "with lidded eyes" and perhaps, as she sees it, wants to sleep with her again. If agreeing with her assessment, she reminds them she never promised to be with them more than once. If agreeing but promising to stop, she deflects, answering, *"I did not say it was unwelcome."* With either choice, she playfully challenges the longing player character with an offer: *"Tempt me."* Any response except declining results in [approval](../core-rules/approval.md) and her approaching them upon a long rest, followed by another implied sex scene which happens off-screen.
 
 ### Act Two
 
@@ -108,17 +96,7 @@ Lae'zel's Act Two romance scene is unlocked when the following conditions are me
 
 One night, Lae'zel wakes the player character to confess that she is obsessed with them, and that the intensity of her feelings unsettles her. She demands a duel, insisting the player character proves their martial prowess to show they are worthy of her obsession. Accepting the duel initiates combat between the two and concludes when either party reaches sufficiently low hit points.[8][9] Using certain potions in combat (and potentially other items such as coatings or scrolls) prompts disapproving overhead remarks from her,[10] but this does not affect the battle's results.[11]
 
-Regardless of who wins,
-
-the player character has the option to progress their romance with her after the fight. If they win, she is amazed by their skill in combat, saying they are
-
-"jhe'stil."
-
-If they lose, she finds herself still unable to dispense with her feelings and vows to protect them. In either case, she asks the player character to confirm their affection towards her; if confirmed, Lae'zel declares the player character
-
-"Zhak vo'n'ash duj.
-
-Source of my bruises." This fully partners them with Lae'zel and ends any other ongoing affairs.
+Regardless of who wins, the player character has the option to progress their romance with her after the fight. If they win, she is amazed by their skill in combat, saying they are *"jhe'stil."* If they lose, she finds herself still unable to dispense with her feelings and vows to protect them. In either case, she asks the player character to confirm their affection towards her; if confirmed, Lae'zel declares the player character *"Zhak vo'n'ash duj.* Source of my bruises." This fully partners them with Lae'zel and ends any other ongoing affairs.
 
 Lae'zel's romance can start anytime in Act Two if the *"Is it just me, or have you been looking at me differently lately?"* dialogue option is still available. If the player waits until Act 2 to initiate her romance this way, long resting in an Act 2 camp when her romance night is queued will initiate the duel scene, bypassing her first sex scene.
 

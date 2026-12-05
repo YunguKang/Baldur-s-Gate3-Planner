@@ -59,13 +59,7 @@ Duration: 1 turn
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-ALCH_ELIXIR
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `ALCH_ELIXIR`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

@@ -40,7 +40,7 @@ The **Smut Books Table**, also known as `GEN_Book_Smut`, is a non-leveled [Treas
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Smut Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Smut Books Table|items}}`.*
 
 - [Born to be Wild](../books/born-to-be-wild.md)
 - [One Night in Nashkel](../books/one-night-in-nashkel.md)

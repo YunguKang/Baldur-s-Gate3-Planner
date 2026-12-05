@@ -44,7 +44,7 @@ Sickles are a type of one-handed simple melee [weapon](../weapons/weapons.md). T
 
 ### Actions
 
-If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:
+*If you have [proficiency](../../core-rules/proficiency.md), equip in **main hand** to gain:*
 
 - **[Lacerate](../../features/actions/lacerate.md) (Action)**: Slash at your target's vital points to make it [Bleed](../../conditions/bleeding.md). (Recharge: [Short rest](../../core-rules/resting.md).)
 

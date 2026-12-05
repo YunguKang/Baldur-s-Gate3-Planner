@@ -27,13 +27,7 @@ These high ground rules apply to *all* attack rolls, even melee ones. However, s
 
 Normally for range considerations, only the horizontal distance between an attacker and target matters and vertical distance is ignored. Specifically, the targetable region of an ability is a vertical cylinder[1] (where the attacker is at the centre of this cylinder) with a radius equal to the ability's range, and not a sphere.
 
-Most ranged
-
-abilities
-
-[2]
-
-gain increased range when targeting enemies at a lower elevation equal to the elevation difference. For example, a ranged weapon attack (range of 18 m (60 ft)) against a target 9 m (30 ft) below has a maximum horizontal range of 27 m (90 ft). In this case, the true distance between the attacker and target is
+Most ranged *abilities*[2] gain increased range when targeting enemies at a lower elevation equal to the elevation difference. For example, a ranged weapon attack (range of 18 m (60 ft)) against a target 9 m (30 ft) below has a maximum horizontal range of 27 m (90 ft). In this case, the true distance between the attacker and target is
 
 Distance=(27m)2+(9m)2=28.4m
 

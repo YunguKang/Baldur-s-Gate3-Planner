@@ -33,7 +33,7 @@ The **Underwear Table**, also known as `Clothes_Underwear`, is a non-leveled [Tr
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Underwear Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Underwear Table|items}}`.*
 
 - [Underwear/Dragonborn](../other/underwear-dragonborn.md)
 - [Underwear/Dwarf](../other/underwear-dwarf.md)

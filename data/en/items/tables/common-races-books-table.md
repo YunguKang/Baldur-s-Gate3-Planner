@@ -34,7 +34,7 @@ The **Common Races Books Table**, also known as `GEN_Book_Common_Races`, is a no
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Common Races Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Common Races Books Table|items}}`.*
 
 - [One Foot, Two Feet, Well Met, We'll Meet](../books/one-foot-two-feet-well-met-well-meet.md)
 - [Dwarven Taxonomy](../books/dwarven-taxonomy.md)

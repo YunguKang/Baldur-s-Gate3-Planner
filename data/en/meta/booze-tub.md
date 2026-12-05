@@ -85,15 +85,7 @@ wiki_categories:
 
 `QUEST_GOB_GoblinBoozeTub_Poisoned`
 
-The
-
-Booze Tub
-
-is an environmental object in the
-
-Goblin Camp
-
-where the goblins are storing their alcohol.
+The **Booze Tub** is an environmental object in the [Goblin Camp](../locations/goblin-camp.md) where the goblins are storing their alcohol.
 
 | “ | Filled with a nauseating cocktail of beer, spirits, and... something else. The consistency suggests an unpleasant addition. | „ |
 |---|---|---|

@@ -25,7 +25,7 @@ The **Elixir Supply Table**, also known as `Supply_Alchemy_Potion_Elixir`, is a 
 |---|---|---|---|
 | Chance | 1/3 | 1/3 | 1/3 |
 
-The following is a list of all elixirs that can be dropped from [Elixir Table](elixir-table.md). See [Elixir Table](elixir-table.md) for a detailed breakdown.
+*The following is a list of all elixirs that can be dropped from [Elixir Table](elixir-table.md). See [Elixir Table](elixir-table.md) for a detailed breakdown.*
 
 | Item | Item | Quantity |  |
 |---|---|---|---|

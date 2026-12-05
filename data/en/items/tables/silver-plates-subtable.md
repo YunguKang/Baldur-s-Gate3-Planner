@@ -38,7 +38,7 @@ The **Silver Plates Subtable**, also known as `ST_GEN_Valuables_Kitchenware_Plat
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Silver Plates Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Silver Plates Subtable|items}}`.*
 
 - [Silver Plate](../other/silver-plate.md)
 - [Silver Tray](../other/silver-tray.md)

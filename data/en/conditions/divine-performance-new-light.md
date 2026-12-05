@@ -43,13 +43,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-EPI_DIVINE_BARD_PERFORM
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `EPI_DIVINE_BARD_PERFORM`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

@@ -268,15 +268,7 @@ If Thulla is left to succumb to her poison over the course of the [Deliver Nere'
 
 `WYR_Ironhand_Worker`
 
-If Thulla survives Act One, she moves to
-
-Angleiron's Cellar
-
-with the Ironhand Gnome resistance, where she crafts
-
-Runepowder
-
-explosives and occasionally discusses resistance plans with the party.
+If Thulla survives Act One, she moves to [Angleiron's Cellar](../locations/rivington-general.md) with the Ironhand Gnome resistance, where she crafts [Runepowder](../items/consumables/runepowder.md) explosives and occasionally discusses resistance plans with the party.
 
 ## Combat
 

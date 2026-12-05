@@ -41,13 +41,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-ASTRAL_KNOWLEDGE
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `ASTRAL_KNOWLEDGE`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

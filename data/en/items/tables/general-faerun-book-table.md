@@ -45,7 +45,7 @@ The **General Faerun Book Table**, also known as `GEN_Book_Faerun`, is a non-lev
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:General Faerun Book Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:General Faerun Book Table|items}}`.*
 
 - [The Approachable East, Vol. 1](../books/the-approachable-east-vol-1.md)
 - [The Approachable East, Vol. 2](../books/the-approachable-east-vol-2.md)

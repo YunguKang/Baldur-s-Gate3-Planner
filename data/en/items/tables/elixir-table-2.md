@@ -27,7 +27,7 @@ The **Elixir Table 2**, also known as `Alchemy_Potion_Elixir_2`, is a non-levele
 | [Elixir of Viciousness](../consumables/elixir-of-viciousness.md) | [Elixir of Viciousness](../consumables/elixir-of-viciousness.md) | 1 | 1/8 |
 | [Superior Elixir of Arcane Cultivation](../consumables/superior-elixir-of-arcane-cultivation.md) | [Superior Elixir of Arcane Cultivation](../consumables/superior-elixir-of-arcane-cultivation.md) | 1 | 1/8 |
 
-The following section can be transcluded into other pages with `{{#lst:Elixir Table 2|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Elixir Table 2|items}}`.*
 
 - [Elixir of Battlemage's Power](../consumables/elixir-of-battlemages-power.md)
 - [Elixir of Guileful Movement](../consumables/elixir-of-guileful-movement.md)

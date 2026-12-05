@@ -19,4 +19,4 @@ wiki_categories:
 
 ## List of conditions with DisableCapabilitiesMessage
 
-None
+*None*

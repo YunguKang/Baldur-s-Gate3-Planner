@@ -56,7 +56,7 @@ The **Magic Books Table**, also known as `GEN_Book_Magic`, is a non-leveled [Tre
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Magic Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Magic Books Table|items}}`.*
 
 - [ABC, the Liches and Me](../books/abc-the-liches-and-me.md)
 - [An Alternative Perspective: The Weave](../books/an-alternative-perspective-the-weave.md)

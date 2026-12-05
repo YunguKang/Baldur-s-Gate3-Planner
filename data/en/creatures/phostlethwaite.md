@@ -234,25 +234,7 @@ Male
 
 `Gnome_Commoner`
 
-Phostlethwaite
-
-is a guest of
-
-The Guild
-
-, drinking with
-
-Tut Thistlebog
-
-in the
-
-Guildhall
-
-at
-
-X: -16 Y: 739
-
-.
+**Phostlethwaite** is a guest of [The Guild](../lore/the-guild.md), drinking with [Tut Thistlebog](tut-thistlebog.md) in the [Guildhall](../locations/guildhall.md) at X: -16 Y: 739.
 
 > “ Don't care about Stone Lord, Tut. Don't care about some ambush. I asked - d'you eat my last pickled ooze? „
 

@@ -36,7 +36,7 @@ The **Hell Books Table**, also known as `GEN_Book_Hell`, is a non-leveled [Treas
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Hell Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Hell Books Table|items}}`.*
 
 - [A Guide to Avernus - One Hellish Holiday](../books/a-guide-to-avernus-one-hellish-holiday.md)
 - [Infernal Contracts And Bargains](../books/infernal-contracts-and-bargains.md)

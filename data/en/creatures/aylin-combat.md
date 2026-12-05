@@ -328,15 +328,7 @@ Aylin cannot die in combat; if her HP reaches 0, she becomes [Downed](../conditi
 
 - [**Moonmother's Embrace**](../conditions/moonmothers-embrace.md)Gains +100 [temp HP](https://bg3.wiki/wiki/Temp_HP); [advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md); +4 to [STR](../core-rules/abilities/strength.md) and [CHA](../core-rules/abilities/charisma.md); and [resistance](../core-rules/resistances.md) to [cold](../core-rules/damage-types/cold.md), [lightning](../core-rules/damage-types/lightning.md), and [fire](../core-rules/damage-types/fire.md).
 
-During Act Three, the party can discover that the wizard
-
-Lorroakan
-
-is the one responsible for offering a reward for the Nightsong's capture. If Aylin is informed of his search, she flies to
-
-Sorcerous Sundries
-
-to face him, convinced that he will not stop searching for her.
+During Act Three, the party can discover that the wizard [Lorroakan](lorroakan.md) is the one responsible for offering a reward for the Nightsong's capture. If Aylin is informed of his search, she flies to [Sorcerous Sundries](../locations/sorcerous-sundries.md) to face him, convinced that he will not stop searching for her.
 
 #### Siding with Dame Aylin
 

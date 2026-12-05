@@ -87,13 +87,7 @@ While in sunlight, this creature has [Disadvantage](../core-rules/advantage.md) 
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-POLYMORPH
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `POLYMORPH`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

@@ -63,11 +63,7 @@ Many pieces of equipable gear offer unique modifiers and effects that enable cha
 
 ### Spells
 
-All classes can make use of spells, by them being a core aspect of their class (or subclass) combat, or by utilizing Spell Scrolls to achieve the result. The spells that inflict or impact
-
-Cold
-
-damage are listed below with their damage values and descriptions.
+All classes can make use of spells, by them being a core aspect of their class (or subclass) combat, or by utilizing Spell Scrolls to achieve the result. The spells that inflict or impact [Cold](damage-types/cold.md) damage are listed below with their damage values and descriptions.
 
 | Name | Spell Level | Base [Cold](damage-types/cold.md) Damage | Upcast [Cold](damage-types/cold.md) Damage | Concentration | AOE | Saving Throw | Special [Cold](damage-types/cold.md) Factors |  |
 |---|---|---|---|---|---|---|---|---|

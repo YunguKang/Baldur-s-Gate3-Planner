@@ -45,7 +45,7 @@ The **Monster Races Books Table**, also known as `GEN_Book_Monster_Races`, is a 
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Monster Races Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Monster Races Books Table|items}}`.*
 
 - [A Brush with Evil: On Hags](../books/a-brush-with-evil-on-hags.md)
 - [A Pleasurable Deal](../books/a-pleasurable-deal.md)

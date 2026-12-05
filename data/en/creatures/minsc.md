@@ -261,15 +261,7 @@ Sometime after Sarevok's defeat, the group parted ways for a while until they on
 
 ### Petrified for a century
 
-At some point in their travels, Minsc and Boo were ambushed by an unknown individual, petrified, and left in the middle of marketplace in the
-
-Upper City
-
-of
-
-Baldur's Gate
-
-. For a long time, Baldurians (including Jaheira) believed it was a statue, commissioned by a merchant to commemorate the city's renowned heroes. It became a popular landmark under the title "Beloved Ranger".
+At some point in their travels, Minsc and Boo were ambushed by an unknown individual, petrified, and left in the middle of marketplace in the [Upper City](../locations/upper-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). For a long time, Baldurians (including Jaheira) believed it was a statue, commissioned by a merchant to commemorate the city's renowned heroes. It became a popular landmark under the title "Beloved Ranger".
 
 80 years later, a wild mage named [Delina](https://forgottenrealms.fandom.com/wiki/Delina) tried to defend herself against a gargoyle and accidentally struck the statue with a [wild magic surge](../features/passive/wild-magic-passive-feature.md). The surge dispelled the petrification, and Minsc and Boo returned to life, unaware of the passing of time. They joined forces and travelled together for a time.
 

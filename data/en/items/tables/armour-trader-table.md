@@ -21,7 +21,7 @@ The **Armour Trader Table**, also known as `EquipmentTrader_BodyArmor`, is a lev
 
 *The following section can be transcluded into other pages with `{{:Armour Trader Table}}`.*
 
-Every item that the player is eligible for is dropped. E.g. at level 6, both Half Plate Armour and Plate Armour are dropped.
+*Every item that the player is eligible for is dropped. E.g. at level 6, both Half Plate Armour and Plate Armour are dropped.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

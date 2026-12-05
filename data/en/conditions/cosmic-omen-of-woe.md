@@ -63,13 +63,7 @@ Add a +1d6 bonus to a [Saving Throw](../core-rules/saving-throws.md).
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-COSMICOMEN
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `COSMICOMEN`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

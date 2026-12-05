@@ -210,29 +210,7 @@ Female
 
 `None`
 
-Big Liar Bronzon
-
-is a
-
-half-orc
-
-fisherman trying to fish with her buddies in the waters near the
-
-Water Queen's House
-
-in the
-
-Lower City
-
-of
-
-Baldur's Gate
-
-during
-
-Act Three
-
-.
+**Big Liar Bronzon** is a [half-orc](../races/half-orc.md) fisherman trying to fish with her buddies in the waters near the [Water Queen's House](../locations/water-queens-house.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Amateurs. You don't get scars on your fingertips like this unless you've been baiting hooks for twenty years. „
 

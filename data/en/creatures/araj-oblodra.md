@@ -317,29 +317,7 @@ Unlike normal elixirs, Araj's blood-draw elixir effects are *not* replaced when 
 
 However, after consuming a blood-draw elixir and taking a long rest, the character receives the condition [Blood-draw Sickness](../conditions/blood-draw-sickness.md), which causes a -1 to all dice rolls until another long rest.
 
-Upon first speaking with Araj (and if Astarion is not in the party)
-
-[4]
-
-she can be asked about her intentions with keeping the rest of the blood donation. She then attributes it to mere curiosity. However, if the interacting party member is a drow and passes a
-
-DC 14
-
-History
-
-Check
-
-, their knowledge of
-
-[House Oblodra](https://forgottenrealms.fandom.com/wiki/House_Oblodra)
-
-reveals that Araj does not merely want True Soul blood, but
-
-Illithid
-
-blood specifically – an illicit subject for drow to research. If this insight is shared with Araj, she offers to pay 200 gold for each blood donation (including the current one) alongside the normal elixir.
-
-[5]
+Upon first speaking with Araj (and if Astarion is not in the party)[4] she can be asked about her intentions with keeping the rest of the blood donation. She then attributes it to mere curiosity. However, if the interacting party member is a drow and passes a DC 14 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md), their knowledge of [House Oblodra](https://forgottenrealms.fandom.com/wiki/House_Oblodra) reveals that Araj does not merely want True Soul blood, but [Illithid](../races/mind-flayer.md) blood specifically – an illicit subject for drow to research. If this insight is shared with Araj, she offers to pay 200 gold for each blood donation (including the current one) alongside the normal elixir.[5]
 
 If the interacting party member responds to her offer with *"Keep your gold. I want to see what the cult does to non-believers"*, she states that she has a project where she cannot risk losing a unique specimen like the player character, and now has no choice but to observe their evolution from afar. She then runs to disappear from Moonrise Towers (and the rest of [Act Two](../quests/acts/act-two.md)).
 

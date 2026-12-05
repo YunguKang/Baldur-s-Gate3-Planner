@@ -309,33 +309,7 @@ The infernal mechanic turns out to be [Dammon](dammon.md), a tiefling from [Eltu
 
 ### Act Two
 
-If Dammon survives the events of
-
-Act 1
-
-, he journeys to the
-
-Last Light Inn
-
-in the
-
-Shadow-Cursed Lands
-
-, aiding the
-
-Harpers
-
-in their stand against
-
-Moonrise Towers
-
-. If Karlach speaks with him, he explains that after further tinkering, he can give her heart another upgrade – if the party has infernal iron to spare.
-
-Dammon tweaks Karlach's heart for a second time, adding an insulation chamber to cool it to the point that she can finally touch others again, something Karlach has been desperately longing to do for the last ten years. He also bears unfortunate news: her heart cannot keep going outside the Hells. Too hot to exist in the material plane, her infernal heart will burn her from the inside and consume her if she does not return to Avernus soon. Karlach dismisses the idea of ever returning to the Hells, content to celebrate her newfound ability to touch others for now.
-
-[20]
-
-.
+If Dammon survives the events of [Act 1](../quests/acts/act-one.md), he journeys to the [Last Light Inn](../locations/last-light-inn.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), aiding the [Harpers](../lore/harpers.md) in their stand against [Moonrise Towers](../locations/moonrise-towers.md). If Karlach speaks with him, he explains that after further tinkering, he can give her heart another upgrade – if the party has infernal iron to spare. Dammon tweaks Karlach's heart for a second time, adding an insulation chamber to cool it to the point that she can finally touch others again, something Karlach has been desperately longing to do for the last ten years. He also bears unfortunate news: her heart cannot keep going outside the Hells. Too hot to exist in the material plane, her infernal heart will burn her from the inside and consume her if she does not return to Avernus soon. Karlach dismisses the idea of ever returning to the Hells, content to celebrate her newfound ability to touch others for now.[20].
 
 Later, when the party finally confronts [Ketheric Thorm](ketheric-thorm.md), the battle eventually takes them down to the hidden [Mind Flayer Colony](../locations/mind-flayer-colony.md) beneath Moonrise. There, they spy Thorm consorting with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md), with the latter two leaving for [Baldur's Gate](../locations/baldurs-gate.md) to continue with their plans. After dealing with Ketheric, Karlach confesses she has a history with Gortash, letting out that it was because of him she was sent to the Hells and had her heart replaced with a mechanical one. Literally hell-bent on revenge, Karlach urges the group to hurry to Baldur's Gate and chase after her previous employer.
 

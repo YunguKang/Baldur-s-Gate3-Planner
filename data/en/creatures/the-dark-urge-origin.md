@@ -280,13 +280,7 @@ Although not all-inclusive, known options which are helpful in passing this chec
 
 Some items such as [Risky Ring](../equipment/rings/risky-ring.md) or [Resonance Stone](../items/other/resonance-stone.md) provide [Disadvantage](../core-rules/advantage.md) on Saving Throws (including Wisdom), and may decrease the odds of success.
 
-If the player character succeeds,
-
-the cutscene continues, showing their hands tied behind their back by their awakened companion. The spared companion spends a sleepless night watching over the Urge manifestation possessing their friend. The reactions of the would-be victims differ, and also depend on whether the Dark Urge admitted killing Alfira in
-
-Act One
-
-(if Quil was killed instead, the dialogue lines do not change).
+If the player character succeeds, the cutscene continues, showing their hands tied behind their back by their awakened companion. The spared companion spends a sleepless night watching over the Urge manifestation possessing their friend. The reactions of the would-be victims differ, and also depend on whether the Dark Urge admitted killing Alfira in [Act One](../quests/acts/act-one.md) (if Quil was killed instead, the dialogue lines do not change).
 
 In the process, the Dark Urge character can pass two additional [DC](../core-rules/dice-rolls.md) 18 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throws](../core-rules/saving-throws.md): one to remain in control and express understanding of their companion's supportive statements and another (same DC, but with [Disadvantage](../core-rules/advantage.md)) to express gratitude. Afterwards, a short discussion of the event between the two follows. Some of the other companions may have any unique dialogue lines concerning it in the morning as well.
 

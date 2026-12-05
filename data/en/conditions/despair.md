@@ -47,13 +47,7 @@ Duration: 2 turns
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-DESPAIR
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `DESPAIR`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

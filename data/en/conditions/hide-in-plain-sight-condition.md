@@ -45,13 +45,7 @@ Invisibility ends early if the invisible entity moves, attacks, casts another sp
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-INVISIBILITY
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `INVISIBILITY`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

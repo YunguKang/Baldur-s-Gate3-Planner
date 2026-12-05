@@ -30,7 +30,7 @@ The **Spoiled Fish Supply Subtable**, also known as `ST_Supplies_Spoiled_Fish`, 
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Spoiled Fish Supply Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Spoiled Fish Supply Subtable|items}}`.*
 
 - [Rotten Fish](../other/rotten-fish.md)
 - [Rotten Fish](../other/rotten-fish.md)

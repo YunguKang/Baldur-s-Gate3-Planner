@@ -376,19 +376,7 @@ Should the party choose to free [Orpheus](orpheus.md) and fight the Emperor, fou
 
 > See also: [Cut and unimplemented content#Dream Visitor](../meta/cut-and-unimplemented-content.md)
 
-The Dream Guardian was named "
-
-The Dream Visitor
-
-" in the
-
-Early Access
-
-version of the game and "
-
-Daisy
-
-" in the game files of both versions. They wore their camp clothing during character creation and all scenes, while in the Full Release they appear in a set of armour for everything except one dream sequence in Act 2.
+The Dream Guardian was named "**The Dream Visitor**" in the [Early Access](../meta/early-access.md) version of the game and "**Daisy**" in the game files of both versions. They wore their camp clothing during character creation and all scenes, while in the Full Release they appear in a set of armour for everything except one dream sequence in Act 2.
 
 In the Full Release the Guardian is supportive of the player character regardless of their decisions, encouraging the destruction of the Absolute while also utilising the strength of the tadpole. However, Larian appeared to have a very different story in mind for the Guardian initially because their presentation, behavior, and actions were more hostile and manipulative throughout the Early Access content.
 

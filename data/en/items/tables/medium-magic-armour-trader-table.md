@@ -21,7 +21,7 @@ The **Medium Magic Armor Trader Table**, also known as `EquipmentTrader_BodyArmo
 
 *The following section can be transcluded into other pages with `{{:Medium Magic Armour Trader Table}}`.*
 
-Every item that the player is eligible for is dropped. E.g. at level 4, Hide Armour +1 and Chain Shirt +1 will both be dropped.
+*Every item that the player is eligible for is dropped. E.g. at level 4, Hide Armour +1 and Chain Shirt +1 will both be dropped.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

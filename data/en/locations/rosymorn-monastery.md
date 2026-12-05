@@ -91,15 +91,7 @@ In the middle section of the roof is a mysterious device covered in vines. The f
 
 Just behind the device at X: 79 Y: 39, is a nest guarded by an [Ancient Giant Eagle](../creatures/ancient-giant-eagle.md) and a [Giant Eagle](../creatures/xavier.md). Approaching the nest while [Speak with Animals](../spells/level-1/speak-with-animals.md) is active starts a dialogue with the elder bird. The course of the dialogue is similar to the that of the Mother Owlbear earlier in the game: the Eagle can be placated, but attacks if the party choose to come closer afterwards. If a battle starts, the Ancient Giant Eagle calls for reinforcements, which spawns three more Giant Eagles nearby.
 
-The Eagle's nest must be explored one way or another. Dispatching the eagles is a goal for the
-
-Reclaim the Blue Jay's Nest
-
-. Also, on its bottom lies the
-
-Ceremonial Warhammer
-
-.
+The Eagle's nest must be explored one way or another. Dispatching the eagles is a goal for the [Reclaim the Blue Jay's Nest](../quests/reclaim-the-blue-jays-nest.md). Also, on its bottom lies the [Ceremonial Warhammer](../equipment/weapons/ceremonial-warhammer.md).
 
 On the eastern side, after a few jumps, at X: 121 Y: 37 the party can reach a [Painted Chest](../items/other/painted-chest.md) containing [Holy Lance Helm](../equipment/headwear/holy-lance-helm.md). Near the wall with the mural, on a wooden perch a [Wooden Trunk](../items/other/wooden-trunk.md) contains a [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) and a [Potion of Healing](../items/consumables/potion-of-healing.md). Another healing potion can be taken from the pouch under the tree at X: 99 Y: 19.
 

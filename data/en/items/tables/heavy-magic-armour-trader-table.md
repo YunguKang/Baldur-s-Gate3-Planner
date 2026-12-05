@@ -21,7 +21,7 @@ The **Heavy Magic Armour Trader Table**, also known as `EquipmentTrader_BodyArmo
 
 *The following section can be transcluded into other pages with `{{:Heavy Magic Armour Trader Table}}`.*
 
-Every item that the player is eligible for is dropped. For example, at level 4 Ring Mail Armour +1 and Chain Mail +1 will be dropped.
+*Every item that the player is eligible for is dropped. For example, at level 4 Ring Mail Armour +1 and Chain Mail +1 will be dropped.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

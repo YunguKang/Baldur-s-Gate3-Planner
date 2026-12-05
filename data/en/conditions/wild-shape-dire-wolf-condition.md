@@ -66,13 +66,7 @@ When an ally is within 3 m (10 ft) of your target and is not [Incapacitated](inc
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-WILDSHAPE
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `WILDSHAPE`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

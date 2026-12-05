@@ -276,25 +276,7 @@ Once properly recruited by the player character to the party, Lae'zel discloses 
 
 Back at camp, Lae'zel confronts Shadowheart over the artefact she carries. Shadowheart refuses to part ways with the object, and mockingly suggests a duel at dawn - a duel she has no intention of participating in - to defuse the conflict. Instead, later that night, Shadowheart's true intentions for resolving their dispute become clear as the party is woken by a struggle between Shadowheart and Lae'zel, the latter pinned to the ground and Shadowheart with a knife at her neck. If the player character passes a skill check, their argument can be defused, with both agreeing to set their differences aside, at least for a time, and Lae'zel adopting begrudging respect for Shadowheart's resolute approach to conflict.
 
-Upon reaching the
-
-Rosymorn Monastery
-
-, some githyanki can be seen dealing with looters. Once inside, exploring the crèche can lead to an encounter with
-
-Ghustil Stornugoss
-
-at the infirmary. Stornugoss quickly diagnoses the party as being infected with tadpoles, and prompts them to use the nearby
-
-Zaith'isk
-
-, a device in fact used not for healing, but rather purification – through death.
-
-The machine ultimately fails and, if a skill check fails to convince her otherwise, Stornugoss flees to inform the inquisitor. An audience is ultimately granted with
-
-Ch'r'ai W'wargaz
-
-, the inquisitor dispatched to the crèche to help them find the mysterious object Voss was after. The inquisitor quickly reveals he knows about the party and that they hold the artefact the githyanki seek.
+Upon reaching the [Rosymorn Monastery](../locations/rosymorn-monastery.md), some githyanki can be seen dealing with looters. Once inside, exploring the crèche can lead to an encounter with [Ghustil Stornugoss](stornugoss.md) at the infirmary. Stornugoss quickly diagnoses the party as being infected with tadpoles, and prompts them to use the nearby [Zaith'isk](../world/zaithisk.md), a device in fact used not for healing, but rather purification – through death. The machine ultimately fails and, if a skill check fails to convince her otherwise, Stornugoss flees to inform the inquisitor. An audience is ultimately granted with [Ch'r'ai W'wargaz](wwargaz.md), the inquisitor dispatched to the crèche to help them find the mysterious object Voss was after. The inquisitor quickly reveals he knows about the party and that they hold the artefact the githyanki seek.
 
 Whatever the outcome of this encounter, Vlaakith herself appears through a projection and reveals that the object is an Astral Prism, designed to contain someone. She demands the party kill the prism's inhabitant to earn her gratitude, and opens the way inside. If the player character does not volunteer, Lae'zel becomes angry, demands they comply, and threatens violence if they leave the room without first doing as her queen commands. Within the prism, the party can chose to spare or kill the [Dream Visitor](https://bg3.wiki/wiki/Dream_Visitor). Regardless of the party's decision while there, upon exiting, W'wargaz turns on them at the behest of Vlaakith, along with the rest of the crèche.
 

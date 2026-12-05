@@ -34,7 +34,7 @@ The **Elixir Table 1**, also known as `Alchemy_Potion_Elixir_1`, is a leveled [T
 | [Elixir of Vigilance](../consumables/elixir-of-vigilance.md) | [Elixir of Vigilance](../consumables/elixir-of-vigilance.md) | 1 | 1/15 |
 | [Greater Elixir of Arcane Cultivation](../consumables/greater-elixir-of-arcane-cultivation.md) | [Greater Elixir of Arcane Cultivation](../consumables/greater-elixir-of-arcane-cultivation.md) | 1 | 1/15 |
 
-The following section can be transcluded into other pages with `{{#lst:Elixir Table 1|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Elixir Table 1|items}}`.*
 
 - [Elixir of Arcane Cultivation](../consumables/elixir-of-arcane-cultivation.md)
 - [Elixir of Barkskin](../consumables/elixir-of-barkskin.md)

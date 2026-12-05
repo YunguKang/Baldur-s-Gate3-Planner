@@ -56,7 +56,7 @@ The **Alchemy Books Table**, also known as `GEN_Book_Alchemy`, is a leveled [Tre
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Alchemy Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Alchemy Books Table|items}}`.*
 
 - [Simple Poison Recipe](../books/simple-poison-recipe.md)
 - [Extracts - The Rule of Three](../books/extracts-the-rule-of-three.md)

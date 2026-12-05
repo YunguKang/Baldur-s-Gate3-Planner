@@ -68,7 +68,7 @@ Some of the books in this table might not exist in the game. If a non-extant ite
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:God Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:God Books Table|items}}`.*
 
 - [A is for Azuth, and other Gods I](../books/a-is-for-azuth-and-other-gods-i.md)
 - [A is for Azuth, and other Gods II](../books/a-is-for-azuth-and-other-gods-ii.md)

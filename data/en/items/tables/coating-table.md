@@ -25,7 +25,7 @@ The **Coating Table**, also known as `Alchemy_Coating`, is a combination of the 
 | [Oil Table](oil-table.md) | [Oil Table](oil-table.md) | 1 | 1/2 |
 | [Poison Table](poison-table.md) | [Poison Table](poison-table.md) | 1 | 1/2 |
 
-The following section can be transcluded into other pages with `{{#lst:Coating Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Coating Table|items}}`.*
 
 - [Arsonist's Oil](../consumables/arsonists-oil.md)
 - [Diluted Oil of Sharpness](../consumables/diluted-oil-of-sharpness.md)

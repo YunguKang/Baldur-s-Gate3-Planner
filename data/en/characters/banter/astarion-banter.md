@@ -1180,11 +1180,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At park south of
-
-Lady Jannath's Estate
-
-)
+(At park south of [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md))
 
 - **Astarion**: Flowers are so overrated. They're bright, gaudy, and almost never make good poisons.
 - **Karlach**: I used to be the scourge of the hells. Now flowers can make me cry.

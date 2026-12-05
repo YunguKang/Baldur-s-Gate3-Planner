@@ -123,15 +123,7 @@ Otherwise, agreeing to let Shadowheart activate any of the three trials grants t
 
 ## Changes to dialogue
 
-After obtaining 4 Nightsong points, the player character automatically receives the
-
-ORI_Shadowheart_State_NightsongPoint_HasEnoughPoints
-
-flag and Shadowheart might immediately trigger a conversation about her being conflicted. This might not trigger straight away, if other events are queued. As usual, new conversations are indicated by a
-
-!
-
-above her head.
+After obtaining 4 Nightsong points, the player character automatically receives the `ORI_Shadowheart_State_NightsongPoint_HasEnoughPoints` flag and Shadowheart might immediately trigger a conversation about her being conflicted. This might not trigger straight away, if other events are queued. As usual, new conversations are indicated by a `!` above her head.
 
 Additionally, new conversation opportunities unlock after next going to camp, but there are no indicators of these being available, except perhaps by Shadowheart's changed body language.
 

@@ -61,13 +61,7 @@ Due to a bug in the code, while in Blue Jay form, you cannot use the Beak Attack
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-POLYMORPH
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `POLYMORPH`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

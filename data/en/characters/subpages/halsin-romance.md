@@ -38,17 +38,7 @@ While he is eager to be intimate with the player character after losing the burd
 
 — [Shadowheart](../../creatures/shadowheart.md), on the prospect of opening their relationship to Halsin
 
-If the player character accepts Halsin's offer for a night together and has either stayed single, broken up with their partner, or obtained Shadowheart/Astarion/Karlach's consent, they meet up with him by a secluded tree during their next long rest. Any choice but the last can be selected for the first two dialogue prompts to progress a scene where Halsin strips and the pair shares their first kiss, but eventually, when the player character strips, Halsin accidentally turns into a bear out of excitement. If the player then selects
-
-"I'm flattered I have that effect on you. Now come here"
-
-on the next prompt, Halsin maintains his normal form and gives the player character oral sex (if nudity is turned on) or resumes making out against the tree with a fade to black (if nudity is turned off).
-
-Otherwise, if the player selects
-
-"Don't apologise. I like it"
-
-, followed by either of the first two options in a fourth prompt, Halsin turns back into a bear and begin mating the player character offscreen as a squirrel living in the tree watches in shock. The player character then sleeps in camp as normal either way.
+If the player character accepts Halsin's offer for a night together and has either stayed single, broken up with their partner, or obtained Shadowheart/Astarion/Karlach's consent, they meet up with him by a secluded tree during their next long rest. Any choice but the last can be selected for the first two dialogue prompts to progress a scene where Halsin strips and the pair shares their first kiss, but eventually, when the player character strips, Halsin accidentally turns into a bear out of excitement. If the player then selects *"I'm flattered I have that effect on you. Now come here"* on the next prompt, Halsin maintains his normal form and gives the player character oral sex (if nudity is turned on) or resumes making out against the tree with a fade to black (if nudity is turned off). Otherwise, if the player selects *"Don't apologise. I like it"*, followed by either of the first two options in a fourth prompt, Halsin turns back into a bear and begin mating the player character offscreen as a squirrel living in the tree watches in shock. The player character then sleeps in camp as normal either way.
 
 After either version of this scene, the player character and Halsin immediately move to being in a 'relationship', though he tells them the following morning that he prefers for what they share to be fluid and non-exclusive. If the player character asks to kiss him while [Jaheira](../../creatures/jaheira.md) is in the party, she may jokingly commend the two for their bravery because she gets bad breath after assuming her own [Wild Shape](../../features/actions/wild-shape.md) forms. Additionally, kissing Halsin in front of Shadowheart while not also partnered with her has her tease their relationship, perhaps with a hint of envy. Specifically, her consent dialogue in her own romance implies she has a crush on Halsin, and if she is involved in a fivesome with Halsin, the player character and the Orlith Twins, she she admits that she has fantasized about Halsin as well.
 

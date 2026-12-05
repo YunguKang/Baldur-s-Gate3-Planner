@@ -102,27 +102,7 @@ The **Stained Cask** is an environmental object in the [Grymforge](../locations/
 
 `UNI_OBJ_BeerBarrel_Poisoned`
 
-Near the the elevator out of the
-
-Grymforge
-
-, the guards
-
-Magmar
-
-and
-
-Pistle
-
-are harassing the enslaved
-
-Ironhand
-
-deep gnome
-
-Skickpit
-
-. Skickpit is serving the two guards drinks from the nearby stained cask.
+Near the the elevator out of the [Grymforge](../locations/grymforge.md), the guards [Magmar](../creatures/magmar.md) and [Pistle](../creatures/pistle.md) are harassing the enslaved [Ironhand](../lore/clan-ironhand.md) deep gnome [Skickpit](../creatures/skickpit.md). Skickpit is serving the two guards drinks from the nearby stained cask.
 
 If interacted with, a party member can [spike](../core-rules/combining.md) it with a [Basic Poison](../items/consumables/basic-poison.md), [Wyvern Toxin](../items/consumables/wyvern-toxin.md), or [Drow Poison](../items/consumables/drow-poison.md). Even though the cask is marked red, interacting or even spiking it does not trigger any nearby Duegar.
 

@@ -24,7 +24,7 @@ The **Jewelry Table**, also known as `Valuables_Jewelry`, is a leveled [Treasure
 | Levels | Value |
 |---|---|
 
-The following section can be transcluded into other pages with `{{:Jewelry Table}}`.
+*The following section can be transcluded into other pages with `{{:Jewelry Table}}`.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

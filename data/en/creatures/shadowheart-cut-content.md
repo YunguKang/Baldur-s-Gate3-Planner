@@ -81,25 +81,7 @@ Male
 
 [Human](../races/human.md)
 
-Eliriana
-
-and
-
-Sebastian
-
-were once designed to be Shadowheart's parents sometime before
-
-Arnell Hallowleaf
-
-and
-
-Emmeline Hallowleaf
-
-were created / finalized. Unlike their current counterparts, the mother, Eliriana, was a high elf and therefore the longer-living parent of the two, with Sebastian being a human. It is likely that they were both
-
-Selûnite
-
-, like their actual counterparts, judging by Shadowheart's both redesigned and current backstory.
+**Eliriana** and **Sebastian** were once designed to be Shadowheart's parents sometime before [Arnell Hallowleaf](arnell-hallowleaf.md) and [Emmeline Hallowleaf](emmeline-hallowleaf.md) were created / finalized. Unlike their current counterparts, the mother, Eliriana, was a high elf and therefore the longer-living parent of the two, with Sebastian being a human. It is likely that they were both [Selûnite](selune.md), like their actual counterparts, judging by Shadowheart's both redesigned and current backstory.
 
 At some point in late [Act One](../quests/acts/act-one.md), there was a now currently-defunct bridge in [Grymforge](../locations/grymforge.md), which was planned to be an entrance of the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). And on entering this temple of Shar from here, would have triggered a memory of Shadowheart (with a fallback version that could trigger as a dream in camp), in that she would have gone through a cinematic flashback of her being forced to torture her parents, mainly plucking teeth from her father's mouth with a set of pliers, on the Sister Superior's orders.
 
@@ -191,23 +173,7 @@ Female
 
 [High Half-Elf](../races/half-elf.md)
 
-A variety of now either cut or redesigned Sharrans were also once present in Shadowheart's backstory, with the
-
-Sister Superior
-
-taking on a tormenting and abusive role, the
-
-Mother Superior
-
-manipulating and sending her on a mission for the
-
-Astral Prism
-
-, and a
-
-Torturer
-
-that would have been torturing her.
+A variety of now either cut or redesigned Sharrans were also once present in Shadowheart's backstory, with the **Sister Superior** taking on a tormenting and abusive role, the **Mother Superior** manipulating and sending her on a mission for the [Astral Prism](../items/other/mysterious-artefact.md), and a **Torturer** that would have been torturing her.
 
 > “ The torment of a foe is a wondrous gift for Shar. Make an offering to her. „
 

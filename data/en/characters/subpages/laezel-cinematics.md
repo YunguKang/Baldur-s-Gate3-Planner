@@ -25,9 +25,7 @@ These cinematic scripts for the cutscenes, which are more akin to written storyb
 
 ## Romance
 
-The following full internal script is in the file:
-
-CAMP_Laezel_ROM_Romance3_MorningIVB.lsj
+The following full internal script is in the file: `CAMP_Laezel_ROM_Romance3_MorningIVB.lsj`
 
 > Lae'zel appears, leaning over the player's bed with a sincere smile, shaking them awake. Player stands from their bed and faces Lae'zel. She straightens out and smiles wider. - Player: Is everything all right? Lae'zel reaches down and pulls the player up from their bed by their hand. Fade to black. - Fade back in. Player and Lae'zel sit on the roof of the Elfsong Tavern. The sun is just about to rise. The camera moves to show the sun beginning to rise over the horizon. Soft light covers the faces of the player and Lae'zel in a beautiful orange glow. Lae'zel reaches her hand towards the player's. Lae'zel says nothing but smiles wide. She takes the player's hand and they watch the sun. Lae'zel's smile fades. She nods, with slight sadness and stands. She walks away, then looks back over her shoulder. At end of line, Lae'zel stands and walks away, then looks back over her shoulder. Looking back over her shoulder. Fade to black after line.
 

@@ -98,11 +98,7 @@ Some ranks observed to exist include:
 
 > Main article: [Bhaalspawn](../unsorted/bhaalspawn.md)
 
-The
-
-Bhaalspawn
-
-are literally the "Children" of Bhaal, though they are not always 'born' in the same way that other people are. Although "Bhaalspawn" is not a "rank" that other Cultists can achieve, other cultists often treat Bhaalspawn with great reverence.
+The *Bhaalspawn* are literally the "Children" of Bhaal, though they are not always 'born' in the same way that other people are. Although "Bhaalspawn" is not a "rank" that other Cultists can achieve, other cultists often treat Bhaalspawn with great reverence.
 
 #### Chosen of Bhaal
 

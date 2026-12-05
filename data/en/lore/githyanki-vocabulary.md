@@ -13,11 +13,7 @@ wiki_categories:
 
 # Githyanki Vocabulary
 
-A non-exhaustive list of
-
-Gith
-
-words and phrases that appear in the game.
+A non-exhaustive list of [Gith](../races/githyanki.md) words and phrases that appear in the game.
 
 ## Vocabulary
 

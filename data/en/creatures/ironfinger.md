@@ -189,17 +189,7 @@ Female
 
 `COL_Barracks_SkullLasher`
 
-Ironfinger
-
-is a member of the
-
-Cult of Myrkul
-
-. She is in the sanctum north of the Barracks in the
-
-Mind Flayer Colony
-
-.
+**Ironfinger** is a member of the [Cult of Myrkul](https://bg3.wiki/wiki/Cult_of_Myrkul). She is in the sanctum north of the Barracks in the [Mind Flayer Colony](../locations/mind-flayer-colony.md).
 
 > “ We are fortunate to live in the end-times. Pray with me „
 

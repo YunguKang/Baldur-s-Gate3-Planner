@@ -46,13 +46,7 @@ uids:
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-ELEMENTAL_WEAPON
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `ELEMENTAL_WEAPON`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

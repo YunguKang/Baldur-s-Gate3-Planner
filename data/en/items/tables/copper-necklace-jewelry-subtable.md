@@ -29,6 +29,6 @@ This table only drops one bronze necklace, due to **ARM_Amulet_Necklace_A_Bronze
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Copper Necklace Jewelry Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Copper Necklace Jewelry Subtable|items}}`.*
 
 - [Bronze Necklace](../../equipment/amulets/bronze-necklace.md)

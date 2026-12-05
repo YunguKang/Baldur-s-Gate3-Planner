@@ -29,6 +29,6 @@ This table only drops one bronze necklace, due to **ARM_Amulet_Necklace_A_Gold_A
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Gold Necklace Jewelry Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Gold Necklace Jewelry Subtable|items}}`.*
 
 - [Gold Necklace](../../equipment/amulets/gold-necklace.md)

@@ -21,7 +21,7 @@ The **Light Magic Armour Trader Table**, also known as `EquipmentTrader_BodyArmo
 
 *The following section can be transcluded into other pages with `{{:Light Magic Armour Trader Table}}`.*
 
-Every item that the player is eligible for is dropped. E.g. at level 4, both Padded Armour +1 and Leather Armour +1 are dropped.
+*Every item that the player is eligible for is dropped. E.g. at level 4, both Padded Armour +1 and Leather Armour +1 are dropped.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

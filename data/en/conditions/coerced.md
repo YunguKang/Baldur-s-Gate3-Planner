@@ -56,13 +56,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-DOWNED
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `DOWNED`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

@@ -491,15 +491,7 @@ Lastly, if the party members attack Lorroakan themselves, Rolan instead confront
 
 `LOW_SorcerousSundries_Trade`
 
-After the battle, if Rolan sided against Lorroakan, he resolves to master the tower's secrets on his own and pledges its resources to aid in the final battle, cursing Lorroakan as a bastard and confessing to suffering daily abuse from the man. After a
-
-long rest
-
-, Rolan then becomes an ally for
-
-Gather Your Allies
-
-, and advances to Level 12.
+After the battle, if Rolan sided against Lorroakan, he resolves to master the tower's secrets on his own and pledges its resources to aid in the final battle, cursing Lorroakan as a bastard and confessing to suffering daily abuse from the man. After a [long rest](../core-rules/resting.md), Rolan then becomes an ally for [Gather Your Allies](../quests/gather-your-allies-quest.md), and advances to Level 12.
 
 In addition, his spells change:
 

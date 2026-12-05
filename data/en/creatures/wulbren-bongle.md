@@ -424,29 +424,7 @@ If Wulbren is not freed from Moonrise Towers before the party deals with the [Ni
 
 `MOO_GnomePrisoner_Leader`
 
-If Wulbren is rescued from Moonrise Towers in Act Two, he later moves to
-
-Gyldro Angleiron's
-
-cellar
-
-in
-
-Rivington
-
-. Gyldro is sympathetic to the plight of the Ironhand Gnomes and has agreed to provide shelter while Wulbren and the rest of his clan seek to remedy the problem of their years in exile and deal with the Gondians.
-
-[3]
-
-If spoken with, Wulbren asks the party to help him to blow up the Steel Watch Foundry, using a
-
-Runepowder Bomb
-
-, which starts
-
-Avenge the Ironhands
-
-. Once the Foundry is destroyed, he meets the party outside to kill any remaining Gondians. The party can side with Wulbren or against him. These choices can be accomplished peacefully, by defending the Gondians through intimidating him – or forcefully – by starting a fight. Alternatively, if Barcus survives up to this point, he can be pursuaded to stand up against Wulbren and talk down the other Ironhands, resulting in him taking up leadership and casting Wulbren out.
+If Wulbren is rescued from Moonrise Towers in Act Two, he later moves to [Gyldro Angleiron's](gyldro-angleiron.md) [cellar](../locations/rivington-general.md) in [Rivington](../locations/rivington.md). Gyldro is sympathetic to the plight of the Ironhand Gnomes and has agreed to provide shelter while Wulbren and the rest of his clan seek to remedy the problem of their years in exile and deal with the Gondians.[3] If spoken with, Wulbren asks the party to help him to blow up the Steel Watch Foundry, using a [Runepowder Bomb](../items/consumables/runepowder-bomb.md), which starts [Avenge the Ironhands](../quests/avenge-the-ironhands.md). Once the Foundry is destroyed, he meets the party outside to kill any remaining Gondians. The party can side with Wulbren or against him. These choices can be accomplished peacefully, by defending the Gondians through intimidating him – or forcefully – by starting a fight. Alternatively, if Barcus survives up to this point, he can be pursuaded to stand up against Wulbren and talk down the other Ironhands, resulting in him taking up leadership and casting Wulbren out.
 
 If the party sides with Wulbren (in which case he leads them) or Barcus (who leads if convinced to oust Wulbren), the Ironhands assist in the final battle (see [Gather Your Allies](../quests/gather-your-allies-quest.md)).
 

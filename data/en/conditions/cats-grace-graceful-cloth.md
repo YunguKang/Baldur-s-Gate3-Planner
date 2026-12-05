@@ -50,13 +50,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-CATS_GRACE
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `CATS_GRACE`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

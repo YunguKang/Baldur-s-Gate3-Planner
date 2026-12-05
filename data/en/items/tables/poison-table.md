@@ -42,7 +42,7 @@ The **Poison Table**, also known as `Alchemy_Poison`, is a leveled [Treasure Tab
 | [Serpent Fang Toxin](../consumables/serpent-fang-toxin.md) | [Serpent Fang Toxin](../consumables/serpent-fang-toxin.md) | 1 | 2/11 |
 | [Wyvern Toxin](../consumables/wyvern-toxin.md) | [Wyvern Toxin](../consumables/wyvern-toxin.md) | 1 | 2/11 |
 
-The following section can be transcluded into other pages with `{{#lst:Poison Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Poison Table|items}}`.*
 
 - [Basic Poison](../consumables/basic-poison.md)
 - [Crawler Mucus](../consumables/crawler-mucus.md)

@@ -37,7 +37,7 @@ The **Tavern Books Table**, also known as `GEN_Book_Taverns`, is a non-leveled [
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Tavern Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Tavern Books Table|items}}`.*
 
 - [Baldur's Bones](../books/baldurs-bones.md)
 - [Talis](../books/talis.md)

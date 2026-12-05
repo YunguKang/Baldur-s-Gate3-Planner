@@ -55,13 +55,7 @@ This condition grants a special ability that consumes this condition to grant so
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-MAG_BLOODFEEDER_SCARLET_REMITTANCE_1
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `MAG_BLOODFEEDER_SCARLET_REMITTANCE_1`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

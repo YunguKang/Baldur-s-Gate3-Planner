@@ -224,23 +224,7 @@ Though the party learns about Ketheric during Act 1, his involvement in the [Cul
 
 #### Moonrise Towers throne room
 
-The party's first encounter with Ketheric Thorm starts with the general judging members of the Absolute's forces from the
-
-Goblin Camp
-
-, including
-
-Sazza
-
-,
-
-Fezzerk
-
-, and
-
-Minthara
-
-if any of them are still alive. Should Minthara be alive, he sends her to the dungeons to be punished, before ordering for the goblins to be killed.
+The party's first encounter with Ketheric Thorm starts with the general judging members of the Absolute's forces from the [Goblin Camp](../locations/goblin-camp.md), including [Sazza](sazza.md), [Fezzerk](fezzerk.md), and [Minthara](minthara.md) if any of them are still alive. Should Minthara be alive, he sends her to the dungeons to be punished, before ordering for the goblins to be killed.
 
 Outraged, [Drenn](drenn.md) insults Ketheric, snatches a [halberd](../equipment/weapons/halberd.md) from a guard, and hurls it into Ketheric's chest. The immortal general rips the weapon from his chest and drops it in front of Drenn, challenging and daring her to "try again". Drenn strikes him in the neck, to no avail, and he smashes Drenn's spine with his bare hands, killing her. Ketheric then leaves the hall, instructing Z'rell to leave the fate of the remaining goblins to the player character's "particular creative genius."
 

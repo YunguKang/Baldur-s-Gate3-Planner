@@ -21,7 +21,7 @@ The **Elixir Table**, also known as `Alchemy_Potion_Elixir`, is a leveled [Treas
 
 *The following section can be transcluded into other pages with `{{:Elixir Table}}`.*
 
-The following is a list of all elixirs that can be dropped from Elixir Table. See Elixir Table for a detailed breakdown.
+*The following is a list of all elixirs that can be dropped from Elixir Table. See Elixir Table for a detailed breakdown.*
 
 | Item | Item | Quantity |  |
 |---|---|---|---|

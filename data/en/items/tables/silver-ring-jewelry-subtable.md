@@ -34,7 +34,7 @@ The **Silver Ring Jewelry Subtable**, also known as `ST_GEN_Valuables_Ring_Silve
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Silver Ring Jewelry Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Silver Ring Jewelry Subtable|items}}`.*
 
 - [Amethyst Ring](../../equipment/rings/amethyst-ring.md)
 - [Onyx Ring](../../equipment/rings/onyx-ring.md)

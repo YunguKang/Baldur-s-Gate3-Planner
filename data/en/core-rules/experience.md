@@ -40,25 +40,7 @@ uids:
 |  | This topic has a [community guide](https://bg3.wiki/wiki/Guide:Experience). |
 |---|---|
 
-Experience
-
-(commonly abbreviated
-
-exp.
-
-or
-
-xp
-
-) is a unit of measurement used to quantify the progression of
-
-player characters
-
-and their
-
-companions
-
-through the game.
+**Experience** (commonly abbreviated **exp.** or **xp**) is a unit of measurement used to quantify the progression of [player characters](../character-creation/origins.md) and their [companions](../characters/companions.md) through the game.
 
 ## Overview
 

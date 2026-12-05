@@ -39,7 +39,7 @@ The **Uncommon Races Books Table**, also known as `GEN_Book_Uncommon_Races`, is 
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Uncommon Races Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Uncommon Races Books Table|items}}`.*
 
 - [Adopters of Culture](../books/adopters-of-culture.md)
 - [On Educating the Faithful](../books/on-educating-the-faithful.md)

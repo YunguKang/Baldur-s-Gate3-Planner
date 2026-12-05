@@ -35,7 +35,7 @@ The **Spoiled Cheese Supply Subtable**, also known as `ST_Supplies_Spoiled_Chees
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Spoiled Cheese Supply Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Spoiled Cheese Supply Subtable|items}}`.*
 
 - [Rotten Beregost Blue Wedge](../other/rotten-beregost-blue-wedge.md)
 - [Rotten Beregost Blue Wedge](../other/rotten-beregost-blue-wedge.md)

@@ -97,27 +97,7 @@ Zorru is in [The Hollow](../locations/the-hollow.md), near the tiefling's storeh
 
 > See [this transcript page](../meta/voss-transcript.md) for an in-depth exploration of this conversation and its consequences.
 
-The githyanki patrol is west across the
-
-Risen Road
-
-at
-
-X: -101 Y: 555
-
-.
-
-[1]
-
-They are arguing with a group of
-
-Flaming Fists
-
-. Suddenly, a red dragon comes down from the sky and sets the fists aflame. If Lae'zel is present, she notes that the crèche must be near and runs ahead to meet with the patrol, temporarily leaving the party. Go with her to start a conversation with the dragon's rider,
-
-Kith'rak Voss
-
-.
+The githyanki patrol is west across the [Risen Road](../locations/the-risen-road.md) at X: -101 Y: 555.[1] They are arguing with a group of [Flaming Fists](../lore/flaming-fist.md). Suddenly, a red dragon comes down from the sky and sets the fists aflame. If Lae'zel is present, she notes that the crèche must be near and runs ahead to meet with the patrol, temporarily leaving the party. Go with her to start a conversation with the dragon's rider, [Kith'rak Voss](../creatures/voss.md).
 
 This conversation is complex, with multiple variations depending on whether Voss speaks with Lae'zel, a gith origin, or any other character. Each variation requires a different number of [ability checks](../core-rules/abilities.md) to avoid hostilities. This page focus on the path of least resistance, with or without Lae'zel.
 

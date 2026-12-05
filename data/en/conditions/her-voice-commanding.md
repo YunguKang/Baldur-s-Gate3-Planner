@@ -47,13 +47,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-INT_ABSOLUTEPAIN_01
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `INT_ABSOLUTEPAIN_01`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

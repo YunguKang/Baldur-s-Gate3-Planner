@@ -22,11 +22,7 @@ The reader can find detailed description for each type of equipment below.
 
 > Main article: [Weapons](weapons/weapons.md)
 
-Weapons serve the purpose of dealing damage to various things, ranging from doors and crates to monsters and NPCs. A character's weapon of choice determines their base
-
-Damage Roll
-
-before bonuses. For example, a dagger may do 1d4 damage (one four-sided dice), meaning 1 to 4 points of damage before bonuses are applied. On the other hand, a two-handed greatsword may do 2d6 damage (two six-sided dice), for a minimum of 2 and a maximum of 12 before bonuses.
+Weapons serve the purpose of dealing damage to various things, ranging from doors and crates to monsters and NPCs. A character's weapon of choice determines their base [Damage Roll](../core-rules/damage.md) before bonuses. For example, a dagger may do 1d4 damage (one four-sided dice), meaning 1 to 4 points of damage before bonuses are applied. On the other hand, a two-handed greatsword may do 2d6 damage (two six-sided dice), for a minimum of 2 and a maximum of 12 before bonuses.
 
 There are several ways to categorize weapons:
 
@@ -58,11 +54,7 @@ A character can gain additional Armour Proficiency by taking appropriate Feats a
 
 > Main article: [Armour](armour/armour.md)
 
-Armour offers the character an improved base
-
-Armour Class
-
-to decrease the chance of being hit. When wearing Armour, their base Armour Class becomes that of Armour they are wearing, which then overrides their unarmored Armour Class - before bonuses from Dexterity, Shields, spell effects, etc. are applied.
+Armour offers the character an improved base [Armour Class](../core-rules/armour-class.md) to decrease the chance of being hit. When wearing Armour, their base Armour Class becomes that of Armour they are wearing, which then overrides their unarmored Armour Class - before bonuses from Dexterity, Shields, spell effects, etc. are applied.
 
 There are three types of worn armour: Light, Medium, and Heavy. Shields are also treated as armour, although they are not split into any subtypes. A character needs the corresponding [Armour Proficiency](armour/armour.md) to be able to use a specific type of Armour without penalties.
 
@@ -70,11 +62,7 @@ There are three types of worn armour: Light, Medium, and Heavy. Shields are also
 
 > Main article: [Shields](other/shields-equipment.md)
 
-Shields provide a bonus to
-
-Armour Class
-
-to decrease the chance of being hit by enemies. A character need not to be actively holding the equipped shield to get the AC bonus; it is enough that the shield is equipped in its melee off-hand slot; a character with a sword and shield in its melee weapon slots and a longbow in its ranged weapon slots benefits from the shield's AC bonus even while using the bow.
+Shields provide a bonus to [Armour Class](../core-rules/armour-class.md) to decrease the chance of being hit by enemies. A character need not to be actively holding the equipped shield to get the AC bonus; it is enough that the shield is equipped in its melee off-hand slot; a character with a sword and shield in its melee weapon slots and a longbow in its ranged weapon slots benefits from the shield's AC bonus even while using the bow.
 
 Choosing the [Feat](../feats/feats.md) *"Moderately Armoured"* grants Proficiency with Shields in addition to Medium Armour. However, the character must already have Light Armour Proficiency to choose this Feat.
 
@@ -90,49 +78,25 @@ Headwear includes helmets, circlets, hoods, and other equipment worn on the head
 
 > Main article: [Cloaks](cloaks/cloaks.md)
 
-Cloaks are equipment worn on the back. They can provide bonuses to
-
-Skills
-
-or
-
-Saving Throws
-
-, or grant item-specific actions such as the ability to cast a certain spell.
+Cloaks are equipment worn on the back. They can provide bonuses to [Skills](../core-rules/abilities.md) or [Saving Throws](../core-rules/saving-throws.md), or grant item-specific actions such as the ability to cast a certain spell.
 
 ### Handwear
 
 > Main article: [Handwear](other/handwear.md)
 
-Handwear includes gloves, gauntlets, bracers, and other equipment worn on the hands. They can provide bonuses to
-
-Skills
-
-or
-
-Saving Throws
-
-, trigger beneficial effects in specific scenarios, or grant item-specific actions such as the ability to cast a certain spell.
+Handwear includes gloves, gauntlets, bracers, and other equipment worn on the hands. They can provide bonuses to [Skills](../core-rules/abilities.md) or [Saving Throws](../core-rules/saving-throws.md), trigger beneficial effects in specific scenarios, or grant item-specific actions such as the ability to cast a certain spell.
 
 ### Footwear
 
 > Main article: [Footwear](other/footwear.md)
 
-Footwear includes boots of various types. They can provide bonuses to
-
-Saving Throws
-
-, trigger movement-related benefits in specific scenarios, or grant item-specific actions such as the ability to cast a certain spell.
+Footwear includes boots of various types. They can provide bonuses to [Saving Throws](../core-rules/saving-throws.md), trigger movement-related benefits in specific scenarios, or grant item-specific actions such as the ability to cast a certain spell.
 
 ### Camp Clothing
 
 > Main article: [Camp Clothing](other/camp-clothing.md)
 
-Camp Clothing are special type of Equipment each character wears while at the
-
-Campsite
-
-.
+Camp Clothing are special type of Equipment each character wears while at the [Campsite](../locations/campsite.md).
 
 ## Jewelry
 
@@ -140,25 +104,13 @@ Campsite
 
 > Main article: [Amulets](amulets/amulets.md)
 
-Amulets
-
-are a type of accessory that may provide beneficial passives or allow characters to cast certain
-
-Spells
-
-. Many amulets are merely non-magical jewelry whose sole purpose is to be sold for gold.
+**Amulets** are a type of accessory that may provide beneficial passives or allow characters to cast certain [Spells](../spells/spells.md). Many amulets are merely non-magical jewelry whose sole purpose is to be sold for gold.
 
 ### Rings
 
 > Main article: [Rings](other/rings.md)
 
-Rings
-
-are a type of accessory that may provide beneficial passives or allow characters to cast certain
-
-Spells
-
-. Many rings are merely non-magical jewelry whose sole purpose is to be sold for gold. A character can have two different rings equipped at once.
+**Rings** are a type of accessory that may provide beneficial passives or allow characters to cast certain [Spells](../spells/spells.md). Many rings are merely non-magical jewelry whose sole purpose is to be sold for gold. A character can have two different rings equipped at once.
 
 ## See Also
 

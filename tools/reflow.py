@@ -27,7 +27,10 @@ KO = ROOT / "data" / "ko"
 STAGING = ROOT / ".cache" / "ko-staging"
 CODE_RE = re.compile(r"`([^`\n]+)`")
 LINK_RE = re.compile(r"\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)")
-NO_SPACE_BEFORE = re.compile(r"^[,.;:!?)\]」』를을이가은는과와의로에도만]")
+PARTICLES = ("을|를|이|가|은|는|과|와|의|으로|로|에|에서|에게|도|만|처럼|보다|까지|부터|이나|나|"
+             "이며|이다|이고|라는|이라는|으로써|로써|에서는|에는|으로는|로는|와는|과는|이라고|라고|"
+             "인|일|입니다|이었다|였다")
+NO_SPACE_BEFORE = re.compile(r"^(?:[,.;:!?)\]」』]|(?:" + PARTICLES + r")(?=[\s,.;:!?)\]]|$))")
 
 
 def split(text: str) -> tuple[str, list[str]]:
@@ -88,7 +91,7 @@ def reflow(ko: Path, rev: str) -> tuple[str, str | None]:
             out.append(merged)
         else:
             return f"cannot map change ({tag} {i2 - i1}->{j2 - j1})", None
-    return "reflowed", head + "\n".join([]) + "\n\n".join(out) + "\n"
+    return "reflowed", head + "\n" + "\n\n".join(out) + "\n"
 
 
 def main(argv: list[str]) -> int:

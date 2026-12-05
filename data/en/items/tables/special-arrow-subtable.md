@@ -33,7 +33,7 @@ The **Special Arrow Subtable**, also known as `ST_SpecialArrow`, is a leveled [T
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Special Arrow Subtable|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Special Arrow Subtable|items}}`.*
 
 - [Arrow of Aberration Slaying](../consumables/arrow-of-aberration-slaying.md)
 - [Arrow of Acid](../consumables/arrow-of-acid.md)

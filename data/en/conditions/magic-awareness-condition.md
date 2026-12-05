@@ -59,13 +59,7 @@ Radius: 3 m (10 ft)
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-MAGIC_AWARENESS
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `MAGIC_AWARENESS`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

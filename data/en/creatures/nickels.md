@@ -287,15 +287,7 @@ If not freed from Moonrise Towers before dealing with the [Nightsong](aylin.md),
 
 `WYR_Ironhand_Worker`
 
-If he survives Act Two, Nickels moves with other members of Clan Ironhand to
-
-Angleiron's Cellar
-
-in
-
-Rivington
-
-. He has noticed the shaking in the city, and realised it is coming from inside the rock. Nickels says he has asked the stone why it is shaking, but it only screams.
+If he survives Act Two, Nickels moves with other members of Clan Ironhand to [Angleiron's Cellar](../locations/rivington-general.md) in [Rivington](../locations/rivington.md). He has noticed the shaking in the city, and realised it is coming from inside the rock. Nickels says he has asked the stone why it is shaking, but it only screams.
 
 ## Combat
 

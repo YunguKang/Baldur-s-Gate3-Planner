@@ -53,13 +53,7 @@ Shadow-cursed vine terrain cannot be destroyed by sources of [fire damage](../co
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-ENSNARED
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `ENSNARED`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

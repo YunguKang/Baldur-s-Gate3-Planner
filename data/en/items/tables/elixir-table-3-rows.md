@@ -13,14 +13,4 @@ wiki_categories:
 
 # Elixir Table 3/Rows
 
-[Elixir of Cloud Giant Strength](../consumables/elixir-of-cloud-giant-strength.md)
-
-1 1/3
-
-[Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md)
-
-1 1/3
-
-[Supreme Elixir of Arcane Cultivation](../consumables/supreme-elixir-of-arcane-cultivation.md)
-
-1 1/3
+[Elixir of Cloud Giant Strength](../consumables/elixir-of-cloud-giant-strength.md) 1 1/3 [Elixir of Psychic Resistance](../consumables/elixir-of-psychic-resistance.md) 1 1/3 [Supreme Elixir of Arcane Cultivation](../consumables/supreme-elixir-of-arcane-cultivation.md) 1 1/3

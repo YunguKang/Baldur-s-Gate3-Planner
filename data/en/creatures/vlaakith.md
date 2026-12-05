@@ -83,17 +83,7 @@ The Lich Queen Vlaakith CLVII continues on her ancestors' legacy by doing all in
 
 ### Act 1
 
-After producing the Artefact for
-
-Ch'r'ai W'wargaz
-
-or slaying him in combat, Vlaakith appears as a massive planecaster projection before the party in
-
-Crèche Y'llek
-
-.
-
-She orders the party to venture inside the Artefact, which she calls the Astral Prism, to kill its inhabitant, claiming they have corrupted the Prism.
+After producing the Artefact for [Ch'r'ai W'wargaz](wwargaz.md) or slaying him in combat, Vlaakith appears as a massive planecaster projection before the party in [Crèche Y'llek](../locations/creche-yllek.md). She orders the party to venture inside the Artefact, which she calls the Astral Prism, to kill its inhabitant, claiming they have corrupted the Prism.
 
 Defying Vlaakith by asking her to kill the being inside the prism herself, treating her with enough continuous disrespect, failing the [Detect Thoughts](../spells/level-2/detect-thoughts.md) check to read Vlaakith's mind, or revealing [Shadowheart](shadowheart.md) as the thief who stole the prism, results in her casting a Wish spell on the party, wishing for the party to End, resulting in an instant [Game Over](../core-rules/game-over-screens.md).
 

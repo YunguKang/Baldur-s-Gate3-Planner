@@ -19,4 +19,4 @@ wiki_categories:
 
 ## List of conditions with IndicateDarkness
 
-None
+*None*

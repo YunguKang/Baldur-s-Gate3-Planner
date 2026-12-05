@@ -17,23 +17,7 @@ wiki_categories:
 
 > This article is about the companion quest. For the origin quest with the same name, see [Daughter of Darkness (Origin)](daughter-of-darkness-origin.md).
 
-Daughter of Darkness
-
-is the
-
-Companion
-
-Quest
-
-for
-
-Shadowheart
-
-. It is automatically added to the journal if Shadowheart joins the party officially after the events of the
-
-Prologue
-
-.
+**Daughter of Darkness** is the [Companion](../characters/companions.md) [Quest](quests.md) for [Shadowheart](../creatures/shadowheart.md). It is automatically added to the journal if Shadowheart joins the party officially after the events of the [Prologue](escape-the-nautiloid.md).
 
 ## Objectives
 
@@ -181,15 +165,7 @@ After unveiling her Shar worship, Shadowheart reveals more about her wound, expl
 
 ### Conflict at camp
 
-Upon reaching the Mountain Pass and encountering the githyanki patrol,
-
-Kith'rak Voss
-
-interrogates the party on the location of a stolen githyanki artefact. It is polyhedric in shape and inscribed with the sacred runes of the
-
-githyanki
-
-people. Shadowheart is clearly anxious if she is in the party, as she is aware that she carries the artefact he speaks of. After the patrol is dealt with, an event occurs during a Long Rest at camp. Lae'zel argues with Shadowheart about the theft of an object owned by her people and demands the artefact. Shadowheart grows increasingly defiant, tells her to back off and admonishes she should be grateful they have the artefact to protect them. Lae'zel challenges her to a duel at sunrise to settle things.
+Upon reaching the Mountain Pass and encountering the githyanki patrol, [Kith'rak Voss](../creatures/voss.md) interrogates the party on the location of a stolen githyanki artefact. It is polyhedric in shape and inscribed with the sacred runes of the [githyanki](../races/githyanki.md) people. Shadowheart is clearly anxious if she is in the party, as she is aware that she carries the artefact he speaks of. After the patrol is dealt with, an event occurs during a Long Rest at camp. Lae'zel argues with Shadowheart about the theft of an object owned by her people and demands the artefact. Shadowheart grows increasingly defiant, tells her to back off and admonishes she should be grateful they have the artefact to protect them. Lae'zel challenges her to a duel at sunrise to settle things.
 
 During the night, the player character wakes up to Shadowheart holding a knife to Lae'zel's neck. She mockingly explains she will tell the party Lae'zel was transforming, so she put her down. If nothing is done, Shadowheart slits Lae'zel's neck and smashes her parasite as it crawls out. If the player character chooses to defend Lae'zel, Shadowheart becomes hostile and must be killed. If the player character chooses to parley between them, a successful DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), convinces Shadowheart to stand down. In this case, Lae'zel and Shadowheart agree to set aside their differences, and the event leaves them both respecting each other's resolve more; they never fight over the artefact again.
 

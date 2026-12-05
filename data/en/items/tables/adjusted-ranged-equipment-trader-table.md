@@ -18,7 +18,7 @@ wiki_categories:
 
 ## Drop table
 
-The following section can be transcluded into other pages with `{{:Adjusted Ranged Equipment Trader Table}}`.
+*The following section can be transcluded into other pages with `{{:Adjusted Ranged Equipment Trader Table}}`.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

@@ -53,13 +53,7 @@ Radius: 18 m (60 ft)
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-ASPECT_OF_THE_ELK
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `ASPECT_OF_THE_ELK`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

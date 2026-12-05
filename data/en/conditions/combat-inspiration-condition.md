@@ -94,13 +94,7 @@ You will expend your Combat Inspiration when the effect triggers.
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-BARDIC_INSPIRATION
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `BARDIC_INSPIRATION`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

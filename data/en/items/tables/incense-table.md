@@ -41,7 +41,7 @@ The **Incense Table**, also known as `Valuables_Incense`, is a [Treasure Table](
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Incense Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Incense Table|items}}`.*
 
 - [Incense](../other/incense.md)
 - [Incense](../other/incense.md)

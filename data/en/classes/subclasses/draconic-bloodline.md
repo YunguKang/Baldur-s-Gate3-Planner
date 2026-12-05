@@ -20,7 +20,7 @@ wiki_categories:
 
 ## Subclass features
 
-This subclass obtains all the features from its base class, [Sorcerer](../sorcerer.md), in addition to its unique features outlined below.
+*This subclass obtains all the features from its base class, [Sorcerer](../sorcerer.md), in addition to its unique features outlined below.*
 
 ### Level 1
 

@@ -46,7 +46,7 @@ The **Faerûn Books Table**, also known as `GEN_Book_Faerun`, is a non-leveled [
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Faerûn Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Faerûn Books Table|items}}`.*
 
 - [A Sprinter's Guide to Goblins](../books/a-sprinters-guide-to-goblins.md)
 - [Fringe Philosophy, Vol. V](../books/fringe-philosophy-vol-v.md)

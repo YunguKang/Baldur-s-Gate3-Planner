@@ -150,23 +150,7 @@ The **Gauntlet of Shar** is the major dungeon of Act Two, featuring many puzzles
 
 > Main article: [Mind Flayer Colony](../../locations/mind-flayer-colony.md)
 
-The
-
-Mind Flayer Colony
-
-is located under the
-
-Moonrise Towers Prison
-
-in the
-
-Shadow-Cursed Lands
-
-. It is only accessible by defeating
-
-Ketheric Thorm
-
-on top of Moonrise Towers.
+The **Mind Flayer Colony** is located under the [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md) in the [Shadow-Cursed Lands](../../locations/shadow-cursed-lands.md). It is only accessible by defeating [Ketheric Thorm](../../creatures/ketheric-thorm.md) on top of Moonrise Towers.
 
 ### Astral Plane
 

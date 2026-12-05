@@ -415,27 +415,7 @@ If the party completes [Raid the Emerald Grove](../quests/raid-the-emerald-grove
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-Walking towards the Strange Ox in the stables of the
-
-Last Light Inn
-
-prompts a
-
-DC 10
-
-Insight
-
-Check
-
-to recall whether the player character has seen it before. Passing this check is not necessary to talk to the Strange Ox. With
-
-Speak with Animals
-
-, the interacting party member can continue the conversation from the
-
-Emerald Grove
-
-. Regardless, they must pass an ability check to continue:
+Walking towards the Strange Ox in the stables of the [Last Light Inn](../locations/last-light-inn.md) prompts a DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) to recall whether the player character has seen it before. Passing this check is not necessary to talk to the Strange Ox. With [Speak with Animals](../spells/level-1/speak-with-animals.md), the interacting party member can continue the conversation from the [Emerald Grove](../locations/emerald-grove.md). Regardless, they must pass an ability check to continue:
 
 [4]
 

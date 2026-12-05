@@ -37,7 +37,7 @@ The **Fable Books Table**, also known as `GEN_Book_Fable`, is a non-leveled [Tre
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Fable Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Fable Books Table|items}}`.*
 
 - [Fables of Faerûn I: The Dimwitted Drow](../books/fables-of-faerun-i-the-dimwitted-drow.md)
 - [Fables of Faerûn II: The Daring Duergar](../books/fables-of-faerun-ii-the-daring-duergar.md)

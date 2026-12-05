@@ -38,9 +38,7 @@ The **Oil Table**, also known as `Alchemy_Oil`, is a leveled [Treasure Table](tr
 | [Oil of Diminution](../consumables/oil-of-diminution.md) | [Oil of Diminution](../consumables/oil-of-diminution.md) | 1 | 1/9 |
 | [Wizardsbane Oil](../consumables/wizardsbane-oil.md) | [Wizardsbane Oil](../consumables/wizardsbane-oil.md) | 1 | 1/9 |
 
-The following table is all items that can be rolled, ignoring level.
-
-The following section can be transcluded into other pages with `{{#lst:Oil Table|items}}`.
+*The following table is all items that can be rolled, ignoring level.* *The following section can be transcluded into other pages with `{{#lst:Oil Table|items}}`.*
 
 - [Arsonist's Oil](../consumables/arsonists-oil.md)
 - [Diluted Oil of Sharpness](../consumables/diluted-oil-of-sharpness.md)

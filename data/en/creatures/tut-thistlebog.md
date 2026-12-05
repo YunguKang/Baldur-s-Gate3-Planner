@@ -228,25 +228,7 @@ Male
 
 `Halfling_Commoner`
 
-Tut Thistlebog
-
-is a guest of
-
-The Guild
-
-, drinking with
-
-Phostlethwaite
-
-in the
-
-Guildhall
-
-at
-
-X: -16 Y: 741
-
-.
+**Tut Thistlebog** is a guest of [The Guild](../lore/the-guild.md), drinking with [Phostlethwaite](phostlethwaite.md) in the [Guildhall](../locations/guildhall.md) at X: -16 Y: 741.
 
 > “ Managed to keep out of the worst of the fighting. Now just need to keep from sobering up. „
 

@@ -22,7 +22,7 @@ Its name seems to be based on the fact that the average Supplies value of this t
 
 *The following section can be transcluded into other pages with `{{:Food Supply Table 7}}`.*
 
-The average drop from Food Supply Table 7 is worth 7 [Camp Supplies](../consumables/camp-supplies.md).
+*The average drop from Food Supply Table 7 is worth 7 [Camp Supplies](../consumables/camp-supplies.md).*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|

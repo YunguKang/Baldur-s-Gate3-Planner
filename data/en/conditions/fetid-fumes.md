@@ -46,13 +46,7 @@ UID
 
 ## Conditions with the same stack ID
 
-Conditions with the
-
-stack ID
-
-TWN_OOZE_PUTRID_AURA
-
-, only one of these can be applied at the same time:
+Conditions with the [stack ID](../core-rules/conditions.md) `TWN_OOZE_PUTRID_AURA`, only one of these can be applied at the same time:
 
 | Condition | Effects |
 |---|---|

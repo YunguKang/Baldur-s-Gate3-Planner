@@ -17,4 +17,4 @@ wiki_categories:
 
 ## List of conditions in SG_None
 
-None
+*None*

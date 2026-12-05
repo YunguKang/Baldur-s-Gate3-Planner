@@ -45,7 +45,7 @@ wiki_categories:
 
 ### All items
 
-The following section can be transcluded into other pages with `{{#lst:Planes Books Table|items}}`.
+*The following section can be transcluded into other pages with `{{#lst:Planes Books Table|items}}`.*
 
 - [Avernus Survival Guide](../books/avernus-survival-guide.md)
 - [Fiendish Alchemy](../books/fiendish-alchemy.md)

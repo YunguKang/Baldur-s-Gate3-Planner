@@ -29,9 +29,7 @@ The **Melee Weapon Trader Table**, also known as `EquipmentTrader_Melee`, is a n
 
 ## Traders
 
-The following section can be transcluded into other pages with `{{#lst:Melee Weapon Trader Table|traders}}`.
-
-It is a list of traders which use this table.
+*The following section can be transcluded into other pages with `{{#lst:Melee Weapon Trader Table|traders}}`.* *It is a list of traders which use this table.*
 
 - [Dammon](../../creatures/dammon.md) in the [Emerald Grove](../../locations/emerald-grove.md) and [Last Light Inn](../../locations/last-light-inn.md)
 - [Roah Moonglow](../../creatures/roah-moonglow.md) in [Shattered Sanctum](../../locations/shattered-sanctum.md) and [Moonrise Towers](../../locations/moonrise-towers.md)

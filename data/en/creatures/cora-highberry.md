@@ -235,17 +235,7 @@ Female
 
 `Halfling_Commoner`
 
-Cora Highberry
-
-is a citizen hosting a wine festival in the
-
-Lower City
-
-during
-
-Act 3
-
-.
+**Cora Highberry** is a citizen hosting a wine festival in the [Lower City](../locations/lower-city.md) during [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ Why, hello there! We were just about to try some of Master Meztli's delightful wines. Would you care to join us? „
 
