@@ -10,6 +10,7 @@ A Better Offer	더 나은 제안	draft	low	background goal
 A Bone To Pick	따질 게 있다	draft	low	feature
 A Brush with Evil: On Hags	악과의 조우: 해그에 관하여	draft	low	item
 A Clown in Town	마을에 온 광대	draft	low	condition
+A Coven of Hags	해그 집회	draft	low	feature
 A Dark Edge	어두운 칼날	draft	low	feature
 A Different Kind of Muse	색다른 뮤즈	draft	low	inspiration
 A Dish Served Cold	차갑게 식혀 내는 요리	draft	low	feature
@@ -554,6 +555,7 @@ Auntie Ethel's Charm	에델 아주머니의 부적	draft	medium	item
 Auntie Ethel's deal	에델 아주머니의 거래	draft	low	rule
 Auntie Ethel's Hair	에델 아주머니의 머리카락	draft	low	item
 Auntie Ethel's Special Brew	에델 아주머니의 특제 양조주	draft	low	condition
+Auntie's Trickery	아주머니의 속임수	draft	low	feature
 aura	오라	draft	medium	rule
 Aura of Bloodthirst	피의 갈증 오라	draft	low	condition
 Aura of Brutality	잔혹함의 오라	draft	low	condition
@@ -1297,6 +1299,7 @@ Charmed (Charm Animals and Plants)	매혹 (동식물 매혹)	draft	medium	condit
 Charmed (condition)	매혹 (상태)	draft	medium	condition
 Charmed (status group)	매혹 (상태 그룹)	draft	medium	rule
 Charming Latham	매력적인 레이섬	draft	low	character
+chasm	낭떠러지	draft	low	rule
 Chasm Creeper	협곡 덩굴	draft	low	item
 Chatterteeth	딱딱이빨	draft	low	character
 Cheater's Folly	사기꾼의 어리석음	draft	low	condition
@@ -1529,6 +1532,7 @@ Concentration	집중	draft	high	rule
 Concentration check	집중 판정	draft	medium	rule
 concentration saving throws	집중 내성 굴림	draft	medium	rule
 Concussion Grenade	충격 수류탄	draft	low	item
+Concussive Burst	진탕 폭발	draft	low	feature
 Concussive Smash	뇌진탕 내려치기	draft	low	feature
 Concussive Smash (Spiritual Weapon)	뇌진탕 내려치기 (영체 무기)	draft	low	feature
 condition	상태	draft	medium	rule; condition (status effect)
@@ -3044,6 +3048,7 @@ Force Resistance	역장 저항	draft	medium	condition
 Force Steadfast	역장 굳건함	draft	low	condition
 Force Tunnel	역장 터널	draft	low	feature
 Forced Manoeuvre	강제 기동	draft	low	feature
+forced movement	강제 이동	draft	low	rule
 Forced Retirement	강제 은퇴	draft	low	background goal
 Forced Teleportation	강제 순간이동	draft	low	spell
 Forceful Throw	강력한 던지기	draft	low	feature
@@ -4208,6 +4213,7 @@ Jug of Water	물 주전자	draft	low	item
 Jugular Strike	경정맥 타격	draft	low	spell
 Juicy Apple	즙 많은 사과	draft	low	item
 Jump	도약	draft	high	rule
+Jump (Running)	도약 (달리기)	draft	low	feature
 Jungle	정글	draft	medium	location
 Just Look At Those Cheekbones!	저 광대뼈 좀 봐!	draft	low	condition
 Just Passing Through	그냥 지나가는 길	draft	low	background goal
@@ -4887,6 +4893,7 @@ max shove weight	최대 밀치기 무게	draft	low	rule
 Mayrina	메이리나	draft	medium	character
 Meat Shield	고기 방패	draft	low	inspiration
 Meazel	미젤	draft	low	creature
+Mechanical Throw	기계식 던지기	draft	low	feature
 Medicine	의학	draft	medium	skill
 Medium	중형	draft	medium	rule
 Medium (approval)	보통	draft	low	rule
@@ -4944,6 +4951,7 @@ Metallic dragon	금속 드래곤	draft	medium	race
 Metallic Gloves	금속성 장갑	draft	low	item
 Metamagic	변형 마법	draft	medium	feature
 Metamagic: Extended Spell	변형 마법: 연장 주문	draft	high	feature
+Metamagic: Subtle Spell	변형 마법: 은밀한 주문	draft	medium	feature
 Metamagic: Twinned Spell	변형 마법: 이중 주문	draft	high	feature
 Metzli	메츨리	draft	low	character
 Meygan	메이건	draft	low	character
@@ -5344,6 +5352,7 @@ Nimble Attack	날렵한 공격	draft	low	feature
 Nimble Escape	재빠른 탈출	draft	low	condition/feature
 Nimblefinger	날랜 손가락	draft	low	other
 Nimblefinger Gloves	날랜 손가락 장갑	draft	low	item
+Nimbus	님버스	draft	low	character
 Nina	니나	draft	low	character
 Nine Hells	구층지옥	draft	low	location
 Nine-Fingers	아홉 손가락	draft	medium	character
@@ -5484,6 +5493,7 @@ On Miss	빗나갈 시	draft	medium	rule
 On Receiving Her Grace	그녀의 은총을 받는 것에 대하여	draft	low	item
 On Save	내성 성공 시	draft	medium	rule
 Once per battle	전투당 1회	draft	medium	rule
+Once per combat	전투당 1회	draft	medium	rule
 Once per turn	턴당 1회	draft	medium	rule
 One For The Ages	길이 남을 한 판	draft	low	feature
 One of Us	우리 중 하나	draft	low	background goal
@@ -5508,6 +5518,7 @@ Opulent Chest	호화로운 상자	draft	low	item
 Opulent Revival	풍성한 부활	draft	low	feature
 Orb of Negation	무효화의 구체	draft	medium	condition/feature
 Orc	오크	draft	high	race
+Orcs of the Trielta Hills	트리엘타 구릉의 오크	draft	low	item
 Orcus	오르쿠스	draft	medium	character
 Ordinary Practises in Extraordinary Times	비상한 시기의 평범한 관행	draft	low	inspiration
 Organ Rearranger	장기 재배치자	draft	low	feature
@@ -5987,6 +5998,7 @@ Psionic Dominance	사이오닉 지배	draft	low	feature
 Psionic Drain	초능력 흡수	draft	low	feature
 Psionic Enrichment	사이오닉 강화	draft	low	condition
 Psionic Overload	초능력 과부하	draft	medium	feature
+Psionic Pull	사이오닉 끌어당기기	draft	low	feature
 Psionic Revenge	초능력 복수	draft	low	feature
 Psionic Suggestion	사이오닉 암시	draft	low	spell
 Psionic Suggestion: Drop	사이오닉 암시: 떨어뜨리기	draft	low	spell
@@ -6246,6 +6258,7 @@ Reithwin Town	레이스윈 마을	draft	medium	location
 Rejuvenating Miasma	회복의 독기	draft	low	condition
 Rejuvenating Miasma (condition)	회복의 독기 (상태)	draft	low	condition
 Reklan	레클란	draft	low	character
+Related literature	관련 문헌	draft	medium	rule
 Relentless Avenger	끈질긴 복수자	draft	low	feature
 Relentless Endurance	끈질긴 인내	draft	medium	feature
 Relentless Lunge	끈질긴 돌진	draft	low	spell
@@ -6278,6 +6291,7 @@ replace current	현재 효과를 대체	draft	low	rule
 Replacement Spell	주문 교체	draft	low	rule
 Replacement Spell Feature	주문 교체 특성	draft	low	feature
 Reporting for Duty	임무 보고	draft	low	feature
+Reposition Malefactor	악인 재배치	draft	low	feature
 Reprimand	질책	draft	low	feature
 Repulsion Mine	척력 지뢰	draft	low	item
 Repulsor	반발	draft	low	feature
@@ -7890,6 +7904,7 @@ Thayan cellar	테이인의 지하실	draft	low	location
 The Allure of Coin	돈의 유혹	draft	low	feature
 The Amulet of Lost Voices	잃어버린 목소리의 목걸이	draft	medium	item
 The Apprentice Turns Master	제자가 스승이 되다	draft	low	feature
+The Approachable East, Vol. 6	다가가기 쉬운 동방, 제6권	draft	low	item
 The Archfey	대요정	draft	medium	class
 The Archivist	기록 보관인	draft	low	character
 The Art of Agony	고통의 예술	draft	low	inspiration
