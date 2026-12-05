@@ -1,7 +1,7 @@
 ---
 id: frightened-mortal-reminder
 title_en: Frightened (Mortal Reminder)
-title_ko: 공포 (필멸의 암시)
+title_ko: 공포 (필멸의 경고)
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Frightened_(Mortal_Reminder)
@@ -23,7 +23,7 @@ uids:
 - FRIGHTENED
 ---
 
-# 공포 (필멸의 암시) (Frightened (Mortal Reminder))
+# 공포 (필멸의 경고) (Frightened (Mortal Reminder))
 
 > 참고: [공포](frightened.md)
 
