@@ -458,6 +458,7 @@ Assassin of Bhaal	바알의 암살자	draft	medium	character
 Assassin of Bhaal Cowl	바알의 암살자 두건	draft	low	item
 Assassin's Alacrity	암살자의 민첩함	draft	low	feature
 Assassin's Blood	암살자의 피	draft	low	condition
+Assassin's Folly	암살자의 어리석음	draft	low	character
 Assassin's Shortsword	암살자의 소검	draft	low	item
 Assassin's Touch	암살자의 손길	draft	low	item
 Assassinate	암살	draft	low	family base (align)
@@ -718,6 +719,7 @@ Bird	새	draft	medium	creature
 Birthright	타고난 권리	draft	low	item
 Bite	물기	draft	medium	feature
 Bite (Alioramus)	물기 (알리오라무스)	draft	low	spell
+Bite (Cloaker)	물기 (클로커)	draft	low	feature
 Bite (Mother's Loathing)	물기 (어머니의 혐오)	draft	low	feature
 Bite (Vampire Spawn)	물기 (뱀파이어 스폰)	draft	low	feature
 Bitter Divorce	쓰라린 이혼	draft	low	item
@@ -770,6 +772,7 @@ Bleeding the Corpse Dry	시체의 피를 말리다	draft	low	background goal
 Bless	축복	draft	high	spell
 Bless (condition)	축복 (상태)	draft	medium	condition
 Blessed Healer	축복받은 치유사	draft	low	feature
+Blessed Mercy	축복받은 자비	draft	low	feature
 Blessed's Final Rest	축복받은 자의 마지막 안식	draft	low	inspiration
 Blessing of Selûne	셀루네의 축복	draft	medium	condition
 Blessing of the Trickster	기만자의 축복	draft	medium	feature
@@ -1721,6 +1724,7 @@ Death Shepherd	죽음의 목자	draft	low	creature
 Death Ward	죽음 방비	draft	medium	spell
 Death Ward (condition)	죽음 방비 (상태)	draft	medium	condition
 Death's Head of Bhaal	바알의 해골 머리	draft	low	character
+Deathbringer	죽음의 인도자	draft	low	rule
 Deathbringer Assault	죽음의 인도자의 습격	draft	low	condition
 Deathbringer's Assault	죽음을 부르는 자의 맹공	draft	low	feature
 Deathbringer's Legacy	죽음을 부르는 자의 유산	draft	low	feature
@@ -1827,6 +1831,7 @@ Difficulty	난이도	draft	medium	rule
 Difficulty Class	난이도	draft	medium	rule; DC
 Difficulty: Explorer	난이도: 탐험가	draft	medium	rule
 Dig Deep	깊이 파기	draft	low	feature
+Dilgar Sneese	딜가 스니즈	draft	low	character
 Dilophosaurus	딜로포사우루스	draft	medium	creature
 Diluted Oil of Sharpness	희석된 예리함의 기름	draft	low	item
 dim light	희미한 빛	draft	medium	rule
@@ -1967,6 +1972,7 @@ Djinn	진니	draft	low	creature
 Djinni	진니	draft	low	character
 Djinni Ring	진니 반지	draft	low	item
 Djinni Scimitar	진니 시미터	draft	low	item
+do not apply	적용하지 않음	draft	low	rule
 Dodge	회피	draft	medium	rule
 dog	개	draft	high	creature
 Dogaletto	도갈레토	draft	low	character
@@ -2430,6 +2436,7 @@ Faerun	페이룬	draft	high	location
 faerzress	페어즈레스	draft	low	rule
 Faerûn	페이룬	draft	high	location
 Failsafe Protocol	안전장치 프로토콜	draft	low	feature
+Fairwise	페어와이즈	draft	low	character
 fairy ring	요정의 고리	draft	low	location
 Faithbreaker	신앙파괴자	draft	low	item
 Faithwarden	신앙의 수호자	draft	low	feature
@@ -2980,6 +2987,7 @@ Gold Dragonborn	골드 드래곤본	draft	medium	race
 Gold Dwarf	골드 드워프	draft	high	race
 Gold Wyrmling Staff	골드 웜링 지팡이	draft	low	item
 Golden Generosity	황금빛 관대함	draft	low	feature
+Goldwake	골드웨이크	draft	low	character
 Gondian	곤드인	draft	low	other
 Gondlemead	곤들미드	draft	low	character
 Gone Feral	야생으로 돌아가다	draft	low	feature
@@ -3147,6 +3155,7 @@ Handaxes	손도끼	draft	medium	item
 Handmaiden's Mace	시녀의 철퇴	draft	low	item
 Hands Off, Petal	손 떼, 꽃잎아	draft	low	condition
 Hands off, Petal (2)	손 떼, 꽃잎아 (2)	draft	low	condition
+Hands off, Petal (3)	손 떼, 꽃잎아 (3)	draft	low	condition
 Handwear	손 장비	draft	medium	item
 Hapdim	합딤	draft	low	character
 Happy	해피	draft	low	character
@@ -3446,6 +3455,7 @@ Human	인간	draft	high	race
 Human Versatility	인간의 다재다능	draft	low	feature
 humanoid	인간형	draft	high	other; creature type
 humanoids	인간형	draft	low	creature
+Humbletoes	험블토즈	draft	low	character
 Humgoole	험굴	draft	low	character
 Hunger Never Fades	허기는 결코 가시지 않는다	draft	low	feature
 Hunger of Hadar	하다르의 굶주림	draft	medium	spell
@@ -3626,6 +3636,7 @@ Inoculated: Basic Poison	면역 접종: 기본 독	draft	low	condition
 Inoculated: Crawler Mucus	면역 접종: 크롤러 점액	draft	low	condition
 Inoculated: Drow Poison	면역 접종: 드로우 독	draft	low	condition
 Inoculated: Malice	면역 접종: 악의	draft	low	condition
+Inquisitor of the Absolute	절대자의 심문관	draft	low	character
 Inquisitor's Chamber	심문관의 방	draft	low	location
 Inquisitor's Might	심문관의 힘	draft	medium	feature
 Insanity's Kiss	실성의 입맞춤	draft	low	condition
@@ -4628,6 +4639,7 @@ Myrmidon's Immolation	미르미돈의 분신	draft	low	feature
 Myshka	미슈카	draft	low	character
 Mysterious Artifact	수수께끼의 유물	draft	medium	item
 Mysterious Liquid	수상한 액체	draft	low	rule
+Mysterious Sharran Wound	샤의 추종자의 불가사의한 상처	draft	low	condition
 Mystic Arcanum	신비한 비전	draft	low	feature
 Mystic Carrion	신비술사 캐리온	draft	medium	character
 Mystic Carrion's Blinding Curse	신비술사 캐리온의 실명 저주	draft	low	condition
@@ -4698,6 +4710,7 @@ Netasha	네타샤	draft	low	character
 Netherbrain	네더브레인	draft	high	character
 Netherese	네서릴	draft	medium	rule
 Netherese Orb	네서릴 오브	draft	medium	item
+Netherstone-Pommelled Bloodthirst	네더스톤이 박힌 피의 갈증	draft	low	item
 Nettie	네티	draft	medium	character
 Neurocitor	뉴로시터	draft	low	item
 Neutral	중립	draft	low	rule
@@ -4845,6 +4858,7 @@ Okta	옥타	draft	low	character
 Olam	올람	draft	low	character
 Old Flake-Eyes	늙은 플레이크아이즈	draft	low	character
 Old Garlow's Place	늙은 갈로우의 집	draft	low	location
+Old Schoolbook	낡은 교과서	draft	low	item
 Old Troutman	늙은 트라우트먼	draft	low	character
 Olfaith Olumssdottir	올페이스 올룸스도티르	draft	low	character
 Oliver	올리버	draft	medium	character
@@ -5101,6 +5115,7 @@ Piercing	관통	draft	high	damage-type
 Piercing Growl	관통하는 포효	draft	low	feature
 Piercing Shot	관통 사격	draft	medium	feature
 Piercing Strike	관통 타격	draft	low	feature; weapon action
+Piercing Strike (Spiritual Weapon)	관통 타격 (영체 무기)	draft	low	feature
 Pike	파이크	draft	low	item
 Pikes	파이크	draft	low	item
 Pinched	꼬집힘	draft	low	condition
@@ -5189,6 +5204,7 @@ Possession	빙의	draft	low	spell
 Potent Cantrip	강력한 소마법	draft	low	feature
 Potent Concentrated Blast	강력한 집중 폭발	draft	low	action
 Potent Mist Form	강력한 안개 형상	draft	low	condition
+Potent Misty Escape	강력한 안개 탈출	draft	low	feature
 Potent Robe	강력한 로브	draft	low	item
 Potent Spellcasting	강력한 주문 시전	draft	low	feature
 Potion	물약	draft	high	item
@@ -5271,6 +5287,7 @@ Prone (status group)	넘어짐 (상태 그룹)	draft	medium	rule
 Proper Lodging, Finally	드디어 제대로 된 숙소	draft	low	feature
 Properties	속성	draft	high	rule
 Prophecy	예언	draft	medium	feature
+Prophecy: A Little Prick	예언: 살짝 찌르기	draft	low	condition
 Prophecy: Burn After Reading	예언: 읽은 뒤 태울 것	draft	low	condition
 Prophecy: Cutting Edge	예언: 날카로운 칼날	draft	low	feature
 Prophecy: Shocking Revelation	예언: 충격적인 계시	draft	low	condition
@@ -5383,6 +5400,7 @@ Rage Charge	격노 충전	draft	medium	feature
 Rage Charges	격노 충전	draft	low	feature
 Rage Damage	격노 피해	draft	medium	feature
 Rage Impeded	격노 방해됨	draft	low	condition
+Rage Queller	격노 진압자	draft	low	character
 Rage status group	격노 상태 그룹	draft	medium	rule
 Rage: Bear Heart	격노: 곰의 심장	draft	medium	feature
 Rage: Bear Heart (condition)	격노: 곰의 심장 (상태)	draft	low	condition
@@ -6012,8 +6030,10 @@ Securing Hospitality	환대 지켜 내기	draft	low	inspiration
 Securing Your Line	혈통 굳히기	draft	low	background goal
 See also	참고	draft	medium	rule
 See Invisibility	투명체 감지	draft	medium	spell
+See Invisibility (class action)	투명체 감지 (클래스 행동)	draft	medium	feature
 See Invisibility (condition)	투명체 감지 (상태)	draft	medium	condition
 See Invisibility (disambiguation)	투명체 감지 (동음이의)	draft	medium	spell
+Seeker Matrix	탐색자 매트릭스	draft	low	feature
 Seeking Arrow	추적의 화살	draft	low	feature
 Seeking Spell	추적 주문	draft	low	feature
 Seeming	외견 변화	draft	low	spell
@@ -6258,6 +6278,7 @@ Shield of Devotion	헌신의 방패	draft	medium	item
 Shield of Devotion: Aid	헌신의 방패: 원조	draft	low	spell
 Shield of Faith	신앙의 방패	draft	medium	spell
 Shield of Faith (condition)	신앙의 방패 (상태)	draft	medium	condition
+Shield of Returning	귀환의 방패	draft	low	item
 Shield of Screams	비명의 방패	draft	low	spell
 Shield of Shielding	방어의 방패	draft	low	item
 Shield of the Moon	달의 방패	draft	low	feature
@@ -6347,6 +6368,7 @@ Singing Sword	노래하는 검	draft	low	family base (align)
 Singing Sword: Shriek	노래하는 검: 비명	draft	low	spell
 Singing Sword: Shrieking	노래하는 검: 비명 지르는 중	draft	low	condition
 Singing Sword: Singing	노래하는 검: 노래	draft	low	condition
+Singing Sword: Song	노래하는 검: 노래	draft	low	condition
 Sinister Hooded Man	불길한 두건 쓴 남자	draft	low	character
 Sinister Howl	불길한 울부짖음	draft	low	feature
 Sinister Lord	사악한 군주	draft	low	character
@@ -6452,6 +6474,7 @@ Snuffed Spark	꺼진 불꽃	draft	low	inspiration
 Soap Bar	비누	draft	low	item
 Sobering Realisation	정신이 번쩍 드는 깨달음	draft	low	feature
 Society of Brilliance	광휘의 협회	draft	low	faction
+Soft-Step Trial	조용한 걸음의 시련	draft	low	location
 Soil-Clogged Slam	흙투성이 후려치기	draft	low	spell
 Soldier	군인	draft	high	background
 Soldier of Faith	신앙의 군인	draft	low	background goal
@@ -6834,6 +6857,7 @@ Sublimation	승화	draft	low	feature
 Submersible	잠수정	draft	low	location
 subrace	하위 종족	draft	high	rule
 Subrace features	하위 종족 특성	draft	medium	rule
+Subsume Shadow	그림자 흡수	draft	low	feature
 Subtle Spell	은밀한 주문	draft	medium	feature
 Succubus	서큐버스	draft	high	race
 Succubus & Incubus	서큐버스 & 인큐버스	draft	medium	creature
