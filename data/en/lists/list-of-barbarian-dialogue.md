@@ -25,7 +25,7 @@ Below is a list of all [Barbarian](../classes/barbarian.md)-tagged dialogue, sor
 - [BARBARIAN] [STRENGTH] *Wrench the printing press open and rip out the loaded headline.* (DC 18)
 - [BARBARIAN] I don't care where you go, but it's time for all of you to leave. (DC 10)
 - [BARBARIAN] **WAKE UP, SQUIDFACE**
-- [BARBARIAN] *Counter her rage with your own, unleashing your battle frenzy within her mind.*'"`UNIQ--ref-00000011-QINU`"'
+- [BARBARIAN] *Counter her rage with your own, unleashing your battle frenzy within her mind.*
 - [BARBARIAN] *Grip the pod's lid and pull.*
 - [BARBARIAN] *ROAR.*
 - [BARBARIAN] *ROAR.*

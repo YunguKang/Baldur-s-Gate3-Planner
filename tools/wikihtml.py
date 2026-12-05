@@ -348,6 +348,9 @@ def extract_properties(root: Tag) -> dict:
     return {k: (v[0] if len(v) == 1 else v) for k, v in props.items() if v}
 
 
+STRIP_MARKER = re.compile(r"'\"`UNIQ--[A-Za-z]+-[0-9A-Fa-f]+-QINU`\"'")
+
+
 def convert(html: str) -> dict:
     soup = BeautifulSoup(html, "lxml")
     h1 = soup.select_one("#firstHeading")
@@ -403,4 +406,6 @@ def convert(html: str) -> dict:
                 continue
         cleaned.append(b)
     body = "\n\n".join(cleaned).strip() + "\n"
+    # MediaWiki strip markers leaked by the wiki itself (refs/math inside templates)
+    body = STRIP_MARKER.sub("", body)
     return {"title": title, "body": body, "properties": props, "uids": uids}
