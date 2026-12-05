@@ -1,7 +1,7 @@
 ---
 id: eyebite-sickened
 title_en: 'Eyebite: Sickened'
-title_ko: '눈길 물기: 메스꺼움'
+title_ko: '눈길 물기: 구역질'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: spells/level-6
 source_url: https://bg3.wiki/wiki/Eyebite:_Sickened
@@ -25,7 +25,7 @@ properties:
   - Concentration
 ---
 
-# 눈길 물기: 메스꺼움 (Eyebite: Sickened)
+# 눈길 물기: 구역질 (Eyebite: Sickened)
 
 **눈길 물기: 메스꺼움**은 [6레벨 사령술 주문](https://bg3.wiki/wiki/Spells)이다. 턴마다 대상을 극심하게 병들게 한다.
 

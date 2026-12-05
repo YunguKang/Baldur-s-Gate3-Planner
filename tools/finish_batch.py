@@ -51,6 +51,7 @@ def main(argv: list[str]) -> int:
         print(f"reconciled with existing glossary: {fixes}")
         print(run("tools/terms.py", "merge", argv[1]).splitlines()[-1])
     print("align:", run("tools/terms.py", "align", "--apply").splitlines()[-1])
+    print(run("tools/compound.py", "--apply").splitlines()[-1])
     pairs = ROOT / ".cache" / "align_pairs.tsv"
     if pairs.exists():
         for line in pairs.read_text(encoding="utf-8").splitlines():

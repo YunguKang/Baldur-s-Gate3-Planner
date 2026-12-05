@@ -1,7 +1,7 @@
 ---
 id: legendary-action-call-consort-condition
 title_en: 'Legendary Action: Call Consort (condition)'
-title_ko: '전설적 행동: 반려 소환 (상태)'
+title_ko: '전설적 행동: 배우자 소환 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Legendary_Action:_Call_Consort_(condition)
@@ -24,7 +24,7 @@ uids:
 - Interrupt_FOR_Owlbear_CallConsort
 ---
 
-# 전설적 행동: 반려 소환 (상태) (Legendary Action: Call Consort (condition))
+# 전설적 행동: 배우자 소환 (상태) (Legendary Action: Call Consort (condition))
 
 이 문서는 [명예 모드](../core-rules/difficulty.md) 전용 콘텐츠를 다룬다.
 

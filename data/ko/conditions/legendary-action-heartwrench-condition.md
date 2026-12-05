@@ -1,7 +1,7 @@
 ---
 id: legendary-action-heartwrench-condition
 title_en: 'Legendary Action: Heartwrench (condition)'
-title_ko: '전설적 행동: 심장 쥐어짜기 (상태)'
+title_ko: '전설적 행동: 심장 비틀기 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Legendary_Action:_Heartwrench_(condition)
@@ -24,7 +24,7 @@ uids:
 - Interrupt_LOW_Viconia_HeartWrench
 ---
 
-# 전설적 행동: 심장 쥐어짜기 (상태) (Legendary Action: Heartwrench (condition))
+# 전설적 행동: 심장 비틀기 (상태) (Legendary Action: Heartwrench (condition))
 
 이 문서는 [명예 모드](../core-rules/difficulty.md) 전용 콘텐츠를 다룬다.
 

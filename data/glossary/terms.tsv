@@ -2587,8 +2587,8 @@ Eye Rays	눈 광선	draft	low	feature
 Eyebite	눈길 물기	draft	low	spell
 Eyebite: Asleep	눈길 물기: 수면	draft	low	spell
 Eyebite: Panicked	눈길 물기: 공황	draft	low	spell
-Eyebite: Sickened	눈길 물기: 메스꺼움	draft	low	condition
-Eyebite: Sickened (condition)	눈길 물기: 메스꺼움 (상태)	draft	medium	condition
+Eyebite: Sickened	눈길 물기: 구역질	draft	low	condition
+Eyebite: Sickened (condition)	눈길 물기: 구역질 (상태)	draft	medium	condition
 Eyes of the Dark	어둠의 눈	draft	low	feature
 Eyes of the Dark (condition)	어둠의 눈 (상태)	draft	low	condition
 Eyes of the Dark: Darkness	어둠의 눈: 어둠	draft	low	feature
@@ -4236,8 +4236,8 @@ Legendary Action	전설적 행동	draft	low	family base (align)
 Legendary Action: Adamantine Reverberation	전설적 행동: 아다만틴 반향	draft	medium	condition
 Legendary Action: Adamantine Reverberation (condition)	전설적 행동: 아다만틴 반향 (상태)	draft	low	condition
 Legendary Action: Beguiling Rebuke	전설적 행동: 현혹의 질책	draft	low	feature
-Legendary Action: Blinding Ambush (condition)	전설적 행동: 실명 매복 (상태)	draft	low	condition
-Legendary Action: Call Consort (condition)	전설적 행동: 반려 소환 (상태)	draft	low	condition
+Legendary Action: Blinding Ambush (condition)	전설적 행동: 눈부신 매복 (상태)	draft	low	condition
+Legendary Action: Call Consort (condition)	전설적 행동: 배우자 소환 (상태)	draft	low	condition
 Legendary Action: Devoted Galvanism (condition)	전설적 행동: 헌신의 전류 (상태)	draft	low	condition
 Legendary Action: Draconic Fury	전설적 행동: 용의 분노	draft	low	spell
 Legendary Action: Draconic Wrath	전설적 행동: 용의 진노	draft	low	condition (Wrath=진노, distinct from Fury=분노)
@@ -4247,11 +4247,11 @@ Legendary Action: Gaze of the Dead	전설적 행동: 망자의 시선	draft	low	
 Legendary Action: Gaze of the Dead (condition)	전설적 행동: 망자의 시선 (상태)	draft	low	condition
 Legendary Action: Gossamer Tomb	전설적 행동: 거미줄 무덤	draft	medium	condition
 Legendary Action: Gossamer Tomb (condition)	전설적 행동: 거미줄 무덤 (상태)	draft	low	condition
-Legendary Action: Heartwrench (condition)	전설적 행동: 심장 쥐어짜기 (상태)	draft	low	condition
-Legendary Action: Hordestrike (condition)	전설적 행동: 무리 강습 (상태)	draft	low	condition
+Legendary Action: Heartwrench (condition)	전설적 행동: 심장 비틀기 (상태)	draft	low	condition
+Legendary Action: Hordestrike (condition)	전설적 행동: 무리의 일격 (상태)	draft	low	condition
 Legendary Action: Leaping Static	전설적 행동: 도약하는 정전기	draft	medium	feature
 Legendary Action: Leaping Static (condition)	전설적 행동: 도약하는 정전기 (상태)	draft	low	condition
-Legendary Action: Ocular Nightmare (condition)	전설적 행동: 눈의 악몽 (상태)	draft	low	condition
+Legendary Action: Ocular Nightmare (condition)	전설적 행동: 눈알 악몽 (상태)	draft	low	condition
 Legendary Action: Psionic Visage (condition)	전설적 행동: 사이오닉 환영 (상태)	draft	low	condition
 Legendary Action: Ptarian Dogma	전설적 행동: 프타리스의 교리	draft	low	feature
 Legendary Action: Sanctuary of Loss (condition)	전설적 행동: 상실의 성역 (상태)	draft	low	condition
@@ -6773,7 +6773,7 @@ Shrouded	장막에 덮임	draft	low	condition
 Shrouded in Shadow	그림자에 덮임	draft	low	feature
 Shrouded Sentence	장막에 덮인 판결	draft	low	condition
 Shuffling the Board	판 뒤섞기	draft	low	background goal
-Sickened	메스꺼움	draft	low	condition
+Sickened	구역질	draft	low	condition
 Sickle of BOOOAL	부우알의 낫	draft	low	item
 Sickles	낫	draft	medium	item
 Sickly	병약함	draft	low	condition

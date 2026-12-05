@@ -42,10 +42,10 @@ UID
 
 - **[눈길 물기: 공황](../spells/level-6/eyebite-panicked.md) (행동 + 6레벨 주문 슬롯)**: 크리처의 마음 깊은 곳에 [공포](fearful.md)를 심는다.
 
-- **[눈길 물기: 메스꺼움](../spells/level-6/eyebite-sickened.md) (행동 + 6레벨 주문 슬롯)**: 크리처의 [명중 굴림](../core-rules/attacks.md)과 [능력 판정](../core-rules/abilities.md)에 [불리점](../core-rules/advantage.md)을 준다.
+- **[눈길 물기: 구역질](../spells/level-6/eyebite-sickened.md) (행동 + 6레벨 주문 슬롯)**: 크리처의 [명중 굴림](../core-rules/attacks.md)과 [능력 판정](../core-rules/abilities.md)에 [불리점](../core-rules/advantage.md)을 준다.
 
 ## 눈길 물기의 출처
 
 - [눈길 물기: 수면](../spells/level-6/eyebite-asleep.md)
 - [눈길 물기: 공황](../spells/level-6/eyebite-panicked.md)
-- [눈길 물기: 메스꺼움](../spells/level-6/eyebite-sickened.md)
+- [눈길 물기: 구역질](../spells/level-6/eyebite-sickened.md)

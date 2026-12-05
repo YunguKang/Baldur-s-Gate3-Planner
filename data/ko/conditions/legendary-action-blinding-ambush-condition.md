@@ -1,7 +1,7 @@
 ---
 id: legendary-action-blinding-ambush-condition
 title_en: 'Legendary Action: Blinding Ambush (condition)'
-title_ko: '전설적 행동: 실명 매복 (상태)'
+title_ko: '전설적 행동: 눈부신 매복 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Legendary_Action:_Blinding_Ambush_(condition)
@@ -24,7 +24,7 @@ uids:
 - Interrupt_SHA_Orthon_BlindingPursuit_Melee
 ---
 
-# 전설적 행동: 실명 매복 (상태) (Legendary Action: Blinding Ambush (condition))
+# 전설적 행동: 눈부신 매복 (상태) (Legendary Action: Blinding Ambush (condition))
 
 이 문서는 [명예 모드](../core-rules/difficulty.md) 전용 콘텐츠를 다룬다.
 

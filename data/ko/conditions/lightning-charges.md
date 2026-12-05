@@ -57,7 +57,7 @@ UID
 
 ## 버그
 
-- 번개 피해를 적용하는 숨겨진 기술적 상태가 적 대상에게 [비전 반향 저주](../features/passive/arcane-echomalefaction.md)와 [콜드브림 한기](../features/passive/coldbrim-chill.md)도 발동시킨다.
+- 번개 피해를 적용하는 숨겨진 기술적 상태가 적 대상에게 [비전 반향 저주](../features/passive/arcane-echomalefaction.md)와 [냉기 챙의 한기](../features/passive/coldbrim-chill.md)도 발동시킨다.
 
 ## 번개 충전의 출처
 

@@ -1,7 +1,7 @@
 ---
 id: legendary-action-hordestrike-condition
 title_en: 'Legendary Action: Hordestrike (condition)'
-title_ko: '전설적 행동: 무리 강습 (상태)'
+title_ko: '전설적 행동: 무리의 일격 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Legendary_Action:_Hordestrike_(condition)
@@ -24,7 +24,7 @@ uids:
 - Interrupt_MOO_Ketheric_GeneralsWrath
 ---
 
-# 전설적 행동: 무리 강습 (상태) (Legendary Action: Hordestrike (condition))
+# 전설적 행동: 무리의 일격 (상태) (Legendary Action: Hordestrike (condition))
 
 이 문서는 [명예 모드](../core-rules/difficulty.md) 전용 콘텐츠를 다룬다.
 
