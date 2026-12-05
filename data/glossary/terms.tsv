@@ -100,11 +100,17 @@ Absolute Power	절대적인 힘	draft	low	action
 Absolute Questioner	절대자 심문관	draft	low	character
 Absolute''s Talisman: Aid	절대자의 부적: 원조	draft	low	spell
 Absolute's Aegis	절대자의 보호	draft	low	spell
+Absolute's Enemy	절대자의 적	draft	low	condition
 Absolute's Protector	절대자의 수호자	draft	low	item
 Absolute's Talisman	절대자의 부적	draft	medium	item
 Absolute's Talisman: Aid	절대자의 부적: 원조	draft	low	spell
 Absolute's Warboard	절대자의 전투판	draft	low	item
 Absorb Elements	원소 흡수	draft	medium	spell
+Absorb Elements: Acid Damage	원소 흡수: 산성 피해	draft	medium	condition
+Absorb Elements: Cold Damage	원소 흡수: 냉기 피해	draft	medium	condition
+Absorb Elements: Fire Damage	원소 흡수: 화염 피해	draft	medium	condition
+Absorb Elements: Lightning Damage	원소 흡수: 번개 피해	draft	medium	condition
+Absorb Elements: Thunder Damage	원소 흡수: 천둥 피해	draft	medium	condition
 Absorb Intellect	지능 흡수	draft	low	feature
 Absorbed Essence	흡수한 정수	draft	low	family base (align)
 Absorbed Essence: Illasera	흡수한 정수: 일라세라	draft	low	condition
@@ -401,6 +407,7 @@ Arnell Hallowleaf	아넬 할로우리프	draft	medium	character
 Arron	아론	draft	medium	character
 Arrow of Aberration Slaying	기괴체 처단의 화살	draft	low	item
 Arrow of Acid	산성 화살	draft	medium	item
+Arrow of Arcane Interference	비전 간섭의 화살	draft	low	item
 Arrow of Darkness	어둠 화살	draft	medium	item
 Arrow of Dragon Slaying	드래곤 처단의 화살	draft	low	item
 Arrow of Elemental Slaying	원소 처단의 화살	draft	low	item
@@ -859,6 +866,7 @@ Bolt of Celestial Light	천상의 빛줄기	draft	low	action
 Bolt of Light	빛줄기	draft	low	action
 Bolts of Doom	파멸의 화살	draft	low	spell
 Bomb	폭탄	draft	low	action
+Bomb (Brilliant Retort)	폭탄 (번뜩이는 레토르트)	draft	low	action
 Bone Chill	뼈 냉기	draft	medium	spell
 Bone Chilled	뼈 냉기에 걸림	draft	low	condition
 Bone-shaking Thunder	뼈를 뒤흔드는 천둥	draft	low	spell
@@ -878,6 +886,7 @@ Book of Dead Gods	죽은 신들의 책	draft	low	item
 Book of Shadows	그림자의 서	draft	low	feature
 Booming Blade	굉음의 칼날	draft	low	spell
 Boon of Servitude	예속의 은혜	draft	low	spell
+Boon of the Unstoppable	저지 불가의 은혜	draft	low	action
 BOOOAL	부우알	draft	low	character
 BOOOAL's Benediction	부우알의 은총	draft	low	feature
 BOOOAL's Blessing	부우알의 축복	draft	low	condition
@@ -1213,6 +1222,7 @@ Circlet of Hunting	사냥의 머리띠	draft	low	item
 Circlet of Psionic Revenge	초능력 복수의 머리띠	draft	low	item
 circus	서커스	draft	medium	location
 Circus of the Last Days	최후의 날 서커스	draft	low	location
+Cirian	시리안	draft	low	character
 Cirrus	시러스	draft	low	character
 Civil Militia	시민 민병대	draft	medium	feature
 class	클래스	draft	high	rule
@@ -2242,6 +2252,7 @@ Emerald Grove	에메랄드 숲	draft	medium	location
 Empathy for the Fallen	쓰러진 이를 향한 공감	draft	low	inspiration
 Emperor	황제	draft	medium	character
 Empowered Evocation	강화된 방출술	draft	low	feature
+Empowered Unarmed Strike	강화된 비무장 타격	draft	low	action
 Enchant Item	아이템 마법 부여	draft	low	spell
 Enchant Weapons	무기 마법 부여	draft	low	feature
 enchanted	마법 부여	draft	low	other
@@ -3251,6 +3262,9 @@ Hellish Armaments	지옥의 무장	draft	low	feature
 Hellish Rebuke	지옥의 질책	draft	medium	spell
 Hellish Resistance	지옥의 저항	draft	medium	feature
 Hellish Sphere	지옥의 구체	draft	low	condition
+Hellish Sphere (aura)	지옥의 구체 (오라)	draft	low	condition
+Hellish Sphere (condition)	지옥의 구체 (상태)	draft	low	condition
+Hellrider Cleric	헬라이더 클레릭	draft	low	creature
 Hellrider Longbow	헬라이더 장궁	draft	low	item
 Hellrider Paladin	헬라이더 팔라딘	draft	low	character
 Hellrider's Pride	헬라이더의 긍지	draft	low	item
@@ -3443,6 +3457,7 @@ Hunter's Mark	사냥꾼의 표식	draft	high	spell
 Hunter's Mark Quarry	사냥꾼의 표식 사냥감	draft	low	condition
 Hunter's Prey	사냥꾼의 먹잇감	draft	low	feature
 Hunting Shortbow	사냥용 단궁	draft	low	item
+Hush You!	조용히 해!	draft	low	action
 Hybrid save DC	혼합 내성 난이도	draft	low	rule
 Hydrangea Wubb	하이드레인지아 웁	draft	low	character
 Hyena	하이에나	draft	high	creature
@@ -3657,6 +3672,7 @@ Invisible Weapon (condition)	투명 무기 (상태)	draft	low	condition
 Invocation	영창	draft	medium	feature
 Invocation of Eternal Debt	영원한 빚의 영창	draft	low	spell
 Invoke Duplicity	분신 소환	draft	low	feature
+Invoke the Black Hand	검은 손 불러내기	draft	low	action
 Invoker of Bhaal	바알의 기원사	draft	low	character
 Invokers of Bhaal	바알의 기원자	draft	low	character
 Invulnerable	무적	draft	low	condition
@@ -3741,6 +3757,7 @@ Kaldani	칼다니	draft	low	character
 Kanon	카논	draft	low	character
 Kansif	칸시프	draft	low	character
 Kar'niss	카르니스	draft	medium	character
+Karabasan's Gift	카라바산의 선물	draft	low	item
 Karabasan's Poison	카라바산의 독	draft	low	item
 Karad	카라드	draft	low	character
 Karlach	카를라크	draft	high	character
@@ -3759,6 +3776,7 @@ Keeper's Fee	관리인의 수수료	draft	low	spell
 Keeping Your Hands Clean	손을 더럽히지 않기	draft	low	inspiration
 Keepsake Ring	유품 반지	draft	low	item
 Kelemvor	켈렘보르	draft	medium	character
+Kelemvor's Kiss Branch	켈렘보르의 입맞춤 가지	draft	low	item
 Keren	케렌	draft	low	character
 Kereska	케레스카	draft	medium	character
 Kereska's Favour	케레스카의 호의	draft	low	spell
@@ -3894,6 +3912,11 @@ Lay on Hands Charges	치유의 손길 충전	draft	low	feature
 Lay on Hands: Cure	치유의 손길: 치료	draft	low	feature
 Lay on Hands: Greater Healing	치유의 손길: 상급 치유	draft	low	feature
 Lay on Hands: Lesser Healing	치유의 손길: 하급 치유	draft	low	feature
+Leadership	지도력	draft	low	condition
+Leadership (tactician)	지도력 (전술가)	draft	low	action
+Leadership Aura	지도력 오라	draft	low	condition
+Leadership Aura (tactician)	지도력 오라 (전술가)	draft	low	condition
+Leafsong	리프송	draft	low	character
 Leap to Your Feet	벌떡 일어서기	draft	low	feature
 Leaping Static	도약하는 정전기	draft	low	feature
 Learn Spell	주문 배우기	draft	low	rule
@@ -3978,6 +4001,7 @@ Lever Handle	레버 손잡이	draft	low	item
 Levitate (Illithid Power)	공중 부양 (일리시드 능력)	draft	medium	feature
 Liam	리암	draft	low	character
 Liberator	해방자	draft	low	inspiration
+Librarian	사서	draft	low	creature
 Librarian Eternal Debtor	사서 영원한 채무자	draft	low	character
 Lich Queen	리치 여왕	draft	medium	character
 Lich-Queen	리치 여왕	draft	medium	character
@@ -4494,6 +4518,7 @@ Moonshield	달 방패	draft	low	condition
 Moonstone	월장석	draft	low	item
 Moonweaver's Prayer	달을 엮는 자의 기도	draft	low	inspiration
 Moradin	모라딘	draft	high	character
+Moral Confinement	도덕적 구속	draft	low	action
 Morally Acceptable Massacre	도덕적으로 용인되는 학살	draft	low	background goal
 Morally Grey	도덕적 회색 지대	draft	low	background goal
 Morbus	모르부스	draft	low	character
@@ -4566,6 +4591,7 @@ Mummy lord	미라 군주	draft	low	creature
 Mummy Rot	미라 부패	draft	low	condition
 Mundane Spectre	평범한 유령	draft	low	creature
 Munish	무니시	draft	low	character
+Murder Hungry	살인에 굶주림	draft	low	feature
 Murder Tribunal	살인 재판소	draft	medium	location
 Murderous Cloud of Daggers	살인적인 단검 구름	draft	low	spell
 Murderous Crow	살인 까마귀	draft	low	creature
@@ -4808,6 +4834,7 @@ Oil of Combustion	연소의 기름	draft	low	item
 Oil of Combustion (condition)	연소의 기름 (상태)	draft	low	condition
 Oil of Diminution	축소의 기름	draft	low	item
 Oil of Freezing	빙결의 기름	draft	low	item
+Oil of Slipperiness	미끄러움의 기름	draft	low	item
 Oily Sup	기름진 한 모금	draft	low	condition
 Okta	옥타	draft	low	character
 Olam	올람	draft	low	character
@@ -4828,6 +4855,7 @@ Omen of Thunder	천둥의 징조	draft	low	condition
 Ominous Bite	불길한 물기	draft	low	feature
 On Black Wings	검은 날개로	draft	low	feature
 On Miss	빗나갈 시	draft	medium	rule
+On Receiving Her Grace	그녀의 은총을 받는 것에 대하여	draft	low	item
 On Save	내성 성공 시	draft	medium	rule
 Once per battle	전투당 1회	draft	medium	rule
 One For The Ages	길이 남을 한 판	draft	low	feature
@@ -4919,9 +4947,15 @@ Pact of the Chain	사슬의 계약	draft	medium	feature
 Pact of the Tome	고서의 계약	draft	medium	feature
 pact slot	계약 슬롯	draft	low	rule
 Pact Weapon	계약 무기	draft	medium	feature
+Pactbound Battleaxe	계약에 묶인 전투 도끼	draft	low	item
 Pactbound Flail	계약에 묶인 도리깨	draft	low	item
+Pactbound Glaive	계약에 묶인 글레이브	draft	low	item
+Pactbound Greatsword	계약에 묶인 대검	draft	low	item
 Pactbound Maul	계약에 묶인 대형 망치	draft	low	item
+Pactbound Rapier	계약에 묶인 레이피어	draft	low	item
 Pactbound Sickle	계약에 묶인 낫	draft	low	item
+Pactbound Trident	계약에 묶인 삼지창	draft	low	item
+Pactbound Warhammer	계약에 묶인 전쟁망치	draft	low	item
 Pactsplitter	계약 분열자	draft	low	character
 Padded Armour	누비 갑옷	draft	medium	item
 Pagnola	파뇰라	draft	low	character
@@ -4943,6 +4977,7 @@ Panoply of Agony	고통의 총집합	draft	low	background goal
 Panther	표범	draft	high	creature
 Paralyse	마비	draft	medium	condition
 Paralysed	마비	draft	medium	condition
+Paralysed (Karabasan's Gift)	마비 (카라바산의 선물)	draft	low	condition
 Paralysing Critical	마비 치명타	draft	low	feature
 Paralysing Ray	마비 광선	draft	low	action
 paralysis	마비	draft	high	condition
@@ -5617,6 +5652,7 @@ Risen Road Toll House	라이즌 로드 통행료 징수소	draft	low	location
 Rite of Profane Ascension	불경한 승천 의식	draft	low	other
 Rites of Loss	상실의 의례	draft	low	inspiration
 ritual	의식	draft	medium	rule
+Ritual Axe	의식 도끼	draft	low	item
 Ritual Caster	의식 시전자	draft	medium	feat
 Ritual Caster: Free Spells	의식 시전자: 무료 주문	draft	low	feature
 Ritual Chant: Bhaal's Power Word Kill	의식 영창: 바알의 권능어: 죽음	draft	low	condition
@@ -6118,8 +6154,12 @@ Shadow Visage (condition)	그림자 형상 (상태)	draft	low	condition
 Shadow Walk	그림자 걷기	draft	low	feature
 Shadow Weave	그림자 위브	draft	high	rule
 Shadow-Blinding	그림자 실명	draft	low	feature
+Shadow-Cursed Flaming Fist	그림자 저주에 걸린 불주먹	draft	low	creature
+Shadow-Cursed Githyanki Warrior	그림자 저주에 걸린 기스양키 전사	draft	low	creature
+Shadow-Cursed Harper	그림자 저주에 걸린 하퍼	draft	low	creature
 Shadow-Cursed Lands	그림자 저주를 받은 땅	draft	medium	location
 Shadow-Cursed Needle Blight	그림자 저주에 걸린 바늘 블라이트	draft	low	creature
+Shadow-Cursed Pilgrim	그림자 저주에 걸린 순례자	draft	low	creature
 Shadow-Cursed Raven	그림자 저주에 걸린 큰까마귀	draft	low	creature
 Shadow-Cursed Shambling Mound	그림자 저주에 걸린 섐블링 마운드	draft	low	creature
 Shadow-Cursed Undead	그림자 저주에 걸린 언데드	draft	low	condition
@@ -6127,6 +6167,7 @@ Shadow-Cursed Undead (condition)	그림자 저주에 걸린 언데드 (상태)	d
 Shadow-Cursed Vine Blight	그림자 저주에 걸린 덩굴 블라이트	draft	low	creature
 Shadow-Cursed Vines	그림자 저주에 걸린 덩굴	draft	low	other
 Shadow-Cursed Vines (condition)	그림자 저주에 걸린 덩굴 (상태)	draft	low	condition
+Shadow-Cursed Zealot	그림자 저주에 걸린 광신도	draft	low	creature
 Shadow-Whiskers	그림자 수염	draft	low	character
 Shadowblend	그림자 융화	draft	low	feature
 Shadowdark Ale	섀도다크 에일	draft	low	item
@@ -6540,7 +6581,9 @@ Spikes	가시	draft	low	rule
 Spill the blood	피를 흘려라	draft	low	quest
 Spindleweb Fanatic	방추거미줄 광신도	draft	low	creature
 Spindleweb Fanaticism	방추거미줄 광신	draft	low	condition
+Spindleweb Fanaticism (Tactician)	방추거미줄 광신 (전술가)	draft	low	condition
 Spindleweb Sanctuary	방추거미줄 성역	draft	low	spell
+Spindleweb Skepticism	방추거미줄 회의	draft	low	condition
 Spirit Guardians	영혼 수호자	draft	medium	spell
 Spirit Guardians (condition)	영혼 수호자 (상태)	draft	medium	condition
 Spirit Guardians (disambiguation)	영혼 수호자 (동음이의)	draft	medium	spell
@@ -6807,6 +6850,7 @@ Sunlight Sensitivity	햇빛 민감성	draft	medium	feature
 Sunlight Weakness	햇빛 약점	draft	low	feature
 Sunlit Wetlands	햇빛 드는 습지	draft	low	location
 Sunwalker's Gift	태양을 걷는 자의 선물	draft	low	feature
+Superheated	과열	draft	low	condition
 Superior Darkvision	상급 암시야	draft	medium	feature
 Superior Elixir of Arcane Cultivation	고급 비전 수련의 영약	draft	low	item
 Superior Elixir of Arcane Cultivation (condition)	고급 비전 수련의 영약 (상태)	draft	low	condition
@@ -7357,6 +7401,7 @@ Unlock the Ancient Tome	고대의 책 해독	draft	low	quest
 Unlucky Thief's Gloves	불운한 도둑의 장갑	draft	low	item
 Unmasking the Truth	진실의 가면을 벗기다	draft	low	inspiration
 Unmovable	부동	draft	low	condition
+Unnatural Blot	부자연스러운 얼룩	draft	low	creature
 Unnerved	불안함	draft	low	condition
 Unpetrification Ray	석화 해제 광선	draft	low	action
 Unrelenting Ferocity	끈질긴 흉포함	draft	low	feature
@@ -7367,6 +7412,7 @@ Unshackling Strike	속박 해제 일격	draft	low	feature
 UnsheathInstrument	UnsheathInstrument	draft	high	rule
 Unstable Backlash	불안정한 역류	draft	low	feature
 Unstable Blood	불안정한 피	draft	low	condition
+Unstoppable	저지 불가	draft	low	condition
 Untenable Secret	감당할 수 없는 비밀	draft	low	spell
 Until long rest	긴 휴식 전까지	draft	medium	table phrase
 Until short rest	짧은 휴식 전까지	draft	medium	table phrase
