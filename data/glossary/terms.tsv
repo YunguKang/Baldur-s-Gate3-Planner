@@ -2246,6 +2246,7 @@ Ether	에테르	draft	medium	item
 Ether-Essence Slumber	에테르 정수의 잠	draft	low	condition
 Ethereal	에테르체	draft	low	condition
 Ethereal Escape	에테르 탈출	draft	low	condition
+Ethereal Jaunt	에테르체 도약	draft	low	feature
 Ethereal Plane	에테르 차원	draft	low	location
 Ettercap	에터캡	draft	medium	creature
 ettercaps	에터캡	draft	low	creature
@@ -4239,6 +4240,7 @@ Mind-Archive Interface	정신 기록 보관소 인터페이스	draft	low	item
 Mind-Claw of Tu'narath	투나라스의 정신 발톱	draft	low	feature
 Mind-Claws Available	정신 발톱 사용 가능	draft	low	condition
 Mindbroken	정신 붕괴	draft	low	condition
+Mindfire	정신 발화	draft	low	condition
 Mindless Rage	무아지경의 격노	draft	low	feature
 Mindsteal Link	정신 강탈 연결	draft	low	feature
 Mindstruck	정신 타격	draft	low	condition
@@ -5744,6 +5746,7 @@ Seething Fury	끓어오르는 분노	draft	low	condition
 Seismic Strike	지진 타격	draft	low	spell
 Seize Soul	영혼 강탈	draft	low	action
 Seized By Planar Binding	이계 속박에 붙잡힘	draft	low	condition
+Seizure	발작	draft	low	condition
 Seldarine	셀다린	draft	medium	race
 Seldarine Drow	셀다린 드로우	draft	medium	race
 Self	자신	draft	medium	rule
