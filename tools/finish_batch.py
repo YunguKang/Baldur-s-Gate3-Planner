@@ -74,6 +74,7 @@ def main(argv: list[str]) -> int:
         print("no Korean pages found for this batch")
         return 1
     print(run("tools/termfix.py", "links", "--apply", *targets).splitlines()[-1])
+    print(run("tools/propnames.py", "--apply", *targets).splitlines()[-1])
     if staged:
         print(run("tools/promote.py", *staged).splitlines()[-1])
     final = [str(KO / r) for r in rels if (KO / r).exists()]
