@@ -1080,6 +1080,7 @@ Bottoms Up	원샷	draft	low	achievement
 Boulder Trap	바위 함정	draft	low	item
 bound	결속	draft	low	feature
 Bound Weapon	결속된 무기	draft	low	condition
+bounded accuracy	제한된 정확도	draft	low	rule
 Bounty Hunter	현상금 사냥꾼	draft	medium	feature; ranger favoured enemy
 Bout of Storms	폭풍의 발작	draft	low	feature
 Bow of the Banshee	밴시의 활	draft	low	item
@@ -1902,6 +1903,7 @@ damage die	피해 주사위	draft	medium	rule
 damage instance	피해 인스턴스	draft	low	rule; wiki term
 Damage mechanics	피해 메커니즘	draft	low	rule
 damage rider	피해 라이더	draft	low	rule; wiki term (DR)
+damage rider source	피해 라이더 원천	draft	low	rule
 damage riders	피해 라이더	draft	high	rule
 damage roll	피해 굴림	draft	high	rule
 damage source	피해 원천	draft	low	rule; wiki term (DS)
@@ -2459,6 +2461,7 @@ Drybeldiyx	드라이벨딕스	draft	low	character
 Dual Wielder	쌍수 전문가	draft	low	feature
 Dual Wielder: Bonus Armour Class	쌍수 전문가: 방어력 보너스	draft	low	feature
 dual wielding	쌍수 무기 사용	draft	low	rule
+dual-wielding	쌍수 무기 사용	draft	low	rule
 Duddamoor	더더무어	draft	low	character
 Duel: Murder's Chosen	결투: 살인의 선택받은 자	draft	low	condition
 Duelist's Prerogative	결투가의 특권	draft	low	item
@@ -2507,6 +2510,7 @@ Eagle	독수리	draft	high	feature
 Eagle Heart	독수리의 심장	draft	medium	feature
 Eagle's Splendour	독수리의 위엄	draft	medium	spell
 Early Access	얼리 액세스	draft	medium	other
+Earspoon	이어스푼	draft	low	character
 Earth Elemental	대지 정령	draft	low	creature
 Earth Myrmidon	대지 미르미돈	draft	medium	creature
 Earthen Siphon	대지의 흡수	draft	low	condition
@@ -2659,6 +2663,7 @@ elixirs	영약	draft	high	item
 Elk	엘크	draft	high	feature
 Elk Heart	엘크의 심장	draft	medium	feature
 Ellice	엘리스	draft	low	character
+Elliot	엘리엇	draft	low	character
 Ellswort	엘스워트	draft	low	character
 Ellyka	엘리카	draft	low	character
 Elminster	엘민스터	draft	high	character
@@ -2681,6 +2686,7 @@ Empowered Evocation	강화된 방출술	draft	low	feature
 Empowered Spell	증폭 주문	draft	low	feature
 Empowered Unarmed Strike	강화된 비무장 타격	draft	low	action
 Enable Contexts	활성화 컨텍스트	draft	low	rule
+Enabled context	활성화 컨텍스트	draft	low	rule
 Enchant Item	아이템 마법 부여	draft	low	spell
 Enchant Weapons	무기 마법 부여	draft	low	feature
 enchanted	마법 부여	draft	low	other
@@ -3279,6 +3285,7 @@ Frightened Ox	공포에 질린 황소	draft	low	character
 Frightened status group	공포 상태 그룹	draft	medium	rule
 Frightful Presence	무시무시한 존재감	draft	low	feature
 Frigid Blade	혹한의 칼날	draft	low	action
+Friol	프리올	draft	low	character
 Frog	개구리	draft	medium	creature
 From Head to Toe	머리부터 발끝까지	draft	low	feature
 From One Hero to Another	영웅이 영웅에게	draft	low	inspiration
@@ -3367,6 +3374,7 @@ Gauntlet of Shar	샤의 시련장	draft	medium	location
 Gauntlet of the Tyrant	폭군의 건틀릿	draft	low	item
 Gauntlet Yeva	건틀릿 예바	draft	low	character
 Gauntlets of Hill Giant Strength	언덕 거인의 힘 건틀릿	draft	low	item
+Gauntlets of the Warmaster	전쟁대가의 건틀릿	draft	low	item
 Gavv	가브	draft	low	character
 Gaze of the Dead	망자의 시선	draft	low	feature
 Gazz	가즈	draft	low	character
@@ -3376,6 +3384,7 @@ Gemless Ring	보석 없는 반지	draft	low	item
 Generic	일반	draft	low	other; generic
 Gentle Repose	온화한 안식	draft	low	spell
 Geraldus	제랄두스	draft	low	character
+Gergerann	게르게란	draft	low	character
 Gerringothe	게링고스	draft	low	character
 Gerringothe Thorm	게링고스 쏜	draft	low	character
 Get Gortash's Netherstone	고타쉬의 네더스톤 획득	draft	low	quest
@@ -5758,6 +5767,7 @@ Odd Entourage	기묘한 수행단	draft	low	feature
 Odd Looking Bones	이상하게 생긴 뼈	draft	low	item
 Off Balance	균형 상실	draft	low	condition
 Off Balance (Gargantuan Cleave)	균형 상실 (초대형 가르기)	draft	low	condition
+off hand	보조 무기 손	draft	low	rule
 off-hand	보조 손	draft	medium	other
 Off-Hand Attack (Melee)	보조 손 공격 (근접)	draft	medium	rule
 Off-Hand Attack (Ranged)	보조 손 공격 (원거리)	draft	medium	rule
@@ -5793,6 +5803,7 @@ Oliver	올리버	draft	medium	character
 Olodan	올로단	draft	low	character
 Omeluum	오멜룸	draft	medium	character
 Omeluum's	오멜룸의	draft	medium	character
+Omen	징조	draft	low	condition
 Omen of Acid	산성의 징조	draft	low	condition
 Omen of Cold	냉기의 징조	draft	low	condition
 Omen of Fire	화염의 징조	draft	low	condition
@@ -6273,6 +6284,7 @@ Profane Womb	불경한 자궁	draft	low	condition
 Profane Womb-Bound	불경한 자궁에 속박됨	draft	low	condition
 proficiency	숙련	draft	high	rule
 proficiency bonus	숙련 보너스	draft	high	rule
+Proficiency Modifier	숙련 수정치	draft	low	rule
 Proficient	숙련	draft	medium	rule
 Profoundly Intoxicated	만취	draft	low	condition
 Project Gustav	프로젝트 구스타프	draft	low	rule
@@ -6521,6 +6533,7 @@ Raven Familiar	큰까마귀 패밀리어	draft	medium	creature
 Raven Gloves	큰까마귀 장갑	draft	low	item
 Raven Queen	레이븐 퀸	draft	medium	character
 Raven Sight	큰까마귀의 시야	draft	low	feature
+Ravengard's Scourger	레이븐가드의 징벌자	draft	low	item
 Ray of Enfeeblement	쇠약 광선	draft	medium	spell
 Ray of Fear	공포 광선	draft	low	spell
 Ray of Frost	서리 광선	draft	medium	spell
@@ -6757,6 +6770,7 @@ Ring of Twilight	황혼의 반지	draft	low	item
 Ringless Gem	반지 없는 보석	draft	low	item
 Rion	리온	draft	low	character
 Riposte	반격	draft	medium	feature
+Rippling Force Mail	물결치는 역장 갑옷	draft	low	item
 Risen Road	라이즌 로드	draft	low	location
 Risen Road Toll House	라이즌 로드 통행료 징수소	draft	low	location
 Rite of Profane Ascension	불경한 승천 의식	draft	low	other
@@ -7655,7 +7669,9 @@ Smouldering Touch	그을리는 접촉	draft	low	feature
 Smuggler's Ring	밀수꾼의 반지	draft	low	item
 Smythin	스마이딘	draft	low	character
 Snake Whisperer	뱀을 달래는 자	draft	low	inspiration
+Snapbone	스냅본	draft	low	character
 Sneak Attack	암습	draft	medium	feature
+Sneak Attack (Critical Hit)	암습 (치명타)	draft	medium	feature
 Sneak Attack (Melee)	암습 (근접)	draft	medium	feature
 Sneak Attack (Ranged)	암습 (원거리)	draft	medium	feature
 Sneak Cones	잠행 원뿔	draft	low	rule
@@ -9159,6 +9175,7 @@ Wild Magic effect	야생 마법 효과	draft	medium	feature
 Wild Magic Sorcerer	야생 마법 소서러	draft	medium	class
 Wild Magic Surge	야생 마법 격동	draft	low	feature
 Wild Magic Table	야생 마법 표	draft	low	rule
+Wild Magic table (sorcerer)	야생 마법 표 (소서러)	draft	low	feature
 Wild Magic: Action Surge	야생 마법: 행동 연쇄	draft	medium	condition/feature
 Wild Magic: Blur	야생 마법: 흐려짐	draft	medium	feature
 Wild Magic: Bolt of Light	야생 마법: 빛줄기	draft	medium	feature
@@ -9404,10 +9421,13 @@ Zevlor's	제블로어의	draft	medium	character
 Zgorrellik	즈고렐릭	draft	low	character
 Zhalk	잘크	draft	medium	character
 Zhendila	젠딜라	draft	low	character
+Zhent Elf	젠트 엘프	draft	low	character
+Zhent Half-Elven	젠트 하프엘프	draft	low	character
 Zhentarim	젠타림	draft	high	other
 Zhentarim Basement	젠타림 지하실	draft	low	location
 Zhentarim Hideout	젠타림 은신처	draft	medium	location
 Zhentarim Shipping Crate	젠타림 운송 상자	draft	low	item
+Zhentmodeus	젠트모데우스	draft	low	character
 Zina	지나	draft	low	character
 Zira	지라	draft	low	character
 Zlorb	즐로브	draft	low	character
