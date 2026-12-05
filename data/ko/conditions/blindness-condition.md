@@ -24,7 +24,7 @@ uids:
 
 # 실명 (상태) (Blindness (condition))
 
-> [실명](blinded.md)과 혼동하지 말 것
+> 주문 효과인 이 상태를 일반 상태 이상 [실명](blinded.md)(Blinded)과 혼동하지 말 것
 
 **실명**
 
