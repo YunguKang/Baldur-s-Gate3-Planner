@@ -74,7 +74,7 @@ UID
 - [물기 (검치호)](../features/actions/bite-sabre-toothed-tiger.md)
 - [멧돼지 돌진](../features/actions/boar-charge.md)
 - [잔혹한 도약](../features/actions/brutal-leap.md)
-- [돌진 (딥 로데)](../features/actions/charge-deep-rothe.md)
+- [돌진 (딥 로테)](../features/actions/charge-deep-rothe.md)
 - [돌진 (미노타우로스)](../features/actions/charge-minotaur.md)
 - [짓누르는 비행](../features/actions/crushing-flight.md)
 - [치명적인 도약](../features/actions/deadly-leap.md)

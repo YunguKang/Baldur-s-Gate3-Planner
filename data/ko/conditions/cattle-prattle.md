@@ -41,7 +41,7 @@ UID
 
 [상태 그룹](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md)
 
-## 크리처: 딥 로데
+## 크리처: 딥 로테
 
 | [근력](../core-rules/abilities/strength.md) **18** (+4) | [민첩](../core-rules/abilities/dexterity.md) **10** | [건강](../core-rules/abilities/constitution.md) **14** (+2) |
 |---|---|---|

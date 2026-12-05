@@ -64,7 +64,7 @@ wiki_categories:
 | [조이기](../../features/actions/constrict.md) | 행동 | 행동턴마다 | 14 m (47 ft) | [근력](../../core-rules/abilities/strength.md) [내성 굴림](../../core-rules/saving-throws.md) | 2d6 + 4 [타격](../../core-rules/damage-types/bludgeoning.md)+ 1d4 [사령](../../core-rules/damage-types/necrotic.md)적용: [조여짐](../../conditions/constricted.md) 및 [조이는 중](../../conditions/constricting.md) |
 | [광기의 왕관](../level-2/crown-of-madness.md) | 2레벨 주문 | 행동 + 2레벨 주문 슬롯 | 18 m (60 ft) | [지혜](../../core-rules/abilities/wisdom.md) [내성 굴림](../../core-rules/saving-throws.md) | 적용: [광기의 왕관](../../conditions/crown-of-madness-condition.md) |
 | [성전사의 망토](../level-3/crusaders-mantle.md) | 3레벨 주문 | 행동 + 3레벨 주문 슬롯 | 자신9 m (30 ft) (반경) | - | 1d4 [광휘](../../core-rules/damage-types/radiant.md) (무기 공격마다)적용: [성전사의 망토 오라](../../conditions/crusaders-mantle-aura.md) |
-| [춤추는 빛 (딥 로데)](../../features/actions/dancing-lights-deep-rothe.md) | 행동 | 추가 행동 | 18 m (60 ft)9 m (30 ft) (반경) | - | 적용: [춤추는 빛](../../conditions/dancing-lights-condition.md) |
+| [춤추는 빛 (딥 로테)](../../features/actions/dancing-lights-deep-rothe.md) | 행동 | 추가 행동 | 18 m (60 ft)9 m (30 ft) (반경) | - | 적용: [춤추는 빛](../../conditions/dancing-lights-condition.md) |
 | [춤추는 빛](../level-0/dancing-lights.md) | 소마법 | 행동 | 18 m (60 ft)9 m (30 ft) (반경) | - |  |
 | [어둠](../level-2/darkness.md) | 2레벨 주문 | 행동 + 2레벨 주문 슬롯 | 18 m (60 ft) | - |  |
 | [눈부신 광선](../../features/actions/dazzling-ray.md) | 무기 행동 | 행동[짧은 휴식](../../core-rules/resting.md) | 18 m (60 ft) (직선) | [민첩](../../core-rules/abilities/dexterity.md) [내성 굴림](../../core-rules/saving-throws.md) | 2d10 [광휘](../../core-rules/damage-types/radiant.md)적용: [실명](../../conditions/blinded-sunbeam.md) 및 [눈부신 광선](../../conditions/dazzling-ray-condition.md) |

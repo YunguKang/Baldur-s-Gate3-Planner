@@ -75,7 +75,7 @@ uids:
 | 야생 변신: 멧돼지 | • 멧돼지로 야생 변신함 |
 | [야생 변신: 고양이](wild-shape-cat-condition.md) | • 고양이로 야생 변신함 |
 | [야생 변신: 동굴곰](wild-shape-cave-bear-condition.md) | • 동굴곰으로 야생 변신함 |
-| [야생 변신: 딥 로데](wild-shape-deep-rothe-condition.md) | • 딥 로데로 야생 변신함 |
+| [야생 변신: 딥 로테](wild-shape-deep-rothe-condition.md) | • 딥 로테로 야생 변신함 |
 | [야생 변신: 딜로포사우루스](wild-shape-dilophosaurus-condition.md) | • 딜로포사우루스로 야생 변신함 |
 | [야생 변신: 다이어 레이븐](wild-shape-dire-raven-condition.md) | • 다이어 레이븐으로 야생 변신함 |
 | [야생 변신: 다이어 울프](wild-shape-dire-wolf-condition.md) | • 다이어 울프로 야생 변신함 |

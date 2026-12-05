@@ -1,7 +1,7 @@
 ---
 id: wild-shape-deep-rothe-condition
 title_en: 'Wild Shape: Deep Rothé (condition)'
-title_ko: '야생 변신: 딥 로데 (상태)'
+title_ko: '야생 변신: 딥 로테 (상태)'
 translation: {status: draft, translator: fable, glossary: 0.5-draft}
 section: conditions
 source_url: https://bg3.wiki/wiki/Wild_Shape:_Deep_Rothé_(condition)
@@ -23,11 +23,11 @@ uids:
 - WILDSHAPE
 ---
 
-# 야생 변신: 딥 로데 (상태) (Wild Shape: Deep Rothé (condition))
+# 야생 변신: 딥 로테 (상태) (Wild Shape: Deep Rothé (condition))
 
-**야생 변신: 딥 로데**
+**야생 변신: 딥 로테**
 
-- 딥 로데로 야생 변신함
+- 딥 로테로 야생 변신함
 
 [변이](technical/polymorphed-status-group.md)
 
@@ -37,7 +37,7 @@ uids:
 
 [상태 그룹](../core-rules/status-groups.md): [SG_Polymorph](https://bg3.wiki/wiki/SG_Polymorph), [SG_Polymorph_BeastShape](https://bg3.wiki/wiki/SG_Polymorph_BeastShape), [SG_DropForNonMutingDialog](technical/sg-dropfornonmutingdialog.md), [SG_RemoveOnRespec](technical/sg-removeonrespec.md)
 
-## 크리처: 딥 로데
+## 크리처: 딥 로테
 
 | [근력](../core-rules/abilities/strength.md) **18** (+4) | [민첩](../core-rules/abilities/dexterity.md) **10** | [건강](../core-rules/abilities/constitution.md) **14** (+2) |
 |---|---|---|
@@ -55,9 +55,9 @@ uids:
 
 - **[달빛 치유](../features/actions/lunar-mend.md) (추가 행동 + 1레벨 주문 슬롯)**: 야생 변신 중에 [주문 슬롯](../spells/spells.md)을 소모해 [생명력](../core-rules/hit-points.md)을 회복한다. 주문 슬롯 레벨당 [생명력](../core-rules/hit-points.md) 1d8을 회복한다.
 
-## 야생 변신: 딥 로데의 출처
+## 야생 변신: 딥 로테의 출처
 
-- [야생 변신: 딥 로데](../features/actions/wild-shape-deep-rothe.md)
+- [야생 변신: 딥 로테](../features/actions/wild-shape-deep-rothe.md)
 
 ## 중첩 ID가 같은 상태
 
@@ -82,7 +82,7 @@ uids:
 | [야생 변신: 멧돼지](wild-shape-boar-condition.md) | • 멧돼지로 야생 변신함 |
 | [야생 변신: 고양이](wild-shape-cat-condition.md) | • 고양이로 야생 변신함 |
 | [야생 변신: 동굴곰](wild-shape-cave-bear-condition.md) | • 동굴곰으로 야생 변신함 |
-| 야생 변신: 딥 로데 | • 딥 로데로 야생 변신함 |
+| 야생 변신: 딥 로테 | • 딥 로테로 야생 변신함 |
 | [야생 변신: 딜로포사우루스](wild-shape-dilophosaurus-condition.md) | • 딜로포사우루스로 야생 변신함 |
 | [야생 변신: 다이어 레이븐](wild-shape-dire-raven-condition.md) | • 다이어 레이븐으로 야생 변신함 |
 | [야생 변신: 다이어 울프](wild-shape-dire-wolf-condition.md) | • 다이어 울프로 야생 변신함 |

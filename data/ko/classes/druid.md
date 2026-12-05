@@ -179,7 +179,7 @@ wiki_categories:
 
 - **[야생 변신 향상](https://bg3.wiki/wiki/Wild_Shape#Wild_Shape_Improvement)**: 야생 변신 공격 피해가 증가한다.
 
-- **[야생 변신: 딥 로데](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9) (행동 + 야생 변신 충전)**: [춤추는 빛 (딥 로테)](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9))를 시전하고 적에게 [돌진](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9))하는 [딥 로데](https://bg3.wiki/wiki/Deep_Roth%C3%A9)의 모습을 취한다. 딥 로테의 시작 [생명력](../core-rules/hit-points.md)은 23이며 드루이드 두 레벨마다 증가한다.
+- **[야생 변신: 딥 로테](https://bg3.wiki/wiki/Wild_Shape:_Deep_Roth%C3%A9) (행동 + 야생 변신 충전)**: [춤추는 빛 (딥 로테)](https://bg3.wiki/wiki/Dancing_Lights_(Deep_Roth%C3%A9))를 시전하고 적에게 [돌진](https://bg3.wiki/wiki/Charge_(Deep_Roth%C3%A9))하는 [딥 로테](https://bg3.wiki/wiki/Deep_Roth%C3%A9)의 모습을 취한다. 딥 로테의 시작 [생명력](../core-rules/hit-points.md)은 23이며 드루이드 두 레벨마다 증가한다.
 
 - **주문 시전**: 2레벨 주문 슬롯 해금: 3 2레벨 주문 슬롯 한 개를 추가로 얻는다. 습득한 소마법: 3 [드루이드 주문 목록](https://bg3.wiki/wiki/List_of_Druid_spells)에서 소마법 1개를 추가로 고른다.
 

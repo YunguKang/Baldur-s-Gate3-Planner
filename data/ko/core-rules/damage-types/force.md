@@ -66,7 +66,7 @@ NPC만 사용할 수 있는 행동, 주문 및 기타 특성은 나열하지 않
 - [폭발 (연막가루 통)](https://bg3.wiki/wiki/Explosion_(Smokepowder_Barrel))
 - [폭발 (연막가루 가방)](https://bg3.wiki/wiki/Explosion_(Smokepowder_Satchel))
 - [악마의 화염 폭발](https://bg3.wiki/wiki/Fiendish_Flameblast)
-- [들이받기 (딥 로데)](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9))
+- [들이받기 (딥 로테)](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9))
 - [로로아칸의 화염 폭풍](https://bg3.wiki/wiki/Lorroakan's_Firestorm)
 - [노틸로이드 공습](https://bg3.wiki/wiki/Nautiloid_Airstrike)
 - [성운 블랙홀](https://bg3.wiki/wiki/Nebulous_Black_Hole)

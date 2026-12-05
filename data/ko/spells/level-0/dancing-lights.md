@@ -63,7 +63,7 @@ CannotTargetItems, [HasHighGroundRangeExtension](https://bg3.wiki/wiki/HasHighGr
 
 - 클래스 레벨 1: [바드](../../classes/bard.md), [소서러](../../classes/sorcerer.md), [위저드](../../classes/wizard.md)
 - 클래스 레벨 3: [비술 기사](../../classes/subclasses/eldritch-knight.md), [비전 괴도](../../classes/subclasses/arcane-trickster.md)
-- 클래스 레벨 5: [드루이드](../../classes/druid.md) ([야생 변신: 딥 로데](../../features/actions/wild-shape-deep-rothe.md)를 통해)
+- 클래스 레벨 5: [드루이드](../../classes/druid.md) ([야생 변신: 딥 로테](../../features/actions/wild-shape-deep-rothe.md)를 통해)
 
 종족:
 
