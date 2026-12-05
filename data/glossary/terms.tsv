@@ -329,6 +329,7 @@ Arcane Archer	비전 궁수	draft	medium	class
 Arcane Archer Lore	비전 궁수의 지식	draft	low	feature
 Arcane Arrow	비전 화살	draft	low	feature
 Arcane Arrows	비전 화살	draft	low	feature
+Arcane Barrier	비전 장벽	draft	low	object
 Arcane Battery	비전 축전지	draft	low	feature
 Arcane Cannon	비전 대포	draft	medium	item
 Arcane Charge	비전 충전	draft	low	condition
@@ -1449,6 +1450,7 @@ Cost	비용	draft	high	rule
 Cost on hit	명중 시 비용	draft	medium	rule
 Counsellor Florrick	플로릭 고문	draft	medium	character
 Countercharm	대항 매혹	draft	low	feature
+Countercharm (creature)	대항 매혹 (크리처)	draft	low	creature
 Countercharm Aura	대항 매혹 오라	draft	medium	condition
 Countermeasure	대응책	draft	low	character
 Counterspell	주문 반격	draft	medium	spell
@@ -2177,6 +2179,7 @@ Elixir of Gnomish Ingenuity	노움의 독창성 영약	draft	low	item
 Elixir of Guileful Movement	교활한 이동의 영약	draft	low	item
 Elixir of Half-Elven Healing	하프엘프의 치유 영약	draft	low	item
 Elixir of Halfling Luck	하플링의 행운 영약	draft	low	item
+Elixir of Health	건강의 영약	draft	medium	item
 Elixir of Heroism	영웅심의 영약	draft	low	item
 Elixir of Hill Giant Strength	언덕 거인의 힘 영약	draft	medium	item
 Elixir of Human Versatility	인간의 다재다능 영약	draft	low	item
@@ -2767,7 +2770,10 @@ Gargoyle's Countenance	가고일의 용모	draft	low	spell
 Garl Glittergold	갈 글리터골드	draft	medium	character
 Garmor	가모르	draft	low	character
 Garrigan	개리건	draft	low	character
+Garrotte	교살	draft	low	feature
 Garrotte (Meazel)	교살 (미젤)	draft	low	feature
+Garrotte (Meazel, tactician)	교살 (미젤, 전술가)	draft	low	feature
+Garrotte (Sorn Orlith)	교살 (소른 올리스)	draft	low	feature
 Garrotted	목 졸림	draft	low	condition
 Garrotted: Restrained	목 졸림: 포박	draft	low	condition
 Gas Pit	가스 구덩이	draft	low	item
@@ -3090,10 +3096,12 @@ Handaxe	손도끼	draft	high	item
 Handaxes	손도끼	draft	medium	item
 Handmaiden's Mace	시녀의 철퇴	draft	low	item
 Hands Off, Petal	손 떼, 꽃잎아	draft	low	condition
+Hands off, Petal (2)	손 떼, 꽃잎아 (2)	draft	low	condition
 Handwear	손 장비	draft	medium	item
 Hapdim	합딤	draft	low	character
 Happy	해피	draft	low	character
 Happy Hoarson	행복한 호어슨	draft	low	character
+Har'rak	하라크	draft	medium	character
 Harm	위해	draft	low	spell
 Harm (condition)	위해 (상태)	draft	medium	condition
 Harmonic Dueller	조화로운 결투가	draft	low	feature
@@ -3612,6 +3620,7 @@ Invoker of Bhaal	바알의 기원사	draft	low	character
 Invokers of Bhaal	바알의 기원자	draft	low	character
 Invulnerable	무적	draft	low	condition
 Invulnerable (Globe of Invulnerability)	무적 (무적의 구체)	draft	medium	condition
+Invulnerable (Ketheric Thorm)	무적 (케더릭 쏜)	draft	low	condition
 Iogar	이오가	draft	low	character
 Irenicus	이레니쿠스	draft	medium	character
 Iron Consul Mian	강철 집정관 미안	draft	low	character
@@ -4124,6 +4133,8 @@ Magic Allergy: Ice Bloom	마법 알레르기: 얼음 개화	draft	low	spell
 Magic Allergy: Panther Polymorph	마법 알레르기: 표범 변이	draft	low	condition
 Magic Arrow	마법 화살	draft	low	feature
 Magic Awareness	마법 감지	draft	low	feature
+Magic Awareness (condition)	마법 감지 (상태)	draft	low	condition
+Magic Awareness Aura	마법 감지 오라	draft	low	condition
 Magic Initiate	마법 입문자	draft	low	feature
 Magic Initiate: Bard	마법 입문자: 바드	draft	medium	feature
 Magic Initiate: Cleric	마법 입문자: 클레릭	draft	high	feature
@@ -4938,6 +4949,12 @@ Perception	포착	draft	medium	skill; 감지 표기 가능성
 Perfect Cut	완벽한 분배	draft	low	feature
 Perfect Sentry	완벽한 보초	draft	low	feature
 Perform	공연	draft	low	feature; action
+Perform 'Bard Dance'	공연 '바드 춤'	draft	low	feature
+Perform 'Of Divinity and Sin'	공연 '신성과 죄에 대하여'	draft	low	feature
+Perform 'Old Time Battles'	공연 '옛 시절의 전투'	draft	low	feature
+Perform 'Sing for Me'	공연 '나를 위해 노래해 줘'	draft	low	feature
+Perform 'The Power'	공연 '힘'	draft	low	feature
+Perform 'The Queen's High Seas'	공연 '여왕의 드넓은 바다'	draft	low	feature
 Performance	공연	draft	medium	skill
 Performer	공연가	draft	low	feature; 재주
 Performing	공연 중	draft	low	condition; performing
@@ -4961,6 +4978,7 @@ Perturbing Visage	불안한 형상	draft	low	feature
 Petras	페트라스	draft	medium	character
 Petrification	석화	draft	medium	condition
 Petrified	석화	draft	medium	condition
+Petrified (condition)	석화 (상태)	draft	medium	condition
 Petrified (status group)	석화 (상태 그룹)	draft	medium	rule
 Petrified Battlefield	석화된 전장	draft	low	location
 Phalar Aluve	팔라 알루브	draft	low	item
@@ -5017,6 +5035,7 @@ Plant Growth	식물 성장	draft	medium	spell
 Plant Growth (condition)	식물 성장 (상태)	draft	medium	condition
 Plant Growth Surface	식물 성장 지면 효과	draft	low	rule
 Plate Armour	판금 갑옷	draft	medium	item
+Play the Spider's Lyre	거미의 리라 연주	draft	low	feature
 Playable races	플레이 가능 종족	draft	medium	rule
 player character	플레이어 캐릭터	draft	high	rule
 Player's Handbook	플레이어 핸드북	draft	medium	rule
@@ -5348,6 +5367,8 @@ Reach from Beyond	저 너머의 손길	draft	low	spell
 reaction	반응	draft	high	rule
 Reactions	반응	draft	high	rule
 Read Thoughts	생각 읽기	draft	low	feature
+Ready to Parry	받아넘기기 준비	draft	low	condition
+Ready to Parry (supreme)	받아넘기기 준비 (최상급)	draft	low	condition
 real-time mode	실시간 모드	draft	medium	rule
 Realities of War	전쟁의 현실	draft	low	feature
 Really Warm Hug	정말 따뜻한 포옹	draft	low	feature
@@ -7152,6 +7173,7 @@ Tripwires	인계철선	draft	low	other
 Triune Netherstone	삼위일체 네더스톤	draft	low	item
 Troubadour's Wonder	음유시인의 경이	draft	low	feature
 True Exorcism	진정한 퇴마	draft	low	inspiration
+True Hero of Baldur's Gate	발더스 게이트의 진정한 영웅	draft	low	creature
 True Love's Caress	진정한 사랑의 손길	draft	medium	item
 True Love's Embrace	진정한 사랑의 포옹	draft	medium	item
 True Polymorph	완전 변이	draft	low	spell
@@ -7696,6 +7718,7 @@ Worg Fang	워그 송곳니	draft	medium	item
 Worg Pens	워그 우리	draft	low	location
 worgs	워그	draft	medium	other; creature
 World perception	세계 포착	draft	low	rule
+Worn Out	기진맥진	draft	low	condition
 Wound Closure	상처 봉합	draft	low	condition
 Wounded Bird	다친 새	draft	low	character
 Wounding Ray	상처의 광선	draft	low	spell
